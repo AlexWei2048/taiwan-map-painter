@@ -33,9 +33,16 @@ test('#88: the official current-term evidence changes only three effective field
  assert.equal(JSON.stringify(b.regional),prior);
 });
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
- const b=await load(); const proof=b.incumbentEvidence;
+ const b=await load(); const allProof=b.incumbentEvidence,proof=allProof.slice(0,15);
  assert.equal(proof.length,15);
- assert.equal(A.incumbentEvidencePaths.length,15);
+ assert.equal(allProof.length,16);
+ const oldPositive=A.incumbentAdjudications(b.regional,proof),newPositive=A.incumbentAdjudications(b.regional,allProof);
+ assert.equal(oldPositive.size,44);assert.equal(newPositive.size,45);
+ assert.equal(oldPositive.has('03|008|01:1'),false);
+ assert.equal(newPositive.get('03|008|01:1').incumbent_evidence_path,'reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json');
+ assert.deepEqual(new Map([...newPositive].filter(([key])=>key!=='03|008|01:1')),oldPositive);
+ assert.equal(A.incumbentEvidencePaths.length,16);
+ assert.equal(A.incumbentEvidencePaths[15],'reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json');
  assert.equal(A.incumbentEvidencePaths[14],'reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json');
  assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[6],'reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json');
@@ -46,8 +53,10 @@ test('#88: stale vote or wrong candidate identity is rejected instead of applied
  assert.equal(A.incumbentEvidencePaths[11],'reports/research-handoffs/20261227-assembly96-nantou-single-term.json');
  assert.equal(A.incumbentEvidencePaths[13],'reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json');
  for(const [field,value] of [['votes',0],['name','同名异人']]){
-  const bad=structuredClone(proof);bad[3].candidateChanges[0][field]=value;
-  assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);
+  for(const evidence of [proof,allProof]){
+   const bad=structuredClone(evidence);bad[3].candidateChanges[0][field]=value;
+   assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/高雄市现任逐人裁定不符/);
+  }
  }
 });
 test('#88: the public coverage path counts 5 of 29 without treating a matched aggregate as verified people',async()=>{

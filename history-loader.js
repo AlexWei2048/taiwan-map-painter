@@ -253,6 +253,9 @@
  versions['history-village-core.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';versions['history-villages.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';
  for(const file of ['history-villages.js','history-observation-ui.js','history-early-workspace.js','history-compare.js'])versions[file]+='-spectrum-detail2';
  versions['history-2022.js']+='-jianshi1998-dialog-denominator-v1';
+ versions['history-village-core.js']+='-mc2005-council61-v1';versions['history-villages.js']+='-mc2005-council61-v1';
+ for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-assembly96-nantou-wu-two-terms-v1';
+ for(const file of ['history-local.js','history-coverage.js'])versions[file]+='-keelung1994-li-cifu-gender-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

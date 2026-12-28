@@ -1626,7 +1626,7 @@
           "key": "gender",
           "label": "候选人性别",
           "group": "identity",
-          "complete": 51,
+          "complete": 52,
           "total": 71
         },
         {
@@ -5931,36 +5931,6 @@
           "group": "coverage",
           "auditField": "independent_roster",
           "auditState": "unverified"
-        }
-      ],
-      "verificationConflicts": []
-    },
-    {
-      "office": "national-assembly",
-      "county": "南投县",
-      "year": 1996,
-      "status": "conflict",
-      "coreGaps": [],
-      "rosterVerified": true,
-      "direct": [],
-      "evidence": [],
-      "rosterDifferences": null,
-      "verificationSummary": null,
-      "metrics": [
-        {
-          "group": "geography",
-          "label": "当届原始选区边界",
-          "complete": 0,
-          "total": 2
-        },
-        {
-          "key": "incumbent_at_election",
-          "label": "区域候选人现任（含逐人证据裁定）",
-          "complete": 2,
-          "total": 11,
-          "group": "identity",
-          "auditField": "incumbent_at_election",
-          "auditState": "conflict"
         }
       ],
       "verificationConflicts": []

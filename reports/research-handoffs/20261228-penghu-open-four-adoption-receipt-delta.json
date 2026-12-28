@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+  "expectedOldLedgerCount": 354,
+  "newReceipts": 4,
+  "expectedLedgerCount": 358,
+  "proofPath": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json",
+  "proofBlob": "1b1e78f17c2721abb5218f35d8ee1d792c8fa98a",
+  "evidencePath": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+  "evidenceBlob": "b124168f644cd5d9064c3eb892bc36861619d61f",
+  "actualCoreTaskKeysUnique": [
+    "e5a09525aed150939e1c8066",
+    "ba1c46bd2b02c53f5c2dabfd",
+    "7a427563f673de559c07163f",
+    "ef4c5d84be772fdc4103dc4c",
+    "1d9ad01d451017cb026c81a2",
+    "fb3affcf3d92e18494956333",
+    "5b03ef5a302cbf325c1d2f1a",
+    "6cd448046608555c98fea593",
+    "d78e5d5fe739ad0b702467af",
+    "5b23ad53d03faadc261a30e8",
+    "aa288f582e50a8a14a26eded",
+    "cae57b8c7c9b5fcd8e18d5e8",
+    "84af2ca2facdb89052101eb5"
+  ],
+  "receipts": [
+    {
+      "number": 187,
+      "head": "f62cfb443e7add5ce68c5a49f36e9cbf4bdadb84",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261228-23-open-187-penghu-published-narrow-replay",
+      "reviewedAtMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "fb3affcf3d92e18494956333",
+        "5b03ef5a302cbf325c1d2f1a"
+      ],
+      "remaining": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "fb3affcf3d92e18494956333",
+        "5b03ef5a302cbf325c1d2f1a"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json",
+          "blob": "1b1e78f17c2721abb5218f35d8ee1d792c8fa98a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "713fa8a79c540bea9ec60da7cf208a44ab79755c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+          "blob": "b124168f644cd5d9064c3eb892bc36861619d61f"
+        },
+        {
+          "path": "tests/history-1989-penghu-press-precinct-returns.test.cjs",
+          "blob": "071515936f32dddc7db117f877b948863f6c8661",
+          "kind": "runtime"
+        },
+        {
+          "path": "tests/history-1989-penghu-town-map.test.cjs",
+          "blob": "e390bff00bbbd70af691dbd5b98b4cd90a3ba613",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "kind": "runtime"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "blob": "bd04cb0029b340e99f7634d3a9ebe301e3aa72b8",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+          "blob": "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+          "blob": "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6",
+          "kind": "production"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "blob": "f9620709134b8d80713b65a862e17d4f93ce7c6f",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "2e96280570e2bc5668f4046880888f58f6b409e0",
+          "kind": "evidence"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "blob": "c1edf4f5fac70d6bfc951ad850937681a4eb3719",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-history/2011-01-01/10016-six-town-reference.json",
+          "blob": "09a94520d7da7d205910cfb3c086ca59b14cbeea",
+          "kind": "production"
+        }
+      ],
+      "review": {
+        "scope": "第42–78所两票种148原印候选票格实际由正式五乡地图及下载使用，146原PR一致，两处PR误读独立原图裁定现正式值；县长控制列未采用、马公及县级差额未核。",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "oldPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualLivePagesRun": 52318282097,
+        "actualLiveVerifyRun": 52318283570,
+        "retainedTaskKeys": 7,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json"
+      },
+      "exclusions": [
+        "41马公所、78县长控制列、正式选务原件、乡镇四项统计及县级25,657/25,647异文未裁；2011仅参考边界，不称当届法界。",
+        "仅范围核实，不授权关闭或冻结；共享真实任务键不重复计。"
+      ],
+      "release": {
+        "releasePR": 1426,
+        "mergeSha": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "pagesRun": 52318282097,
+        "verifyLiveRun": 52318283570
+      },
+      "releasePending": true
+    },
+    {
+      "number": 193,
+      "head": "1e215a3eafa3e26de80639557bf75a8b79847775",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261228-23-open-193-penghu-published-narrow-replay",
+      "reviewedAtMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "remaining": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json",
+          "blob": "1b1e78f17c2721abb5218f35d8ee1d792c8fa98a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "713fa8a79c540bea9ec60da7cf208a44ab79755c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+          "blob": "b124168f644cd5d9064c3eb892bc36861619d61f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+          "blob": "1170a05c2235914de3d967a3c8b17d4511053b89"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1991-penghu-partial-town.test.cjs",
+          "blob": "cc6df612cfd7f370316a4a192f9a74259bad6514"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "kind": "runtime"
+        }
+      ],
+      "review": {
+        "scope": "1991国大代表澎湖#193原档54格2/3号已实际用于六乡部分候选票表（本PR分范围6乡级格），实时网页12/30且18待补；不计新增、不作地图。",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "oldPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualLivePagesRun": 52318282097,
+        "actualLiveVerifyRun": 52318283570,
+        "retainedTaskKeys": 6,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json"
+      },
+      "exclusions": [
+        "其他三候选列残差(-22,-190,+10)，原始签章计票、乡级有效/无效、地图及法界待核；既有两列不重复计新的票。不按差回填。",
+        "仅范围核实，不授权关闭或冻结；共享真实任务键不重复计。"
+      ],
+      "release": {
+        "releasePR": 1426,
+        "mergeSha": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "pagesRun": 52318282097,
+        "verifyLiveRun": 52318283570
+      },
+      "releasePending": true
+    },
+    {
+      "number": 194,
+      "head": "9ee0a7ad7cb86441a7bf6f9368f06d6dea1ed083",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261228-23-open-194-penghu-published-narrow-replay",
+      "reviewedAtMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "remaining": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json",
+          "blob": "1b1e78f17c2721abb5218f35d8ee1d792c8fa98a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "713fa8a79c540bea9ec60da7cf208a44ab79755c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+          "blob": "b124168f644cd5d9064c3eb892bc36861619d61f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+          "blob": "1170a05c2235914de3d967a3c8b17d4511053b89"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1991-penghu-partial-town.test.cjs",
+          "blob": "cc6df612cfd7f370316a4a192f9a74259bad6514"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "kind": "runtime"
+        }
+      ],
+      "review": {
+        "scope": "1991国大代表澎湖#194原档74格2/3号已实际用于六乡部分候选票表（本PR分范围4乡级格），实时网页12/30且18待补；不计新增、不作地图。",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "oldPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualLivePagesRun": 52318282097,
+        "actualLiveVerifyRun": 52318283570,
+        "retainedTaskKeys": 6,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json"
+      },
+      "exclusions": [
+        "其他三候选列残差(-22,-190,+10)，原始签章计票、乡级有效/无效、地图及法界待核；既有两列不重复计新的票。不按差回填。",
+        "仅范围核实，不授权关闭或冻结；共享真实任务键不重复计。"
+      ],
+      "release": {
+        "releasePR": 1426,
+        "mergeSha": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "pagesRun": 52318282097,
+        "verifyLiveRun": 52318283570
+      },
+      "releasePending": true
+    },
+    {
+      "number": 195,
+      "head": "061a0227a86299cbb355be133c92a5637abab358",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261228-23-open-195-penghu-published-narrow-replay",
+      "reviewedAtMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "remaining": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json",
+          "blob": "1b1e78f17c2721abb5218f35d8ee1d792c8fa98a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "713fa8a79c540bea9ec60da7cf208a44ab79755c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+          "blob": "b124168f644cd5d9064c3eb892bc36861619d61f"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+          "blob": "1170a05c2235914de3d967a3c8b17d4511053b89"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1991-penghu-partial-town.test.cjs",
+          "blob": "cc6df612cfd7f370316a4a192f9a74259bad6514"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "kind": "runtime"
+        }
+      ],
+      "review": {
+        "scope": "1991国大代表澎湖#195原档86格2/3号已实际用于六乡部分候选票表（本PR分范围2乡级格），实时网页12/30且18待补；不计新增、不作地图。",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "oldPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualPublishedMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "actualLivePagesRun": 52318282097,
+        "actualLiveVerifyRun": 52318283570,
+        "retainedTaskKeys": 6,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-penghu-open-187-193-194-195-196-adoption-proof.json"
+      },
+      "exclusions": [
+        "其他三候选列残差(-22,-190,+10)，原始签章计票、乡级有效/无效、地图及法界待核；既有两列不重复计新的票。不按差回填。",
+        "仅范围核实，不授权关闭或冻结；共享真实任务键不重复计。"
+      ],
+      "release": {
+        "releasePR": 1426,
+        "mergeSha": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+        "pagesRun": 52318282097,
+        "verifyLiveRun": 52318283570
+      },
+      "releasePending": true
+    }
+  ],
+  "held196": {
+    "formalAdoption": false,
+    "reason": "No current runtime path to PR research archive; independent corroboration only, 82/84 prior cell agreement not data adoption; 26 printed rates and 13 differences retained; Yilan registered +10; two indigenous aggregate difference 1 and damaged old Taichung cell not arbitrarily filled; no changes or source verification task removed."
+  }
+}

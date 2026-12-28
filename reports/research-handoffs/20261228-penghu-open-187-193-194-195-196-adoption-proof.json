@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual published adoption audit of five open PRs, four narrow scopes confirmed; no closure, new formal votes/maps or gap reduction. #196 held.",
+  "main": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+  "releasePR": 1426,
+  "pagesRun": 52318282097,
+  "verifyLiveRun": 52318283570,
+  "actualLiveFiles": {
+    "1170a05c2235914de3d967a3c8b17d4511053b89": "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json",
+    "eaf8e4d82f75ff10ef3eef8de72d5335ce0191b6": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+    "1f1aedc3508c617ebf2d3fc13ff406e4b56d1ba5": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+    "cb564cef3340636bf1285341d5d2e15c27ae3f9e": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+    "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d": "history-coverage.js",
+    "f9620709134b8d80713b65a862e17d4f93ce7c6f": "history-early-workspace.js",
+    "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a": "history-loader.js"
+  },
+  "actualLiveQueue": {
+    "path": "reports/backfill-task-library.json",
+    "blob": "713fa8a79c540bea9ec60da7cf208a44ab79755c",
+    "taskCount": 5407
+  },
+  "sourceEvidence": {
+    "path": "sources/history-expansion/research/20261228-penghu-open-pr-scope-adoption/evidence.json",
+    "blob": "b124168f644cd5d9064c3eb892bc36861619d61f"
+  },
+  "actualBrowser": {
+    "liveVersionBeijing": "2026-12-28 22:47",
+    "assembly1991URL": "https://alexwei2048.github.io/taiwan-map-painter/#/history/national-assembly/1991/%E6%BE%8E%E6%B9%96%E5%8E%BF?level=county&metric=party&electorate=all&view=candidates",
+    "liveDetailsTitle": "1991澎湖六乡镇部分候选人原印得票（两列）",
+    "visibleTownRows": [
+      [
+        "马公市",
+        3767,
+        8982,
+        "待核"
+      ],
+      [
+        "湖西乡",
+        803,
+        2394,
+        "待核"
+      ],
+      [
+        "白沙乡",
+        346,
+        1640,
+        "待核"
+      ],
+      [
+        "西屿乡",
+        471,
+        1101,
+        "待核"
+      ],
+      [
+        "望安乡",
+        115,
+        580,
+        "待核"
+      ],
+      [
+        "七美乡",
+        96,
+        504,
+        "待核"
+      ]
+    ],
+    "displayedMetric": "12/30 已存;18待补;地图不可用",
+    "legislative1989": {
+      "year": 1989,
+      "office": "legislative",
+      "scope": "澎湖县／乡镇市区／区域",
+      "mainTownLeads": {
+        "湖西乡": 3768,
+        "白沙乡": 1927,
+        "西屿乡": 1197,
+        "望安乡": 798,
+        "七美乡": 524
+      },
+      "download": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json?v=20261228-penghu1989-printed-replay-v1",
+      "magongHeld": true,
+      "referenceNotLegal": true
+    },
+    "provincial1989": {
+      "year": 1989,
+      "office": "provincial-council",
+      "scope": "澎湖县／乡镇市区／区域",
+      "mainTownLeads": {
+        "湖西乡": 4748,
+        "白沙乡": 2392,
+        "西屿乡": 2922,
+        "望安乡": 1243,
+        "七美乡": 799
+      },
+      "download": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json?v=20261228-penghu1989-printed-replay-v1",
+      "magongHeld": true,
+      "referenceNotLegal": true
+    }
+  },
+  "actualRuntimeReplay": {
+    "function": "appendPenghu1991PartialTown",
+    "allActualInput214CellsVerified": true,
+    "actualRenderedRows": 12,
+    "mutationsRejected": 5,
+    "knownFields": 12,
+    "expected": 30,
+    "missing": 18,
+    "mapRenderable": false
+  },
+  "verifiedPRs": [
+    {
+      "number": 187,
+      "stationCells": 148,
+      "identicalPR": 146,
+      "formalCorrected": 2,
+      "retainedTasks": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd",
+        "7a427563f673de559c07163f",
+        "ef4c5d84be772fdc4103dc4c",
+        "1d9ad01d451017cb026c81a2",
+        "fb3affcf3d92e18494956333",
+        "5b03ef5a302cbf325c1d2f1a"
+      ]
+    },
+    {
+      "number": 193,
+      "sourceCells": 54,
+      "matchingPR": 54,
+      "previousCorrection": 0,
+      "formalTownCells": 6,
+      "retainedTasks": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ]
+    },
+    {
+      "number": 194,
+      "sourceCells": 74,
+      "matchingPR": 72,
+      "previousCorrection": 2,
+      "formalTownCells": 4,
+      "retainedTasks": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ]
+    },
+    {
+      "number": 195,
+      "sourceCells": 86,
+      "matchingPR": 86,
+      "previousCorrection": 0,
+      "formalTownCells": 2,
+      "retainedTasks": [
+        "6cd448046608555c98fea593",
+        "d78e5d5fe739ad0b702467af",
+        "5b23ad53d03faadc261a30e8",
+        "aa288f582e50a8a14a26eded",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "84af2ca2facdb89052101eb5"
+      ]
+    }
+  ],
+  "heldPR196": {
+    "formalAdoption": false,
+    "reason": "No current runtime path to PR research archive; independent corroboration only, 82/84 prior cell agreement not data adoption; 26 printed rates and 13 differences retained; Yilan registered +10; two indigenous aggregate difference 1 and damaged old Taichung cell not arbitrarily filled; no changes or source verification task removed."
+  },
+  "limits": [
+    "Precincts only intermediate source. Several PRs share 1991 exact same genuine task keys; do not sum as separate gaps. 1991 county total closure only 2/3 columns, others held. 1989 37 shared stations are partial in two ballots, no mayor adoption, exact historical geometry not verified.",
+    "Fresh direct newspaper scan matches old published source hash; not separate official count or three-source confirmation. Do not close/freeze any open PR. Zero new data/map/task reduction."
+  ]
+}
