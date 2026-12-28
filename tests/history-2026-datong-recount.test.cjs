@@ -38,10 +38,11 @@ test('2026 Datong judicial recount preserves the first count and the declared wi
 });
 
 test('shared precinct manifests point at the checked snapshot without synthetic precinct recounts',()=>{
- const manifest=read('assets/history-2026-availability.json');
+ const manifest=read('assets/history-2026-availability.json'),bytes=fs.readFileSync(path.join(root,manifest.file)),data=JSON.parse(bytes),{assertHistorySHA}=require('../scripts/history-2026-snapshot-digest.cjs');
+ assert.equal(createHash('sha256').update(bytes).digest('hex'),manifest.sha256);
  for(const file of ['2026-mayor-five-city-intake.json','2026-miaoli-executive-intake.json','2026-council-intake.json']){
   const a=read('assets/village-precincts/'+file);
-  assert.equal(a.historySha256,manifest.sha256);
+  assertHistorySHA(bytes,data,a.historySha256);
   assert.equal(a.datongCourtRecountRevalidation.affectedThisManifest,false);
   assert.equal(a.datongCourtRecountRevalidation.contestId,'township:10002:10002110');
  }
