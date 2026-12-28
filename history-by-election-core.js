@@ -169,6 +169,7 @@
    if(c.womenGuaranteedSeats!==undefined){const w=c.womenQuotaEvidence;if(c.office!=="council"||!isCount(c.womenGuaranteedSeats)||!isCount(c.scheduledSeats)||c.womenGuaranteedSeats>c.scheduledSeats||w?.method!=="official-notice"||!w.documentNumber||typeof w.source!=="string"||!w.source.startsWith("https://"))issue("妇女保障名额或原公告无效");}
    if((pingtungSupplementalWinnerProofs[c.id]||c.partial_candidate_returns?.winnerAdjudication)&&!verifiedPingtungSupplementalWinners(c))issue("屏东补选当届当选人证据无法对账");
    if((c.partial_candidate_returns?.retrospectiveWinnerAdjudication||c.partial_candidate_returns?.rows?.some(r=>retrospectiveWinnerProofs[c.id]&&r.elected===true||r.winnerSourceStatus==='county-history-result-official-chronology-replayed'||r.winnerSourceStatus==='county-yearbook-result-original-member-replayed'))&&!verifiedRetrospectiveWinner(c,c.partial_candidate_returns?.rows?.[0]))issue("县志或统计年鉴补选当选人原件复验无法对账");
+   if(c.partial_candidate_returns?.councilArchiveWitness!==undefined&&councilArchiveWitnessLinks(c).length!==2)issue('县议会归档旁证范围或原件不符');
    if(c.status==="catalog-only"){if((c.id==="by:township:1992-10-03:南投县:鹿谷鄉"||c.partial_turnout!==undefined)&&!verifiedLuguCatalog(c,c.source_url)&&!verifiedXindianDispatch(c))issue("仅目录场次统计证据无法对账");if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();
     const reported=p?.reportedResults;
     if(reported&&(!Array.isArray(p.rows)||p.rosterComplete||p.rows.length!==p.expectedCandidates||!isCount(reported.reportedElectorate)||!isCount(reported.reportedVoteSum)||reported.reportedVoteSum>reported.reportedElectorate||!p.rows.every(r=>isCount(r.votes)&&r.voteSource===reported.source&&r.voteSourceStatus==="contemporaneous-media-primary-pending")||p.rows.reduce((sum,r)=>sum+r.votes,0)!==reported.reportedVoteSum||!p.rows.some(r=>isDouliuDispatch(c,r))&&!verifiedXindianDispatch(c)))issue("同期报道字段无效");
@@ -632,10 +633,35 @@
  }
  // Structured winner-notice evidence is the authoritative display link when available.
  // A publication plan or minutes are not the notice itself, and must not be labelled as one.
+ function councilArchiveWitnessLinks(c){
+  const w=c?.partial_candidate_returns?.councilArchiveWitness,r=c?.partial_candidate_returns?.rows?.[0];
+  if(c?.id!=="by:council:2000-04-08:台东县:10"||c.status!=='catalog-only'||c.seats!==null||c.candidates!==null||c.turnout!==null||c.geometry!==null||c.partial_candidate_returns?.rosterComplete!==false||c.partial_candidate_returns?.rows?.length!==1||r?.name!=='胡振英'||r.gender!=='男'||r.elected!==null||r.votes!==null||r.number!==null||r.party!==null||r.incumbent!=null||JSON.stringify(w)!==JSON.stringify({"type":"archived-first-party-html-comment-not-certified-return","candidate":"胡振英","districtNumber":10,"vacatedSeatHolder":"邱勝英","vacancyDate":"2000-01-19","reportedElectionYear":2000,"formalWinnerVerified":false,"independentSources":1,"sourceLocator":"PeriodRemark第3行（HTML注释，非公开渲染任期表；示例届次标注冲突）","archives":[{"url":"https://web.archive.org/web/20240723032542id_/https://www.taitungcc.gov.tw/1/teamof","bytes":31563,"sha256":"1015e57f289b4d5515f9069b2de965e6404ee905ddf2e0f496c5607a58d993c7"},{"url":"https://web.archive.org/web/20240217080040id_/https://www.taitungcc.gov.tw/1/teamof","bytes":31536,"sha256":"392f8beac9897d531c8bfef4414f961fde7b959e32c4270475f9deaf27051542"}],"evidenceReport":"reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json"}))return [];
+  return w.archives.map((a,i)=>({label:i?'县议会旧站归档旁证（同源副本，非正式公告）':'县议会旧站归档旁证（非正式当选公告）',source:a.url}));
+ }
  function winnerAnnouncementLink(c){
   const a=c?.winnerAnnouncement,level=a?.evidenceLevel;
   const gov=url=>{try{const u=new URL(url);return u.protocol==='https:'&&/(^|\.)gov\.tw$/.test(u.hostname)}catch{return false}};
   const direct=['original-notice','sealed-original-notice','official-text-checked','gazette-notice','gazetted-original-notice'];
+  // Minutes and an actual signed/public notice are different. These five
+  // fixed historical scopes never derive a publication date from a plan.
+  if(!a){
+   const oldLegislative={
+    'by:legislative:1998-01-24:新竹县:all':[['范振宗',96302,true],['陳濬全',84230,false]],
+    'by:legislative:1998-01-24:基隆市:all':[['何聖隆',55167,true],['程惠卿',45179,false],['李彌',33573,false]]
+   },old=oldLegislative[c?.id],meeting='https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf';
+   if(old)return c.office==='legislative'&&c.date==='1998-01-24'&&c.seats===1&&c.winner_source===meeting+'#page=6'&&c.result_source===meeting+'#page=6'&&JSON.stringify(c.candidates?.map(x=>[x.name,x.votes,x.elected]))===JSON.stringify(old)?{label:'当选公告决议（1月26日；原公告待核）',source:meeting+'#page=3'}:null;
+   const april={
+    'by:township:2024-04-13:苗栗县:苗栗市':['余文忠',12950,'dispatch-confirmed-by-minutes','https://web.cec.gov.tw/api/file/9d242c4d-9268-410f-b1c5-665c51451524.pdf#page=4','586e9b5a96c5f5982a009121dccae40d120a6782d03de833a5675f5d3f868ed1','2024-04-20','苗縣選一字第1133150073號'],
+    'by:township:2024-04-13:云林县:麥寮鄉':['許忠富',9047,'announcement-planned-in-decision','https://web.cec.gov.tw/api/file/15570575-ab02-4cab-a4dc-d69c60eafb35.pdf#page=2','1232efe76d45eb35ccb1f9ea51226526ff6a0ddaeaa05291017799f410843cfa',null,null],
+    'by:township:2024-04-13:云林县:虎尾鎮':['林嘉弘',10657,'announcement-planned-in-decision','https://web.cec.gov.tw/api/file/15570575-ab02-4cab-a4dc-d69c60eafb35.pdf#page=2','1232efe76d45eb35ccb1f9ea51226526ff6a0ddaeaa05291017799f410843cfa',null,null]
+   },expected=april[c?.id],e=c?.winnerAnnouncementEvidence;
+   if(expected){
+    const [name,votes,level,source,hash,dispatch,document]=expected,w=c.candidates?.filter(x=>x.elected===true);
+    if(c.office!=='township'||c.date!=='2024-04-13'||c.seats!==1||w?.length!==1||w[0].name!==name||w[0].votes!==votes||
+      e?.researchPR!==584||e.evidenceReport!=='sources/history-expansion/research/2024-04-13-byelection-winner-notices/evidence.json'||e.date!==null||e.documentNumber!==document||e.dispatchDate!==dispatch||e.plannedDate!=='2024-04-19'||e.evidenceLevel!==level||e.source!==source||e.sourceSha256!==hash||e.winnerAsReported?.name!==name||e.winnerAsReported?.votes!==votes||!gov(source))return null;
+    return {label:dispatch?'当选公告函发记录（4月20日；原公告待核）':'当选公告计划（4月19日；未核实）',source};
+   }
+  }
   // Historical report confirms prior publication, not an original notice or exact issue date.
   if(c?.id==="by:township:2003-06-28:金门县:金湖鎮"&&level==="contemporary-reporting-original-notice-pending"&&a.date===null&&a.documentNumber===null&&a.source==="https://www.matsu-news.gov.tw/news/article/165148"&&a.reportedPlanSource==="https://kmfinance.kinmen.gov.tw/news.aspx?PageSize=20&n=952CB9373DDFC708&page=22783&sms=4FEFD09995C4BB81"&&a.reportedPlanDate==='2003-07-05'&&a.publicationBefore==='2003-07-09'&&a.reportDate==='2003-07-09')return {label:'当选公告同期报道（7月5日拟公告，7月9日前已公告；原件待核）',source:a.source};
   if(a&&gov(a.source)){
@@ -676,5 +702,5 @@
   if(['by:township:2007-04-15:彰化县:線西鄉','by:township:2000-03-18:彰化县:線西鄉'].includes(id))return [550,'同乡其他届次 · 2003 年线索','2003 年 9 月已有黄弘耀担任线西乡长的报道。当年上半年会议统计未列乡名。第 14 届补选日期、票数仍待原件，未并入本场。','第 316 次会议记录','https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf#page=23'];
   return null;
  }
- return {historicalContext,scopeStart,inScope,activeManifest,winnerAnnouncementLink,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
+ return {historicalContext,scopeStart,inScope,activeManifest,winnerAnnouncementLink,councilArchiveWitnessLinks,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,combinedVillageReferenceRows,legacyVillageReportReference,legacyVillageReport,legacyVillageMapReference,legacyVillageMapRows};
 });

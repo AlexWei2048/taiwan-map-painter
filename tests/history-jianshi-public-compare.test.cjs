@@ -1,9 +1,9 @@
 const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-jianshi-recount.js');
-const s=require('../assets/history-local-1998.json'),e=require('../sources/history-1998-jianshi-township-final-partial-20261226.json');
+const s=require('../assets/history-local-1998.json'),e=require('../sources/history-1998-jianshi-township-final-third-vote-20261228.json');
 const contestId=e.contestId,scope={level:'town',year:1998,contestId};
 test('judicial comparison matches pinned evidence without inventing a published winner or mixing valid-vote counts',()=>{
  const x=C.verified(s,scope);
- a.deepEqual(x.rows.map(y=>[y.number,y.initial,y.judicial,y.elected]),[[1,1424,1422,false],[2,935,null,null],[3,1422,1423,null]]);
+ a.deepEqual(x.rows.map(y=>[y.number,y.initial,y.judicial,y.elected]),[[1,1424,1422,false],[2,935,931,null],[3,1422,1423,null]]);
  a.deepEqual(x.originalStatistics,{registeredVoters:5301,ballotsCast:3879,validVotes:3781,invalidVotes:98});
  a.deepEqual(x.finalStatistics,{validVotes:null,invalidVotes:null});
  a.equal(x.originalWinnerInvalidated,true);a.equal(x.newWinnerAnnouncement,null);

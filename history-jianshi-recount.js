@@ -4,10 +4,10 @@
  const source='https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=6';
  const resolution='https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=13';
  const corroboration='https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf#page=12';
- const proofPath='sources/history-1998-jianshi-township-final-partial-20261226.json';
- // Only final court facts explicitly repeated in independently retrieved CEC minutes.
- // Third candidate 931 belongs to first-instance recount and earlier arithmetic reconstruction.
- const supplied=[['曾效忠','曾效忠',1424,true,1422,false],['謝應隆','谢应隆',935,false,null,null],['江瑞乾','江瑞乾',1422,false,1423,null]];
+ const proofPath='sources/history-1998-jianshi-township-final-third-vote-20261228.json';
+ // Court result: three vote counts explicitly read from the reproduced final judgment, reasons IV.
+ // CEC original p152 confirms first-instance third count and final other two; direct judicial domain unavailable, same-decision mirrors are not independent legal sources.
+ const supplied=[['曾效忠','曾效忠',1424,true,1422,false],['謝應隆','谢应隆',935,false,931,null],['江瑞乾','江瑞乾',1422,false,1423,null]];
  const marker='judicial_final_partial';
  function originalVerified(snapshot){
   if(Number(snapshot?.year)!==1998)return null;
@@ -25,7 +25,7 @@
   const original=originalVerified(snapshot);
   if(!original)return snapshot; // fail closed: do not apply to another contest or altered inputs.
   const {c,cs,rs}=original;
-  const court={proofPath,contestId,case:'臺灣高等法院87年度選上字第1號',originalWinnerInvalidated:true,newWinnerAnnouncement:null,source,resolution,corroboration,originalStatistics:{registeredVoters:5301,ballotsCast:3879,validVotes:3781,invalidVotes:98},finalStatistics:{validVotes:null,invalidVotes:null},rows:supplied.map(([name,display,initial,initialElected,judicial,elected],i)=>({number:i+1,name:display,initial,initialElected,judicial,elected})),tally_basis:marker};
+  const court={proofPath,contestId,case:'臺灣高等法院87年度選上字第1號',originalWinnerInvalidated:true,newWinnerAnnouncement:null,source,resolution,corroboration,finalCourtText:'https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd10',originalStatistics:{registeredVoters:5301,ballotsCast:3879,validVotes:3781,invalidVotes:98},finalStatistics:{validVotes:null,invalidVotes:null},rows:supplied.map(([name,display,initial,initialElected,judicial,elected],i)=>({number:i+1,name:display,initial,initialElected,judicial,elected})),tally_basis:marker};
   const change=(r,number,isCandidate)=>{
    const entry=court.rows[number-1],common={...r,votes:entry.judicial,tally_basis:marker,judicial_result_pending:true,initial_opening_votes:r.votes,initial_opening_elected:isCandidate?r.elected_official:r.elected,judicial_source:proofPath};
    return isCandidate?{...common,vote_share:null,initial_opening_vote_share:r.vote_share,elected_official:entry.elected,elected_mark:'',initial_opening_elected_mark:r.elected_mark}:{...common,elected:entry.elected,electedMark:'',initial_opening_elected_mark:r.electedMark};
@@ -53,9 +53,9 @@
   const el=(tag,t)=>{const n=doc.createElement(tag);if(t!==undefined)n.textContent=t;return n;};
   const box=el('section');box.id=id;box.className='history-recount-comparison';box.setAttribute('aria-label','尖石乡司法终审结果与初次开票对照');
   box.append(el('h3','1998 年尖石乡长选举：司法终审已确定部分'));
-  const note=el('p','曾效忠原当选已判决无效；江瑞乾终审票数领先曾效忠，但重行公告未核，不标记当选。第三人终审票数与全乡终审有效／无效票仍待查，不拆到村里。');
+  const note=el('p','曾效忠原当选已判决无效；江瑞乾终审票数领先曾效忠，但重行公告未核，不标记当选。谢应隆终审931票由终局判决全文明确重载（原935）；全乡终审有效／无效票仍待查，不拆到村里。');
   const fmt=n=>Number.isSafeInteger(n)?n.toLocaleString('zh-CN'):'待核';
-  for(const [title,url] of [['中选会会议原件',x.source],['审定处理决议',x.resolution],['后续官方复述',x.corroboration]]){
+  for(const [title,url] of [['中选会会议原件',x.source],['审定处理决议',x.resolution],['后续官方复述',x.corroboration],['终审判决全文转载（理由四）',x.finalCourtText]]){
    const link=el('a',title);link.href=url;link.target='_blank';link.rel='noopener';note.append(' ',link);
   }
   box.append(note,el('p','初次开票统计：选举人 '+fmt(x.originalStatistics.registeredVoters)+' · 实投 '+fmt(x.originalStatistics.ballotsCast)+' · 有效票 '+fmt(x.originalStatistics.validVotes)+' · 无效票 '+fmt(x.originalStatistics.invalidVotes)+'；终审有效／无效票待核。'));

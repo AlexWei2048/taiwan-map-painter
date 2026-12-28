@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "scope": "Open PR #440, 2000-04-08 Taitung D10 archived county council witness, two same-origin archival HTML snapshots; no official winner adjudication",
+  "parent": "b4aea58af2f5941f7f7f52d71b35563fe5f4d53f",
+  "openPR": {
+    "number": 440,
+    "head": "9128ea69dbd01c1e58d05417fd60905bb246d369",
+    "originalEvidenceBlob": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+    "closureApproved": false
+  },
+  "id": "by:council:2000-04-08:台东县:10",
+  "witness": {
+    "type": "archived-first-party-html-comment-not-certified-return",
+    "candidate": "胡振英",
+    "districtNumber": 10,
+    "vacatedSeatHolder": "邱勝英",
+    "vacancyDate": "2000-01-19",
+    "reportedElectionYear": 2000,
+    "formalWinnerVerified": false,
+    "independentSources": 1,
+    "sourceLocator": "PeriodRemark第3行（HTML注释，非公开渲染任期表；示例届次标注冲突）",
+    "archives": [
+      {
+        "url": "https://web.archive.org/web/20240723032542id_/https://www.taitungcc.gov.tw/1/teamof",
+        "bytes": 31563,
+        "sha256": "1015e57f289b4d5515f9069b2de965e6404ee905ddf2e0f496c5607a58d993c7"
+      },
+      {
+        "url": "https://web.archive.org/web/20240217080040id_/https://www.taitungcc.gov.tw/1/teamof",
+        "bytes": 31536,
+        "sha256": "392f8beac9897d531c8bfef4414f961fde7b959e32c4270475f9deaf27051542"
+      }
+    ],
+    "evidenceReport": "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json"
+  },
+  "sourceObservation": "Two byte-exact original downloads independently reproduced prior SHA-256. In both, the PeriodRemark third line of a non-rendered HTML comment gives D10 vacated holder, 2000-01-19 death and subsequent Hu elected, but outer example labels conflict. Same website snapshots are one source, no official result notice. Existing chronology independently confirms date/D10 only.",
+  "oldFields": {
+    "seats": null,
+    "candidates": null,
+    "turnout": null,
+    "geometry": null,
+    "partialCandidateRows": [
+      {
+        "number": null,
+        "name": "胡振英",
+        "gender": "男",
+        "party": null,
+        "votes": null,
+        "elected": null,
+        "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+        "identitySources": [
+          "https://zh.wikipedia.org/wiki/第十四屆臺東縣議員列表",
+          "https://www.taitungcc.gov.tw/1/teamof",
+          "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3A8%3E%3A9%3C888888iii%28%28"
+        ]
+      }
+    ]
+  },
+  "preservedTasks": [
+    "by:council:2000-04-08:台东县:10#tickets"
+  ],
+  "net": {
+    "sourceLinkScopes": 1,
+    "sourceLinks": 2,
+    "formalVotes": 0,
+    "candidates": 0,
+    "statistics": 0,
+    "mapAssociations": 0,
+    "taskReduction": 0
+  },
+  "otherContestsUnchanged": 172,
+  "onlineStatus": "candidate-only",
+  "unknownButNotSeparateTasks": [
+    "turnout null, geometry null, seats null; no additional task keys inferred"
+  ]
+}

@@ -249,7 +249,9 @@
   const winners=ranked.filter(item=>item.elected_official===true);
   const reported=historicalVote(contest.valid_votes),allVotes=ranked.length>0&&ranked.every(item=>historicalVote(item.votes)!==null);
   const sum=allVotes?ranked.reduce((total,item)=>total+Number(item.votes),0):null;
-  const validVotes=reported??sum;
+  // A complete set of judicial candidate numbers is not a separately published final total.
+  const unresolvedJudicialTotal=contest.contest_id==='1998-township:新竹县:regional:尖石乡'&&contest.judicial_result_pending===true&&contest.tally_basis==='judicial_final_partial';
+  const validVotes=reported??(unresolvedJudicialTotal?null:sum);
   const reconciled=reported!==null&&allVotes&&sum===reported;
   const leader=reconciled&&reported>0?ranked[0]:null,runnerUp=leader?ranked[1]||null:null;
   const margin=leader?(Number(leader.votes)-Number(runnerUp?.votes??0))/reported*100:null;
