@@ -1,0 +1,2457 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent carried-forward compatible old scopes at current isolated #1427 candidate. No broad re-verification, no new task reduction, no deployment.",
+  "baselineMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
+  "baselineLedgerBlob": "a0847a2e0c2f904ca6f479cde5690889fb2df7d1",
+  "candidate": "970db07143b921f97e6035471ac28a77e27865ef",
+  "candidateTree": "75ce3a76da5dbc6adac213da8805d2f82c653630",
+  "counts": {
+    "old": 354,
+    "oldValid": 190,
+    "oldStale": 164,
+    "affectedOldValid": 147,
+    "changedDependencyPins": 237,
+    "untouchedOldValid": 43
+  },
+  "actualAssemblyWorkspace": {
+    "oldPositive44": true,
+    "newPositive45": true,
+    "all44Exact": true,
+    "negativeMapExact": true,
+    "bulletinIdentityMapExact": true,
+    "rows": 3161,
+    "candidacies": 432,
+    "leafDifferences": 64,
+    "onlyWuCandidateAnd8ProjectedRowsMetadata": true,
+    "fullScopeValidationErrors": 0,
+    "oldAndNewDataInputs": [
+      {
+        "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+      },
+      {
+        "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+        "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+      },
+      {
+        "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+        "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+      },
+      {
+        "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+        "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+      },
+      {
+        "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+        "blob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+      },
+      {
+        "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "blob": "e46a160e803661d1d39f954083906623351bb852"
+      },
+      {
+        "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+      },
+      {
+        "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+        "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+      },
+      {
+        "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+        "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+      },
+      {
+        "path": "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+        "blob": "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+      },
+      {
+        "path": "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+        "blob": "c4f943fe5933717cc3e33a542564b2b99418e896"
+      },
+      {
+        "path": "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+        "blob": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+      },
+      {
+        "path": "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+        "blob": "1a2f30af0c70d55eef54fcd84396376d1b424879"
+      },
+      {
+        "path": "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+        "blob": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+      },
+      {
+        "path": "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+        "blob": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+        "blob": "c144b6d0786e69df798f2654d366cf64a61b7338"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+        "blob": "b937eea0ad35516173ed9a07a5d182425f771729"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+        "blob": "048b81cc15d7558fb6f34c886a6ef38eea852115"
+      },
+      {
+        "path": "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json",
+        "blob": "49f06a4c96cc387a483f6f7499e2ced54ebaa088"
+      },
+      {
+        "path": "reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json",
+        "blob": "7ffba001b3f33326d8f8a6675fe9e4ac7770313e"
+      },
+      {
+        "path": "reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json",
+        "blob": "dfeba2286ba55711dabdba2cba554d52b7246bb3"
+      }
+    ]
+  },
+  "actualCoverageReplay": {
+    "filesRead34": true,
+    "counties25": true,
+    "unchangedCounties24": true,
+    "soleChangedCounty": "南投县",
+    "allPreviousSectionsRetained": true,
+    "allPreviousMetricsRetained": true,
+    "addedNationalMetric": [
+      {
+        "group": "identity",
+        "label": "二、三届逐人任期证据裁定（南投县）",
+        "complete": 1,
+        "total": 1
+      }
+    ],
+    "countyMetricChange": {
+      "removed": [
+        {
+          "key": "incumbent_at_election",
+          "label": "区域候选人现任（含逐人证据裁定）",
+          "complete": 2,
+          "total": 11,
+          "group": "identity",
+          "auditField": "incumbent_at_election",
+          "auditState": "conflict"
+        }
+      ],
+      "added": [
+        {
+          "key": "incumbent_at_election",
+          "label": "区域候选人现任（含逐人证据裁定）",
+          "complete": 3,
+          "total": 11,
+          "group": "identity",
+          "auditField": "incumbent_at_election",
+          "auditState": "unverified"
+        },
+        {
+          "group": "identity",
+          "label": "二、三届逐人任期证据裁定（南投县）",
+          "complete": 1,
+          "total": 1
+        }
+      ]
+    },
+    "countySectionsRemoved": [],
+    "countySectionsAdded": [
+      "1996年南投县吴国重现任逐人裁定"
+    ],
+    "nationalSectionsRemoved": [],
+    "nationalSectionsAdded": [
+      "1996年南投县吴国重现任逐人裁定"
+    ],
+    "nationalNoteChange": {
+      "removed": [],
+      "added": [
+        "1996、1998两届原公报及总统府法定任期与政大Y共同核实吴国重投票日现任；原镜像N留档，当选人现任汇总2/2闭合，其余8人仍须逐人核实。"
+      ]
+    }
+  },
+  "actualKeelungSourceDelta": {
+    "onlyTwoPaths": [
+      {
+        "path": "/districts/158/candidates/8/4",
+        "old": "",
+        "new": "男"
+      },
+      {
+        "path": "/districts/158/gender_sources/9",
+        "new": {
+          "value": "男",
+          "method": "cross_election_original_bulletin_geographic_identity",
+          "confidence": "cross_election_geography",
+          "source_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/081%E5%B9%B4%E7%AC%AC2%E5%B1%86/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+          "source_sha256": "93be0918760ccc611a43a2bc899d4df0dd0e36a87d2d88555b5b8befb238c7ad",
+          "source_locator": "區域台灣省第十七選區基隆市候選2號，上右方第四欄；原頁1983.78×1452.24點；4倍目驗欄(x1418,y170至x1558,y310)",
+          "secondary_source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/080%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%86%E5%B8%82/01%E5%9F%BA%E9%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "secondary_source_sha256": "abe64243276740e7c00ac92c34bd73584f32ef32906f32b022097184f458217b",
+          "corroboration_url": "https://tm.ncl.edu.tw/article?u=017_087_0000837311",
+          "source_report": "sources/history-expansion/research/20261228-1994-keelung-li-cifu-gender/evidence.json",
+          "evidence": "1991、1992中選會原公報李賜福候選資料均明列男，年齡35/36連續、同市同住址，1992列安樂區；政大逐人1992記M及市府大事記確認候選2號。1994同市安樂區同原名唯一，未按姓名推定性別。",
+          "limitation": "未取得1994當屆性別登記或出生日期；不以跨屆黨籍推定1994推薦、現任或邊界；不分配其他未知性別。",
+          "original_name": "李賜福",
+          "ballot_number": 9,
+          "votes": 719
+        }
+      }
+    ],
+    "oldOtherCandidatesAndVotesExact": true,
+    "historyLocalOnlyCacheMarker": true
+  },
+  "actualVillageOldScopeRuntime": [
+    {
+      "county": "10010",
+      "ballot": "mountain",
+      "units": 42,
+      "votes": 42,
+      "single": 42,
+      "combined": 0,
+      "deepEqual": true,
+      "allCandidatesAndMapsAndGroupsExact": true,
+      "oldScopeExactFetchURLs": true,
+      "secondLoadNewFetches": 0,
+      "legalBoundaryNotClaimed": true
+    },
+    {
+      "county": "10002",
+      "ballot": "mountain",
+      "units": 209,
+      "votes": 418,
+      "single": 199,
+      "combined": 10,
+      "deepEqual": true,
+      "allCandidatesAndMapsAndGroupsExact": true,
+      "oldScopeExactFetchURLs": true,
+      "secondLoadNewFetches": 0,
+      "legalBoundaryNotClaimed": true
+    },
+    {
+      "county": "10002",
+      "ballot": "plains",
+      "units": 222,
+      "votes": 222,
+      "single": 218,
+      "combined": 4,
+      "deepEqual": true,
+      "allCandidatesAndMapsAndGroupsExact": true,
+      "oldScopeExactFetchURLs": true,
+      "secondLoadNewFetches": 0,
+      "legalBoundaryNotClaimed": true
+    },
+    {
+      "county": "64000",
+      "ballot": "mountain",
+      "units": 788,
+      "votes": 1773,
+      "single": 748,
+      "combined": 40,
+      "deepEqual": true,
+      "allCandidatesAndMapsAndGroupsExact": true,
+      "oldScopeExactFetchURLs": true,
+      "secondLoadNewFetches": 0,
+      "legalBoundaryNotClaimed": true
+    }
+  ],
+  "actualSharedCache": {
+    "modulesCompared": 36,
+    "unchanged31": true,
+    "oldNewPreloaderEqualsActualLoader": true,
+    "strictVersionDiff": [
+      {
+        "path": "history-assembly-1996.js",
+        "old": "history-assembly-1996.js?v=20261225-assembly96-changhua-occupation-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kh96-term-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1",
+        "new": "history-assembly-1996.js?v=20261225-assembly96-changhua-occupation-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kh96-term-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1-assembly96-nantou-wu-two-terms-v1"
+      },
+      {
+        "path": "history-local.js",
+        "old": "history-local.js?v=20261224-qigu1994-v1-guiren-v2-nantou-gender-v3-tainan-attend-v1-changhua-gender-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-dongyin1994-gender-v1-keelung1994-gender-v1-keelung1994-wu-baoyu-v1-jianshi1998-final-partial-v1-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1-yunlin1994-liao-career-v1-tainan1994-four-biographies-v1-dongshi-single-candidate-v1-quota-provenance-v8",
+        "new": "history-local.js?v=20261224-qigu1994-v1-guiren-v2-nantou-gender-v3-tainan-attend-v1-changhua-gender-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-dongyin1994-gender-v1-keelung1994-gender-v1-keelung1994-wu-baoyu-v1-jianshi1998-final-partial-v1-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1-yunlin1994-liao-career-v1-tainan1994-four-biographies-v1-dongshi-single-candidate-v1-quota-provenance-v8-keelung1994-li-cifu-gender-v1"
+      },
+      {
+        "path": "history-village-core.js",
+        "old": "history-village-core.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-matsu1992-group-v1-matsu1998-group-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-chiayi2024-rows1-taipei-newtaipei2020-stable5-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1",
+        "new": "history-village-core.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-matsu1992-group-v1-matsu1998-group-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-chiayi2024-rows1-taipei-newtaipei2020-stable5-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-mc2005-council61-v1"
+      },
+      {
+        "path": "history-villages.js",
+        "old": "history-villages.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-matsu1992-group-v1-matsu1998-group-v1-hsinchu2026-six-v1-yilan2026-141-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-taoyuan2014-kanglang-display-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-lanyu-partial-count-v1-township-unknown-candidate-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-spectrum-detail2",
+        "new": "history-villages.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-matsu1992-group-v1-matsu1998-group-v1-hsinchu2026-six-v1-yilan2026-141-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-taoyuan2014-kanglang-display-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-lanyu-partial-count-v1-township-unknown-candidate-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-spectrum-detail2-mc2005-council61-v1"
+      },
+      {
+        "path": "history-coverage.js",
+        "old": "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-chiayi2026-source-replay-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-yilan2026-workbook-incumbent30-v1-qingshui1990-tenure5-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-provincial1998-archive-town-view-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1-miaoli2026-complete-original-source-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-taitung2026-original-candidate-workbooks23-v1-lienchiang2026-township-source-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-archived-five-source-links-v1-jianshi1998-third-court-vote-v1-changhua1994-gender-aggregate-v1-kaohsiung2026-indigenous-chief-source-v1",
+        "new": "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-chiayi2026-source-replay-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-yilan2026-workbook-incumbent30-v1-qingshui1990-tenure5-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-provincial1998-archive-town-view-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1-miaoli2026-complete-original-source-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-taitung2026-original-candidate-workbooks23-v1-lienchiang2026-township-source-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-archived-five-source-links-v1-jianshi1998-third-court-vote-v1-changhua1994-gender-aggregate-v1-kaohsiung2026-indigenous-chief-source-v1-assembly96-nantou-wu-two-terms-v1-keelung1994-li-cifu-gender-v1"
+      }
+    ],
+    "wholeFileExactAfterReversingSuffix": [
+      {
+        "path": "index.html",
+        "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+        "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+        "exact": true
+      },
+      {
+        "path": "map-v60.html",
+        "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+        "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+        "exact": true
+      },
+      {
+        "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+        "old": "bd04cb0029b340e99f7634d3a9ebe301e3aa72b8",
+        "new": "17050581f95b26d387fa93841dc3389b86cb184a",
+        "exact": true
+      },
+      {
+        "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+        "old": "a70ba14a460b3afa9203a43c14998fe28fd73f87",
+        "new": "58d556f8b301223dfd763f90e6ddd72b7b70fffd",
+        "exact": true
+      }
+    ],
+    "loaderExactInverse": true
+  },
+  "affected": [
+    {
+      "number": 347,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 363,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "changed": [
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 155,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 156,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "old": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+          "new": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "old": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+          "new": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "b311b768558a72b62574df83eacfbb0e3e8fb850",
+          "new": "635748943ddfc1d5d15f2fb4247e4021733085b0"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "06717c55094e13b3fdb3a2bab13c972408ae32d9",
+          "new": "701c103d1dd424252ccf7dc27a5a2746ac6c4599"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "b311b768558a72b62574df83eacfbb0e3e8fb850",
+          "new": "635748943ddfc1d5d15f2fb4247e4021733085b0"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "06717c55094e13b3fdb3a2bab13c972408ae32d9",
+          "new": "701c103d1dd424252ccf7dc27a5a2746ac6c4599"
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "b311b768558a72b62574df83eacfbb0e3e8fb850",
+          "new": "635748943ddfc1d5d15f2fb4247e4021733085b0"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "06717c55094e13b3fdb3a2bab13c972408ae32d9",
+          "new": "701c103d1dd424252ccf7dc27a5a2746ac6c4599"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 212,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "old": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+          "new": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "old": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+          "new": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 261,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 262,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 265,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 266,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 198,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 259,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "bd04cb0029b340e99f7634d3a9ebe301e3aa72b8",
+          "new": "17050581f95b26d387fa93841dc3389b86cb184a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "history-assembly-1996.js",
+          "old": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+          "new": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+        }
+      ]
+    },
+    {
+      "number": 299,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        }
+      ]
+    },
+    {
+      "number": 300,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        }
+      ]
+    },
+    {
+      "number": 302,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "changed": [
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        }
+      ]
+    },
+    {
+      "number": 537,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        }
+      ]
+    },
+    {
+      "number": 549,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        }
+      ]
+    },
+    {
+      "number": 584,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        }
+      ]
+    },
+    {
+      "number": 440,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        }
+      ]
+    },
+    {
+      "number": 495,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "dacdf7f38dec3806cd1e0b4dd06e23e5e9166c2d",
+          "new": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "history-local.js",
+          "old": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "new": "3d68d9527ff35d501193ee0aa80e0133d6ac6762"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        }
+      ]
+    },
+    {
+      "number": 862,
+      "changed": [
+        {
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "old": "a70ba14a460b3afa9203a43c14998fe28fd73f87",
+          "new": "58d556f8b301223dfd763f90e6ddd72b7b70fffd"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "9d31748c018fdb8ab4d5aceee575b9ebc0e1b57a",
+          "new": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "618c83d7969c3810f12925a62e2aee3867cc7e5c",
+          "new": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "index.html",
+          "old": "7d6091ce4faa1d662019910c9d9a04621a15cbe6",
+          "new": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "06717c55094e13b3fdb3a2bab13c972408ae32d9",
+          "new": "701c103d1dd424252ccf7dc27a5a2746ac6c4599"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "b311b768558a72b62574df83eacfbb0e3e8fb850",
+          "new": "635748943ddfc1d5d15f2fb4247e4021733085b0"
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    620,
+    624,
+    627,
+    887,
+    350,
+    600,
+    104,
+    203,
+    278,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441,
+    358,
+    361,
+    97,
+    116,
+    205,
+    207,
+    208,
+    209,
+    210,
+    162,
+    200,
+    650,
+    163,
+    202,
+    232,
+    325,
+    326,
+    327,
+    329,
+    540
+  ],
+  "oldStaleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    303,
+    306,
+    308,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    352,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    420,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    582,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899
+  ],
+  "explicit87Exception": "Old invalid receipt #87 is not bulk restored. Only fresh original same scope may replace the old one; preserve every other old stale record.",
+  "limits": [
+    "No count for new formal release or map adoption until actual generation and deployment",
+    "Scope compatibility proves only existing old dependencies; real generated report differences require separate exact task-key recheck",
+    "Old source notes and all retained tasks are not removed based on pre-generation pin changes"
+  ]
+}
