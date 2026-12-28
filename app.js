@@ -2958,11 +2958,14 @@ if(comparisonEmbedded){
   height:()=>{const el=document.querySelector('.workspace');return Math.max(480,Math.ceil(el.getBoundingClientRect().bottom+window.scrollY+12))},
   snapshot:()=>{
    const v=window.History2022View,r=v?.routeSelection?.();
-   if(!r||!v.active()||!v.routeReady(r)||$('historyOffice').value!==r.office||Number($('historyYear').value)!==r.year||!$('historyLoadStatus').hidden||!$('regions').querySelector('path[data-region]'))return null;
+   if(!r||!v.active()||!v.routeReady(r)||$('historyOffice').value!==r.office||Number($('historyYear').value)!==r.year||!$('historyLoadStatus').hidden)return null;
+   const early=window.HistoryEarlyWorkspace?.active(),village=v.villageActive();
+   const special=village?window.HistoryVillages.comparisonData():early&&document.querySelector('#earlyHistoryMap path')?{rows:window.HistoryEarlyWorkspace.comparisonRows(),warning:'早期档案仅统计已收录记录，缺项不计为零。'}:null;
+   if((early||village)?!special:!$('regions').querySelector('path[data-region]'))return null;
    const requested=window.SiteRouting?.parse(location.hash);if(requested?.mode==='history'&&!v.routeReady(requested))return null;
    const text=id=>{const e=$(id);return e?.selectedOptions?.[0]?.textContent||''};
    const scope=[r.county||'全部地区（含金门、马祖）',r.focus?text('historyFocus'):'',r.townFocus?text('historyTownFocus'):''].filter(Boolean).join(' · ');
-   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
+   return {route:r,title:(early?window.HistoryElectionCatalog.label(r.office,r.year):v.yearLabel())+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:special?.rows||v.comparisonRows(),...special};
   },
   exportMap:async()=>{
    await ensureExportMapReady();if(!window.IslandComparisonCard.snapshot())throw Error('地图仍在载入');
