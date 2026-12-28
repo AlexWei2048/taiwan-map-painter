@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "be61ba7b4242f14106f22d3ef27fbb0a30bb6657",
+  "revision": "0313d2e3d67394c88ccae6832cec9db564d5a310",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5415,
+  "taskCount": 5414,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3679,
+    "P3": 3678,
     "P4": 745
   },
   "byYear": {
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 152
+    "2026": 151
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 294,
-    "council": 1716,
+    "council": 1715,
     "township": 835,
     "national-assembly": 458,
     "mayor": 656,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1034,
-    "unverified": 4093,
+    "unverified": 4092,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -116237,30 +116237,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "eb79aa34b5984645e6797727",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
