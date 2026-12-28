@@ -1,0 +1,4018 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual generated #1429 exact receipt compatibility plus five already-published closed Penghu research scopes, no claim of new adoption data or online candidate.",
+  "baselineMain": "4c06befe281a882a515f052dcd0ed28efa8739a8",
+  "baselineLedgerBlob": "738ea5e3bc095c4d8f41f726ed63dfb261398725",
+  "generatedHead": "474a651e203bcb68771885a5cef19d37ec5c850b",
+  "generatedTree": "af667138ed2921fe54ec085cae29021955bb75f3",
+  "generationRun": 52348122956,
+  "counts": {
+    "oldReceipts": 358,
+    "oldValid": 195,
+    "oldStale": 163,
+    "oldAffected": 170,
+    "oldUntouched": 25,
+    "newClosedAdoptionReceipts": 5,
+    "finalReceipts": 363,
+    "finalValid": 200,
+    "finalStale": 163,
+    "changedOldPins": 348
+  },
+  "actualCore": {
+    "old": 5404,
+    "new": 5402,
+    "removed": [
+      {
+        "taskId": "0a8815e5c76156987e211805",
+        "year": 2026,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "云林县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      },
+      {
+        "taskId": "a187f86f28da81fb6474e6e3",
+        "year": 2026,
+        "office": "council",
+        "electorate": "",
+        "level": "county",
+        "county": "新竹县",
+        "district": "",
+        "recordId": "",
+        "name": "",
+        "field": "source_verification",
+        "auditStatus": "unverified",
+        "collectionState": "not_determined",
+        "verificationState": "pending",
+        "sources": [
+          "reports/coverage-evidence-v2.json"
+        ],
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ],
+        "priority": "P3",
+        "research": null,
+        "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+      }
+    ],
+    "added": 0,
+    "changed": 0
+  },
+  "actualVillage": {
+    "oldHash": "c1ed2de016fa276bb6904d3e4650d18701da57c1",
+    "newHash": "e7a78324d265f4059e188832a8163eebe90c5446",
+    "oldT": 26641,
+    "newT": 26641,
+    "oldFields": 450005,
+    "newFields": 449937,
+    "oldD": 171,
+    "newD": 171,
+    "discoveryEqual": true,
+    "removedTasks": [],
+    "addedTasks": [],
+    "removed": [
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0127",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0128",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0129",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0130",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0131",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0132",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0133",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0134",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0135",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0136",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0137",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0138",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0139",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0140",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0141",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0142",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0143",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0144",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0147",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0148",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0149",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0150",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0151",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0152",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0153",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0154",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0155",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013050",
+        "01:013:04:005:0156",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0311",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0312",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0313",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0314",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0315",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0316",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0317",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0318",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0319",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0320",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0321",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0322",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0323",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        "01:013:04:017:0324",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0333",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0334",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0335",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0336",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0337",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0338",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0340",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0341",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        "01:013:05:019:0342",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0384",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0385",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0386",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0387",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0389",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0390",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        "01:013:06:024:0391",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013280",
+        "01:013:02:028:0412",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013280",
+        "01:013:02:028:0413",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013280",
+        "01:013:02:028:0415",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10013:10013280",
+        "01:013:02:028:0416",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0056",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0057",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0058",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0059",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0060",
+        "reference_geometry_match"
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        "01:014:04:003:0061",
+        "reference_geometry_match"
+      ]
+    ],
+    "added": [],
+    "changedTaskCount": 6,
+    "changes": [
+      [
+        "village:2005-council-regional:10013:10013050",
+        [],
+        [
+          "unitGaps"
+        ]
+      ],
+      [
+        "village:2005-council-regional:10014:10014030",
+        [],
+        [
+          "unitGaps"
+        ]
+      ],
+      [
+        "village:2005-council-regional:10013:10013170",
+        [],
+        [
+          "unitGaps"
+        ]
+      ],
+      [
+        "village:2005-council-regional:10013:10013190",
+        [],
+        [
+          "unitGaps"
+        ]
+      ],
+      [
+        "village:2005-council-regional:10013:10013240",
+        [],
+        [
+          "unitGaps"
+        ]
+      ],
+      [
+        "village:2005-council-regional:10013:10013280",
+        [],
+        [
+          "unitGaps"
+        ]
+      ]
+    ]
+  },
+  "actualNativeProduction": {
+    "codeByteInverse": [
+      {
+        "p": "history-coverage.js",
+        "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+        "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 2
+          },
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 3
+          },
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 73
+          }
+        ]
+      },
+      {
+        "p": "history-loader.js",
+        "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+        "new": "a09a2a37a23290dffa7657f76e61e5866922d727",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 3
+          }
+        ]
+      },
+      {
+        "p": "history-village-core.js",
+        "old": "666ca7a5cdb6e60f8017bd2fe0ac8f926cb32b64",
+        "new": "9a73194671f6f64559cc9fff85cac6c54ec40eb1",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 1
+          },
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 1
+          },
+          {
+            "found": true,
+            "count": 1,
+            "minus": 0,
+            "plus": 7
+          }
+        ]
+      },
+      {
+        "p": "history-villages.js",
+        "old": "ce2c7bd8fcdf680342605c6ec9deb5ca900fbdfe",
+        "new": "7da18b7cd74e0f7804145c20f911b75a824e4a42",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 1
+          }
+        ]
+      },
+      {
+        "p": "index.html",
+        "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+        "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 1
+          }
+        ]
+      },
+      {
+        "p": "map-v60.html",
+        "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+        "new": "23d188fbfd7dd7636995eade052d8d5846a00938",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 1
+          }
+        ]
+      },
+      {
+        "p": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+        "old": "c50e502a6295f605a70caece5db4032d4eae7f14",
+        "new": "3fc4016d07cfc550376912341cb718f88241e915",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 1
+          }
+        ]
+      },
+      {
+        "p": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+        "old": "cec3cfcf0577ddf380a70012c355fa1cb7a6202d",
+        "new": "46bc70ab1ada7c44e8cb65884f4252aa73dfdd43",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 2,
+            "plus": 2
+          }
+        ]
+      },
+      {
+        "p": "assets/history-2026.json",
+        "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "new": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+        "exact": true,
+        "hunks": [
+          {
+            "found": true,
+            "count": 1,
+            "minus": 1,
+            "plus": 1
+          }
+        ]
+      }
+    ],
+    "historicalPenghu": {
+      "wholeMatrixExact": true,
+      "actualPreviousPublishedPenghuExact": false,
+      "counties": 14,
+      "inputs": 31,
+      "inputsExact": true,
+      "penghuMetrics": [
+        {
+          "group": "coverage",
+          "label": "已确认乡市长选区",
+          "complete": 6,
+          "total": 6
+        },
+        {
+          "group": "identity",
+          "label": "县志明确当选人",
+          "complete": 6,
+          "total": 6
+        },
+        {
+          "group": "core",
+          "label": "同期刊物完整候选人票表",
+          "complete": 6,
+          "total": 6
+        },
+        {
+          "group": "statistics",
+          "label": "四项独立投票统计",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "group": "core",
+          "label": "澎湖同期刊物逐人得票",
+          "complete": 13,
+          "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "澎湖同期刊物候选号次",
+          "complete": 13,
+          "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "澎湖无异文候选人性别",
+          "complete": 13,
+          "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "澎湖同期当选标记与县志姓名一致",
+          "complete": 6,
+          "total": 6
+        },
+        {
+          "group": "identity",
+          "label": "澎湖已核正式推荐政党（明确推荐原文）",
+          "complete": 2,
+          "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "澎湖投票日现任身份",
+          "complete": 10,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "澎湖乡市长选举人数（县及6乡市）",
+          "complete": 4,
+          "total": 7
+        }
+      ]
+    },
+    "oldMapScopeRuntime": [
+      {
+        "county": "10010",
+        "ballot": "mountain",
+        "units": 42,
+        "votes": 42,
+        "single": 42,
+        "groups": 0,
+        "display": 0,
+        "exact": true,
+        "errors": []
+      },
+      {
+        "county": "10002",
+        "ballot": "mountain",
+        "units": 209,
+        "votes": 418,
+        "single": 199,
+        "groups": 10,
+        "display": 0,
+        "exact": true,
+        "errors": []
+      },
+      {
+        "county": "10002",
+        "ballot": "plains",
+        "units": 222,
+        "votes": 222,
+        "single": 218,
+        "groups": 4,
+        "display": 0,
+        "exact": true,
+        "errors": []
+      },
+      {
+        "county": "64000",
+        "ballot": "mountain",
+        "units": 788,
+        "votes": 1773,
+        "single": 748,
+        "groups": 40,
+        "display": 0,
+        "exact": true,
+        "errors": []
+      }
+    ],
+    "currentSourceScope": {
+      "es": [
+        [
+          2026,
+          "council",
+          "新竹县",
+          true
+        ],
+        [
+          2026,
+          "council",
+          "云林县",
+          true
+        ]
+      ],
+      "additions": [
+        [
+          "candidate_records",
+          "新竹县",
+          68
+        ],
+        [
+          "council_district_profiles",
+          "新竹县",
+          14
+        ],
+        [
+          "candidate_records",
+          "云林县",
+          72
+        ],
+        [
+          "council_district_profiles",
+          "云林县",
+          8
+        ]
+      ],
+      "diffs": [
+        {
+          "kind": "formal_winner_roster",
+          "county": "云林县",
+          "report": "assets/history-2026-winner-notices.json",
+          "old": [
+            [
+              "council:10009:07",
+              "council:10009:07:001",
+              "呂佶娜",
+              "中国国民党",
+              "女",
+              341,
+              true
+            ]
+          ],
+          "new": [
+            [
+              "council:10009:07",
+              "council:10009:07:001",
+              "呂佶娜Aniu·Wuhsin",
+              "中国国民党",
+              "女",
+              341,
+              true
+            ]
+          ]
+        }
+      ],
+      "oldChecks": 2847,
+      "newChecks": 2851,
+      "remainingLength": 2847,
+      "rawSingleCorrection": true
+    },
+    "sharedCache": {
+      "beforeMatch": true,
+      "afterMatch": true,
+      "changes": [
+        {
+          "f": "history-coverage.js",
+          "old": "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-chiayi2026-source-replay-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-yilan2026-workbook-incumbent30-v1-qingshui1990-tenure5-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-provincial1998-archive-town-view-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1-miaoli2026-complete-original-source-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-taitung2026-original-candidate-workbooks23-v1-lienchiang2026-township-source-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-archived-five-source-links-v1-jianshi1998-third-court-vote-v1-changhua1994-gender-aggregate-v1-kaohsiung2026-indigenous-chief-source-v1-assembly96-nantou-wu-two-terms-v1-keelung1994-li-cifu-gender-v1-taitung2026-complete-original-source-v1",
+          "new": "history-coverage.js?v=20261224-taoyuan2009-longtan-v1-pr172-v2-chiayi-nomination-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-taoyuan1989-gender-v1-kaohsiung1989-incumbency-v1-taipei1989-tenure-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-assembly96-taichung-county-first-candidacy-v1-assembly96-pingtung-first-candidacy-v1-kaohsiung1989-initial-vote-correction-v1-jianshi1998-final-partial-v1-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1-kh96-term-v1-assembly1996-nangan-partial-v1-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-assembly96-yunlin-first-candidacy-v1-assembly96-nantou-single-term-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-taoyuan1990-longtan-daxi-reviewed-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-mayor2026-20-source-replay-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-chiayi2026-source-replay-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-yilan2026-workbook-incumbent30-v1-qingshui1990-tenure5-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-provincial1998-archive-town-view-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-assembly96-taipei-green-newcomers5-v1-miaoli2026-complete-original-source-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-taitung2026-original-candidate-workbooks23-v1-lienchiang2026-township-source-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-archived-five-source-links-v1-jianshi1998-third-court-vote-v1-changhua1994-gender-aggregate-v1-kaohsiung2026-indigenous-chief-source-v1-assembly96-nantou-wu-two-terms-v1-keelung1994-li-cifu-gender-v1-taitung2026-complete-original-source-v1-hsinchu-county2026-complete-original-source-v1-yunlin2026-complete-original-source-v1"
+        },
+        {
+          "f": "history-village-core.js",
+          "old": "history-village-core.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-matsu1992-group-v1-matsu1998-group-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-chiayi2024-rows1-taipei-newtaipei2020-stable5-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-mc2005-council61-v1-hsinchu2005-council22-v1",
+          "new": "history-village-core.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-matsu1992-group-v1-matsu1998-group-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-chiayi2024-rows1-taipei-newtaipei2020-stable5-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-mc2005-council61-v1-hsinchu2005-council22-v1-pttd2005-display68-v1"
+        },
+        {
+          "f": "history-villages.js",
+          "old": "history-villages.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-matsu1992-group-v1-matsu1998-group-v1-hsinchu2026-six-v1-yilan2026-141-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-taoyuan2014-kanglang-display-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-lanyu-partial-count-v1-township-unknown-candidate-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-spectrum-detail2-mc2005-council61-v1-hsinchu2005-council22-v1",
+          "new": "history-villages.js?v=20261225-indigenous2016-whole-groups-v7-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-matsu1992-group-v1-matsu1998-group-v1-hsinchu2026-six-v1-yilan2026-141-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-taoyuan2014-kanglang-display-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-lanyu-partial-count-v1-township-unknown-candidate-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-1994-provincial-glyph22-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-1995-2005-pingtung-wayao6-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-2005-taipei-council-glyph3-v1-2005-central-council-glyph4-v1-kh862-tongde-v1-taoyuan2005-council195-v1-spectrum-detail2-mc2005-council61-v1-hsinchu2005-council22-v1-pttd2005-display68-v1"
+        }
+      ],
+      "bothEntryPoints": [
+        [
+          "index.html",
+          "20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-1996-1998-central-glyph14-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1-2026-shared-quota-label-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-kinhu2003-notice-report-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-archive-map-furniture-v1-assembly1991-list-quota-view-v1-provincial1998-archive-town-view-v1-1994-provincial-glyph22-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-yilan2026-workbook-incumbent30-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-assembly96-taipei-green-newcomers5-v1-1995-2005-pingtung-wayao6-v1-miaoli2026-complete-original-source-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-nanzhuang2020-station-notice-v1-legislative1989-pr295-liu-incumbent-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-penghu1989-printed-replay-v1-yilan2012-notice-v1-legislative-original-notices-v1-chiayi1997-bulletin-replay-v1-taitung2026-original-candidate-workbooks23-v1-archived-five-source-links-v1-2005-taipei-council-glyph3-v1-jianshi1998-third-court-vote-v1-archived-minutes-five-links-v1-taitung2000-council-archive-witness-v1-lienchiang2026-township-source-v1-2005-central-council-glyph4-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-changhua1994-gender-aggregate-v1-kh862-tongde-v1-kaohsiung2026-indigenous-chief-source-v1-taoyuan2005-council195-v1-spectrum-detail2-jianshi1998-dialog-denominator-v1-mc2005-council61-v1-assembly96-nantou-wu-two-terms-v1-keelung1994-li-cifu-gender-v1-hsinchu2005-council22-v1-taitung2026-complete-original-source-v1-pttd2005-display68-v1-hsinchu-county2026-complete-original-source-v1-yunlin2026-complete-original-source-v1"
+        ],
+        [
+          "map-v60.html",
+          "20261224-miaoli2009-toufen-v1-guiren-v2-nantou-gender-v3-rural-v1-partial-town-v1-pr172-v2-longtan-v1-tainan-attend-v1-chiayi2006-hold-v1-hualien2009-groups-v1-pingtung2009-groups-v1-hsinchu-city2009-group-v1-changhua-gender-v1-pingtung2008-2012-groups-v1-chiayi-nomination-v1-indigenous2016-groups-v1-president2004-judgment-v1-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-indigenous2016-region2-v1-penghu2016-groups-v1-pingtung2016-groups-v1-runtime-filter-v1-legislative2020-groups-v1-pr96-incumbent-nominations-v1-legislative2016-regional-party-groups-v1-20261225-mayor1989-tenure-hualien-tainan-groups-v1-matsu2022-council-groups-mayor1989-remaining-v1-matsu2000-2005-groups-v1-legislative1989-initial-winners-v1-provincial1989-cityvotes-kaohsiung2016-v1-mayor1989-variants-v1-pingtung2009-single-v1-2020-zero-area-spur-v1-2018-zero-area-spur-v1-2018-rounded-spur-v1-taoyuan1989-gender-v1-dongyin1994-gender-v1-matsu1992-group-v1-matsu1998-group-v1-keelung1994-gender-v1-hualien2008-shared-retrace-v1-hsinchu2026-six-v1-nantou2008-retrace-v1-yilan2026-141-v1-2012-shared-retrace-v1-kaohsiung1989-incumbency-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-taipei1989-tenure-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-finalmetro2014-code-name-v1-assembly96-changhua-occupation-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-keelung1994-wu-baoyu-v1-taoyuan2014-kanglang-display-v1-assembly96-tainan-first-candidacy-v1-assembly96-tainan-county-first-candidacy-v1-chiayi2024-rows1-sanhe2024-tv63-v1-town13-source1-council-rows1-penghu1989-station92-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1-lanyu-partial-count-v1-assembly96-taichung-county-first-candidacy-v1-township-unknown-candidate-v1-assembly96-pingtung-first-candidacy-v1-pingtung-by-winners-v1-kaohsiung1989-initial-vote-correction-v1-pr168-southeast-v1-pr291-chen-incumbent-v1-jianshi1998-final-partial-v1-taitung-lugu-winners-v1-dialog-null-v2-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1-taipei1989-tenure3-v1-hsinchu1994-bridged-tenure6-v1-pr414-partial-township-count-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-keelung1994-nonincumbent2-v1-pingtung1998-2002-council-town-replay-v1-township1994-overview-scope-v1-kh96-term-v1-assembly1996-nangan-partial-v1-keelung2024-president-source-v1-taipei-newtaipei2020-stable5-v1-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-yilan2005-d8-post-election-v1-yunlin1994-liao-career-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-2012-yunlin-glyph25-v1-tainan1994-four-biographies-v1-penghu1993-pingtung1999-source-replay-v1-2008-metro-glyph60-v1-legislative1989-march-notice-link-v1-assembly96-yunlin-first-candidacy-v1-2009-central-glyph43-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1-2012-south-central-glyph25-v1-assembly96-nantou-single-term-v1-2008-central-glyph45-v1-assembly96-tainan-current-occupation-v1-waipu1990-original-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-taoyuan1990-longtan-daxi-reviewed-v1-dongshi-single-candidate-v1-kinmen2026-source-replay-v1-penghu2026-source-replay-v1-lanyu1990-inauguration-scan-v1-yilan1990-suao-toucheng-tenure7-v1-quota-provenance-v8-later-service-witness-v1-mayor2026-20-source-replay-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-provincial1994-continuity-v1-lienchiang2026-source-replay-v1-taipei2026-protected-mayor-name-v1-1996-1998-central-glyph14-v1-chiayi2026-source-replay-v1-qingshui1990-tenure5-v1-2026-shared-quota-label-v1-hsinchu1990-term2-roster-v1-lienchiang1998-regional-source-replay-v1-daxi1990-museum-replay-v1-kinhu2003-notice-report-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1-chiayi-county2026-source-replay-v1-hsinchu-city2026-source-replay-v1-keelung-city2026-public-result-replay-v1-miaoli2026-public-incumbent-replay-v1-keelung2026-incumbent54-v1-archive-map-furniture-v1-assembly1991-list-quota-view-v1-provincial1998-archive-town-view-v1-1994-provincial-glyph22-v1-nantou2026-public-result-incumbent4-v1-hualien2026-public-result-incumbent39-v1-assembly-by-special-witness-view-v1-assembly96-taipei-county-lin-service-v1-yilan2026-workbook-incumbent30-v1-1992-taipei-glyph2-v1-1993-mayor-glyph11-v1-assembly96-taipei-green-newcomers5-v1-1995-2005-pingtung-wayao6-v1-miaoli2026-complete-original-source-v1-1992-2002-pingtung-wayao9-v1-1993-pingtung-wayao1-v1-2004-pingtung-indigenous-wayao2-v1-2004-2005-west-north-glyph12-v1-2004-2005-regional-mayor-glyph8-v1-2005-assembly-party-glyph5-v1-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-nanzhuang2020-station-notice-v1-legislative1989-pr295-liu-incumbent-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1-penghu1989-printed-replay-v1-yilan2012-notice-v1-legislative-original-notices-v1-chiayi1997-bulletin-replay-v1-taitung2026-original-candidate-workbooks23-v1-archived-five-source-links-v1-2005-taipei-council-glyph3-v1-jianshi1998-third-court-vote-v1-archived-minutes-five-links-v1-taitung2000-council-archive-witness-v1-lienchiang2026-township-source-v1-2005-central-council-glyph4-v1-taoyuan2026-fuxing-chief-source-v1-newtaipei2026-wulai-chief-source-v1-taichung2026-heping-chief-source-v1-changhua1994-gender-aggregate-v1-kh862-tongde-v1-kaohsiung2026-indigenous-chief-source-v1-taoyuan2005-council195-v1-spectrum-detail2-jianshi1998-dialog-denominator-v1-mc2005-council61-v1-assembly96-nantou-wu-two-terms-v1-keelung1994-li-cifu-gender-v1-hsinchu2005-council22-v1-taitung2026-complete-original-source-v1-pttd2005-display68-v1-hsinchu-county2026-complete-original-source-v1-yunlin2026-complete-original-source-v1"
+        ]
+      ]
+    }
+  },
+  "strictSnapshotDigest": {
+    "helper": "465076c451599618ddb49b0550181b5d16adbd60",
+    "test": "4b3a463a52d1fe031db0206bd69fffea04888a48",
+    "newFullSHA256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+    "oldFullSHA256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+    "proof": "Strict equality of exact single-row raw correction plus complete inverse; new helper demands exact old/new full SHA, and candidate all fields; old production audit callers unchanged outside exact SHA compatibility, no prior valid receipt pinned helper/callers/tests."
+  },
+  "affected": [
+    {
+      "number": 87,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 347,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 564,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 620,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 887,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 346,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 350,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 168,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 518,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 522,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 530,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 563,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 568,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 73,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 74,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 75,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 77,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 79,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 81,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 82,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 181,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 285,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 287,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 288,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 290,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 106,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 185,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 279,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 217,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 218,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 219,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 220,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 222,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 223,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 224,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 226,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 227,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 228,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 229,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 230,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 233,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 234,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 235,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 51,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 53,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 54,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 84,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 104,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 107,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 110,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 148,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 203,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 274,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 275,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 277,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 278,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 280,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 281,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 282,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 283,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 284,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 291,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 292,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 134,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 136,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 138,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 140,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 141,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 143,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 145,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 146,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 150,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 151,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 152,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 240,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 241,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 244,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 245,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 246,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 268,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 270,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 271,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 272,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 273,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 153,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 197,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 253,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 255,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 257,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 236,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 238,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 357,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 340,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 341,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 342,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 415,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 416,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 358,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": [
+        "a187f86f28da81fb6474e6e3",
+        "0a8815e5c76156987e211805"
+      ]
+    },
+    {
+      "number": 361,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 363,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 89,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 90,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 91,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 155,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 156,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 158,
+      "changed": [
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": [
+        "0a8815e5c76156987e211805",
+        "a187f86f28da81fb6474e6e3"
+      ]
+    },
+    {
+      "number": 92,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 93,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 94,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 95,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 49,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 56,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 61,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 62,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 97,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 100,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 101,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 102,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 58,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 64,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 66,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 68,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 69,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 71,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 109,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 122,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 129,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 149,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 772,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "666ca7a5cdb6e60f8017bd2fe0ac8f926cb32b64",
+          "new": "9a73194671f6f64559cc9fff85cac6c54ec40eb1"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "ce2c7bd8fcdf680342605c6ec9deb5ca900fbdfe",
+          "new": "7da18b7cd74e0f7804145c20f911b75a824e4a42"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "c1ed2de016fa276bb6904d3e4650d18701da57c1",
+          "new": "e7a78324d265f4059e188832a8163eebe90c5446"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 823,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "666ca7a5cdb6e60f8017bd2fe0ac8f926cb32b64",
+          "new": "9a73194671f6f64559cc9fff85cac6c54ec40eb1"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "ce2c7bd8fcdf680342605c6ec9deb5ca900fbdfe",
+          "new": "7da18b7cd74e0f7804145c20f911b75a824e4a42"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "c1ed2de016fa276bb6904d3e4650d18701da57c1",
+          "new": "e7a78324d265f4059e188832a8163eebe90c5446"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 807,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "666ca7a5cdb6e60f8017bd2fe0ac8f926cb32b64",
+          "new": "9a73194671f6f64559cc9fff85cac6c54ec40eb1"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "ce2c7bd8fcdf680342605c6ec9deb5ca900fbdfe",
+          "new": "7da18b7cd74e0f7804145c20f911b75a824e4a42"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "old": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "new": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "c1ed2de016fa276bb6904d3e4650d18701da57c1",
+          "new": "e7a78324d265f4059e188832a8163eebe90c5446"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 160,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 212,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 213,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 214,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 215,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 205,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 207,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 208,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 209,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 210,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 162,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 261,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 262,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 265,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 266,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 200,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 295,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 163,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 202,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 198,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 259,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 260,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 186,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "c50e502a6295f605a70caece5db4032d4eae7f14",
+          "new": "3fc4016d07cfc550376912341cb718f88241e915"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 180,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 191,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 299,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 300,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 302,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 119,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 537,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 549,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 584,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 440,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 495,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 862,
+      "changed": [
+        {
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "old": "cec3cfcf0577ddf380a70012c355fa1cb7a6202d",
+          "new": "46bc70ab1ada7c44e8cb65884f4252aa73dfdd43"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "ce2c7bd8fcdf680342605c6ec9deb5ca900fbdfe",
+          "new": "7da18b7cd74e0f7804145c20f911b75a824e4a42"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "666ca7a5cdb6e60f8017bd2fe0ac8f926cb32b64",
+          "new": "9a73194671f6f64559cc9fff85cac6c54ec40eb1"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "c1ed2de016fa276bb6904d3e4650d18701da57c1",
+          "new": "e7a78324d265f4059e188832a8163eebe90c5446"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 187,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "c50e502a6295f605a70caece5db4032d4eae7f14",
+          "new": "3fc4016d07cfc550376912341cb718f88241e915"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 193,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 194,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        }
+      ],
+      "remainingRemoved": []
+    },
+    {
+      "number": 195,
+      "changed": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "2f4fdba02510a99320d57cbfd2d2100463716274",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "b2d3dea2fde18a27a29c2763cb02f72d79458246",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "e0f09600ae15640ffe889211ce57e5974cce5a40",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "index.html",
+          "old": "a99b939b2870b32f48c41e5cd3f9777347446f27",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        }
+      ],
+      "remainingRemoved": []
+    }
+  ],
+  "untouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    624,
+    627,
+    600,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441,
+    116,
+    650,
+    232,
+    325,
+    326,
+    327,
+    329,
+    540
+  ],
+  "oldStaleHeld": [
+    86,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    303,
+    306,
+    308,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    352,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    420,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    582,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899
+  ],
+  "newScopes": [
+    {
+      "number": 607,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "009a83b1eb5f454a064253db7eee518396a32f02",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remaining": [
+        "378d2370301ce213e9937bec",
+        "322602f11cfbcfcc7bf6a9e8"
+      ],
+      "held": true
+    },
+    {
+      "number": 608,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "009a83b1eb5f454a064253db7eee518396a32f02",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remaining": [
+        "f7f02916cdfd56629d0bcfd9",
+        "322602f11cfbcfcc7bf6a9e8"
+      ],
+      "held": true
+    },
+    {
+      "number": 609,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "009a83b1eb5f454a064253db7eee518396a32f02",
+          "new": "ebb25bb6dca0dc93ba6afcd2808ad5c396a04ab4"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remaining": [
+        "f7f02916cdfd56629d0bcfd9",
+        "322602f11cfbcfcc7bf6a9e8",
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "1edbb938791c2e304d39eeda",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "f8e86336e4c79d17f71592dc"
+      ],
+      "held": true
+    },
+    {
+      "number": 610,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "87748e0b3a434beaba5c87c0",
+        "e4f214976018b58fe216d2c7"
+      ],
+      "held": true
+    },
+    {
+      "number": 611,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b",
+          "new": "a09a2a37a23290dffa7657f76e61e5866922d727"
+        },
+        {
+          "path": "index.html",
+          "old": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38",
+          "new": "7fa733526df8fa07dc27b09f640fc93cfc97c47a"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d",
+          "new": "23d188fbfd7dd7636995eade052d8d5846a00938"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+          "new": "9622e437fb9a56c5fbe2537280fc452df403f338"
+        }
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "94c44b727f8c5600500e9200",
+        "f8e86336e4c79d17f71592dc"
+      ],
+      "held": true
+    }
+  ],
+  "newFiveActualPublishedProofPath": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+  "newFiveActualPublishedProofBlob": "9ce5ecce88bdbf6afdecb874eab8276d66772710",
+  "limits": [
+    "No old invalid receipt is revived, nor is any PR closed.",
+    "Five receipts acknowledge formal use already observed in afb684 main live; no new data, new map, task removal, or candidate-online status is claimed.",
+    "Only two core source tasks closed by fresh independent original replay, counted once in actual queue even when multiple historical receipts reference them.",
+    "68 actual reference_geometry_match fields removed without legal-boundary confirmation; all other fields, discovery and village task IDs retained.",
+    "Native 1990 Penghu old/new matrix equal with same normalizer and input assets; saved previous live object was generated with prior wrapper normalizer, metrics exact. No difference attributed to this release."
+  ]
+}
