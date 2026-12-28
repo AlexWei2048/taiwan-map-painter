@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+  "status": "draft only; no formal ledger pin or future deployment claim",
+  "proofPath": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+  "proofBlob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c",
+  "receiptDrafts": [
+    {
+      "number": 109,
+      "head": "1de46b2f23f9f385b4603e7b9918a523164f852b",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261227-closed-109-actual-adoption-scope",
+      "reviewedAtMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_narrow_scope_current_runtime_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:109:original-delivery"
+      ],
+      "remaining": [
+        "a6f9625de49d78815c2eb89a",
+        "b2f6788ea8d15adce6974916"
+      ],
+      "retainedTaskKeys": [
+        "a6f9625de49d78815c2eb89a",
+        "b2f6788ea8d15adce6974916"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-women-legal-quota.md",
+          "blob": "09d847bf683dac5841b6547b54a5afd3ac446eea"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+          "blob": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/regional-groups.csv",
+          "blob": "d2f24a4bca499583589e3ec317bcdbae81fb4e72"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+          "blob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "actually used direct original evidence for statutory quota values only",
+        "actualPublishedBaseline": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+        "actualPublishedFileCount": 14,
+        "remainingActualGenerated": 2,
+        "archiveOnly": false
+      },
+      "exclusions": [
+        "Official independent list quota evidence remains 2/7; all 7 calculational groups adopted, not 7/7 independently issued quota records.",
+        "25 county source groups, 56 district rows; shared regional legal quota not duplicated into district values. 1996 individual winners/other identities not in original scope."
+      ]
+    },
+    {
+      "number": 116,
+      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261227-closed-116-actual-adoption-scope",
+      "reviewedAtMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_narrow_scope_current_runtime_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:116:original-delivery"
+      ],
+      "remaining": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets",
+        "village:by:council:2004-07-17:高雄市:indigenous",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "retainedTaskKeys": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets",
+        "village:by:council:2004-07-17:高雄市:indigenous",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/kaohsiung-2004-by-election-legal-scope.md",
+          "blob": "76956137b67bda23396b8c5a3d306d8b7a53f1e4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+          "blob": "516afbeb234560fef2d0d93e26ace088b605f490"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/verify.py",
+          "blob": "f824848a6b95a2e4d0fa31a095c59cd38d0117fb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "e1f1924db22d1dac9ec40e846459a200c14a2bd3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+          "blob": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+          "blob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "actual statutory seat/quota values and historic administrative text already used; original artifact independently corroborates, not formal nomination",
+        "actualPublishedBaseline": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+        "actualPublishedFileCount": 14,
+        "remainingActualGenerated": 10,
+        "archiveOnly": false
+      },
+      "exclusions": [
+        "Five scheduled seats 3/4/3/7/1 (18); 47 partial candidates, 18 winners, zero formal votes/statistics promoted. Original 17→18 amendment only seat/expenditure. Current sourceReport refers separately adopted 2004-kaohsiung-byelection-quota, old #116 original PDF corroborates. 郭建盟 present Taiwan Solidarity Union same as source campaign; image file not retrieved from museum HTML and formal recommendation not independently established."
+      ]
+    },
+    {
+      "number": 122,
+      "head": "0bd857273b3b226a083494f70e24e07c2c60fb77",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261227-closed-122-actual-adoption-scope",
+      "reviewedAtMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_narrow_scope_current_runtime_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:122:original-delivery"
+      ],
+      "remaining": [
+        "7cad37e4c90bc681b7de54e1",
+        "d7b54ec5eb5cbc259aa2ef97",
+        "12095af996a4284d6369e8ec",
+        "631b5eab73bc14502c9a57f5",
+        "6f8ac86b7a328a79889944af",
+        "7ece053d5bf8ca488e701da6",
+        "862ce54029744ed7a848be29",
+        "9e778833992f68fcc5ee8541",
+        "c07481fb5f5783136797355b",
+        "e228b513d37e952074b78651",
+        "f3dbda22e42e712b43a3cf48",
+        "fca598ed5b3ab14e5ae31bd5",
+        "15fbb3439a4cb22de7424b0c",
+        "9a8bd1c6496ce30739362625"
+      ],
+      "retainedTaskKeys": [
+        "7cad37e4c90bc681b7de54e1",
+        "d7b54ec5eb5cbc259aa2ef97",
+        "12095af996a4284d6369e8ec",
+        "631b5eab73bc14502c9a57f5",
+        "6f8ac86b7a328a79889944af",
+        "7ece053d5bf8ca488e701da6",
+        "862ce54029744ed7a848be29",
+        "9e778833992f68fcc5ee8541",
+        "c07481fb5f5783136797355b",
+        "e228b513d37e952074b78651",
+        "f3dbda22e42e712b43a3cf48",
+        "fca598ed5b3ab14e5ae31bd5",
+        "15fbb3439a4cb22de7424b0c",
+        "9a8bd1c6496ce30739362625"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/lienchiang-1989-legislative-1993-1997-mayor.md",
+          "blob": "64bc24142dfa09f052daf398f579f4f14283587d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/check.py",
+          "blob": "a2b45709960eec0866a48cfae9c48a0a0f1351c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/evidence.json",
+          "blob": "421609b6fb4c7f1f11992852baae77264713b5b2"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "f947802286a998f6016d97e0152933e9733fb9d0"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1993.json",
+          "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+          "blob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "actual 1989 16 town vote cells and 2 originally printed county statistics; 1993/1997 values independently crosschecked (not consumed as new source)",
+        "actualPublishedBaseline": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+        "actualPublishedFileCount": 14,
+        "remainingActualGenerated": 14,
+        "archiveOnly": false
+      },
+      "exclusions": [
+        "1989 local 4 candidate county subtotals derive from town rows not distinct formal fields; local valid_votes/invalid_votes remain null explicitly rather than promoting 2065/36 inferred from candidate-vote sum.",
+        "1993 1977 printed elector variant retained distinct; existing 1997 verified same precinct/county remainder. 54/55 numeric exact, 1 documented mismatch. 1993/1997 extra unused ballot figures not formal target."
+      ]
+    },
+    {
+      "number": 129,
+      "head": "7bcbe71a47acbb288f581e7828d2082a1934fc2b",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261227-closed-129-actual-adoption-scope",
+      "reviewedAtMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_narrow_scope_current_runtime_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:129:original-delivery"
+      ],
+      "remaining": [
+        "08a3d24e06238d38852a4ef1",
+        "9ef958511ae518502af526bb",
+        "ffef09cec1fd767bf45f074f",
+        "011b802a1ed91fad8e1867ec",
+        "1f303bc38f543271e264c252",
+        "4be0694f8608c1ee74395b6e",
+        "5387dda661b87b11d986373a",
+        "5cd67b62bcb5cc058d55fa28",
+        "6442f784eadc269c976d37ee",
+        "a6d25390dd8a3f95651963ce",
+        "c1a00f5b887eda744fb07e0b",
+        "eaf915845a7750cc82c41640",
+        "17a509c1d888ce37535b7a18",
+        "59378e2b9e8e25ee99897b15",
+        "a4c0af5730b8d788ec1524ef",
+        "2ea97e6437e9ba229f981d90",
+        "63bf1549673d2d7a196928fe",
+        "d06510355ee861cc076b23ee"
+      ],
+      "retainedTaskKeys": [
+        "08a3d24e06238d38852a4ef1",
+        "9ef958511ae518502af526bb",
+        "ffef09cec1fd767bf45f074f",
+        "011b802a1ed91fad8e1867ec",
+        "1f303bc38f543271e264c252",
+        "4be0694f8608c1ee74395b6e",
+        "5387dda661b87b11d986373a",
+        "5cd67b62bcb5cc058d55fa28",
+        "6442f784eadc269c976d37ee",
+        "a6d25390dd8a3f95651963ce",
+        "c1a00f5b887eda744fb07e0b",
+        "eaf915845a7750cc82c41640",
+        "17a509c1d888ce37535b7a18",
+        "59378e2b9e8e25ee99897b15",
+        "a4c0af5730b8d788ec1524ef",
+        "2ea97e6437e9ba229f981d90",
+        "63bf1549673d2d7a196928fe",
+        "d06510355ee861cc076b23ee"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/lienchiang-township-1990-2005-tenure.md",
+          "blob": "50f7b890bfd28105d68fb76151e645d718547ac1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/check.py",
+          "blob": "3d5816b0b6fff1795ef8c411c2a161b5bb0a36c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/evidence.json",
+          "blob": "efb01470484642aa8b7a08e5f0742a001b4e4ae2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-field-candidate.json",
+          "blob": "95fb4cb7419838479809bd2a0b38dd9548134c34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-intake.json",
+          "blob": "a3ef5fa37ee78f9c510a0c69d8597ea0d2a8a71b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-reconciliation.json",
+          "blob": "9ff8a198db35f98bd7cf27c26334b5dd866a61a7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-remaining.json",
+          "blob": "f8046bb78e035171a27b22f2d09d5bd70d38326b"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+          "blob": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/replay-incumbency-pair.cjs",
+          "blob": "1fc2ea0ff737471851fc824b4f497a62d048dba5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/research-package.json",
+          "blob": "28bf1cf7a409959d6230c32198646c65466db8fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/beigan.txt",
+          "blob": "253868c3310017ffb356052e7018a784e58f04d6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/chukuang.txt",
+          "blob": "98ca1892bb372ea15d1033b06b498b654bc5af37"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/gazette.txt",
+          "blob": "ecb498e1d71caa95c0840c81dc0b397e4467e472"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/news.txt",
+          "blob": "eb6f3c57eb44fbc830672be5904c140aec4bccb8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "blob": "2862f913195b4f42350ae283700e25b0fc81d249"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+          "blob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "actual 4 prior incumbent values adopted and 8 old assertions match current regular/early data",
+        "actualPublishedBaseline": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+        "actualPublishedFileCount": 14,
+        "remainingActualGenerated": 18,
+        "archiveOnly": false
+      },
+      "exclusions": [
+        "Prior official source excerpt bytes retained exact but fresh 5 government pages failed; only subsequent retrospective news accessible, not equivalent official tenure source hash. Original false preserved for two runtime corrections; no new appointment or tenure classification, all genuine unresolved 1990/1998/2002 tasks preserved.",
+        "No additional election created for 2001/2004/2005 acting appointments. 1998 separate Dongyin Lin Rif u independently adjudicated outside this original PR scope."
+      ]
+    },
+    {
+      "number": 149,
+      "head": "e2cdbbb6c2099cbfb99f4b03363b667654253944",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261227-closed-149-actual-adoption-scope",
+      "reviewedAtMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_narrow_scope_current_runtime_replay",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:149:original-delivery"
+      ],
+      "remaining": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:town pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:incumbent 0/4 and exact geometry unresolved (archive scope)"
+      ],
+      "retainedTaskKeys": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:town pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:incumbent 0/4 and exact geometry unresolved (archive scope)"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1993-1999-assembly-by-election-scope.md",
+          "blob": "a27a4a63a92a07fd58dea50036630476500e07a5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/evidence.json",
+          "blob": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/verify.py",
+          "blob": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "5be0345d184702ea5de90c221c48b77c76b7ddcc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "7929a0d7626f11bece6fc164817990be1040431d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-taichung-na-d3-registration-scope/evidence.json",
+          "blob": "4ffcde4a190080e6cd08bd9f6394c00cb22b10ef"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json",
+          "blob": "2d56dcd49cecb05399fd081b4140c9598ee7003e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+          "blob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "actual historical legal text scope and dates used; 1999 published turnout corroborates existing computed rate, three gender values match stronger sources",
+        "actualPublishedBaseline": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+        "actualPublishedFileCount": 14,
+        "remainingActualGenerated": 0,
+        "archiveOnly": true
+      },
+      "exclusions": [
+        "1993 official chronology Aug20 initial announcement exists as original source evidence only; registration Aug30 distinct. 1999 original printed turnout rate crosscheck not independent certification of the two existing counts. No new formal票、field、legal boundary, no forced adoption of additional provenance link.",
+        "Existing #563 three archive holds remain relevant. Additional 1999 town returns, source review, four incumbent values and exact geometry are archival residuals, not fabricated generated four-list keys."
+      ]
+    }
+  ]
+}

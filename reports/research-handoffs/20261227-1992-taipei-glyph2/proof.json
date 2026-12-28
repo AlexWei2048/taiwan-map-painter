@@ -1,0 +1,701 @@
+{
+  "schemaVersion": 1,
+  "base": "b74cd030046441571f9e826ed203dc5bade6e0de",
+  "year": 1992,
+  "electionDate": "1992-12-19",
+  "exactElectionDayBoundary": false,
+  "scope": "臺北縣瑞芳鎮兩村；2011历史参考，不是当届法定边界。原票、原统计和原始乡码不改。",
+  "sourceReplay": {
+    "nccu": {
+      "url": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=J9AA%3AI%3E%3A8988899%3A",
+      "sha256": "1c73c920b8a6ac66894defaf4ccaa741a2ad94d57241b75d324fda2ba0d4a163",
+      "bytes": 10231,
+      "rows": 33,
+      "statisticsCompared": 132
+    },
+    "taiwanVotes": {
+      "url": "https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_1992_%E8%87%BA%E5%8C%97%E7%B8%A3.csv?v=20261222132123",
+      "sha256": "287f58ffb37af6e99dfc58f31cf0c4065ff96bb2baa8b47bfafbf7fc2241f89f",
+      "bytes": 5292397,
+      "cellsCompared": 1584
+    },
+    "formalParent": {
+      "path": "assets/history-legislative-1992-local.json",
+      "town": "瑞芳镇",
+      "votes": [
+        717,
+        32,
+        362,
+        66,
+        68,
+        355,
+        461,
+        18,
+        58,
+        344,
+        97,
+        14,
+        72,
+        461,
+        3529,
+        2053,
+        30,
+        2576,
+        5744,
+        169,
+        488,
+        53,
+        105,
+        16,
+        176,
+        269,
+        12,
+        18,
+        15,
+        681,
+        675,
+        135,
+        412,
+        1890,
+        967,
+        18,
+        289,
+        32,
+        37,
+        19,
+        675,
+        14,
+        54,
+        30,
+        72,
+        1860,
+        12,
+        10
+      ],
+      "statistics": [
+        36251,
+        26789,
+        26260,
+        529
+      ]
+    },
+    "allMatch": true
+  },
+  "priorGeometryEvidence": {
+    "path": "reports/research-handoffs/20261227-1994-provincial-glyph22/proof.json",
+    "sha256": "bff4fc8e55c68d7ea08670c03177d7902bd1d1ef5e7fb6aba72fa9ea16f1dcef",
+    "priorTopology": {
+      "10001120027": {
+        "id": "10001120027",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      },
+      "10001120028": {
+        "id": "10001120028",
+        "valid": true,
+        "exactShape": true,
+        "existing": false,
+        "positiveOverlap": [],
+        "intersectionErrors": [],
+        "sourceFile": "assets/village-history/2011-01-01/10001-2008-verified-old-glyph-reference.json",
+        "sourceSHA256": "4ed0a562ea05bc9ebe5fe6decfb404e6cfa8a3f92594428d6629848979a47d17",
+        "invalid": [],
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      }
+    },
+    "codebookRows": [
+      [
+        "0112027",
+        "L2281@P38: 0112027 臺北縣瑞芳鎮 濂新里"
+      ],
+      [
+        "0112028",
+        "L2282@P38: 0112028 臺北縣瑞芳鎮 濂洞里"
+      ]
+    ],
+    "historicalRIS": {
+      "cc": "10001",
+      "url": "https://www.ris.gov.tw/documents/data/8/1/f5b2477b-8469-4d20-a45a-df57862bed8c.pdf",
+      "sha": "79e30c279af22b3efc91e25dd698eb20788916c890b84ef94850708dee41207c",
+      "bytes": 1443838,
+      "rows": {
+        "10001010021": [],
+        "10001120027": [
+          "10001   120   27 新里",
+          "10001   120   27 濂安里"
+        ],
+        "10001120028": [
+          "10001   120   28 洞里",
+          "10001   120   28 濂洞里"
+        ],
+        "10001280008": [
+          "10001   280    8崁 村"
+        ]
+      }
+    },
+    "digitalRIS": [
+      {
+        "date": "2004-01",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/a66305e9-2179-45fa-a4a8-2e0120ec3faf.zip",
+        "status": 200,
+        "sha": "760f0eb6818a1c99569f19f7d8999b38efab9c52894ea26f188bb141edfb962d",
+        "bytes": 53823,
+        "data": [
+          {
+            "inner": "vill9301.txt",
+            "innerSHA": "ba6f1d863d99b5bcb8d40fe72c86d0b6cbace48fee1d007b81c03f9cd6a672b5",
+            "rows": [
+              {
+                "code": "10001120027",
+                "hex": "31303030313132303032372c31303030313132302ca0d5b773a8bda1402c",
+                "decoded": "10001120027,10001120,�梫s里　,"
+              },
+              {
+                "code": "10001120028",
+                "hex": "31303030313132303032382c31303030313132302ca0d5ac7da8bda1402c",
+                "decoded": "10001120028,10001120,�晙}里　,"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2007-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+        "status": 200,
+        "sha": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+        "bytes": 46476,
+        "data": [
+          {
+            "inner": "vill9612b",
+            "innerSHA": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+            "rows": [
+              {
+                "code": "10001120027",
+                "hex": "31303030313132303032372ca0d5b773a8bda140",
+                "decoded": "10001120027,�梫s里　"
+              },
+              {
+                "code": "10001120028",
+                "hex": "31303030313132303032382ca0d5ac7da8bda140",
+                "decoded": "10001120028,�晙}里　"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2008-12",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+        "status": 200,
+        "sha": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+        "bytes": 46748,
+        "data": [
+          {
+            "inner": "vill9712b",
+            "innerSHA": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+            "rows": [
+              {
+                "code": "10001120027",
+                "hex": "31303030313132303032372ca0d5b773a8bda1402c",
+                "decoded": "10001120027,�梫s里　,"
+              },
+              {
+                "code": "10001120028",
+                "hex": "31303030313132303032382ca0d5ac7da8bda1402c",
+                "decoded": "10001120028,�晙}里　,"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "shards": {
+    "10001:1992-legislative-regional": {
+      "electionDate": "1992-12-19",
+      "version": "atlas-segis-201101-1992-legislative-regional-corroborated",
+      "oldPlan": {
+        "files": [
+          "assets/village-history/2011-01-01/10001-2008-reference.json"
+        ],
+        "sha256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"
+      },
+      "extraFile": "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "rows": [
+        {
+          "unit": {
+            "id": "source:1992:73b49e483e2082dbe4cf",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "townCode": "10001120",
+            "name": "濂新里",
+            "nameOfficial": "濂新里",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "台北县|台北县|瑞芳镇",
+            "contestId": "legislative:1992:regional:台北县:台北县",
+            "districtCode": "1",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 417,
+              "ballots_cast": 281,
+              "valid_votes": 274,
+              "invalid_votes": 7
+            },
+            "votes": [
+              [
+                "legislative:1992:regional:台北县:台北县:01:卢修一",
+                12
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:02:翁纯正",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:03:黄煌雄",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:04:林鸿志",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:05:李幸长",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:06:陈婉真",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:07:高文良",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:08:黎建南",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:09:蔡宪崇",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:10:陈宏昌",
+                3
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:11:廖学广",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:12:王秀莲",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:13:金超群",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:14:李显荣",
+                6
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:15:郭政一",
+                22
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:16:詹裕仁",
+                12
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:17:李生军",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:18:赵少康",
+                24
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:19:周伯伦",
+                46
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:20:蔡胜邦",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:21:李明兴",
+                11
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:22:徐荣孝",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:23:周慧瑛",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:24:黄光雄",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:25:刘盛良",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:26:洪秀柱",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:27:高胜贤",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:28:王果雄",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:29:陈柏仁",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:30:谢美惠",
+                15
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:31:游任和",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:32:赵永清",
+                17
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:33:林志嘉",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:34:刘炳华",
+                27
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:35:吴梓",
+                11
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:36:陈博文",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:37:叶宪修",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:38:郭儒钧",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:39:王淑慧",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:40:杨家和",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:41:韩国瑜",
+                8
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:42:蒋维昌",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:43:陈光荣",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:44:刘启群",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:45:郑余镇",
+                4
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:46:郑逢时",
+                36
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:47:李华京",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:48:黄文章",
+                0
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "tv-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": [],
+            "officialVillageProfilePages": [
+              "village-profile-4-23.html"
+            ]
+          },
+          "geoId": "10001120027"
+        },
+        {
+          "unit": {
+            "id": "source:1992:3dbecfbbee5b50f5ebe1",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "townCode": "10001120",
+            "name": "濂洞里",
+            "nameOfficial": "濂洞里",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "台北县|台北县|瑞芳镇",
+            "contestId": "legislative:1992:regional:台北县:台北县",
+            "districtCode": "1",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 898,
+              "ballots_cast": 671,
+              "valid_votes": 662,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "legislative:1992:regional:台北县:台北县:01:卢修一",
+                15
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:02:翁纯正",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:03:黄煌雄",
+                6
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:04:林鸿志",
+                3
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:05:李幸长",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:06:陈婉真",
+                9
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:07:高文良",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:08:黎建南",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:09:蔡宪崇",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:10:陈宏昌",
+                3
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:11:廖学广",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:12:王秀莲",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:13:金超群",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:14:李显荣",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:15:郭政一",
+                115
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:16:詹裕仁",
+                64
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:17:李生军",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:18:赵少康",
+                66
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:19:周伯伦",
+                56
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:20:蔡胜邦",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:21:李明兴",
+                6
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:22:徐荣孝",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:23:周慧瑛",
+                5
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:24:黄光雄",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:25:刘盛良",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:26:洪秀柱",
+                4
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:27:高胜贤",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:28:王果雄",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:29:陈柏仁",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:30:谢美惠",
+                14
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:31:游任和",
+                7
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:32:赵永清",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:33:林志嘉",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:34:刘炳华",
+                30
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:35:吴梓",
+                20
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:36:陈博文",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:37:叶宪修",
+                6
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:38:郭儒钧",
+                2
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:39:王淑慧",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:40:杨家和",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:41:韩国瑜",
+                29
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:42:蒋维昌",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:43:陈光荣",
+                1
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:44:刘启群",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:45:郑余镇",
+                6
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:46:郑逢时",
+                176
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:47:李华京",
+                0
+              ],
+              [
+                "legislative:1992:regional:台北县:台北县:48:黄文章",
+                1
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "tv-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed",
+            "derivedVoteZeros": [],
+            "officialVillageProfilePages": [
+              "village-profile-4-23.html"
+            ]
+          },
+          "geoId": "10001120028"
+        }
+      ]
+    }
+  }
+}
