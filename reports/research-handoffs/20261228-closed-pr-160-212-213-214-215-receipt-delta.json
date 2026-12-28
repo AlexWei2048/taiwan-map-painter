@@ -1,0 +1,1079 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+  "status": "Draft; five new machine-readable tracking scopes only, no new data adoption or closure action. Re-pin after next generated head and runtime compatibility.",
+  "proofPath": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+  "proofBlob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3",
+  "receiptDrafts": [
+    {
+      "number": 160,
+      "head": "d62556a570ff9f753285a8ef7ec9b8247203f159",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-160-actual-adoption-chain-replay",
+      "reviewedAtMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:160:original-delivery"
+      ],
+      "remaining": [
+        "113322691b9c6a818f10975d",
+        "265181fc18d6e0de48d8d4fa",
+        "719d920e5bbda1c5c716975d",
+        "72b4a0590c92bb9f4d2d05b6"
+      ],
+      "retainedTaskKeys": [
+        "113322691b9c6a818f10975d",
+        "265181fc18d6e0de48d8d4fa",
+        "719d920e5bbda1c5c716975d",
+        "72b4a0590c92bb9f4d2d05b6"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "7cdfdb3ef692673e7847af51d43be747b37b2957"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/township-taipei-1990-official.json",
+          "blob": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1990-taipei-township-official-overview.md",
+          "blob": "7df2fb5360b04fc2365fb912cd0636943e8cbe24"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/OVERVIEW-INTAKE.md",
+          "blob": "5260c17d9af4e2aaa38ce25fce574865106fbbd1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/candidate-overview-intake.json",
+          "blob": "34a09b1555440802dee517bfd6f548c3a095bdf1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/evidence-overview.json",
+          "blob": "77ef8eed7bf7c43d024c350433425fb0221de17f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/official-overview.csv",
+          "blob": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/overview-reconciliation.json",
+          "blob": "e9c1f1c7b19728c3d461578e996514839a87860f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/raw/official-overview.pdf",
+          "blob": "d3e9658eeb5654328da33dce956e743314a0727a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/remaining.json",
+          "blob": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-overview-intake.py",
+          "blob": "0644817fc8576dbb2a6d78af0bd1765b694d9caf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-transcription.csv",
+          "blob": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/research-package.json",
+          "blob": "483445fadbbf12cd815bab70e847069dc253ce89"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/source.json",
+          "blob": "4910bbeaa7dbd96651611aa6b380eac56dde960a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/verify.py",
+          "blob": "0635457c9abc02ae5114ea35b414434a4edfa02a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+          "blob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "release": {
+        "releasePR": 1416,
+        "releaseHead": "110f281d3ec78630c092721333a5676570d3f138",
+        "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "regressionRun": 52211501644,
+        "visualRun": 52211501694,
+        "pagesRun": 52214498660,
+        "verifyLiveRun": 52214501339,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 968,
+        "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Formerly adopted #968 119 formal statistics fields; 29 towns plus county; old 78 candidate votes unchanged, no map; recommendation, incumbent, 4 unclear names, geography/boundary/source unresolved."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No legal boundary confirmation, no broad source closure, no current data task removal."
+      ]
+    },
+    {
+      "number": 212,
+      "head": "fc9545c4eef437aed2e8293fe5fc9f3947379097",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-212-actual-adoption-chain-replay",
+      "reviewedAtMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:212:original-delivery"
+      ],
+      "remaining": [
+        "0f283554959af5ba89158bd3",
+        "220dbcc17d6717eb5d16a68a",
+        "2689d4e451febf7eedd12952",
+        "281aeefa1bdd7f3b80bad70e",
+        "6b4568f7ed4f0b48f4f6c2bc",
+        "7ccc38fa6ce5f6bb6f5d2b50",
+        "a7ed49f6d1e3da8a4b31b64c",
+        "aa51c37fb5df284395e61cb2",
+        "b3c5ce8396863f24b8577484",
+        "c27a9666c8661860a6a5042d",
+        "c9505df1960b43c360a00479",
+        "cd3398817b16bc43ae5c74dd",
+        "e220eb192ca5cdee7beea7fd",
+        "f80c1980644b9b34c4acd3a1",
+        "fe8a4c3fa970abedda4d21f1",
+        "277ea5a4f31d3bcfd82f4ce5",
+        "3203b87e3e501f8cb7363d30",
+        "79497125258971d416d168b3",
+        "95c9d7c6c9da344364756ed3",
+        "af93d5e89af49fc102d2e97f",
+        "d4029a500b7c4ab96f520306",
+        "d5c5e736eee462125e0f55aa",
+        "f99d75a70791cc07ba3f62af"
+      ],
+      "retainedTaskKeys": [
+        "0f283554959af5ba89158bd3",
+        "220dbcc17d6717eb5d16a68a",
+        "2689d4e451febf7eedd12952",
+        "281aeefa1bdd7f3b80bad70e",
+        "6b4568f7ed4f0b48f4f6c2bc",
+        "7ccc38fa6ce5f6bb6f5d2b50",
+        "a7ed49f6d1e3da8a4b31b64c",
+        "aa51c37fb5df284395e61cb2",
+        "b3c5ce8396863f24b8577484",
+        "c27a9666c8661860a6a5042d",
+        "c9505df1960b43c360a00479",
+        "cd3398817b16bc43ae5c74dd",
+        "e220eb192ca5cdee7beea7fd",
+        "f80c1980644b9b34c4acd3a1",
+        "fe8a4c3fa970abedda4d21f1",
+        "277ea5a4f31d3bcfd82f4ce5",
+        "3203b87e3e501f8cb7363d30",
+        "79497125258971d416d168b3",
+        "95c9d7c6c9da344364756ed3",
+        "af93d5e89af49fc102d2e97f",
+        "d4029a500b7c4ab96f520306",
+        "d5c5e736eee462125e0f55aa",
+        "f99d75a70791cc07ba3f62af"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1994.json",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json",
+          "blob": "56d60bc2fe4f49f626a51dec6710f0a6ac4cb5b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+          "blob": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-lienchiang-council-denominators.md",
+          "blob": "9d5c9f514b6d341222b805ab1adf937df668e544"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-handoff.md",
+          "blob": "42fabf13c4288205b1b15757bb37996a33736f68"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-roster.json",
+          "blob": "a1c6d0cc81ed52dc05926a09da802db510e54daa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/registration-and-winners.json",
+          "blob": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify-qualification-roster.cjs",
+          "blob": "a90b6855bb2752ab57793a23cdac1fae5caae4a1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify.cjs",
+          "blob": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+          "blob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "release": {
+        "releasePR": 1416,
+        "releaseHead": "110f281d3ec78630c092721333a5676570d3f138",
+        "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "regressionRun": 52211501644,
+        "visualRun": 52211501694,
+        "pagesRun": 52214498660,
+        "verifyLiveRun": 52214501339,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 211,
+        "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Formerly adopted #211 plus qualification supplemental archive; 4 denominators and 9 formal winner votes, 15 candidate names/numbers, 4 chiefs preliminary names. Qualification evidence does not establish full official losing results or ballot counts; Chen Fengyi gender and Chen Shujian incumbent resolved by later different evidence; Wang Dajie recommendation remains null."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No legal boundary confirmation, no broad source closure, no current data task removal."
+      ]
+    },
+    {
+      "number": 213,
+      "head": "94f9c9ad687646eaa64f2a1f4694bc1286e4d15e",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-213-actual-adoption-chain-replay",
+      "reviewedAtMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:213:original-delivery"
+      ],
+      "remaining": [
+        "11202ed1262ed3e1c7c0ec76",
+        "18ce8a23389d632c89c9c39b",
+        "4993a72702de6cc84bb817f1",
+        "5ee659309d047c918ca6671c",
+        "69fe0161eaee6449ee6ae5ca",
+        "6e5571a22bd0cd7da512b47e",
+        "73f8e3f41f88e815d9d1588d",
+        "81b6ea9a071f480117ebd70c",
+        "9bced1aa99d203084f46d333",
+        "d8520f1d0f05c134797232b1",
+        "f41bafcbfc7c67562bc5f5b8",
+        "e0a2cbaffe013d094aeac281",
+        "588571a117c7ddfb2ae473d9",
+        "82607cccc212eeb500eb2385",
+        "82a437feaf6936854957ad06",
+        "e797951f8a7565425fb69b4c"
+      ],
+      "retainedTaskKeys": [
+        "11202ed1262ed3e1c7c0ec76",
+        "18ce8a23389d632c89c9c39b",
+        "4993a72702de6cc84bb817f1",
+        "5ee659309d047c918ca6671c",
+        "69fe0161eaee6449ee6ae5ca",
+        "6e5571a22bd0cd7da512b47e",
+        "73f8e3f41f88e815d9d1588d",
+        "81b6ea9a071f480117ebd70c",
+        "9bced1aa99d203084f46d333",
+        "d8520f1d0f05c134797232b1",
+        "f41bafcbfc7c67562bc5f5b8",
+        "e0a2cbaffe013d094aeac281",
+        "588571a117c7ddfb2ae473d9",
+        "82607cccc212eeb500eb2385",
+        "82a437feaf6936854957ad06",
+        "e797951f8a7565425fb69b4c"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1994.json",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+          "blob": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-gender-exhaustion/evidence.json",
+          "blob": "4349f1f13b2f0468d067c29d4ee87ad80ca4f94a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json",
+          "blob": "b1cb809131ab52cb1ba18cf92ca5711746f3c355"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1990-1994-nantou-council-county-profile.md",
+          "blob": "3f927b7bcf4d511d7b747ddee5bfbd719971e011"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/check.py",
+          "blob": "4fa0b5cfc702c4989629ef24fe806c72ab17f0ff"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+          "blob": "82ee4631896892d2ef6ec836e36bf429f02d4568"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+          "blob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "release": {
+        "releasePR": 1416,
+        "releaseHead": "110f281d3ec78630c092721333a5676570d3f138",
+        "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "regressionRun": 52211501644,
+        "visualRun": 52211501694,
+        "pagesRun": 52214498660,
+        "verifyLiveRun": 52214501339,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 216,
+        "mergeSha": "a423e47c7341c5431fca8bae714bb510631317b6"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Formerly adopted #216 county profiles 7 missing formal county statistics; original 1990 elected sex aggregate conflict remains; 1994 7 districts independently supplemented later, not allocated via county totals. Current script changed only adding explicit guarded later 19 non-elected male adjudications; not counted in this PR."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No legal boundary confirmation, no broad source closure, no current data task removal."
+      ]
+    },
+    {
+      "number": 214,
+      "head": "969983cb2218d4f35c97de90d31cffea7aa36679",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-214-actual-adoption-chain-replay",
+      "reviewedAtMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:214:original-delivery"
+      ],
+      "remaining": [
+        "467f1b86fc927dc063c9c78a",
+        "9d4c1e82f535b63fad0452a6",
+        "036ff5a04ce62e24b04b634e",
+        "3298057d17ecead11ab2642c",
+        "354843fabef3145dd675b33a",
+        "56a643e34d201ed7e51046c3",
+        "7195fea8161bb91e80b64551",
+        "73f76a819ec853d2f0a323e7",
+        "80d1a3eaa4d5221823b11218",
+        "a67cc8b8fcdbeeb03cd5c0e5",
+        "d67d4d481416a639d9f00e27",
+        "de72c53097d67935684bf6f0",
+        "43af4e49a9ad7a3c6e5d9393",
+        "4caa06343c112eac5e403a1b",
+        "d7499d4a951bae6a891525ee",
+        "f7262a20271e62f13469e03d",
+        "0957446e622aa7d3f72a7096",
+        "5af76de18002f545ff783ae9",
+        "94f1899666c6d72719c845bf",
+        "01f685b8c3853002c83c037b",
+        "1afc8adac20efd5dd8693842",
+        "1b147b1abb400d06009ac19f",
+        "03eb9cbfa3ca3c50ac48ed75",
+        "731842c06c36ff68bc71e014",
+        "f1fb3ebe05523c43d5544fa4",
+        "9ba9a06712d9a6cf1a6f7036",
+        "c2aaed538c70acfea08e3005",
+        "ebffb8346cf90c993c62dcb2",
+        "5ad32d294c49ce50415a7321",
+        "665a474ad1945f9b8d667b79",
+        "e9f3dd7f27f0d435e0d0139a",
+        "3fd051f63131f65215f47401",
+        "459e82ce3539adadae102598",
+        "815b4cff0c5e1c10ca063809",
+        "304516ba3788af89f8e46118",
+        "bc426ebb9e5387c578b5bcd4",
+        "dc497347bfcf01ac894153df",
+        "8c9413a14e8a90cacb339206",
+        "98c6d148233d6c5e99020e9e",
+        "e0555b62f9fd5b66bbe2d252",
+        "056abdc961703334999bfa16",
+        "652aef5d83a4260d10acf5f5",
+        "d0507b3563f957afb9d846c1",
+        "34e176093c2930a670db910d",
+        "5430ed66c2deeada5a99046a",
+        "a2e605a296fbf613730aee50",
+        "0f10ad88f921c3cd52932bd8",
+        "7d88e809d112d6723c2965aa",
+        "18d5a3eaa8f313d2b9800abe",
+        "c48a8280f8dff6401e90012f",
+        "e6a41c1f708ca43e7ae68f60",
+        "1866914472e3f1050dc7c17c",
+        "70946483cb4d0ae873880f98",
+        "ab50754fb808505bc1fcf6f3",
+        "9607a3f1f9e4ac0d0633180c",
+        "b56eeb5e00f0661aacee9e4d",
+        "ff968d6618ec311c7acc8fe1",
+        "9bd10340f8fc4903dd7bdcb4",
+        "ae4687b9b69a64b139ba8ad3"
+      ],
+      "retainedTaskKeys": [
+        "467f1b86fc927dc063c9c78a",
+        "9d4c1e82f535b63fad0452a6",
+        "036ff5a04ce62e24b04b634e",
+        "3298057d17ecead11ab2642c",
+        "354843fabef3145dd675b33a",
+        "56a643e34d201ed7e51046c3",
+        "7195fea8161bb91e80b64551",
+        "73f76a819ec853d2f0a323e7",
+        "80d1a3eaa4d5221823b11218",
+        "a67cc8b8fcdbeeb03cd5c0e5",
+        "d67d4d481416a639d9f00e27",
+        "de72c53097d67935684bf6f0",
+        "43af4e49a9ad7a3c6e5d9393",
+        "4caa06343c112eac5e403a1b",
+        "d7499d4a951bae6a891525ee",
+        "f7262a20271e62f13469e03d",
+        "0957446e622aa7d3f72a7096",
+        "5af76de18002f545ff783ae9",
+        "94f1899666c6d72719c845bf",
+        "01f685b8c3853002c83c037b",
+        "1afc8adac20efd5dd8693842",
+        "1b147b1abb400d06009ac19f",
+        "03eb9cbfa3ca3c50ac48ed75",
+        "731842c06c36ff68bc71e014",
+        "f1fb3ebe05523c43d5544fa4",
+        "9ba9a06712d9a6cf1a6f7036",
+        "c2aaed538c70acfea08e3005",
+        "ebffb8346cf90c993c62dcb2",
+        "5ad32d294c49ce50415a7321",
+        "665a474ad1945f9b8d667b79",
+        "e9f3dd7f27f0d435e0d0139a",
+        "3fd051f63131f65215f47401",
+        "459e82ce3539adadae102598",
+        "815b4cff0c5e1c10ca063809",
+        "304516ba3788af89f8e46118",
+        "bc426ebb9e5387c578b5bcd4",
+        "dc497347bfcf01ac894153df",
+        "8c9413a14e8a90cacb339206",
+        "98c6d148233d6c5e99020e9e",
+        "e0555b62f9fd5b66bbe2d252",
+        "056abdc961703334999bfa16",
+        "652aef5d83a4260d10acf5f5",
+        "d0507b3563f957afb9d846c1",
+        "34e176093c2930a670db910d",
+        "5430ed66c2deeada5a99046a",
+        "a2e605a296fbf613730aee50",
+        "0f10ad88f921c3cd52932bd8",
+        "7d88e809d112d6723c2965aa",
+        "18d5a3eaa8f313d2b9800abe",
+        "c48a8280f8dff6401e90012f",
+        "e6a41c1f708ca43e7ae68f60",
+        "1866914472e3f1050dc7c17c",
+        "70946483cb4d0ae873880f98",
+        "ab50754fb808505bc1fcf6f3",
+        "9607a3f1f9e4ac0d0633180c",
+        "b56eeb5e00f0661aacee9e4d",
+        "ff968d6618ec311c7acc8fe1",
+        "9bd10340f8fc4903dd7bdcb4",
+        "ae4687b9b69a64b139ba8ad3"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-mayor-map.js",
+          "blob": "3d99a2ad2f6ef310c6806cbf4a9ecfe7db445a5c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "f947802286a998f6016d97e0152933e9733fb9d0"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-1992.json",
+          "blob": "853fc7a8fa2f0ddf2ba053a6209ed9244cadd1aa"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-1995.json",
+          "blob": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-1998.json",
+          "blob": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-2001.json",
+          "blob": "111fbc6ccf8441db332f500c4ed63ecbfdf66b0d"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-2004.json",
+          "blob": "c109308788527e9b85f755613befcc272851eee7"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-2008.json",
+          "blob": "4602f148f7a95cdb4004362e14fe41ed03d50796"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-legislative-turnout-2012.json",
+          "blob": "2590f6951998aab3a35fe0c4cf8b1c3de4bc996c"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+          "blob": "03201094735275203fc75d92bd50715240f3b6bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1993.json",
+          "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-1997.json",
+          "blob": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2001.json",
+          "blob": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2009.json",
+          "blob": "6a21144cf2028bcea8183e9e75f920e99cc189c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2014.json",
+          "blob": "e6f1d273d46e6866decce523174726a0a6669430"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2018.json",
+          "blob": "5fb5c2c95b5a0d18f226a75b072e21582c8087aa"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/nantou-yearbook-executive-legislative.md",
+          "blob": "064877a9638a2dd893b5fb1b04e013bcca5f7878"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/check.py",
+          "blob": "7ed4e6c292d229524caf09de727d67026089a2fb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+          "blob": "4544077064953350dd32e8636c46642f3a4b86f2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+          "blob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "release": {
+        "releasePR": 1416,
+        "releaseHead": "110f281d3ec78630c092721333a5676570d3f138",
+        "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "regressionRun": 52211501644,
+        "visualRun": 52211501694,
+        "pagesRun": 52214498660,
+        "verifyLiveRun": 52214501339,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 216,
+        "mergeSha": "a423e47c7341c5431fca8bae714bb510631317b6"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Formerly adopted #216 four 1989 Nantou mayor county statistics; 50 other preexisting groups 200 values independently checked. Original 1995 date variant retained, no vote/date overwrite. Source-verification tasks held."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No legal boundary confirmation, no broad source closure, no current data task removal."
+      ]
+    },
+    {
+      "number": 215,
+      "head": "de15c0c83c1568e74115ee521462182b5c138cc9",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-215-actual-adoption-chain-replay",
+      "reviewedAtMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:215:original-delivery"
+      ],
+      "remaining": [
+        "26bb203ffa1599411cad1cbc",
+        "4a22afe9398dd5bce685df69",
+        "c55dab198d167eea4b06a7ae"
+      ],
+      "retainedTaskKeys": [
+        "26bb203ffa1599411cad1cbc",
+        "4a22afe9398dd5bce685df69",
+        "c55dab198d167eea4b06a7ae"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-2005.json",
+          "blob": "4c86be7e87201f5334503a177874580bc9040bc5"
+        },
+        {
+          "kind": "evidence",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-nantou-council-scope-and-winners.md",
+          "blob": "8d591a2107ff2cddb4555b2c4c5363e110c6b256"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/check.py",
+          "blob": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/evidence.json",
+          "blob": "0c450cb89ff843f9b83d616e5058cecce9817cb8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+          "blob": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "release": {
+        "releasePR": 1416,
+        "releaseHead": "110f281d3ec78630c092721333a5676570d3f138",
+        "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "regressionRun": 52211501644,
+        "visualRun": 52211501694,
+        "pagesRun": 52214498660,
+        "verifyLiveRun": 52214501339,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 216,
+        "mergeSha": "a423e47c7341c5431fca8bae714bb510631317b6"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "Previously adopted evidence: 7 district written scope and quota values were already formal, 37 winners/18 named recommendations match; 7 named nonwinners confirm incumbency; no new quota or fields. 19 unprinted recommendations no inference, alias variant retained, legal geometry unverified."
+      },
+      "exclusions": [
+        "No new votes/statistics/candidates/maps; historical prior adoption only.",
+        "No legal boundary confirmation, no broad source closure, no current data task removal."
+      ]
+    }
+  ]
+}
