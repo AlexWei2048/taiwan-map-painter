@@ -178,6 +178,16 @@ function reconcileTaipei2001Ind(s){
  return {checks,issues};
 }
 
+// The December result-file proofs predate two independently source-verified
+// reference-only supplements. Authenticate both complete byte versions and the
+// independent supplement; accept no generic JSON reserialization or field removal.
+function restoreWestNorthDecemberSourceBytes(file,raw,expected){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),pin={"assets/village-elections/2004-legislative-regional/10001.json":{"old":"75267db249eead1303f700a5cc06a16c5b00aa06f7e2018b8ad01ea55fd4cdec","new":"53984245af83814a174e646883b6837637d8f91d2f9d2231a0846fa57f50bd75"},"assets/village-elections/2004-legislative-regional/10011.json":{"old":"bfbe5692702e0983a7a913a7f5b16b46dfb61c73c9f9d8c73b052228604332b7","new":"036297d37f88a137f303e0aaffdba1067a5113d9203efe5bbc7feb2a6dc6d138"}}[file];
+ if(!pin||expected!==pin.old||hash(raw)!==pin.new)return raw;
+ if(!checkedWestNorthLegislativeMayorProof(JSON.parse(raw)))throw Error('2004 exact December historical supplement proof mismatch');
+ const at=raw.lastIndexOf(Buffer.from(',"westNorthLegislativeMayorReference":'));if(at<0)throw Error('2004 exact December historical supplement missing');
+ const original=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);if(hash(original)!==expected)throw Error('2004 exact December original bytes not restored');return original;
+}
 function reconcilePresident2004Initial(s){
  const proof=read('reports/research-handoffs/20261223-president2004-initial-village-and-judicial-preflight/proof-expanded.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))));
  const q=proof.counties[s.countyCode],mp=proof.mapProof.county[s.countyCode],H=read('assets/history-president-2004.json',p=>JSON.parse(fs.readFileSync(p)));
@@ -230,7 +240,7 @@ function reconcilePresident2004Initial(s){
  }
  if(broad){
   const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
-  let raw=fs.readFileSync(path.resolve(__dirname,'..',broad.decFile));if(broad.decFile==='assets/village-elections/2004-legislative-regional/10013.json'&&broad.decSHA256==='5158bb15cd2300007da71f1138282298c9c3b9870d675a9efadc938bbf3a8022'&&hash(raw)==='7584e6f6ab3c0f7c04df1076ff2cf2d0a0bc6efafe9fd2b8ee385ef3b1a06abe'){const at=raw.lastIndexOf(Buffer.from(',"pingtungEarlyWayaoReference":'));if(at<0)throw Error('2004 exact Pingtung supplement missing');raw=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);}if(hash(raw)!==broad.decSHA256)throw Error('2004 broad RIS exact December source digest');
+  let raw=fs.readFileSync(path.resolve(__dirname,'..',broad.decFile));if(broad.decFile==='assets/village-elections/2004-legislative-regional/10013.json'&&broad.decSHA256==='5158bb15cd2300007da71f1138282298c9c3b9870d675a9efadc938bbf3a8022'&&hash(raw)==='7584e6f6ab3c0f7c04df1076ff2cf2d0a0bc6efafe9fd2b8ee385ef3b1a06abe'){const at=raw.lastIndexOf(Buffer.from(',"pingtungEarlyWayaoReference":'));if(at<0)throw Error('2004 exact Pingtung supplement missing');raw=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);}raw=restoreWestNorthDecemberSourceBytes(broad.decFile,raw,broad.decSHA256);if(hash(raw)!==broad.decSHA256)throw Error('2004 broad RIS exact December source digest');
   const uids=new Map(s.units.map(u=>[u.id,u]));
   ok(broadSpec.exactElectionDayBoundary===false&&broadSpec.sourceElection===s.electionDate&&broadSpec.tallyBasis===s.tallyBasis&&broadSpec.sourcePins.length===13&&Object.keys(broadSpec.towns).length===55&&Object.values(broadSpec.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===672&&broad.mapsBefore===Object.keys(mp.refs).length+Object.keys(extra).length&&broad.mapsAfter===Object.keys(map).length&&Object.keys(broadRefs).every(k=>!Object.hasOwn(mp.refs,k)&&!Object.hasOwn(extra,k)),s.county,'broad_ris_reference_scope');
   for(const [id,a] of Object.entries(broad.added)){
@@ -2068,4 +2078,4 @@ function reconcile(s){
  }
  return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource};
+module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes};
