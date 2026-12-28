@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "source": "authenticated GitHub feed + fixed-main generated reports",
+  "main": "bd2de674b7773aad99a34a53a46a400c756f3318",
+  "asOf": "2026-12-28T07:36:13.368Z",
+  "feedCommit": "bbf40fd889ce5c982f0c7e5e0db6c47a2ba7b98f",
+  "publication": {
+    "pagesRun": 52245616789,
+    "verifyLiveRun": 52245618701,
+    "verifiedAt": "2026-12-28T07:13:37Z"
+  },
+  "open": {
+    "total": 70,
+    "research": 61,
+    "pendingRelease": 1422,
+    "pendingReleaseHead": "b8e68c5c53ac2787eda342fdaad8e46b0dd281e9",
+    "pendingIncludedInOpen": true
+  },
+  "queues": {
+    "regularCore": {
+      "count": 5414,
+      "blob": "02811247881c039b7b088f01b682991af5290f35"
+    },
+    "byElectionCore": {
+      "count": 101,
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+    },
+    "byElectionVillage": {
+      "count": 175,
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    },
+    "aux1994Township": {
+      "count": 214,
+      "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+    },
+    "regularVillage": {
+      "count": 26641,
+      "discovery": 171,
+      "blob": "47fd4f734c0fc0ba6249599dad25e8dfb3251ca3"
+    }
+  },
+  "villageUnitGaps": {
+    "total": 450302,
+    "taskUnitPairs": 322980,
+    "dedupeKey": [
+      "taskId",
+      "unitId",
+      "field"
+    ],
+    "byField": {
+      "official_village_code": 320407,
+      "reference_geometry_match": 82254,
+      "village_statistics:ballots_cast": 11503,
+      "village_statistics:invalid_votes": 11505,
+      "village_statistics:valid_votes": 8284,
+      "village_statistics:registered_voters": 8509,
+      "shared_village_partial_return": 1894,
+      "unsplit_combined_source_unit": 2024,
+      "historical_geometry": 3920,
+      "ballot_specific_scope_difference": 2
+    }
+  },
+  "receipts": {
+    "total": 336,
+    "validDependencyPins": 172,
+    "staleDependencyPins": 164,
+    "openPRReferenced": 22,
+    "nonOpenPRReferenced": 314,
+    "validNonOpenPRReferenced": 161,
+    "validOpenFixedHead": 11,
+    "validClosureApprovedOpen": 0,
+    "validClosureApprovedAll": 5,
+    "meaning": "Pin-valid means every listed dependency path matches its exact blob at main; not full PR acceptance, release verification or closure; non-open is not necessarily merged; stale means changed/missing dependencies, not invalid data."
+  },
+  "daily": [
+    {
+      "beijingDate": "2026-12-22",
+      "sourceMain": "42f6cbe6163b2034bce62c2d9f9ddaac8c5c8e36",
+      "feed": "626df2df79883306319e48f78b013bb521135c8a",
+      "asOf": "2026-12-22T15:57:15.807Z",
+      "openPR": 125,
+      "publishedVerifiedAt": "2026-12-22T15:51:58Z",
+      "verifyLiveRun": 51100824172,
+      "pagesRun": 51100821697,
+      "queues": {
+        "regularCore": {
+          "count": 5992,
+          "blob": "2f8ef42ef3340ad609482a4453581c09ad442996"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "6a7fc0b81528bc3e9d22886106213c06c99e8d17"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "53185726063e4623ab6df3a9eddf8369998f55c2"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "e3757ece072f9eaa4925459ca3b038a03ecc6b30"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-23",
+      "sourceMain": "f63bfa637fc856f20fe2faad483e1eb817660736",
+      "feed": "a600fb6fb64bd7f0c3206de71de3a72c85ae2c54",
+      "asOf": "2026-12-23T15:40:41.246Z",
+      "openPR": 118,
+      "publishedVerifiedAt": "2026-12-23T15:34:55Z",
+      "verifyLiveRun": 51369784285,
+      "pagesRun": 51369780932,
+      "queues": {
+        "regularCore": {
+          "count": 5674,
+          "blob": "30907bccce6d6e143e075e4cbd23625f6d58fcf0"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "6a7fc0b81528bc3e9d22886106213c06c99e8d17"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "e3757ece072f9eaa4925459ca3b038a03ecc6b30"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-24",
+      "sourceMain": "ebac1905bc9901e5174cb71a3c0bb892f17e17f7",
+      "feed": "b27b47d2d9cff013b002091d0a1b1f30782ea599",
+      "asOf": "2026-12-24T15:52:19.585Z",
+      "openPR": 110,
+      "publishedVerifiedAt": "2026-12-24T15:47:33Z",
+      "verifyLiveRun": 51617640118,
+      "pagesRun": 51617638009,
+      "queues": {
+        "regularCore": {
+          "count": 5581,
+          "blob": "dd5289397369e55d6754e9c63ee4fa3093270987"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "f02f54aa51517b87f3fe7e3b0deccaddd797cbe1"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-25",
+      "sourceMain": "31c5c9a2551cdbd0b3d03dc76839d258b7121276",
+      "feed": "fac4a17d47cd43b45c0d6fbff95cbd08c78d2945",
+      "asOf": "2026-12-25T13:34:14.686Z",
+      "openPR": 82,
+      "publishedVerifiedAt": "2026-12-25T13:08:49Z",
+      "verifyLiveRun": 51789735272,
+      "pagesRun": 51789733379,
+      "queues": {
+        "regularCore": {
+          "count": 5471,
+          "blob": "6e5f803f66ccb80388bcd4da889fbe250c992db7"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "d9715f57b610d353b3f82e824cb3c7bcfc775a58"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-26",
+      "sourceMain": "ea8c29a4f1f7063a999f70cafff97de45a60a944",
+      "feed": "33a85b4c4825ca4aed9b7c3832b567419067f87b",
+      "asOf": "2026-12-26T14:49:29.432Z",
+      "openPR": 73,
+      "publishedVerifiedAt": "2026-12-26T14:24:59Z",
+      "verifyLiveRun": 51960587122,
+      "pagesRun": 51960585602,
+      "queues": {
+        "regularCore": {
+          "count": 5466,
+          "blob": "0f193615dbac884ad4360ab5bdc09e770343d183"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-27",
+      "sourceMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+      "feed": "1c108154e508c4376e37bb2324e9c4863db76758",
+      "asOf": "2026-12-27T14:58:07.555Z",
+      "openPR": 70,
+      "publishedVerifiedAt": "2026-12-27T14:11:44Z",
+      "verifyLiveRun": 52120503472,
+      "pagesRun": 52120501849,
+      "queues": {
+        "regularCore": {
+          "count": 5420,
+          "blob": "8656e257f48116f81cb9e059255f7b06dba1e3df"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+        }
+      }
+    },
+    {
+      "beijingDate": "2026-12-28",
+      "sourceMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "feed": "bbf40fd889ce5c982f0c7e5e0db6c47a2ba7b98f",
+      "asOf": "2026-12-28T07:36:13.368Z",
+      "openPR": 70,
+      "publishedVerifiedAt": "2026-12-28T07:13:37Z",
+      "verifyLiveRun": 52245618701,
+      "pagesRun": 52245616789,
+      "queues": {
+        "regularCore": {
+          "count": 5414,
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        "byElectionCore": {
+          "count": 101,
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        "byElectionVillage": {
+          "count": 175,
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        "aux1994Township": {
+          "count": 214,
+          "blob": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff"
+        },
+        "regularVillage": {
+          "count": 26641,
+          "discovery": 171,
+          "blob": "47fd4f734c0fc0ba6249599dad25e8dfb3251ca3"
+        }
+      }
+    }
+  ],
+  "last24h": {
+    "baseline": {
+      "sourceMain": "df4b6905ef16d57d662f11009136387bd2101942",
+      "feed": "def3c8be1bc22aae71310cf2a569b6d8c52f9db1",
+      "asOf": "2026-12-27T07:16:06.615Z",
+      "openPR": 71,
+      "pagesRun": 52071022106,
+      "verifyLiveRun": 52071023248,
+      "coreCount": 5454,
+      "coreBlob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89"
+    },
+    "approxWindowMinutes": 1460,
+    "deltaOpen": -1,
+    "deltaRegularCore": -40,
+    "meaning": "Nearest actual snapshot at or before cutoff; no interpolation; 24h20m observation interval, not exact 24h."
+  },
+  "limitations": [
+    "Historical regular-village source file exceeds connector limit; unavailable daily village points omitted instead of interpolated.",
+    "Current 450302 is enumerated unit-field gaps only; scope-level missing tasks without unitGaps excluded. Task objects and per-field gaps cannot be added or equated.",
+    "This source-only additive candidate does not change dashboard-feed schema, Sites code or permissions, repository refs, or automation. Pending #1422 not published."
+  ]
+}
