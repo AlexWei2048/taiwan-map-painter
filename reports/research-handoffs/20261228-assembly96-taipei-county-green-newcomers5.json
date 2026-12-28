@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "electionDate": "1996-03-23",
+  "electorate": "regional",
+  "historicalCounty": "臺北縣",
+  "fixedParent": "110f281d3ec78630c092721333a5676570d3f138",
+  "documents": [
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/01%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "bytes": 8705075,
+      "sha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+      "page": 1,
+      "access": "direct HTTP200; original scan and high-resolution candidate column checked"
+    },
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/02%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "bytes": 9010524,
+      "sha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+      "page": 1,
+      "access": "direct HTTP200; original scan and high-resolution candidate column checked"
+    },
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/03%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC5%E3%80%816%E3%80%817%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "bytes": 9364389,
+      "sha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586",
+      "page": 1,
+      "access": "direct HTTP200; original scan and high-resolution candidate column checked"
+    }
+  ],
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+    "bytes": 224567,
+    "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+    "access": "direct original candidate table; five rows read independently"
+  },
+  "cecPublic": {
+    "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=001&dataLevel=A&dataType=tickets&deptCode=000&legisId=N1&liCode=0000&prvCode=03&subjectId=N0&themeId=040a6f261826dc8c7f3a8c15c679e4ef&typeId=ELC",
+    "observed": "7 districts, all five identity/vote/elected rows exact; all 59 incumbent cells blank including known incumbents; not interpreted as no"
+  },
+  "cecMirror": {
+    "repository": "MISNUK/CECDataSet",
+    "blob": "64d71ed196b6a9d314c141b74f13becf5600fafe",
+    "observed": "existing formal reconciled five raw incumbent=false; no modification to raw source"
+  },
+  "contemporary": {
+    "url": "https://groups.google.com/g/tw.bbs.soc.politics.dpp/c/RB4BwYRGVd8",
+    "date": "1996-03-22",
+    "title": "台北縣國代候選人與總統選舉互動關係",
+    "author": "中央社記者黃旭昇台北縣二十二日電",
+    "access": "完整转载文章公开索引可逐行读取（第3条完整L179–244）；直接HTTP429，无HTML字节哈希；非原中央社档案。",
+    "observed": "同期报道明确五名为参选国代新人，并区分现任者；林豔玲为同号林艷玲异体。报道全县现任十一人为当时报载，与正式逐人13有异，不采用汇总。"
+  },
+  "partyCorroboration": {
+    "url": "https://www.greenparty.org.tw/about/",
+    "observed": "1996年建党，原名綠色本土清新黨；仅旁证，党建立日期本身不证明个体非现任。"
+  },
+  "records": [
+    {
+      "districtCode": "03|001|02",
+      "number": 5,
+      "name": "林艷玲",
+      "gender": "女",
+      "party": "綠色本土清新黨",
+      "votes": 9735,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "document": 0,
+      "occupation": "商",
+      "experience": "復興商工美工科畢；水晶唱片及索引有聲出版負責人；410教育改造聯盟、原住民族權利促進會盟員",
+      "pressName": "林豔玲",
+      "nccuRow": [
+        "臺北縣第二選區",
+        "林艷玲",
+        "05",
+        "F",
+        1964,
+        "綠色本土清新黨",
+        9735,
+        "3.93%",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "districtCode": "03|001|03",
+      "number": 3,
+      "name": "張淑玫",
+      "gender": "女",
+      "party": "綠色本土清新黨",
+      "votes": 13694,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "document": 1,
+      "occupation": "教",
+      "experience": "崔媽媽租屋服務中心義工、無住屋者組織委員、都市改革組織秘書長及兼任講師",
+      "pressName": "張淑玫",
+      "nccuRow": [
+        "臺北縣第三選區",
+        "張淑玫",
+        "03",
+        "F",
+        1968,
+        "綠色本土清新黨",
+        13694,
+        "5.36%",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "districtCode": "03|001|04",
+      "number": 2,
+      "name": "陳豐惠",
+      "gender": "女",
+      "party": "綠色本土清新黨",
+      "votes": 4196,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "document": 1,
+      "occupation": "母語運動工作者",
+      "experience": "廣播電視科畢、台灣文藝編輯、台語文社指導老師、台文工作與教育",
+      "pressName": "陳豐惠",
+      "nccuRow": [
+        "臺北縣第四選區",
+        "陳豐惠",
+        "02",
+        "F",
+        1968,
+        "綠色本土清新黨",
+        4196,
+        "1.9%",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "districtCode": "03|001|06",
+      "number": 2,
+      "name": "廖瑞銘",
+      "gender": "男",
+      "party": "綠色本土清新黨",
+      "votes": 3655,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "document": 2,
+      "occupation": "教",
+      "experience": "中國文化大學史學研究所博士、各校講師、靜宜大學專任副教授、台灣通訊共同發行人",
+      "pressName": "廖瑞銘",
+      "nccuRow": [
+        "臺北縣第六選區",
+        "廖瑞銘",
+        "02",
+        "M",
+        1955,
+        "綠色本土清新黨",
+        3655,
+        "2.56%",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "districtCode": "03|001|07",
+      "number": 4,
+      "name": "王榮璋",
+      "gender": "男",
+      "party": "綠色本土清新黨",
+      "votes": 3077,
+      "elected": false,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": false,
+      "document": 2,
+      "occupation": "社會服務",
+      "experience": "伊甸殘障福利基金會公關主任、現代社會福利協會常務理事、台北市社會福利推動小組執行長、殘障聯盟常務理事",
+      "pressName": "王榮璋",
+      "nccuRow": [
+        "臺北縣第七選區",
+        "王榮璋",
+        "04",
+        "M",
+        1964,
+        "綠色本土清新黨",
+        3077,
+        "1.66%",
+        "N",
+        "N"
+      ]
+    }
+  ],
+  "decision": "仅五个当届非现任身份；其余41项身份未知与原三个真实任务保留。无票/席次/地理/推荐变更。"
+}
