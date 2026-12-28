@@ -1,0 +1,846 @@
+{
+  "schemaVersion": 1,
+  "kind": "five-closed-narrow-actual-adoption-receipt-delta",
+  "operation": "append five previously absent PR numbers after actual next generated compatibility; no duplicate",
+  "basePublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+  "expectedBaselineNextLedgerCount": 358,
+  "expectedReceiptCount": 363,
+  "expectedVerifiedIncrement": 5,
+  "netNewData": 0,
+  "netNewMap": 0,
+  "netNewTasks": 0,
+  "proofPath": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+  "proofBlob": "9ce5ecce88bdbf6afdecb874eab8276d66772710",
+  "actualUniqueRemainingKeys": [
+    "378d2370301ce213e9937bec",
+    "322602f11cfbcfcc7bf6a9e8",
+    "f7f02916cdfd56629d0bcfd9",
+    "0026b7bda4aae685d934b927",
+    "7328207c1c6e0ffe5e53893a",
+    "7570deedc56baf8cae43942c",
+    "f800a7a2451dff61509f56cb",
+    "1edbb938791c2e304d39eeda",
+    "94c44b727f8c5600500e9200",
+    "a416db8e3863812205cc82b5",
+    "bf7d8d7cff47dc0ff239ffd9",
+    "f8e86336e4c79d17f71592dc",
+    "13622ea4cec0a1fe1bec2576",
+    "1af1844eb0e11b9f2e690fdc",
+    "1ecf1bce6ac2c4c2319aa6d3",
+    "87748e0b3a434beaba5c87c0",
+    "e4f214976018b58fe216d2c7"
+  ],
+  "receipts": [
+    {
+      "number": 607,
+      "head": "00f67c7e382694682b96f23a68b5844c6e9b8e11",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261229-closed-607-penghu-actual-published-adoption",
+      "reviewedAtMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:607:original-delivery"
+      ],
+      "remaining": [
+        "378d2370301ce213e9937bec",
+        "322602f11cfbcfcc7bf6a9e8"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261211-1990-penghu-township-electorates.md",
+          "kind": "evidence",
+          "blob": "31aebe744c03dd7d0737aea477f4e952fc596352"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-township-electorates/evidence.json",
+          "kind": "evidence",
+          "blob": "e058b313dd4c48e3b712ae08cf2f89048a734f87"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-township-electorates/verify.py",
+          "kind": "evidence",
+          "blob": "4e367ed93d75cedace4b41e78995b5b7b7101a4a"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "kind": "runtime",
+          "blob": "f9620709134b8d80713b65a862e17d4f93ce7c6f"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "kind": "production",
+          "blob": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "kind": "production",
+          "blob": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        },
+        {
+          "path": "sources/history-expansion/penghu-1990-review.json",
+          "kind": "production",
+          "blob": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "9ce5ecce88bdbf6afdecb874eab8276d66772710"
+        }
+      ],
+      "review": {
+        "scope": "1990 county and three towns registered voters, four actual displayed fields; three other town values not filled",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualFields": 4,
+        "actualPublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "actualLivePagesRun": 52337709725,
+        "actualLiveVerifyRun": 52337712345,
+        "sourceScanFreshHashExact": true,
+        "sourceOriginalFieldEvidenceReviewedFromFixedPR": true,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+        "retainedTaskKeys": 2
+      },
+      "exclusions": [
+        "Previously adopted formal fields only; no new vote/map/gap counts, no closure/freeze, no legal boundary inference.",
+        "Only directly attributable fixed research fields; grouped other tasks remain exact current queue; later other research identity corrections not attributed here."
+      ],
+      "release": {
+        "releasePR": 1427,
+        "mergeSha": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "pagesRun": 52337709725,
+        "verifyLiveRun": 52337712345
+      },
+      "releasePending": true
+    },
+    {
+      "number": 608,
+      "head": "cb35afda14d6f2437d34ab4d5ac1b8845bd4bc5b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261229-closed-608-penghu-actual-published-adoption",
+      "reviewedAtMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:608:original-delivery"
+      ],
+      "remaining": [
+        "f7f02916cdfd56629d0bcfd9",
+        "322602f11cfbcfcc7bf6a9e8"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261211-1990-penghu-township-incumbency.md",
+          "kind": "evidence",
+          "blob": "b12facf3a3697adc5b32dc667419fb7d9ee325e7"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-township-incumbency/evidence.json",
+          "kind": "evidence",
+          "blob": "673bf1eacee8276ff33f97a03a93b905228bd94f"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-township-incumbency/verify.py",
+          "kind": "evidence",
+          "blob": "5acbb4d61f2fff7edae4aa7804401de2f8130619"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "kind": "runtime",
+          "blob": "f9620709134b8d80713b65a862e17d4f93ce7c6f"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "kind": "production",
+          "blob": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "kind": "production",
+          "blob": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        },
+        {
+          "path": "sources/history-expansion/penghu-1990-review.json",
+          "kind": "production",
+          "blob": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "9ce5ecce88bdbf6afdecb874eab8276d66772710"
+        }
+      ],
+      "review": {
+        "scope": "1990 Xiyu/Wang'an/Qimei 5 actual incumbent flags only",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualFields": 5,
+        "actualPublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "actualLivePagesRun": 52337709725,
+        "actualLiveVerifyRun": 52337712345,
+        "sourceScanFreshHashExact": true,
+        "sourceOriginalFieldEvidenceReviewedFromFixedPR": true,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+        "retainedTaskKeys": 2
+      },
+      "exclusions": [
+        "Previously adopted formal fields only; no new vote/map/gap counts, no closure/freeze, no legal boundary inference.",
+        "Only directly attributable fixed research fields; grouped other tasks remain exact current queue; later other research identity corrections not attributed here."
+      ],
+      "release": {
+        "releasePR": 1427,
+        "mergeSha": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "pagesRun": 52337709725,
+        "verifyLiveRun": 52337712345
+      },
+      "releasePending": true
+    },
+    {
+      "number": 609,
+      "head": "56280100b20e45dcfe8a7c9fdd365c34151c3c5c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261229-closed-609-penghu-actual-published-adoption",
+      "reviewedAtMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:609:original-delivery"
+      ],
+      "remaining": [
+        "f7f02916cdfd56629d0bcfd9",
+        "322602f11cfbcfcc7bf6a9e8",
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "1edbb938791c2e304d39eeda",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "f8e86336e4c79d17f71592dc"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261211-1990-1994-penghu-huxi-baisha.md",
+          "kind": "evidence",
+          "blob": "2cd775bfee66267a8e15c1e052a00d66bf44d8e7"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+          "kind": "evidence",
+          "blob": "09f92301e08fbf8249347b766a14cf6d8a34bfbf"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/verify.py",
+          "kind": "evidence",
+          "blob": "9cc6522c196e88d6cd6691852c5aca78dd238676"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "009a83b1eb5f454a064253db7eee518396a32f02"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "kind": "runtime",
+          "blob": "f9620709134b8d80713b65a862e17d4f93ce7c6f"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json",
+          "kind": "production",
+          "blob": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+          "kind": "production",
+          "blob": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd"
+        },
+        {
+          "path": "sources/history-expansion/penghu-1990-review.json",
+          "kind": "production",
+          "blob": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea"
+        },
+        {
+          "path": "history-query-cache.js",
+          "kind": "runtime",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "kind": "production",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "9ce5ecce88bdbf6afdecb874eab8276d66772710"
+        }
+      ],
+      "review": {
+        "scope": "1990 Huxi/Baisha five actual incumbent flags plus 1994 Li Chunqi flag and four Huxi/Baisha turnout statistics; Huxi invalid182 derived, not directly printed",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualFields": 10,
+        "actualPublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "actualLivePagesRun": 52337709725,
+        "actualLiveVerifyRun": 52337712345,
+        "sourceScanFreshHashExact": true,
+        "sourceOriginalFieldEvidenceReviewedFromFixedPR": true,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+        "retainedTaskKeys": 11
+      },
+      "exclusions": [
+        "Previously adopted formal fields only; no new vote/map/gap counts, no closure/freeze, no legal boundary inference.",
+        "Only directly attributable fixed research fields; grouped other tasks remain exact current queue; later other research identity corrections not attributed here.",
+        "Huxi invalid182 is derived from verified cast6870 and valid6688, not printed source; white sand issued4958 vs cast4957 preserved."
+      ],
+      "release": {
+        "releasePR": 1427,
+        "mergeSha": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "pagesRun": 52337709725,
+        "verifyLiveRun": 52337712345
+      },
+      "releasePending": true
+    },
+    {
+      "number": 610,
+      "head": "c6d2ea356d22c438f82fcdbf1018b8faa754a5aa",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261229-closed-610-penghu-actual-published-adoption",
+      "reviewedAtMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:610:original-delivery"
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "87748e0b3a434beaba5c87c0",
+        "e4f214976018b58fe216d2c7"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261211-1994-penghu-four-town-incumbents.md",
+          "kind": "evidence",
+          "blob": "d9fb24db289129086e654276146920bc64f43786"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+          "kind": "evidence",
+          "blob": "237c8daf8139d7337182a2b98df882e3dccd10b7"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/verify.py",
+          "kind": "evidence",
+          "blob": "cba71e42f3b50629253ed36d1d4f1587e08d88ca"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea"
+        },
+        {
+          "path": "history-query-cache.js",
+          "kind": "runtime",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "kind": "production",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "9ce5ecce88bdbf6afdecb874eab8276d66772710"
+        }
+      ],
+      "review": {
+        "scope": "1994 four towns five actual poll-day incumbent flags; prior other sources separate",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualFields": 5,
+        "actualPublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "actualLivePagesRun": 52337709725,
+        "actualLiveVerifyRun": 52337712345,
+        "sourceScanFreshHashExact": true,
+        "sourceOriginalFieldEvidenceReviewedFromFixedPR": true,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+        "retainedTaskKeys": 9
+      },
+      "exclusions": [
+        "Previously adopted formal fields only; no new vote/map/gap counts, no closure/freeze, no legal boundary inference.",
+        "Only directly attributable fixed research fields; grouped other tasks remain exact current queue; later other research identity corrections not attributed here."
+      ],
+      "release": {
+        "releasePR": 1427,
+        "mergeSha": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "pagesRun": 52337709725,
+        "verifyLiveRun": 52337712345
+      },
+      "releasePending": true
+    },
+    {
+      "number": 611,
+      "head": "3f8af0c45d282f64d6bb91fbc757f716ba0dfd72",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261229-closed-611-penghu-actual-published-adoption",
+      "reviewedAtMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:611:original-delivery"
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "f800a7a2451dff61509f56cb",
+        "94c44b727f8c5600500e9200",
+        "f8e86336e4c79d17f71592dc"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261211-1994-penghu-baisha-incumbents.md",
+          "kind": "evidence",
+          "blob": "5d1a3edd6fd28d791fb720d73f80eda751f30cae"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-baisha-poll-day-incumbents/evidence.json",
+          "kind": "evidence",
+          "blob": "65a1bb36f91ceacb2fd67fd6648355a615721b53"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-baisha-poll-day-incumbents/verify.py",
+          "kind": "evidence",
+          "blob": "68f5838420e7e39f86fb466a4c3e7962e6482f00"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea"
+        },
+        {
+          "path": "history-query-cache.js",
+          "kind": "runtime",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+        },
+        {
+          "path": "assets/opencc.js",
+          "kind": "runtime",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-council-supplement.json",
+          "kind": "production",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "9ce5ecce88bdbf6afdecb874eab8276d66772710"
+        }
+      ],
+      "review": {
+        "scope": "1994 Baisha Song Guojin and Zheng Yingzhi two actual non-incumbent flags only",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "taskDelta": 0,
+        "actualFields": 2,
+        "actualPublishedMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "actualLivePagesRun": 52337709725,
+        "actualLiveVerifyRun": 52337712345,
+        "sourceScanFreshHashExact": true,
+        "sourceOriginalFieldEvidenceReviewedFromFixedPR": true,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed607-611-penghu-township-actual-adoption-proof.json",
+        "retainedTaskKeys": 6
+      },
+      "exclusions": [
+        "Previously adopted formal fields only; no new vote/map/gap counts, no closure/freeze, no legal boundary inference.",
+        "Only directly attributable fixed research fields; grouped other tasks remain exact current queue; later other research identity corrections not attributed here."
+      ],
+      "release": {
+        "releasePR": 1427,
+        "mergeSha": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+        "pagesRun": 52337709725,
+        "verifyLiveRun": 52337712345
+      },
+      "releasePending": true
+    }
+  ]
+}
