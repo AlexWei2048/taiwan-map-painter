@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "contestId": "1998-township:新竹县:regional:尖石乡",
+  "electionDate": "1998-01-24",
+  "oldEvidencePath": "sources/history-1998-jianshi-township-recount-20261204.json",
+  "oldEvidenceBlob": "0e92dd09f22ad09321bdf92a26db354d565eae66",
+  "researchPRs": [
+    413,
+    582
+  ],
+  "decidedDate": "1998-10-20",
+  "case": "臺灣高等法院87年度選上字第1號",
+  "caseFinal": true,
+  "originalProclamation": {
+    "date": "1998-01-31",
+    "documentNumber": "八七新縣選一字第二六九號"
+  },
+  "original": {
+    "registeredVoters": 5301,
+    "ballotsCast": 3879,
+    "validVotes": 3781,
+    "invalidVotes": 98,
+    "rows": [
+      [
+        1,
+        "曾效忠",
+        1424,
+        true
+      ],
+      [
+        2,
+        "謝應隆",
+        935,
+        false
+      ],
+      [
+        3,
+        "江瑞乾",
+        1422,
+        false
+      ]
+    ]
+  },
+  "judicial": {
+    "status": "final-court-partial-not-reproclaimed",
+    "rows": [
+      [
+        1,
+        "曾效忠",
+        1422,
+        false
+      ],
+      [
+        2,
+        "謝應隆",
+        931,
+        null
+      ],
+      [
+        3,
+        "江瑞乾",
+        1423,
+        null
+      ]
+    ],
+    "validVotes": null,
+    "invalidVotes": null,
+    "newWinnerAnnouncement": null,
+    "originalWinnerInvalidated": true,
+    "firstInstanceThirdCandidateVotes": 931,
+    "formalFullResultVerified": false,
+    "originalStatisticsOnly": true,
+    "thirdCandidateDecision": {
+      "candidacyId": "1998-township:新竹县:regional:尖石乡:2",
+      "ballotNumber": 2,
+      "name": "謝應隆",
+      "initialVotes": 935,
+      "priorRuntimeVotes": null,
+      "finalCourtVotes": 931,
+      "originalValueRetained": true,
+      "sourceBasis": "判决理由四逐字记载既有一审931票维持到终局；非从票数总计、他人票数或原先算术推导反推",
+      "winnerStatus": null
+    }
+  },
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf",
+      "meeting": 250,
+      "bytes": 446385,
+      "sha256": "822d24ed41778ffea3144e7ce89f2edc7cccc17d5e8da516d3506f8c2ba5206d",
+      "pdfPages": [
+        5,
+        6,
+        13
+      ],
+      "printedPages": [
+        151,
+        152,
+        159
+      ],
+      "freshRetrieval": true,
+      "locator": "第5案：p5案由；p6二审十九争议票勘验，江1423、曾1422，曾当选无效确定；县政府八七府民行字第128801号函解除职务；p13重行审定决议。第5页背景初次票有自身异文，不取代独立原票。",
+      "newPageImageReview": {
+        "date": "2026-12-28",
+        "pdfPages": [
+          6,
+          13
+        ],
+        "printedPages": [
+          152,
+          159
+        ],
+        "actualOfficialFirstInstanceThirdVotes": 931,
+        "finalCandidate1Votes": 1422,
+        "finalCandidate3Votes": 1423,
+        "finalThirdVotesNotRepeated": true,
+        "decision": "依法院确定事实重新审定并在必要时撤销及重新公告",
+        "retainedOCRWarning": "检索文字层可能误作1433；第152页图明确1423"
+      }
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf",
+      "meeting": 278,
+      "bytes": 420553,
+      "sha256": "b59d3c96d63d06885e4aa9f17809b3443e049213f4c6833aa131e531684138bc",
+      "pdfPages": [
+        12
+      ],
+      "printedPages": [
+        146
+      ],
+      "freshRetrieval": true,
+      "locator": "原PDF文字层明确江1423、曾1422、原判无效确定；页面搜索摘要误作平票，勿采。"
+    },
+    {
+      "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TPHV%2C87%2C%E9%81%B8%E4%B8%8A%2C1%2C19981020%2C1",
+      "freshRetrieval": false,
+      "httpStatus": 503,
+      "locator": "官方司法院直接域未获取，具体本轮尝试见latestAttempt；原CEC画像及公开全文另列。",
+      "latestAttempt": {
+        "date": "2026-12-28",
+        "access": "direct official domain not retrievable via web source; no new bytes or scanned judgment claimed"
+      }
+    },
+    {
+      "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd10",
+      "freshRetrieval": false,
+      "httpStatus": 403,
+      "locator": "上一轮直接链接失败且旧#413指纹存档；本轮重新取得公开全文之理由四，见latestAttempt。",
+      "latestAttempt": {
+        "date": "2026-12-28",
+        "access": "direct full judicial text actually read through public web source, no fresh raw HTML bytes",
+        "textSource": "司法院法令判解系统；臺灣高等法院民事裁判書彙編87年第4冊3165–3198頁",
+        "locator": "理由四，页面全文 L313；结论说明不得上诉 L320",
+        "conclusionPhrase": "謝應隆之有效票仍為原審所認定之九三一票",
+        "thirdVotes": 931,
+        "candidate1Final": 1422,
+        "candidate3Final": 1423,
+        "notIndependentOfOtherCourtMirror": true
+      },
+      "freshTextReview": true
+    },
+    {
+      "url": "https://lawbot.tw/judgment/AAAB_87_%E9%81%B8%E4%B8%8A_1_19981020_1",
+      "freshRetrieval": false,
+      "access": "web source full judicial text actually read in search result, direct page condensed; no new raw bytes",
+      "locator": "臺灣高等法院87年度選上字第1號全文，理由四及1998-10-20结语不得上诉；与LawPlayer全文同一裁判，不计两个独立法源",
+      "thirdVotes": 931,
+      "candidate1Final": 1422,
+      "candidate3Final": 1423,
+      "notIndependentOfOtherCourtMirror": true,
+      "freshTextReview": true
+    }
+  ],
+  "limits": [
+    "终审理由四已实际重阅同判决两个公开全文转载，明确第三票仍为一审931；官方司法院域未取得原始网页/扫描，非两个独立法源。CEC第250次原PDF图交叉确认一审931、终审其余两票及重审决议。仍不把旧算术推导认作终审全乡正式有效/无效统计。",
+    "法院已确定原曾当选无效，CEC命重行审定；县志任职线索不能代替新公告，江新当选null。",
+    "原始投票人数、选举人和初次投票率仍有原件，现行显示必须标初次统计，不倒推出终审全部有效/无效。",
+    "不回写下级村/投开票所，不利用3人票求终审统计或推断新当选，非补选。"
+  ],
+  "priorPartialPath": "sources/history-1998-jianshi-township-final-partial-20261226.json",
+  "priorPartialBlob": "56f1c86e71cf64299a083cd5637fb5e55e5ab9a3",
+  "candidateBase": "95ebae23eae5e3a4aa373abc9873cba18792a29f"
+}

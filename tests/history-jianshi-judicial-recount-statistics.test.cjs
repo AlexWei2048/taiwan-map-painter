@@ -26,4 +26,7 @@ assert.deepEqual(accepted.judicial.rows.map(x=>x[2]),[1422,null,1423]);
 assert.equal(accepted.judicial.validVotes,null);assert.equal(accepted.judicial.invalidVotes,null);
 assert.equal(accepted.judicial.firstInstanceThirdCandidateVotes,931);
 assert.equal(accepted.judicial.formalFullResultVerified,false);
+const refreshed=require('../sources/history-1998-jianshi-township-final-third-vote-20261228.json');
+assert.deepEqual(refreshed.judicial.rows.map(x=>x[2]),[1422,931,1423]);
+assert.equal(refreshed.judicial.validVotes,null);assert.equal(refreshed.judicial.invalidVotes,null);assert.equal(refreshed.judicial.newWinnerAnnouncement,null);assert.equal(refreshed.judicial.formalFullResultVerified,false);
 console.log('PASS: original opening and old arithmetic reconstruction preserved; narrow final court facts kept separate');

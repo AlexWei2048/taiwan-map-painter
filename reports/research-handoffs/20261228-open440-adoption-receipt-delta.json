@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "kind": "pr-adoption-receipt-delta",
+  "baseLedger": {
+    "commit": "a6b9bd8b8b9b823619128ab5760d4284d06a21f6",
+    "receiptCount": 348,
+    "existingMatchingPR440": 0
+  },
+  "candidate": {
+    "head": "9187d1f44ce4a4a5a7603d2122f2defe9330548f",
+    "tree": "c2a162138913b4bd318f92c4c616d56fcf094319",
+    "parent": "b4aea58af2f5941f7f7f52d71b35563fe5f4d53f"
+  },
+  "operation": "append-one-if-no-current-matching-number-head-scope; rebase dependency blob hashes after actual compatibility replay; never count actual adoption until release online",
+  "actualAdoptionDelta": 0,
+  "potentialAdoptionReceiptDelta": 1,
+  "prFiles": [
+    {
+      "path": "reports/research-handoffs/20261208-taitung-1999-2000-council-evidence.md",
+      "prBlob": "6df7c95346169cc822ca9da954fd5f640a547b40",
+      "currentBlob": "6df7c95346169cc822ca9da954fd5f640a547b40",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+      "prBlob": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988",
+      "currentBlob": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+      "prBlob": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539",
+      "currentBlob": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/2000-d10-poll-date-replay.json",
+      "prBlob": "116d0390c5754afd989747dcde0859dd50c04ff2",
+      "currentBlob": "116d0390c5754afd989747dcde0859dd50c04ff2",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
+      "prBlob": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+      "currentBlob": "7c43a74162a1c5b25834092581e7ce053eb62ba5",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/raw/cec-meeting-271.pdf",
+      "prBlob": "2bde702873682f80516ee47f9f71eb9fd35f08f2",
+      "currentBlob": "2bde702873682f80516ee47f9f71eb9fd35f08f2",
+      "exact": true,
+      "status": "binary GitHub directory metadata verified"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify-poll-date-replay.py",
+      "prBlob": "ceb721f8000775337b6271f1f37e7a30fafcf60d",
+      "currentBlob": "ceb721f8000775337b6271f1f37e7a30fafcf60d",
+      "exact": true,
+      "status": "read"
+    },
+    {
+      "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify.py",
+      "prBlob": "fc6d801d9f33c4afd30372f121ec8bcd1273101c",
+      "currentBlob": "fc6d801d9f33c4afd30372f121ec8bcd1273101c",
+      "exact": true,
+      "status": "read"
+    }
+  ],
+  "receipt": {
+    "number": 440,
+    "head": "9128ea69dbd01c1e58d05417fd60905bb246d369",
+    "reviewActor": "dot",
+    "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+    "reviewId": "20261228-open440-taitung2000-council-archive-two-links-bounded-adoption",
+    "reviewedAtMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+    "scope": "data",
+    "disposition": "verified",
+    "githubStateAtReview": "open",
+    "classification": "bounded_candidate_scope_pending_protected_release",
+    "closureApproved": false,
+    "freezeApproved": false,
+    "taskKeys": [
+      "by:council:2000-04-08:台东县:10#tickets",
+      "by:council:1999-06-26:台东县:2#tickets",
+      "village:by:council:2000-04-08:台东县:10",
+      "village:by:council:1999-06-26:台东县:2"
+    ],
+    "remaining": [
+      "by:council:2000-04-08:台东县:10#tickets",
+      "by:council:1999-06-26:台东县:2#tickets",
+      "village:by:council:2000-04-08:台东县:10",
+      "village:by:council:1999-06-26:台东县:2"
+    ],
+    "retainedTaskKeys": [
+      "by:council:2000-04-08:台东县:10#tickets",
+      "by:council:1999-06-26:台东县:2#tickets",
+      "village:by:council:2000-04-08:台东县:10",
+      "village:by:council:1999-06-26:台东县:2"
+    ],
+    "proof": "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json",
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "production",
+        "path": "assets/history-by-elections.json",
+        "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+      },
+      {
+        "kind": "production",
+        "path": "sources/history-by-election-gazette-returns.json",
+        "blob": "538353c67e70e63df861da610cd8e65530e77cd0"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-by-election-core.js",
+        "blob": "97e4bb674d9150e1ffc5c8509a582a587ad0b7a2"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-by-election-ui.js",
+        "blob": "aefa42414885910efdadca5fceb248dee623e381"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-loader.js",
+        "blob": "bca42fef55475ffed8722b1580870a3777df2e2d"
+      },
+      {
+        "kind": "runtime",
+        "path": "index.html",
+        "blob": "69fb57a9eacc4180698ee27a9698abd14891d639"
+      },
+      {
+        "kind": "runtime",
+        "path": "map-v60.html",
+        "blob": "4be6bc8ec5f7b1707e6cd48e1c3e05177bd62e55"
+      },
+      {
+        "kind": "runtime",
+        "path": "tests/helpers/legislative-original-notices.cjs",
+        "blob": "def41cb8a50c122e815a3166ff0621a229b3c72d"
+      },
+      {
+        "kind": "runtime",
+        "path": "tests/history-by-election-440-archive-witness-links.test.cjs",
+        "blob": "32e7601a0c98ebb7d882df6b949bfd0aed444539"
+      },
+      {
+        "kind": "runtime",
+        "path": "tests/history-by-election-core.test.cjs",
+        "blob": "cbe5687c808ca80de05faf2cfb8f61a794ccb8d8"
+      },
+      {
+        "kind": "runtime",
+        "path": "tests/history-by-election-yilan2012-notice-links.test.cjs",
+        "blob": "b481ed50378fd8892a9c42e9676b1746a87fe96a"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json",
+        "blob": "2a4cc462adae68170f2872758a92ccfd717eea76"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/by-election-backfill-queue.json",
+        "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/village-by-election-queue.json",
+        "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261208-taitung-1999-2000-council-evidence.md",
+        "blob": "6df7c95346169cc822ca9da954fd5f640a547b40"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+        "blob": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+        "blob": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/2000-d10-poll-date-replay.json",
+        "blob": "116d0390c5754afd989747dcde0859dd50c04ff2"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
+        "blob": "7c43a74162a1c5b25834092581e7ce053eb62ba5"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/raw/cec-meeting-271.pdf",
+        "blob": "2bde702873682f80516ee47f9f71eb9fd35f08f2"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify-poll-date-replay.py",
+        "blob": "ceb721f8000775337b6271f1f37e7a30fafcf60d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify.py",
+        "blob": "fc6d801d9f33c4afd30372f121ec8bcd1273101c"
+      }
+    ],
+    "review": {
+      "scope": "2000台东第10区候选人胡振英归档旧站HTML注释两同源原件（非正式公告）真实可读链接；1999台东第2区张清忠既有正式具名结果不动，不重复计入；未验证初始正式当选、完整票表、号次、推荐、现任、统计或几何。",
+      "netNew": 0,
+      "taskDelta": 0,
+      "sourceLinkNewCandidateIncrement": 2,
+      "sourceScopeNewCandidateIncrement": 1,
+      "independentSourceCount": 1,
+      "originalArchiveFilesExact": 8,
+      "originalArchiveFilesTotal": 8,
+      "originalArchiveBinaryVerification": "Git tree metadata exact, not re-downloaded",
+      "actualAdoptionPending": true,
+      "currentCandidate": "9187d1f44ce4a4a5a7603d2122f2defe9330548f",
+      "candidateTests": {
+        "passed": 72,
+        "failed": 0,
+        "native": true
+      },
+      "candidateContestCount": 173,
+      "changedContestIds": [
+        "by:council:2000-04-08:台东县:10"
+      ],
+      "retainedTaskKeys": 4,
+      "archiveDownloads": [
+        {
+          "bytes": 31563,
+          "sha256": "1015e57f289b4d5515f9069b2de965e6404ee905ddf2e0f496c5607a58d993c7"
+        },
+        {
+          "bytes": 31536,
+          "sha256": "392f8beac9897d531c8bfef4414f961fde7b959e32c4270475f9deaf27051542"
+        }
+      ]
+    },
+    "exclusions": [
+      "两快照同一县议会网站，不得计成两个独立来源。HTML注释非公开渲染正式任期表，外层示例届次有冲突；不裁定胡振英正式当选。",
+      "D10 formal winner, complete nominee returns, ballots, number, recommendation, election-day incumbency, statistics and boundary remain missing; D2 retained complete result/identity/geography tasks. 两地村里队列保留，不另造任务。",
+      "1998/2002定期选举不同，不能跨届迁票或推定身份。",
+      "本范围仅候选验收；只有保护通过、正式部署、实际线上双链接与原字段核验后才计实际采用；不授权关单、冻结或独立发布。"
+    ],
+    "releasePending": {
+      "candidateHead": "9187d1f44ce4a4a5a7603d2122f2defe9330548f",
+      "status": "no-ref-candidate-pending-serial-integration-protection-deployment-online-verification"
+    }
+  }
+}

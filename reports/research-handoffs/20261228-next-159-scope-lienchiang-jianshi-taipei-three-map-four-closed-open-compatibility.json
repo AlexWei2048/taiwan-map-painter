@@ -1,0 +1,2664 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact four-scope historical adoption and compatibility of 348 prior receipts with final six-area production no-ref candidate. No formal generated/online claim.",
+  "baselineCommit": "b4aea58af2f5941f7f7f52d71b35563fe5f4d53f",
+  "baselineTree": "5480908adc8939d1a2395e47896e90a4c61c43e0",
+  "candidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+  "candidateTree": "084d46cc8848e579e26f1bb6f07445e2fb753c1a",
+  "baselineLedgerBlob": "0717e36fcc5bab29c7c13157160d4542a061badc",
+  "counts": {
+    "old": 348,
+    "valid": 184,
+    "affected": 159,
+    "untouched": 25,
+    "stale": 164,
+    "plannedNew": 4,
+    "expectedAfterGeneration": 352,
+    "newRealKeys": 24
+  },
+  "affected": [
+    {
+      "number": 323,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 347,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 620,
+      "changed": [
+        {
+          "path": "history-core.js",
+          "old": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "new": "18febda1071ddfc1c618cb754fee35c2b81cf2fb"
+        }
+      ]
+    },
+    {
+      "number": 624,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 627,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 600,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 313,
+      "changed": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        }
+      ]
+    },
+    {
+      "number": 319,
+      "changed": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        }
+      ]
+    },
+    {
+      "number": 320,
+      "changed": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 358,
+      "changed": [
+        {
+          "path": "history-core.js",
+          "old": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "new": "18febda1071ddfc1c618cb754fee35c2b81cf2fb"
+        },
+        {
+          "path": "history-2022.js",
+          "old": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4",
+          "new": "f72e697434e012428aad40039a205ec76f91fdd6"
+        }
+      ]
+    },
+    {
+      "number": 361,
+      "changed": [
+        {
+          "path": "history-core.js",
+          "old": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "new": "18febda1071ddfc1c618cb754fee35c2b81cf2fb"
+        },
+        {
+          "path": "history-2022.js",
+          "old": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4",
+          "new": "f72e697434e012428aad40039a205ec76f91fdd6"
+        }
+      ]
+    },
+    {
+      "number": 363,
+      "changed": [
+        {
+          "path": "history-core.js",
+          "old": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "new": "18febda1071ddfc1c618cb754fee35c2b81cf2fb"
+        },
+        {
+          "path": "history-2022.js",
+          "old": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4",
+          "new": "f72e697434e012428aad40039a205ec76f91fdd6"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "05c526ee6417efabb09b9e1a89edc1ce2eb762ef",
+          "new": "920a17d258eeb3718a02a72c7e0e1f608e43041a"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "af54f6464f81827a2cad1ce534078f9d3df75e3d",
+          "new": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "05c526ee6417efabb09b9e1a89edc1ce2eb762ef",
+          "new": "920a17d258eeb3718a02a72c7e0e1f608e43041a"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "af54f6464f81827a2cad1ce534078f9d3df75e3d",
+          "new": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198"
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "changed": [
+        {
+          "path": "history-village-core.js",
+          "old": "05c526ee6417efabb09b9e1a89edc1ce2eb762ef",
+          "new": "920a17d258eeb3718a02a72c7e0e1f608e43041a"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "af54f6464f81827a2cad1ce534078f9d3df75e3d",
+          "new": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        }
+      ]
+    },
+    {
+      "number": 261,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        }
+      ]
+    },
+    {
+      "number": 262,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        }
+      ]
+    },
+    {
+      "number": 265,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        }
+      ]
+    },
+    {
+      "number": 266,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        }
+      ]
+    },
+    {
+      "number": 650,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 259,
+      "changed": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "changed": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "changed": [
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "5fcebe98811c962d9ce92edd3f15f648974e3cc5",
+          "new": "17f8b053ca25e9ec7bbcd8a131bbd97af1c08dbc"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "74b5b85c2c50d4513d74846dfa5d9ef3195f3c51",
+          "new": "2686d55bdac14a037457a573a27447a79f2c2ba7"
+        },
+        {
+          "path": "index.html",
+          "old": "c7d3d550ac91c49610c2716db51c5ecd73288fde",
+          "new": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5"
+        }
+      ]
+    },
+    {
+      "number": 232,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 325,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 326,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 327,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 329,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 540,
+      "changed": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+          "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "new": "aefa42414885910efdadca5fceb248dee623e381"
+        }
+      ]
+    },
+    {
+      "number": 180,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        }
+      ]
+    },
+    {
+      "number": 191,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        }
+      ]
+    },
+    {
+      "number": 299,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        }
+      ]
+    },
+    {
+      "number": 300,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        }
+      ]
+    },
+    {
+      "number": 302,
+      "changed": [
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+          "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+        }
+      ]
+    },
+    {
+      "number": 119,
+      "changed": [
+        {
+          "path": "history-jianshi-recount.js",
+          "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+          "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "31c87190624134c9dc91761cb574ab342d393187",
+          "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    371,
+    572,
+    615,
+    619,
+    887,
+    350,
+    104,
+    203,
+    155,
+    156,
+    97,
+    102,
+    212,
+    215,
+    205,
+    207,
+    208,
+    209,
+    210,
+    162,
+    200,
+    163,
+    202,
+    198
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "actualCandidateTreeDiff": {
+    "assets/history-by-elections.json": {
+      "old": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+      "new": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+    },
+    "assets/village-elections/2005-council-regional/10001.json": {
+      "old": "9781d2157c97b6edbda06f5438b6ee6a28f9abec",
+      "new": "6c8403cef1ea7135fefc078c49d1082762cc8e54"
+    },
+    "assets/village-geography.json": {
+      "old": "4fcf01b1d9f706950c3e027ce444b3a152ddf49b",
+      "new": "d563d4a3804d973e07061bdbe61bb1686673b7dc"
+    },
+    "history-2022.js": {
+      "old": "e7e0ce156f88bc446583c6dd5e7cc00e3a4845d4",
+      "new": "f72e697434e012428aad40039a205ec76f91fdd6"
+    },
+    "history-by-election-core.js": {
+      "old": "bf916a901787d72d73bee0a1e51732ad9f350003",
+      "new": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+    },
+    "history-by-election-ui.js": {
+      "old": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+      "new": "aefa42414885910efdadca5fceb248dee623e381"
+    },
+    "history-core.js": {
+      "old": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "new": "18febda1071ddfc1c618cb754fee35c2b81cf2fb"
+    },
+    "history-coverage.js": {
+      "old": "31c87190624134c9dc91761cb574ab342d393187",
+      "new": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+    },
+    "history-jianshi-recount.js": {
+      "old": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+      "new": "200b8535400bfff21920ee78a0e08c45fffaf68d"
+    },
+    "history-loader.js": {
+      "old": "1c0e3796e179840427a7df47f3b4e1e9ba152004",
+      "new": "6cac955c160c97deda36800085b85a7a258c06cf"
+    },
+    "history-village-core.js": {
+      "old": "05c526ee6417efabb09b9e1a89edc1ce2eb762ef",
+      "new": "920a17d258eeb3718a02a72c7e0e1f608e43041a"
+    },
+    "history-villages.js": {
+      "old": "af54f6464f81827a2cad1ce534078f9d3df75e3d",
+      "new": "6cb993c2c1f022fc8f12bc519abb9ac01d29a198"
+    },
+    "index.html": {
+      "old": "c7d3d550ac91c49610c2716db51c5ecd73288fde",
+      "new": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5"
+    },
+    "map-v60.html": {
+      "old": "74b5b85c2c50d4513d74846dfa5d9ef3195f3c51",
+      "new": "2686d55bdac14a037457a573a27447a79f2c2ba7"
+    },
+    "reports/research-handoffs/20261228-2005-taipei-council-glyph3/proof.json": {
+      "old": null,
+      "new": "f6a686f4fa09380bb1929c555c888b6b7e0b9b83"
+    },
+    "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json": {
+      "old": null,
+      "new": "e13e146b2d5b56a2a21ce2f5c063216725d398e2"
+    },
+    "reports/research-handoffs/20261228-closed537-549-584-source-link-receipt-delta.json": {
+      "old": null,
+      "new": "635aaa6c4824179b2279a7845a9fd603372db852"
+    },
+    "reports/research-handoffs/20261228-open440-adoption-receipt-delta.json": {
+      "old": null,
+      "new": "704099feea66876110bdf711256dc9b2bb15baa6"
+    },
+    "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json": {
+      "old": null,
+      "new": "2a4cc462adae68170f2872758a92ccfd717eea76"
+    },
+    "scripts/village-reconciliation.cjs": {
+      "old": "8038dfad0bf5615ba14ba353ab33f1037d1d47c9",
+      "new": "450ab63aca8c9a6567613d4ec8fb647193a68012"
+    },
+    "sources/history-by-election-gazette-returns.json": {
+      "old": "af26415c8589437c256bc3cac1e6e0d996404d65",
+      "new": "538353c67e70e63df861da610cd8e65530e77cd0"
+    },
+    "sources/history-expansion/research/2026-lienchiang-township-original/candidate-results-20261228.xlsx": {
+      "old": null,
+      "new": "ca4010730b4f2fd169c4acf56b107fc24f96a563"
+    },
+    "sources/history-expansion/research/2026-lienchiang-township-original/evidence.json": {
+      "old": null,
+      "new": "0981e97705a5db8cf150fc6ea597280968b20906"
+    },
+    "sources/history-expansion/research/2026-lienchiang-township-original/town-profiles-20261228.xlsx": {
+      "old": null,
+      "new": "427227226d4935b8dcadfc8feba1768340db267a"
+    },
+    "sources/history-1998-jianshi-township-final-third-vote-20261228.json": {
+      "old": null,
+      "new": "f6d7a59683720f04908adb89f9e5e996de25f572"
+    },
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+      "old": "1a44a5d746f514a86e15c74dedbc5a798a0876f5",
+      "new": "8a25e18dfeb9635a15a22c43ef3b74e097e216c8"
+    },
+    "tests/helpers/legislative-original-notices.cjs": {
+      "old": "936cc6bbcced35ae38d866504525e6b87c41b005",
+      "new": "def41cb8a50c122e815a3166ff0621a229b3c72d"
+    },
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": {
+      "old": "5fcebe98811c962d9ce92edd3f15f648974e3cc5",
+      "new": "17f8b053ca25e9ec7bbcd8a131bbd97af1c08dbc"
+    },
+    "tests/history-1998-jianshi-recount.test.cjs": {
+      "old": "5690ed3a2aa082bb016b07e442238f0f745d99dd",
+      "new": "c52d2488403f332f7149a432ccab5953de5b5bb8"
+    },
+    "tests/history-2008-metro-stable-roster-reference.test.cjs": {
+      "old": "e2c36b07d93abca7a7a3f1206ffcfc547ce5cfdd",
+      "new": "62c4002391ed670c3977b0aec133461d253f6695"
+    },
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+      "old": "64153471b6a0de8bd64dd457e05e5c716ad8cc4a",
+      "new": "98713daabb68e890fc9a23c638d4de0741949ab6"
+    },
+    "tests/history-2010-metro-glyph18.test.cjs": {
+      "old": "1e2e1e53faf871406568130f5410c46c09b1b6d2",
+      "new": "140cd0ce8c132d3517ddd189d9fe0200f5395cfc"
+    },
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": {
+      "old": "cdcede3874146296e790e08bbf29b7839bda06b7",
+      "new": "96826009d055d41f3f58f0845a0d1af9c66a0707"
+    },
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+      "old": "469ae27cf01c435259a5d8cea756730f8d0f228d",
+      "new": "59ee77005d1987cb52e25db1ea80d97f39b7fc0e"
+    },
+    "tests/history-2024-keelung-president-source-verification.test.cjs": {
+      "old": "d9aec9cc0fd85f3247bbae201dcc161872fa3b90",
+      "new": "e3290a20f8335c6ba7c026e5cabcd9710e855256"
+    },
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs": {
+      "old": "f3af71a8977fdad5f4db7fb8959dc9ce7a16bbbb",
+      "new": "b39b8ea5f329f99277154413d0ae7cf829757326"
+    },
+    "tests/history-assembly-1996-yunlin-cache.test.cjs": {
+      "old": "a7e98c35453bb50336265d3b3b099b0c1edb71fa",
+      "new": "480506f4688e23f77dce0fe039dd727e4d435529"
+    },
+    "tests/history-by-election-legislative-original-notices.test.cjs": {
+      "old": "87caf1b29de380ed033f735095a9a2069448dff2",
+      "new": "2fbcf6cf84196476397fa5d02868282420cffb1c"
+    },
+    "tests/history-city-council-1989-incumbency.test.cjs": {
+      "old": "805ec535d2851076b9566bae13641408f9e4b89e",
+      "new": "b132342e3f952f9db20198acb6ee8e59e6049e99"
+    },
+    "tests/history-council-town-coverage-count.test.cjs": {
+      "old": "b5265be051f34948a470f0140f2bed391c23bb7e",
+      "new": "51c8220b4099d73e328fff26a558cd5b17c8490f"
+    },
+    "tests/history-dated-village-map.test.cjs": {
+      "old": "c5f849fb3c353fb880645844e742a3b7229e0f16",
+      "new": "2c7f2ae11df7d2873eec28793fbc79215d059451"
+    },
+    "tests/history-jianshi-judicial-recount-statistics.test.cjs": {
+      "old": "c66a55c10ec75d91ccef350322a7112b3548a906",
+      "new": "f393c44beb0bb3c5cf6f851ec4e7b2c36a30f76b"
+    },
+    "tests/history-jianshi-public-compare.test.cjs": {
+      "old": "988a45189112b32a3e6786c5e5bdf6f41381d41d",
+      "new": "002dc78b4c5e2785774678c5fe1dd4d02e0f9f3e"
+    },
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs": {
+      "old": "35a1114a4c9b929fcfb2dc78f11ed3c1d52fc5e1",
+      "new": "b41cea109382cc01bac1765821284dcc473a944c"
+    },
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs": {
+      "old": "2c4f6fb3cccd14a3ce1d19f3f1fe1bef23a50466",
+      "new": "7ca08914c0e750060f775cedfd59f6d8dc4970f6"
+    },
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": {
+      "old": "9ffa81b3392b147bce17f44aa05512a24b88d5b0",
+      "new": "cb4da91cdf5877d696d0e303cc759ce9e1af921d"
+    },
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs": {
+      "old": "1e10c905be44261ff87c479655b0c5f874715d59",
+      "new": "fe7c4c99fa0cc0c4500e8375385e5a189fa9e991"
+    },
+    "tests/tainan-2026-eight-assets-version.test.cjs": {
+      "old": "787a288ce0cdcb1610f7721f8073130d11eb74db",
+      "new": "179e73f3f5f8e1992be4b44c985a1d266e60740f"
+    },
+    "tests/taoyuan-2014-name-display.test.cjs": {
+      "old": "444ca50251d72fe9aca525018146ba9a638d839f",
+      "new": "422058fca5997a0c4a165fc1d72ba354e423366d"
+    },
+    "tests/taoyuan-2026-bade-assets-version.test.cjs": {
+      "old": "c6233cfbc445a4e66c9d111124439fc12fe9b498",
+      "new": "d92d6919099e67aca95c8e2b439ad9ba548ecadc"
+    },
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs": {
+      "old": "d6347732f4de1019b4340c8f5e553c6e46ea31e4",
+      "new": "bb3e20068015078023a287922444c678494d4d30"
+    },
+    "tests/village-browser.mjs": {
+      "old": "b0b644dc35c6100144054046c90f4b4f8528e906",
+      "new": "22ccfd2833bf785533510a4657f7165e82dd69a6"
+    },
+    "tests/wanli-zhongpu-notice-asset-versions.test.cjs": {
+      "old": "926c7bc33bb2eb18211d60fd7da8d78d00fa12de",
+      "new": "2d8f6dcf8b84405b41df0ccfcf2c10a611ea01d0"
+    },
+    "tests/yunlin-village-assets-version.test.cjs": {
+      "old": "0beaee334876689eb51fdf6d6541dfacc945a545",
+      "new": "a2972c32195dfe14c95954b1e285b26adf226e97"
+    },
+    "tests/history-2005-taipei-council-glyph3.test.cjs": {
+      "old": null,
+      "new": "dcffac82c94ec7ca5b4114e77901b37febb1dff2"
+    },
+    "tests/history-2026-lienchiang-township-source.test.cjs": {
+      "old": null,
+      "new": "c5271f68ba8c848109210edbd1292274a791ea8a"
+    },
+    "tests/history-by-election-440-archive-witness-links.test.cjs": {
+      "old": null,
+      "new": "32e7601a0c98ebb7d882df6b949bfd0aed444539"
+    },
+    "tests/history-by-election-537-549-584-source-link-reuse.test.cjs": {
+      "old": null,
+      "new": "82c9a500425fccc58bd1c2849c0a559f82a1c3b0"
+    }
+  },
+  "allOldActualPinsRetainedOrPreciselyChanged": true,
+  "preProductionExactInverse": {
+    "history-2022.js": {
+      "hunks": 5,
+      "inverse": true
+    },
+    "history-by-election-core.js": {
+      "hunks": 3,
+      "inverse": true
+    },
+    "history-by-election-ui.js": {
+      "hunks": 2,
+      "inverse": true
+    },
+    "history-core.js": {
+      "hunks": 1,
+      "inverse": true
+    },
+    "history-coverage.js": {
+      "hunks": 1,
+      "inverse": true
+    },
+    "history-jianshi-recount.js": {
+      "hunks": 3,
+      "inverse": true
+    },
+    "history-loader.js": {
+      "hunks": 3,
+      "inverse": true
+    },
+    "history-village-core.js": {
+      "hunks": 4,
+      "inverse": true
+    },
+    "history-villages.js": {
+      "hunks": 3,
+      "inverse": true
+    }
+  },
+  "finalCoverageInverse": {
+    "hunks": 3,
+    "inverseToPre": true,
+    "final": "e5aadc635eda00d2bb6689ac21d0be055936a7d7"
+  },
+  "runtimeNative": {
+    "byElection": {
+      "count": 173,
+      "oldCandidateRowsEqual": true,
+      "allOverviewEqual": true,
+      "fourOfficeCoverageEqual": true,
+      "completenessEqual": true,
+      "manifestOnly440WitnessAdded": true,
+      "manifestReverseRemoveWitnessExact": true,
+      "gazetteCount": 159,
+      "gazetteOnly440WitnessAdded": true,
+      "gazetteReverseExact": true,
+      "newWinnerLinkSemanticChanges": [
+        [
+          "by:legislative:1998-01-24:新竹县:all",
+          "当选公告决议（1月26日；原公告待核）"
+        ],
+        [
+          "by:legislative:1998-01-24:基隆市:all",
+          "当选公告决议（1月26日；原公告待核）"
+        ],
+        [
+          "by:township:2024-04-13:苗栗县:苗栗市",
+          "当选公告函发记录（4月20日；原公告待核）"
+        ],
+        [
+          "by:township:2024-04-13:云林县:麥寮鄉",
+          "当选公告计划（4月19日；未核实）"
+        ],
+        [
+          "by:township:2024-04-13:云林县:虎尾鎮",
+          "当选公告计划（4月19日；未核实）"
+        ]
+      ],
+      "allOther168WinnerLinksEqual": true,
+      "old537TwoLinksUnchanged": true,
+      "open440WitnessLinks": [
+        [
+          "县议会旧站归档旁证（非正式当选公告）",
+          "https://web.archive.org/web/20240723032542id_/https://www.taitungcc.gov.tw/1/teamof"
+        ],
+        [
+          "县议会旧站归档旁证（同源副本，非正式公告）",
+          "https://web.archive.org/web/20240217080040id_/https://www.taitungcc.gov.tw/1/teamof"
+        ]
+      ],
+      "witnessMalformedTurnoutRejected": true,
+      "old1999ActualResultUnchanged": true
+    },
+    "jianshi": {
+      "oldVotes": [
+        1422,
+        null,
+        1423
+      ],
+      "newVotes": [
+        1422,
+        931,
+        1423
+      ],
+      "newValid": null,
+      "newInvalid": null,
+      "knownNewWinners": 0,
+      "newLeader": null,
+      "otherCandidaciesExact": true,
+      "otherContestsExact": true,
+      "otherRowsExact": true,
+      "initialVotes": [
+        1424,
+        935,
+        1422
+      ],
+      "newWinnerAnnouncement": null,
+      "finalCourtTextMirrorNotIndependent": true,
+      "thirdVoteNotInferred": true
+    },
+    "map": {
+      "oldMatches": 706,
+      "newMatches": 709,
+      "oldMatchesExact": true,
+      "newKeys": [
+        "01:001:09:021:0872",
+        "01:001:09:021:0873",
+        "01:001:08:020:0843"
+      ],
+      "oldWholeGroupsExact": true,
+      "old156DisplayLocationsExact": true,
+      "validationErrors": [],
+      "registryReverseExact": true,
+      "shardReverseExact": true,
+      "exactElectionDayBoundary": false
+    },
+    "lienchiangTownship": {
+      "actual22Counties": true,
+      "other21Exact": true,
+      "onlyChanged": "连江县",
+      "office": "township",
+      "actualSnapshotEqual": true,
+      "evidenceDimensions": {
+        "roster": true,
+        "source": true,
+        "geography": false,
+        "boundary": false
+      },
+      "summary": {
+        "passed": 2,
+        "conflicts": 0,
+        "unread": 0,
+        "total": 2
+      },
+      "checks": [
+        [
+          "candidate_records",
+          true
+        ],
+        [
+          "township_district_profiles",
+          true
+        ]
+      ],
+      "noChangeCouncilSource": true
+    }
+  },
+  "queuePreGeneration": {
+    "coreBlob": "1c1972fc463cd8e16b719bd7b0c55722c56608d9",
+    "coreCount": 5413,
+    "allByKeys24Retained": true,
+    "byQueueBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "vByQueueBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "byCount": 101,
+    "vByCount": 175,
+    "byKeys": 12,
+    "vByKeys": 12,
+    "unique24": true,
+    "expectedRealCoreKeysRemoveAfterActualGeneration": [
+      "65889c9345603c30233ebebc",
+      "2f34747182592cb014aba602"
+    ],
+    "lienchiangExistingValidReceipt361Only": true,
+    "jianshiVotesOldStaleReceipt582Only": true,
+    "jianshiExternalEvidenceAndSourceConflictRetainedExpected": [
+      "e98ddb0296fe4b8a49aeeb19",
+      "ff2909ec57bfd147ec8d2b1e"
+    ],
+    "newReceiptKeys": [
+      {
+        "n": 537,
+        "keys": [
+          "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+          "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+          "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+          "village:by:township:2020-03-21:苗栗县:南庄鄉",
+          "village:by:township:2020-05-16:苗栗县:銅鑼鄉"
+        ]
+      },
+      {
+        "n": 549,
+        "keys": [
+          "by:legislative:1998-01-24:新竹县:all#turnout",
+          "by:legislative:1998-01-24:新竹县:all#town",
+          "by:legislative:1998-01-24:新竹县:all#number",
+          "by:legislative:1998-01-24:基隆市:all#turnout",
+          "by:legislative:1998-01-24:基隆市:all#town",
+          "by:legislative:1998-01-24:基隆市:all#number",
+          "by:legislative:1998-01-24:基隆市:all#party",
+          "village:by:legislative:1998-01-24:新竹县:all",
+          "village:by:legislative:1998-01-24:基隆市:all"
+        ]
+      },
+      {
+        "n": 584,
+        "keys": [
+          "village:by:council:2024-04-13:台中市:15",
+          "village:by:council:2024-04-13:宜兰县:4",
+          "village:by:township:2024-04-13:台东县:大武鄉",
+          "village:by:township:2024-04-13:苗栗县:苗栗市",
+          "village:by:township:2024-04-13:云林县:麥寮鄉",
+          "village:by:township:2024-04-13:云林县:虎尾鎮"
+        ]
+      },
+      {
+        "n": 440,
+        "keys": [
+          "by:council:2000-04-08:台东县:10#tickets",
+          "by:council:1999-06-26:台东县:2#tickets",
+          "village:by:council:2000-04-08:台东县:10",
+          "village:by:council:1999-06-26:台东县:2"
+        ]
+      }
+    ]
+  },
+  "binary440OriginalFixedTreePin": {
+    "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/raw/cec-meeting-271.pdf",
+    "blob": "2bde702873682f80516ee47f9f71eb9fd35f08f2",
+    "notRedownloaded": true
+  },
+  "limits": [
+    "No stale object resurrection, no closure/freeze. Expected queue changes must be verified actual generated head, no task counted removed prior to generation.",
+    "Five notice link semantics and two same-origin archived links do not constitute original official winner notices. No new formal BEL vote/stat/identity values.",
+    "One Jianshi final court value newly visible, official reproclamation and valid/invalid still null. Three historical map references not legal boundaries.",
+    "Lienchiang township source not council. Preserve actual data values and old separate council receipts."
+  ]
+}

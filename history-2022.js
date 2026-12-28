@@ -84,7 +84,7 @@
   if(!['mayor','council','township','legislative'].includes(src.type))continue;
   const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true||src.elected==='true'};
   if(src.tally_basis)r.tally_basis=src.tally_basis;
-  // Preserve one proven partial judicial scope without treating its unknown third vote as zero.
+  // Preserve one proven partial judicial scope without treating unverified totals or winner status as known.
   if(src.judicial_result_pending===true&&src.tally_basis==='judicial_final_partial'&&src.type==='township'&&src.county==='新竹县'&&src.town==='尖石乡'&&src.level==='town'){
    r.judicial_result_pending=true;r.elected=src.elected;
    if(src.votes===null)r.votes=null;
@@ -1194,7 +1194,7 @@
    const source=document.createElement('a');source.href=judicial.source;source.target='_blank';source.rel='noopener noreferrer';source.textContent='法院原始新闻稿';panel.append(source);root.append(panel);
    el('historySummary').append(' · 地方明细：初次开票');
   }
-  if(result.rows.some(r=>r.judicial_result_pending===true))el('historySummary').append(' · 尖石乡终审仅两人票数已核，重行公告待核；未计入已知当选。');
+  if(result.rows.some(r=>r.judicial_result_pending===true))el('historySummary').append(' · 尖石乡终审三人票数已核，重行公告待核；未计入已知当选。');
   if(!rows.length){if(partialTownshipRecords(county,townFocus).length&&!search&&!partyFilter){root.append(createHistoryElement('p','history-legislative-empty','完整候选人票表待核；已收录的部分资料见上方。'));el('historySummary').textContent='完整票表尚缺 · 已收录部分资料';}else showHistoryEmpty(root,result.rows.length>0,!!(search||partyFilter));return}
   const wrap=document.createElement('div');wrap.className='history-table-wrap';
   const table=document.createElement('table');table.className='history-candidate-table history-mobile-list';
@@ -2228,7 +2228,7 @@
   const court=window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:actualYear,level:!presidentialMode&&!legislativeMode&&kind==='township'&&contest?.district_name===f.name?'town':'',contestId:contest?.contest_id}});
   if(window.HistoryYunlin1994Recount?.render(document,{id:'historyYunlin1994Dialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:actualYear,level:!presidentialMode&&!legislativeMode&&kind==='council'&&scale==='district'&&!councilTownView()?'district':'',contestId:townContest?.contest_id}}))el('historyDialogMessage').append(' · 原始票表仅作初次公告对照；末席以重行公告为准。');
   if(recount&&rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 主表采用中选会重行审定票数。');
-   else if(court)el('historyDialogMessage').append(' · 主表采用司法终审已确定的两人票数；未公布的第三票、最终分母与当选公告待核，初次统计见对照。');
+   else if(court)el('historyDialogMessage').append(' · 主表采用司法终审已确定的三人票数；最终分母与当选公告待核，初次统计见对照。');
    else if(recount)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
   if(!presidentialMode&&kind==='mayor'&&localYear===2022&&f.county==='嘉义市')el('historyDialogMessage').append(' · 2022年12月18日重行投票');
   const dialog=el('historyResultDialog'),hint=el('historyDialogScroll');
@@ -2289,7 +2289,7 @@
   if(contest.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
   const level=contestId.startsWith('mayor:')?'county':contestId.startsWith('council:')?'district':'';
   if(window.HistoryYunlin1994Recount?.render(document,{id:'historyYunlin1994Dialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='council'?'district':'',contestId}}))el('historyDialogMessage').append(' · 原始票表仅作初次公告对照；末席以重行公告为准。');
-  if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 主表采用司法终审已确定的两人票数；未公布的第三票、最终分母与当选公告待核，初次统计见对照。');
+  if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 主表采用司法终审已确定的三人票数；最终分母与当选公告待核，初次统计见对照。');
   if(window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level,contestId}}))el('historyDialogMessage').append(contest.tally_basis==='certified_recount'?' · 主表采用中选会重行审定票数。':' · 以下原结果表为投票日初次开票；重计见独立对照。');
 
   const detailDistrict=kind==='council'?districtMetadata.find(d=>d.id===contestId||d.county===norm(contest.county_name)&&d.electorate===HistoryCore.identity(contest.electorate)&&String(d.number)===districtNumber(contest.district_name)):null;
@@ -2667,7 +2667,7 @@
  const defaultDetail=regionDetail;regionDetail=function(feature){if(!active)return defaultDetail(feature);if(noElection(feature))return yearLabel()+'年本区域不举行乡镇市区长选举';if(historicalStatus(feature)==='no-election')return '本区域无该类型选举';if(historicalStatus(feature)==='no-category')return '该类型选举范围待核';if(historicalStatus(feature)==='zero-votes')return '已收录票数为0；得票率不适用，无得票领先者';if(historicalStatus(feature)==='partial-seats'){const c=councilFeatureSeatCoverage(feature,currentResult);return '席次待核：已收录 '+c.known+' 席'+(c.expected===null?'':'／已知应选 '+c.expected+' 席')+'；暂不判断完整席次分布';}if(HistoryCore.historicalBoundaryStatus(feature)==='unresolved')return (feature.historicalBoundaryNote||'历史选区范围或边界尚待核实')+' · 当选及得票资料请查结果表';if(historicalStatus(feature)==='vote-tie'){const r=mapResultRegion(feature);return (r.voteLeaders[0].partyAggregate?'政党得票并列':'最高票并列')+' · '+r.voteLeaders.map(v=>v.partyAggregate?v.party:displayedCandidateName(v)+'（'+v.party+'）').join('、')+' · 各 '+r.voteLeaders[0].votes.toLocaleString('zh-CN')+' 票 · '+historyShareText(r.share)}if(!legislativeMode&&!presidentialMode&&kind==='township'){
    const name=feature.county||feature.name,pending=currentResult?.rows.some(r=>r.judicial_result_pending===true&&r.county===name);
    if(townshipCountySummary()&&pending){const counts=currentResult.countySeats.get(name),known=counts?[...counts.values()].reduce((n,v)=>n+v,0):0;return '尖石乡司法终审后重行公告待核；本县已收录 '+known+' 席，不代表完整当选席次。点击县市查看选区'}
-   if(mapResultRegion(feature)?.judicialResultPending)return '司法终审已核两人票数，原当选无效；新当选公告、其余票数及最终有效票待核。点击查看初次开票对照';
+   if(mapResultRegion(feature)?.judicialResultPending)return '司法终审已核三人票数，原当选无效；新当选公告及最终有效票待核。点击查看初次开票对照';
   }if(oldRegionalCountyVote()&&(!allLegislative()||feature.electorate==='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该县市已核实得票'}if(townshipCountySummary()||regionalCountySummary()&&(!allLegislative()||feature.electorate==='regional')){const counts=currentResult?.countySeats.get(feature.county||feature.name);return counts?.size?[...counts].sort((a,b)=>b[1]-a[1]).map(([p,n])=>p+' '+n+'席').join('、')+' · 点击县市查看选区':'暂无可核实的当选席次'}if(legislativeMode&&(metric==='candidate'||usesPartyAggregate())&&(!allLegislative()||legislativeTownView()||feature.electorate!=='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该地区已核实得票'}if(allLegislative()){const region=currentResult?.regions.get(featureKey(feature));return feature.electorate==='regional'&&!legislativeTownView()&&region?.partyCounts.size?'当选结果 · '+[...region.partyCounts].map(([p,n])=>p+' '+n+'席').join('、'):region?.top?region.top.name+' · '+region.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(region.share):'暂无该地区已核实数据'}if(allCouncil()&&!county&&!councilTownView()){const counts=currentResult?.panelSeats.get(feature.electorate+'|'+feature.county);return counts?.size?[...counts].map(([p,n])=>p+' '+n+'席').join('、'):'暂无该类别当选席次'}if(metric==='seats'){const counts=county?currentResult?.regions.get(featureKey(feature))?.partyCounts:currentResult?.countySeats.get(feature.county);return counts?selectedParty+' · '+(counts.get(selectedParty)||0)+'席':'暂无该层级数据'}if(nationwideHistoricalSeatColors()){
    const leader=countySeatLeader(feature.county||feature.name);
    if(!leader.counts)return '本县市无可核实的当选席次';

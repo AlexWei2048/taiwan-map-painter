@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "candidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+  "baseLedgerCount": 348,
+  "expectedLedgerCount": 352,
+  "proof": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json",
+  "proofBlob": "ea2d99e6dd16f362ac79f1c825dcabd0679b0a9b",
+  "receipts": [
+    {
+      "number": 537,
+      "head": "1c1b5849435652fb219bf10d1804838809fd1492",
+      "reviewActor": "dot",
+      "reviewId": "20261228-closed537-original-by-election-minutes-source-use-replay",
+      "reviewedAtMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉"
+      ],
+      "remaining": [
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉"
+      ],
+      "retainedTaskKeys": [
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉"
+      ],
+      "proof": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+          "blob": "e13e146b2d5b56a2a21ce2f5c063216725d398e2",
+          "kind": "audit"
+        },
+        {
+          "path": "tests/history-by-election-537-549-584-source-link-reuse.test.cjs",
+          "blob": "82c9a500425fccc58bd1c2849c0a559f82a1c3b0",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json",
+          "blob": "cd720012526be9e50ffcb3aeefe29851d2f41d68",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/handoff.md",
+          "blob": "5e02e7077a83ee98997a9905b508bd1676ce086c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/verify.cjs",
+          "blob": "7cd636d46a856d73f0786ce0a90463148223e6d5",
+          "kind": "evidence"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json",
+          "blob": "ea2d99e6dd16f362ac79f1c825dcabd0679b0a9b"
+        }
+      ],
+      "review": {
+        "scope": "两场苗栗2020乡长补选六候选票、两实际公告日期由原第377/379次会议确认；前订5/22与实际5/23分开。旧两实际链接仍已正式读取，本轮四份原件文字+字节独立重验，零新链接。",
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 0,
+        "formalAdoptionPreviouslyPublished": true,
+        "originalPDFsFreshExact": 4,
+        "actualPublishedManifestByteExact": true,
+        "actualPublishedManifestMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+        "actualPublishedManifestBytes": 1165574,
+        "actualPublishedManifestBlob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+        "currentCandidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "actualCandidateRuntimeVerified": true,
+        "generatedTaskKeysRetained": 5
+      },
+      "exclusions": [
+        "签章原公告与完整清册仍待取；铜锣3号性别未核",
+        "拟公告日期不能替代实际公告日",
+        "无新正式候选票/统计/地图，未改变原已结案PR状态；未关闭任务。候选5链接待保护和实际线上验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json"
+    },
+    {
+      "number": 549,
+      "head": "8643c363293132f56cdd7048c782fdb8141fd886",
+      "reviewActor": "dot",
+      "reviewId": "20261228-closed549-original-by-election-minutes-source-use-replay",
+      "reviewedAtMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "merged",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:legislative:1998-01-24:新竹县:all#turnout",
+        "by:legislative:1998-01-24:新竹县:all#town",
+        "by:legislative:1998-01-24:新竹县:all#number",
+        "by:legislative:1998-01-24:基隆市:all#turnout",
+        "by:legislative:1998-01-24:基隆市:all#town",
+        "by:legislative:1998-01-24:基隆市:all#number",
+        "by:legislative:1998-01-24:基隆市:all#party",
+        "village:by:legislative:1998-01-24:新竹县:all",
+        "village:by:legislative:1998-01-24:基隆市:all"
+      ],
+      "remaining": [
+        "by:legislative:1998-01-24:新竹县:all#turnout",
+        "by:legislative:1998-01-24:新竹县:all#town",
+        "by:legislative:1998-01-24:新竹县:all#number",
+        "by:legislative:1998-01-24:基隆市:all#turnout",
+        "by:legislative:1998-01-24:基隆市:all#town",
+        "by:legislative:1998-01-24:基隆市:all#number",
+        "by:legislative:1998-01-24:基隆市:all#party",
+        "village:by:legislative:1998-01-24:新竹县:all",
+        "village:by:legislative:1998-01-24:基隆市:all"
+      ],
+      "retainedTaskKeys": [
+        "by:legislative:1998-01-24:新竹县:all#turnout",
+        "by:legislative:1998-01-24:新竹县:all#town",
+        "by:legislative:1998-01-24:新竹县:all#number",
+        "by:legislative:1998-01-24:基隆市:all#turnout",
+        "by:legislative:1998-01-24:基隆市:all#town",
+        "by:legislative:1998-01-24:基隆市:all#number",
+        "by:legislative:1998-01-24:基隆市:all#party",
+        "village:by:legislative:1998-01-24:新竹县:all",
+        "village:by:legislative:1998-01-24:基隆市:all"
+      ],
+      "proof": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+          "blob": "e13e146b2d5b56a2a21ce2f5c063216725d398e2",
+          "kind": "audit"
+        },
+        {
+          "path": "tests/history-by-election-537-549-584-source-link-reuse.test.cjs",
+          "blob": "82c9a500425fccc58bd1c2849c0a559f82a1c3b0",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-hsinchu-keelung-1998-by-election-notices.md",
+          "blob": "1ac73f624478129455962b3c478b5e410f773df3",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-hsinchu-keelung-legislative-by-election-notices/evidence.json",
+          "blob": "8935a423c13953fa318fb345a5079f02d3498112",
+          "kind": "evidence"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json",
+          "blob": "ea2d99e6dd16f362ac79f1c825dcabd0679b0a9b"
+        }
+      ],
+      "review": {
+        "scope": "1998新竹县/基隆市区域民代补选5候选票/2当选旧值与第238次实际原件文字比对。新显示两条准确第238次会议第3页原公告稿决定入口，原第6页票源不删；1/26仅公告决议。",
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 2,
+        "formalAdoptionPreviouslyPublished": false,
+        "originalPDFsFreshExact": 3,
+        "actualPublishedManifestByteExact": true,
+        "actualPublishedManifestMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+        "actualPublishedManifestBytes": 1165574,
+        "actualPublishedManifestBlob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+        "currentCandidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "actualCandidateRuntimeVerified": true,
+        "generatedTaskKeysRetained": 9
+      },
+      "exclusions": [
+        "第235/237次各计划、决定勿推实际发布；行政院原刊未取得",
+        "号次、完整独立投票统计、正式推荐名册、分乡/村票及边界全保留",
+        "无新正式候选票/统计/地图，未改变原已结案PR状态；未关闭任务。候选5链接待保护和实际线上验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json"
+    },
+    {
+      "number": 584,
+      "head": "43cd5264c26ff2d272c7d8cb1d625e36285546c4",
+      "reviewActor": "dot",
+      "reviewId": "20261228-closed584-original-by-election-minutes-source-use-replay",
+      "reviewedAtMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:council:2024-04-13:宜兰县:4",
+        "village:by:township:2024-04-13:台东县:大武鄉",
+        "village:by:township:2024-04-13:苗栗县:苗栗市",
+        "village:by:township:2024-04-13:云林县:麥寮鄉",
+        "village:by:township:2024-04-13:云林县:虎尾鎮"
+      ],
+      "remaining": [
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:council:2024-04-13:宜兰县:4",
+        "village:by:township:2024-04-13:台东县:大武鄉",
+        "village:by:township:2024-04-13:苗栗县:苗栗市",
+        "village:by:township:2024-04-13:云林县:麥寮鄉",
+        "village:by:township:2024-04-13:云林县:虎尾鎮"
+      ],
+      "retainedTaskKeys": [
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:council:2024-04-13:宜兰县:4",
+        "village:by:township:2024-04-13:台东县:大武鄉",
+        "village:by:township:2024-04-13:苗栗县:苗栗市",
+        "village:by:township:2024-04-13:云林县:麥寮鄉",
+        "village:by:township:2024-04-13:云林县:虎尾鎮"
+      ],
+      "proof": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6cac955c160c97deda36800085b85a7a258c06cf",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "2686d55bdac14a037457a573a27447a79f2c2ba7",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed537-549-584-original-notice-link-reuse.json",
+          "blob": "e13e146b2d5b56a2a21ce2f5c063216725d398e2",
+          "kind": "audit"
+        },
+        {
+          "path": "tests/history-by-election-537-549-584-source-link-reuse.test.cjs",
+          "blob": "82c9a500425fccc58bd1c2849c0a559f82a1c3b0",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261210-2024-april-byelection-winner-notices.md",
+          "blob": "969b03afe9124ec3c7e17554da7077a3464dde93",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-04-13-byelection-winner-notices/evidence.json",
+          "blob": "44e758a6510bde8c4ba421e84acf0545962c1037",
+          "kind": "evidence"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json",
+          "blob": "ea2d99e6dd16f362ac79f1c825dcabd0679b0a9b"
+        }
+      ],
+      "review": {
+        "scope": "2024年4月13日六场补选23旧候选、六正式既有当选原值；三旧原公告不变；新显示苗栗市函发记录及云林麦寮/虎尾两计划入口。",
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 3,
+        "formalAdoptionPreviouslyPublished": false,
+        "originalPDFsFreshExact": 7,
+        "actualPublishedManifestByteExact": true,
+        "actualPublishedManifestMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+        "actualPublishedManifestBytes": 1165574,
+        "actualPublishedManifestBlob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+        "currentCandidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "actualCandidateRuntimeVerified": true,
+        "generatedTaskKeysRetained": 6
+      },
+      "exclusions": [
+        "苗栗4/20函发是函发日期，原公告日期null；苗縣選一字第1133150073號不推实际发布",
+        "云林4/19计划，实际公告日期/文号null；就职与开票清册不得替代公告",
+        "村级名册、原票、法界等真实任务逐键保留",
+        "无新正式候选票/统计/地图，未改变原已结案PR状态；未关闭任务。候选5链接待保护和实际线上验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json"
+    },
+    {
+      "number": 440,
+      "head": "9128ea69dbd01c1e58d05417fd60905bb246d369",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open440-taitung2000-council-archive-two-links-bounded-adoption",
+      "reviewedAtMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:council:2000-04-08:台东县:10#tickets",
+        "by:council:1999-06-26:台东县:2#tickets",
+        "village:by:council:2000-04-08:台东县:10",
+        "village:by:council:1999-06-26:台东县:2"
+      ],
+      "remaining": [
+        "by:council:2000-04-08:台东县:10#tickets",
+        "by:council:1999-06-26:台东县:2#tickets",
+        "village:by:council:2000-04-08:台东县:10",
+        "village:by:council:1999-06-26:台东县:2"
+      ],
+      "retainedTaskKeys": [
+        "by:council:2000-04-08:台东县:10#tickets",
+        "by:council:1999-06-26:台东县:2#tickets",
+        "village:by:council:2000-04-08:台东县:10",
+        "village:by:council:1999-06-26:台东县:2"
+      ],
+      "proof": "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cac955c160c97deda36800085b85a7a258c06cf"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "7b59e762968b1512fb9f3da1b05dce5b530ed1e5"
+        },
+        {
+          "kind": "runtime",
+          "path": "map-v60.html",
+          "blob": "2686d55bdac14a037457a573a27447a79f2c2ba7"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/helpers/legislative-original-notices.cjs",
+          "blob": "def41cb8a50c122e815a3166ff0621a229b3c72d"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-by-election-440-archive-witness-links.test.cjs",
+          "blob": "32e7601a0c98ebb7d882df6b949bfd0aed444539"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-by-election-core.test.cjs",
+          "blob": "cbe5687c808ca80de05faf2cfb8f61a794ccb8d8"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-by-election-yilan2012-notice-links.test.cjs",
+          "blob": "b481ed50378fd8892a9c42e9676b1746a87fe96a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-open440-taitung2000-archive-witness-replay.json",
+          "blob": "2a4cc462adae68170f2872758a92ccfd717eea76"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-taitung-1999-2000-council-evidence.md",
+          "blob": "6df7c95346169cc822ca9da954fd5f640a547b40"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-taitung-1999-d2-winner.md",
+          "blob": "f1fd0fbbfc79fae3cbcbc5c7907513abdc526988"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/1999-d2-winner-evidence.json",
+          "blob": "785dd6d5d34d42dcbe6f1a6aad0ebf1b975fc539"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/2000-d10-poll-date-replay.json",
+          "blob": "116d0390c5754afd989747dcde0859dd50c04ff2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
+          "blob": "7c43a74162a1c5b25834092581e7ce053eb62ba5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/raw/cec-meeting-271.pdf",
+          "blob": "2bde702873682f80516ee47f9f71eb9fd35f08f2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify-poll-date-replay.py",
+          "blob": "ceb721f8000775337b6271f1f37e7a30fafcf60d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/taitung-1999-2000-council-by-election/verify.py",
+          "blob": "fc6d801d9f33c4afd30372f121ec8bcd1273101c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json",
+          "blob": "ea2d99e6dd16f362ac79f1c825dcabd0679b0a9b"
+        }
+      ],
+      "review": {
+        "scope": "2000台东第10区候选人胡振英归档旧站HTML注释两同源原件（非正式公告）真实可读链接；1999台东第2区张清忠既有正式具名结果不动，不重复计入；未验证初始正式当选、完整票表、号次、推荐、现任、统计或几何。",
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinkNewCandidateIncrement": 2,
+        "sourceScopeNewCandidateIncrement": 1,
+        "independentSourceCount": 1,
+        "originalArchiveFilesExact": 8,
+        "originalArchiveFilesTotal": 8,
+        "originalArchiveBinaryVerification": "Git tree metadata exact, not re-downloaded",
+        "actualAdoptionPending": true,
+        "currentCandidate": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d",
+        "candidateTests": {
+          "passed": 72,
+          "failed": 0,
+          "native": true
+        },
+        "candidateContestCount": 173,
+        "changedContestIds": [
+          "by:council:2000-04-08:台东县:10"
+        ],
+        "retainedTaskKeys": 4,
+        "archiveDownloads": [
+          {
+            "bytes": 31563,
+            "sha256": "1015e57f289b4d5515f9069b2de965e6404ee905ddf2e0f496c5607a58d993c7"
+          },
+          {
+            "bytes": 31536,
+            "sha256": "392f8beac9897d531c8bfef4414f961fde7b959e32c4270475f9deaf27051542"
+          }
+        ],
+        "generatedTaskKeysRetained": 4
+      },
+      "exclusions": [
+        "两快照同一县议会网站，不得计成两个独立来源。HTML注释非公开渲染正式任期表，外层示例届次有冲突；不裁定胡振英正式当选。",
+        "D10 formal winner, complete nominee returns, ballots, number, recommendation, election-day incumbency, statistics and boundary remain missing; D2 retained complete result/identity/geography tasks. 两地村里队列保留，不另造任务。",
+        "1998/2002定期选举不同，不能跨届迁票或推定身份。",
+        "本范围仅候选验收；只有保护通过、正式部署、实际线上双链接与原字段核验后才计实际采用；不授权关单、冻结或独立发布。"
+      ],
+      "releasePending": {
+        "candidateHead": "9187d1f44ce4a4a5a7603d2122f2defe9330548f",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification",
+        "preparedHead": "210d5ad6cdb58db63253cbc7e5170c25ca02ea8d"
+      },
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-159-scope-lienchiang-jianshi-taipei-three-map-four-closed-open-compatibility.json"
+    }
+  ],
+  "realUniqueTaskKeys": 24
+}
