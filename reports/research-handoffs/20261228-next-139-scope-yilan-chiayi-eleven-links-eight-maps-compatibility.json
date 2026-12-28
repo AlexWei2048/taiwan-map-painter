@@ -1,0 +1,3543 @@
+{
+  "schemaVersion": 1,
+  "scope": "Detached fixed 46aa compatibility and six narrow historical PR adoption scopes, no formal ledger or generated task modifications",
+  "baselineHead": "7b0c018021bb65029902ba760c6bf52443914226",
+  "baselineTree": "b538193c258b0c7338c287a04524e6c228db368e",
+  "previousLedgerBlob": "ced1461031fe3261c695aca295d13e52ae30fba9",
+  "candidate": "46aa33335fca43df9b471612d7d0f528f14b4714",
+  "candidateTree": "2e45fd901e30634edba1a2b80e3c5fed83ee3abf",
+  "treeChanges": {
+    "history-by-election-core.js": {
+      "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+    },
+    "history-by-election-ui.js": {
+      "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+      "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+    },
+    "history-coverage.js": {
+      "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+      "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+    },
+    "history-loader.js": {
+      "old": "d965f1f1542612148d9dd9f97b387e0c130969b9",
+      "new": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+    },
+    "history-village-core.js": {
+      "old": "d8c74158aef7fd64307c3899371a80acc260a047",
+      "new": "8a14e39b991723cac25089b4de90c35d08331911"
+    },
+    "history-villages.js": {
+      "old": "897718af515082c0fad46b3d3611d8dce61805d0",
+      "new": "6c996e28ae4c2042b2b89b0506d8bc6943ed028c"
+    },
+    "index.html": {
+      "old": "566a5da5452a66ef36ba20f4a3c085142778ddcf",
+      "new": "e96920ccd8a5201553d0eb773dae133815d4eb28"
+    },
+    "map-v60.html": {
+      "old": "12d4443439b1a28e94330526a06296f656431ee0",
+      "new": "a0387c2b7066bd2126aaa799bb5cad6c4179ccb0"
+    },
+    "assets/history-by-elections.json": {
+      "old": "3305efb914e5de381789b17ad2749933ab794277",
+      "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+    },
+    "assets/village-geography.json": {
+      "old": "8b282da88d0e388ce0f465b12125249219a75fb5",
+      "new": "921ec0e2fcd587ae4ff2fedf385366a8078b0aec"
+    },
+    "sources/history-by-election-gazette-returns.json": {
+      "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+      "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+    },
+    "tests/by-election-winner-announcement-links.test.cjs": {
+      "old": "07842c3697f5e6222692c61afa18f45324197005",
+      "new": "265b5542ab026b1ae3f959ed9cf78128d7e17605"
+    },
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+      "old": "c1ba32292a6dba711952fab1a85d5308365c6143",
+      "new": "af9d66b38528cf251d7d2c6b381ec9dfbb9448ac"
+    },
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": {
+      "old": "3960c7fa219a8d5a8fda9fc1dc057fd936a699dd",
+      "new": "5fcebe98811c962d9ce92edd3f15f648974e3cc5"
+    },
+    "tests/history-2004-2005-central-glyph-reference.test.cjs": {
+      "old": "328c4048121dd88fab0b64ff1c8e4aea484b66f2",
+      "new": "927fbc280ee4705ac2884c0e4218e6ccfb5c18aa"
+    },
+    "tests/history-2005-four-offices-roster-map-supplement.test.cjs": {
+      "old": "c67909af26305ed90270747bb13867ee0b7d30dc",
+      "new": "d86c139694d7632cd4707b534df3b60143933f30"
+    },
+    "tests/history-2008-metro-stable-roster-reference.test.cjs": {
+      "old": "876d05fe7b4e78bc0875477338dd361da502f7eb",
+      "new": "5a8dc38250b98baed0e3e9f1680f8df9e1485283"
+    },
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+      "old": "d6ec2e1e703a6bf0360d02bc376af0964d1d24bb",
+      "new": "5f11d75bd61787c4ed31692cb111d655c5edd782"
+    },
+    "tests/history-2010-metro-glyph18.test.cjs": {
+      "old": "435af7ff9df6f3eb32183f16d68c084c829fe62d",
+      "new": "b55a4b19b0497d5c5288d59598e39d63f16681ae"
+    },
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": {
+      "old": "d04e9f084ef873fccaf22c7caf0067e58c8d7179",
+      "new": "c6290d5f6889c7abfd6fa73a0fc137d4b96b04d6"
+    },
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+      "old": "216a873de534ec2342cced3891bccd1b76e01fc3",
+      "new": "5a1386903afb45cc519312b840ca241737800dfb"
+    },
+    "tests/history-2024-keelung-president-source-verification.test.cjs": {
+      "old": "b6cb8f317e0354c89026c73f04a86192e7be2b94",
+      "new": "56f995ddd27336b9a188b26dc1c1014193344e23"
+    },
+    "tests/history-2026-county-source-display.test.cjs": {
+      "old": "9f52dc847347e6862a986c1884a7e1a919143e7b",
+      "new": "3caa2c00b9c470ca46129912ba20f056378b7679"
+    },
+    "tests/history-2026-yilan-council-workbook-incumbent30.test.cjs": {
+      "old": "f209df55a3b2c4b366d4ad18583bdfe71e4213ad",
+      "new": "d0ad0f3d805d00f1fa7c38be59feb51ee6646fa9"
+    },
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs": {
+      "old": "d78aac485559b610e9f94f012a5974b812f1b7df",
+      "new": "38ae2fbc82954a52f095021dfe57605f90f95061"
+    },
+    "tests/history-assembly-1996-yunlin-cache.test.cjs": {
+      "old": "476c8d213f0a1a3021e1db0a1e2112532cef149e",
+      "new": "e40e39cb4f7c84140e65f6d3164f468af9d9462e"
+    },
+    "tests/history-by-election-nanzhuang2020-station-notice.test.cjs": {
+      "old": "1d210c8c18bfb7d7581fa85e0104fc6b8f19de56",
+      "new": "8b902683b8e131292b28e06753bcd26ad39343da"
+    },
+    "tests/history-by-election-yilan2012-notice-links.test.cjs": {
+      "old": "b201f1f7f85c0f58bc944ee51de225953820ba29",
+      "new": "b481ed50378fd8892a9c42e9676b1746a87fe96a"
+    },
+    "tests/history-city-council-1989-incumbency.test.cjs": {
+      "old": "321a28fdf3413dd57ee63e08fb055a78fb5d2334",
+      "new": "a2ae86a7ab4efdd7bcb8a598e5a4830e0ade577d"
+    },
+    "tests/history-council-town-coverage-count.test.cjs": {
+      "old": "66bfeee95782f539a799b3b7baadc6b9f9c54e0c",
+      "new": "4d358af9ff95581805ceee4a4afb32d8f3f0ab9a"
+    },
+    "tests/history-dated-village-map.test.cjs": {
+      "old": "d1528e74fc0376804af4e32b1ea408efd66dcd11",
+      "new": "bdd826e70a3983d565cf547df0defe3c9da6049c"
+    },
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs": {
+      "old": "523886a40fbedd2e407068d143225963ca97598c",
+      "new": "630a50941194020b251479b594d2f8bd730a97ce"
+    },
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs": {
+      "old": "9f826e8656a9b4ad1f3c9175886aca99f759ef5b",
+      "new": "72d8704dc9089c356d39d75a93f92178db73c1e6"
+    },
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": {
+      "old": "267e96d2424e720639b550fb3f667d0062203166",
+      "new": "3e427519e7823200f0af4cdc30d00549714a095f"
+    },
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs": {
+      "old": "8f856ee5c80e62c2b29167caa4ffc54ecdf135f7",
+      "new": "c01160cf0c16dc642d0f8cd705867da5edc6a0ff"
+    },
+    "tests/tainan-2026-eight-assets-version.test.cjs": {
+      "old": "ca6ef29f32b63cb40df59e8258ecbd19e999fc16",
+      "new": "d8777fd1e11c71d97768a7a95bc06d32008a4a9c"
+    },
+    "tests/taoyuan-2014-name-display.test.cjs": {
+      "old": "c30d8c02e0085096a10c931c91f9c8ad5308035e",
+      "new": "4640458423c5c30de8b07f749c1bff546afac607"
+    },
+    "tests/taoyuan-2026-bade-assets-version.test.cjs": {
+      "old": "50913ce8afded19f603ad5514a09e4c08192ed41",
+      "new": "f6a2e51d8f2afedd25a73a38e198c120e9c03983"
+    },
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs": {
+      "old": "7f80ffcbaa6a1682f7694585d090284a789bf1b4",
+      "new": "a6d41a09021f7f2ac843efd3ec8fb35d4609dc3f"
+    },
+    "tests/wanli-zhongpu-notice-asset-versions.test.cjs": {
+      "old": "d87255f89f5907c71ff1b9584b0eb732e41f3743",
+      "new": "926c7bc33bb2eb18211d60fd7da8d78d00fa12de"
+    },
+    "tests/yunlin-village-assets-version.test.cjs": {
+      "old": "3fae7d7f8763f3f9226dc5dcecf1debd781d40e5",
+      "new": "32fd4c8f95aacb4b572abd675bd4efe2637bae14"
+    },
+    "tests/history-2004-2005-regional-mayor-glyph8.test.cjs": {
+      "old": null,
+      "new": "ecaa328f04ea515f72ab930f714dfb7c67314e29"
+    },
+    "tests/history-2026-yilan-council-original-source-replay.test.cjs": {
+      "old": null,
+      "new": "b729ee5f6e2b351a50f0e54553ac9559826ecd30"
+    },
+    "tests/history-by-election-chiayi1997-bulletin-independent.test.cjs": {
+      "old": null,
+      "new": "2e513be5ad1d0189d327c875a99fc2bacf3bb942"
+    },
+    "tests/history-by-election-legislative-original-notices.test.cjs": {
+      "old": null,
+      "new": "87caf1b29de380ed033f735095a9a2069448dff2"
+    },
+    "scripts/village-reconciliation.cjs": {
+      "old": "ccbcb794f6f7825ddb6941dd14a2cf36550f1a0f",
+      "new": "9ec20b5ed3952b412793c692d961f538db5a37c7"
+    },
+    "tests/helpers/penghu-original-reference.cjs": {
+      "old": "f814b4e3321f212f4f94bf471cd2d5e59f63cb17",
+      "new": "4b629ad5cfc4102b72cdee0310709f51575dfe26"
+    },
+    "tests/helpers/legislative-original-notices.cjs": {
+      "old": null,
+      "new": "936cc6bbcced35ae38d866504525e6b87c41b005"
+    },
+    "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json": {
+      "old": null,
+      "new": "49f27a56d7497276a0d25b3c8e8b36d808d5f84e"
+    },
+    "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json": {
+      "old": null,
+      "new": "cadc3b020609f530fe03500b1b5c3f58e55ce7d0"
+    },
+    "assets/village-history/2011-01-01/10001-2004-legislative-glyph8-reference.json": {
+      "old": null,
+      "new": "f810a7bf9130b883777c9d0a2e581a0e2c1bd00a"
+    },
+    "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json": {
+      "old": null,
+      "new": "b4501c06001869a980d8cc8b797fb4607ae49012"
+    },
+    "assets/village-elections/2005-mayor-regional/10001.json": {
+      "old": "ba26dc9a7115c30419e8d2574601d9f5a6b9fedc",
+      "new": "e7a7f065594112b83bc8763d9de0bbc70be64302"
+    },
+    "assets/village-elections/2005-mayor-regional/10007.json": {
+      "old": "29eca9978b896dfa1e91db6385ddfaa5b32ca175",
+      "new": "1266887a2f21ab90bddfd9acedb3b4e56a865f3a"
+    },
+    "assets/village-elections/2005-mayor-regional/10011.json": {
+      "old": "3d5704c1b517a251655ea6f9a3723227fedb2f7b",
+      "new": "300efdfc664cb0c41078c8bf95b8bac83826b7cb"
+    },
+    "assets/village-elections/2004-legislative-regional/10001.json": {
+      "old": "3991da86ba6b3b93b2de99dfd6c71211fc679c12",
+      "new": "bf6d7ddda75fb7178aadd3bc3a566644d8732b1e"
+    },
+    "assets/village-elections/2004-legislative-regional/10007.json": {
+      "old": "c311abef84870766a6e9dd632e0cfa5b9fe2d75e",
+      "new": "dfd9fbf75e34c3f23e052cb9e3a390876325e23d"
+    },
+    "assets/village-elections/2004-legislative-regional/10011.json": {
+      "old": "6f31e902057c367aa7fd5055428635ca06817632",
+      "new": "6bab9a0d1c24f878b80fcca42ccb12e2f05fa335"
+    },
+    "reports/research-handoffs/20261228-2004-2005-regional-mayor-glyph8/proof.json": {
+      "old": null,
+      "new": "e9264b7067917a00710864033d2fecb1c75e93ca"
+    },
+    "sources/history-expansion/research/2026-yilan-council-original/complete-original-source-replay-20261228.json": {
+      "old": null,
+      "new": "de5d80542d2498bd2d8acb98025c79b8390ec0e2"
+    },
+    "sources/history-expansion/research/2026-yilan-council-original/mountain-candidates.xlsx": {
+      "old": null,
+      "new": "d0d4aca4ee1718a773d2b77a8d7cb0022c18c38b"
+    },
+    "sources/history-expansion/research/2026-yilan-council-original/plains-candidates.xlsx": {
+      "old": null,
+      "new": "4c8eb3c2c68b044045ba11a27e8524f1363dbf8d"
+    },
+    "sources/history-expansion/research/2026-yilan-council-original/regional-candidates.xlsx": {
+      "old": null,
+      "new": "3f615e8d03acbb8377bd42ddf0b4602b45a5a032"
+    },
+    "sources/history-expansion/research/2026-yilan-council-original/verify-complete-original-source.py": {
+      "old": null,
+      "new": "34367b477fe4a4378656f358d3daa399f375b3a7"
+    }
+  },
+  "counts": {
+    "oldLedger": 336,
+    "valid": 172,
+    "affected": 139,
+    "untouched": 33,
+    "stale": 164,
+    "actualDependencyPathsChecked": 2847,
+    "newClosed": 5,
+    "newOpen": 1,
+    "plannedLedger": 342,
+    "newScopeUniqueRealKeys": 18
+  },
+  "affected": [
+    {
+      "number": 323,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 347,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 624,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 627,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 600,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 336,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 313,
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        }
+      ]
+    },
+    {
+      "number": 319,
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        }
+      ]
+    },
+    {
+      "number": 320,
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 412,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 445,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 441,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "6dfb8ea3d981c2af837bd20b8b795b98448310e1",
+          "new": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 116,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "old": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+          "new": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d8c74158aef7fd64307c3899371a80acc260a047",
+          "new": "8a14e39b991723cac25089b4de90c35d08331911"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "897718af515082c0fad46b3d3611d8dce61805d0",
+          "new": "6c996e28ae4c2042b2b89b0506d8bc6943ed028c"
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d8c74158aef7fd64307c3899371a80acc260a047",
+          "new": "8a14e39b991723cac25089b4de90c35d08331911"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "897718af515082c0fad46b3d3611d8dce61805d0",
+          "new": "6c996e28ae4c2042b2b89b0506d8bc6943ed028c"
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "d8c74158aef7fd64307c3899371a80acc260a047",
+          "new": "8a14e39b991723cac25089b4de90c35d08331911"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "897718af515082c0fad46b3d3611d8dce61805d0",
+          "new": "6c996e28ae4c2042b2b89b0506d8bc6943ed028c"
+        }
+      ]
+    },
+    {
+      "number": 160,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        }
+      ]
+    },
+    {
+      "number": 650,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        }
+      ]
+    },
+    {
+      "number": 295,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 259,
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "pins": [
+        {
+          "path": "history-by-election-core.js",
+          "old": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "new": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "3305efb914e5de381789b17ad2749933ab794277",
+          "new": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "new": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f"
+        }
+      ]
+    },
+    {
+      "number": 186,
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "d965f1f1542612148d9dd9f97b387e0c130969b9",
+          "new": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "3960c7fa219a8d5a8fda9fc1dc057fd936a699dd",
+          "new": "5fcebe98811c962d9ce92edd3f15f648974e3cc5"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "12d4443439b1a28e94330526a06296f656431ee0",
+          "new": "a0387c2b7066bd2126aaa799bb5cad6c4179ccb0"
+        },
+        {
+          "path": "index.html",
+          "old": "566a5da5452a66ef36ba20f4a3c085142778ddcf",
+          "new": "e96920ccd8a5201553d0eb773dae133815d4eb28"
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    371,
+    572,
+    615,
+    619,
+    620,
+    887,
+    350,
+    104,
+    203,
+    358,
+    361,
+    363,
+    155,
+    156,
+    97,
+    102,
+    212,
+    215,
+    205,
+    207,
+    208,
+    209,
+    210,
+    162,
+    261,
+    262,
+    265,
+    266,
+    200,
+    163,
+    202,
+    198
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "staleCoincidence": [],
+  "actualRuntime": {
+    "council2026": {
+      "snapshotEqual": true,
+      "changed": [
+        {
+          "county": "宜兰县",
+          "equal": false,
+          "keys": [
+            "coverageNotes",
+            "status",
+            "sourceState",
+            "verificationReports",
+            "verificationChecks",
+            "verificationSummary",
+            "evidenceDimensions",
+            "sourceConflictNote",
+            "verifiedFieldCount",
+            "verificationStatus"
+          ],
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "oldSummary": {
+            "passed": 4,
+            "conflicts": 1,
+            "unread": 0,
+            "total": 5
+          },
+          "newSummary": {
+            "passed": 8,
+            "conflicts": 0,
+            "unread": 0,
+            "total": 8
+          },
+          "added": [
+            {
+              "kind": "candidate_public_result_records",
+              "passed": true,
+              "length": 59
+            },
+            {
+              "kind": "candidate_public_result_records",
+              "passed": true,
+              "length": 59
+            },
+            {
+              "kind": "council_district_profiles",
+              "passed": true,
+              "length": 13
+            },
+            {
+              "kind": "candidate_incumbency_records",
+              "passed": true,
+              "length": 12
+            }
+          ]
+        }
+      ],
+      "national": {
+        "old": {
+          "passed": 93,
+          "conflicts": 2,
+          "unread": 0,
+          "total": 95
+        },
+        "new": {
+          "passed": 97,
+          "conflicts": 1,
+          "unread": 0,
+          "total": 98
+        },
+        "diffKeys": [
+          "verificationReports",
+          "verificationChecks",
+          "verificationSummary",
+          "verifiedFieldCount"
+        ]
+      },
+      "pins": [
+        {
+          "history-coverage.js": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+          "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+          "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+          "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+          "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+          "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+          "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+          "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+          "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+          "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+          "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+          "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+          "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+          "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+          "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+          "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+          "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+          "sources/history-expansion/research/2026-nantou-council-original/complete-original-source-replay-20261228.json": "5626db52a7a16ea42b30611c6c174f39d21552ee",
+          "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+          "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+          "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+          "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+          "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+          "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+          "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+        },
+        {
+          "history-coverage.js": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f",
+          "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+          "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+          "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+          "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+          "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+          "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+          "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+          "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+          "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+          "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+          "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+          "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+          "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+          "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+          "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+          "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+          "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+          "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+          "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+          "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+          "sources/history-expansion/research/2026-yilan-council-original/complete-original-source-replay-20261228.json": "de5d80542d2498bd2d8acb98025c79b8390ec0e2",
+          "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+          "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+          "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+          "sources/history-expansion/research/2026-nantou-council-original/complete-original-source-replay-20261228.json": "5626db52a7a16ea42b30611c6c174f39d21552ee",
+          "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+          "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+          "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+          "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+          "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+          "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+          "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+        }
+      ]
+    },
+    "yilanWangProtectedName": {
+      "old": [
+        {
+          "expected": [
+            "council:10002:06:006",
+            "王干明",
+            "8",
+            "台湾民众党",
+            "男",
+            false,
+            1489
+          ],
+          "actual": [
+            "council:10002:06:006",
+            "王乾明",
+            "8",
+            "台湾民众党",
+            "男",
+            false,
+            1489
+          ]
+        }
+      ],
+      "oldPassed": false,
+      "newPassed": true,
+      "newExpected": [
+        "council:10002:06:006",
+        "王乾明",
+        "8",
+        "台湾民众党",
+        "男",
+        false,
+        1489
+      ],
+      "newActual": [
+        "council:10002:06:006",
+        "王乾明",
+        "8",
+        "台湾民众党",
+        "男",
+        false,
+        1489
+      ],
+      "remainingConflicts": [
+        [
+          "formal_winner_roster",
+          "assets/history-2026-winner-notices.json",
+          "台中市"
+        ]
+      ]
+    },
+    "coverageDiff": {
+      "adds": [
+        {
+          "line": 3912,
+          "lines": 1,
+          "first": " function yilan2026ProtectedWangName(c){return c.candidacy_id==='council:10002:06:006'&&c.contest_id==='council:10002:06'&&String(c.ballot_number)==='8'&&c.candidate_name_official==='王乾明'&&c.candidate"
+        },
+        {
+          "line": 3928,
+          "lines": 1,
+          "first": "    actualRows.push([x.candidacy_id,name,String(Number(x.ballot_number)),party(r.party),x.gender,x.elected_official,x.votes]);"
+        },
+        {
+          "line": 3940,
+          "lines": 25,
+          "first": " const yilan2026CompleteSourcePath=\"sources/history-expansion/research/2026-yilan-council-original/complete-original-source-replay-20261228.json\";"
+        },
+        {
+          "line": 4872,
+          "lines": 1,
+          "first": "   if(options.councilTown)try{const response=await services.fetcher(yilan2026CompleteSourcePath,{cache:'no-cache'});if(response.ok)options.evidence=appendYilan2026CompleteSource(snapshot,options.evide"
+        }
+      ],
+      "changes": [
+        {
+          "oldLine": 3461,
+          "newLine": 3461,
+          "old": "    return cs.length?cs.map(c=>[c.candidacy_id,year===2026&&office==='mayor'&&e.report===countyMayor2026ProofPath&&c.candidacy_id==='mayor:63000:004'?(c.candidate_name_official==='蕭文乾'&&c.candidate_name==='萧文乾'?'萧文乾':null):year===2026&&office==='council'&&[hualien2026PublicResultsPath,hualien2026Com",
+          "new": "    return cs.length?cs.map(c=>[c.candidacy_id,year===2026&&office==='mayor'&&e.report===countyMayor2026ProofPath&&c.candidacy_id==='mayor:63000:004'?(c.candidate_name_official==='蕭文乾'&&c.candidate_name==='萧文乾'?'萧文乾':null):year===2026&&office==='council'&&[hualien2026PublicResultsPath,hualien2026Com"
+        },
+        {
+          "oldLine": 3926,
+          "newLine": 3927,
+          "old": "    actualRows.push([x.candidacy_id,norm(x.candidate_name).normalize('NFKC').replace(/\\s+/g,'').replaceAll('．','·'),String(Number(x.ballot_number)),party(r.party),x.gender,x.elected_official,x.votes]);",
+          "new": "    const name=x.candidacy_id==='council:10002:06:006'?yilan2026ProtectedWangName(x):norm(x.candidate_name).normalize('NFKC').replace(/\\s+/g,'').replaceAll('．','·');if(name===null)return base;"
+        }
+      ],
+      "remaining": [
+        0,
+        0
+      ]
+    },
+    "yilanSource": {
+      "existingTrueIncumbentIndependentlyVerified": 12,
+      "remainingUnknown": 17,
+      "sourceVerified": true,
+      "geometryVerified": false,
+      "boundaryVerified": false,
+      "proofPath": "sources/history-expansion/research/2026-yilan-council-original/complete-original-source-replay-20261228.json",
+      "proofBlob": "de5d80542d2498bd2d8acb98025c79b8390ec0e2"
+    },
+    "byElection": {
+      "valid": [
+        [],
+        []
+      ],
+      "total": 173,
+      "changed": [
+        {
+          "id": "by:legislative:2015-02-07:苗栗县:2",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2015-02-07:彰化县:4",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2015-02-07:屏东县:3",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2015-02-07:台中市:6",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2015-02-07:南投县:2",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2013-01-26:台中市:2",
+          "fields": [
+            "winnerAnnouncement",
+            "district_scope_notice"
+          ]
+        },
+        {
+          "id": "by:legislative:2011-03-05:高雄市:4",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2011-03-05:台南市:4",
+          "fields": [
+            "winnerAnnouncement"
+          ]
+        },
+        {
+          "id": "by:legislative:2009-09-26:云林县:2",
+          "fields": [
+            "winnerAnnouncement",
+            "district_scope_notice"
+          ]
+        },
+        {
+          "id": "by:legislative:1997-11-29:嘉义市:all",
+          "fields": [
+            "candidates",
+            "winnerAnnouncement",
+            "candidate_bulletin_evidence"
+          ]
+        }
+      ],
+      "inverseExact": true,
+      "exactNoticeFields": true,
+      "allRowsOther172Exact": true,
+      "chiFormalFieldsExact": true,
+      "chiPartialTurnoutExact": true,
+      "allOverviewExact": false,
+      "allCoverageExact": true,
+      "completenessExact": true,
+      "winnerLinks": [
+        {
+          "id": "by:legislative:2015-02-07:苗栗县:2",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=37"
+          }
+        },
+        {
+          "id": "by:legislative:2015-02-07:彰化县:4",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=37"
+          }
+        },
+        {
+          "id": "by:legislative:2015-02-07:屏东县:3",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=37"
+          }
+        },
+        {
+          "id": "by:legislative:2015-02-07:台中市:6",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=37"
+          }
+        },
+        {
+          "id": "by:legislative:2015-02-07:南投县:2",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=37"
+          }
+        },
+        {
+          "id": "by:legislative:2013-01-26:台中市:2",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/3fb63622-827c-4f27-ac14-2492c64b4e21.pdf#page=1"
+          }
+        },
+        {
+          "id": "by:legislative:2011-03-05:高雄市:4",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf#page=219"
+          }
+        },
+        {
+          "id": "by:legislative:2011-03-05:台南市:4",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf#page=219"
+          }
+        },
+        {
+          "id": "by:legislative:2009-09-26:云林县:2",
+          "old": null,
+          "new": {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/61a0c74b-4d4d-4b16-aa8d-662a7857f5ab.pdf#page=1"
+          }
+        }
+      ],
+      "chiLink": {
+        "id": "by:legislative:1997-11-29:嘉义市:all",
+        "old": {
+          "label": "当选公告",
+          "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+        },
+        "new": {
+          "label": "当选公告计划（未核实）",
+          "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+        }
+      },
+      "chiCandidateEvidence": {
+        "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+        "sourceType": "official-election-bulletin",
+        "documentNumber": null,
+        "rows": [
+          [
+            1,
+            "蔡同榮"
+          ],
+          [
+            2,
+            "黃敏惠"
+          ]
+        ],
+        "independentReview": {
+          "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+          "bytes": 9988741,
+          "page": 1,
+          "visualReview": true,
+          "section": "壹、立法委員區域補選候選人",
+          "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+        }
+      },
+      "chiMetadata": [
+        {
+          "number_evidence": {
+            "old": {
+              "method": "official-bulletin-transcribed-by-research",
+              "page": 1,
+              "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+              "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json",
+              "mainIndependentVisualReview": false
+            },
+            "new": {
+              "method": "official-bulletin-transcribed-by-research",
+              "page": 1,
+              "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+              "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json",
+              "mainIndependentVisualReview": false,
+              "independentReleaseVisualReview": {
+                "visualReview": true,
+                "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+                "bytes": 9988741,
+                "page": 1,
+                "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+              }
+            }
+          }
+        },
+        {
+          "number_evidence": {
+            "old": {
+              "method": "official-bulletin-transcribed-by-research",
+              "page": 1,
+              "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+              "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json",
+              "mainIndependentVisualReview": false
+            },
+            "new": {
+              "method": "official-bulletin-transcribed-by-research",
+              "page": 1,
+              "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+              "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json",
+              "mainIndependentVisualReview": false,
+              "independentReleaseVisualReview": {
+                "visualReview": true,
+                "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+                "bytes": 9988741,
+                "page": 1,
+                "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+              }
+            }
+          }
+        }
+      ],
+      "pins": [
+        {
+          "history-by-election-core.js": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+          "assets/history-by-elections.json": "3305efb914e5de381789b17ad2749933ab794277"
+        },
+        {
+          "history-by-election-core.js": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "assets/history-by-elections.json": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        }
+      ],
+      "actualScopeTextLinks": [
+        {
+          "id": "by:legislative:2013-01-26:台中市:2",
+          "source": "https://web.cec.gov.tw/api/file/0550502d-d5c8-4371-89db-d5f44b8e6b80.pdf#page=1"
+        },
+        {
+          "id": "by:legislative:2009-09-26:云林县:2",
+          "source": "https://web.cec.gov.tw/api/file/798cdeb8-7f69-4d66-a590-cdbd8dbe0e19.pdf#page=1"
+        }
+      ],
+      "actualGazetteChangedKeys": [
+        "by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "actualNativeURLCheck": true,
+      "overviewOnlyChiEvidenceMetadata": [
+        {
+          "id": "by:legislative:1997-11-29:嘉义市:all",
+          "changedKeys": [
+            "all"
+          ],
+          "allValuesEqual": true
+        }
+      ]
+    },
+    "gazette": {
+      "onlyChi": [
+        "by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "changedFields": [
+        "winnerAnnouncement",
+        "candidate_bulletin_evidence"
+      ],
+      "old": {
+        "catalog": {
+          "id": "by:legislative:1997-11-29:嘉义市:all",
+          "office": "legislative",
+          "nature": "by-election",
+          "term": 3,
+          "date": "1997-11-29",
+          "county": "嘉义市",
+          "district": "嘉义市",
+          "districtNumber": null,
+          "electorate": "regional",
+          "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=10",
+          "catalogSourceType": "supplemental-official-return"
+        },
+        "status": "district-results",
+        "seats": 1,
+        "turnout": null,
+        "result_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+        "winner_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+        "candidates": [
+          {
+            "number": null,
+            "name": "蔡同榮",
+            "gender": "男",
+            "party": "民主進步黨",
+            "votes": 63801,
+            "elected": true,
+            "incumbent": false,
+            "party_sources": [
+              "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ],
+            "gender_sources": [
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ]
+          },
+          {
+            "number": null,
+            "name": "黃敏惠",
+            "gender": "女",
+            "party": "中國國民黨",
+            "votes": 50616,
+            "elected": false,
+            "incumbent": false,
+            "party_sources": [
+              "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ],
+            "gender_sources": [
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ]
+          }
+        ],
+        "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC 2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+        "partial_turnout": {
+          "status": "secondary-primary-pending",
+          "electorate": 177171,
+          "ballots": 118243,
+          "valid": 114417,
+          "invalid": 3826,
+          "sources": [
+            "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+            "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+          ],
+          "notes": "2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+          "validSource": {
+            "method": "sum_complete_candidate_votes",
+            "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+            "values": [
+              63801,
+              50616
+            ],
+            "scope": "same election and existing count version"
+          },
+          "reportedTurnoutPercent": 66.74,
+          "fieldProvenance": {
+            "electorate": "cna-reported-exact",
+            "valid": "cna-reported-exact-and-cec-candidate-sum",
+            "invalid": "cna-reported-exact",
+            "ballots": "derived-exact-valid-plus-invalid",
+            "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+          },
+          "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
+        },
+        "turnout_source": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY"
+      },
+      "new": {
+        "catalog": {
+          "id": "by:legislative:1997-11-29:嘉义市:all",
+          "office": "legislative",
+          "nature": "by-election",
+          "term": 3,
+          "date": "1997-11-29",
+          "county": "嘉义市",
+          "district": "嘉义市",
+          "districtNumber": null,
+          "electorate": "regional",
+          "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=10",
+          "catalogSourceType": "supplemental-official-return"
+        },
+        "status": "district-results",
+        "seats": 1,
+        "turnout": null,
+        "result_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+        "winner_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+        "candidates": [
+          {
+            "number": null,
+            "name": "蔡同榮",
+            "gender": "男",
+            "party": "民主進步黨",
+            "votes": 63801,
+            "elected": true,
+            "incumbent": false,
+            "party_sources": [
+              "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ],
+            "gender_sources": [
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ]
+          },
+          {
+            "number": null,
+            "name": "黃敏惠",
+            "gender": "女",
+            "party": "中國國民黨",
+            "votes": 50616,
+            "elected": false,
+            "incumbent": false,
+            "party_sources": [
+              "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ],
+            "gender_sources": [
+              "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+            ]
+          }
+        ],
+        "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC 2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+        "partial_turnout": {
+          "status": "secondary-primary-pending",
+          "electorate": 177171,
+          "ballots": 118243,
+          "valid": 114417,
+          "invalid": 3826,
+          "sources": [
+            "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+            "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+          ],
+          "notes": "2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+          "validSource": {
+            "method": "sum_complete_candidate_votes",
+            "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+            "values": [
+              63801,
+              50616
+            ],
+            "scope": "same election and existing count version"
+          },
+          "reportedTurnoutPercent": 66.74,
+          "fieldProvenance": {
+            "electorate": "cna-reported-exact",
+            "valid": "cna-reported-exact-and-cec-candidate-sum",
+            "invalid": "cna-reported-exact",
+            "ballots": "derived-exact-valid-plus-invalid",
+            "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+          },
+          "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
+        },
+        "turnout_source": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+        "winnerAnnouncement": {
+          "date": null,
+          "plannedPublicationDate": "1997-12-04",
+          "documentNumber": null,
+          "evidenceLevel": "planned-publication-only",
+          "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+          "sourceSha256": "2395b5647109ab936db61502ddd5ea2518f41e693277efe71e8f7fe914b7dbf4",
+          "review": "中選會第234次會議第2案審定當選結果，第3案通過公告稿並排定1997-12-04發布；實際發文原件與文號未核，不能以同日立院到職取代。",
+          "researchPR": 540,
+          "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+        },
+        "candidate_bulletin_evidence": {
+          "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+          "sourceType": "official-election-bulletin",
+          "documentNumber": null,
+          "rows": [
+            [
+              1,
+              "蔡同榮"
+            ],
+            [
+              2,
+              "黃敏惠"
+            ]
+          ],
+          "independentReview": {
+            "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+            "bytes": 9988741,
+            "page": 1,
+            "visualReview": true,
+            "section": "壹、立法委員區域補選候選人",
+            "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+          }
+        }
+      }
+    },
+    "newMaps": {
+      "result": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "oldRefs": 42,
+          "nextRefs": 42,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "extra": [],
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10002.json",
+          "oldRefs": 199,
+          "nextRefs": 199,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "extra": [],
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10002.json",
+          "oldRefs": 218,
+          "nextRefs": 218,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "extra": [],
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10002.json",
+          "oldRefs": 237,
+          "nextRefs": 237,
+          "added": [],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": true,
+          "inverseShardExact": true,
+          "extra": [],
+          "planEqual": true,
+          "issues": [
+            [],
+            []
+          ]
+        },
+        {
+          "path": "assets/village-elections/2005-mayor-regional/10001.json",
+          "oldRefs": 706,
+          "nextRefs": 709,
+          "added": [
+            [
+              "10:001:00:120:0872",
+              "10001120028"
+            ],
+            [
+              "10:001:00:120:0873",
+              "10001120027"
+            ],
+            [
+              "10:001:00:280:0843",
+              "10001280008"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2005-mayor-regional/10007.json",
+          "oldRefs": 439,
+          "nextRefs": 440,
+          "added": [
+            [
+              "10:007:00:240:0574",
+              "10007240011"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2005-mayor-regional/10011.json",
+          "oldRefs": 417,
+          "nextRefs": 418,
+          "added": [
+            [
+              "10:011:00:140:0259",
+              "10011140004"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2004-legislative-regional/10001.json",
+          "oldRefs": 482,
+          "nextRefs": 483,
+          "added": [
+            [
+              "03:001:01:001:0026",
+              "10001010021"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2004-legislative-regional/10007.json",
+          "oldRefs": 486,
+          "nextRefs": 487,
+          "added": [
+            [
+              "03:007:01:025:0574",
+              "10007240011"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        },
+        {
+          "path": "assets/village-elections/2004-legislative-regional/10011.json",
+          "oldRefs": 463,
+          "nextRefs": 464,
+          "added": [
+            [
+              "03:011:01:014:0258",
+              "10011140004"
+            ]
+          ],
+          "changed": [],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "shardEqual": false,
+          "inverseShardExact": true,
+          "extra": [
+            "westNorthLegislativeMayorReference"
+          ],
+          "planEqual": false,
+          "issues": [
+            [],
+            []
+          ],
+          "exactElectionDayBoundary": false
+        }
+      ],
+      "oldPins": {
+        "history-village-core.js": "d8c74158aef7fd64307c3899371a80acc260a047",
+        "assets/village-geography.json": "8b282da88d0e388ce0f465b12125249219a75fb5",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+        "assets/village-elections/2026-council-regional/10002.json": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+        "assets/map-villages-current-3.json": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+        "assets/village-elections/2005-mayor-regional/10001.json": "ba26dc9a7115c30419e8d2574601d9f5a6b9fedc",
+        "assets/village-history/2011-01-01/10001-2008-reference.json": "95b3fc450656f0160d8e48fa6189e623f967dcc7",
+        "assets/village-elections/2005-mayor-regional/10007.json": "29eca9978b896dfa1e91db6385ddfaa5b32ca175",
+        "assets/village-history/2011-01-01/10007-2008-reference.json": "c4d8aecbd8b837e05fb9994fe61ddb05a4c0a4f0",
+        "assets/village-elections/2005-mayor-regional/10011.json": "3d5704c1b517a251655ea6f9a3723227fedb2f7b",
+        "assets/village-history/2011-01-01/10011-2008-reference.json": "bb7bbb854eaa6b3fdefd619de51bc2f7b2b411dc",
+        "assets/village-elections/2004-legislative-regional/10001.json": "3991da86ba6b3b93b2de99dfd6c71211fc679c12",
+        "assets/village-elections/2004-legislative-regional/10007.json": "c311abef84870766a6e9dd632e0cfa5b9fe2d75e",
+        "assets/village-elections/2004-legislative-regional/10011.json": "6f31e902057c367aa7fd5055428635ca06817632"
+      },
+      "newPins": {
+        "history-village-core.js": "8a14e39b991723cac25089b4de90c35d08331911",
+        "assets/village-geography.json": "921ec0e2fcd587ae4ff2fedf385366a8078b0aec",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+        "assets/village-elections/2026-council-regional/10002.json": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+        "assets/map-villages-current-3.json": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+        "assets/village-elections/2005-mayor-regional/10001.json": "e7a7f065594112b83bc8763d9de0bbc70be64302",
+        "assets/village-history/2011-01-01/10001-2008-reference.json": "95b3fc450656f0160d8e48fa6189e623f967dcc7",
+        "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json": "b4501c06001869a980d8cc8b797fb4607ae49012",
+        "assets/village-elections/2005-mayor-regional/10007.json": "1266887a2f21ab90bddfd9acedb3b4e56a865f3a",
+        "assets/village-history/2011-01-01/10007-2008-reference.json": "c4d8aecbd8b837e05fb9994fe61ddb05a4c0a4f0",
+        "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json": "b3f59d7ffa0ef51dbeec92c710af001d09bdb7ca",
+        "assets/village-elections/2005-mayor-regional/10011.json": "300efdfc664cb0c41078c8bf95b8bac83826b7cb",
+        "assets/village-history/2011-01-01/10011-2008-reference.json": "bb7bbb854eaa6b3fdefd619de51bc2f7b2b411dc",
+        "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json": "01d74ce05bb40819b3ff6d2d3a0497b835e3251a",
+        "assets/village-elections/2004-legislative-regional/10001.json": "bf6d7ddda75fb7178aadd3bc3a566644d8732b1e",
+        "assets/village-history/2011-01-01/10001-2004-legislative-glyph8-reference.json": "f810a7bf9130b883777c9d0a2e581a0e2c1bd00a",
+        "assets/village-elections/2004-legislative-regional/10007.json": "dfd9fbf75e34c3f23e052cb9e3a390876325e23d",
+        "assets/village-elections/2004-legislative-regional/10011.json": "6bab9a0d1c24f878b80fcca42ccb12e2f05fa335"
+      }
+    },
+    "oldFourteenByElectionMaps": [
+      {
+        "id": "by:legislative:2009-09-26:云林县:2",
+        "count": [
+          178,
+          178
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2009-12-05:南投县:1",
+        "count": [
+          117,
+          117
+        ],
+        "deepEqual": true,
+        "mapPinSame": true,
+        "group": {
+          "count": [
+            1,
+            1
+          ],
+          "caseExact": true,
+          "geometryOutputExact": true
+        }
+      },
+      {
+        "id": "by:legislative:2013-01-26:台中市:2",
+        "count": [
+          92,
+          92
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2015-02-07:南投县:2",
+        "count": [
+          142,
+          142
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2015-02-07:屏东县:3",
+        "count": [
+          148,
+          148
+        ],
+        "deepEqual": true,
+        "mapPinSame": true,
+        "group": {
+          "count": [
+            6,
+            6
+          ],
+          "caseExact": true,
+          "geometryOutputExact": true
+        }
+      },
+      {
+        "id": "by:legislative:2015-02-07:台中市:6",
+        "count": [
+          72,
+          72
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2015-02-07:彰化县:4",
+        "count": [
+          164,
+          164
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2015-02-07:苗栗县:2",
+        "count": [
+          140,
+          140
+        ],
+        "deepEqual": true,
+        "mapPinSame": true,
+        "group": {
+          "count": [
+            1,
+            1
+          ],
+          "caseExact": true,
+          "geometryOutputExact": true
+        }
+      },
+      {
+        "id": "by:legislative:2019-03-16:新北市:3",
+        "count": [
+          103,
+          103
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2019-03-16:金门县:all",
+        "count": [
+          37,
+          37
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2019-03-16:彰化县:1",
+        "count": [
+          119,
+          119
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2019-03-16:台南市:2",
+        "count": [
+          179,
+          179
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "count": [
+          99,
+          99
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      },
+      {
+        "id": "by:legislative:2011-03-05:高雄市:4",
+        "count": [
+          72,
+          72
+        ],
+        "deepEqual": true,
+        "mapPinSame": true
+      }
+    ],
+    "otherNativeCombined": {
+      "fixedHead": "46aa33335fca43df9b471612d7d0f528f14b4714",
+      "transactionalBusinessPassed": 19,
+      "mapSpecializedPassed": 1,
+      "strictCachePassed": 18,
+      "reportingAgent": "rebase_data"
+    }
+  },
+  "oldFiveOriginalScopeProof": {
+    "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+    "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+    "deltaPath": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-receipt-delta.json",
+    "deltaBlob": "e16956fab79a5e147e7baf08d7ec10f289c5a594"
+  },
+  "open540": {
+    "head": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+    "proof": {
+      "parentCommit": "7b0c018021bb65029902ba760c6bf52443914226",
+      "scope": "PR #540 嘉义市1997立法委员补选；#555公报先前转录的独立原件复核；不代表整PR验收",
+      "id": "by:legislative:1997-11-29:嘉义市:all",
+      "officialSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+          "bytes": 9988741,
+          "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+          "page": 1,
+          "method": "direct PDF download and rendered visual review, right-hand legislative by-election section; adjacent mayor contest excluded",
+          "rows": [
+            [
+              1,
+              "蔡同榮",
+              "男",
+              "民主進步黨"
+            ],
+            [
+              2,
+              "黃敏惠",
+              "女",
+              "中國國民黨"
+            ]
+          ]
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+          "bytes": 369689,
+          "sha256": "2395b5647109ab936db61502ddd5ea2518f41e693277efe71e8f7fe914b7dbf4",
+          "page": 2,
+          "printedPage": 118,
+          "method": "direct PDF pdftotext, decisions 2/3",
+          "rows": [
+            [
+              63801,
+              "蔡同榮",
+              true
+            ],
+            [
+              50616,
+              "黃敏惠",
+              false
+            ]
+          ],
+          "plannedAnnouncement": "1997-12-04",
+          "actualAnnouncement": null
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=18",
+          "bytes": 537054,
+          "sha256": "b11a06c4b647b5d73554444fb4b897996a42ecdab006a5e874cf87dcffae7c7e",
+          "method": "direct PDF pdftotext",
+          "electionDate": "1997-11-29"
+        }
+      ],
+      "oldCandidateRows": [
+        [
+          1,
+          "蔡同榮",
+          "男",
+          "民主進步黨",
+          63801,
+          true,
+          false
+        ],
+        [
+          2,
+          "黃敏惠",
+          "女",
+          "中國國民黨",
+          50616,
+          false,
+          false
+        ]
+      ],
+      "oldProvisionalTurnout": {
+        "status": "secondary-primary-pending",
+        "electorate": 177171,
+        "ballots": 118243,
+        "valid": 114417,
+        "invalid": 3826,
+        "sources": [
+          "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+          "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+        ],
+        "notes": "2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+          "values": [
+            63801,
+            50616
+          ],
+          "scope": "same election and existing count version"
+        },
+        "reportedTurnoutPercent": 66.74,
+        "fieldProvenance": {
+          "electorate": "cna-reported-exact",
+          "valid": "cna-reported-exact-and-cec-candidate-sum",
+          "invalid": "cna-reported-exact",
+          "ballots": "derived-exact-valid-plus-invalid",
+          "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+        },
+        "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
+      },
+      "unchangedFormalVoteFields": 2,
+      "unchangedNumbers": 2,
+      "unchangedMapAssociations": 0,
+      "netNewFormalVotes": 0,
+      "netNewCandidates": 0,
+      "netNewStats": 0,
+      "netMapCoverage": 0,
+      "netTaskReduction": 0,
+      "onlineStatus": "candidate-only",
+      "remaining": [
+        "#540 台中2024原住民区15乡镇缺正式投开票统计",
+        "嘉义1997正式投票统计原表与分区票表未得；partial_turnout 保持待核",
+        "1997-12-04公告实际发行原件及文号待核"
+      ],
+      "originalOpenPR": {
+        "number": 540,
+        "head": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+        "base": "1dd620bb381c7349b231b2f0c0bc7b3fc4ceaa29",
+        "scope": "Taichung 2024 D15 township stats and Chiayi 1997 candidate numbers. Only latter resolved prior by #555; direct source now independently verified and website link explicit."
+      }
+    },
+    "originalResearchFilesAtHead": [
+      {
+        "path": "sources/history-expansion/research/20261209-taichung-count-and-chiayi-ballot-source/README.md",
+        "blob": "4317d6643d4ca5d91787a812966f2e003f84d174",
+        "expected": "4317d6643d4ca5d91787a812966f2e003f84d174",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/20261209-taichung-count-and-chiayi-ballot-source/evidence.json",
+        "blob": "36826b0e305e690d2dcea64d32019836fd7fcfd2",
+        "expected": "36826b0e305e690d2dcea64d32019836fd7fcfd2",
+        "exact": true
+      }
+    ],
+    "actualOriginalFilesAreNotMain": true,
+    "actualTaichungD15TownRecords": 29,
+    "actualTaichungAllFourStatisticsComplete": true,
+    "actualRemainingFourKeys": [
+      "by:legislative:1997-11-29:嘉义市:all#turnout",
+      "by:legislative:1997-11-29:嘉义市:all#town",
+      "village:by:council:2024-04-13:台中市:15",
+      "village:by:legislative:1997-11-29:嘉义市:all"
+    ],
+    "priorNoReceiptIn336": true
+  },
+  "newScopes": [
+    {
+      "number": 232,
+      "head": "2d77238a2765eae282e70950e6dbf1c1b437a335",
+      "remaining": [
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2011-03-05:高雄市:4"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "2011 Tainan/Kaohsiung both winner identity and written scopes exact; Tainan198 station records yield 3 town and county exact votes+four turnout statistics; existing 99+72 map rows via separate CEC database (not original printed station mapping), Kaohsiung original precinct not obtained. Source original scope already visible; two winner notice links separate candidate."
+    },
+    {
+      "number": 325,
+      "head": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+      "remaining": [
+        "village:by:legislative:2009-09-26:云林县:2",
+        "village:by:legislative:2009-12-05:南投县:1"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "2009 YL178+NT117 already formal single-village vote/4 stats, one original shared group station326 displayed; two partial town labels withheld. All 15 town and 2 county votes/stats exact. Two source links separate candidate."
+    },
+    {
+      "number": 326,
+      "head": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+      "remaining": [
+        "village:by:legislative:2013-01-26:台中市:2",
+        "village:by:legislative:2015-02-07:南投县:2",
+        "village:by:legislative:2015-02-07:屏东县:3"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "2013 Taichung92, 2015 Nantou142 and Pingtung148 existing village rows exact, six original whole groups rendered once; 30 town and 3 county vote/stats exact. 2013 two text/winner links plus 2015 Nantou/Pingtung winner links separate candidate."
+    },
+    {
+      "number": 327,
+      "head": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+      "remaining": [
+        "village:by:legislative:2015-02-07:台中市:6",
+        "village:by:legislative:2015-02-07:彰化县:4",
+        "village:by:legislative:2015-02-07:苗栗县:2"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "2015 Taichung72, Changhua164, Miaoli140 existing village rows exact, one whole group station243 rendered once; two partial label rows withheld. 21 towns and three county votes+four stats exact; 3 2015 winner links separate candidate. Pingtung register male/female proof not turnout, not duplicate."
+    },
+    {
+      "number": 329,
+      "head": "baf6f51e15bc5cad7376b7093c9ac47cf3c4632a",
+      "remaining": [
+        "village:by:legislative:2019-03-16:新北市:3",
+        "village:by:legislative:2019-03-16:金门县:all",
+        "village:by:legislative:2019-03-16:彰化县:1",
+        "village:by:legislative:2019-03-16:台南市:2"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "2019 March 438 existing single-village votes/stats exact, 27 town and 4 county aggregates exact; 816 original station evidence and all official 8 workbook hashes replay; existing Kimnen registration source evidence as registered sex split only, not actual cast or new formal counts."
+    },
+    {
+      "number": 540,
+      "head": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+      "remaining": [
+        "by:legislative:1997-11-29:嘉义市:all#turnout",
+        "by:legislative:1997-11-29:嘉义市:all#town",
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false,
+      "scope": "嘉义1997两既有号次/姓名/性别/推荐独立公报核实，候选得票63801/50616及当选同原会议原文，计划公告不认正式发文；嘉义与台中D15村里真实任务保留。台中29乡镇原票/四统计已独立正式入库，旧scope原研究不算新。"
+    }
+  ],
+  "remainingProof": {
+    "byCoreBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "byVillageBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "realNewScopeKeys": [
+      "village:by:legislative:2011-03-05:台南市:4",
+      "village:by:legislative:2011-03-05:高雄市:4",
+      "village:by:legislative:2009-09-26:云林县:2",
+      "village:by:legislative:2009-12-05:南投县:1",
+      "village:by:legislative:2013-01-26:台中市:2",
+      "village:by:legislative:2015-02-07:南投县:2",
+      "village:by:legislative:2015-02-07:屏东县:3",
+      "village:by:legislative:2015-02-07:台中市:6",
+      "village:by:legislative:2015-02-07:彰化县:4",
+      "village:by:legislative:2015-02-07:苗栗县:2",
+      "village:by:legislative:2019-03-16:新北市:3",
+      "village:by:legislative:2019-03-16:金门县:all",
+      "village:by:legislative:2019-03-16:彰化县:1",
+      "village:by:legislative:2019-03-16:台南市:2",
+      "by:legislative:1997-11-29:嘉义市:all#turnout",
+      "by:legislative:1997-11-29:嘉义市:all#town",
+      "village:by:council:2024-04-13:台中市:15",
+      "village:by:legislative:1997-11-29:嘉义市:all"
+    ],
+    "actualAllByKeysExists": true,
+    "proposedSingleCoreYilanRemoval": "1b0092b4cc9ac243e8c5d1b4",
+    "sharedOldReceiptNumbers": [
+      358,
+      158
+    ],
+    "yilanBoundaryAndGeographyKeys": [
+      "906ad78547be97a6cefc3d1f",
+      "957e81961982ac70bf0f3915"
+    ],
+    "generationRule": "Actual generated raw diff required before recording any net task reduction. No future task removal for 18 new scopes unless real data proof."
+  },
+  "limits": [
+    "No deployment yet; no source link, data or map count claimed online.",
+    "No new formal vote, stats, candidate values counted; existing 12 Yilan incumbent values verified, not changed.",
+    "New historical eight matches reference only, no legal boundary or official code claim.",
+    "Original nine winners plus two legal text scope links independently verified, no new vote values.",
+    "#540 actual plan announcement label correct, no formal issuance date or document number fabricated; 4 true task keys retain; no old completed town keys revived.",
+    "164 stale receipts not modified or promoted."
+  ]
+}

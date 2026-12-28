@@ -1,0 +1,1994 @@
+{
+  "schemaVersion": 1,
+  "base": "7b0c018021bb65029902ba760c6bf52443914226",
+  "exactElectionDayBoundary": false,
+  "interpretation": "2011-01-01 historical reference only. Original CEC archive village and entire parent contest totals agree with official direct D records. Three Taipei second/third district legislative references held: county D only first district; alternative endpoint 404. No source code or legal boundary inferred.",
+  "priorGeometryEvidence": {
+    "file": "reports/research-handoffs/20261227-1995-2000-historical-glyph24/proof.json",
+    "sha256": "4e09c8ed96615bdbab2e554d95e04a7a55370ce8418648def545e6b29bf16eca",
+    "basis": "Exact earlier codebook/RIS evidence and immutable source geometry; repeated GEOS against unchanged current original polygons."
+  },
+  "priorTopologyEvidence": {
+    "file": "reports/research-handoffs/20261228-2004-2005-west-north-glyph12/proof.json",
+    "sha256": "a38103fa18e8e33e94cff1a8cbfa1016a4e2ad5f7162d8f4b43685c7d2b50384",
+    "basis": "same immutable original 1963 polygons and six historical shapes; exact subset preserves each existing object, no new vertices or overlap"
+  },
+  "topology": {
+    "10001": {
+      "10001010021": {
+        "valid": true,
+        "area": 0.19682644895549975,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+        "oldPolygons": 902
+      },
+      "10001120027": {
+        "valid": true,
+        "area": 5.262038878541476,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+        "oldPolygons": 902
+      },
+      "10001120028": {
+        "valid": true,
+        "area": 0.94506836742302,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+        "oldPolygons": 902
+      },
+      "10001280008": {
+        "valid": true,
+        "area": 16.49004791410148,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "extraSHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+        "oldPolygons": 902
+      }
+    },
+    "10007": {
+      "10007240011": {
+        "valid": true,
+        "area": 49.951739530512555,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "extraSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+        "oldPolygons": 545
+      }
+    },
+    "10011": {
+      "10011140004": {
+        "valid": true,
+        "area": 7.687010342669991,
+        "invalid": [],
+        "positiveOverlap": [],
+        "pairOverlap": [],
+        "sourceExact": true,
+        "oldShapeExists": false,
+        "oldSHA256": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "extraSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+        "oldPolygons": 516
+      }
+    }
+  },
+  "shards": {
+    "10007:2005-mayor-regional": {
+      "file": "assets/village-elections/2005-mayor-regional/10007.json",
+      "oldGitSHA": "29eca9978b896dfa1e91db6385ddfaa5b32ca175",
+      "electionDate": "2005-12-03",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2005-county-mayor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2005年县市长历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 439,
+        "g": 0,
+        "l": 104
+      },
+      "extraFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "extraSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "originalGeometrySHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:007:00:240:0574",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "大城乡",
+            "townOfficial": "大城鄉",
+            "townCode": "10007240",
+            "name": "台西村",
+            "nameOfficial": "臺西村",
+            "sourceCode": null,
+            "originalReportingCode": "0574",
+            "originalReportingKey": "10:007:00:240:0574",
+            "archiveReportingKey": "01:007:00:025:0574",
+            "districtCode": "00",
+            "contestId": "2005-mayor:彰化县:regional:彰化县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 989,
+              "ballots_cast": 625,
+              "valid_votes": 608,
+              "invalid_votes": 17
+            },
+            "votes": [
+              [
+                "2005-mayor:彰化县:regional:彰化县:1",
+                290
+              ],
+              [
+                "2005-mayor:彰化县:regional:彰化县:2",
+                235
+              ],
+              [
+                "2005-mayor:彰化县:regional:彰化县:3",
+                83
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007240011",
+          "sourceFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+          "sourceSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elbase.csv",
+            "hash": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "pin": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "bytes": 217683,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elcand.csv",
+            "hash": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "pin": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "bytes": 4209,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elctks.csv",
+            "hash": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "pin": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "bytes": 2655889,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elprof.csv",
+            "hash": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "pin": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "bytes": 1532375,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_007_00_000_0000.json",
+            "hash": "2d3309a9c5de97745cabdf2887192ff42d5861bc1ab944b53d6f731c276faf9f",
+            "pin": "2d3309a9c5de97745cabdf2887192ff42d5861bc1ab944b53d6f731c276faf9f",
+            "bytes": 14488,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_007_00_000_0000.json",
+            "hash": "25da046d8d672dfaf84af85d10d439fdfc8732c201055b85b2a121699e188a1d",
+            "bytes": 39777,
+            "status": 200,
+            "pin": "25da046d8d672dfaf84af85d10d439fdfc8732c201055b85b2a121699e188a1d"
+          }
+        ],
+        "towns": [
+          {
+            "town": "大城鄉",
+            "units": 15,
+            "sourceTarget": [
+              {
+                "id": "10:007:00:240:0574",
+                "sourceKey": [
+                  "01",
+                  "007",
+                  "00",
+                  "025",
+                  "0574"
+                ],
+                "sourceName": "臺西村",
+                "votes": [
+                  [
+                    1,
+                    290
+                  ],
+                  [
+                    2,
+                    235
+                  ],
+                  [
+                    3,
+                    83
+                  ]
+                ],
+                "stats": [
+                  989,
+                  625,
+                  608,
+                  17
+                ]
+              }
+            ],
+            "parentStats": [
+              15962,
+              10240,
+              9906,
+              334
+            ],
+            "parentVotes": [
+              [
+                1,
+                3548
+              ],
+              [
+                2,
+                5981
+              ],
+              [
+                3,
+                377
+              ]
+            ],
+            "voteCells": 45,
+            "statsCells": 60,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    },
+    "10001:2005-mayor-regional": {
+      "file": "assets/village-elections/2005-mayor-regional/10001.json",
+      "oldGitSHA": "ba26dc9a7115c30419e8d2574601d9f5a6b9fedc",
+      "electionDate": "2005-12-03",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2005-county-mayor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2005年县市长历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10001-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 706,
+        "g": 0,
+        "l": 156
+      },
+      "extraFile": "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json",
+      "extraSHA256": "cd7e0d811096aa79478f132f8380d7d9777e39d7ed2a53d06c56d472d42a55fd",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "originalGeometrySHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:001:00:120:0872",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "townCode": "10001120",
+            "name": "濂洞里",
+            "nameOfficial": "濂洞里",
+            "sourceCode": null,
+            "originalReportingCode": "0872",
+            "originalReportingKey": "10:001:00:120:0872",
+            "archiveReportingKey": "01:001:00:021:0872",
+            "districtCode": "00",
+            "contestId": "2005-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 577,
+              "ballots_cast": 337,
+              "valid_votes": 333,
+              "invalid_votes": 4
+            },
+            "votes": [
+              [
+                "2005-mayor:台北县:regional:台北县:1",
+                4
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:2",
+                199
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:3",
+                5
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:4",
+                2
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:5",
+                123
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:6",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10001120028",
+          "sourceFile": "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json",
+          "sourceSHA256": "cd7e0d811096aa79478f132f8380d7d9777e39d7ed2a53d06c56d472d42a55fd"
+        },
+        {
+          "unit": {
+            "id": "10:001:00:120:0873",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "瑞芳镇",
+            "townOfficial": "瑞芳鎮",
+            "townCode": "10001120",
+            "name": "濂新里",
+            "nameOfficial": "濂新里",
+            "sourceCode": null,
+            "originalReportingCode": "0873",
+            "originalReportingKey": "10:001:00:120:0873",
+            "archiveReportingKey": "01:001:00:021:0873",
+            "districtCode": "00",
+            "contestId": "2005-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 327,
+              "ballots_cast": 160,
+              "valid_votes": 158,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "2005-mayor:台北县:regional:台北县:1",
+                0
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:2",
+                78
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:3",
+                0
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:4",
+                0
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:5",
+                79
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:6",
+                1
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10001120027",
+          "sourceFile": "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json",
+          "sourceSHA256": "cd7e0d811096aa79478f132f8380d7d9777e39d7ed2a53d06c56d472d42a55fd"
+        },
+        {
+          "unit": {
+            "id": "10:001:00:280:0843",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "万里乡",
+            "townOfficial": "萬里鄉",
+            "townCode": "10001280",
+            "name": "崁脚村",
+            "nameOfficial": "崁腳村",
+            "sourceCode": null,
+            "originalReportingCode": "0843",
+            "originalReportingKey": "10:001:00:280:0843",
+            "archiveReportingKey": "01:001:00:020:0843",
+            "districtCode": "00",
+            "contestId": "2005-mayor:台北县:regional:台北县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 551,
+              "ballots_cast": 389,
+              "valid_votes": 387,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "2005-mayor:台北县:regional:台北县:1",
+                3
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:2",
+                182
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:3",
+                0
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:4",
+                1
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:5",
+                196
+              ],
+              [
+                "2005-mayor:台北县:regional:台北县:6",
+                5
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10001280008",
+          "sourceFile": "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json",
+          "sourceSHA256": "cd7e0d811096aa79478f132f8380d7d9777e39d7ed2a53d06c56d472d42a55fd"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elbase.csv",
+            "hash": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "pin": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "bytes": 217683,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elcand.csv",
+            "hash": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "pin": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "bytes": 4209,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elctks.csv",
+            "hash": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "pin": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "bytes": 2655889,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elprof.csv",
+            "hash": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "pin": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "bytes": 1532375,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_001_00_000_0000.json",
+            "hash": "120b1985caa6a0c90794503252034bdaf696d1c2a0964c3c2e9e2a618e0656c8",
+            "pin": "120b1985caa6a0c90794503252034bdaf696d1c2a0964c3c2e9e2a618e0656c8",
+            "bytes": 16161,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_001_00_000_0000.json",
+            "hash": "44c142f8deff7d30e61410001283a188fefd2b6fe2e63c98c43fbe64b70e48aa",
+            "bytes": 89441,
+            "status": 200,
+            "pin": "44c142f8deff7d30e61410001283a188fefd2b6fe2e63c98c43fbe64b70e48aa"
+          }
+        ],
+        "towns": [
+          {
+            "town": "瑞芳鎮",
+            "units": 34,
+            "sourceTarget": [
+              {
+                "id": "10:001:00:120:0872",
+                "sourceKey": [
+                  "01",
+                  "001",
+                  "00",
+                  "021",
+                  "0872"
+                ],
+                "sourceName": "濂洞里",
+                "votes": [
+                  [
+                    1,
+                    4
+                  ],
+                  [
+                    2,
+                    199
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    4,
+                    2
+                  ],
+                  [
+                    5,
+                    123
+                  ],
+                  [
+                    6,
+                    0
+                  ]
+                ],
+                "stats": [
+                  577,
+                  337,
+                  333,
+                  4
+                ]
+              },
+              {
+                "id": "10:001:00:120:0873",
+                "sourceKey": [
+                  "01",
+                  "001",
+                  "00",
+                  "021",
+                  "0873"
+                ],
+                "sourceName": "濂新里",
+                "votes": [
+                  [
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    78
+                  ],
+                  [
+                    3,
+                    0
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    5,
+                    79
+                  ],
+                  [
+                    6,
+                    1
+                  ]
+                ],
+                "stats": [
+                  327,
+                  160,
+                  158,
+                  2
+                ]
+              }
+            ],
+            "parentStats": [
+              34201,
+              19240,
+              19005,
+              235
+            ],
+            "parentVotes": [
+              [
+                1,
+                142
+              ],
+              [
+                2,
+                10743
+              ],
+              [
+                3,
+                48
+              ],
+              [
+                4,
+                54
+              ],
+              [
+                5,
+                7956
+              ],
+              [
+                6,
+                62
+              ]
+            ],
+            "voteCells": 204,
+            "statsCells": 136,
+            "errors": [],
+            "parentOK": true
+          },
+          {
+            "town": "萬里鄉",
+            "units": 10,
+            "sourceTarget": [
+              {
+                "id": "10:001:00:280:0843",
+                "sourceKey": [
+                  "01",
+                  "001",
+                  "00",
+                  "020",
+                  "0843"
+                ],
+                "sourceName": "崁腳村",
+                "votes": [
+                  [
+                    1,
+                    3
+                  ],
+                  [
+                    2,
+                    182
+                  ],
+                  [
+                    3,
+                    0
+                  ],
+                  [
+                    4,
+                    1
+                  ],
+                  [
+                    5,
+                    196
+                  ],
+                  [
+                    6,
+                    5
+                  ]
+                ],
+                "stats": [
+                  551,
+                  389,
+                  387,
+                  2
+                ]
+              }
+            ],
+            "parentStats": [
+              15121,
+              10517,
+              10342,
+              175
+            ],
+            "parentVotes": [
+              [
+                1,
+                92
+              ],
+              [
+                2,
+                5888
+              ],
+              [
+                3,
+                38
+              ],
+              [
+                4,
+                57
+              ],
+              [
+                5,
+                4222
+              ],
+              [
+                6,
+                45
+              ]
+            ],
+            "voteCells": 60,
+            "statsCells": 40,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    },
+    "10011:2005-mayor-regional": {
+      "file": "assets/village-elections/2005-mayor-regional/10011.json",
+      "oldGitSHA": "3d5704c1b517a251655ea6f9a3723227fedb2f7b",
+      "electionDate": "2005-12-03",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2005-county-mayor-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2005年县市长历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10011-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 417,
+        "g": 0,
+        "l": 79
+      },
+      "extraFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+      "extraSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+      "originalGeometrySHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:011:00:140:0259",
+            "county": "台南县",
+            "countyOfficial": "臺南縣",
+            "countyCode": "10011",
+            "town": "西港乡",
+            "townOfficial": "西港鄉",
+            "townCode": "10011140",
+            "name": "檨林村",
+            "nameOfficial": "檨林村",
+            "sourceCode": null,
+            "originalReportingCode": "0259",
+            "originalReportingKey": "10:011:00:140:0259",
+            "archiveReportingKey": "01:011:00:014:0259",
+            "districtCode": "00",
+            "contestId": "2005-mayor:台南县:regional:台南县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1558,
+              "ballots_cast": 1117,
+              "valid_votes": 1080,
+              "invalid_votes": 37
+            },
+            "votes": [
+              [
+                "2005-mayor:台南县:regional:台南县:1",
+                414
+              ],
+              [
+                "2005-mayor:台南县:regional:台南县:2",
+                11
+              ],
+              [
+                "2005-mayor:台南县:regional:台南县:3",
+                644
+              ],
+              [
+                "2005-mayor:台南县:regional:台南县:4",
+                11
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10011140004",
+          "sourceFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+          "sourceSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elbase.csv",
+            "hash": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "pin": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+            "bytes": 217683,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elcand.csv",
+            "hash": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "pin": "b2ff91466062e0cd5cc83ef2c14398a7cf70606ff0d2b5021658c1582cd0f283",
+            "bytes": 4209,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elctks.csv",
+            "hash": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "pin": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+            "bytes": 2655889,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elprof.csv",
+            "hash": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "pin": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+            "bytes": 1532375,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_011_00_000_0000.json",
+            "hash": "586d2854fd630583e92eaba1b50903b27351cce483b34087345fe0aebfd1237b",
+            "pin": "586d2854fd630583e92eaba1b50903b27351cce483b34087345fe0aebfd1237b",
+            "bytes": 17244,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/0da76d11a1f55dded2bbc358b26cd293/D/10_011_00_000_0000.json",
+            "hash": "a8d7f4811ae1774c0e1b9076fbd37676ab1d4a9d6fecff348aeadec2c85224be",
+            "bytes": 63472,
+            "status": 200,
+            "pin": "a8d7f4811ae1774c0e1b9076fbd37676ab1d4a9d6fecff348aeadec2c85224be"
+          }
+        ],
+        "towns": [
+          {
+            "town": "西港鄉",
+            "units": 13,
+            "sourceTarget": [
+              {
+                "id": "10:011:00:140:0259",
+                "sourceKey": [
+                  "01",
+                  "011",
+                  "00",
+                  "014",
+                  "0259"
+                ],
+                "sourceName": "檨林村",
+                "votes": [
+                  [
+                    1,
+                    414
+                  ],
+                  [
+                    2,
+                    11
+                  ],
+                  [
+                    3,
+                    644
+                  ],
+                  [
+                    4,
+                    11
+                  ]
+                ],
+                "stats": [
+                  1558,
+                  1117,
+                  1080,
+                  37
+                ]
+              }
+            ],
+            "parentStats": [
+              19397,
+              13324,
+              12882,
+              442
+            ],
+            "parentVotes": [
+              [
+                1,
+                5480
+              ],
+              [
+                2,
+                118
+              ],
+              [
+                3,
+                7147
+              ],
+              [
+                4,
+                137
+              ]
+            ],
+            "voteCells": 52,
+            "statsCells": 52,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    },
+    "10007:2004-legislative-regional": {
+      "file": "assets/village-elections/2004-legislative-regional/10007.json",
+      "oldGitSHA": "c311abef84870766a6e9dd632e0cfa5b9fe2d75e",
+      "electionDate": "2004-12-11",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2004-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2004年区域民代历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 486,
+        "g": 0,
+        "l": 31
+      },
+      "extraFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "extraSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+      "originalGeometrySHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:007:01:025:0574",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "大城乡",
+            "townOfficial": "大城鄉",
+            "townCode": "10007240",
+            "name": "台西村",
+            "nameOfficial": "臺西村",
+            "sourceCode": null,
+            "originalReportingCode": "0574",
+            "originalReportingKey": "03:007:01:025:0574",
+            "districtCode": "01",
+            "contestId": "legislative:2004:regional:彰化县:彰化县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1001,
+              "ballots_cast": 599,
+              "valid_votes": 593,
+              "invalid_votes": 6
+            },
+            "votes": [
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:1:江昭仪",
+                28
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:2:魏明谷",
+                59
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:3:林沧敏",
+                17
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:4:卓伯源",
+                5
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:5:谢章捷",
+                8
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:6:柯金德",
+                28
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:7:邱创进",
+                13
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:8:周清玉",
+                15
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:9:陈聪明",
+                27
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:10:陈朝容",
+                25
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:11:陈秀卿",
+                133
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:12:黄文玲",
+                3
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:13:陈阳德",
+                16
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:14:陈焕林",
+                45
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:15:陈杰",
+                17
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:16:陈进丁",
+                101
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:17:杨宗哲",
+                7
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:18:江春盛",
+                43
+              ],
+              [
+                "legislative:2004:regional:彰化县:彰化县选举区:19:瞿亚文",
+                3
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10007240011",
+          "sourceFile": "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+          "sourceSHA256": "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
+            "hash": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "pin": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "bytes": 246581,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv",
+            "hash": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "pin": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "bytes": 20494,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elctks.csv",
+            "hash": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "pin": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "bytes": 12810020,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elprof.csv",
+            "hash": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "pin": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "bytes": 1681716,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_007_00_000_0000.json",
+            "hash": "77ef5ba2190f38a83f394cadae7f6816e288ce26f3e0fe626d11d5ab1f06271a",
+            "pin": "77ef5ba2190f38a83f394cadae7f6816e288ce26f3e0fe626d11d5ab1f06271a",
+            "bytes": 14397,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_007_00_000_0000.json",
+            "hash": "da7bcb977c2539161d15953cbdabeab5e4e4f66ddef895b4206597af26afeb55",
+            "bytes": 250265,
+            "status": 200,
+            "pin": "da7bcb977c2539161d15953cbdabeab5e4e4f66ddef895b4206597af26afeb55"
+          }
+        ],
+        "towns": [
+          {
+            "town": "大城鄉",
+            "units": 15,
+            "sourceTarget": [
+              {
+                "id": "03:007:01:025:0574",
+                "sourceKey": [
+                  "03",
+                  "007",
+                  "01",
+                  "025",
+                  "0574"
+                ],
+                "sourceName": "臺西村",
+                "votes": [
+                  [
+                    1,
+                    28
+                  ],
+                  [
+                    2,
+                    59
+                  ],
+                  [
+                    3,
+                    17
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    28
+                  ],
+                  [
+                    7,
+                    13
+                  ],
+                  [
+                    8,
+                    15
+                  ],
+                  [
+                    9,
+                    27
+                  ],
+                  [
+                    10,
+                    25
+                  ],
+                  [
+                    11,
+                    133
+                  ],
+                  [
+                    12,
+                    3
+                  ],
+                  [
+                    13,
+                    16
+                  ],
+                  [
+                    14,
+                    45
+                  ],
+                  [
+                    15,
+                    17
+                  ],
+                  [
+                    16,
+                    101
+                  ],
+                  [
+                    17,
+                    7
+                  ],
+                  [
+                    18,
+                    43
+                  ],
+                  [
+                    19,
+                    3
+                  ]
+                ],
+                "stats": [
+                  1001,
+                  599,
+                  593,
+                  6
+                ]
+              }
+            ],
+            "parentStats": [
+              16140,
+              10291,
+              10179,
+              112
+            ],
+            "parentVotes": [
+              [
+                1,
+                478
+              ],
+              [
+                2,
+                397
+              ],
+              [
+                3,
+                406
+              ],
+              [
+                4,
+                264
+              ],
+              [
+                5,
+                211
+              ],
+              [
+                6,
+                398
+              ],
+              [
+                7,
+                316
+              ],
+              [
+                8,
+                377
+              ],
+              [
+                9,
+                2088
+              ],
+              [
+                10,
+                353
+              ],
+              [
+                11,
+                1865
+              ],
+              [
+                12,
+                118
+              ],
+              [
+                13,
+                183
+              ],
+              [
+                14,
+                745
+              ],
+              [
+                15,
+                623
+              ],
+              [
+                16,
+                545
+              ],
+              [
+                17,
+                161
+              ],
+              [
+                18,
+                608
+              ],
+              [
+                19,
+                43
+              ]
+            ],
+            "voteCells": 285,
+            "statsCells": 60,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    },
+    "10011:2004-legislative-regional": {
+      "file": "assets/village-elections/2004-legislative-regional/10011.json",
+      "oldGitSHA": "6f31e902057c367aa7fd5055428635ca06817632",
+      "electionDate": "2004-12-11",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2004-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2004年区域民代历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10011-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 463,
+        "g": 0,
+        "l": 31
+      },
+      "extraFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+      "extraSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+      "originalGeometrySHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:011:01:014:0258",
+            "county": "台南县",
+            "countyOfficial": "臺南縣",
+            "countyCode": "10011",
+            "town": "西港乡",
+            "townOfficial": "西港鄉",
+            "townCode": "10011140",
+            "name": "檨林村",
+            "nameOfficial": "檨林村",
+            "sourceCode": null,
+            "originalReportingCode": "0258",
+            "originalReportingKey": "03:011:01:014:0258",
+            "districtCode": "01",
+            "contestId": "legislative:2004:regional:台南县:台南县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1538,
+              "ballots_cast": 1033,
+              "valid_votes": 1024,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "legislative:2004:regional:台南县:台南县选举区:1:侯水盛",
+                113
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:2:谢尧政",
+                7
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:3:叶宜津",
+                58
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:4:郑国忠",
+                195
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:5:许高瑞",
+                1
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:6:洪玉钦",
+                48
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:7:郭添财",
+                29
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:8:郭秀珠",
+                26
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:9:李铮玲",
+                17
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:10:曾信超",
+                51
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:11:李全教",
+                132
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:12:李俊毅",
+                55
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:13:宋煦光",
+                7
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:14:李和顺",
+                155
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:15:黄伟哲",
+                126
+              ],
+              [
+                "legislative:2004:regional:台南县:台南县选举区:16:王国栋",
+                4
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10011140004",
+          "sourceFile": "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+          "sourceSHA256": "21ae4ec5032e508576737b2df9217a69808fd8ff4959b184b1dc5075cf3b8621"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
+            "hash": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "pin": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "bytes": 246581,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv",
+            "hash": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "pin": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "bytes": 20494,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elctks.csv",
+            "hash": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "pin": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "bytes": 12810020,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elprof.csv",
+            "hash": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "pin": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "bytes": 1681716,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_011_00_000_0000.json",
+            "hash": "3fdbd6cc0ceb41333778d1de4b235f33ab0c765fe5175cee8ce6949285b2c9e4",
+            "pin": "3fdbd6cc0ceb41333778d1de4b235f33ab0c765fe5175cee8ce6949285b2c9e4",
+            "bytes": 17129,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_011_00_000_0000.json",
+            "hash": "2320efa0aa193f26b39c74dbbe9ae252d2f3516735a6a3f09fcedcee06339111",
+            "bytes": 251213,
+            "status": 200,
+            "pin": "2320efa0aa193f26b39c74dbbe9ae252d2f3516735a6a3f09fcedcee06339111"
+          }
+        ],
+        "towns": [
+          {
+            "town": "西港鄉",
+            "units": 13,
+            "sourceTarget": [
+              {
+                "id": "03:011:01:014:0258",
+                "sourceKey": [
+                  "03",
+                  "011",
+                  "01",
+                  "014",
+                  "0258"
+                ],
+                "sourceName": "檨林村",
+                "votes": [
+                  [
+                    1,
+                    113
+                  ],
+                  [
+                    2,
+                    7
+                  ],
+                  [
+                    3,
+                    58
+                  ],
+                  [
+                    4,
+                    195
+                  ],
+                  [
+                    5,
+                    1
+                  ],
+                  [
+                    6,
+                    48
+                  ],
+                  [
+                    7,
+                    29
+                  ],
+                  [
+                    8,
+                    26
+                  ],
+                  [
+                    9,
+                    17
+                  ],
+                  [
+                    10,
+                    51
+                  ],
+                  [
+                    11,
+                    132
+                  ],
+                  [
+                    12,
+                    55
+                  ],
+                  [
+                    13,
+                    7
+                  ],
+                  [
+                    14,
+                    155
+                  ],
+                  [
+                    15,
+                    126
+                  ],
+                  [
+                    16,
+                    4
+                  ]
+                ],
+                "stats": [
+                  1538,
+                  1033,
+                  1024,
+                  9
+                ]
+              }
+            ],
+            "parentStats": [
+              19202,
+              12990,
+              12862,
+              128
+            ],
+            "parentVotes": [
+              [
+                1,
+                1255
+              ],
+              [
+                2,
+                72
+              ],
+              [
+                3,
+                845
+              ],
+              [
+                4,
+                1446
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                6,
+                1443
+              ],
+              [
+                7,
+                602
+              ],
+              [
+                8,
+                432
+              ],
+              [
+                9,
+                384
+              ],
+              [
+                10,
+                546
+              ],
+              [
+                11,
+                1426
+              ],
+              [
+                12,
+                1157
+              ],
+              [
+                13,
+                327
+              ],
+              [
+                14,
+                1583
+              ],
+              [
+                15,
+                1308
+              ],
+              [
+                16,
+                28
+              ]
+            ],
+            "voteCells": 208,
+            "statsCells": 52,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    },
+    "10001:2004-legislative-regional": {
+      "file": "assets/village-elections/2004-legislative-regional/10001.json",
+      "oldGitSHA": "3991da86ba6b3b93b2de99dfd6c71211fc679c12",
+      "electionDate": "2004-12-11",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2004-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2004年区域民代历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10001-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "oldCounts": {
+        "m": 482,
+        "g": 0,
+        "l": 364
+      },
+      "extraFile": "assets/village-history/2011-01-01/10001-2004-legislative-glyph8-reference.json",
+      "extraSHA256": "91f08ba7c46d9b87bc97eb762859c587bbf7479434d36d4641e016a482af059e",
+      "originalGeometryFile": "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "originalGeometrySHA256": "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:001:01:001:0026",
+            "county": "台北县",
+            "countyOfficial": "臺北縣",
+            "countyCode": "10001",
+            "town": "板桥市",
+            "townOfficial": "板橋市",
+            "townCode": "10001010",
+            "name": "公馆里",
+            "nameOfficial": "公館里",
+            "sourceCode": null,
+            "originalReportingCode": "0026",
+            "originalReportingKey": "03:001:01:001:0026",
+            "districtCode": "01",
+            "contestId": "legislative:2004:regional:台北县:台北县第1选区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 3196,
+              "ballots_cast": 1812,
+              "valid_votes": 1794,
+              "invalid_votes": 18
+            },
+            "votes": [
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:1:张清芳",
+                90
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:2:李文忠",
+                149
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:3:林鸿池",
+                317
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:4:李嘉进",
+                88
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:5:林宪同",
+                6
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:6:陈诚钧",
+                0
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:7:萧贯誉",
+                174
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:8:周锡玮",
+                181
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:9:王淑慧",
+                210
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:10:吴清池",
+                149
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:11:廖本烟",
+                54
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:12:罗福助",
+                0
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:13:李胜峰",
+                122
+              ],
+              [
+                "legislative:2004:regional:台北县:台北县第1选区:14:庄硕汉",
+                254
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10001010021",
+          "sourceFile": "assets/village-history/2011-01-01/10001-2004-legislative-glyph8-reference.json",
+          "sourceSHA256": "91f08ba7c46d9b87bc97eb762859c587bbf7479434d36d4641e016a482af059e"
+        }
+      ],
+      "sourceReplay": {
+        "sources": [
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
+            "hash": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "pin": "cad0652826096f7a039f61d67b2d6a1ec53e16901656e79dcbd1811dad838cc2",
+            "bytes": 246581,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv",
+            "hash": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "pin": "171f03b6981baa58f9b5e54d20497abf269d6930ea77f8940f6b789ccabebc8c",
+            "bytes": 20494,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elctks.csv",
+            "hash": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "pin": "1cd348f8d15875c7d082d1846b3173a9eec0148e476efcf1a3a62774545fdf13",
+            "bytes": 12810020,
+            "status": 200
+          },
+          {
+            "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elprof.csv",
+            "hash": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "pin": "3cb8f050a2ac4452c189e500b4c4ebc19d1c43f489cb19f3b913d4868840446a",
+            "bytes": 1681716,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_001_00_000_0000.json",
+            "hash": "bb43aac5f7554643067e39d8541a9285ccf201c2875f90c2a788d2a49a57838d",
+            "pin": "bb43aac5f7554643067e39d8541a9285ccf201c2875f90c2a788d2a49a57838d",
+            "bytes": 16092,
+            "status": 200
+          },
+          {
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_001_00_000_0000.json",
+            "hash": "2bdb2f8a870517d4bb83d6d5da9ffcce2ba31ad13344fec1d3bd2958ce57bc4a",
+            "bytes": 272338,
+            "status": 200,
+            "pin": "2bdb2f8a870517d4bb83d6d5da9ffcce2ba31ad13344fec1d3bd2958ce57bc4a"
+          }
+        ],
+        "towns": [
+          {
+            "town": "板橋市",
+            "units": 126,
+            "sourceTarget": [
+              {
+                "id": "03:001:01:001:0026",
+                "sourceKey": [
+                  "03",
+                  "001",
+                  "01",
+                  "001",
+                  "0026"
+                ],
+                "sourceName": "公館里",
+                "votes": [
+                  [
+                    1,
+                    90
+                  ],
+                  [
+                    2,
+                    149
+                  ],
+                  [
+                    3,
+                    317
+                  ],
+                  [
+                    4,
+                    88
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    7,
+                    174
+                  ],
+                  [
+                    8,
+                    181
+                  ],
+                  [
+                    9,
+                    210
+                  ],
+                  [
+                    10,
+                    149
+                  ],
+                  [
+                    11,
+                    54
+                  ],
+                  [
+                    12,
+                    0
+                  ],
+                  [
+                    13,
+                    122
+                  ],
+                  [
+                    14,
+                    254
+                  ]
+                ],
+                "stats": [
+                  3196,
+                  1812,
+                  1794,
+                  18
+                ]
+              }
+            ],
+            "parentStats": [
+              396739,
+              223476,
+              221664,
+              1812
+            ],
+            "parentVotes": [
+              [
+                1,
+                11323
+              ],
+              [
+                2,
+                19430
+              ],
+              [
+                3,
+                41630
+              ],
+              [
+                4,
+                11722
+              ],
+              [
+                5,
+                336
+              ],
+              [
+                6,
+                105
+              ],
+              [
+                7,
+                17413
+              ],
+              [
+                8,
+                25549
+              ],
+              [
+                9,
+                21061
+              ],
+              [
+                10,
+                20348
+              ],
+              [
+                11,
+                6936
+              ],
+              [
+                12,
+                271
+              ],
+              [
+                13,
+                15552
+              ],
+              [
+                14,
+                29988
+              ]
+            ],
+            "voteCells": 1764,
+            "statsCells": 504,
+            "errors": [],
+            "parentOK": true
+          }
+        ]
+      }
+    }
+  },
+  "summary": {
+    "associations": 8,
+    "villages": 226,
+    "votes": 2618,
+    "statistics": 904,
+    "townBallots": 7
+  }
+}

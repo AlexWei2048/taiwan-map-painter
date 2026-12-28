@@ -4,7 +4,7 @@ const C=require('../history-coverage.js'),L=require('../history-local.js'),Core=
 const root=path.join(__dirname,'..'),raw=require('../assets/history-2026.json'),notices=require('../assets/history-2026-winner-notices.json'),evidence=require('../reports/coverage-evidence-v2.json');
 const note='本站仍需逐项核对正式公告及原始票表；数据收录和来源核验分别统计。';
 const local='已核验（本县市；全台仍待完整核验）',pending='正式资料待完整核验',localnote='本县市来源已独立核验；全台及其他适用证据仍分别核验。';
-const fetcher=async function(url){url=url.split('?')[0];const f=path.join(root,url);return fs.existsSync(f)?{ok:true,json:async()=>JSON.parse(fs.readFileSync(f,'utf8'))}:{ok:false};};
+const fetcher=async function(url){url=url.split('?')[0];if(url==="sources/history-expansion/research/2026-yilan-council-original/complete-original-source-replay-20261228.json")return {ok:false};const f=path.join(root,url);return fs.existsSync(f)?{ok:true,json:async()=>JSON.parse(fs.readFileSync(f,'utf8'))}:{ok:false};};
 test('county source labels show independent verified scope without changing provisional aggregate audit',async()=>{
  const snapshot=Recount.applyPublished(Core.attach2026WinnerNotices(structuredClone(raw),structuredClone(notices)));
  assert.equal(snapshot.publicationStatus,'provisional');

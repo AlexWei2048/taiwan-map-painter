@@ -1,0 +1,1630 @@
+{
+  "schemaVersion": 1,
+  "basisHead": "46aa33335fca43df9b471612d7d0f528f14b4714",
+  "status": "detached pre-generation drafts",
+  "sourceFiveProof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+  "sourceFiveDelta": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-receipt-delta.json",
+  "compatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+  "receiptDrafts": [
+    {
+      "number": 232,
+      "head": "2d77238a2765eae282e70950e6dbf1c1b437a335",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-232-actual-adoption-chain-replay",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:232:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2011-03-05:高雄市:4"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2011-03-05:高雄市:4"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2011-03-05-legislative-by-election-returns.md",
+          "blob": "91fd216666c814c621239a44359cff02b20f7fc5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/check.py",
+          "blob": "112920467a29abf7dc17e2b91f7d080bd47328e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/evidence.json",
+          "blob": "d9ab8d1b58968e0db3bb92e13377e8a87ae48d11"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/tainan-precinct-numbers.csv",
+          "blob": "10da06fb5af01edffdce3dcae185400a15f0ca36"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+          "blob": "19d69ec340c1486b9c667ee389dbdd0b76c36409",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/67000.json",
+          "blob": "0c8f9fce45205ee48a4b794678bbb77d782bcd37",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+          "blob": "304c47e7a0364a41362298998e80fac584fb6989",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/64000.json",
+          "blob": "a7d04ef0ba8d13d021c70cc30061625756603cb3",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+          "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json",
+          "blob": "cadc3b020609f530fe03500b1b5c3f58e55ce7d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+      "release": {
+        "releasePR": 1142,
+        "releaseHead": "7097cfe52a781a494c7cb0cfd989ded0c240de42",
+        "mergeSha": "9e0f5d42faf77ddfdaf407b2d290b8cbca4f5a05",
+        "regressionRun": 50571834766,
+        "visualRun": 50571834712,
+        "verifyLiveRun": 50573076259,
+        "status": "success"
+      },
+      "initialRelease": [
+        {
+          "number": 1142,
+          "head": "7097cfe52a781a494c7cb0cfd989ded0c240de42",
+          "merged": "2026-12-20T02:58:19Z",
+          "title": "发布：2011 年两场补选村里结果及台北 2023 法定范围",
+          "merge": "9e0f5d42faf77ddfdaf407b2d290b8cbca4f5a05",
+          "prRuns": [
+            {
+              "id": 50571834712,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50571834766,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50571834719,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50573076219,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50573076240,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50573076259,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2011 Tainan/Kaohsiung both winner identity and written scopes exact; Tainan198 station records yield 3 town and county exact votes+four turnout statistics; existing 99+72 map rows via separate CEC database (not original printed station mapping), Kaohsiung original precinct not obtained. Source original scope already visible; two winner notice links separate candidate.",
+        "sourceLinksCandidateIncrement": 2,
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714"
+      },
+      "exclusions": [
+        "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+        "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+        "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+        "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+        "New original-source links are separate candidate pending protection and independent online verification, not yet counted published.",
+        "2011 Tainan/Kaohsiung scope original is already used by current site. Tainan 198 precinct CSV only town/county exact, not direct village station mapping; Kaohsiung original precinct sheets not obtained by PR232.",
+        "本候选原始公告链接待正式保护/部署/独立线上验收；原有正式票和统计不计新增。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    },
+    {
+      "number": 325,
+      "head": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-325-actual-adoption-chain-replay",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:325:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2009-09-26:云林县:2",
+        "village:by:legislative:2009-12-05:南投县:1"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2009-09-26:云林县:2",
+        "village:by:legislative:2009-12-05:南投县:1"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2009-yunlin-nantou-precincts.md",
+          "blob": "7c1e7488cfba68245b2297f0360f1a824b85e7c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/extract.py",
+          "blob": "f0b8553eaac586e714fd697e36bb17675f46531f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-stations.json",
+          "blob": "efe1deaf4bc2e8efa74abc6c47605a21d80ee034"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-villages.json",
+          "blob": "0078da7fd051591f35388952449df39b65110bdf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+          "blob": "48ef9b8709087aaa960ac180e569a4aedd855a05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-stations.json",
+          "blob": "a5332b4b03e63f91832b9d524dcaebd21b3e8cad"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-villages.json",
+          "blob": "c7f5c8c82aec5e07ce32d023d333ce401ee81735"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+          "blob": "4bb09e16ee5600ea7829fae5725553489e5e5ac1",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10009.json",
+          "blob": "43541b216cc75100d2bdbc273e391a6080c4a19a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+          "blob": "627d6b4afc83fa589afbb20239211c713fee237a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10008.json",
+          "blob": "2f12d46a31480c2d1646bbc0f78eed2c8e80a8d8",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-combined-village-returns.json",
+          "blob": "b13d06c7b3a490741824993cfaecdec590b15a44",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/10008-2009-nantou-d1-groups.json",
+          "blob": "cf93cffbfe8cdfea660efdf495460e341656f03f",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+          "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json",
+          "blob": "cadc3b020609f530fe03500b1b5c3f58e55ce7d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+      "release": {
+        "releasePR": 1146,
+        "releaseHead": "976cbc39f46dbb2a943b2aebffedea505b59e516",
+        "mergeSha": "598e4bf1e6407d0050aa0e30f30e46236ad7574a",
+        "regressionRun": 50581982209,
+        "visualRun": 50581982233,
+        "verifyLiveRun": 50583854683,
+        "status": "success"
+      },
+      "initialRelease": [
+        {
+          "number": 1146,
+          "head": "976cbc39f46dbb2a943b2aebffedea505b59e516",
+          "merged": "2026-12-20T05:02:54Z",
+          "title": "发布：补齐南投、花莲两场补选的部分村里票表",
+          "merge": "598e4bf1e6407d0050aa0e30f30e46236ad7574a",
+          "prRuns": [
+            {
+              "id": 50581982233,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50581982209,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50581982234,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50583854722,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50583854754,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50583854683,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "number": 1143,
+          "head": "6262e7723913dfea83c9ee8a266e01e01ad538d0",
+          "merged": "2026-12-20T03:20:11Z",
+          "title": "发布三场立委补选 411 个村里的正式得票及投票统计",
+          "merge": "45bb3c1a271aa63b81af2bde19fee59358daf070",
+          "prRuns": [
+            {
+              "id": 50573237299,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50573237333,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50573237352,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50575033904,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50575033901,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50575033972,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2009 YL178+NT117 already formal single-village vote/4 stats, one original shared group station326 displayed; two partial town labels withheld. All 15 town and 2 county votes/stats exact. Two source links separate candidate.",
+        "sourceLinksCandidateIncrement": 2,
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714"
+      },
+      "exclusions": [
+        "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+        "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+        "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+        "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+        "New original-source links are separate candidate pending protection and independent online verification, not yet counted published.",
+        "本候选原始公告链接待正式保护/部署/独立线上验收；原有正式票和统计不计新增。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    },
+    {
+      "number": 326,
+      "head": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-326-actual-adoption-chain-replay",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:326:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2013-01-26:台中市:2",
+        "village:by:legislative:2015-02-07:南投县:2",
+        "village:by:legislative:2015-02-07:屏东县:3"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2013-01-26:台中市:2",
+        "village:by:legislative:2015-02-07:南投县:2",
+        "village:by:legislative:2015-02-07:屏东县:3"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2013-2015-three-legislative-precincts.md",
+          "blob": "eb16047c4d160a45b32306fc64541e53f4c33e15"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/extract.py",
+          "blob": "be305cea520910c4af4ee6f9a1e7d414b937fea2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-stations.json",
+          "blob": "28dec853c6463e6ebc76766a00b4eb5ab337228e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-villages.json",
+          "blob": "c6504501d5dca6cfeb2d5629fe3e9f4c65129454"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-stations.json",
+          "blob": "062d836044f2efb63d9cc55c33fc6f831f51e974"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-villages.json",
+          "blob": "0e0d685c85040f108f1d5e5e2ac6ad16803a4f1f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+          "blob": "504e1541441f61e85f97904ec73794ef4865e8eb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-stations.json",
+          "blob": "cbfa4ab5e76f2d0c481ac5f2fd680c73b7caca3b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-villages.json",
+          "blob": "c79f7e4b6237243b4467a8c92af806f01a40dd1a"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+          "blob": "a28a60823a76f483ec0bc6aca955fe021d50cfea",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2011-10012/66000.json",
+          "blob": "7e819c41f9c900912844ac6dff91d7b53cacb219",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+          "blob": "385d0a364e473db644bae81d7805782467c32840",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10008.json",
+          "blob": "f86a3bfceba768cc8eece18dae21df955d8fb06d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+          "blob": "0cdf309c6a449f02212486558d227246550a95b9",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10013.json",
+          "blob": "ddbe76f74eae196d0d925a49f056ec9cd99a1114",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-combined-village-returns.json",
+          "blob": "b13d06c7b3a490741824993cfaecdec590b15a44",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10013-2015-pingtung-d3-groups.json",
+          "blob": "d68720b3cc7dadd3a55961e3348765fd44437cb6",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+          "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json",
+          "blob": "cadc3b020609f530fe03500b1b5c3f58e55ce7d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+      "release": {
+        "releasePR": 1140,
+        "releaseHead": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+        "mergeSha": "982a369aa671c1afe05d08022789bd666589fb42",
+        "regressionRun": 50568993633,
+        "visualRun": 50568993624,
+        "verifyLiveRun": 50570036641,
+        "status": "success"
+      },
+      "initialRelease": [
+        {
+          "number": 1140,
+          "head": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+          "merged": "2026-12-20T02:22:57Z",
+          "title": "发布：2015 三场立委补选 378 个村里得票与统计",
+          "merge": "982a369aa671c1afe05d08022789bd666589fb42",
+          "prRuns": [
+            {
+              "id": 50568993633,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50568993627,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50568993624,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50570036603,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50570036604,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50570036641,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "number": 1147,
+          "head": "64709f64ba84f694c1e4b47ab6fd8dba23f50f42",
+          "merged": "2026-12-20T06:02:01Z",
+          "title": "发布：苗栗与屏东两场补选部分村里得票及统计",
+          "merge": "1afa019279ac4732cdd5cc424ece56dc3004c76c",
+          "prRuns": [
+            {
+              "id": 50586421375,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50586421332,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50586421420,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50588925755,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50588925794,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50588925805,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "number": 1139,
+          "head": "69ec551f5a51d3394feea133f37135e3a01d690b",
+          "merged": "2026-12-20T02:08:22Z",
+          "title": "接入两场补选的台中92里、嘉义178村里票表与完整度",
+          "merge": "3b4ebcda7636a93654193f2ddcb1a9ec7f0edcb9",
+          "prRuns": [
+            {
+              "id": 50567601175,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50567601167,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50567601181,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50568669667,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50568669624,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50568669651,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2013 Taichung92, 2015 Nantou142 and Pingtung148 existing village rows exact, six original whole groups rendered once; 30 town and 3 county vote/stats exact. 2013 two text/winner links plus 2015 Nantou/Pingtung winner links separate candidate.",
+        "sourceLinksCandidateIncrement": 4,
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714"
+      },
+      "exclusions": [
+        "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+        "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+        "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+        "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+        "New original-source links are separate candidate pending protection and independent online verification, not yet counted published.",
+        "本候选原始公告链接待正式保护/部署/独立线上验收；原有正式票和统计不计新增。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    },
+    {
+      "number": 327,
+      "head": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-327-actual-adoption-chain-replay",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:327:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2015-02-07:台中市:6",
+        "village:by:legislative:2015-02-07:彰化县:4",
+        "village:by:legislative:2015-02-07:苗栗县:2"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2015-02-07:台中市:6",
+        "village:by:legislative:2015-02-07:彰化县:4",
+        "village:by:legislative:2015-02-07:苗栗县:2"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2015-three-remaining-legislative-precincts.md",
+          "blob": "a46b731cb2752cc918bdac90918873bcd5873c4c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/extract.py",
+          "blob": "b25374cd91ac11e9b1abcbc6ec1d7b42d33466f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-stations.json",
+          "blob": "1e5c9ac96d995eb59cce2c19ab626fc1e2c2b890"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-villages.json",
+          "blob": "76491d737a752d2c1e7742b2c258f0f105f93bf1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+          "blob": "507d4da754dab47eeea820e94a1c64df43a161b3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-stations.json",
+          "blob": "dd8ff65a9b21c4e4fe816c94267189f0ef4cabb5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-villages.json",
+          "blob": "a761c47668e6e7a0a7c2b5b17cc2ec2db1f33520"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-stations.json",
+          "blob": "243988f5a4c95b243c6f427ac8f022c57e89c97a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-villages.json",
+          "blob": "8c2a850aef21d41f39a519077416296283d2597e"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+          "blob": "355a856cc1fee3298cb5e50142006bb819c03581",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/66000.json",
+          "blob": "79c1c0b6fef3cca37c3d0cf4656468d7a1b1ba5e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+          "blob": "b37d811d32af28efe76ba4d759c30f830a9d1294",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10007.json",
+          "blob": "a76e5f3e6c77ab6f9d968aa47c429964021b1fe3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+          "blob": "5d924332e711852f56e9dcdfcb102cb874877714",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10005.json",
+          "blob": "a41691b16e793637ffff871c0d7c915b7317bf54",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-combined-village-returns.json",
+          "blob": "b13d06c7b3a490741824993cfaecdec590b15a44",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2015-10309/10005-2015-miaoli-d2-groups.json",
+          "blob": "294b1db76ef380aeafb837d2c011e1a525428bb5",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+          "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json",
+          "blob": "cadc3b020609f530fe03500b1b5c3f58e55ce7d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+      "release": {
+        "releasePR": 1140,
+        "releaseHead": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+        "mergeSha": "982a369aa671c1afe05d08022789bd666589fb42",
+        "regressionRun": 50568993633,
+        "visualRun": 50568993624,
+        "verifyLiveRun": 50570036641,
+        "status": "success"
+      },
+      "initialRelease": [
+        {
+          "number": 1140,
+          "head": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+          "merged": "2026-12-20T02:22:57Z",
+          "title": "发布：2015 三场立委补选 378 个村里得票与统计",
+          "merge": "982a369aa671c1afe05d08022789bd666589fb42",
+          "prRuns": [
+            {
+              "id": 50568993633,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50568993627,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50568993624,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50570036603,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50570036604,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50570036641,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "number": 1147,
+          "head": "64709f64ba84f694c1e4b47ab6fd8dba23f50f42",
+          "merged": "2026-12-20T06:02:01Z",
+          "title": "发布：苗栗与屏东两场补选部分村里得票及统计",
+          "merge": "1afa019279ac4732cdd5cc424ece56dc3004c76c",
+          "prRuns": [
+            {
+              "id": 50586421375,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50586421332,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50586421420,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50588925755,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50588925794,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50588925805,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2015 Taichung72, Changhua164, Miaoli140 existing village rows exact, one whole group station243 rendered once; two partial label rows withheld. 21 towns and three county votes+four stats exact; 3 2015 winner links separate candidate. Pingtung register male/female proof not turnout, not duplicate.",
+        "sourceLinksCandidateIncrement": 3,
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714"
+      },
+      "exclusions": [
+        "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+        "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+        "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+        "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+        "New original-source links are separate candidate pending protection and independent online verification, not yet counted published.",
+        "本候选原始公告链接待正式保护/部署/独立线上验收；原有正式票和统计不计新增。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    },
+    {
+      "number": 329,
+      "head": "baf6f51e15bc5cad7376b7093c9ac47cf3c4632a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-329-actual-adoption-chain-replay",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:329:original-delivery"
+      ],
+      "remaining": [
+        "village:by:legislative:2019-03-16:新北市:3",
+        "village:by:legislative:2019-03-16:金门县:all",
+        "village:by:legislative:2019-03-16:彰化县:1",
+        "village:by:legislative:2019-03-16:台南市:2"
+      ],
+      "retainedTaskKeys": [
+        "village:by:legislative:2019-03-16:新北市:3",
+        "village:by:legislative:2019-03-16:金门县:all",
+        "village:by:legislative:2019-03-16:彰化县:1",
+        "village:by:legislative:2019-03-16:台南市:2"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2019-march-four-legislative-precincts.md",
+          "blob": "94db88c6810d6326da4877d4064003d8d1301d86"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0001-0160.json",
+          "blob": "91a9deae936273a42e8e6beba9fd52dc9f6716db"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0161-0238.json",
+          "blob": "394949364f811cd71b5fddc7190fe1f785e71b69"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-villages.json",
+          "blob": "5eb5d107be32d5f8f4b9991becd89b6a4a9dedce"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/extract.py",
+          "blob": "9f307e51d8fce626d420b934be4bbee42b2b1d07"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-stations-0001-0082.json",
+          "blob": "8e5ca6f3a2955b172e1b52a961d23eb7e92c16b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-villages.json",
+          "blob": "57543fef74205150dbdf952e0ba3df4ee561d7de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0001-0160.json",
+          "blob": "886a0f9d3f9b128419d2daded83e9c0087f0e5bc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0161-0195.json",
+          "blob": "2f89a0ffbc3c4ff39e8eeba7a0030b5a8d7457a5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-villages.json",
+          "blob": "d841aea2e67fe6b0b594a3e7a650e42d7395d187"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/research.json",
+          "blob": "a8be0ce96449f40aa5568e6650e223db708b4668"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0001-0160.json",
+          "blob": "afd85bac0ebb72ff33d5d8e42d8b30771d09cbd8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0161-0301.json",
+          "blob": "b5dcbbe87cf6062e6d1532ce628072eb7b022fc0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-villages.json",
+          "blob": "b4697368b82afbbca4bfbd2ffb07b247e54c0ceb"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+          "blob": "e20bcb1c80cea3a588c6ff594787781017958c8d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2019-107/65000.json",
+          "blob": "ef89c9b9081c04ab63ebe32379adcb46c28f9c3e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+          "blob": "32b26187bca68b9ebda47349f28ca0a776c353d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/09020.json",
+          "blob": "e6292da3641670c9fa993de4c36c64bf44b5de3e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+          "blob": "1283d8c3bdd92f930b1dd765bd1405f4664f2b83",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/2019-107/10007.json",
+          "blob": "91caba98050f02eeb09297b49bd00af95ad2c06d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+          "blob": "ea457a3b53ddf6b9a6e93be40ff52cc112b1af70",
+          "kind": "production"
+        },
+        {
+          "path": "assets/by-election-village-reference/67000.json",
+          "blob": "08f243269ac79487d83cd89bf5738fd44e5841de",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+          "blob": "1ede2814a473ccc81411e14f7ace3a3b7973a8cc",
+          "kind": "audit"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-232-325-326-327-329-actual-adoption-replay.json",
+      "release": {
+        "releasePR": 1141,
+        "releaseHead": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+        "mergeSha": "fffbbefac011ef729dd7a2666225b2cba5ef1cfe",
+        "regressionRun": 50570239098,
+        "visualRun": 50570239110,
+        "verifyLiveRun": 50571670262,
+        "status": "success"
+      },
+      "initialRelease": [
+        {
+          "number": 1141,
+          "head": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+          "merged": "2026-12-20T02:41:32Z",
+          "title": "发布：2019 五场立委补选 501 个村里结果",
+          "merge": "fffbbefac011ef729dd7a2666225b2cba5ef1cfe",
+          "prRuns": [
+            {
+              "id": 50570239135,
+              "name": "Research handoff validation",
+              "conclusion": "skipped",
+              "status": "completed"
+            },
+            {
+              "id": 50570239110,
+              "name": "Map visual regression (desktop, mobile and export)",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50570239098,
+              "name": "Website regression checks",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ],
+          "mergeRuns": [
+            {
+              "id": 50571670049,
+              "name": "Map performance and label audit",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50571670048,
+              "name": "PR lifecycle inventory",
+              "conclusion": "success",
+              "status": "completed"
+            },
+            {
+              "id": 50571670262,
+              "name": "Verify published map labels",
+              "conclusion": "success",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2019 March 438 existing single-village votes/stats exact, 27 town and 4 county aggregates exact; 816 original station evidence and all official 8 workbook hashes replay; existing Kimnen registration source evidence as registered sex split only, not actual cast or new formal counts.",
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714"
+      },
+      "exclusions": [
+        "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+        "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+        "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+        "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+        "New original-source links are separate candidate pending protection and independent online verification, not yet counted published."
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    },
+    {
+      "number": 540,
+      "head": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open-540-chiayi1997-bulletin-independent-adoption",
+      "reviewedAtMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:legislative:1997-11-29:嘉义市:all#turnout",
+        "by:legislative:1997-11-29:嘉义市:all#town",
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "remaining": [
+        "by:legislative:1997-11-29:嘉义市:all#turnout",
+        "by:legislative:1997-11-29:嘉义市:all#town",
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "retainedTaskKeys": [
+        "by:legislative:1997-11-29:嘉义市:all#turnout",
+        "by:legislative:1997-11-29:嘉义市:all#town",
+        "village:by:council:2024-04-13:台中市:15",
+        "village:by:legislative:1997-11-29:嘉义市:all"
+      ],
+      "proof": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c7a4f107a53b9ef07e1b14c0b51cbeb3db1b36ad"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "af26415c8589437c256bc3cac1e6e0d996404d65"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "bf916a901787d72d73bee0a1e51732ad9f350003"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "d4f02281c37181a5a07f20bea42bb5b5e6988f51"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json",
+          "blob": "49f27a56d7497276a0d25b3c8e8b36d808d5f84e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json",
+          "blob": "a017f61d667b9de76fea0a60736f45f5f7478d4a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json",
+          "blob": "521e5ff7a4878a2e33f820cc793835fe76de1b76"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json",
+          "blob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "currentCandidate": "46aa33335fca43df9b471612d7d0f528f14b4714",
+        "existingBallotNumbersAndIdentityIndependentlyVerified": 2,
+        "sourceLinkNewCandidateIncrement": 1,
+        "plannedWinnerAnnouncementSemanticCorrection": 1,
+        "scope": "嘉义1997两既有号次/姓名/性别/推荐独立公报核实，候选得票63801/50616及当选同原会议原文，计划公告不认正式发文；嘉义与台中D15村里真实任务保留。台中29乡镇原票/四统计已独立正式入库，旧scope原研究不算新。"
+      },
+      "exclusions": [
+        "正式嘉义投票统计/分区/村里原票未核，partial_turnout 原值及待核状态不变。",
+        "1997-12-04仅计划公告；正式发行日期/文号未核。",
+        "旧#540台中29乡镇4统计确已正式入库，仅真实D15村里范围、原表、统计、历史边界及映射未齐；不复活旧任务。",
+        "#540两原研究文件仍只在原PR固定head，非正式主线；本scope只核实际公报/会议及后续采用链，非整PR验收。"
+      ],
+      "latestScopeCompatibilityProof": "reports/research-handoffs/20261228-next-139-scope-yilan-chiayi-eleven-links-eight-maps-compatibility.json"
+    }
+  ],
+  "counts": {
+    "newClosed": 5,
+    "newOpen": 1,
+    "totalRemainingUnique": 18
+  },
+  "limits": [
+    "No deployment yet; no source link, data or map count claimed online.",
+    "No new formal vote, stats, candidate values counted; existing 12 Yilan incumbent values verified, not changed.",
+    "New historical eight matches reference only, no legal boundary or official code claim.",
+    "Original nine winners plus two legal text scope links independently verified, no new vote values.",
+    "#540 actual plan announcement label correct, no formal issuance date or document number fabricated; 4 true task keys retain; no old completed town keys revived.",
+    "164 stale receipts not modified or promoted."
+  ],
+  "compatibilityProofBlob": "16d50477aae8907078ed7c5caec1eedd9088ef6c"
+}

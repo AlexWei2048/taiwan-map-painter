@@ -23,6 +23,6 @@ test('Structured original winner announcement links use independent verified ori
  else{a.equal(l.label,'当选公告');a.equal(l.source,w.independentReview?.visualReview===true?w.independentReview.source:w.source)}
  n++;
  }
- a.equal(n,35);a.equal(counts['publication-confirmed-by-minutes'],5);a.equal(counts['planned-publication-only'],1);a.equal(counts['contemporary-reporting-original-notice-pending'],1);a.equal(n-counts['contemporary-reporting-original-notice-pending'],34);
+ a.equal(n,45);a.equal(counts['publication-confirmed-by-minutes'],5);a.equal(counts['planned-publication-only'],2);a.equal(counts['contemporary-reporting-original-notice-pending'],1);a.equal(n-counts['contemporary-reporting-original-notice-pending'],44);
  a.deepEqual(C.winnerAnnouncementLink({winner_source:'https://example.gov.tw/a',result_source_status:'official-election-register-reprint'}),{label:'当选公告记录（市志）',source:'https://example.gov.tw/a'});a.equal(C.winnerAnnouncementLink({}),null);
 });
