@@ -1,0 +1,2438 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+  "baselinePublishedRelease": {
+    "releasePR": 1414,
+    "releaseHead": "8dd3efed9926aa5c49f27cde7a9cff286c1d595a",
+    "mergeSha": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
+    "regressionRun": 52118398908,
+    "visualRun": 52118398906,
+    "pagesRun": 52120501849,
+    "verifyLiveRun": 52120503472,
+    "status": "success"
+  },
+  "status": "Detached actual historical scope replay; no changes to source data or online project; candidate receipts ready for future serial review, zero new field/task/closure counts.",
+  "originalClosedPRs": [
+    {
+      "n": 109,
+      "head": "1de46b2f23f9f385b4603e7b9918a523164f852b",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1996-assembly-women-legal-quota.md",
+          "originalBlob": "09d847bf683dac5841b6547b54a5afd3ac446eea",
+          "currentBlob": "09d847bf683dac5841b6547b54a5afd3ac446eea",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+          "originalBlob": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+          "currentBlob": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-women-legal-quota/regional-groups.csv",
+          "originalBlob": "d2f24a4bca499583589e3ec317bcdbae81fb4e72",
+          "currentBlob": "d2f24a4bca499583589e3ec317bcdbae81fb4e72",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 116,
+      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
+      "files": [
+        {
+          "path": "reports/research-handoffs/kaohsiung-2004-by-election-legal-scope.md",
+          "originalBlob": "76956137b67bda23396b8c5a3d306d8b7a53f1e4",
+          "currentBlob": "76956137b67bda23396b8c5a3d306d8b7a53f1e4",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+          "originalBlob": "516afbeb234560fef2d0d93e26ace088b605f490",
+          "currentBlob": "516afbeb234560fef2d0d93e26ace088b605f490",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/verify.py",
+          "originalBlob": "f824848a6b95a2e4d0fa31a095c59cd38d0117fb",
+          "currentBlob": "f824848a6b95a2e4d0fa31a095c59cd38d0117fb",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 122,
+      "head": "0bd857273b3b226a083494f70e24e07c2c60fb77",
+      "files": [
+        {
+          "path": "reports/research-handoffs/lienchiang-1989-legislative-1993-1997-mayor.md",
+          "originalBlob": "64bc24142dfa09f052daf398f579f4f14283587d",
+          "currentBlob": "64bc24142dfa09f052daf398f579f4f14283587d",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/check.py",
+          "originalBlob": "a2b45709960eec0866a48cfae9c48a0a0f1351c3",
+          "currentBlob": "a2b45709960eec0866a48cfae9c48a0a0f1351c3",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/evidence.json",
+          "originalBlob": "421609b6fb4c7f1f11992852baae77264713b5b2",
+          "currentBlob": "421609b6fb4c7f1f11992852baae77264713b5b2",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 129,
+      "head": "7bcbe71a47acbb288f581e7828d2082a1934fc2b",
+      "files": [
+        {
+          "path": "reports/research-handoffs/lienchiang-township-1990-2005-tenure.md",
+          "originalBlob": "50f7b890bfd28105d68fb76151e645d718547ac1",
+          "currentBlob": "50f7b890bfd28105d68fb76151e645d718547ac1",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/check.py",
+          "originalBlob": "3d5816b0b6fff1795ef8c411c2a161b5bb0a36c5",
+          "currentBlob": "3d5816b0b6fff1795ef8c411c2a161b5bb0a36c5",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/evidence.json",
+          "originalBlob": "efb01470484642aa8b7a08e5f0742a001b4e4ae2",
+          "currentBlob": "efb01470484642aa8b7a08e5f0742a001b4e4ae2",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-field-candidate.json",
+          "originalBlob": "95fb4cb7419838479809bd2a0b38dd9548134c34",
+          "currentBlob": "95fb4cb7419838479809bd2a0b38dd9548134c34",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-intake.json",
+          "originalBlob": "a3ef5fa37ee78f9c510a0c69d8597ea0d2a8a71b",
+          "currentBlob": "a3ef5fa37ee78f9c510a0c69d8597ea0d2a8a71b",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-reconciliation.json",
+          "originalBlob": "9ff8a198db35f98bd7cf27c26334b5dd866a61a7",
+          "currentBlob": "9ff8a198db35f98bd7cf27c26334b5dd866a61a7",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-remaining.json",
+          "originalBlob": "f8046bb78e035171a27b22f2d09d5bd70d38326b",
+          "currentBlob": "f8046bb78e035171a27b22f2d09d5bd70d38326b",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+          "originalBlob": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+          "currentBlob": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/replay-incumbency-pair.cjs",
+          "originalBlob": "1fc2ea0ff737471851fc824b4f497a62d048dba5",
+          "currentBlob": "1fc2ea0ff737471851fc824b4f497a62d048dba5",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/research-package.json",
+          "originalBlob": "28bf1cf7a409959d6230c32198646c65466db8fc",
+          "currentBlob": "28bf1cf7a409959d6230c32198646c65466db8fc",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/beigan.txt",
+          "originalBlob": "253868c3310017ffb356052e7018a784e58f04d6",
+          "currentBlob": "253868c3310017ffb356052e7018a784e58f04d6",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/chukuang.txt",
+          "originalBlob": "98ca1892bb372ea15d1033b06b498b654bc5af37",
+          "currentBlob": "98ca1892bb372ea15d1033b06b498b654bc5af37",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/gazette.txt",
+          "originalBlob": "ecb498e1d71caa95c0840c81dc0b397e4467e472",
+          "currentBlob": "ecb498e1d71caa95c0840c81dc0b397e4467e472",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/news.txt",
+          "originalBlob": "eb6f3c57eb44fbc830672be5904c140aec4bccb8",
+          "currentBlob": "eb6f3c57eb44fbc830672be5904c140aec4bccb8",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 149,
+      "head": "e2cdbbb6c2099cbfb99f4b03363b667654253944",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1993-1999-assembly-by-election-scope.md",
+          "originalBlob": "a27a4a63a92a07fd58dea50036630476500e07a5",
+          "currentBlob": "a27a4a63a92a07fd58dea50036630476500e07a5",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/evidence.json",
+          "originalBlob": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c",
+          "currentBlob": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/verify.py",
+          "originalBlob": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e",
+          "currentBlob": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "originalFilesExact": 26,
+  "livePublicFiles": [
+    [
+      "history-coverage.js",
+      200,
+      997732,
+      "7929a0d7626f11bece6fc164817990be1040431d",
+      "7929a0d7626f11bece6fc164817990be1040431d",
+      true
+    ],
+    [
+      "history-local.js",
+      200,
+      148552,
+      "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      true
+    ],
+    [
+      "history-by-election-core.js",
+      200,
+      128955,
+      "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      true
+    ],
+    [
+      "history-by-election-ui.js",
+      200,
+      134588,
+      "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+      "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+      true
+    ],
+    [
+      "assets/history-by-elections.json",
+      200,
+      1139418,
+      "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      true
+    ],
+    [
+      "sources/history-expansion/legislative-1989-secondary-staging.json",
+      200,
+      152782,
+      "f947802286a998f6016d97e0152933e9733fb9d0",
+      "f947802286a998f6016d97e0152933e9733fb9d0",
+      true
+    ],
+    [
+      "sources/history-expansion/national-assembly-by-elections-staging.json",
+      200,
+      26886,
+      "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      true
+    ],
+    [
+      "assets/history-local-1993.json",
+      200,
+      419442,
+      "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      true
+    ],
+    [
+      "assets/history-local-1997.json",
+      200,
+      416152,
+      "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      true
+    ],
+    [
+      "assets/history-local-1998.json",
+      200,
+      2316629,
+      "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "c48d770280f510f24869cc3ca72f2f878215abdc",
+      true
+    ],
+    [
+      "assets/history-local-2002.json",
+      200,
+      2430399,
+      "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "9c25813d230886641d87b3914c833bc3b3d6869b",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json",
+      200,
+      23838,
+      "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      true
+    ],
+    [
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+      200,
+      2843,
+      "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+      "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+      true
+    ],
+    [
+      "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+      200,
+      5657,
+      "2862f913195b4f42350ae283700e25b0fc81d249",
+      "2862f913195b4f42350ae283700e25b0fc81d249",
+      true
+    ]
+  ],
+  "freshExternalChecks": [
+    [
+      109,
+      "https://www.president.gov.tw/Page/294/40712",
+      200,
+      38019,
+      "text/html",
+      "45b27485da4f6f9a3c06a15cf3884def906611e4293dcaab0380ea3675d51d6d",
+      "45b27485da4f6f9a3c06a15cf3884def906611e4293dcaab0380ea3675d51d6d",
+      true
+    ],
+    [
+      109,
+      "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+      200,
+      467502,
+      "application/pdf",
+      "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      true
+    ],
+    [
+      109,
+      "https://web.cec.gov.tw/api/file/36b35b04-49ac-47cb-80ca-f7fb1b5330fd.pdf",
+      200,
+      299121,
+      "application/pdf",
+      "cacdde6c2f726905b3af58602ea8782237cb1b608511d07ada57e808c9b904a5",
+      "cacdde6c2f726905b3af58602ea8782237cb1b608511d07ada57e808c9b904a5",
+      true
+    ],
+    [
+      109,
+      "https://web.cec.gov.tw/api/file/f71d850e-45f1-43a0-98f7-782a8df53f1b.pdf",
+      200,
+      497470,
+      "application/pdf",
+      "ceb7884711324914dbac02d28669f87cfa74882dbdbf50337c03016f69f85ee0",
+      "ceb7884711324914dbac02d28669f87cfa74882dbdbf50337c03016f69f85ee0",
+      true
+    ],
+    [
+      116,
+      "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf",
+      200,
+      1563418,
+      "application/pdf",
+      "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+      "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+      true
+    ],
+    [
+      116,
+      "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf",
+      200,
+      958541,
+      "application/pdf",
+      "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+      "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+      true
+    ],
+    [
+      116,
+      "https://tcmb.culture.tw/zh-tw/detail?id=733044&indexCode=Culture_Object",
+      200,
+      377977,
+      "text/html; charset=utf-8",
+      "bd7af627ab7f2a04a1770580884c7ad2a912830de5d87c4109c3d831af9a9292",
+      "49a50c3ea9c2c890ff83a5b370d836e6000fcb972c6a1878a4e4f036815cb4f1",
+      false
+    ],
+    [
+      122,
+      "https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf",
+      200,
+      50576837,
+      "application/pdf",
+      "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca",
+      "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca",
+      true
+    ],
+    [
+      122,
+      "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf",
+      200,
+      43730255,
+      "application/pdf",
+      "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      true
+    ],
+    [
+      122,
+      "https://client.matsu.idv.tw/literature/matsunews/1997_11.pdf",
+      200,
+      49126768,
+      "application/pdf",
+      "228e0a021f8969a775235e8ad4674ec60a0e6105bb6db8eb4182e3b8ab980cea",
+      "228e0a021f8969a775235e8ad4674ec60a0e6105bb6db8eb4182e3b8ab980cea",
+      true
+    ],
+    [
+      149,
+      "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+      200,
+      1410841,
+      "application/pdf",
+      "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      true
+    ],
+    [
+      149,
+      "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/03臺中縣第3選區選舉國大代表.pdf",
+      200,
+      4443898,
+      "application/pdf",
+      "800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3",
+      "800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3",
+      true
+    ],
+    [
+      149,
+      "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf",
+      200,
+      311956,
+      "application/pdf",
+      "09a2ec32ce4233d7ac8f147cd244cd1247fdfd680a558953b7bd9f6636699d96",
+      "09a2ec32ce4233d7ac8f147cd244cd1247fdfd680a558953b7bd9f6636699d96",
+      true
+    ]
+  ],
+  "actualV8Paths": {
+    "history-coverage.js": "7929a0d7626f11bece6fc164817990be1040431d",
+    "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+    "history-by-election-core.js": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+    "history-early-seat-map.js": "fa1c1c84bf196682092e5c4bc928fa572d853fa6",
+    "history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+    "history-jianshi-recount.js": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+    "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+    "history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+    "history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+    "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+    "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+    "history-assembly-1996.js": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+    "history-national-assembly.js": "d24c10864992af8ce380be981ee98428820251c5",
+    "history-candidate-archive.js": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+    "news-wording.js": "37523e4b0acd90b9f59fa2e9d87bb4d5dbee1c12",
+    "assets/history-by-elections.json": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+    "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+    "sources/history-expansion/national-assembly-by-elections-staging.json": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+    "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+    "assets/history-local-1997.json": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+    "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+    "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+    "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+    "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+    "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+    "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+    "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+    "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+    "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+    "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+    "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+    "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+    "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+    "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+    "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+    "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+    "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+    "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+    "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+    "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+    "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+    "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+    "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+    "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+    "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+    "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+    "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+    "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+    "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+    "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+    "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+    "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+    "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+    "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+    "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+    "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+    "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+    "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+    "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+    "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+    "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+    "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+    "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+    "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+    "reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+    "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+    "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+    "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+    "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+    "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+    "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+    "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+    "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+    "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+    "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+    "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+    "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+    "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+    "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+    "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+    "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+    "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+    "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+    "assets/history-local-council-supplement.json": "72966e76bb558091e8b66207282441490ded1db7",
+    "assets/history-local-2002.json": "9c25813d230886641d87b3914c833bc3b3d6869b"
+  },
+  "scopeResults": [
+    {
+      "number": 109,
+      "status": "actually used direct original evidence for statutory quota values only",
+      "actual": {
+        "regionalComparisons": [
+          [
+            "1996:assembly:regional:01|000",
+            27,
+            2,
+            27,
+            2,
+            true
+          ],
+          [
+            "1996:assembly:regional:02|000",
+            15,
+            1,
+            15,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|001",
+            33,
+            3,
+            33,
+            3,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|002",
+            5,
+            1,
+            5,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|003",
+            16,
+            1,
+            16,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|004",
+            5,
+            1,
+            5,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|005",
+            6,
+            1,
+            6,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|006",
+            14,
+            1,
+            14,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|007",
+            13,
+            1,
+            13,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|008",
+            6,
+            1,
+            6,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|009",
+            8,
+            1,
+            8,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|010",
+            6,
+            1,
+            6,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|011",
+            11,
+            1,
+            11,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|012",
+            12,
+            1,
+            12,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|013",
+            10,
+            1,
+            10,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|014",
+            3,
+            0,
+            3,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|015",
+            4,
+            0,
+            4,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|016",
+            2,
+            0,
+            2,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|017",
+            4,
+            0,
+            4,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|018",
+            4,
+            0,
+            4,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|019",
+            9,
+            1,
+            9,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|020",
+            3,
+            0,
+            3,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|021",
+            8,
+            1,
+            8,
+            1,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|022",
+            2,
+            0,
+            2,
+            0,
+            true
+          ],
+          [
+            "1996:assembly:regional:03|023",
+            2,
+            0,
+            2,
+            0,
+            true
+          ]
+        ],
+        "regionalSummary": {
+          "regionalGroups": 25,
+          "verifiedSeatInputGroups": 25,
+          "regionalReservedKnown": 20,
+          "regionalProvisionalTotal": 20,
+          "listsProvisional": false,
+          "listNational": 7,
+          "listOverseas": 2
+        },
+        "regionalDistrictCount": 56,
+        "regionalSeats": 228,
+        "regionalQuota": 20,
+        "list": [
+          {
+            "ballot": "national",
+            "party": "中国国民党",
+            "seats": 43,
+            "reserved_seats": 4,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "official-meeting-crosschecked"
+          },
+          {
+            "ballot": "national",
+            "party": "民主进步党",
+            "seats": 25,
+            "reserved_seats": 2,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "law-derived-from-existing-allocation"
+          },
+          {
+            "ballot": "national",
+            "party": "新党",
+            "seats": 12,
+            "reserved_seats": 1,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "law-derived-from-existing-allocation"
+          },
+          {
+            "ballot": "national",
+            "party": "绿色本土清新党",
+            "seats": 0,
+            "reserved_seats": 0,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "law-derived-from-existing-allocation"
+          },
+          {
+            "ballot": "overseas",
+            "party": "中国国民党",
+            "seats": 11,
+            "reserved_seats": 1,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "law-derived-from-existing-allocation"
+          },
+          {
+            "ballot": "overseas",
+            "party": "民主进步党",
+            "seats": 6,
+            "reserved_seats": 1,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "official-meeting-crosschecked"
+          },
+          {
+            "ballot": "overseas",
+            "party": "新党",
+            "seats": 3,
+            "reserved_seats": 0,
+            "provisional_reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712",
+            "source_status": "law-derived-from-existing-allocation"
+          }
+        ],
+        "minority": [
+          {
+            "ballot": "plains",
+            "applicability": "na",
+            "reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712"
+          },
+          {
+            "ballot": "mountain",
+            "applicability": "na",
+            "reserved_seats": null,
+            "source": "https://www.president.gov.tw/Page/294/40712"
+          }
+        ],
+        "metrics": [
+          {
+            "group": "statistics",
+            "label": "原高雄市两区共享妇女保障名额原表",
+            "complete": 1,
+            "total": 1
+          },
+          {
+            "key": "reserved_seats_list",
+            "label": "旧制名单妇保法定配额（按票种及政党）",
+            "complete": 7,
+            "total": 7,
+            "group": "statistics",
+            "auditField": "reserved_seats_list",
+            "auditState": "unverified"
+          },
+          {
+            "key": "reserved_seats_list_original",
+            "auditField": "reserved_seats_list_original",
+            "auditState": "unverified",
+            "group": "statistics",
+            "label": "旧制名单妇保正式配额独立原件核验",
+            "complete": 2,
+            "total": 7
+          }
+        ]
+      },
+      "limitations": [
+        "Official independent list quota evidence remains 2/7; all 7 calculational groups adopted, not 7/7 independently issued quota records.",
+        "25 county source groups, 56 district rows; shared regional legal quota not duplicated into district values. 1996 individual winners/other identities not in original scope."
+      ]
+    },
+    {
+      "number": 116,
+      "status": "actual statutory seat/quota values and historic administrative text already used; original artifact independently corroborates, not formal nomination",
+      "actual": {
+        "validationErrors": [],
+        "rows": [
+          {
+            "id": "by:council:2004-07-17:高雄市:indigenous",
+            "scheduledSeats": 1,
+            "quota": null,
+            "quotaEvidence": null,
+            "partialCount": 5,
+            "partialWinners": 1,
+            "scope": "按当年少数民族合设选区单列",
+            "party": null,
+            "votesAllUnknown": true
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:5",
+            "scheduledSeats": 7,
+            "quota": 0,
+            "quotaEvidence": {
+              "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+              "documentNumber": "中選一字第0933100182號",
+              "documentDate": "2004-05-18",
+              "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+              "method": "official-notice"
+            },
+            "partialCount": 18,
+            "partialWinners": 7,
+            "scope": "当届选区范围：前鎮區、小港區",
+            "party": null,
+            "votesAllUnknown": true
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:4",
+            "scheduledSeats": 3,
+            "quota": 0,
+            "quotaEvidence": {
+              "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+              "documentNumber": "中選一字第0933100182號",
+              "documentDate": "2004-05-18",
+              "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+              "method": "official-notice"
+            },
+            "partialCount": 8,
+            "partialWinners": 3,
+            "scope": "当届选区范围：新興區、前金區、苓雅區",
+            "party": "台灣團結聯盟",
+            "votesAllUnknown": true
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:3",
+            "scheduledSeats": 4,
+            "quota": 0,
+            "quotaEvidence": {
+              "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+              "documentNumber": "中選一字第0933100182號",
+              "documentDate": "2004-05-18",
+              "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+              "amendmentSource": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+              "amendmentNumber": "中選一字第0933100197號",
+              "amendmentDate": "2004-05-26",
+              "initialSeats": 3,
+              "finalSeats": 4,
+              "method": "official-notice"
+            },
+            "partialCount": 7,
+            "partialWinners": 4,
+            "scope": "当届选区范围：三民區",
+            "party": null,
+            "votesAllUnknown": true
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:2",
+            "scheduledSeats": 3,
+            "quota": 1,
+            "quotaEvidence": {
+              "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+              "documentNumber": "中選一字第0933100182號",
+              "documentDate": "2004-05-18",
+              "sourceReport": "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json",
+              "method": "official-notice"
+            },
+            "partialCount": 9,
+            "partialWinners": 3,
+            "scope": "当届选区范围：左營區、楠梓區",
+            "party": null,
+            "votesAllUnknown": true
+          }
+        ],
+        "coverage": [
+          {
+            "id": "by:council:2004-07-17:高雄市:2",
+            "office": "council",
+            "year": 2004,
+            "date": "2004-07-17",
+            "county": "高雄市",
+            "district": "第2选区",
+            "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+            "catalogSourceType": "supplemental-official-return",
+            "resultSource": null,
+            "turnoutSource": null,
+            "townSource": null,
+            "sourceReview": "na",
+            "status": "missing",
+            "tickets": "pending",
+            "turnout": "pending",
+            "town": "pending",
+            "partialRoster": {
+              "count": 9,
+              "expected": 9,
+              "complete": true,
+              "knownWinners": 3,
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+            },
+            "towns": 0,
+            "number": {
+              "checked": 0,
+              "expected": 0
+            },
+            "gender": {
+              "checked": 0,
+              "expected": 0
+            },
+            "incumbent": {
+              "checked": 0,
+              "expected": 0
+            },
+            "party": {
+              "checked": 0,
+              "expected": 0
+            }
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:3",
+            "office": "council",
+            "year": 2004,
+            "date": "2004-07-17",
+            "county": "高雄市",
+            "district": "第3选区",
+            "source": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+            "catalogSourceType": "supplemental-official-return",
+            "resultSource": null,
+            "turnoutSource": null,
+            "townSource": null,
+            "sourceReview": "na",
+            "status": "missing",
+            "tickets": "pending",
+            "turnout": "pending",
+            "town": "pending",
+            "partialRoster": {
+              "count": 7,
+              "expected": 7,
+              "complete": true,
+              "knownWinners": 4,
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+            },
+            "towns": 0,
+            "number": {
+              "checked": 0,
+              "expected": 0
+            },
+            "gender": {
+              "checked": 0,
+              "expected": 0
+            },
+            "incumbent": {
+              "checked": 0,
+              "expected": 0
+            },
+            "party": {
+              "checked": 0,
+              "expected": 0
+            }
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:4",
+            "office": "council",
+            "year": 2004,
+            "date": "2004-07-17",
+            "county": "高雄市",
+            "district": "第4选区",
+            "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+            "catalogSourceType": "supplemental-official-return",
+            "resultSource": null,
+            "turnoutSource": null,
+            "townSource": null,
+            "sourceReview": "na",
+            "status": "missing",
+            "tickets": "pending",
+            "turnout": "pending",
+            "town": "pending",
+            "partialRoster": {
+              "count": 8,
+              "expected": 8,
+              "complete": true,
+              "knownWinners": 3,
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+            },
+            "towns": 0,
+            "number": {
+              "checked": 0,
+              "expected": 0
+            },
+            "gender": {
+              "checked": 0,
+              "expected": 0
+            },
+            "incumbent": {
+              "checked": 0,
+              "expected": 0
+            },
+            "party": {
+              "checked": 0,
+              "expected": 0
+            }
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:5",
+            "office": "council",
+            "year": 2004,
+            "date": "2004-07-17",
+            "county": "高雄市",
+            "district": "第5选区",
+            "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+            "catalogSourceType": "supplemental-official-return",
+            "resultSource": null,
+            "turnoutSource": null,
+            "townSource": null,
+            "sourceReview": "na",
+            "status": "missing",
+            "tickets": "pending",
+            "turnout": "pending",
+            "town": "pending",
+            "partialRoster": {
+              "count": 18,
+              "expected": 18,
+              "complete": true,
+              "knownWinners": 7,
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+            },
+            "towns": 0,
+            "number": {
+              "checked": 0,
+              "expected": 0
+            },
+            "gender": {
+              "checked": 0,
+              "expected": 0
+            },
+            "incumbent": {
+              "checked": 0,
+              "expected": 0
+            },
+            "party": {
+              "checked": 0,
+              "expected": 0
+            }
+          },
+          {
+            "id": "by:council:2004-07-17:高雄市:indigenous",
+            "office": "council",
+            "year": 2004,
+            "date": "2004-07-17",
+            "county": "高雄市",
+            "district": "少数民族（合设）",
+            "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+            "catalogSourceType": "supplemental-official-return",
+            "resultSource": null,
+            "turnoutSource": null,
+            "townSource": null,
+            "sourceReview": "na",
+            "status": "missing",
+            "tickets": "pending",
+            "turnout": "pending",
+            "town": "pending",
+            "partialRoster": {
+              "count": 5,
+              "expected": 5,
+              "complete": true,
+              "knownWinners": 1,
+              "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+            },
+            "towns": 0,
+            "number": {
+              "checked": 0,
+              "expected": 0
+            },
+            "gender": {
+              "checked": 0,
+              "expected": 0
+            },
+            "incumbent": {
+              "checked": 0,
+              "expected": 0
+            },
+            "party": {
+              "checked": 0,
+              "expected": 0
+            }
+          }
+        ],
+        "visibleRead": "history-by-election-ui.js reads womenGuaranteedSeats/womenQuotaEvidence and renders original and amended notice link; minority absence not printed as 0"
+      },
+      "limitations": [
+        "Five scheduled seats 3/4/3/7/1 (18); 47 partial candidates, 18 winners, zero formal votes/statistics promoted. Original 17→18 amendment only seat/expenditure. Current sourceReport refers separately adopted 2004-kaohsiung-byelection-quota, old #116 original PDF corroborates. 郭建盟 present Taiwan Solidarity Union same as source campaign; image file not retrieved from museum HTML and formal recommendation not independently established."
+      ]
+    },
+    {
+      "number": 122,
+      "status": "actual 1989 16 town vote cells and 2 originally printed county statistics; 1993/1997 values independently crosschecked (not consumed as new source)",
+      "actual": {
+        "county": "金门县、连江县",
+        "status": "partial_verified",
+        "townRows": 16,
+        "jointSeats": 1,
+        "rawLocal": {
+          "district": "福建省選舉區",
+          "county": "連江縣",
+          "pr": 294,
+          "level": "contemporary press transcription; county subtotal corroborated in research by county history; not complete joint district",
+          "towns": [
+            {
+              "town": "南竿鄉",
+              "candidates": [
+                {
+                  "number": 1,
+                  "name": "陳永財",
+                  "votes": 155
+                },
+                {
+                  "number": 2,
+                  "name": "黃武仁",
+                  "votes": 834
+                },
+                {
+                  "number": 3,
+                  "name": "楊成家",
+                  "votes": 60
+                },
+                {
+                  "number": 4,
+                  "name": "翁明志",
+                  "votes": 86
+                }
+              ]
+            },
+            {
+              "town": "北竿鄉",
+              "candidates": [
+                {
+                  "number": 1,
+                  "name": "陳永財",
+                  "votes": 13
+                },
+                {
+                  "number": 2,
+                  "name": "黃武仁",
+                  "votes": 368
+                },
+                {
+                  "number": 3,
+                  "name": "楊成家",
+                  "votes": 30
+                },
+                {
+                  "number": 4,
+                  "name": "翁明志",
+                  "votes": 28
+                }
+              ]
+            },
+            {
+              "town": "莒光鄉",
+              "candidates": [
+                {
+                  "number": 1,
+                  "name": "陳永財",
+                  "votes": 16
+                },
+                {
+                  "number": 2,
+                  "name": "黃武仁",
+                  "votes": 126
+                },
+                {
+                  "number": 3,
+                  "name": "楊成家",
+                  "votes": 2
+                },
+                {
+                  "number": 4,
+                  "name": "翁明志",
+                  "votes": 12
+                }
+              ]
+            },
+            {
+              "town": "東引鄉",
+              "candidates": [
+                {
+                  "number": 1,
+                  "name": "陳永財",
+                  "votes": 4
+                },
+                {
+                  "number": 2,
+                  "name": "黃武仁",
+                  "votes": 283
+                },
+                {
+                  "number": 3,
+                  "name": "楊成家",
+                  "votes": 2
+                },
+                {
+                  "number": 4,
+                  "name": "翁明志",
+                  "votes": 46
+                }
+              ]
+            }
+          ],
+          "countyStatistics": {
+            "registered_voters": 2846,
+            "ballots_cast": 2101,
+            "valid_votes": null,
+            "invalid_votes": null
+          },
+          "derivedCandidateVoteSum": 2065
+        },
+        "countyDerivedCandidateTotals": [
+          188,
+          1611,
+          94,
+          172
+        ],
+        "countyDerivedTotal": 2065,
+        "mayorComparisons": [
+          [
+            1993,
+            "南竿乡",
+            "candidate:1",
+            1166,
+            1166,
+            true
+          ],
+          [
+            1993,
+            "南竿乡",
+            "valid_votes",
+            1166,
+            1166,
+            true
+          ],
+          [
+            1993,
+            "南竿乡",
+            "invalid_votes",
+            139,
+            139,
+            true
+          ],
+          [
+            1993,
+            "南竿乡",
+            "registered_voters",
+            1977,
+            1997,
+            false
+          ],
+          [
+            1993,
+            "南竿乡",
+            "ballots_cast",
+            1305,
+            1305,
+            true
+          ],
+          [
+            1993,
+            "北竿乡",
+            "candidate:1",
+            342,
+            342,
+            true
+          ],
+          [
+            1993,
+            "北竿乡",
+            "valid_votes",
+            342,
+            342,
+            true
+          ],
+          [
+            1993,
+            "北竿乡",
+            "invalid_votes",
+            103,
+            103,
+            true
+          ],
+          [
+            1993,
+            "北竿乡",
+            "registered_voters",
+            724,
+            724,
+            true
+          ],
+          [
+            1993,
+            "北竿乡",
+            "ballots_cast",
+            445,
+            445,
+            true
+          ],
+          [
+            1993,
+            "莒光乡",
+            "candidate:1",
+            208,
+            208,
+            true
+          ],
+          [
+            1993,
+            "莒光乡",
+            "valid_votes",
+            208,
+            208,
+            true
+          ],
+          [
+            1993,
+            "莒光乡",
+            "invalid_votes",
+            26,
+            26,
+            true
+          ],
+          [
+            1993,
+            "莒光乡",
+            "registered_voters",
+            369,
+            369,
+            true
+          ],
+          [
+            1993,
+            "莒光乡",
+            "ballots_cast",
+            234,
+            234,
+            true
+          ],
+          [
+            1993,
+            "东引乡",
+            "candidate:1",
+            285,
+            285,
+            true
+          ],
+          [
+            1993,
+            "东引乡",
+            "valid_votes",
+            285,
+            285,
+            true
+          ],
+          [
+            1993,
+            "东引乡",
+            "invalid_votes",
+            16,
+            16,
+            true
+          ],
+          [
+            1993,
+            "东引乡",
+            "registered_voters",
+            425,
+            425,
+            true
+          ],
+          [
+            1993,
+            "东引乡",
+            "ballots_cast",
+            301,
+            301,
+            true
+          ],
+          [
+            1993,
+            "",
+            "candidate:1",
+            2001,
+            2001,
+            true
+          ],
+          [
+            1993,
+            "",
+            "valid_votes",
+            2001,
+            2001,
+            true
+          ],
+          [
+            1993,
+            "",
+            "invalid_votes",
+            284,
+            284,
+            true
+          ],
+          [
+            1993,
+            "",
+            "registered_voters",
+            3515,
+            3515,
+            true
+          ],
+          [
+            1993,
+            "",
+            "ballots_cast",
+            2285,
+            2285,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "candidate:1",
+            1380,
+            1380,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "candidate:2",
+            922,
+            922,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "valid_votes",
+            2302,
+            2302,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "invalid_votes",
+            47,
+            47,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "registered_voters",
+            2891,
+            2891,
+            true
+          ],
+          [
+            1997,
+            "南竿乡",
+            "ballots_cast",
+            2349,
+            2349,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "candidate:1",
+            427,
+            427,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "candidate:2",
+            241,
+            241,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "valid_votes",
+            668,
+            668,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "invalid_votes",
+            13,
+            13,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "registered_voters",
+            946,
+            946,
+            true
+          ],
+          [
+            1997,
+            "北竿乡",
+            "ballots_cast",
+            681,
+            681,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "candidate:1",
+            191,
+            191,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "candidate:2",
+            159,
+            159,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "valid_votes",
+            350,
+            350,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "invalid_votes",
+            8,
+            8,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "registered_voters",
+            573,
+            573,
+            true
+          ],
+          [
+            1997,
+            "莒光乡",
+            "ballots_cast",
+            358,
+            358,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "candidate:1",
+            248,
+            248,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "candidate:2",
+            114,
+            114,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "valid_votes",
+            362,
+            362,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "invalid_votes",
+            6,
+            6,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "registered_voters",
+            486,
+            486,
+            true
+          ],
+          [
+            1997,
+            "东引乡",
+            "ballots_cast",
+            368,
+            368,
+            true
+          ],
+          [
+            1997,
+            "",
+            "candidate:1",
+            2246,
+            2246,
+            true
+          ],
+          [
+            1997,
+            "",
+            "candidate:2",
+            1436,
+            1436,
+            true
+          ],
+          [
+            1997,
+            "",
+            "valid_votes",
+            3682,
+            3682,
+            true
+          ],
+          [
+            1997,
+            "",
+            "invalid_votes",
+            74,
+            74,
+            true
+          ],
+          [
+            1997,
+            "",
+            "registered_voters",
+            4896,
+            4896,
+            true
+          ],
+          [
+            1997,
+            "",
+            "ballots_cast",
+            3756,
+            3756,
+            true
+          ]
+        ]
+      },
+      "limitations": [
+        "1989 local 4 candidate county subtotals derive from town rows not distinct formal fields; local valid_votes/invalid_votes remain null explicitly rather than promoting 2065/36 inferred from candidate-vote sum.",
+        "1993 1977 printed elector variant retained distinct; existing 1997 verified same precinct/county remainder. 54/55 numeric exact, 1 documented mismatch. 1993/1997 extra unused ballot figures not formal target."
+      ]
+    },
+    {
+      "number": 129,
+      "status": "actual 4 prior incumbent values adopted and 8 old assertions match current regular/early data",
+      "actual": {
+        "juguang1990": {
+          "town": "莒光乡",
+          "candidates": [
+            {
+              "number": null,
+              "name": "曹爾思",
+              "gender": "男",
+              "genderSource": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+              "genderEvidenceReport": "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+              "nomination_as_printed": null,
+              "votes": 180,
+              "elected": true,
+              "incumbent": false,
+              "unknownNumberEvidence": true,
+              "pdf_page": 41,
+              "share": 59.01639344262295,
+              "statistics": {
+                "registered_voters": null,
+                "ballots_cast": null,
+                "valid_votes": 305,
+                "invalid_votes": null
+              },
+              "registeredVotersSource": null,
+              "source": "https://board.matsu.idv.tw/board_view.php?board=142&link=69962&pid=69962&start=28",
+              "incumbentSource": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317"
+            },
+            {
+              "number": null,
+              "name": "陳樂團",
+              "gender": "男",
+              "genderSource": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+              "genderEvidenceReport": "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+              "nomination_as_printed": null,
+              "votes": 125,
+              "elected": false,
+              "incumbent": true,
+              "unknownNumberEvidence": true,
+              "pdf_page": 41,
+              "share": 40.98360655737705,
+              "statistics": {
+                "registered_voters": null,
+                "ballots_cast": null,
+                "valid_votes": 305,
+                "invalid_votes": null
+              },
+              "registeredVotersSource": null,
+              "source": "https://board.matsu.idv.tw/board_view.php?board=142&link=69962&pid=69962&start=28",
+              "incumbentSource": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317"
+            }
+          ]
+        },
+        "year1998": {
+          "y": 1998,
+          "cs": [
+            [
+              "1998-township:连江县:regional:南竿乡:1",
+              "陳瑄健",
+              false,
+              null,
+              null
+            ],
+            [
+              "1998-township:连江县:regional:南竿乡:2",
+              "陳秀華",
+              false,
+              null,
+              null
+            ],
+            [
+              "1998-township:连江县:regional:北竿乡:1",
+              "黃啟忠",
+              false,
+              null,
+              null
+            ],
+            [
+              "1998-township:连江县:regional:北竿乡:2",
+              "王朝生",
+              false,
+              null,
+              null
+            ],
+            [
+              "1998-township:连江县:regional:莒光乡:1",
+              "姜繼興",
+              false,
+              null,
+              null
+            ],
+            [
+              "1998-township:连江县:regional:莒光乡:2",
+              "王大捷",
+              true,
+              false,
+              {
+                "source_url": "https://www.chukuang.gov.tw/Chhtml/Detail/2579?mcid=52317",
+                "source_locator": "第八节莒光乡公所，第五届任期",
+                "corroboration_url": null,
+                "source_report": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+                "source_head": "7bcbe71a47acbb288f581e7828d2082a1934fc2b",
+                "method": "official_continuous_term_contains_polling_date",
+                "election_date": "1998-01-24",
+                "term_start": "1994-03-01",
+                "term_end": "1998-02-28",
+                "note": "公所明确任期跨投票日；旧中选会布尔值保留，三源同口径仍待核；同机构传略非独立第二源。"
+              }
+            ],
+            [
+              "1998-township:连江县:regional:东引乡:1",
+              "林日福",
+              true,
+              false,
+              {
+                "source_url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270",
+                "source_report": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json",
+                "corroboration_url": "https://client.matsu.idv.tw/literature/matsunews/1997_12.pdf#page=30",
+                "method": "contemporary_officeholder_and_term_crosscheck",
+                "election_date": "1998-01-24",
+                "note": "乡公所历任表记1994-03-01至2001-06-20连续任职，覆盖投票日",
+                "limitation": "主聊天重阅官方连续任期表"
+              }
+            ]
+          ],
+          "rs": [
+            [
+              "南竿乡",
+              "陈瑄健",
+              false,
+              1105
+            ],
+            [
+              "南竿乡",
+              "陈秀华",
+              false,
+              1213
+            ],
+            [
+              "北竿乡",
+              "黄启忠",
+              false,
+              452
+            ],
+            [
+              "北竿乡",
+              "王朝生",
+              false,
+              576
+            ],
+            [
+              "莒光乡",
+              "姜继兴",
+              false,
+              450
+            ],
+            [
+              "莒光乡",
+              "王大捷",
+              true,
+              380
+            ],
+            [
+              "东引乡",
+              "林日福",
+              true,
+              328
+            ]
+          ]
+        },
+        "year2002": {
+          "y": 2002,
+          "cs": [
+            [
+              "2002-township:连江县:regional:南竿乡:1",
+              "陳志銘",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:南竿乡:2",
+              "林慶官",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:南竿乡:3",
+              "林樹清",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:北竿乡:1",
+              "王朝生",
+              true,
+              false,
+              {
+                "source_url": "https://www.beigan.gov.tw/Chhtml/content/2199",
+                "source_locator": "历任乡长王朝生条",
+                "corroboration_url": "https://www.beigan.gov.tw/chhtml/Detail/2347?mcid=32449",
+                "source_report": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+                "source_head": "7bcbe71a47acbb288f581e7828d2082a1934fc2b",
+                "method": "official_continuous_term_contains_polling_date",
+                "election_date": "2002-01-26",
+                "term_start": "1998-03-01",
+                "term_end": "2006-03-01",
+                "note": "公所明确任期跨投票日；旧中选会布尔值保留，三源同口径仍待核；同机构传略非独立第二源。"
+              }
+            ],
+            [
+              "2002-township:连江县:regional:莒光乡:1",
+              "陳宜道",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:莒光乡:2",
+              "王大捷",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:东引乡:1",
+              "林光東",
+              false,
+              null,
+              null
+            ],
+            [
+              "2002-township:连江县:regional:东引乡:2",
+              "陳寶銘",
+              false,
+              null,
+              null
+            ]
+          ],
+          "rs": [
+            [
+              "南竿乡",
+              "陈志铭",
+              false,
+              853
+            ],
+            [
+              "南竿乡",
+              "林庆官",
+              false,
+              688
+            ],
+            [
+              "南竿乡",
+              "林树清",
+              false,
+              1165
+            ],
+            [
+              "北竿乡",
+              "王朝生",
+              true,
+              450
+            ],
+            [
+              "莒光乡",
+              "陈宜道",
+              false,
+              140
+            ],
+            [
+              "莒光乡",
+              "王大捷",
+              false,
+              265
+            ],
+            [
+              "东引乡",
+              "林光东",
+              false,
+              123
+            ],
+            [
+              "东引乡",
+              "陈宝铭",
+              false,
+              335
+            ]
+          ]
+        },
+        "freshOfficialAttempts": [
+          [
+            "nangan",
+            "https://www.nankan.gov.tw/chhtml/content/2173",
+            "HTTP Error 503: Service Unavailable"
+          ],
+          [
+            "beigan",
+            "https://www.beigan.gov.tw/chhtml/Detail/2347?mcid=32449",
+            "<urlopen error timed out>"
+          ],
+          [
+            "beigan_terms",
+            "https://www.beigan.gov.tw/Chhtml/content/2199",
+            "<urlopen error timed out>"
+          ],
+          [
+            "juguang",
+            "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+            "HTTP Error 503: Service Unavailable"
+          ],
+          [
+            "dongyin",
+            "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270",
+            "HTTP Error 503: Service Unavailable"
+          ],
+          [
+            "acting_corroboration",
+            "https://www.matsu.idv.tw/print.php?f=1&p=1&t=71704",
+            200,
+            4818,
+            "2036e7514d23f008c408e072b06410a6e9ae22661a28a24121fc48ea64c0feaf",
+            {
+              "王大捷": [
+                "秀平同額選舉，幾乎等於篤定當選。 北竿鄉由現任鄉長周瑞國與鄉代表陳如嵐相爭，2人均勤走基層，實力在伯仲之間。 莒光鄉的選情，熟悉地方歷史與選情的人士形容，是這次4鄉選舉中最難預料的，西莒村出身的前鄉長王大捷首次當選鄉長後，競選連任時輸給姜繼興，捲土重來後又再當選，但93年時於任內因幽靈人口案被判刑及褫奪公權1年，並遭到解職處分。 由於當時鄉長任期剩不到2年，縣長陳雪生派東莒出身的機要柯玉官代理鄉長，代理任期屆滿後，獲陳雪生支持參選本屆鄉長並順利當選，這次積極尋求連任，與第3次參選鄉",
+                "案被判刑及褫奪公權1年，並遭到解職處分。 由於當時鄉長任期剩不到2年，縣長陳雪生派東莒出身的機要柯玉官代理鄉長，代理任期屆滿後，獲陳雪生支持參選本屆鄉長並順利當選，這次積極尋求連任，與第3次參選鄉長的王大捷對壘，形成東莒、西莒兩村的戰爭。 東引鄉由現任鄉長國民黨籍馮印樂，與馬祖日報資深記者無黨籍的陳其敏較勁，2人是國小到國中的同班同學，馮印樂競選、擔任鄉代會主席時，陳其敏還曾是馮的文膽，但馮印樂選上本屆鄉長後，陳對馮的部分作風頗有意見，2人漸行漸遠，這次同台角逐鄉長，形成「同學鬩牆"
+              ],
+              "姜繼興": [
+                "竿鄉由現任鄉長周瑞國與鄉代表陳如嵐相爭，2人均勤走基層，實力在伯仲之間。 莒光鄉的選情，熟悉地方歷史與選情的人士形容，是這次4鄉選舉中最難預料的，西莒村出身的前鄉長王大捷首次當選鄉長後，競選連任時輸給姜繼興，捲土重來後又再當選，但93年時於任內因幽靈人口案被判刑及褫奪公權1年，並遭到解職處分。 由於當時鄉長任期剩不到2年，縣長陳雪生派東莒出身的機要柯玉官代理鄉長，代理任期屆滿後，獲陳雪生支持參選本屆鄉長並順利當選，這次積極尋求連任，與第3次參選鄉長的王大捷對壘，形成東莒、西莒兩村的"
+              ],
+              "柯玉官": [
+                "村出身的前鄉長王大捷首次當選鄉長後，競選連任時輸給姜繼興，捲土重來後又再當選，但93年時於任內因幽靈人口案被判刑及褫奪公權1年，並遭到解職處分。 由於當時鄉長任期剩不到2年，縣長陳雪生派東莒出身的機要柯玉官代理鄉長，代理任期屆滿後，獲陳雪生支持參選本屆鄉長並順利當選，這次積極尋求連任，與第3次參選鄉長的王大捷對壘，形成東莒、西莒兩村的戰爭。 東引鄉由現任鄉長國民黨籍馮印樂，與馬祖日報資深記者無黨籍的陳其敏較勁，2人是國小到國中的同班同學，馮印樂競選、擔任鄉代會主席時，陳其敏還曾是馮"
+              ]
+            }
+          ]
+        ]
+      },
+      "limitations": [
+        "Prior official source excerpt bytes retained exact but fresh 5 government pages failed; only subsequent retrospective news accessible, not equivalent official tenure source hash. Original false preserved for two runtime corrections; no new appointment or tenure classification, all genuine unresolved 1990/1998/2002 tasks preserved.",
+        "No additional election created for 2001/2004/2005 acting appointments. 1998 separate Dongyin Lin Rif u independently adjudicated outside this original PR scope."
+      ]
+    },
+    {
+      "number": 149,
+      "status": "actual historical legal text scope and dates used; 1999 published turnout corroborates existing computed rate, three gender values match stronger sources",
+      "actual": {
+        "records": [
+          {
+            "date": "1993-10-02",
+            "county": "臺中縣",
+            "district": "第三選舉區",
+            "seats": 2,
+            "statistics": {
+              "registered_voters": null,
+              "ballots_cast": null,
+              "valid_votes": null,
+              "invalid_votes": null
+            },
+            "candidates": [
+              {
+                "number": null,
+                "name": "蘇秀姃",
+                "party": "中國國民黨",
+                "gender": "女",
+                "incumbent": null,
+                "votes": 36278,
+                "elected": true
+              },
+              {
+                "number": null,
+                "name": "周家齊",
+                "party": "民主進步黨",
+                "gender": "男",
+                "incumbent": null,
+                "votes": 34566,
+                "elected": true
+              }
+            ],
+            "sources": [
+              "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選",
+              "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+              "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+              "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+              "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html#page=1"
+            ],
+            "verification": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+            "winnerNotice": {
+              "date": "1993-10-09",
+              "number": "八十二中選二字第四八六三五號",
+              "publication": "《司法院公報》第35卷第11期，印刷第37页",
+              "sha256": "b5092cb603edbbbf1134a59c993c24b6cd8ac9f13e2a14b5d917e1e2e610662d"
+            },
+            "towns": [
+              "沙鹿鎮",
+              "龍井鄉",
+              "大肚鄉",
+              "烏日鄉",
+              "梧棲鎮",
+              "清水鎮"
+            ],
+            "townVotes": null,
+            "rosterComplete": false,
+            "evidenceReport": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+            "townsVerification": "same-term-official-regular-scope-linked-by-original-byelection-district-id; not a precinct plan",
+            "townsEvidence": {
+              "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+              "printedPage": 22,
+              "pdfPage": 2,
+              "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+              "geometryVerified": false,
+              "report": "sources/history-expansion/research/1993-taichung-na-d3-registration-scope/evidence.json"
+            },
+            "registrationNotice": {
+              "date": "1993-08-30",
+              "number": "八十二中選二字第四八一四一號",
+              "opens": "1993-09-02",
+              "closes": "1993-09-06",
+              "source": "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html#page=1",
+              "printedPage": 23,
+              "sha256": "fafb0fa0c1e36804cfafcbffac90131a5f0bbecc47dae47e61ab5e0f54e1df24"
+            },
+            "id": "1993-10-02|臺中縣|第三選舉區",
+            "office": "national-assembly",
+            "year": 1993,
+            "tickets": "pending",
+            "town": "pending",
+            "sourceReview": "pending",
+            "archiveOnly": true
+          },
+          {
+            "date": "1999-03-27",
+            "county": "臺南市",
+            "district": "第一選舉區",
+            "seats": 2,
+            "statistics": {
+              "registered_voters": 272754,
+              "ballots_cast": 48131,
+              "valid_votes": 47608,
+              "invalid_votes": 523
+            },
+            "candidates": [
+              {
+                "number": 1,
+                "name": "褚顯明",
+                "party": "中國國民黨",
+                "votes": 19852,
+                "elected": true,
+                "gender": "男",
+                "incumbent": null,
+                "genderEvidence": {
+                  "researchPR": 562,
+                  "method": "cross-election official archive unique exact name and same county; not 1999 registration",
+                  "referenceFile": "assets/history-local-1998.json",
+                  "referenceId": "1998-council:台南市:regional:第2选举区:11",
+                  "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+                  "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+                }
+              },
+              {
+                "number": 2,
+                "name": "錢林慧君",
+                "party": "無",
+                "votes": 11562,
+                "elected": true,
+                "gender": "女",
+                "incumbent": null,
+                "affiliation": "建國黨",
+                "genderEvidence": {
+                  "researchPR": 562,
+                  "method": "cross-election official archive unique exact name and same county; not 1999 registration",
+                  "referenceFile": "assets/history-local-1998.json",
+                  "referenceId": "1998-council:台南市:regional:第3选举区:2",
+                  "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+                  "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+                }
+              },
+              {
+                "number": 3,
+                "name": "蔡啟新",
+                "party": "民主進步黨",
+                "votes": 10408,
+                "elected": false,
+                "gender": "男",
+                "incumbent": null,
+                "genderEvidence": {
+                  "researchPR": 562,
+                  "method": "cross-election official archive unique exact name and same county; not 1999 registration",
+                  "referenceFile": "assets/history-local-1998.json",
+                  "referenceId": "1998-council:台南市:regional:第4选举区:9",
+                  "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+                  "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+                }
+              },
+              {
+                "number": 4,
+                "name": "蔣月琴",
+                "party": "民主進步黨",
+                "votes": 5786,
+                "elected": false,
+                "gender": "女",
+                "incumbent": null,
+                "genderEvidence": {
+                  "method": "cross-election documented gender and corroborated identity; not original by-election registration",
+                  "source": "https://hre.pro.edu.tw/experts/223",
+                  "report": "sources/history-expansion/research/1998-1999-assembly-byelection-gender-followup/evidence.json",
+                  "references": [
+                    {
+                      "file": "assets/history-national-assembly-2005.json",
+                      "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+                      "group": "台灣團結聯盟",
+                      "rank": 42,
+                      "gender": "女"
+                    }
+                  ],
+                  "corroboration": [
+                    "https://ws.tycg.gov.tw/Download.ashx?n=MjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvODAvUmVsRmlsZS8xMTU3My85NjA4NjQvMjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D#page=2",
+                    "https://enews.url.com.tw/enews/33176",
+                    "https://msntw.com/1328/",
+                    "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=2"
+                  ]
+                }
+              }
+            ],
+            "sources": [
+              "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
+              "https://zh.wikipedia.org/wiki/1999年中華民國國民大會代表缺額補選",
+              "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=10",
+              "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7",
+              "https://hre.pro.edu.tw/experts/223",
+              "https://ws.tycg.gov.tw/Download.ashx?n=MjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvODAvUmVsRmlsZS8xMTU3My85NjA4NjQvMjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D#page=2",
+              "https://enews.url.com.tw/enews/33176",
+              "https://msntw.com/1328/",
+              "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=2"
+            ],
+            "verification": "official-votes-and-winners; other-fields-secondary",
+            "towns": [
+              "東區",
+              "南區",
+              "中區",
+              "安平區"
+            ],
+            "townVotes": null,
+            "townsVerification": "official-meeting-text-crosschecked; historical administrative scope only",
+            "scopeEvidence": {
+              "sources": [
+                "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=10",
+                "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7"
+              ],
+              "report": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json",
+              "method": "two official meeting texts independently reread; screenshots unavailable",
+              "boundaryGeometryVerified": false
+            },
+            "id": "1999-03-27|臺南市|第一選舉區",
+            "office": "national-assembly",
+            "year": 1999,
+            "tickets": "verified",
+            "town": "pending",
+            "sourceReview": "pending",
+            "archiveOnly": true
+          }
+        ],
+        "computed1999TurnoutPercent": 17.65,
+        "officialSourceLiteral": "一七點六五",
+        "priorOcr": "一點六五",
+        "scope": {
+          "1993": "six towns same-term official scope by current separately adopted notice source; complete票表/town stats not obtained",
+          "1999": "4 historic districts, 中區 not modern 中西區; map legal geometry false and town return pending"
+        },
+        "threeCrosscheckedGender": [
+          [
+            "褚顯明",
+            "男"
+          ],
+          [
+            "錢林慧君",
+            "女"
+          ],
+          [
+            "蔣月琴",
+            "女"
+          ]
+        ],
+        "laterFourthGender": [
+          "蔡啟新",
+          "男"
+        ]
+      },
+      "limitations": [
+        "1993 official chronology Aug20 initial announcement exists as original source evidence only; registration Aug30 distinct. 1999 original printed turnout rate crosscheck not independent certification of the two existing counts. No new formal票、field、legal boundary, no forced adoption of additional provenance link.",
+        "Existing #563 three archive holds remain relevant. Additional 1999 town returns, source review, four incumbent values and exact geometry are archival residuals, not fabricated generated four-list keys."
+      ]
+    }
+  ],
+  "retainedTaskKeys": {
+    "actualGenerated": {
+      "109": [
+        "a6f9625de49d78815c2eb89a",
+        "b2f6788ea8d15adce6974916"
+      ],
+      "116": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets",
+        "village:by:council:2004-07-17:高雄市:indigenous",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "122": [
+        "7cad37e4c90bc681b7de54e1",
+        "d7b54ec5eb5cbc259aa2ef97",
+        "12095af996a4284d6369e8ec",
+        "631b5eab73bc14502c9a57f5",
+        "6f8ac86b7a328a79889944af",
+        "7ece053d5bf8ca488e701da6",
+        "862ce54029744ed7a848be29",
+        "9e778833992f68fcc5ee8541",
+        "c07481fb5f5783136797355b",
+        "e228b513d37e952074b78651",
+        "f3dbda22e42e712b43a3cf48",
+        "fca598ed5b3ab14e5ae31bd5",
+        "15fbb3439a4cb22de7424b0c",
+        "9a8bd1c6496ce30739362625"
+      ],
+      "129": [
+        "08a3d24e06238d38852a4ef1",
+        "9ef958511ae518502af526bb",
+        "ffef09cec1fd767bf45f074f",
+        "011b802a1ed91fad8e1867ec",
+        "1f303bc38f543271e264c252",
+        "4be0694f8608c1ee74395b6e",
+        "5387dda661b87b11d986373a",
+        "5cd67b62bcb5cc058d55fa28",
+        "6442f784eadc269c976d37ee",
+        "a6d25390dd8a3f95651963ce",
+        "c1a00f5b887eda744fb07e0b",
+        "eaf915845a7750cc82c41640",
+        "17a509c1d888ce37535b7a18",
+        "59378e2b9e8e25ee99897b15",
+        "a4c0af5730b8d788ec1524ef",
+        "2ea97e6437e9ba229f981d90",
+        "63bf1549673d2d7a196928fe",
+        "d06510355ee861cc076b23ee"
+      ]
+    },
+    "actualTotal": 44,
+    "baseCore": "8656e257f48116f81cb9e059255f7b06dba1e3df",
+    "baseBy": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "baseVillageBy": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "archiveOnly": {
+      "number": 149,
+      "keys": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:town pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:incumbent 0/4 and exact geometry unresolved (archive scope)"
+      ],
+      "generatedTaskCount": 0
+    }
+  },
+  "counters": {
+    "originalFilesExact": 26,
+    "livePublicExact": 14,
+    "directOriginalSourceHashExact": 12,
+    "directOriginalSourceHashUnmatched": 1,
+    "actualClosedProofs": 5,
+    "netNewFormalFields": 0,
+    "netNewMapLinks": 0,
+    "netTaskReduction": 0
+  },
+  "limitations": [
+    "Fresh external original PDF/HTML exact byte fingerprints, not a claim that every original page was freshly visually re-transcribed; original locator and existing evidence replay used for precise fields.",
+    "No current ledger renewal, no branch references, no publication. Future generated tasks must be rechecked against current actual main. #149 archive-only residuals not included in generated count.",
+    "Direct official 129 pages unavailable in this round; retained original excerpt and current source usage proof distinguished from fresh office-source retrieval."
+  ]
+}

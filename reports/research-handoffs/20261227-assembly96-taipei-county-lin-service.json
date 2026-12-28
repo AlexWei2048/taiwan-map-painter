@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "electionDate": "1996-03-23",
+  "electorate": "regional",
+  "historicalCounty": "臺北縣",
+  "fixedParent": "b74cd030046441571f9e826ed203dc5bade6e0de",
+  "records": [
+    {
+      "districtCode": "03|001|02",
+      "number": 4,
+      "name": "林鴻池",
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 53516,
+      "elected": true,
+      "rawIncumbent": false,
+      "priorEffectiveIncumbent": null,
+      "nccuRaw": "N",
+      "proposedIncumbent": true,
+      "originalOccupation": "公共服務",
+      "originalExperience": "國民大會代表、憲法起草小組委員",
+      "locator": "PDF p.1 下半版第二選區候選人 #4 經歷欄（由右向左，300%复阅）",
+      "birthYearVariant": "政大逐人1956，与官方后出履历及报名年龄存在异文；不裁出生年"
+    }
+  ],
+  "document": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/01%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+    "sha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+    "bytes": 8705075,
+    "page": 1,
+    "visualInspection": true
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+    "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+    "bytes": 224567,
+    "raw": "N",
+    "votes": 53516,
+    "rate": "21.59%",
+    "relation": "现任N异文保留，不覆盖"
+  },
+  "cecMirror": {
+    "url": "https://raw.githubusercontent.com/MISNUK/CECDataSet/master/data/1996_%E7%AC%AC03%E5%B1%86%E5%8D%80%E5%9F%9F%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89/RawData/elcand.csv",
+    "sha256": "3f38836b9424acfa53a08a59fd14bb58b8f88c96c12f0e9c268b75f29e11accf",
+    "blobSHA": "64d71ed196b6a9d314c141b74f13becf5600fafe",
+    "bytes": 22877,
+    "row": "03,001,02,000,0000,4,林鴻池,1,1,044,99,  ,  ,N,*,",
+    "rawIncumbent": "N"
+  },
+  "taiwanVotes": {
+    "url": "https://taiwanvotes.tw/download/",
+    "status": "公开下载目录未列国大代表，不计独立第三源"
+  },
+  "legislativeBiography": {
+    "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1593",
+    "text": "第2、3屆國大代表"
+  },
+  "participant": {
+    "url": "https://n.yam.com/Article/20150313913339",
+    "date": "2015-03-13",
+    "source": "中央社",
+    "text": "本人受訪表示從政24年、歷經2屆國民大會代表、2屆板橋市長和3屆立委選舉"
+  },
+  "officialArchive": {
+    "url": "https://aa.archives.gov.tw/ELK/SearchDetailed?SystemID=MDAwMDM2MjgzNQ%3D%3D",
+    "date": "1994-08-08",
+    "archiveId": "A100000000A/0083/511/1/1-6/081",
+    "text": "第二屆國民大會第四次臨時會，林代表鴻池等四十九人提案，一般提案287號"
+  },
+  "termStart": {
+    "url": "https://www.president.gov.tw/Page/294/40726",
+    "gazette": 5403,
+    "article": 5,
+    "date": "1991-05-01",
+    "termStart": "1992-01-01"
+  },
+  "termEnd": {
+    "url": "https://www.president.gov.tw/Page/294/40712",
+    "gazette": 5903,
+    "date": "1994-08-01",
+    "termEnd": "1996-05-19",
+    "thirdTermStart": "1996-05-20",
+    "text": "第二屆國民大會代表任期至中華民國八十五年五月十九日止"
+  },
+  "retainedTasks": [
+    "016cdcaf2c9acd8e91f423ed",
+    "702a8e45c208df2f8733893f",
+    "2a65222ba787ac3010ba7344"
+  ],
+  "scope": "One existing candidate incumbent field null→true; existing county/district/town values and all votes/recommendations/winners unchanged. Preserve all source discrepancies and remaining identity tasks."
+}

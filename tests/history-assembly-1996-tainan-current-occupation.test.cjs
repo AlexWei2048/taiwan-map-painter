@@ -5,7 +5,7 @@ const read=p=>JSON.parse(readFileSync(join(__dirname,'..',p),'utf8'));
 const load=async()=>{A.clearPending();return A.load(async p=>({ok:true,json:async()=>read(p)}));};
 const id='national-assembly:1996:regional:03|021|01:5';
 test('1996 original Tainan city current-occupation proof resolves exactly one candidate and five display rows',async()=>{
- const b=await load(),raw=JSON.stringify(b.regional),old=b.incumbentEvidence.slice(0,12),before=A.workspaceSnapshot({...b,incumbentEvidence:old}),after=A.workspaceSnapshot(b);
+ const b=await load();b.incumbentEvidence=b.incumbentEvidence.slice(0,13);const raw=JSON.stringify(b.regional),old=b.incumbentEvidence.slice(0,12),before=A.workspaceSnapshot({...b,incumbentEvidence:old}),after=A.workspaceSnapshot(b);
  assert.equal(A.incumbentAdjudications(b.regional,b.incumbentEvidence).size,43);
  assert.deepEqual(new Map([...A.incumbentAdjudications(b.regional,b.incumbentEvidence)].filter(([k])=>k!=='03|021|01:5')),A.incumbentAdjudications(b.regional,old));
  assert.deepEqual(A.nonIncumbentAdjudications(b.regional,b.incumbentEvidence),A.nonIncumbentAdjudications(b.regional,old));

@@ -1343,3 +1343,13 @@ test('Verified archive by-election maps export the shared calibrated furniture i
  assert.deepEqual(await g.evaluate(n=>({view:n.getAttribute('viewBox'),length:n.querySelector('[data-decoration="scale-bar"]').dataset.length})),live);
  await p.locator('#historyCoverageMatrix button[aria-label^="所有县市 1996"]').click();await detail.getByText('跨县市票种：法定范围原件待核，不绘制推定边界或地方席次。',{exact:true}).waitFor();assert.equal(await detail.getByRole('button',{name:'导出 SVG',exact:true}).count(),0);assert.equal(await detail.getByRole('button',{name:'导出 PNG',exact:true}).count(),0);assert.equal(await detail.getByRole('button',{name:'导出 PDF',exact:true}).count(),0);assert.deepEqual(errors,[]);
 });
+
+test('Archived 1993 official winner CSV matches its page and 1990 witness is not a formal result',{timeout:90000},async t=>{
+ const b=await chromium.launch({headless:true});t.after(()=>b.close());const p=await b.newPage({viewport:{width:1280,height:900}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/2026');await p.locator('#historyCoverageOpen').click();await p.selectOption('#historyCoverageOffice','national-assembly');await p.selectOption('#historyCoverageNature','by-election');
+ const d=p.locator('#historyCoverageDetail');await p.locator('#historyCoverageMatrix button[aria-label^="所有县市 1993"]').click();await d.getByText('两名当选者得票已据正式公告核对；完整候选人票表及投票统计待补。',{exact:true}).waitFor();
+ const rows=d.locator('table.history-candidate-table tbody tr');assert.equal(await rows.count(),2);assert.equal(await rows.locator('img[alt="当选"]').count(),2);
+ const [csv]=await Promise.all([p.waitForEvent('download'),d.getByRole('button',{name:'导出候选人 CSV',exact:true}).click()]);const lines=(await readFile(await csv.path(),'utf8')).replace(/^\uFEFF/,'').trim().split(/\r?\n/).map(s=>s.replace(/^"|"$/g,'').split('","')),h=lines[0];
+ assert.deepEqual(lines.slice(1).map(c=>[c[h.indexOf('政党核验')],c[h.indexOf('得票数')],c[h.indexOf('号次')],c[h.indexOf('得票率（%）')],c[h.indexOf('已核当选')]]),[['按现有证据收录','36278','','','是'],['按现有证据收录','34566','','','是']]);
+ await p.locator('#historyCoverageMatrix button[aria-label^="所有县市 1990"]').click();const witness=d.locator('[data-assembly-reported-witness="true"]');await witness.waitFor();assert.match(await witness.innerText(),/陈[濬浚]全.*报载党别：中国国民党/);assert.match(await witness.innerText(),/不等于正式当选公告或推荐/);assert.match(await witness.innerText(),/日标17.*投票日6月16日/);assert.match(await d.innerText(),/应选席次待核/);assert.doesNotMatch(await d.innerText(),/应选 null 席/);assert.equal(await d.locator('table.history-candidate-table tbody tr').count(),0);assert.equal(await d.locator('img[alt="当选"]').count(),0);assert.deepEqual(errors,[]);
+});
