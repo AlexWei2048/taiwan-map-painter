@@ -756,9 +756,11 @@ function detailPicker(side,key,title,items,reset=[]){
 }
 function searchableResults(head,rows,stem,voteIndex,fields){
  const tools=el('div',undefined,'observation-toolbar'),body=el('div'),count=el('span',undefined,'data-help');
+ body.style.minWidth='0';
  const query=inputControl(tools,'筛选明细','','地区、姓名或党别',draw);
  query.type='search';
  const order=control(tools,'显示顺序',[['original','原表顺序'],['desc','得票从高到低'],['asc','得票从低到高']],'original',draw);
+ order.setAttribute('aria-label','显示顺序');
  const search=rows.map(row=>fields.map(k=>row[k]??'').join(' ').toLowerCase());
  count.setAttribute('role','status');tools.append(count);host.append(tools,body);
  function draw(){
