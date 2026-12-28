@@ -17,3 +17,30 @@ test('61 historical council maps preserve every prior match and all original tow
   const id=Object.keys(q.rows)[0],bad=structuredClone(s);bad.units.find(u=>u.id===id).votes[0][1]++;a.deepEqual(V.shardGeometrySelection(g,bad),po);a.deepEqual([...V.shardReferenceMatches(bad,fn)],[...mo]);a.equal(R.reconcile(bad).issues[0].field,'mc2005_council_reference');const badshape=structuredClone(fn);badshape.at(-1).d+='Z';a.deepEqual([...V.shardReferenceMatches(s,badshape)],[...mo]);a.equal(R.reconcile({...s,file:'wrong.json'}).issues[0].field,'mc2005_council_reference');}
  a.equal(total,61);a.match(P.heldToufen,/29.*31/);
 });
+
+test('all five Miaoli/Changhua 2005 council shards retain production evaluation; older indigenous evidence replays exact original regional bytes',()=>{
+ const path=require('node:path'),reviews=read('sources/villages/accepted-scope-reviews.json').scopes;
+ const cases=[['regional','10005',256,3381,167,277,0,17],['regional','10007',588,6919,482,385,0,26],['plains','10005',42,84,11,10,8,3],['plains','10007',281,1405,136,55,44,11],['mountain','10005',35,70,8,8,4,2]];
+ for(const [ballot,cc,units,cells,matched,checks,pending,townCount] of cases){
+  const file='assets/village-elections/2005-council-'+ballot+'/'+cc+'.json',s=read(file),plan=V.shardGeometrySelection(g,s),features=plan.files.flatMap(read).filter(f=>f.county===s.county),matches=V.shardReferenceMatches(s,features),combined=V.shardCombinedReferences(s,features);
+  a.deepEqual(V.validate(s),[]);a.equal(plan.exactElectionDayBoundary,false);a.equal(combined.size,0);a.equal(matches.size,matched);
+  const issues=s.units.flatMap(u=>[...(!u.sourceCode?[{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:['official_village_code']}]:[]),...(!matches.has(u.id)?[{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:['reference_geometry_match']}]:[])]);
+  const errors=[],tasks=[...new Set(s.units.map(u=>u.townCode))].map(townCode=>({townCode,town:s.units.find(u=>u.townCode===townCode).town,fields:[]}));
+  const result=E.evaluate({...s,file},{issues},tasks,errors,reviews['2005-council-'+ballot+':'+cc]);
+  a.deepEqual(errors,[]);a.deepEqual([result.units,result.cells,result.checks,result.parentIssues.length,tasks.length,result.exactBoundaries,result.state],[units,cells,checks,pending,townCount,0,'partial']);a.ok(result.parentIssues.every(x=>x.state==='unknown'));a.equal(result.date,'2005-12-03');a.equal(result.countyCode,cc);
+ }
+ // The historical indigenous cross-check still pins the *old* regional bytes.
+ // Independently manipulate a read of that exact physical source, never the old
+ // plains shard or its evidence. No arbitrary current source may pass.
+ const source=path.resolve('assets/village-elections/2005-council-regional/10005.json'),ind=read('assets/village-elections/2005-council-plains/10005.json'),original=byte(source),real=fs.readFileSync,mod=require.resolve('../scripts/village-reconciliation.cjs');
+ for(const mutate of [
+  d=>{d.units[0].votes[0][1]++},
+  d=>{d.miaoliChanghua2005CouncilReference.proofSHA256='0'.repeat(64)},
+  d=>{d.countyCode='10007'}
+ ]){
+  const data=JSON.parse(original);mutate(data);
+  delete require.cache[mod];const fresh=require(mod);
+  fs.readFileSync=function(p,...args){if(path.resolve(String(p))===source)return Buffer.from(JSON.stringify(data)+'\n');return real.call(fs,p,...args)};
+  try{a.throws(()=>fresh.reconcile({...ind,file:'assets/village-elections/2005-council-plains/10005.json'}),/2005 same-day source digest/)}finally{fs.readFileSync=real;delete require.cache[mod]}
+ }
+});

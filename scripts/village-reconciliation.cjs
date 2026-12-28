@@ -474,7 +474,7 @@ function checkedCouncil2005IndRosterReference(s){
  const raw={...s};delete raw.council2005IndRosterReference;if(Object.hasOwn(raw,'file')){if(raw.file!==p.path)return false;delete raw.file;}
  if(hash(JSON.stringify(raw)+'\n')!==p.sourceSha256||Object.keys(s.historicalReferenceScope.unitCodes).length!==p.before||proof.sourcePins.length!==13||proof.exactElectionDayBoundary!==false)return false;
  const geo=read(p.geometryPath,f=>{const b=fs.readFileSync(f);if(hash(b)!==p.geometrySha256)throw Error('2005 indigenous geometry digest');return JSON.parse(b)});
- const byId=new Map(geo.map(x=>[x.id,x])),own=new Map(s.units.map(x=>[x.id,x])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes));
+ const byId=new Map(geo.map(x=>[x.id,x])),own=new Map(s.units.map(x=>[x.id,x])),used=new Set(Object.values(s.historicalReferenceScope.unitCodes));const originalRegionalSources=new Map();
  for(const [uid,r] of Object.entries(p.additions)){
   const u=own.get(uid),g=byId.get(r.mapId),t=proof.usedTownRosters[r.townCode],tp=p.towns[r.townCode];
   if(!u||!g||!t||!tp||t.snapshotHashes.length!==13||new Set(t.snapshotHashes.map(x=>x[1])).size!==1||!t.rawRowsHex[r.mapId]||t.officialRosterCount!==tp.rosterCount||u.unitType!=='village'||u.sourceCode!==null||u.historicalHouseholdVillageCode||u.originalCECRISTownCode!==r.townCode||u.townCode!==r.townCode||u.nameOfficial!==r.nameOfficial||!eq(u.statistics,r.statistics)||u.votes.length!==r.voteCells||s.historicalReferenceScope.unitCodes[uid]||used.has(r.mapId)||g.nameOfficial!==r.nameOfficial||g.townId!==r.townCode||g.townOfficial!==u.townOfficial||g.countyOfficial!==u.countyOfficial||!g.d||!eq(m.mapRows[uid],[r.mapId,r.townCode,u.townOfficial,r.nameOfficial]))return false;
@@ -482,7 +482,19 @@ function checkedCouncil2005IndRosterReference(s){
   if(names.length!==tp.rosterCount||new Set(names).size!==names.length||!r.matchingRows.length)return false;
   for(const a of r.matchingRows){
    const pin=tp.matchedSourceFiles.find(x=>x.path===a.path);if(!pin||a.mapId!==r.mapId)return false;
-   const d=read(pin.path,f=>{const b=fs.readFileSync(f);if(hash(b)!==pin.sha256)throw Error('2005 same-day source digest');return JSON.parse(b)});
+   let d=originalRegionalSources.get(pin.path);
+   if(!d){
+    const b=fs.readFileSync(path.resolve(__dirname,'..',pin.path));
+    if(hash(b)===pin.sha256)d=JSON.parse(b);
+    else {
+     // The later Miaoli/Changhua regional batch adds reference-only geometry.
+     // Reconstruct the older exact source only after verifying the new map proof.
+     const current=JSON.parse(b),old=checkedMC2005CouncilProof(current);
+     if(!old||pin.path!=='assets/village-elections/2005-council-regional/'+current.countyCode+'.json'||!['10005','10007'].includes(current.countyCode)||hash(JSON.stringify(old)+'\n')!==pin.sha256)throw Error('2005 same-day source digest');
+     d=old;
+    }
+    originalRegionalSources.set(pin.path,d);
+   }
    const v=d.units.find(x=>x.id===a.id),vs=d.units.filter(x=>x.townCode===r.townCode&&x.townOfficial===u.townOfficial);
    if(d.electionDate!==s.electionDate||d.countyCode!==s.countyCode||d.ballot!=='regional'||!v||v.unitType!=='village'||v.nameOfficial!==u.nameOfficial||v.townCode!==u.townCode||d.historicalReferenceScope?.unitCodes?.[a.id]!==r.mapId||vs.some(x=>x.unitType!=='village')||!eq(vs.map(x=>x.nameOfficial).sort(),names))return false;
   }
