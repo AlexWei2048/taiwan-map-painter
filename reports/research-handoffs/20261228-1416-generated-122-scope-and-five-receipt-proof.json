@@ -1,0 +1,3328 @@
+{
+  "schemaVersion": 1,
+  "scope": "Latest candidate actual scope replay and generated queue compatibility only; no current-release online assertion",
+  "base": "56079a17c6e0bb85828a597ae13bba19af95cddb",
+  "candidate": "e6d90b86e4dd299ce4152d97db104bf618dd8d05",
+  "generatedHead": "4a04a4bebf8e034b377c4823e246f275ebd93ed2",
+  "baselineLedger": "1e6d3fca99b6d67bb682913a7134b34ebd5666f9",
+  "previousCompatibilityProof": "513d0c6a86bd9a757e2ed145c150c61a3d64ec3b:reports/research-handoffs/20261227-1415-next-110-scope-compatibility-and-five-receipt-keys.json",
+  "counts": {
+    "receipts": 304,
+    "eligible": 140,
+    "affected": 122,
+    "untouched": 18,
+    "staleHeld": 164,
+    "touchedStaleHeld": 131,
+    "newReceipts": 5,
+    "after": 309
+  },
+  "eligibleAffected": [
+    {
+      "number": 347,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 620,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "history-early-seat-map.js",
+          "before": "7d771f87e760131351b82209e80641d483ac044f",
+          "after": "6c2fd7b02b247dfc849250cf58432b11192195cf"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 350,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "history-early-seat-map.js",
+          "before": "7d771f87e760131351b82209e80641d483ac044f",
+          "after": "6c2fd7b02b247dfc849250cf58432b11192195cf"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 203,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 358,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 361,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 363,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "pins": [
+        {
+          "path": "history-assembly-1996.js",
+          "before": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+          "after": "eae12beee18544055d742cbd180a782c38735b03"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 155,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 156,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        },
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "301a597ed15d8de6d4100708109a137ab10298cb",
+          "after": "a5d99e138da60ce585d4798e2131470057ac40a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "before": "b0bbca3ccb8ec80070a0e31b0ac4b735397738a6",
+          "after": "f74161f8e9dcd8c04ec569a202182f1664b66039"
+        }
+      ]
+    }
+  ],
+  "eligibleUntouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    624,
+    627,
+    887,
+    600,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "actualRuntime": {
+    "historical": [
+      {
+        "office": "mayor",
+        "year": 1989,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "national-assembly",
+        "year": 1991,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "township",
+        "year": 1990,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "council",
+        "year": 1990,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "legislative",
+        "year": 1989,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "council",
+        "year": 1989,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "governor",
+        "year": 1994,
+        "eq": true,
+        "changed": [],
+        "old": "core",
+        "new": "core"
+      },
+      {
+        "office": "provincial-council",
+        "year": 1994,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "national-assembly",
+        "year": 1996,
+        "eq": false,
+        "changed": [
+          "新北市／台北县"
+        ],
+        "old": "conflict",
+        "new": "conflict"
+      },
+      {
+        "office": "provincial-council",
+        "year": 1989,
+        "eq": true,
+        "changed": [],
+        "old": "conflict",
+        "new": "conflict"
+      }
+    ],
+    "sourcePins": {
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-coverage.js": "301a597ed15d8de6d4100708109a137ab10298cb",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-assembly-1996.js": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-early-seat-map.js": "7d771f87e760131351b82209e80641d483ac044f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-candidate-archive.js": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|history-national-assembly.js": "d24c10864992af8ce380be981ee98428820251c5",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-coverage.js": "a5d99e138da60ce585d4798e2131470057ac40a9",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-assembly-1996.js": "eae12beee18544055d742cbd180a782c38735b03",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-early-seat-map.js": "6c2fd7b02b247dfc849250cf58432b11192195cf",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-candidate-archive.js": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|history-national-assembly.js": "d24c10864992af8ce380be981ee98428820251c5",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-seat-distribution-staging.json": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-taipei-1991-official.json": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-kaohsiung-1991-official.json": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/history-expansion-national-assembly-1991-roster-inventory.json": "97146f419f5bdb14da3c5f088b8189696529463f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-list-text-review.json": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-seat-distribution-staging.json": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-taipei-1991-official.json": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-kaohsiung-1991-official.json": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/history-expansion-national-assembly-1991-roster-inventory.json": "97146f419f5bdb14da3c5f088b8189696529463f",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-list-text-review.json": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json": "586cf49095a9539633e162c6a498a216eb6d8255",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json": "586cf49095a9539633e162c6a498a216eb6d8255",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json": "766509a8f05f07b75c7313e869ef5753357e4422",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json": "766509a8f05f07b75c7313e869ef5753357e4422",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json": "451c040ebfdccc690337842871951ff9e421f10e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json": "451c040ebfdccc690337842871951ff9e421f10e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json": "db1b77079b91eed686ea785078290cbca0187053",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json": "db1b77079b91eed686ea785078290cbca0187053",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json": "bcf296b3144af580870610347420464edc458024",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json": "bcf296b3144af580870610347420464edc458024",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json": "8b7b5ea171da5a704819870f9d911528336161db",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json": "8b7b5ea171da5a704819870f9d911528336161db",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-city-winner-review.json": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-city-winner-review.json": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-central-winner-review.json": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-central-winner-review.json": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json": "d92da09a962af202f783d67a7f7703e03440a097",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json": "d92da09a962af202f783d67a7f7703e03440a097",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1991-south-winner-review.json": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1991-south-winner-review.json": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261223-lienchiang1991-original-winners.json": "78962a1f158c0b5087501c51a0900cb2971eada8",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261223-lienchiang1991-original-winners.json": "78962a1f158c0b5087501c51a0900cb2971eada8",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json": "1170a05c2235914de3d967a3c8b17d4511053b89",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json": "1170a05c2235914de3d967a3c8b17d4511053b89",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-taipei-city-council/evidence.json": "f91fbda4070452b310257295bcb533721e11ddc5",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/kaohsiung-city-1989-independent-roster.json": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-taipei-city-council/evidence.json": "f91fbda4070452b310257295bcb533721e11ddc5",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/kaohsiung-city-1989-independent-roster.json": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json": "608729707d5082508361881690826094b25cfd4c",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json": "608729707d5082508361881690826094b25cfd4c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-governor-1994.json?v=20261205-town-map-v1": "9a6f4dfbab73f06888c552e2553068c353efc274",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-governor-1994.json?v=20261205-town-map-v1": "9a6f4dfbab73f06888c552e2553068c353efc274",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/history-expansion-governor-1994-nccu-direct-integration.json": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/history-expansion-governor-1994-nccu-direct-integration.json": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-provincial-council-1994.json?v=20261205-schema2": "ce812580a7159b099febee68f69bae2105071320",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-provincial-council-1994.json?v=20261205-schema2": "ce812580a7159b099febee68f69bae2105071320",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-provincial-council-1994-adjudications.json?v=20261227-continuity-incumbency-v1": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-provincial-council-1994-adjudications.json?v=20261227-continuity-incumbency-v1": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json": "5754e2a8264e44cf510f7cb789ca853e856a6d33",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json": "5754e2a8264e44cf510f7cb789ca853e856a6d33",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json": "a15b905698f7956766415d243c9ed8b29359c5f5",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json": "a15b905698f7956766415d243c9ed8b29359c5f5",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-1989-1994-incumbency-review.json": "2f925d8906f2ec29415ecf06571811561d37465c",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-1989-1994-incumbency-review.json": "2f925d8906f2ec29415ecf06571811561d37465c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json": "594250745800ca522adf286ca22e2d662b6136a0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json": "594250745800ca522adf286ca22e2d662b6136a0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json": "49f06a4c96cc387a483f6f7499e2ced54ebaa088",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/early-election-aggregate-staging.json": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-yilan-1989-1998-official.json": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-kaohsiung-1989-official.json": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-taipei-1989-official.json": "982a3da7fc0ce38eec77575a20346f482e1bfbdb",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/early-election-aggregate-staging.json": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-yilan-1989-1998-official.json": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-kaohsiung-1989-official.json": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-taipei-1989-official.json": "982a3da7fc0ce38eec77575a20346f482e1bfbdb",
+      "56079a17c6e0bb85828a597ae13bba19af95cddb|sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json": "98ee71a875d5d96ee8100db203af1adfb2b74c59",
+      "e6d90b86e4dd299ce4152d97db104bf618dd8d05|sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+    },
+    "assembly1996": {
+      "county": "新北市／台北县",
+      "oldMetric": {
+        "key": "incumbent_at_election",
+        "label": "区域候选人现任（含逐人证据裁定）",
+        "complete": 12,
+        "total": 59,
+        "group": "identity",
+        "auditField": "incumbent_at_election",
+        "auditState": "conflict"
+      },
+      "newMetric": {
+        "key": "incumbent_at_election",
+        "label": "区域候选人现任（含逐人证据裁定）",
+        "complete": 13,
+        "total": 59,
+        "group": "identity",
+        "auditField": "incumbent_at_election",
+        "auditState": "conflict"
+      },
+      "oldAggregate": {
+        "original": 0,
+        "reference": 13,
+        "afterAdjudication": 12,
+        "status": "unresolved",
+        "source": "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json"
+      },
+      "newAggregate": {
+        "original": 0,
+        "reference": 13,
+        "afterAdjudication": 13,
+        "status": "reconciled",
+        "source": "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json"
+      },
+      "note": "林鸿池当届公报经历、第二届国大正式提案及任期条文确认投票日现任，政大逐人N异文保留；13/59现任已逐人裁定，其余46人仍待核，汇总闭合不代表个体来源冲突消除。",
+      "newReports": [
+        "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json"
+      ]
+    },
+    "scope1991": {
+      "fullCoverageEqual": true,
+      "priorModelProof": {
+        "oldNewModelEqual": true,
+        "oldNewListSummaryEqual": true,
+        "sourceRows": 468,
+        "regionalSeats": 219,
+        "regionalConfirmed": 215,
+        "minority": [
+          [
+            "plains",
+            3,
+            3
+          ],
+          [
+            "mountain",
+            3,
+            3
+          ]
+        ],
+        "legalScope": {
+          "districts": 56,
+          "explicitAdministrativeNames": 299,
+          "wholeCountyDistricts": 9,
+          "geometryVerified": 0
+        },
+        "regionalQuota": 19,
+        "listGroups": 8,
+        "listNominees": 160,
+        "listSeats": 100,
+        "listQuota": [
+          6,
+          2,
+          1,
+          1
+        ],
+        "independentListOriginal": [
+          0,
+          4
+        ],
+        "scope346": "same historical legal text and actual model; retain original 26 tasks, no legal geometry",
+        "scope168": "already adopted 50+5 original winners unchanged because entire model/coverage deep equal; retain 12 real taskKeys and 4 null holds."
+      },
+      "sourceCompatibility": "Current early-seat-map.js matches previously actual b74 proof exact blob 6c2fd7b..., current candidate archive unchanged; full current coverage replay passed; new coverage changes relative b74 are exact helper for provincial by-election, Yilan 2026, Lin 1996."
+    },
+    "council2026": {
+      "counties": [
+        {
+          "county": "台北市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新北市／台北县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "桃园市／桃园县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "台中市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "台南市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "高雄市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "基隆市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新竹市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新竹县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "苗栗县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "彰化县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "南投县",
+          "eq": false,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": [
+            [
+              "candidate_public_result_records",
+              true,
+              61
+            ],
+            [
+              "council_district_profiles",
+              true,
+              8
+            ],
+            [
+              "candidate_incumbency_records",
+              true,
+              4
+            ]
+          ]
+        },
+        {
+          "county": "云林县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "嘉义市",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "嘉义县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "屏东县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "澎湖县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "宜兰县",
+          "eq": false,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": [
+            [
+              "candidate_public_result_records",
+              true,
+              59
+            ],
+            [
+              "council_district_profiles",
+              true,
+              13
+            ],
+            [
+              "candidate_incumbency_records",
+              true,
+              30
+            ]
+          ]
+        },
+        {
+          "county": "花莲县",
+          "eq": false,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": [
+            [
+              "candidate_public_result_records",
+              true,
+              55
+            ],
+            [
+              "council_district_profiles",
+              true,
+              10
+            ],
+            [
+              "candidate_incumbency_records",
+              true,
+              39
+            ]
+          ]
+        },
+        {
+          "county": "台东县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "金门县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "连江县",
+          "eq": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        }
+      ],
+      "oldAll": "conflict",
+      "newAll": "conflict"
+    },
+    "archive": {
+      "fullCoverageEqual": true,
+      "delta": [
+        {
+          "id": "1993-10-02|臺中縣|第三選舉區",
+          "eq": false,
+          "before": {
+            "county": "台中县",
+            "records": [
+              {
+                "office": "national-assembly",
+                "year": 1993,
+                "county": "台中县",
+                "district": "第三选举区",
+                "ballot": "regional",
+                "name": "苏秀姃",
+                "number": null,
+                "party": "中国国民党",
+                "listedParty": true,
+                "votes": 36278,
+                "share": null,
+                "gender": "女",
+                "incumbent": null,
+                "elected": null,
+                "reportedElected": true,
+                "sourceStatus": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+                "archiveOnly": true
+              },
+              {
+                "office": "national-assembly",
+                "year": 1993,
+                "county": "台中县",
+                "district": "第三选举区",
+                "ballot": "regional",
+                "name": "周家齐",
+                "number": null,
+                "party": "民主进步党",
+                "listedParty": true,
+                "votes": 34566,
+                "share": null,
+                "gender": "男",
+                "incumbent": null,
+                "elected": null,
+                "reportedElected": true,
+                "sourceStatus": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+                "archiveOnly": true
+              }
+            ],
+            "towns": [],
+            "complete": false,
+            "official": false,
+            "reviewedYilanAssembly": false,
+            "locatable": true
+          },
+          "after": {
+            "county": "台中县",
+            "records": [
+              {
+                "office": "national-assembly",
+                "year": 1993,
+                "county": "台中县",
+                "district": "第三选举区",
+                "ballot": "regional",
+                "name": "苏秀姃",
+                "number": null,
+                "party": "中国国民党",
+                "listedParty": false,
+                "votes": 36278,
+                "share": null,
+                "gender": "女",
+                "incumbent": null,
+                "elected": true,
+                "reportedElected": true,
+                "sourceStatus": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+                "archiveOnly": true
+              },
+              {
+                "office": "national-assembly",
+                "year": 1993,
+                "county": "台中县",
+                "district": "第三选举区",
+                "ballot": "regional",
+                "name": "周家齐",
+                "number": null,
+                "party": "民主进步党",
+                "listedParty": false,
+                "votes": 34566,
+                "share": null,
+                "gender": "男",
+                "incumbent": null,
+                "elected": true,
+                "reportedElected": true,
+                "sourceStatus": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+                "archiveOnly": true
+              }
+            ],
+            "towns": [],
+            "complete": false,
+            "official": false,
+            "reviewedYilanAssembly": false,
+            "locatable": true
+          }
+        }
+      ],
+      "unchanged": [
+        "1990-06-16|新竹縣|新竹縣選舉區",
+        "1998-04-25|新竹市|新竹市選舉區",
+        "1999-03-27|宜蘭縣|第一選舉區",
+        "1999-03-27|臺南市|第一選舉區",
+        "1999-03-27|金門縣|金門縣選舉區"
+      ],
+      "witness": {
+        "label": "同期文献报载（非正式名册）",
+        "name": "陈濬全",
+        "party": "中国国民党",
+        "note": "报载当选及党别，不等于正式当选公告或推荐；《台湾文献》原页日标17，中选会大事记确认投票日6月16日。"
+      }
+    }
+  },
+  "generatedQueues": {
+    "core": {
+      "blob": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+      "count": 5418,
+      "keysUnchanged": true,
+      "changedNotesOnly": [
+        "016cdcaf2c9acd8e91f423ed",
+        "702a8e45c208df2f8733893f"
+      ]
+    },
+    "village": {
+      "blob": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+      "count": 26641,
+      "keysUnchanged": true,
+      "only24ReferenceGeometryMatchGapsRemoved": true,
+      "scope": [
+        [
+          "1994-governor",
+          11
+        ],
+        [
+          "1994-provincial-council",
+          11
+        ],
+        [
+          "1992-legislative",
+          2
+        ]
+      ],
+      "discovery171Equal": true
+    },
+    "by": {
+      "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "count": 101
+    },
+    "vby": {
+      "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "count": 175
+    }
+  },
+  "fiveDrafts": {
+    "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+    "proofBlob": "170f9436a309c8e464673b2c7c9311d2e0c79f6c",
+    "draft": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-receipt-delta.json",
+    "draftBlob": "aeb7f6cb243c36a55f24dcf14c2c2c38bcf5003f",
+    "all49Pins": {
+      "docs/election-data-standard.md": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "docs/release-process.md": "5c25a32088775c46af8451c880e0115337442b66",
+      "scripts/pr_review_cache.py": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/verify.py": "f824848a6b95a2e4d0fa31a095c59cd38d0117fb",
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "reports/research-handoffs/kaohsiung-2004-by-election-legal-scope.md": "76956137b67bda23396b8c5a3d306d8b7a53f1e4",
+      "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json": "516afbeb234560fef2d0d93e26ace088b605f490",
+      "reports/research-handoffs/lienchiang-1989-legislative-1993-1997-mayor.md": "64bc24142dfa09f052daf398f579f4f14283587d",
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/regional-groups.csv": "d2f24a4bca499583589e3ec317bcdbae81fb4e72",
+      "sources/history-expansion/research/2004-kaohsiung-byelection-quota/evidence.json": "7d424cd0abf3a9396c4358efc26aaa2e6c58c148",
+      "docs/village-elections.md": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "history-by-election-ui.js": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+      "AGENTS.md": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "reports/research-handoffs/1996-assembly-women-legal-quota.md": "09d847bf683dac5841b6547b54a5afd3ac446eea",
+      "docs/collaboration-v2.md": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json": "170f9436a309c8e464673b2c7c9311d2e0c79f6c",
+      "history-by-election-core.js": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      "assets/history-by-elections.json": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "history-coverage.js": "a5d99e138da60ce585d4798e2131470057ac40a9",
+      "reports/research-handoffs/lienchiang-township-1990-2005-tenure.md": "50f7b890bfd28105d68fb76151e645d718547ac1",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-intake.json": "a3ef5fa37ee78f9c510a0c69d8597ea0d2a8a71b",
+      "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/check.py": "a2b45709960eec0866a48cfae9c48a0a0f1351c3",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/replay-incumbency-pair.cjs": "1fc2ea0ff737471851fc824b4f497a62d048dba5",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/check.py": "3d5816b0b6fff1795ef8c411c2a161b5bb0a36c5",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/gazette.txt": "ecb498e1d71caa95c0840c81dc0b397e4467e472",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-remaining.json": "f8046bb78e035171a27b22f2d09d5bd70d38326b",
+      "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/research-package.json": "28bf1cf7a409959d6230c32198646c65466db8fc",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/news.txt": "eb6f3c57eb44fbc830672be5904c140aec4bccb8",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/evidence.json": "efb01470484642aa8b7a08e5f0742a001b4e4ae2",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-field-candidate.json": "95fb4cb7419838479809bd2a0b38dd9548134c34",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/chukuang.txt": "98ca1892bb372ea15d1033b06b498b654bc5af37",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/beigan.txt": "253868c3310017ffb356052e7018a784e58f04d6",
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/evidence.json": "421609b6fb4c7f1f11992852baae77264713b5b2",
+      "assets/history-local-1997.json": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-reconciliation.json": "9ff8a198db35f98bd7cf27c26334b5dd866a61a7",
+      "sources/history-expansion/research/1993-taichung-na-d3-registration-scope/evidence.json": "4ffcde4a190080e6cd08bd9f6394c00cb22b10ef",
+      "sources/history-expansion/national-assembly-by-elections-staging.json": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      "reports/research-handoffs/1993-1999-assembly-by-election-scope.md": "a27a4a63a92a07fd58dea50036630476500e07a5",
+      "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json": "2d56dcd49cecb05399fd081b4140c9598ee7003e",
+      "sources/history-expansion/research/1993-1999-assembly-by-election-scope/verify.py": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e",
+      "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "sources/history-expansion/research/1993-1999-assembly-by-election-scope/evidence.json": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c",
+      "assets/history-local-2002.json": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc"
+    },
+    "retainedRealKeys": [
+      [
+        109,
+        [
+          "a6f9625de49d78815c2eb89a",
+          "b2f6788ea8d15adce6974916"
+        ]
+      ],
+      [
+        116,
+        [
+          "by:council:2004-07-17:高雄市:2#tickets",
+          "by:council:2004-07-17:高雄市:3#tickets",
+          "by:council:2004-07-17:高雄市:4#tickets",
+          "by:council:2004-07-17:高雄市:5#tickets",
+          "by:council:2004-07-17:高雄市:indigenous#tickets",
+          "village:by:council:2004-07-17:高雄市:indigenous",
+          "village:by:council:2004-07-17:高雄市:5",
+          "village:by:council:2004-07-17:高雄市:4",
+          "village:by:council:2004-07-17:高雄市:3",
+          "village:by:council:2004-07-17:高雄市:2"
+        ]
+      ],
+      [
+        122,
+        [
+          "7cad37e4c90bc681b7de54e1",
+          "d7b54ec5eb5cbc259aa2ef97",
+          "12095af996a4284d6369e8ec",
+          "631b5eab73bc14502c9a57f5",
+          "6f8ac86b7a328a79889944af",
+          "7ece053d5bf8ca488e701da6",
+          "862ce54029744ed7a848be29",
+          "9e778833992f68fcc5ee8541",
+          "c07481fb5f5783136797355b",
+          "e228b513d37e952074b78651",
+          "f3dbda22e42e712b43a3cf48",
+          "fca598ed5b3ab14e5ae31bd5",
+          "15fbb3439a4cb22de7424b0c",
+          "9a8bd1c6496ce30739362625"
+        ]
+      ],
+      [
+        129,
+        [
+          "08a3d24e06238d38852a4ef1",
+          "9ef958511ae518502af526bb",
+          "ffef09cec1fd767bf45f074f",
+          "011b802a1ed91fad8e1867ec",
+          "1f303bc38f543271e264c252",
+          "4be0694f8608c1ee74395b6e",
+          "5387dda661b87b11d986373a",
+          "5cd67b62bcb5cc058d55fa28",
+          "6442f784eadc269c976d37ee",
+          "a6d25390dd8a3f95651963ce",
+          "c1a00f5b887eda744fb07e0b",
+          "eaf915845a7750cc82c41640",
+          "17a509c1d888ce37535b7a18",
+          "59378e2b9e8e25ee99897b15",
+          "a4c0af5730b8d788ec1524ef",
+          "2ea97e6437e9ba229f981d90",
+          "63bf1549673d2d7a196928fe",
+          "d06510355ee861cc076b23ee"
+        ]
+      ]
+    ],
+    "actualGeneratedMatched": [
+      [
+        109,
+        2
+      ],
+      [
+        116,
+        10
+      ],
+      [
+        122,
+        14
+      ],
+      [
+        129,
+        18
+      ]
+    ],
+    "archive149": {
+      "remaining": [
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:town pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:incumbent 0/4 and exact geometry unresolved (archive scope)"
+      ],
+      "generatedKeys": 0,
+      "notANewFourQueueTask": true
+    },
+    "scope109": "1996 25 groups 20 legal quota, list 7+2, independent notices 2/7 exact.",
+    "scope116": "All pinned original UI/runtime/formal files unchanged.",
+    "scope122": "1989 shared district and early runtime full equal, county/town source values unchanged; prior #122 1993/1997 formal assets and runtime exact.",
+    "scope129": "1990 township full deep equal; 1998/2002 source assets and runtime exact; old tenure proof limits remain.",
+    "scope149": "Full archive coverage identical, 1993 #463 two prior formal winner/party display fields corrected only; archive-only statuses retained; 1999 Tainan model exact."
+  },
+  "limits": [
+    "Old 164 stale unchanged; no stale revival or closure/freeze changes.",
+    "1996 Lin one existing identity field, 46 remain; no newly certified county source, no original票 change; only three named 2026 scopes gain narrow evidence checks and not formal county source verification.",
+    "1993 two existing winner display rows and 1990 reported witness do not create new votes or coverage completeness. No new report deployment or source legal boundary claim."
+  ]
+}
