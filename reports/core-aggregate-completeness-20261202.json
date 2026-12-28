@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "cdd9f73b0d31ee472dac98d3a4710aeb74bf2747",
+  "revision": "6c028f474868bae6af7a73be990ae4ac43302438",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -672,7 +672,7 @@
           "key": "gender",
           "label": "候选人性别",
           "group": "identity",
-          "complete": 1983,
+          "complete": 1984,
           "total": 2081
         },
         {
@@ -2872,7 +2872,7 @@
       "conflictScope": "core",
       "conflictBreakdown": {
         "core": 5,
-        "ancillary": 8
+        "ancillary": 6
       },
       "rosterVerified": false,
       "composedCountyRoster": false,
@@ -2987,10 +2987,6 @@
         },
         {
           "county": "彰化县",
-          "status": "conflict"
-        },
-        {
-          "county": "南投县",
           "status": "conflict"
         }
       ]
