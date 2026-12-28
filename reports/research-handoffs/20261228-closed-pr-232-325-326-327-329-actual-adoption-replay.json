@@ -1,0 +1,3119 @@
+{
+  "schemaVersion": 1,
+  "scope": "Five closed historical legislative by-election research PRs: bounded current production/village runtime adoption verification, source usage distinction, real tasks retained; detached candidates only",
+  "publishedMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+  "candidate": "7b0c018021bb65029902ba760c6bf52443914226",
+  "candidateTree": "b538193c258b0c7338c287a04524e6c228db368e",
+  "currentPublishedRelease": {
+    "merge": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+    "head": "8082a396162c5fe1008a7810fa45284f7c6940db",
+    "pr": 1420,
+    "pushRuns": [
+      {
+        "id": 52236465201,
+        "name": "Map performance and label audit",
+        "conclusion": "success",
+        "status": "completed"
+      },
+      {
+        "id": 52236465151,
+        "name": "PR lifecycle inventory",
+        "conclusion": "success",
+        "status": "completed"
+      },
+      {
+        "id": 52236465154,
+        "name": "Verify published map labels",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ],
+    "prRuns": [
+      {
+        "id": 52233656578,
+        "name": "Map visual regression (desktop, mobile and export)",
+        "conclusion": "success",
+        "status": "completed"
+      },
+      {
+        "id": 52233656555,
+        "name": "Research handoff validation",
+        "conclusion": "skipped",
+        "status": "completed"
+      },
+      {
+        "id": 52233656577,
+        "name": "PR lifecycle inventory",
+        "conclusion": "success",
+        "status": "completed"
+      },
+      {
+        "id": 52233656543,
+        "name": "PR review cache preflight",
+        "conclusion": "success",
+        "status": "completed"
+      },
+      {
+        "id": 52233656584,
+        "name": "Website regression checks",
+        "conclusion": "success",
+        "status": "completed"
+      }
+    ]
+  },
+  "fixedResearchHeads": {
+    "232": {
+      "head": "2d77238a2765eae282e70950e6dbf1c1b437a335",
+      "title": "研究交接：2011 台南、高雄第4区补选公告及台南198所原始票表",
+      "body": "两场原始法定范围和当选公告与现库一致，台南三名候选人和三行政区四项也均对上。198个投开票所批量复算，裁定同册会议记录中的71.01%与开票原表27.57%的冲突。原件页码、哈希、逐所CSV、独立脚本附上。高雄逐区原表未获，不外推。只提交研究，不改正库、不合并或部署。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/2011-03-05-legislative-by-election-returns.md",
+          "blob": "91fd216666c814c621239a44359cff02b20f7fc5"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/check.py",
+          "blob": "112920467a29abf7dc17e2b91f7d080bd47328e1"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/evidence.json",
+          "blob": "d9ab8d1b58968e0db3bb92e13377e8a87ae48d11"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/tainan-precinct-numbers.csv",
+          "blob": "10da06fb5af01edffdce3dcae185400a15f0ca36"
+        }
+      ]
+    },
+    "325": {
+      "head": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+      "title": "研究交接：2009 云林第2区、南投第1区补选 470 所原表",
+      "body": "基线 1e737dec5f0205447bdc4d7c04628ad33e53cc65。云林258所、南投212所；逐所核验后导出298组，其中南投326跨共和/新城两村，不拆票并标记两个部分小计。112个汇总核心值对上正式库，南投已引用的同件不算独立验证。新增云林九乡镇市、一席之选区公告及正式当选公告证据，复核刘建国74,272票。附来源、哈希、页码、结构化JSON及脚本；82项补选回归通过。仅研究交接，不改正式库、审计或网页，不合并、不部署。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-2009-yunlin-nantou-precincts.md",
+          "blob": "7c1e7488cfba68245b2297f0360f1a824b85e7c8"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/extract.py",
+          "blob": "f0b8553eaac586e714fd697e36bb17675f46531f"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-stations.json",
+          "blob": "efe1deaf4bc2e8efa74abc6c47605a21d80ee034"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-villages.json",
+          "blob": "0078da7fd051591f35388952449df39b65110bdf"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+          "blob": "48ef9b8709087aaa960ac180e569a4aedd855a05"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-stations.json",
+          "blob": "a5332b4b03e63f91832b9d524dcaebd21b3e8cad"
+        },
+        {
+          "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-villages.json",
+          "blob": "c7f5c8c82aec5e07ce32d023d333ce401ee81735"
+        }
+      ]
+    },
+    "326": {
+      "head": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+      "title": "研究交接：2013 台中与 2015 南投、屏东补选 667 所原表",
+      "body": "基线 1e737dec5f0205447bdc4d7c04628ad33e53cc65。203+247+217 个投开票所，382 个可单列村里及6组跨村。249项汇总值与正式库一致；复核2013大里仅东湖、西湖两里，屏东6所按同届设置表保留跨村组，公布票数不拆算。附来源、哈希、页码、结构化JSON、复现脚本与交接。82项补选回归通过；不改正式生产、不合并、不部署。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-2013-2015-three-legislative-precincts.md",
+          "blob": "eb16047c4d160a45b32306fc64541e53f4c33e15"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/extract.py",
+          "blob": "be305cea520910c4af4ee6f9a1e7d414b937fea2"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-stations.json",
+          "blob": "28dec853c6463e6ebc76766a00b4eb5ab337228e"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-villages.json",
+          "blob": "c6504501d5dca6cfeb2d5629fe3e9f4c65129454"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-stations.json",
+          "blob": "062d836044f2efb63d9cc55c33fc6f831f51e974"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-villages.json",
+          "blob": "0e0d685c85040f108f1d5e5e2ac6ad16803a4f1f"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+          "blob": "504e1541441f61e85f97904ec73794ef4865e8eb"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-stations.json",
+          "blob": "cbfa4ab5e76f2d0c481ac5f2fd680c73b7caca3b"
+        },
+        {
+          "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-villages.json",
+          "blob": "c79f7e4b6237243b4467a8c92af806f01a40dd1a"
+        }
+      ]
+    },
+    "327": {
+      "head": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+      "title": "研究交接：2015 同日台中、彰化、苗栗补选 702 所及正式公告",
+      "body": "基线 daa00a7ac484aace59f223a08f2aaddfafe22d03。同日台中6、彰化4、苗栗2正式表8合计702所、379组；171项汇总与正式库一致。苗栗卓兰第243所跨坪林、西坪，244所仅景山；保留跨里和独立部分，不误拆。另从正式公告逐项校验同日五位当选人，补提屏东17乡镇及合计男女登记36个原始计数。附原始文件链接、页码、哈希、复现脚本；82项补选回归测试通过。仅待验收，不改正式库、审计或网页，不合并、不部署。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-2015-three-remaining-legislative-precincts.md",
+          "blob": "a46b731cb2752cc918bdac90918873bcd5873c4c"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/extract.py",
+          "blob": "b25374cd91ac11e9b1abcbc6ec1d7b42d33466f4"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-stations.json",
+          "blob": "1e5c9ac96d995eb59cce2c19ab626fc1e2c2b890"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-villages.json",
+          "blob": "76491d737a752d2c1e7742b2c258f0f105f93bf1"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+          "blob": "507d4da754dab47eeea820e94a1c64df43a161b3"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-stations.json",
+          "blob": "dd8ff65a9b21c4e4fe816c94267189f0ef4cabb5"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-villages.json",
+          "blob": "a761c47668e6e7a0a7c2b5b17cc2ec2db1f33520"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-stations.json",
+          "blob": "243988f5a4c95b243c6f427ac8f022c57e89c97a"
+        },
+        {
+          "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-villages.json",
+          "blob": "8c2a850aef21d41f39a519077416296283d2597e"
+        }
+      ]
+    },
+    "329": {
+      "head": "baf6f51e15bc5cad7376b7093c9ac47cf3c4632a",
+      "title": "研究交接：2019 年 3 月四场补选 816 所及金门确定登记",
+      "body": "基线 daa00a7ac484aace59f223a08f2aaddfafe22d03。从官方 Excel 提取2019-03-16新北、彰化、台南、金门全部816所、438组村里；283项汇总和正式库一致。金门正式确定登记表82所逐个对账，新增164项按男女登记人数，不当实投。保留彰化与台南实投和发出差异。附来源、哈希、行号、页码、复现脚本；82项补选回归通过。不改正式库、审计或网页，不合并、不部署。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-2019-march-four-legislative-precincts.md",
+          "blob": "94db88c6810d6326da4877d4064003d8d1301d86"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0001-0160.json",
+          "blob": "91a9deae936273a42e8e6beba9fd52dc9f6716db"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0161-0238.json",
+          "blob": "394949364f811cd71b5fddc7190fe1f785e71b69"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-villages.json",
+          "blob": "5eb5d107be32d5f8f4b9991becd89b6a4a9dedce"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/extract.py",
+          "blob": "9f307e51d8fce626d420b934be4bbee42b2b1d07"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-stations-0001-0082.json",
+          "blob": "8e5ca6f3a2955b172e1b52a961d23eb7e92c16b5"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-villages.json",
+          "blob": "57543fef74205150dbdf952e0ba3df4ee561d7de"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0001-0160.json",
+          "blob": "886a0f9d3f9b128419d2daded83e9c0087f0e5bc"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0161-0195.json",
+          "blob": "2f89a0ffbc3c4ff39e8eeba7a0030b5a8d7457a5"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-villages.json",
+          "blob": "d841aea2e67fe6b0b594a3e7a650e42d7395d187"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/research.json",
+          "blob": "a8be0ce96449f40aa5568e6650e223db708b4668"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0001-0160.json",
+          "blob": "afd85bac0ebb72ff33d5d8e42d8b30771d09cbd8"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0161-0301.json",
+          "blob": "b5dcbbe87cf6062e6d1532ce628072eb7b022fc0"
+        },
+        {
+          "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-villages.json",
+          "blob": "b4697368b82afbbca4bfbd2ffb07b247e54c0ceb"
+        }
+      ]
+    }
+  },
+  "researchFiles": [
+    {
+      "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/check.py",
+      "prBlob": "112920467a29abf7dc17e2b91f7d080bd47328e1",
+      "current": "112920467a29abf7dc17e2b91f7d080bd47328e1",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-villages.json",
+      "prBlob": "c7f5c8c82aec5e07ce32d023d333ce401ee81735",
+      "current": "c7f5c8c82aec5e07ce32d023d333ce401ee81735",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/tainan-precinct-numbers.csv",
+      "prBlob": "10da06fb5af01edffdce3dcae185400a15f0ca36",
+      "current": "10da06fb5af01edffdce3dcae185400a15f0ca36",
+      "equal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2013-2015-three-legislative-precincts.md",
+      "prBlob": "eb16047c4d160a45b32306fc64541e53f4c33e15",
+      "current": "eb16047c4d160a45b32306fc64541e53f4c33e15",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-stations.json",
+      "prBlob": "efe1deaf4bc2e8efa74abc6c47605a21d80ee034",
+      "current": "efe1deaf4bc2e8efa74abc6c47605a21d80ee034",
+      "equal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2009-yunlin-nantou-precincts.md",
+      "prBlob": "7c1e7488cfba68245b2297f0360f1a824b85e7c8",
+      "current": "7c1e7488cfba68245b2297f0360f1a824b85e7c8",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/evidence.json",
+      "prBlob": "d9ab8d1b58968e0db3bb92e13377e8a87ae48d11",
+      "current": "d9ab8d1b58968e0db3bb92e13377e8a87ae48d11",
+      "equal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2015-three-remaining-legislative-precincts.md",
+      "prBlob": "a46b731cb2752cc918bdac90918873bcd5873c4c",
+      "current": "a46b731cb2752cc918bdac90918873bcd5873c4c",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-villages.json",
+      "prBlob": "b4697368b82afbbca4bfbd2ffb07b247e54c0ceb",
+      "current": "b4697368b82afbbca4bfbd2ffb07b247e54c0ceb",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-villages.json",
+      "prBlob": "57543fef74205150dbdf952e0ba3df4ee561d7de",
+      "current": "57543fef74205150dbdf952e0ba3df4ee561d7de",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/extract.py",
+      "prBlob": "f0b8553eaac586e714fd697e36bb17675f46531f",
+      "current": "f0b8553eaac586e714fd697e36bb17675f46531f",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-stations.json",
+      "prBlob": "28dec853c6463e6ebc76766a00b4eb5ab337228e",
+      "current": "28dec853c6463e6ebc76766a00b4eb5ab337228e",
+      "equal": true
+    },
+    {
+      "path": "reports/research-handoffs/20261207-2019-march-four-legislative-precincts.md",
+      "prBlob": "94db88c6810d6326da4877d4064003d8d1301d86",
+      "current": "94db88c6810d6326da4877d4064003d8d1301d86",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0161-0238.json",
+      "prBlob": "394949364f811cd71b5fddc7190fe1f785e71b69",
+      "current": "394949364f811cd71b5fddc7190fe1f785e71b69",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-villages.json",
+      "prBlob": "76491d737a752d2c1e7742b2c258f0f105f93bf1",
+      "current": "76491d737a752d2c1e7742b2c258f0f105f93bf1",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-stations-0001-0160.json",
+      "prBlob": "91a9deae936273a42e8e6beba9fd52dc9f6716db",
+      "current": "91a9deae936273a42e8e6beba9fd52dc9f6716db",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-villages.json",
+      "prBlob": "d841aea2e67fe6b0b594a3e7a650e42d7395d187",
+      "current": "d841aea2e67fe6b0b594a3e7a650e42d7395d187",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/extract.py",
+      "prBlob": "be305cea520910c4af4ee6f9a1e7d414b937fea2",
+      "current": "be305cea520910c4af4ee6f9a1e7d414b937fea2",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-stations.json",
+      "prBlob": "1e5c9ac96d995eb59cce2c19ab626fc1e2c2b890",
+      "current": "1e5c9ac96d995eb59cce2c19ab626fc1e2c2b890",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0161-0195.json",
+      "prBlob": "2f89a0ffbc3c4ff39e8eeba7a0030b5a8d7457a5",
+      "current": "2f89a0ffbc3c4ff39e8eeba7a0030b5a8d7457a5",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-stations.json",
+      "prBlob": "cbfa4ab5e76f2d0c481ac5f2fd680c73b7caca3b",
+      "current": "cbfa4ab5e76f2d0c481ac5f2fd680c73b7caca3b",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0161-0301.json",
+      "prBlob": "b5dcbbe87cf6062e6d1532ce628072eb7b022fc0",
+      "current": "b5dcbbe87cf6062e6d1532ce628072eb7b022fc0",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-villages.json",
+      "prBlob": "c79f7e4b6237243b4467a8c92af806f01a40dd1a",
+      "current": "c79f7e4b6237243b4467a8c92af806f01a40dd1a",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/extract.py",
+      "prBlob": "b25374cd91ac11e9b1abcbc6ec1d7b42d33466f4",
+      "current": "b25374cd91ac11e9b1abcbc6ec1d7b42d33466f4",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/nt-villages.json",
+      "prBlob": "0078da7fd051591f35388952449df39b65110bdf",
+      "current": "0078da7fd051591f35388952449df39b65110bdf",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-stations.json",
+      "prBlob": "062d836044f2efb63d9cc55c33fc6f831f51e974",
+      "current": "062d836044f2efb63d9cc55c33fc6f831f51e974",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p3-villages.json",
+      "prBlob": "0e0d685c85040f108f1d5e5e2ac6ad16803a4f1f",
+      "current": "0e0d685c85040f108f1d5e5e2ac6ad16803a4f1f",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+      "prBlob": "48ef9b8709087aaa960ac180e569a4aedd855a05",
+      "current": "48ef9b8709087aaa960ac180e569a4aedd855a05",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/tn-stations-0001-0160.json",
+      "prBlob": "afd85bac0ebb72ff33d5d8e42d8b30771d09cbd8",
+      "current": "afd85bac0ebb72ff33d5d8e42d8b30771d09cbd8",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-villages.json",
+      "prBlob": "a761c47668e6e7a0a7c2b5b17cc2ec2db1f33520",
+      "current": "a761c47668e6e7a0a7c2b5b17cc2ec2db1f33520",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ntp-stations-0001-0160.json",
+      "prBlob": "886a0f9d3f9b128419d2daded83e9c0087f0e5bc",
+      "current": "886a0f9d3f9b128419d2daded83e9c0087f0e5bc",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+      "prBlob": "507d4da754dab47eeea820e94a1c64df43a161b3",
+      "current": "507d4da754dab47eeea820e94a1c64df43a161b3",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/ch-villages.json",
+      "prBlob": "5eb5d107be32d5f8f4b9991becd89b6a4a9dedce",
+      "current": "5eb5d107be32d5f8f4b9991becd89b6a4a9dedce",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-villages.json",
+      "prBlob": "8c2a850aef21d41f39a519077416296283d2597e",
+      "current": "8c2a850aef21d41f39a519077416296283d2597e",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/research.json",
+      "prBlob": "a8be0ce96449f40aa5568e6650e223db708b4668",
+      "current": "a8be0ce96449f40aa5568e6650e223db708b4668",
+      "equal": true
+    },
+    {
+      "path": "reports/research-handoffs/2011-03-05-legislative-by-election-returns.md",
+      "prBlob": "91fd216666c814c621239a44359cff02b20f7fc5",
+      "current": "91fd216666c814c621239a44359cff02b20f7fc5",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/extract.py",
+      "prBlob": "9f307e51d8fce626d420b934be4bbee42b2b1d07",
+      "current": "9f307e51d8fce626d420b934be4bbee42b2b1d07",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "prBlob": "504e1541441f61e85f97904ec73794ef4865e8eb",
+      "current": "504e1541441f61e85f97904ec73794ef4865e8eb",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2009-yunlin-nantou-precincts/yl-stations.json",
+      "prBlob": "a5332b4b03e63f91832b9d524dcaebd21b3e8cad",
+      "current": "a5332b4b03e63f91832b9d524dcaebd21b3e8cad",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-villages.json",
+      "prBlob": "c6504501d5dca6cfeb2d5629fe3e9f4c65129454",
+      "current": "c6504501d5dca6cfeb2d5629fe3e9f4c65129454",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2019-march-four-legislative-precincts/km-stations-0001-0082.json",
+      "prBlob": "8e5ca6f3a2955b172e1b52a961d23eb7e92c16b5",
+      "current": "8e5ca6f3a2955b172e1b52a961d23eb7e92c16b5",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-stations.json",
+      "prBlob": "243988f5a4c95b243c6f427ac8f022c57e89c97a",
+      "current": "243988f5a4c95b243c6f427ac8f022c57e89c97a",
+      "equal": true
+    },
+    {
+      "path": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tc2-stations.json",
+      "prBlob": "dd8ff65a9b21c4e4fe816c94267189f0ef4cabb5",
+      "current": "dd8ff65a9b21c4e4fe816c94267189f0ef4cabb5",
+      "equal": true
+    }
+  ],
+  "actualOriginals": [
+    {
+      "pr": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/evidence.json",
+      "url": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf",
+      "sha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473",
+      "label": "sources.workbook",
+      "actualSha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473",
+      "bytes": 8007337,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2011-03-05-legislative-by-election-returns/evidence.json",
+      "url": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf",
+      "sha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "label": "sources.scope",
+      "actualSha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "bytes": 61114,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+      "sha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5",
+      "label": "contests.yl.source",
+      "actualSha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5",
+      "bytes": 411946,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/798cdeb8-7f69-4d66-a590-cdbd8dbe0e19.pdf",
+      "sha256": "1807f14c2c64323ae83ab3392608f1d90fd7078a8f780b6992e0c719fbf38ee3",
+      "label": "contests.yl.scope_notice",
+      "actualSha256": "1807f14c2c64323ae83ab3392608f1d90fd7078a8f780b6992e0c719fbf38ee3",
+      "bytes": 484620,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/61a0c74b-4d4d-4b16-aa8d-662a7857f5ab.pdf",
+      "sha256": "cc850dade6a0682ddc58f7351fa4c00f07c9cfa1646306281971fd421a807313",
+      "label": "contests.yl.winner_notice",
+      "actualSha256": "cc850dade6a0682ddc58f7351fa4c00f07c9cfa1646306281971fd421a807313",
+      "bytes": 426833,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2009-yunlin-nantou-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+      "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+      "label": "contests.nt.source",
+      "actualSha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+      "bytes": 377339,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/7002c994-c9d7-439c-b9bd-d62577510d5e.pdf",
+      "sha256": "11b116c91fe34f0daec57117f89b14acb0ac49bad5255f7606a1ff48f5081045",
+      "label": "contests.tm.source",
+      "actualSha256": "11b116c91fe34f0daec57117f89b14acb0ac49bad5255f7606a1ff48f5081045",
+      "bytes": 294593,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/0f640e7c-8668-4ab0-b43a-dd78d460bf93.pdf",
+      "sha256": "17f9625e1a249d10304f103f3a44e8be7d278596cbdceb8692c1591ba4ece1a3",
+      "label": "contests.m3.source",
+      "actualSha256": "17f9625e1a249d10304f103f3a44e8be7d278596cbdceb8692c1591ba4ece1a3",
+      "bytes": 466823,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/cd85decd-4598-42de-ac2c-9807501aee27.pdf",
+      "sha256": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62",
+      "label": "contests.tc2.source",
+      "actualSha256": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62",
+      "bytes": 413665,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/d9414eb6-ecea-4ff9-b618-8f0ddf8f8b9f.pdf",
+      "sha256": "063183d326abbb671a1a8294d59b356fca224645fc43792fbd54bb50b34698d2",
+      "label": "contests.tc2.station_assignment",
+      "actualSha256": "063183d326abbb671a1a8294d59b356fca224645fc43792fbd54bb50b34698d2",
+      "bytes": 2072273,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2019-march-four-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+      "sha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+      "label": "official_archive",
+      "actualSha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+      "bytes": 66770,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2019-march-four-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/e4bd9065-6a40-4c76-8358-235eef394a34.pdf",
+      "sha256": "3cea8a20f1d97d9db1c5cbdbe8eaa520989b7740b977e77ffb37f032c58bd3df",
+      "label": "kinmen_registration",
+      "actualSha256": "3cea8a20f1d97d9db1c5cbdbe8eaa520989b7740b977e77ffb37f032c58bd3df",
+      "bytes": 119973,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/260ffc89-32c0-4d45-b905-f2bfcddcfbd2.pdf",
+      "sha256": "f4ce203254ae7f35a4e27a3d6e30debf5cf96771b6b374384f94a2f475fdd393",
+      "label": "contests.tc.source",
+      "actualSha256": "f4ce203254ae7f35a4e27a3d6e30debf5cf96771b6b374384f94a2f475fdd393",
+      "bytes": 82589,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/0550502d-d5c8-4371-89db-d5f44b8e6b80.pdf",
+      "sha256": "7c10dd02bf3bd6c58fc7711932d9d96042ddb243e20d6a848367ee1cb224ce8a",
+      "label": "contests.tc.official_notices.scope",
+      "actualSha256": "7c10dd02bf3bd6c58fc7711932d9d96042ddb243e20d6a848367ee1cb224ce8a",
+      "bytes": 43615,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/3fb63622-827c-4f27-ac14-2492c64b4e21.pdf",
+      "sha256": "f42e3c324626bc75298f910fb80e3525c623452d3fb485465c5aec02f79c50bf",
+      "label": "contests.tc.official_notices.winner",
+      "actualSha256": "f42e3c324626bc75298f910fb80e3525c623452d3fb485465c5aec02f79c50bf",
+      "bytes": 159241,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/24fb58d7-b527-47ad-ba89-77aa051729d0.pdf",
+      "sha256": "50831295e1a7f03218856562701ab78d39030f3e23a68947b69550a3b118f19d",
+      "label": "contests.p1.source",
+      "actualSha256": "50831295e1a7f03218856562701ab78d39030f3e23a68947b69550a3b118f19d",
+      "bytes": 410381,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/3d94dbea-2f42-42f6-8b7b-2692c07d3d55.pdf",
+      "sha256": "933a25e7924895c185770c1f5c59d68ff7bee4be40a4cc9688e5da00fd22a0ee",
+      "label": "contests.p3.source",
+      "actualSha256": "933a25e7924895c185770c1f5c59d68ff7bee4be40a4cc9688e5da00fd22a0ee",
+      "bytes": 436605,
+      "exact": true
+    },
+    {
+      "pr": "sources/history-expansion/research/2013-2015-three-legislative-precincts/research.json",
+      "url": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf",
+      "sha256": "945a4bda5865ef59253b8d349ecb47453a3a469cf5a51f4dcf1c9e4fb4a0079c",
+      "label": "contests.p3.assignment_source",
+      "actualSha256": "945a4bda5865ef59253b8d349ecb47453a3a469cf5a51f4dcf1c9e4fb4a0079c",
+      "bytes": 4730645,
+      "exact": true
+    }
+  ],
+  "actualVisualNoticeConfirmation": [
+    "2009 Yunlin signed scope notice dated 2009-07-27 0983100204 nine full towns/one seat",
+    "2009 Yunlin signed winner 0983100274 2009-10-02 劉建國 male DPP 74272",
+    "2013 Taichung signed winner 1023150014 2013-02-01 顏寬恒 male KMT 66457"
+  ],
+  "actualTextNoticeConfirmation": [
+    "2011 scope and p219 two names and votes, date/document number",
+    "2013 Taichung scope 1013150225 2012-12-07 five full towns and two Dali villages, one seat",
+    "2015 p37 five winning names, gender, recommendation, votes and document 1043150044, date 2015-02-12"
+  ],
+  "exactArchive2019EightWorkbookHashes": true,
+  "archive2019MemberHashes": [
+    {
+      "size": 13824,
+      "sha256": "971409ebc7817692ba1876c3e7c12cd6fcd8d600af07666cf710ca236aa8fe6f"
+    },
+    {
+      "size": 15360,
+      "sha256": "5dfdebed2155becc22a1f04594da4c97c7f56c8510c1efcc3de85b1f1fa7bd99"
+    },
+    {
+      "size": 14848,
+      "sha256": "f006944bacb92eceb902d42513a9ba865efcde0f7e43910b473b58bc99bf9fa8"
+    },
+    {
+      "size": 16384,
+      "sha256": "3609cc4614f67d94a889f0db54fc438fe4fa2ea758377d68ccee2721cef59fb5"
+    },
+    {
+      "size": 50176,
+      "sha256": "86350cb0e8a919058cd85aba43477ddf394b395b5158ec4e3b66dd928e35975c"
+    },
+    {
+      "size": 32768,
+      "sha256": "56ba64a94574ca5da8c7f6bf4389d25f207571ac8a64c3222270af3a6367b897"
+    },
+    {
+      "size": 58368,
+      "sha256": "6b520d7f6b63173bf8a330887f6d5e21171a16dc06f2b3cf3afb28247a42812a"
+    },
+    {
+      "size": 77824,
+      "sha256": "b82738050f2f5457d91bff64555f9896354b11f04d551f58e942e7040ead437e"
+    }
+  ],
+  "actualRuntime": {
+    "scope232": [
+      {
+        "id": "by:legislative:2011-03-05:台南市:4",
+        "originalWinnerExact": true,
+        "scopeExact": true,
+        "mapRows": 99,
+        "mapSource": {
+          "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+          "license": "https://data.gov.tw/license",
+          "name": "中央選舉委員會 選舉資料庫（含選舉區資料）",
+          "members": [
+            {
+              "file": "elbase.csv",
+              "member": "votedata/votedata/voteData/立委補選/台南市4/elbase.csv",
+              "sha256": "aca98dc2721923de73a8f0a7e3536c07b476ae9e4737d76cd83c2460adc588ab"
+            },
+            {
+              "file": "elctks.csv",
+              "member": "votedata/votedata/voteData/立委補選/台南市4/elctks.csv",
+              "sha256": "cfd4d04d550209add59baaec3173fb50c0c338ce671941e931623e6f24b84512"
+            },
+            {
+              "file": "elprof.csv",
+              "member": "votedata/votedata/voteData/立委補選/台南市4/elprof.csv",
+              "sha256": "424f5c65cc9d5e08f5f6b8a8383c872d3567890376da1f6473c52b7c618391d9"
+            },
+            {
+              "file": "elcand.csv",
+              "member": "votedata/votedata/voteData/立委補選/台南市4/elcand.csv",
+              "sha256": "d8b62b2aded021fd138fcb31ae649087fdb0af31a65df5a17985e1731273adf9"
+            }
+          ],
+          "catalog": "https://data.gov.tw/dataset/13119"
+        },
+        "originalStationCSVScope": 198,
+        "counts": [
+          {
+            "town": "總計",
+            "stationCount": 198,
+            "originalCSVExact": true,
+            "formalVoteExact": true,
+            "formal4StatsExact": true,
+            "mapUnitTotals": 80009
+          },
+          {
+            "town": "安平區",
+            "stationCount": 27,
+            "originalCSVExact": true,
+            "formalVoteExact": true,
+            "formal4StatsExact": true,
+            "mapUnitTotals": 10732
+          },
+          {
+            "town": "南區",
+            "stationCount": 80,
+            "originalCSVExact": true,
+            "formalVoteExact": true,
+            "formal4StatsExact": true,
+            "mapUnitTotals": 30278
+          },
+          {
+            "town": "東區",
+            "stationCount": 91,
+            "originalCSVExact": true,
+            "formalVoteExact": true,
+            "formal4StatsExact": true,
+            "mapUnitTotals": 38999
+          }
+        ],
+        "partyPrintedUnknownRetained": true,
+        "conflict": {
+          "minutes_page": 107,
+          "minutes_pct": "71.01",
+          "return_page": 226,
+          "return_pct": "27.57"
+        }
+      },
+      {
+        "id": "by:legislative:2011-03-05:高雄市:4",
+        "originalWinnerExact": true,
+        "scopeExact": true,
+        "mapRows": 72,
+        "mapSource": {
+          "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+          "license": "https://data.gov.tw/license",
+          "name": "中央選舉委員會 選舉資料庫（含選舉區資料）",
+          "members": [
+            {
+              "file": "elbase.csv",
+              "member": "votedata/votedata/voteData/立委補選/高雄市4/elbase.csv",
+              "sha256": "b356507fd97bed6dfb98cf134183841d083febfa8ae7a4ce6c10a6bef933260b"
+            },
+            {
+              "file": "elctks.csv",
+              "member": "votedata/votedata/voteData/立委補選/高雄市4/elctks.csv",
+              "sha256": "8e4ee3207ca9a9caf8c68cd6b9e8eeb8b4e7fee25b80802b5047ed492e82bdcc"
+            },
+            {
+              "file": "elprof.csv",
+              "member": "votedata/votedata/voteData/立委補選/高雄市4/elprof.csv",
+              "sha256": "9025707e4b1e06643df353f8d3e054145e582637bf08ca9688aa0ef054d09fda"
+            },
+            {
+              "file": "elcand.csv",
+              "member": "votedata/votedata/voteData/立委補選/高雄市4/elcand.csv",
+              "sha256": "4339be63297f0c70eea687fcb2b9121e4938629d6eeb2939887892a487005935"
+            }
+          ],
+          "catalog": "https://data.gov.tw/dataset/13119"
+        },
+        "originalStationCSVScope": 0
+      }
+    ],
+    "other12": [
+      {
+        "number": 325,
+        "id": "by:legislative:2009-09-26:云林县:2",
+        "tag": "yl",
+        "sourceRows": 178,
+        "formalUnits": 178,
+        "runtimeRows": 178,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 9,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10009",
+          "date": "2009-09-26",
+          "version": "2011 年 12 月版",
+          "count": 178,
+          "returns": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+          "file": "assets/by-election-village-reference/2011-10012/10009.json",
+          "sha256": "c38e3010c14bca5347ce2964b057e6f92b4a77d6aa0718105efc335b51f9501c",
+          "sourceLabel": "内政部统计地理资讯平台",
+          "sourceUrl": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+          "pdf_pages": [
+            1,
+            11
+          ],
+          "sha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5",
+          "pdfPages": [
+            1,
+            11
+          ],
+          "document": "表8"
+        },
+        "identityCount": 178,
+        "identityWithActualStationRefs": 178,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 325,
+        "id": "by:legislative:2009-12-05:南投县:1",
+        "tag": "nt",
+        "sourceRows": 120,
+        "formalUnits": 117,
+        "runtimeRows": 117,
+        "combined": 1,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 6,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10008",
+          "date": "2009-12-05",
+          "version": "2011 年 12 月版",
+          "count": 117,
+          "combinedOnlyTown": "魚池鄉",
+          "combinedOnlyVillages": [
+            "共和村",
+            "新城村"
+          ],
+          "combinedOnlyIds": [
+            "10008090007",
+            "10008090004"
+          ],
+          "returns": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+          "file": "assets/by-election-village-reference/2011-10012/10008.json",
+          "sha256": "c8e73b88b4e7be99de65870f63d2eca5f5466e5a1877e92473fe8db184898f24"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+          "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+          "document": "表8"
+        },
+        "identityCount": 117,
+        "identityWithActualStationRefs": 117,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [
+          {
+            "town": "魚池鄉",
+            "sourceLabel": "共和村／新城村",
+            "formalLabel": "共和村、新城村",
+            "stations": [
+              "326"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              194,
+              160
+            ],
+            "turnout": {
+              "valid": 354,
+              "invalid": 15,
+              "ballots": 369,
+              "electorate": 536
+            }
+          }
+        ],
+        "partialHeld": [
+          {
+            "town": "魚池鄉",
+            "label": "共和村",
+            "stations": [
+              "325",
+              "327"
+            ],
+            "votes": [
+              169,
+              124
+            ],
+            "stats": {
+              "electorate": 468,
+              "ballots": 300,
+              "valid": 293,
+              "invalid": 7
+            }
+          },
+          {
+            "town": "魚池鄉",
+            "label": "新城村",
+            "stations": [
+              "328",
+              "329",
+              "330"
+            ],
+            "votes": [
+              484,
+              352
+            ],
+            "stats": {
+              "electorate": 1323,
+              "ballots": 862,
+              "valid": 836,
+              "invalid": 26
+            }
+          }
+        ],
+        "actualGroupCase": true
+      },
+      {
+        "number": 326,
+        "id": "by:legislative:2013-01-26:台中市:2",
+        "tag": "tc",
+        "sourceRows": 92,
+        "formalUnits": 92,
+        "runtimeRows": 92,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 6,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "66000",
+          "date": "2013-01-26",
+          "version": "2011 年 12 月版",
+          "count": 92,
+          "returns": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+          "file": "assets/by-election-village-reference/2011-10012/66000.json",
+          "sha256": "245f249580007514ae4040a9e4e03fc14cd0602091fe53b42b49628ca563ed6c",
+          "sourceLabel": "内政部统计地理资讯平台",
+          "sourceUrl": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/260ffc89-32c0-4d45-b905-f2bfcddcfbd2.pdf",
+          "pdf_pages": [
+            1,
+            10
+          ],
+          "sha256": "f4ce203254ae7f35a4e27a3d6e30debf5cf96771b6b374384f94a2f475fdd393",
+          "pdfPages": [
+            1,
+            10
+          ],
+          "document": "表8",
+          "researchPR": 326,
+          "researchHead": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+          "villageGroupArchive": "sources/history-expansion/research/2013-2015-three-legislative-precincts/tc-villages.json"
+        },
+        "identityCount": 92,
+        "identityWithActualStationRefs": 0,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 326,
+        "id": "by:legislative:2015-02-07:南投县:2",
+        "tag": "p1",
+        "sourceRows": 142,
+        "formalUnits": 142,
+        "runtimeRows": 142,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 7,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10008",
+          "date": "2015-02-07",
+          "version": "2014 年 9 月版",
+          "count": 142,
+          "returns": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+          "file": "assets/by-election-village-reference/2015-10309/10008.json",
+          "sha256": "c8b0a986c11c617131148fbe80fbdb67277e8c5fe1947e54fce5dea357e473f8",
+          "sourceLabel": "内政部统计地理资讯平台",
+          "sourceUrl": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/24fb58d7-b527-47ad-ba89-77aa051729d0.pdf",
+          "sha256": "50831295e1a7f03218856562701ab78d39030f3e23a68947b69550a3b118f19d",
+          "document": "表8",
+          "physicalPages": [
+            4,
+            12
+          ],
+          "researchPR": 326,
+          "researchHead": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+          "villageGroupArchive": "sources/history-expansion/research/2013-2015-three-legislative-precincts/p1-villages.json"
+        },
+        "identityCount": 142,
+        "identityWithActualStationRefs": 0,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 326,
+        "id": "by:legislative:2015-02-07:屏东县:3",
+        "tag": "p3",
+        "sourceRows": 154,
+        "formalUnits": 148,
+        "runtimeRows": 148,
+        "combined": 6,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 17,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10013",
+          "date": "2015-02-07",
+          "version": "2014 年 9 月版",
+          "count": 148,
+          "uncoloredTowns": [
+            "來義鄉",
+            "春日鄉",
+            "獅子鄉",
+            "牡丹鄉"
+          ],
+          "uncoloredVillageCount": 27,
+          "scopeTowns": {
+            "東港鎮": [
+              "10013030",
+              23
+            ],
+            "恆春鎮": [
+              "10013040",
+              17
+            ],
+            "新埤鄉": [
+              "10013150",
+              7
+            ],
+            "枋寮鄉": [
+              "10013160",
+              15
+            ],
+            "新園鄉": [
+              "10013170",
+              15
+            ],
+            "崁頂鄉": [
+              "10013180",
+              8
+            ],
+            "林邊鄉": [
+              "10013190",
+              10
+            ],
+            "南州鄉": [
+              "10013200",
+              10
+            ],
+            "佳冬鄉": [
+              "10013210",
+              12
+            ],
+            "琉球鄉": [
+              "10013220",
+              8
+            ],
+            "車城鄉": [
+              "10013230",
+              11
+            ],
+            "滿州鄉": [
+              "10013240",
+              8
+            ],
+            "枋山鄉": [
+              "10013250",
+              4
+            ]
+          },
+          "returns": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+          "file": "assets/by-election-village-reference/2015-10309/10013.json",
+          "sha256": "68717c1f665b7d69dbeab6fb5c109624d5cfad3bc6d4b650849e5f31afa9ad9a"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/3d94dbea-2f42-42f6-8b7b-2692c07d3d55.pdf",
+          "sha256": "933a25e7924895c185770c1f5c59d68ff7bee4be40a4cc9688e5da00fd22a0ee",
+          "document": "表8",
+          "physicalPages": [
+            4,
+            13
+          ]
+        },
+        "identityCount": 148,
+        "identityWithActualStationRefs": 148,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [
+          {
+            "town": "來義鄉",
+            "sourceLabel": "來義村／義林村／丹林村／古樓村",
+            "formalLabel": "來義村 義林村 丹林村 古樓村",
+            "stations": [
+              "063"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              0,
+              5,
+              2
+            ],
+            "turnout": {
+              "valid": 7,
+              "invalid": 0,
+              "ballots": 7,
+              "electorate": 109
+            }
+          },
+          {
+            "town": "來義鄉",
+            "sourceLabel": "文樂村／望嘉村／南和村",
+            "formalLabel": "文樂村 望嘉村 南和村",
+            "stations": [
+              "064"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              0,
+              11,
+              1
+            ],
+            "turnout": {
+              "valid": 12,
+              "invalid": 0,
+              "ballots": 12,
+              "electorate": 81
+            }
+          },
+          {
+            "town": "春日鄉",
+            "sourceLabel": "春日村／古華村／士文村／七佳村／歸崇村／力里村",
+            "formalLabel": "春日鄉各村",
+            "stations": [
+              "153"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              1,
+              30,
+              7
+            ],
+            "turnout": {
+              "valid": 38,
+              "invalid": 0,
+              "ballots": 38,
+              "electorate": 200
+            }
+          },
+          {
+            "town": "獅子鄉",
+            "sourceLabel": "楓林村／丹路村／草埔村／內文村／竹坑村／獅子村／內獅村／南世村",
+            "formalLabel": "獅子鄉各村",
+            "stations": [
+              "160"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              0,
+              26,
+              9
+            ],
+            "turnout": {
+              "valid": 35,
+              "invalid": 0,
+              "ballots": 35,
+              "electorate": 203
+            }
+          },
+          {
+            "town": "牡丹鄉",
+            "sourceLabel": "石門村／牡丹村／東源村／旭海村",
+            "formalLabel": "石門村 牡丹村 東源村 旭海村",
+            "stations": [
+              "161"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              0,
+              41,
+              10
+            ],
+            "turnout": {
+              "valid": 51,
+              "invalid": 1,
+              "ballots": 52,
+              "electorate": 241
+            }
+          },
+          {
+            "town": "牡丹鄉",
+            "sourceLabel": "高士村／四林村",
+            "formalLabel": "高士村 四林村",
+            "stations": [
+              "162"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "turnout": {
+              "valid": 4,
+              "invalid": 0,
+              "ballots": 4,
+              "electorate": 60
+            }
+          }
+        ],
+        "partialHeld": [],
+        "actualGroupCase": true
+      },
+      {
+        "number": 327,
+        "id": "by:legislative:2015-02-07:台中市:6",
+        "tag": "tm",
+        "sourceRows": 72,
+        "formalUnits": 72,
+        "runtimeRows": 72,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 4,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "66000",
+          "date": "2015-02-07",
+          "version": "2014 年 9 月版",
+          "count": 72,
+          "returns": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+          "file": "assets/by-election-village-reference/2015-10309/66000.json",
+          "sha256": "3ef79a2f76d6d8d71c3b97a7bc5a616b0ac0619394096908ec7b79e49c96e7dc",
+          "sourceLabel": "内政部统计地理资讯平台",
+          "sourceUrl": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/7002c994-c9d7-439c-b9bd-d62577510d5e.pdf",
+          "sha256": "11b116c91fe34f0daec57117f89b14acb0ac49bad5255f7606a1ff48f5081045",
+          "document": "表8",
+          "physicalPages": [
+            4,
+            10
+          ],
+          "researchPR": 327,
+          "researchHead": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+          "villageGroupArchive": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/tm-villages.json"
+        },
+        "identityCount": 72,
+        "identityWithActualStationRefs": 0,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 327,
+        "id": "by:legislative:2015-02-07:彰化县:4",
+        "tag": "m3",
+        "sourceRows": 164,
+        "formalUnits": 164,
+        "runtimeRows": 164,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 7,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10007",
+          "date": "2015-02-07",
+          "version": "2014 年 9 月版",
+          "count": 164,
+          "returns": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+          "file": "assets/by-election-village-reference/2015-10309/10007.json",
+          "sha256": "0ef2d4a968a98202e20ffe61a283417214ef5708d8519766292d592479d8193e",
+          "sourceLabel": "内政部统计地理资讯平台",
+          "sourceUrl": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/0f640e7c-8668-4ab0-b43a-dd78d460bf93.pdf",
+          "sha256": "17f9625e1a249d10304f103f3a44e8be7d278596cbdceb8692c1591ba4ece1a3",
+          "document": "表8",
+          "physicalPages": [
+            4,
+            14
+          ],
+          "researchPR": 327,
+          "researchHead": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+          "villageGroupArchive": "sources/history-expansion/research/2015-three-remaining-legislative-precincts/m3-villages.json"
+        },
+        "identityCount": 164,
+        "identityWithActualStationRefs": 0,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 327,
+        "id": "by:legislative:2015-02-07:苗栗县:2",
+        "tag": "tc2",
+        "sourceRows": 143,
+        "formalUnits": 140,
+        "runtimeRows": 140,
+        "combined": 1,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 10,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10005",
+          "date": "2015-02-07",
+          "version": "2014 年 9 月版",
+          "count": 140,
+          "combinedOnlyTown": "卓蘭鎮",
+          "combinedOnlyVillages": [
+            "坪林里",
+            "西坪里"
+          ],
+          "combinedOnlyIds": [
+            "10005070011",
+            "10005070005"
+          ],
+          "returns": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+          "file": "assets/by-election-village-reference/2015-10309/10005.json",
+          "sha256": "8aaea5a407f77a6679b816a22cc74f504c1c9f4fd9ed436cb301aa1c429812ec"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/cd85decd-4598-42de-ac2c-9807501aee27.pdf",
+          "sha256": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62",
+          "document": "表8",
+          "physicalPages": [
+            4,
+            12
+          ]
+        },
+        "identityCount": 140,
+        "identityWithActualStationRefs": 140,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [
+          {
+            "town": "卓蘭鎮",
+            "sourceLabel": "坪林里／西坪里",
+            "formalLabel": "坪林里 西坪里",
+            "stations": [
+              "243"
+            ],
+            "exact": true,
+            "ballotVotes": [
+              81,
+              175,
+              3
+            ],
+            "turnout": {
+              "valid": 259,
+              "invalid": 1,
+              "ballots": 260,
+              "electorate": 684
+            }
+          }
+        ],
+        "partialHeld": [
+          {
+            "town": "卓蘭鎮",
+            "label": "西坪里",
+            "stations": [
+              "234"
+            ],
+            "votes": [
+              102,
+              106,
+              2
+            ],
+            "stats": {
+              "electorate": 650,
+              "ballots": 212,
+              "valid": 210,
+              "invalid": 2
+            }
+          },
+          {
+            "town": "卓蘭鎮",
+            "label": "坪林里",
+            "stations": [
+              "242"
+            ],
+            "votes": [
+              152,
+              205,
+              2
+            ],
+            "stats": {
+              "electorate": 1086,
+              "ballots": 361,
+              "valid": 359,
+              "invalid": 2
+            }
+          }
+        ],
+        "actualGroupCase": true
+      },
+      {
+        "number": 329,
+        "id": "by:legislative:2019-03-16:新北市:3",
+        "tag": "ntp",
+        "sourceRows": 103,
+        "formalUnits": 103,
+        "runtimeRows": 103,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 1,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "65000",
+          "date": "2019-03-16",
+          "version": "2018 年版",
+          "count": 103,
+          "returns": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+          "file": "assets/by-election-village-reference/2019-107/65000.json",
+          "sha256": "17698c4d3c260054caf68577cb6eee358b6899479bcd340e43cfe876dd3b061b"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+          "sha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+          "document": "表8",
+          "workbookSha256": "86350cb0e8a919058cd85aba43477ddf394b395b5158ec4e3b66dd928e35975c"
+        },
+        "identityCount": 103,
+        "identityWithActualStationRefs": 103,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 329,
+        "id": "by:legislative:2019-03-16:金门县:all",
+        "tag": "km",
+        "sourceRows": 37,
+        "formalUnits": 37,
+        "runtimeRows": 37,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 6,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "09020",
+          "date": "2019-03-16",
+          "version": "2018 年版",
+          "count": 37,
+          "insetTown": "09020060",
+          "returns": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+          "file": "assets/by-election-village-reference/09020.json",
+          "sha256": "f1ff27370103833a3268bdbb9e5047804b6ab999099a54fe3aeb8e6a52cc7c9e"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+          "sha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+          "document": "表8",
+          "workbookSha256": "56ba64a94574ca5da8c7f6bf4389d25f207571ac8a64c3222270af3a6367b897",
+          "registrationSource": {
+            "url": "https://web.cec.gov.tw/api/file/e4bd9065-6a40-4c76-8358-235eef394a34.pdf",
+            "sha256": "3cea8a20f1d97d9db1c5cbdbe8eaa520989b7740b977e77ffb37f032c58bd3df",
+            "pdf_pages": [
+              1,
+              4
+            ],
+            "registered_total_male_female": [
+              117730,
+              58291,
+              59439
+            ],
+            "not_actual_turnout": true
+          }
+        },
+        "identityCount": 37,
+        "identityWithActualStationRefs": 37,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 329,
+        "id": "by:legislative:2019-03-16:彰化县:1",
+        "tag": "ch",
+        "sourceRows": 119,
+        "formalUnits": 119,
+        "runtimeRows": 119,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 6,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "10007",
+          "date": "2019-03-16",
+          "version": "2018 年版",
+          "count": 119,
+          "returns": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+          "file": "assets/by-election-village-reference/2019-107/10007.json",
+          "sha256": "79e620ea47d07e2a1f9058f283505fd2691da1c6b1a4c15caab80b39f6a959e3"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+          "sha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+          "document": "表8",
+          "workbookSha256": "6b520d7f6b63173bf8a330887f6d5e21171a16dc06f2b3cf3afb28247a42812a"
+        },
+        "identityCount": 119,
+        "identityWithActualStationRefs": 119,
+        "glyphVariant": [],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      },
+      {
+        "number": 329,
+        "id": "by:legislative:2019-03-16:台南市:2",
+        "tag": "tn",
+        "sourceRows": 179,
+        "formalUnits": 179,
+        "runtimeRows": 179,
+        "combined": 0,
+        "agg": {
+          "candidateMatch": true,
+          "statsMatch": true,
+          "townMatches": 14,
+          "townMismatch": []
+        },
+        "reference": {
+          "county": "67000",
+          "date": "2019-03-16",
+          "version": "2018 年版",
+          "count": 179,
+          "returns": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+          "file": "assets/by-election-village-reference/67000.json",
+          "sha256": "6b39b0cdb1d1d9f587854b7f287a4feaa522db843528aa30f3a570612e5f593e"
+        },
+        "source": {
+          "url": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+          "sha256": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+          "document": "表8",
+          "workbookSha256": "b82738050f2f5457d91bff64555f9896354b11f04d551f58e942e7040ead437e"
+        },
+        "identityCount": 179,
+        "identityWithActualStationRefs": 179,
+        "glyphVariant": [
+          {
+            "town": "西港區",
+            "label": "林里",
+            "formalLabel": "檨林里",
+            "stationIdsProvenByFormal": true,
+            "pdfPages": null
+          }
+        ],
+        "valueConflicts": [],
+        "combinedGroups": [],
+        "partialHeld": [],
+        "actualGroupCase": false
+      }
+    ],
+    "actualCombinedGroupMaps": [
+      {
+        "id": "by:legislative:2009-12-05:南投县:1",
+        "blob": "cf93cffbfe8cdfea660efdf495460e341656f03f",
+        "path": "assets/by-election-village-reference/2011-10012/10008-2009-nantou-d1-groups.json",
+        "count": 1,
+        "reference": {
+          "file": "assets/by-election-village-reference/2011-10012/10008-2009-nantou-d1-groups.json",
+          "sha256": "57b3655fecff4a68c080bbcb86a063abfd50fa16fbd71dd6713cb070529b98fa",
+          "version": "2011年12月参考版",
+          "exactElectionDayBoundary": false,
+          "groupCount": 1,
+          "memberCount": 2,
+          "sourceSHA256": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+          "sourceUrl": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10008.json",
+          "sourceLabel": "内政部历史村里界参考图",
+          "derivedGroupCount": 1,
+          "scopeBasis": "official-form8"
+        },
+        "rows": [
+          {
+            "shape": "2009-nantou-d1-group-1"
+          }
+        ]
+      },
+      {
+        "id": "by:legislative:2015-02-07:屏东县:3",
+        "blob": "d68720b3cc7dadd3a55961e3348765fd44437cb6",
+        "path": "assets/by-election-village-reference/2015-10309/10013-2015-pingtung-d3-groups.json",
+        "count": 6,
+        "reference": {
+          "file": "assets/by-election-village-reference/2015-10309/10013-2015-pingtung-d3-groups.json",
+          "sha256": "d6266297f58a7bd0bbc350dd4b5b834fcc49e7fc93694da81cf77865aa81a589",
+          "version": "2014年9月参考版",
+          "exactElectionDayBoundary": false,
+          "groupCount": 6,
+          "memberCount": 27,
+          "sourceSHA256": "62266be4bb4f8af9a77a8779ec671d4683605ae9613fdd1a938b741f19fe2b63",
+          "sourceUrl": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/10013.json",
+          "sourceLabel": "内政部历史村里界参考图",
+          "derivedGroupCount": 0,
+          "scopeBasis": "official-form8"
+        },
+        "rows": [
+          {
+            "shape": "2015-pingtung-d3-group-1"
+          },
+          {
+            "shape": "2015-pingtung-d3-group-2"
+          },
+          {
+            "shape": "2015-pingtung-d3-group-3"
+          },
+          {
+            "shape": "2015-pingtung-d3-group-4"
+          },
+          {
+            "shape": "2015-pingtung-d3-group-5"
+          },
+          {
+            "shape": "2015-pingtung-d3-group-6"
+          }
+        ]
+      },
+      {
+        "id": "by:legislative:2015-02-07:苗栗县:2",
+        "blob": "294b1db76ef380aeafb837d2c011e1a525428bb5",
+        "path": "assets/by-election-village-reference/2015-10309/10005-2015-miaoli-d2-groups.json",
+        "count": 1,
+        "reference": {
+          "file": "assets/by-election-village-reference/2015-10309/10005-2015-miaoli-d2-groups.json",
+          "sha256": "2e6c1f2e8de7afc467dc69eaca4996a27f8bfa17a56057726a6e7547cff7cc5f",
+          "version": "2014年9月参考版",
+          "exactElectionDayBoundary": false,
+          "groupCount": 1,
+          "memberCount": 2,
+          "sourceSHA256": "d5761bf552d34f23c279da82e72b54d2c0a156ed89cd87369dc1f769e6844cfc",
+          "sourceUrl": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309/villages/10005.json",
+          "sourceLabel": "内政部历史村里界参考图",
+          "derivedGroupCount": 1,
+          "scopeBasis": "official-form8"
+        },
+        "rows": [
+          {
+            "shape": "2015-miaoli-d2-group-1"
+          }
+        ]
+      }
+    ],
+    "totals": {
+      "single": 1491,
+      "group": 8,
+      "sourceRows": 1503,
+      "partialHeld": 4,
+      "statsFields": 5964,
+      "voteCells": 5244,
+      "groupVoteCells": 29
+    },
+    "formalMapExistingTotal": 1662,
+    "scope232SeparateSourceMapRows": 171,
+    "limits": "The two 2011 map assets are independently CEC database-backed, not solely the old PR's printed precinct research. 12 other cases match 1491 already-formal single-village rows and 8 grouped results; 470 old town-name verified rows lack explicit station IDs in the formal asset. Four partial-label rows cannot be separately mapped as full village totals; held; group counted once."
+  },
+  "actualPublicFiles": [
+    {
+      "path": "history-by-election-core.js",
+      "expected": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      "actual": "f5e0da0552fedaa34f34146a22275a23b5df9a89",
+      "bytes": 128955,
+      "same": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "expected": "3305efb914e5de381789b17ad2749933ab794277",
+      "actual": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+      "bytes": 1142395,
+      "same": false
+    },
+    {
+      "path": "assets/by-election-combined-village-returns.json",
+      "expected": "b13d06c7b3a490741824993cfaecdec590b15a44",
+      "actual": "b13d06c7b3a490741824993cfaecdec590b15a44",
+      "bytes": 15217,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+      "expected": "4bb09e16ee5600ea7829fae5725553489e5e5ac1",
+      "actual": "4bb09e16ee5600ea7829fae5725553489e5e5ac1",
+      "bytes": 76996,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/10009.json",
+      "expected": "43541b216cc75100d2bdbc273e391a6080c4a19a",
+      "actual": "43541b216cc75100d2bdbc273e391a6080c4a19a",
+      "bytes": 142088,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+      "expected": "627d6b4afc83fa589afbb20239211c713fee237a",
+      "actual": "627d6b4afc83fa589afbb20239211c713fee237a",
+      "bytes": 51597,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/10008.json",
+      "expected": "2f12d46a31480c2d1646bbc0f78eed2c8e80a8d8",
+      "actual": "2f12d46a31480c2d1646bbc0f78eed2c8e80a8d8",
+      "bytes": 224398,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+      "expected": "a28a60823a76f483ec0bc6aca955fe021d50cfea",
+      "actual": "a28a60823a76f483ec0bc6aca955fe021d50cfea",
+      "bytes": 31698,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/66000.json",
+      "expected": "7e819c41f9c900912844ac6dff91d7b53cacb219",
+      "actual": "7e819c41f9c900912844ac6dff91d7b53cacb219",
+      "bytes": 74060,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+      "expected": "385d0a364e473db644bae81d7805782467c32840",
+      "actual": "385d0a364e473db644bae81d7805782467c32840",
+      "bytes": 47477,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10008.json",
+      "expected": "f86a3bfceba768cc8eece18dae21df955d8fb06d",
+      "actual": "f86a3bfceba768cc8eece18dae21df955d8fb06d",
+      "bytes": 176329,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+      "expected": "0cdf309c6a449f02212486558d227246550a95b9",
+      "actual": "0cdf309c6a449f02212486558d227246550a95b9",
+      "bytes": 65376,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10013.json",
+      "expected": "ddbe76f74eae196d0d925a49f056ec9cd99a1114",
+      "actual": "ddbe76f74eae196d0d925a49f056ec9cd99a1114",
+      "bytes": 136168,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+      "expected": "355a856cc1fee3298cb5e50142006bb819c03581",
+      "actual": "355a856cc1fee3298cb5e50142006bb819c03581",
+      "bytes": 23789,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/66000.json",
+      "expected": "79c1c0b6fef3cca37c3d0cf4656468d7a1b1ba5e",
+      "actual": "79c1c0b6fef3cca37c3d0cf4656468d7a1b1ba5e",
+      "bytes": 30400,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+      "expected": "b37d811d32af28efe76ba4d759c30f830a9d1294",
+      "actual": "b37d811d32af28efe76ba4d759c30f830a9d1294",
+      "bytes": 56775,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10007.json",
+      "expected": "a76e5f3e6c77ab6f9d968aa47c429964021b1fe3",
+      "actual": "a76e5f3e6c77ab6f9d968aa47c429964021b1fe3",
+      "bytes": 103508,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+      "expected": "5d924332e711852f56e9dcdfcb102cb874877714",
+      "actual": "5d924332e711852f56e9dcdfcb102cb874877714",
+      "bytes": 63050,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10005.json",
+      "expected": "a41691b16e793637ffff871c0d7c915b7317bf54",
+      "actual": "a41691b16e793637ffff871c0d7c915b7317bf54",
+      "bytes": 150004,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+      "expected": "e20bcb1c80cea3a588c6ff594787781017958c8d",
+      "actual": "e20bcb1c80cea3a588c6ff594787781017958c8d",
+      "bytes": 49307,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2019-107/65000.json",
+      "expected": "ef89c9b9081c04ab63ebe32379adcb46c28f9c3e",
+      "actual": "ef89c9b9081c04ab63ebe32379adcb46c28f9c3e",
+      "bytes": 35694,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+      "expected": "32b26187bca68b9ebda47349f28ca0a776c353d4",
+      "actual": "32b26187bca68b9ebda47349f28ca0a776c353d4",
+      "bytes": 21102,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/09020.json",
+      "expected": "e6292da3641670c9fa993de4c36c64bf44b5de3e",
+      "actual": "e6292da3641670c9fa993de4c36c64bf44b5de3e",
+      "bytes": 33749,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+      "expected": "1283d8c3bdd92f930b1dd765bd1405f4664f2b83",
+      "actual": "1283d8c3bdd92f930b1dd765bd1405f4664f2b83",
+      "bytes": 57682,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2019-107/10007.json",
+      "expected": "91caba98050f02eeb09297b49bd00af95ad2c06d",
+      "actual": "91caba98050f02eeb09297b49bd00af95ad2c06d",
+      "bytes": 78126,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+      "expected": "ea457a3b53ddf6b9a6e93be40ff52cc112b1af70",
+      "actual": "ea457a3b53ddf6b9a6e93be40ff52cc112b1af70",
+      "bytes": 100362,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/67000.json",
+      "expected": "08f243269ac79487d83cd89bf5738fd44e5841de",
+      "actual": "08f243269ac79487d83cd89bf5738fd44e5841de",
+      "bytes": 170997,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+      "expected": "19d69ec340c1486b9c667ee389dbdd0b76c36409",
+      "actual": "19d69ec340c1486b9c667ee389dbdd0b76c36409",
+      "bytes": 48385,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/67000.json",
+      "expected": "0c8f9fce45205ee48a4b794678bbb77d782bcd37",
+      "actual": "0c8f9fce45205ee48a4b794678bbb77d782bcd37",
+      "bytes": 42349,
+      "same": true
+    },
+    {
+      "path": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+      "expected": "304c47e7a0364a41362298998e80fac584fb6989",
+      "actual": "304c47e7a0364a41362298998e80fac584fb6989",
+      "bytes": 35959,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/64000.json",
+      "expected": "a7d04ef0ba8d13d021c70cc30061625756603cb3",
+      "actual": "a7d04ef0ba8d13d021c70cc30061625756603cb3",
+      "bytes": 51428,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2011-10012/10008-2009-nantou-d1-groups.json",
+      "expected": "cf93cffbfe8cdfea660efdf495460e341656f03f",
+      "actual": "cf93cffbfe8cdfea660efdf495460e341656f03f",
+      "bytes": 6044,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10013-2015-pingtung-d3-groups.json",
+      "expected": "d68720b3cc7dadd3a55961e3348765fd44437cb6",
+      "actual": "d68720b3cc7dadd3a55961e3348765fd44437cb6",
+      "bytes": 63268,
+      "same": true
+    },
+    {
+      "path": "assets/by-election-village-reference/2015-10309/10005-2015-miaoli-d2-groups.json",
+      "expected": "294b1db76ef380aeafb837d2c011e1a525428bb5",
+      "actual": "294b1db76ef380aeafb837d2c011e1a525428bb5",
+      "bytes": 7864,
+      "same": true
+    }
+  ],
+  "publicManifestScopedEquality": {
+    "blob": "120facc6a142b4df61ad83c8d9dcb67f79c06eca",
+    "scope": [
+      [
+        "by:legislative:2009-09-26:云林县:2",
+        true
+      ],
+      [
+        "by:legislative:2009-12-05:南投县:1",
+        true
+      ],
+      [
+        "by:legislative:2013-01-26:台中市:2",
+        true
+      ],
+      [
+        "by:legislative:2015-02-07:南投县:2",
+        true
+      ],
+      [
+        "by:legislative:2015-02-07:屏东县:3",
+        true
+      ],
+      [
+        "by:legislative:2015-02-07:台中市:6",
+        true
+      ],
+      [
+        "by:legislative:2015-02-07:彰化县:4",
+        true
+      ],
+      [
+        "by:legislative:2015-02-07:苗栗县:2",
+        true
+      ],
+      [
+        "by:legislative:2019-03-16:新北市:3",
+        true
+      ],
+      [
+        "by:legislative:2019-03-16:金门县:all",
+        true
+      ],
+      [
+        "by:legislative:2019-03-16:彰化县:1",
+        true
+      ],
+      [
+        "by:legislative:2019-03-16:台南市:2",
+        true
+      ],
+      [
+        "by:legislative:2011-03-05:台南市:4",
+        true
+      ],
+      [
+        "by:legislative:2011-03-05:高雄市:4",
+        true
+      ]
+    ]
+  },
+  "initialFormalProductionCommits": [
+    {
+      "id": "by:legislative:2011-03-05:高雄市:4",
+      "path": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+      "commits": [
+        {
+          "sha": "9e0f5d42faf77ddfdaf407b2d290b8cbca4f5a05",
+          "msg": "Publish 2011 village returns and independently accepted 2023 Taipei scope (#1142)",
+          "date": "2026-12-20T02:58:19Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2015-02-07:彰化县:4",
+      "path": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+      "commits": [
+        {
+          "sha": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+          "msg": "Publish 2015 legislative by-election results for 378 villages",
+          "date": "2026-12-20T02:11:29Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2019-03-16:台南市:2",
+      "path": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+      "commits": [
+        {
+          "sha": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+          "msg": "Publish 2019 five by-election village result tables",
+          "date": "2026-12-20T02:25:08Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2011-03-05:台南市:4",
+      "path": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+      "commits": [
+        {
+          "sha": "9e0f5d42faf77ddfdaf407b2d290b8cbca4f5a05",
+          "msg": "Publish 2011 village returns and independently accepted 2023 Taipei scope (#1142)",
+          "date": "2026-12-20T02:58:19Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2015-02-07:屏东县:3",
+      "path": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+      "commits": [
+        {
+          "sha": "67edaa20827a630e06c04545f7825924efe9180c",
+          "msg": "独立验收 2015 苗栗与屏东补选部分村里结果",
+          "date": "2026-12-20T05:28:55Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2009-12-05:南投县:1",
+      "path": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+      "commits": [
+        {
+          "sha": "bfb06b99fd92712e478a4bed38c9ff90b61f8521",
+          "msg": "Candidate: verify partial village returns for Nantou and Hualien",
+          "date": "2026-12-20T04:38:15Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2015-02-07:台中市:6",
+      "path": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+      "commits": [
+        {
+          "sha": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+          "msg": "Publish 2015 legislative by-election results for 378 villages",
+          "date": "2026-12-20T02:11:29Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2015-02-07:南投县:2",
+      "path": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+      "commits": [
+        {
+          "sha": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+          "msg": "Publish 2015 legislative by-election results for 378 villages",
+          "date": "2026-12-20T02:11:29Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2015-02-07:苗栗县:2",
+      "path": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+      "commits": [
+        {
+          "sha": "67edaa20827a630e06c04545f7825924efe9180c",
+          "msg": "独立验收 2015 苗栗与屏东补选部分村里结果",
+          "date": "2026-12-20T05:28:55Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2009-09-26:云林县:2",
+      "path": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+      "commits": [
+        {
+          "sha": "45bb3c1a271aa63b81af2bde19fee59358daf070",
+          "msg": "Add verified village results for three legislative by-elections (#1143)",
+          "date": "2026-12-20T03:20:10Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2013-01-26:台中市:2",
+      "path": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+      "commits": [
+        {
+          "sha": "69ec551f5a51d3394feea133f37135e3a01d690b",
+          "msg": "Integrate Taichung and Chiayi by-election village results with auditable fields",
+          "date": "2026-12-20T01:56:36Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2019-03-16:金门县:all",
+      "path": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+      "commits": [
+        {
+          "sha": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+          "msg": "Publish 2019 five by-election village result tables",
+          "date": "2026-12-20T02:25:08Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2019-03-16:新北市:3",
+      "path": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+      "commits": [
+        {
+          "sha": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+          "msg": "Publish 2019 five by-election village result tables",
+          "date": "2026-12-20T02:25:08Z"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2019-03-16:彰化县:1",
+      "path": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+      "commits": [
+        {
+          "sha": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+          "msg": "Publish 2019 five by-election village result tables",
+          "date": "2026-12-20T02:25:08Z"
+        }
+      ]
+    }
+  ],
+  "initialFormalReleaseChain": [
+    {
+      "number": 1140,
+      "head": "fac9942bce3ced2843fbab1d99bbdef0072d7ca7",
+      "merged": "2026-12-20T02:22:57Z",
+      "title": "发布：2015 三场立委补选 378 个村里得票与统计",
+      "merge": "982a369aa671c1afe05d08022789bd666589fb42",
+      "prRuns": [
+        {
+          "id": 50568993633,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50568993627,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        },
+        {
+          "id": 50568993624,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50570036603,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50570036604,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50570036641,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1146,
+      "head": "976cbc39f46dbb2a943b2aebffedea505b59e516",
+      "merged": "2026-12-20T05:02:54Z",
+      "title": "发布：补齐南投、花莲两场补选的部分村里票表",
+      "merge": "598e4bf1e6407d0050aa0e30f30e46236ad7574a",
+      "prRuns": [
+        {
+          "id": 50581982233,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50581982209,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50581982234,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50583854722,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50583854754,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50583854683,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1142,
+      "head": "7097cfe52a781a494c7cb0cfd989ded0c240de42",
+      "merged": "2026-12-20T02:58:19Z",
+      "title": "发布：2011 年两场补选村里结果及台北 2023 法定范围",
+      "merge": "9e0f5d42faf77ddfdaf407b2d290b8cbca4f5a05",
+      "prRuns": [
+        {
+          "id": 50571834712,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50571834766,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50571834719,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50573076219,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50573076240,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50573076259,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1147,
+      "head": "64709f64ba84f694c1e4b47ab6fd8dba23f50f42",
+      "merged": "2026-12-20T06:02:01Z",
+      "title": "发布：苗栗与屏东两场补选部分村里得票及统计",
+      "merge": "1afa019279ac4732cdd5cc424ece56dc3004c76c",
+      "prRuns": [
+        {
+          "id": 50586421375,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50586421332,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        },
+        {
+          "id": 50586421420,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50588925755,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50588925794,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50588925805,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1143,
+      "head": "6262e7723913dfea83c9ee8a266e01e01ad538d0",
+      "merged": "2026-12-20T03:20:11Z",
+      "title": "发布三场立委补选 411 个村里的正式得票及投票统计",
+      "merge": "45bb3c1a271aa63b81af2bde19fee59358daf070",
+      "prRuns": [
+        {
+          "id": 50573237299,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50573237333,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50573237352,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50575033904,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50575033901,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50575033972,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1141,
+      "head": "c6825cf3d5f16c9903462ef89f02f89db6eda8e0",
+      "merged": "2026-12-20T02:41:32Z",
+      "title": "发布：2019 五场立委补选 501 个村里结果",
+      "merge": "fffbbefac011ef729dd7a2666225b2cba5ef1cfe",
+      "prRuns": [
+        {
+          "id": 50570239135,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        },
+        {
+          "id": 50570239110,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50570239098,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50571670049,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50571670048,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50571670262,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "number": 1139,
+      "head": "69ec551f5a51d3394feea133f37135e3a01d690b",
+      "merged": "2026-12-20T02:08:22Z",
+      "title": "接入两场补选的台中92里、嘉义178村里票表与完整度",
+      "merge": "3b4ebcda7636a93654193f2ddcb1a9ec7f0edcb9",
+      "prRuns": [
+        {
+          "id": 50567601175,
+          "name": "Research handoff validation",
+          "conclusion": "skipped",
+          "status": "completed"
+        },
+        {
+          "id": 50567601167,
+          "name": "Map visual regression (desktop, mobile and export)",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50567601181,
+          "name": "Website regression checks",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ],
+      "mergeRuns": [
+        {
+          "id": 50568669667,
+          "name": "Map performance and label audit",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50568669624,
+          "name": "Verify published map labels",
+          "conclusion": "success",
+          "status": "completed"
+        },
+        {
+          "id": 50568669651,
+          "name": "PR lifecycle inventory",
+          "conclusion": "success",
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "actualRemainingQueues": {
+    "byCoreBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "byVillageBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "realKeys": {
+      "by:legislative:2009-09-26:云林县:2": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2009-09-26:云林县:2",
+            "office": "legislative",
+            "year": 2009,
+            "date": "2009-09-26",
+            "county": "云林县",
+            "district": "第2选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+              "units": 178,
+              "voteCells": 534,
+              "statisticsFields": 712,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2009-12-05:南投县:1": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2009-12-05:南投县:1",
+            "office": "legislative",
+            "year": 2009,
+            "date": "2009-12-05",
+            "county": "南投县",
+            "district": "第1选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+              "units": 117,
+              "voteCells": 234,
+              "statisticsFields": 468,
+              "fields": [],
+              "partialCoverage": true,
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2013-01-26:台中市:2": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2013-01-26:台中市:2",
+            "office": "legislative",
+            "year": 2013,
+            "date": "2013-01-26",
+            "county": "台中市",
+            "district": "第2选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+              "units": 92,
+              "voteCells": 276,
+              "statisticsFields": 368,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2015-02-07:南投县:2": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2015-02-07:南投县:2",
+            "office": "legislative",
+            "year": 2015,
+            "date": "2015-02-07",
+            "county": "南投县",
+            "district": "第2选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+              "units": 142,
+              "voteCells": 426,
+              "statisticsFields": 568,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2015-02-07:屏东县:3": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2015-02-07:屏东县:3",
+            "office": "legislative",
+            "year": 2015,
+            "date": "2015-02-07",
+            "county": "屏东县",
+            "district": "第3选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+              "units": 148,
+              "voteCells": 592,
+              "statisticsFields": 592,
+              "fields": [],
+              "partialCoverage": true,
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2015-02-07:台中市:6": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2015-02-07:台中市:6",
+            "office": "legislative",
+            "year": 2015,
+            "date": "2015-02-07",
+            "county": "台中市",
+            "district": "第6选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+              "units": 72,
+              "voteCells": 144,
+              "statisticsFields": 288,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2015-02-07:彰化县:4": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2015-02-07:彰化县:4",
+            "office": "legislative",
+            "year": 2015,
+            "date": "2015-02-07",
+            "county": "彰化县",
+            "district": "第4选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+              "units": 164,
+              "voteCells": 656,
+              "statisticsFields": 656,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2015-02-07:苗栗县:2": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2015-02-07:苗栗县:2",
+            "office": "legislative",
+            "year": 2015,
+            "date": "2015-02-07",
+            "county": "苗栗县",
+            "district": "第2选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+              "units": 140,
+              "voteCells": 420,
+              "statisticsFields": 560,
+              "fields": [],
+              "partialCoverage": true,
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2019-03-16:新北市:3": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2019-03-16:新北市:3",
+            "office": "legislative",
+            "year": 2019,
+            "date": "2019-03-16",
+            "county": "新北市",
+            "district": "第3选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+              "units": 103,
+              "voteCells": 309,
+              "statisticsFields": 412,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2019-03-16:金门县:all": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2019-03-16:金门县:all",
+            "office": "legislative",
+            "year": 2019,
+            "date": "2019-03-16",
+            "county": "金门县",
+            "district": "金门县",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+              "units": 37,
+              "voteCells": 222,
+              "statisticsFields": 148,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2019-03-16:彰化县:1": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2019-03-16:彰化县:1",
+            "office": "legislative",
+            "year": 2019,
+            "date": "2019-03-16",
+            "county": "彰化县",
+            "district": "第1选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+              "units": 119,
+              "voteCells": 357,
+              "statisticsFields": 476,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2019-03-16:台南市:2": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2019-03-16:台南市:2",
+            "office": "legislative",
+            "year": 2019,
+            "date": "2019-03-16",
+            "county": "台南市",
+            "district": "第2选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+              "units": 179,
+              "voteCells": 1074,
+              "statisticsFields": 716,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_form8_village_scope",
+              "mapRenderable": false
+            },
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2011-03-05:台南市:4": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2011-03-05:台南市:4",
+            "office": "legislative",
+            "year": 2011,
+            "date": "2011-03-05",
+            "county": "台南市",
+            "district": "第4选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+              "units": 99,
+              "voteCells": 297,
+              "statisticsFields": 396,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_cec_database_village",
+              "mapRenderable": false
+            },
+            "verifiedActualScope": {
+              "file": "reports/research-handoffs/20261220-2011-march-legal-scope/manifest.json",
+              "fields": [
+                "actual_scope"
+              ],
+              "administrativeUnits": 99,
+              "scope": "dated_cec_whole_town_legal_coverage",
+              "mapRenderable": false
+            },
+            "verifiedElectionRoster": {
+              "file": "reports/research-handoffs/20261220-tainan-2011-crosswalk/crosswalk.json",
+              "fields": [
+                "election_date_roster"
+              ],
+              "administrativeUnits": 99,
+              "scope": "matched_post_merger_official_codes",
+              "mapRenderable": false
+            },
+            "fields": [
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      },
+      "by:legislative:2011-03-05:高雄市:4": {
+        "core": [],
+        "village": [
+          {
+            "id": "village:by:legislative:2011-03-05:高雄市:4",
+            "office": "legislative",
+            "year": 2011,
+            "date": "2011-03-05",
+            "county": "高雄市",
+            "district": "第4选区",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+              "units": 72,
+              "voteCells": 144,
+              "statisticsFields": 288,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ],
+              "grain": "official_cec_database_village",
+              "mapRenderable": false
+            },
+            "verifiedActualScope": {
+              "file": "reports/research-handoffs/20261220-2011-march-legal-scope/manifest.json",
+              "fields": [
+                "actual_scope"
+              ],
+              "administrativeUnits": 72,
+              "scope": "dated_cec_whole_town_legal_coverage",
+              "mapRenderable": false
+            },
+            "fields": [
+              "election_date_roster",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      }
+    },
+    "all14VillageTasksRetained": true,
+    "byCoreExistingTasksIn14Scopes": 0
+  },
+  "separateProductionCandidate": {
+    "head": "65a0a854daacf2cee50389fb50c081b344547272",
+    "tree": "a59e5b39635d03d5d77feabe168873fbcd715083",
+    "newLinks": 11,
+    "scopeEvidenceType": "text no geometry",
+    "oldSourceLinksPreserved": true,
+    "formalVotes": 0,
+    "formalStats": 0,
+    "legalMap": 0,
+    "noticeProof": "reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json",
+    "nativeTargetTests": 7,
+    "actualFixedTestResult": "FIXED {\"history-by-election-core.js\": \"f5e0da0552fedaa34f34146a22275a23b5df9a89\", \"history-loader.js\": \"1aadcd7b190493e2dc6049880229294ed0c416f5\", \"history-by-election-ui.js\": \"c957fc26161f77aa40066e90d05fafb72b2c3ec3\", \"assets/history-by-elections.json\": \"93723982ba59070b65d6ed35abf0e84edd8e6c88\", \"index.html\": \"45a554e8f8bd4119a66cb2e07bafcedc379f11d0\", \"map-v60.html\": \"0cc75e176f1e92cc182b4d4df353110aa096a702\", \"reports/research-handoffs/20261228-legislative-original-notices-232-325-326-327.json\": \"cadc3b020609f530fe03500b1b5c3f58e55ce7d0\", \"reports/research-handoffs/20261228-yilan2012-announced-station-electorate-and-winner-links.json\": \"0fe6823b95765351fbf340cd4821e9f3b96aee97\", \"reports/research-handoffs/20261228-open650-nanzhuang-notice-replay.json\": \"294159ddf5808ce1d74252c975016f1f13c62fe3\", \"sources/history-expansion/research/kinhu-2003-toucheng-2004-timeline/evidence.json\": \"7840e2a6a27ebfff9f5032f55af0e869d527c844\", \"tests/helpers/legislative-original-notices.cjs\": \"acaf199bf83580253d9e4bf821e1ff370e44f094\", \"tests/history-by-election-legislative-original-notices.test.cjs\": \"3c1a67b080dbf9215034999bb45d0757bea520a2\", \"tests/history-by-election-yilan2012-notice-links.test.cjs\": \"b481ed50378fd8892a9c42e9676b1746a87fe96a\", \"tests/history-by-election-nanzhuang2020-station-notice.test.cjs\": \"8b902683b8e131292b28e06753bcd26ad39343da\", \"tests/by-election-winner-announcement-links.test.cjs\": \"ad64a943d120f99bbeb56cc7c1b45efc1f5c2500\", \"tests/history-1989-penghu-map-replay-cache.test.cjs\": \"18719ee1400e301194ea3efe8d6e872f50142aaa\", \"history-early-workspace.js\": \"88a36737cfad0c52e6d491db1bbeef7eaa4cd8c2\"}\n✔ Nine original elected notices and two historical legal text scopes preserve all 173 former contest objects (37.968292ms)\n✔ Exact notice cache versions and preload/load agree (0.518932ms)\n✔ two Yilan2012 notices provide source links and 44 announced registered-electorate scopes only (10.628228ms)\n✔ 南庄2020签章设所公告仅增加现有结果的可复核原件链接及9项公告辖村，不生成结果或地图 (18.113288ms)\n✔ 选前公告源数据保持可复核，现有公开 UI 读取同一乡镇原件链接，缓存版本一致 (0.74557ms)\n✔ Structured original winner announcement links use independent verified original, with honest minutes/planned labels (0.743987ms)\n✔ Corrected printed archive is read and downloaded with the identical cache revision, preloader same as loader (0.40341ms)\nℹ tests 7\nℹ suites 0\nℹ pass 7\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 74.431089\n"
+  },
+  "limits": [
+    "No new formal votes, candidates, statistic values, or map coverage credited to previous adoption.",
+    "No legal boundary fabricated. 8 whole reporting groups retain one unchanged result each; four isolated partial subtotals withheld.",
+    "2011 Tainan/Kaohsiung scope original is already used by current site. Tainan 198 precinct CSV only town/county exact, not direct village station mapping; Kaohsiung original precinct sheets not obtained by PR232.",
+    "2015 Pingtung registration sex counts and 2019 Kinmen 82 station sex counts are registration evidence, not turnout; no additional task removal or independent actual polling-day mapping inferred.",
+    "2019 official workbook archive eight member hashes exact. Original source file hashes independently re-fetched; not all print tables freshly transcribed, existing structured evidence and formal results were compared.",
+    "New original-source links are separate candidate pending protection and independent online verification, not yet counted published."
+  ],
+  "netNew": 0
+}

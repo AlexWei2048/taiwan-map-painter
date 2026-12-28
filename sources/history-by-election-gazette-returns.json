@@ -13344,7 +13344,41 @@
       },
       "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
     },
-    "turnout_source": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY"
+    "turnout_source": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+    "winnerAnnouncement": {
+      "date": null,
+      "plannedPublicationDate": "1997-12-04",
+      "documentNumber": null,
+      "evidenceLevel": "planned-publication-only",
+      "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "sourceSha256": "2395b5647109ab936db61502ddd5ea2518f41e693277efe71e8f7fe914b7dbf4",
+      "review": "中選會第234次會議第2案審定當選結果，第3案通過公告稿並排定1997-12-04發布；實際發文原件與文號未核，不能以同日立院到職取代。",
+      "researchPR": 540,
+      "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+    },
+    "candidate_bulletin_evidence": {
+      "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+      "sourceType": "official-election-bulletin",
+      "documentNumber": null,
+      "rows": [
+        [
+          1,
+          "蔡同榮"
+        ],
+        [
+          2,
+          "黃敏惠"
+        ]
+      ],
+      "independentReview": {
+        "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+        "bytes": 9988741,
+        "page": 1,
+        "visualReview": true,
+        "section": "壹、立法委員區域補選候選人",
+        "evidenceReport": "reports/research-handoffs/20261228-540-chiayi1997-bulletin-independent-replay.json"
+      }
+    }
   },
   "by:legislative:1998-01-24:新竹县:all": {
     "catalog": {

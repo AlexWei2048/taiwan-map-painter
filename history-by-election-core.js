@@ -250,6 +250,13 @@
     }else if(!["ballots","valid","invalid"].every(k=>isCount(p[k]))||p.ballots>p.electorate||p.valid+p.invalid!==p.ballots||
        c.candidates.reduce((sum,r)=>sum+r.votes,0)!==p.valid||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.011)issue("次级投票统计无法对账");
    }
+   if(c.candidate_bulletin_evidence!==undefined){
+    const proof=c.candidate_bulletin_evidence,v=proof?.independentReview;
+    if(!proof||proof.sourceType!=='official-election-bulletin'||typeof proof.source!=='string'||!/^https:\/\/bulletin\.cec\.gov\.tw\/.*\.pdf#page=\d+$/.test(proof.source)||
+      proof.documentNumber!==null||!v||v.visualReview!==true||!/^[0-9a-f]{64}$/.test(v.sha256||'')||!Number.isInteger(v.bytes)||v.bytes<=0||!Number.isInteger(v.page)||v.page<=0||
+      !proof.source.endsWith('#page='+v.page)||!v.evidenceReport||!Array.isArray(proof.rows)||proof.rows.length!==c.candidates.length||
+      new Set(proof.rows.map(r=>r?.[0])).size!==c.candidates.length||!proof.rows.every(r=>Array.isArray(r)&&r.length===2&&c.candidates.some(x=>x.number===r[0]&&x.name===r[1])))issue("官方选举公报无法与现有姓名和号次对应");
+   }
    if(c.candidate_roster_evidence!==undefined){
     const proof=c.candidate_roster_evidence;
     if(!proof||typeof proof.source!=="string"||!/^https:\/\/web\.cec\.gov\.tw\//.test(proof.source)||

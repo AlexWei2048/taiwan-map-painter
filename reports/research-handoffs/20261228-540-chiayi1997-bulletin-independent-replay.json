@@ -1,0 +1,127 @@
+{
+  "parentCommit": "7b0c018021bb65029902ba760c6bf52443914226",
+  "scope": "PR #540 嘉义市1997立法委员补选；#555公报先前转录的独立原件复核；不代表整PR验收",
+  "id": "by:legislative:1997-11-29:嘉义市:all",
+  "officialSources": [
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+      "bytes": 9988741,
+      "sha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa",
+      "page": 1,
+      "method": "direct PDF download and rendered visual review, right-hand legislative by-election section; adjacent mayor contest excluded",
+      "rows": [
+        [
+          1,
+          "蔡同榮",
+          "男",
+          "民主進步黨"
+        ],
+        [
+          2,
+          "黃敏惠",
+          "女",
+          "中國國民黨"
+        ]
+      ]
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "bytes": 369689,
+      "sha256": "2395b5647109ab936db61502ddd5ea2518f41e693277efe71e8f7fe914b7dbf4",
+      "page": 2,
+      "printedPage": 118,
+      "method": "direct PDF pdftotext, decisions 2/3",
+      "rows": [
+        [
+          63801,
+          "蔡同榮",
+          true
+        ],
+        [
+          50616,
+          "黃敏惠",
+          false
+        ]
+      ],
+      "plannedAnnouncement": "1997-12-04",
+      "actualAnnouncement": null
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=18",
+      "bytes": 537054,
+      "sha256": "b11a06c4b647b5d73554444fb4b897996a42ecdab006a5e874cf87dcffae7c7e",
+      "method": "direct PDF pdftotext",
+      "electionDate": "1997-11-29"
+    }
+  ],
+  "oldCandidateRows": [
+    [
+      1,
+      "蔡同榮",
+      "男",
+      "民主進步黨",
+      63801,
+      true,
+      false
+    ],
+    [
+      2,
+      "黃敏惠",
+      "女",
+      "中國國民黨",
+      50616,
+      false,
+      false
+    ]
+  ],
+  "oldProvisionalTurnout": {
+    "status": "secondary-primary-pending",
+    "electorate": 177171,
+    "ballots": 118243,
+    "valid": 114417,
+    "invalid": 3826,
+    "sources": [
+      "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+      "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+    ],
+    "notes": "2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
+    "validSource": {
+      "method": "sum_complete_candidate_votes",
+      "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "values": [
+        63801,
+        50616
+      ],
+      "scope": "same election and existing count version"
+    },
+    "reportedTurnoutPercent": 66.74,
+    "fieldProvenance": {
+      "electorate": "cna-reported-exact",
+      "valid": "cna-reported-exact-and-cec-candidate-sum",
+      "invalid": "cna-reported-exact",
+      "ballots": "derived-exact-valid-plus-invalid",
+      "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+    },
+    "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
+  },
+  "unchangedFormalVoteFields": 2,
+  "unchangedNumbers": 2,
+  "unchangedMapAssociations": 0,
+  "netNewFormalVotes": 0,
+  "netNewCandidates": 0,
+  "netNewStats": 0,
+  "netMapCoverage": 0,
+  "netTaskReduction": 0,
+  "onlineStatus": "candidate-only",
+  "remaining": [
+    "#540 台中2024原住民区15乡镇缺正式投开票统计",
+    "嘉义1997正式投票统计原表与分区票表未得；partial_turnout 保持待核",
+    "1997-12-04公告实际发行原件及文号待核"
+  ],
+  "originalOpenPR": {
+    "number": 540,
+    "head": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+    "base": "1dd620bb381c7349b231b2f0c0bc7b3fc4ceaa29",
+    "scope": "Taichung 2024 D15 township stats and Chiayi 1997 candidate numbers. Only latter resolved prior by #555; direct source now independently verified and website link explicit."
+  }
+}
