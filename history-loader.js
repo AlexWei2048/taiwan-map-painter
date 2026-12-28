@@ -245,6 +245,7 @@
  versions['history-coverage.js']+='-lienchiang2026-township-source-v1';
  versions['history-coverage.js']+='-archived-five-source-links-v1';
  for(const f of ['history-2022.js','history-coverage.js','history-core.js'])versions[f]+='-jianshi1998-third-court-vote-v1';
+ for(const file of ['history-villages.js','history-observation-ui.js','history-early-workspace.js','history-compare.js'])versions[file]+='-spectrum-detail2';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

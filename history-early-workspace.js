@@ -869,5 +869,5 @@ $('canvas').addEventListener('pointerdown',e=>{if(!ctx||!graph?.contains(e.targe
 $('canvas').addEventListener('pointermove',e=>{if(!drag||!ctx||!graph)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)<5&&!drag.moved)return;drag.moved=true;const b=graph.getBoundingClientRect(),scale=Math.min(b.width/drag.v[2],b.height/drag.v[3]);graph.setAttribute('viewBox',[drag.v[0]-dx/scale,drag.v[1]-dy/scale,drag.v[2],drag.v[3]].join(' '))});
 $('canvas').addEventListener('click',e=>{if(ctx&&drag?.moved){e.stopImmediatePropagation();e.preventDefault()}drag=null},true);
 root.addEventListener('pointerup',()=>{if(drag&&!drag.moved)drag=null});
-root.HistoryEarlyWorkspace={...api,active,route,ready,open,close,setView,refreshAppearance,applyAppearance,drawLegend,exportCsv,villageActive,setVillageRange,renderVillage};
+root.HistoryEarlyWorkspace={...api,comparisonRows:()=>filtered().map(r=>({...r,electorateLabel:ballots[r.ballot]||r.ballot||''})),active,route,ready,open,close,setView,refreshAppearance,applyAppearance,drawLegend,exportCsv,villageActive,setVillageRange,renderVillage};
 })(typeof globalThis!=='undefined'?globalThis:this);

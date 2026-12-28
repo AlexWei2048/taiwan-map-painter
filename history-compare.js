@@ -544,13 +544,15 @@ multiStatus.setAttribute('role','status');let cards=[],serial=0,independent=true
 const add=makeButton('＋ 添加选举',()=>addCard()),exportButtons=['SVG','PNG','PDF','CSV'].map(fmt=>makeButton('导出 '+fmt,()=>multiExport(fmt.toLowerCase())));
 top.append(add,...exportButtons);multi.append(intro,top,multiStatus,cardsHost,tableHost);
 const officeNames={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'};
-function mapRoute(r={}){const {office='mayor',year=2022,county='',level,electorate,metric,focus,townFocus,candidateScope,candidate,party,yearLabel}=r;return {mode:'history',office,year,yearLabel,county,level,electorate,metric,focus,townFocus,candidateScope,candidate,party,view:'map'}}
+function mapRoute(r={}){
+ const village=r.level==='village'?Object.fromEntries(Object.entries(r).filter(([k])=>/^village(Town|Unit|District|Ballot|Metric|Basis|Candidate|Party|View)$/.test(k))):{};
+ const {office='mayor',year=2022,county='',level,electorate,metric,focus,townFocus,candidateScope,candidate,party,yearLabel}=r;return {mode:'history',office,year,yearLabel,county,level,electorate,metric,focus,townFocus,candidateScope,candidate,party,...village,view:'map'}}
 function initialRoute(){const r=root.History2022View?.routeSelection()||{};return Object.hasOwn(officeNames,r.office)?mapRoute(r):mapRoute({office:'mayor',year:years('mayor').at(-1)})}
 function frameURL(r){const u=new URL('index.html',root.location.href);u.search='?compareCard=1';u.hash=root.SiteRouting.format(mapRoute(r));return u.href}
 function renumber(){cards.forEach((c,i)=>{c.num.textContent='地图 '+(i+1);c.remove.disabled=cards.length<=1;c.frame.title='地图 '+(i+1)+' · 独立历史选举地图'})}
 function addCard(initial=initialRoute(),deferSummary=false){
  const c={id:++serial,route:mapRoute(initial),snapshot:null,key:'',frame:node('iframe')},card=element('article','compare-election-card'),header=element('div','compare-card-head'),actions=element('div','compare-card-actions');
- c.card=card;c.num=element('span','compare-card-number');c.heading=element('h3','',officeNames[c.route.office]);c.status=element('p','data-help','正在载入岛屿图鉴…');c.status.setAttribute('role','status');
+ c.card=card;c.num=element('span','compare-card-number');c.heading=element('h3','',root.HistoryElectionCatalog.offices[c.route.office]);c.status=element('p','data-help','正在载入岛屿图鉴…');c.status.setAttribute('role','status');
  c.remove=makeButton('移除',()=>{cards=cards.filter(x=>x!==c);if(c.importInfo)imported=imported.filter(x=>x.key!==c.importInfo.key);card.remove();renumber();renderSummary()});
  actions.append(makeButton('复制',()=>addCard(c.snapshot?.route||c.route)),c.remove);
  header.append(c.num,c.heading,actions);c.frame.className='compare-atlas-frame';c.frame.setAttribute('title','独立历史选举地图');c.frame.setAttribute('loading','eager');
@@ -560,7 +562,9 @@ function syncCard(c){
  try{
   const w=c.frame.contentWindow,api=w?.IslandComparisonCard;
   const height=api?.height()||0;if(height>0&&Math.abs(c.frame.getBoundingClientRect().height-height)>3)c.frame.style.height=height+'px';
-  const snap=api?.snapshot();if(!snap){const changed=!!c.snapshot;c.snapshot=null;c.key='';c.status.hidden=false;const childStatus=w?.document?.getElementById('historyLoadStatus');const failed=childStatus&&!childStatus.hidden&&/载入失败|未能载入/.test(childStatus.textContent);c.status.textContent=failed?'选举资料载入失败，请在地图内重试。':'正在载入所选选举…';return changed}
+  const snap=api?.snapshot();if(!snap){const changed=!!c.snapshot;c.snapshot=null;c.key='';c.status.hidden=false;const unavailable=w?.HistoryVillages?.comparisonNotice?.();
+  if(unavailable){c.status.textContent=unavailable;return changed}
+  const childStatus=w?.document?.getElementById('historyLoadStatus');const failed=childStatus&&!childStatus.hidden&&/载入失败|未能载入/.test(childStatus.textContent);c.status.textContent=failed?'选举资料载入失败，请在地图内重试。':'正在载入所选选举…';return changed}
   const key=JSON.stringify([snap.route,snap.title,snap.scope,snap.level,snap.metric,snap.boundary,snap.warning]);
   const fingerprint=snap.rows===c.snapshot?.rows?c.rowsFingerprint:JSON.stringify(snap.rows);
   if(key===c.key&&fingerprint===c.rowsFingerprint&&c.snapshot){c.snapshot=snap;return false}
@@ -725,7 +729,12 @@ function appendImportedTable(){
 function showMulti(){independent=true;legacyHost.hidden=true;multi.hidden=false;multiTab.setAttribute('aria-pressed','true');legacyTab.setAttribute('aria-pressed','false');token++;if(!cards.length){const r=initialRoute(),ys=years(r.office),previous=ys.filter(y=>y<r.year).at(-1)||r.year;addCard({...r,year:previous,yearLabel:undefined,focus:'',townFocus:'',candidate:''});addCard(r)}startSync()}
 function showLegacy(){if(timer!==null){root.clearInterval(timer);timer=null}independent=false;multi.hidden=true;legacyHost.hidden=false;multiTab.setAttribute('aria-pressed','false');legacyTab.setAttribute('aria-pressed','true');openLegacy()}
 let initializedCompare=false;
-root.HistoryComparePage={setActive(active){
+root.HistoryComparePage={addScope(route){
+ if(cards.length)showMulti();
+ const existing=cards.find(c=>frameURL(c.route)===frameURL(route));
+ const card=existing||addCard(route);
+ root.requestAnimationFrame(()=>card.card.scrollIntoView({block:'nearest'}));
+},setActive(active){
  if(!active){if(timer!==null){root.clearInterval(timer);timer=null}return}
  if(!initializedCompare){initializedCompare=true;showMulti();return}
  if(independent){for(const c of cards)syncCard(c);renderSummary();startSync()}
@@ -744,7 +753,7 @@ async function multiExport(fmt){
   const verify=()=>{if(cards.length!==selected.length||selected.some((c,i)=>cards[i]!==c||!c.frame.isConnected||signature(c.frame.contentWindow.IslandComparisonCard.snapshot()||{})!==signatures[i]))throw Error('导出期间地图已变化，请重新导出')};
   if(fmt==='csv'){
    const rows=[['地图','选举类别','年份','民代类别','地图层级','地图范围','选区','乡镇市区','地图显示内容','县市','原选区','乡镇市区','号次','候选人／政党','所属政党','得票数','得票率(%)','原选区当选','导入参选姓名','导入当届范围','身份／区划说明']];
-   for(const [i,s]of snapshots.entries())for(const r of s.rows)rows.push([i+1,officeNames[s.route.office],s.route.year,r.electorateLabel,s.level,s.scope,s.focus,s.town,s.metric,r.county,r.district,r.town,r.number,r.name,r.party,r.votes,r.share,r.elected?'是':'',selected[i].importInfo?.record?.name||'',selected[i].importInfo?.scope||'',selected[i].importInfo?.relation||'']);
+   for(const [i,s]of snapshots.entries())for(const r of s.rows)rows.push([i+1,root.HistoryElectionCatalog.offices[s.route.office],s.route.year,r.electorateLabel,s.level,s.scope,s.focus,s.town,s.metric,r.county,r.district,r.town,r.number,r.name,r.party,r.votes,r.share,r.elected?'是':'',selected[i].importInfo?.record?.name||'',selected[i].importInfo?.scope||'',selected[i].importInfo?.relation||'']);
    verify();saveFile(new Blob(['\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),filename+'.csv');exportStatus='已生成 CSV';return;
   }
   const graphs=await Promise.all(selected.map(c=>c.frame.contentWindow.IslandComparisonCard.exportMap()));verify();
