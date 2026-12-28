@@ -242,6 +242,7 @@
  versions['history-coverage.js']+='-hualien2026-complete-original-source-v1-county-source-display-v1-keelung2026-complete-original-source-v1-hualien2026-protected-zheng-name-v1-nantou2026-complete-original-source-v1-yilan2026-complete-original-source-v1';
  versions['history-coverage.js']+='-taitung2026-original-candidate-workbooks23-v1';
  versions['history-coverage.js']+='-archived-five-source-links-v1';
+ for(const file of ['history-villages.js','history-observation-ui.js','history-early-workspace.js','history-compare.js'])versions[file]+='-spectrum-detail1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

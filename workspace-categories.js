@@ -81,7 +81,16 @@
    // Fresh atlas entry uses the latest published local election; explicit links
    // and the visitor's own atlas selection retain priority.
    let destination=route||remembered[desired]||(desired==='history'?{mode:'history',office:'mayor',year:2026,county:'',level:'county',metric:'party',view:'map'}:prior?forGroup(prior,desired):null);
-   if(desired==='analysis'&&destination&&window.HistoryElectionCatalog.archiveMap(destination.office,Number(destination.year)))destination={...destination,year:window.HistoryElectionCatalog.mapYears(destination.office,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1),county:'',view:'trends'};
+   // Archive and village rows use the overview adapters, never the modern trend denominator.
+   let detail=null;
+   if(desired==='analysis'&&destination){
+    const {office,year,county,level,villageTown,villageUnit,villageBallot,electorate}=destination;
+    const archive=window.HistoryElectionCatalog.archiveMap(office,Number(year));
+    if(archive||level==='village'){
+     detail={mode:level==='village'?'village':'early',seed:{office,year:window.HistoryLocal.cycleYear(Number(year),office),county:county||'',town:villageTown||'',unit:villageUnit||'',ballot:villageBallot||electorate||''}};
+     destination={mode:'history',office,year:archive?window.HistoryElectionCatalog.mapYears(office,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1):year,county:'',view:'trends',analysis:'overview'};
+    }
+   }
    select(desired);
    if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor','national-assembly','provincial-council'].includes(destination.office)){
     window.HistoryEarlyWorkspace?.close();
@@ -102,7 +111,8 @@
     if(destination?.view==='trends'&&destination.years!==undefined)window.HistoryTrendsUI?.restoreRouteYears?.(destination.years);
    }
    if(request!==navigation||!isCurrent())return false;
-   if(desired==='analysis'&&window.HistoryObservation?.tab()!==(destination?.analysis||'trends'))window.HistoryObservation?.choose(destination?.analysis||'trends',false);
+   if(detail)window.HistoryObservation.detailMode(detail.mode,detail.seed,false);
+   else if(desired==='analysis'&&window.HistoryObservation?.tab()!==(destination?.analysis||'trends'))window.HistoryObservation?.choose(destination?.analysis||'trends',false);
    notify();
    return true;
   }catch(error){if(request===navigation)toast(error.message||'历史资料载入失败，请稍后重试')}
