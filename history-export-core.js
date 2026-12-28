@@ -129,13 +129,34 @@ function archiveControls({title,records,graph=null,notes=[],legend=[],normalize}
  function button(label,fn){const b=doc.createElement('button');b.type='button';b.className='button quiet';b.textContent=label;b.onclick=async()=>{b.disabled=true;message.textContent='';try{await fn();message.textContent='已生成下载文件。'}catch(e){message.textContent=e.message||'导出失败'}finally{b.disabled=false}};bar.append(b)}
  button('导出候选人 CSV',()=>download(new Blob([archiveCsv(records,normalize)],{type:'text/csv;charset=utf-8'}),title+'-候选人档案.csv'));
  if(graph)for(const format of ['SVG','PNG','PDF'])button('导出 '+format,async()=>{
-  if(!graph.isConnected||!graph.getAttribute('viewBox'))throw Error('地图尚未通过几何核对，请先查阅表格或稍后重试。');
-  const {out,width,height}=decorate(graph,{title,legend,notes:['仅为已收录历史档案，不代表当届完整或全部原件已核。',...notes]});
+  if(!graph.isConnected||graph.getAttribute('data-archive-geography-ready')!=='true'||!graph.getAttribute('viewBox'))throw Error('地图尚未通过几何核对，请先查阅表格或稍后重试。');
+  const {out,width,height}=decorate(graph,{title,legend,width:1080,prepareGraph:normalizeMapAnnotations,notes:['仅为已收录历史档案，不代表当届完整或全部原件已核。',...notes]});
   const source=new XMLSerializer().serializeToString(out);
   const blob=format==='SVG'?new Blob([source],{type:'image/svg+xml'}):format==='PNG'?await pngBlob(source,width,height,true):await pdfBlob(source,width,height,true);
   download(blob,title+'.'+format.toLowerCase());
  });
  bar.append(message);return bar;
 }
-const api={FONT,SOURCE,pngScale,filename,wrap,normalizeMapAnnotations,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs,archiveCsv,archiveControls};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
+// Archive maps retain their raw projected geographic viewBox. Attach furniture
+// only after their historical geometry has passed its scope checks.
+function archiveMapFurniture(graph,county=''){
+ const bounds=(graph.getAttribute('viewBox')||'').trim().split(/[ ,]+/).map(Number);
+ const [x,y,w,h]=bounds;
+ if(bounds.length!==4||![x,y,w,h].every(Number.isFinite)||!(w>0&&h>0)||!graph.querySelector('path[d]'))throw Error('地图尚未通过几何核对');
+ if(!root.ElectionCore?.niceScaleDistance)throw Error('地图比例尺暂不可用');
+ const u=Math.min(w,h)/360,ink='#365d49',originY=({'澎湖县':500,'金门县':190,'连江县':80}[county]||300),centerY=y+h/2;
+ const px=10000/6371.0088*Math.cosh((originY-centerY)/10000);
+ const km=root.ElectionCore.niceScaleDistance(px,42*u,59*u),length=km*px;
+ if(!(Number.isFinite(length)&&length>0&&length<w*.5))throw Error('地图比例尺尺寸无效');
+ const doc=graph.ownerDocument,make=(tag,attrs,text)=>{const a=doc.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))a.setAttribute(k,String(v));if(text!==undefined)a.textContent=text;return a};
+ const group=make('g',{'data-archive-map-furniture':'true','pointer-events':'none'});
+ const nx=x+w-12*u,ny=y+12*u,sx=x+12*u,sy=y+h-12*u;
+ const north=make('g',{'data-decoration':'north-arrow',transform:'translate('+nx+' '+ny+') scale('+u+')'});
+ north.append(make('text',{'font-size':11,'text-anchor':'middle',fill:ink},'N'),make('polygon',{points:'0,3 -5,20 0,16 5,20',fill:ink}),make('polygon',{points:'0,5 0,15 4,18',fill:'#fff'}));
+ const bar=make('g',{'data-decoration':'scale-bar','data-distance-km':km,'data-length':length,'data-pixels-per-km':px});
+ bar.append(make('rect',{x:sx-3*u,y:sy-15*u,width:length+6*u,height:23*u,rx:2*u,fill:'#ffffffed'}),make('rect',{x:sx,y:sy,width:length,height:4*u,fill:'#fff',stroke:ink,'stroke-width':.6*u}),make('rect',{x:sx,y:sy,width:length/2,height:4*u,fill:ink}),make('text',{x:sx,y:sy-4*u,'font-size':11*u,fill:ink},km<1?Number((km*1000).toPrecision(4))+' 米':km+' 公里'));
+ group.append(north,bar);graph.querySelector('[data-archive-map-furniture]')?.remove();graph.append(group);graph.setAttribute('data-archive-geography-ready','true');
+ return {km,length,pixelsPerKm:px};
+}
+const api={FONT,SOURCE,pngScale,filename,wrap,normalizeMapAnnotations,archiveMapFurniture,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs,archiveCsv,archiveControls};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
 })(typeof window==='undefined'?globalThis:window);

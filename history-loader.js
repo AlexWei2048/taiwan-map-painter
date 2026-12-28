@@ -202,8 +202,8 @@
  versions['history-villages.js']+='-taipei-newtaipei2020-stable5-v1';
  versions['history-assembly-1996.js']+='-kh96-term-v1';
  versions['history-local.js']+='-hsinchu1994-bridged-tenure6-v1-keelung1994-nonincumbent2-v1';
- versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1';
- versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1';
+ versions['history-village-core.js']+='-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1';
+ versions['history-villages.js']+='-president2024-countyrefs60-v1-2012-four-county-old-glyph65-v1-2012-yunlin-glyph25-v1-2008-metro-glyph60-v1-2009-central-glyph43-v1-2012-south-central-glyph25-v1-2008-central-glyph45-v1-2008-pingtung-wayao5-v1-2009-nantou-pingtung-glyph8-v1-2004-2005-central-glyph46-v1-2001-2002-central-glyph26-v1-1996-1998-central-glyph14-v1-1996-1998-local-glyph24-v1-1996-1998-metro-glyph10-v1-1995-2000-historical-glyph24-v1';
  versions['history-coverage.js']+='-yilan2005-d8-post-election-v1-research-context-20261227-v1-yilan2005-link-year-guard-v2-legislative1989-march-notice-link-v1-mltn89-v1-tp-hc89-v1-kh8990-v1-mayor1989-rosters4-v1';
  versions['history-local.js']+='-yunlin1994-liao-career-v1-tainan1994-four-biographies-v1';
  versions['history-local.js']+='-dongshi-single-candidate-v1-quota-provenance-v8';
@@ -218,11 +218,19 @@
  versions['history-coverage.js']+='-lienchiang2026-source-replay-v1';
  versions['history-coverage.js']+='-taipei2026-protected-mayor-name-v1';
  versions['history-coverage.js']+='-chiayi2026-source-replay-v1';
+ versions['history-coverage.js']+='-chiayi-county2026-source-replay-v1';
+ versions['history-coverage.js']+='-hsinchu-city2026-source-replay-v1';
+ versions['history-coverage.js']+='-keelung-city2026-public-result-replay-v1';
+ versions['history-coverage.js']+='-miaoli2026-public-incumbent-replay-v1';
+ versions['history-coverage.js']+='-keelung2026-incumbent54-v1';
  versions['history-coverage.js']+='-qingshui1990-tenure5-v1';
  versions['history-coverage.js']+='-hsinchu1990-term2-roster-v1';
  versions['history-coverage.js']+='-lienchiang1998-regional-source-replay-v1';
  versions['history-coverage.js']+='-daxi1990-museum-replay-v1';
  versions['history-2022.js']+='-2026-shared-quota-label-v1';
+ for(const file of ['history-export-core.js','history-early-seat-map.js','history-early-mayor-map.js'])versions[file]+='-archive-map-furniture-v1';
+ versions['history-early-seat-map.js']+='-assembly1991-list-quota-view-v1';
+ versions['history-coverage.js']+='-provincial1998-archive-town-view-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

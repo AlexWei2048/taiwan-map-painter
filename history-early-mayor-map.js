@@ -85,6 +85,7 @@ function render(host,contests,normalize=norm){
    if(c){shapes.set(key,p);p.style.cursor='pointer';p.onclick=()=>choose(key);p.onmouseenter=()=>highlight(key);p.onmouseleave=()=>highlight(selected);p.onfocus=()=>highlight(key);p.onblur=()=>highlight(selected);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(key)}}}
    graph.append(p);
   }
+  root.HistoryExport.archiveMapFurniture(graph);
   if(selected)choose(selected);
   status.textContent=rows.filter(x=>x.winner).length+' / '+rows.length+' 个已收录县市有唯一当选标记；'+rows.filter(x=>x.partyVerified).length+' 个已核推荐政党。其余按资料状态标记。';
  })().catch(e=>{if(section.isConnected){graph.remove();status.textContent='地图暂不可用：'+e.message}});

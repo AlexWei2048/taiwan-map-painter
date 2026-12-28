@@ -1,0 +1,2222 @@
+{
+  "schemaVersion": 1,
+  "scope": "Dependency preservation by actual historical and 2026 runtime replay; detached future candidate only; no new formal adoption or queue resolution attributed",
+  "baselineLedger": "176f810b1b792bfe7906f674776337d2460605f0",
+  "candidate": "392cca09b0621ffbbcd84033f06ac95b4e46545c",
+  "candidateTree": "8add76dfc7182ec977e479eebfb0af41a052083e",
+  "status": "pre-generation; next protected release not created, #1414 not claimed as live; no task/accounting changes",
+  "counts": {
+    "oldReceipts": 298,
+    "eligiblePriorExact": 134,
+    "staleHeld": 164,
+    "eligibleAffected": 104,
+    "eligibleUntouched": 30,
+    "staleTouchedButNotRepinned": 112
+  },
+  "affected": [
+    {
+      "pr": 347,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 564,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 346,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        },
+        {
+          "path": "history-early-seat-map.js",
+          "before": "fa1c1c84bf196682092e5c4bc928fa572d853fa6",
+          "after": "7d771f87e760131351b82209e80641d483ac044f"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 168,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        },
+        {
+          "path": "history-early-seat-map.js",
+          "before": "fa1c1c84bf196682092e5c4bc928fa572d853fa6",
+          "after": "7d771f87e760131351b82209e80641d483ac044f"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 518,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 522,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 530,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 563,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 568,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 73,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 74,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 75,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 77,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 79,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 81,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 82,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 181,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 285,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 287,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 288,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 290,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 106,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 185,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 279,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 217,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 218,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 219,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 220,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 222,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 223,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 224,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 226,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 227,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 228,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 229,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 230,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 233,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 234,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 235,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 51,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 53,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 54,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 84,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 107,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 110,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 148,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 274,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 275,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 277,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 280,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 281,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 282,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 283,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 284,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 291,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 292,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 134,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 136,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 138,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 140,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 141,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 143,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 145,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 146,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 150,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 151,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 152,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 240,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 241,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 244,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 245,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 246,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 268,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 270,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 271,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 272,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 273,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 153,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 197,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 253,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 255,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 257,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 236,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 238,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 357,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 340,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 341,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 342,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 415,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 416,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 89,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 90,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 91,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 158,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 92,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 93,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 94,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 95,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 49,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 56,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 61,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 62,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 100,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    },
+    {
+      "pr": 101,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "before": "7929a0d7626f11bece6fc164817990be1040431d",
+          "after": "a6de267d44ff423b06d613d90411e8a8be936173"
+        }
+      ],
+      "disposition": "scope-compatible candidate; final exact generated and remaining-task verification required before ledger change"
+    }
+  ],
+  "eligibleUntouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    620,
+    624,
+    627,
+    887,
+    350,
+    600,
+    104,
+    203,
+    278,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441,
+    358,
+    361,
+    363,
+    155,
+    156,
+    97,
+    102
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "changedPaths": [
+    "assets/village-elections/1995-legislative-regional/10001.json",
+    "assets/village-elections/1995-legislative-regional/10007.json",
+    "assets/village-elections/1995-legislative-regional/10008.json",
+    "assets/village-elections/1995-legislative-regional/10009.json",
+    "assets/village-elections/1995-legislative-regional/10011.json",
+    "assets/village-elections/1996-national-assembly-regional/10007.json",
+    "assets/village-elections/1996-national-assembly-regional/10009.json",
+    "assets/village-elections/1996-president-regional/10001.json",
+    "assets/village-elections/1996-president-regional/10011.json",
+    "assets/village-elections/1997-mayor-regional/10007.json",
+    "assets/village-elections/1997-mayor-regional/10009.json",
+    "assets/village-elections/1998-council-regional/10007.json",
+    "assets/village-elections/1998-council-regional/10009.json",
+    "assets/village-elections/1998-legislative-regional/10001.json",
+    "assets/village-elections/1998-legislative-regional/10011.json",
+    "assets/village-elections/1998-township-regional/10007.json",
+    "assets/village-elections/1998-township-regional/10009.json",
+    "assets/village-elections/2000-president-regional/10001.json",
+    "assets/village-elections/2000-president-regional/10007.json",
+    "assets/village-elections/2000-president-regional/10008.json",
+    "assets/village-elections/2000-president-regional/10009.json",
+    "assets/village-elections/2000-president-regional/10011.json",
+    "assets/village-elections/2000-president-regional/10013.json",
+    "assets/village-geography.json",
+    "assets/village-history/2011-01-01/10001-1995-glyph-reference.json",
+    "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+    "assets/village-history/2011-01-01/10011-1996-1998-metro-glyph-reference.json",
+    "history-coverage.js",
+    "history-early-mayor-map.js",
+    "history-early-seat-map.js",
+    "history-export-core.js",
+    "history-loader.js",
+    "history-village-core.js",
+    "history-villages.js",
+    "index.html",
+    "map-v60.html",
+    "reports/research-handoffs/20261227-1991-list-quota-panel-replay.json",
+    "reports/research-handoffs/20261227-1995-2000-historical-glyph24/proof.json",
+    "reports/research-handoffs/20261227-1996-1998-local-glyph-reference/proof.json",
+    "reports/research-handoffs/20261227-1996-1998-metro-glyph-reference/proof.json",
+    "reports/research-handoffs/20261227-closed-pr-58-64-66-68-69-71-adoption-runtime-replay.json",
+    "reports/research-handoffs/20261227-closed-pr-58-64-66-68-69-71-receipt-delta.json",
+    "reports/research-handoffs/20261227-pr142-archive-map-furniture-replay.json",
+    "scripts/village-reconciliation.cjs",
+    "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json",
+    "sources/history-expansion/research/2026-chiayi-county-council-original/mountain-candidates.xlsx",
+    "sources/history-expansion/research/2026-chiayi-county-council-original/mountain-profiles.xlsx",
+    "sources/history-expansion/research/2026-chiayi-county-council-original/regional-candidates.xlsx",
+    "sources/history-expansion/research/2026-chiayi-county-council-original/regional-profiles.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/mountain-candidates.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/mountain-profiles.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/plains-candidates.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/plains-profiles.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/regional-candidates.xlsx",
+    "sources/history-expansion/research/2026-hsinchu-city-council-original/regional-profiles.xlsx",
+    "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json",
+    "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json",
+    "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json",
+    "tests/browser-smoke.mjs",
+    "tests/by-election-browser.mjs",
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+    "tests/council-1998-village-browser.mjs",
+    "tests/early-mayor-nccu-villages-browser.mjs",
+    "tests/early-mayor-partial-town-intake.test.cjs",
+    "tests/early-mayor-town-adjudication.test.cjs",
+    "tests/early-president-village-browser.mjs",
+    "tests/early-regional-legislative-village-browser.mjs",
+    "tests/helpers/penghu-original-reference.cjs",
+    "tests/history-1995-2000-historical-glyph24.test.cjs",
+    "tests/history-1996-1998-local-glyph-reference.test.cjs",
+    "tests/history-1996-1998-metro-glyph-reference.test.cjs",
+    "tests/history-2008-metro-stable-roster-reference.test.cjs",
+    "tests/history-2009-miaoli-penghu-cache.test.cjs",
+    "tests/history-2010-metro-glyph18.test.cjs",
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs",
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+    "tests/history-2024-keelung-president-source-verification.test.cjs",
+    "tests/history-2026-chiayi-county-council-source-replay.test.cjs",
+    "tests/history-2026-hsinchu-city-council-source-replay.test.cjs",
+    "tests/history-2026-keelung-city-council-incumbent54.test.cjs",
+    "tests/history-2026-keelung-city-council-public-result-replay.test.cjs",
+    "tests/history-2026-miaoli-council-public-incumbent-replay.test.cjs",
+    "tests/history-archive-map-furniture.test.cjs",
+    "tests/history-assembly-1991-list-quota-view.test.cjs",
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+    "tests/history-assembly-1996-yunlin-cache.test.cjs",
+    "tests/history-city-council-1989-incumbency.test.cjs",
+    "tests/history-council-town-coverage-count.test.cjs",
+    "tests/history-dated-village-map.test.cjs",
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs",
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs",
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs",
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs",
+    "tests/national-assembly-1996-village-browser.mjs",
+    "tests/tainan-2026-eight-assets-version.test.cjs",
+    "tests/taoyuan-2014-name-display.test.cjs",
+    "tests/taoyuan-2026-bade-assets-version.test.cjs",
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs",
+    "tests/township-1998-village-browser.mjs",
+    "tests/village-browser.mjs",
+    "tests/yunlin-village-assets-version.test.cjs"
+  ],
+  "actualRuntime": {
+    "engine": "V8; actual repository-loaded CommonJS source, fetcher returns exact fixed candidate assets via connector, JSON deep equality; not Chrome/deployment",
+    "historicalDeepEqual": [
+      {
+        "office": "governor",
+        "year": 1994,
+        "status": "core",
+        "counties": 21,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "provincial-council",
+        "year": 1994,
+        "status": "conflict",
+        "counties": 21,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "national-assembly",
+        "year": 1996,
+        "status": "conflict",
+        "counties": 25,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "provincial-council",
+        "year": 1989,
+        "status": "conflict",
+        "counties": 21,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "national-assembly",
+        "year": 1991,
+        "status": "conflict",
+        "counties": 25,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "mayor",
+        "year": 1989,
+        "status": "conflict",
+        "counties": 25,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "township",
+        "year": 1990,
+        "status": "conflict",
+        "counties": 14,
+        "keys": [
+          "office",
+          "year",
+          "counties",
+          "all"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "council",
+        "year": 1990,
+        "status": "conflict",
+        "counties": 17,
+        "keys": [
+          "office",
+          "year",
+          "counties",
+          "all"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "legislative",
+        "year": 1989,
+        "status": "conflict",
+        "counties": 24,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      },
+      {
+        "office": "council",
+        "year": 1989,
+        "status": "conflict",
+        "counties": 2,
+        "keys": [
+          "office",
+          "year",
+          "all",
+          "counties"
+        ],
+        "fullObjectEqual": true
+      }
+    ],
+    "sourcePins": {
+      "history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+      "history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+      "history-early-seat-map.js": "7d771f87e760131351b82209e80641d483ac044f",
+      "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+      "history-national-assembly.js": "d24c10864992af8ce380be981ee98428820251c5",
+      "history-candidate-archive.js": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+      "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "history-assembly-1996.js": "e2bcc8f7c53157ce21678323d8bd4d5b19980e6a",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "reports/history-expansion-national-assembly-1991-roster-inventory.json": "97146f419f5bdb14da3c5f088b8189696529463f",
+      "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+      "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+      "sources/history-expansion/national-assembly-kaohsiung-1991-official.json": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+      "sources/history-expansion/national-assembly-1991-list-text-review.json": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+      "sources/history-expansion/national-assembly-taipei-1991-official.json": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+      "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+      "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+      "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+      "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json": "586cf49095a9539633e162c6a498a216eb6d8255",
+      "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+      "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+      "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+      "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+      "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+      "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json": "766509a8f05f07b75c7313e869ef5753357e4422",
+      "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json": "451c040ebfdccc690337842871951ff9e421f10e",
+      "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+      "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+      "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json": "db1b77079b91eed686ea785078290cbca0187053",
+      "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json": "bcf296b3144af580870610347420464edc458024",
+      "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+      "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+      "sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json": "8b7b5ea171da5a704819870f9d911528336161db",
+      "sources/history-expansion/national-assembly-1991-city-winner-review.json": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+      "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+      "sources/history-expansion/national-assembly-1991-central-winner-review.json": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+      "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json": "d92da09a962af202f783d67a7f7703e03440a097",
+      "sources/history-expansion/national-assembly-1991-south-winner-review.json": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+      "sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+      "reports/research-handoffs/20261223-lienchiang1991-original-winners.json": "78962a1f158c0b5087501c51a0900cb2971eada8",
+      "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+      "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json": "1170a05c2235914de3d967a3c8b17d4511053b89",
+      "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+      "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+      "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+      "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json": "2f925d8906f2ec29415ecf06571811561d37465c",
+      "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+      "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+      "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json": "5754e2a8264e44cf510f7cb789ca853e856a6d33",
+      "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+      "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json": "a15b905698f7956766415d243c9ed8b29359c5f5",
+      "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+      "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+      "assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274",
+      "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+      "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+      "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+      "assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+      "reports/history-expansion-governor-1994-nccu-direct-integration.json": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b",
+      "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+      "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+      "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+      "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json": "594250745800ca522adf286ca22e2d662b6136a0",
+      "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+      "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+      "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json": "608729707d5082508361881690826094b25cfd4c",
+      "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+      "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+      "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+      "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+      "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+      "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+      "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+      "reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+      "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+      "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+      "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+      "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+      "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+      "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+      "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c",
+      "sources/history-expansion/provincial-council-taipei-1989-official.json": "982a3da7fc0ce38eec77575a20346f482e1bfbdb",
+      "sources/history-expansion/provincial-council-kaohsiung-1989-official.json": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35",
+      "sources/history-expansion/early-election-aggregate-staging.json": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984",
+      "sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0",
+      "sources/history-expansion/provincial-council-yilan-1989-1998-official.json": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e",
+      "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+      "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json": "98ee71a875d5d96ee8100db203af1adfb2b74c59",
+      "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+      "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+      "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+      "sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+      "sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+      "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+      "sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+      "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+      "sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+      "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+      "sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+      "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+      "sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+      "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+      "sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+      "sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+      "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+      "sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+      "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+      "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+      "sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+      "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+      "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+      "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+      "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+      "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+      "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+      "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+      "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+      "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+      "sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+      "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919",
+      "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+      "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+      "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json": "3b38bc2f03443e23678fa175a2794bb0d0e053b2",
+      "sources/history-expansion/research/1991-assembly-original-elected-south-east/runtime-adoption-review.json": "edf0008f5c876a46863468935de330116ba306b9",
+      "reports/research-handoffs/20261226-168-original-delivery-acceptance.json": "415e5d4dbebcb9bf8a52306bfbc1bffa73b99baf",
+      "sources/history-expansion/kaohsiung-city-1989-independent-roster.json": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+      "sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+      "sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+      "sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+      "sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+      "sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+      "sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+      "sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+      "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "sources/history-expansion/research/1989-taipei-city-council/evidence.json": "f91fbda4070452b310257295bcb533721e11ddc5",
+      "sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+      "sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+      "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+      "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+      "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983"
+    },
+    "assembly1991": {
+      "proofPath": "reports/research-handoffs/20261227-1991-list-quota-panel-replay.json",
+      "proofBlob": "7be22d6279d99c6de3ca17ed641b3644decef37d",
+      "candidateTestPath": "tests/history-assembly-1991-list-quota-view.test.cjs",
+      "candidateTestBlob": "1edd09ea8764549afde4766fd1efac2cc85ce819",
+      "mapModelOldNewEqual": true,
+      "rows": 468,
+      "county": 25,
+      "seats": 219,
+      "confirmed": 215,
+      "minority": [
+        [
+          "plains",
+          3,
+          3
+        ],
+        [
+          "mountain",
+          3,
+          3
+        ]
+      ],
+      "scope": {
+        "districts": 56,
+        "explicitAdministrativeNames": 299,
+        "wholeCountyDistricts": 9,
+        "geometryVerified": 0
+      },
+      "quota": 19,
+      "lists": [
+        [
+          "national",
+          "中国国民党",
+          75,
+          60,
+          6,
+          "law-derived"
+        ],
+        [
+          "national",
+          "民主进步党",
+          42,
+          20,
+          2,
+          "law-derived"
+        ],
+        [
+          "national",
+          "中华社会民主党",
+          13,
+          0,
+          null,
+          "na"
+        ],
+        [
+          "national",
+          "全国民主非政党联盟",
+          5,
+          0,
+          null,
+          "na"
+        ],
+        [
+          "national",
+          "中华共和党",
+          1,
+          0,
+          null,
+          "na"
+        ],
+        [
+          "overseas",
+          "中国国民党",
+          15,
+          15,
+          1,
+          "law-derived"
+        ],
+        [
+          "overseas",
+          "民主进步党",
+          8,
+          5,
+          1,
+          "law-derived"
+        ],
+        [
+          "overseas",
+          "全国民主非政党联盟",
+          1,
+          0,
+          null,
+          "na"
+        ]
+      ],
+      "listQuotaKind": "law-derived",
+      "metric": [
+        0,
+        4
+      ],
+      "all55": true,
+      "oldFailure": "1991名单汇总不闭合",
+      "receipt346": "Original legal text/scope/seat and non-geometric holds unchanged; actual coverage all/county objects deep equal; 26 remaining regular keys not modified.",
+      "receipt168": "All original 55 prior winners exact, accepted 50 earlier formal +5 already adopted, four unknown and two separately official preserved by unchanged model; 12 true retained taskKeys remain."
+    },
+    "scope158": {
+      "countyCount": 22,
+      "allPassed": true,
+      "rows": 221,
+      "allDeepEqual": true,
+      "changedCounties": [
+        [
+          "基隆市",
+          false
+        ],
+        [
+          "新竹市",
+          false
+        ],
+        [
+          "苗栗县",
+          false
+        ],
+        [
+          "嘉义县",
+          false
+        ]
+      ],
+      "used": {
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "news-wording.js": "37523e4b0acd90b9f59fa2e9d87bb4d5dbee1c12",
+        "history-jianshi-recount.js": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      },
+      "unchanged": "Existing official 221 district notice exact rows, seats, women/shared groups; no new list seat or formal vote. Four distinct source additions only; whole-election provisional and other geographic holds preserved."
+    }
+  },
+  "sourceDiff": "104 current eligible affected coverage dependencies: historical logic source lines unchanged. Existing candidate_records output field list retained exactly; added candidate_incumbency_records and candidate_public_result_records, four strictly 2026 council source replay branches and check row presentation. No original earlier scope data changes. Only the two early-seat runtime dependencies #346/#168 affected; added map annotations and list panel handling. Map geometry, vote records, labels/seat data unchanged for prior scopes. #142 archive controls proof separate pending actual Chrome/online.",
+  "sixNewDrafts": {
+    "numbers": [
+      58,
+      64,
+      66,
+      68,
+      69,
+      71
+    ],
+    "originalProofPath": "reports/research-handoffs/20261227-closed-pr-58-64-66-68-69-71-adoption-runtime-replay.json",
+    "originalProofBlob": "3ba1827905821777a9bde61573b821da294cbbbc",
+    "draftPath": "reports/research-handoffs/20261227-closed-pr-58-64-66-68-69-71-receipt-delta.json",
+    "draftBlob": "4c931362e1708b2117537bcb68cbbb61d1bc1ef3",
+    "directCurrentDependencies": {
+      "AGENTS.md": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/profiles.tsv": "933bcb8075f8c0b40164aef592e589538b47e189",
+      "docs/release-process.md": "5c25a32088775c46af8451c880e0115337442b66",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "reports/research-handoffs/1989-1990-hualien-xiluo.md": "09d68361884767d3570031f2ebd62f6dc3c0c5a3",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/town-winner-evidence.csv": "3e2bade2bd37820ccbd8be6c1fc8f1adf1d8bf96",
+      "docs/election-data-standard.md": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "scripts/pr_review_cache.py": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/1998-legislative-towns.tsv": "7d74c169ae2d5e90dfe74832907f7fe53d473eb1",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/build.py": "aa46987c56595a89005cd2a7865985a9dadbde93",
+      "sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+      "docs/village-elections.md": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "docs/collaboration-v2.md": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "reports/research-handoffs/1989-1998-hualien-gazette.md": "9cbd10d76bab93cf066ad6ca225c928ba7cf98ed",
+      "reports/research-handoffs/20261227-closed-pr-58-64-66-68-69-71-adoption-runtime-replay.json": "3ba1827905821777a9bde61573b821da294cbbbc",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "history-coverage.js": "a6de267d44ff423b06d613d90411e8a8be936173",
+      "sources/history-expansion/research/1990-taitung-township-statistics/verify.py": "0926a89a8d329866dcd8bb26dfeba79636135f8c",
+      "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "assets/history-legislative-turnout-1998.json": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.csv": "2ece2d890d06c3097685f6e51710e6a35bcbbf89",
+      "reports/research-handoffs/1990-penghu-period-election-tables.md": "1ed6373913e7133973f8c35433adf751a1650669",
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "reports/research-handoffs/1993-1994-penghu-period-crosschecks.md": "2e7b0fba248ccba29bbe5621b2925f6aee631af7",
+      "history-legislative-turnout.js": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239",
+      "reports/research-handoffs/1990-taitung-township-statistics.md": "92294a4ee25f033e1508b1afe246a4268af9f0bf",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/verify.py": "98ee3f24581309cdcd8426f60487226598019b7b",
+      "history-legislative.js": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+      "reports/research-handoffs/1990-1994-taitung-city-guanshan.md": "6bf9cae5a012ee1e56f0cfebf0c922b12a12f1c0",
+      "sources/history-expansion/research/1990-taitung-township-statistics/rows.tsv": "7fc5f80b08c32618e87d2cf1bf15ede7cdfeb02d",
+      "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.csv": "bd91b6c6a3bfe4b10c63d3de35e26817add2b0df",
+      "assets/history-local-1994.json": "41960b454cea19a88e44326d0690c8b8212ad149",
+      "assets/history-legislative-1998.json": "0271246eda49bf9448249ecfd5877be89326eaa6",
+      "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/town-vote-checks.csv": "6f730434c2c4b36ab05519a822db907ce9e9f7dd",
+      "history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+      "assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+      "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/township-reelection-evidence.csv": "d65c17a59f033934d18273bc8aafca2a8cc3e2fb",
+      "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+      "assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274"
+    },
+    "changedDependencies": [
+      [
+        58,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ],
+      [
+        64,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ],
+      [
+        66,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ],
+      [
+        68,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ],
+      [
+        69,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ],
+      [
+        71,
+        "history-coverage.js",
+        "3ef6d949532413a2085038a8adfd05fca030a0a0",
+        "a6de267d44ff423b06d613d90411e8a8be936173"
+      ]
+    ],
+    "remainingCounts": [
+      [
+        58,
+        45
+      ],
+      [
+        64,
+        42
+      ],
+      [
+        66,
+        8
+      ],
+      [
+        68,
+        16
+      ],
+      [
+        69,
+        18
+      ],
+      [
+        71,
+        26
+      ]
+    ],
+    "remainingUnique": 138,
+    "remainingReferences": 155,
+    "remainingPresentOnActual1414Generated": 138,
+    "remainingCheckedAgainst": "8656e257f48116f81cb9e059255f7b06dba1e3df",
+    "remainingKeys": [
+      "1d25a61f78ec1d6b31dea722",
+      "ffa750c19978c50077a6f147",
+      "817327469e4a2ad93c9cb7a6",
+      "dde388b9e6eff1c51a6cc976",
+      "4067673d5ec6ecf2416a9e76",
+      "c6f7b7cd81d6db9167c88da5",
+      "3dfe3fee5b9fdecd494eac1b",
+      "42d1a806b84b293161da631f",
+      "5183823dedf786722d1c0ff1",
+      "584e4751795aec382495455b",
+      "6477312307db85cae528e9bf",
+      "72a7b29a875825f819d41bcb",
+      "75ba242de90e4508db2dc98a",
+      "a3338399da99c689de34ff27",
+      "bfb613cfcad9fe97796f02c8",
+      "fa67fff5a12fe07457f97960",
+      "098b6af120f9d4e4f6941993",
+      "4b19df602cc51dd2eb22ff41",
+      "74cade4ba1367a10a8a7633d",
+      "84bac37ad779dcdf05d92fa4",
+      "9ef833c71b1537227e95e731",
+      "adcfc0001e03776b212be208",
+      "d3db2e2190cb91ae006a8f16",
+      "e25196ee77a09afc40b70493",
+      "fe98ede6754786eb94499612",
+      "05e014946371d8f84a521d4c",
+      "29432368939e9b1a3c3482b0",
+      "4e1bf0339e8f603d540fa815",
+      "771d8130bb3ff29df4b27abe",
+      "83ba7f0aaba63a5e524cb222",
+      "9122c4c321ad7de9b1338941",
+      "993f032f5c9450652a9fc658",
+      "d25e28fae57721281108b982",
+      "d61fbd426054f621b8b19586",
+      "e045c0b47350733bb52c99bd",
+      "e74737a34ef0603cd780599a",
+      "ef5033f179d33270bcc38e64",
+      "9001346ce646bd50e4b336ac",
+      "e70afbb278bf3e38cfdc90db",
+      "589fcfe7c5b3d97e83245ab6",
+      "818e31b89c1ff9a5fe6558a2",
+      "0dabb0e143f533afad6ca6a5",
+      "42b7a8b2067c813fd0496163",
+      "89344e1c11a09e16a0ba4caf",
+      "c10609e149b901169d340a19",
+      "b13c5e95a1d4770091409f14",
+      "0396a48914a08f812ac3ffc1",
+      "d6d94f9635405bc9073d443f",
+      "efd55538fbebccc244e1d8a0",
+      "bd50d9a546e4030bf6082a04",
+      "de14b451bc1b7004fad5d3b1",
+      "9df4afa28358d3a62d44868c",
+      "aec5e8eaf4531264351df856",
+      "cc861fd3077dd0bb1cb7964f",
+      "d3bc6396b239db11457f13ad",
+      "16aac968a654de9b766e3f37",
+      "57a1fba40d976e92539533a6",
+      "7d30c25b5cd66d44f6ef2fb5",
+      "ab29a640bce2172e9331f580",
+      "d90fd5b07224564d811661d3",
+      "fb54eab95389de3831b5f0b7",
+      "1dce30c53491158111642cfe",
+      "4ef659bfe63c42a9b713c7e4",
+      "549015b7be7be7802251db92",
+      "553769408a632ae3934fb278",
+      "a46c9772026098255d6f5353",
+      "bec987731b82c57458ff0f05",
+      "d9cf05c41d24999786459140",
+      "e66c906b6ed97503f2b988d1",
+      "04ad96e409062b0fe46fb551",
+      "09bbe780b447845f19428d18",
+      "36cf493e019550138b381d4a",
+      "aa2d041ba9c1120f44222bfb",
+      "239627490bd5646fbc90b124",
+      "88378a9b02dffdad986f32b8",
+      "cc65f65b06778aa00526d7dd",
+      "1c54a54bae1c3f2ee680b255",
+      "81365ae6817809b7d11e5601",
+      "1cbdc9b38ea3642b5e0b3a11",
+      "f5985dbf29c23ca9ec87fee8",
+      "e09bf6a320c10c3156744566",
+      "1966ac5c4ce2ba40f2c89a86",
+      "358482236c010fd7a7d642f2",
+      "7f134e307139094b6aad36c6",
+      "c32f81ebb00998dbcd957202",
+      "d01fba4b8bb0b83876f3d2e7",
+      "015093fca580c283bccb7b98",
+      "3ffc471d0a056fd025857a0a",
+      "64a92d3b4c1bc66613dfc6d8",
+      "a3a04512791ba00edf5305c3",
+      "a5edbace176523e3435eada2",
+      "bc2461048469ada8880c2545",
+      "e3e4ccdce9738057af878250",
+      "f6cfc0a3bb19118339bb35a7",
+      "bafc44f17f1ca83667eaddca",
+      "378d2370301ce213e9937bec",
+      "1805d1a76dc28ce76a929923",
+      "22a31eb4bd5b07b480320b3a",
+      "269dc32fcb01b655a1610367",
+      "6b714f87d05449c085851640",
+      "6ddd25b34ffdabd7e6c9098b",
+      "78824af681574617a800a99e",
+      "b3c07713ada5e6dc976aaa84",
+      "cb28a77c16a9604d03b91722",
+      "322602f11cfbcfcc7bf6a9e8",
+      "7845e90495c0887831a87af8",
+      "7cd5fc8abf2ab49b62e577b3",
+      "92e7c00d077be24342b8cc57",
+      "979addf0016342d268e1071c",
+      "df4c583b316d9118c86f772d",
+      "1e3ed2d9b0d2b6dab4de522d",
+      "f7f02916cdfd56629d0bcfd9",
+      "0026b7bda4aae685d934b927",
+      "13622ea4cec0a1fe1bec2576",
+      "1af1844eb0e11b9f2e690fdc",
+      "1ecf1bce6ac2c4c2319aa6d3",
+      "1edbb938791c2e304d39eeda",
+      "7328207c1c6e0ffe5e53893a",
+      "7570deedc56baf8cae43942c",
+      "87748e0b3a434beaba5c87c0",
+      "891624417ea6791198ee75c4",
+      "94c44b727f8c5600500e9200",
+      "a416db8e3863812205cc82b5",
+      "b06f028db7de667491937e58",
+      "bf7d8d7cff47dc0ff239ffd9",
+      "c0f697fa0c6c580b22e15159",
+      "e4f214976018b58fe216d2c7",
+      "f800a7a2451dff61509f56cb",
+      "f8e86336e4c79d17f71592dc",
+      "fa31fce86e31227382c10343",
+      "5cd89b617240a9ef52c2ad70",
+      "a37d97c5fd86c3230aa308f8",
+      "e1851ab146f5931fd599cb63",
+      "e49d8679ebfc64a34fe60b91",
+      "77f9d32b9ea79718cb8687b8",
+      "8476963675968d184cc64e49",
+      "8484d6952bc17862c179d9ae",
+      "a13f92f17251600155244e6c"
+    ],
+    "scope": "No new historical votes/fields/maps; old adopted narrow records preserved; all original proof caveats and conflict holds remain; only coverage pin eligible following regenerated queue. Prior 19 public-file bytes exact and 18 directly original-source reproductions not represented as new progress."
+  },
+  "limitations": [
+    "New formal report generation not run; no future queue pin or receipt edits.",
+    "No #142 closure or actual Chrome/online validation claim; 1991 UI render fix distinct from original legal data and 0/4 independent quota announcement hold.",
+    "Unexecuted original loader attempts routed unsupported historical office/year to wrong loader; successful scopes recorded only. Legacy 1994 township and 1998 legislative static formal data/runtime pins exact but no independent new full-scope analyzer invocation claimed."
+  ]
+}

@@ -1000,6 +1000,8 @@ test('1999 Yilan Assembly by-election uses six selectable historical township re
  const graph=p.locator('#historyCoverageDetail svg[aria-label*="乡镇得票地图"]');
  await graph.locator('path').nth(5).waitFor();
  assert.equal(await graph.locator('path').count(),6);
+ assert.equal(await graph.locator('[data-decoration="north-arrow"]').count(),1);assert.equal(await graph.locator('[data-decoration="scale-bar"]').count(),1);
+ assert.equal(await graph.getAttribute('data-archive-geography-ready'),'true');
  assert.equal(await graph.getByRole('button',{name:/罗东|冬山/}).count(),0);
  await graph.getByRole('button',{name:/宜兰市/}).focus();
  await p.keyboard.press('Enter');
@@ -1319,4 +1321,25 @@ test('Verified structured winner announcements are usable links and minutes are 
   const result=page.locator('#byElectionResult'),link=result.getByRole('link',{name:label,exact:true});await link.waitFor({timeout:20000});assert.equal(await link.getAttribute('href'),url);assert.equal(await page.locator('#byElectionContest').inputValue(),id);if(label!=='当选公告')assert.equal(await result.getByRole('link',{name:'当选公告',exact:true}).count(),0);
  }
  assert.deepEqual(errors,[]);
+});
+
+
+test('Verified archive by-election maps export the shared calibrated furniture in all three formats',{timeout:120000},async t=>{
+ const b=await chromium.launch({headless:true});t.after(()=>b.close());
+ const p=await b.newPage({viewport:{width:1280,height:900}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/2026');await p.locator('#historyCoverageOpen').click();
+ await p.selectOption('#historyCoverageOffice','provincial-council');await p.selectOption('#historyCoverageNature','by-election');
+ await p.locator('#historyCoverageMatrix button[aria-label^="宜兰县 1998"]').click();
+ const detail=p.locator('#historyCoverageDetail'),g=detail.locator('svg[aria-label*="乡镇得票地图"][data-archive-geography-ready="true"]');await g.waitFor();
+ assert.equal(await g.locator('path[role="button"]').count(),12);assert.equal(await g.locator('[data-decoration="north-arrow"]').count(),1);assert.equal(await g.locator('[data-decoration="scale-bar"]').count(),1);
+ const live=await g.evaluate(n=>({view:n.getAttribute('viewBox'),length:n.querySelector('[data-decoration="scale-bar"]').dataset.length}));
+ for(const fmt of ['SVG','PNG','PDF']){
+  const [d]=await Promise.all([p.waitForEvent('download'),detail.getByRole('button',{name:'导出 '+fmt,exact:true}).click()]);const bytes=await readFile(await d.path());assert.ok(bytes.length>1000);
+  if(fmt==='SVG'){const xml=bytes.toString('utf8');assert.match(xml,/1998-01-24/);assert.match(xml,/乡镇领先，不代表地方席次/);
+   const info=await p.evaluate(x=>{const s=new DOMParser().parseFromString(x,'image/svg+xml'),a=s.querySelector('[data-decoration="scale-bar"]'),n=s.querySelector('[data-decoration="north-arrow"]'),map=s.querySelector('svg svg');return {km:Number(a.dataset.distanceKm),length:Number(a.dataset.length),px:Number(a.dataset.pixelsPerKm),font:n.querySelector('text').getAttribute('font-size'),view:map.getAttribute('viewBox'),w:Number(map.getAttribute('width')),paths:map.querySelectorAll('path[role="button"]').length}},xml);
+   const [x,y,w,h]=info.view.split(' ').map(Number);assert.equal(info.paths,12);assert.equal(info.font,'13');assert.ok(Number.isInteger(info.km>=1?info.km:info.km*1000));assert.ok(Math.abs(info.px-10000/6371.0088*Math.cosh((300-y-h/2)/10000))<1e-10);assert.ok(Math.abs(info.length-info.km*info.px)<1e-10);assert.ok(info.length*info.w/w<=174.1);
+  }else if(fmt==='PNG')assert.deepEqual([...bytes.subarray(0,4)],[137,80,78,71]);else assert.equal(bytes.subarray(0,8).toString(),'%PDF-1.4');
+ }
+ assert.deepEqual(await g.evaluate(n=>({view:n.getAttribute('viewBox'),length:n.querySelector('[data-decoration="scale-bar"]').dataset.length})),live);
+ await p.locator('#historyCoverageMatrix button[aria-label^="所有县市 1996"]').click();await detail.getByText('跨县市票种：法定范围原件待核，不绘制推定边界或地方席次。',{exact:true}).waitFor();assert.equal(await detail.getByRole('button',{name:'导出 SVG',exact:true}).count(),0);assert.equal(await detail.getByRole('button',{name:'导出 PNG',exact:true}).count(),0);assert.equal(await detail.getByRole('button',{name:'导出 PDF',exact:true}).count(),0);assert.deepEqual(errors,[]);
 });

@@ -1,7 +1,7 @@
 import {test,before,after} from 'node:test';import assert from 'node:assert/strict';import {chromium} from 'playwright';import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8921/';let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>b?.close());
-for(const y of [1998])for(const co of ['10001','10010','10002','09020'])test(y+' regional '+co+' historical map and voter table',{timeout:90000},async t=>{
- const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+y+'-township-regional/'+co+'.json',import.meta.url))),maps=Object.keys(s.historicalReferenceScope.unitCodes).length;
+for(const y of [1998])for(const co of ['10001','10010','10002','09020','10007','10009'])test(y+' regional '+co+' historical map and voter table',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+y+'-township-regional/'+co+'.json',import.meta.url))),maps=Object.keys(s.historicalReferenceScope.unitCodes).length+Object.keys(s.late1990LocalGlyphReference?.unitCodes||{}).length;
  const p=await b.newPage({viewport:{width:co==='10002'?430:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/township/'+y+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(y=>HistoryVillages.getData()?.shards?.[0]?.year===y,y);
  const d=await p.evaluate(co=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.units.length,d.matches.size,g?.status,g?.exactElectionDayBoundary]},co);assert.equal(d[0],s.units.length);assert.equal(d[1],maps);assert.equal(d[2],maps?'historical_reference':'boundary_pending');

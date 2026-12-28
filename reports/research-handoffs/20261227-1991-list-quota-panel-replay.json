@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "baseline": "e0b6248ac6c886d5ee334c64c4eeb478db928427",
+  "scope": "1991 national assembly archive detail list allocation and legal-quota presentation only. Formal data, 468 regional/minority candidate records, 160 national/overseas nominee identities, 100 list winners, candidate votes and historical geography remain unchanged.",
+  "onlineReproduction": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/legislative/2026",
+    "navigation": "历史数据完整度 → 国大代表 → 所有县市 1991",
+    "observed": "名单及妇保汇总暂不可用：1991名单汇总不闭合",
+    "siteDisplayedUpdate": "2026-12-27 21:32 北京时间",
+    "retained": "25县市56区219区域席，215已确认；两少数民族各3席；原始选区边界0/56；名单配额独立公告0/4待核。"
+  },
+  "cause": "Actual coverage caller passes legally derived reserved_seats [6,2,1,1] and null provisional values after original four list seat inputs were verified. Legacy assemblySummary read only provisional_reserved_seats and rejected zeros. No wrong source or denominator; presentation failed.",
+  "fix": "Accept only consistent verified or provisional quota states, validate each positive-seat group against its statutory formula and exact national/overseas sums 8/2; zero-seat groups display not applicable, no invented fields. Distinguish law-derived original seat inputs from separate unverified allowance notice; no change to data or audits.",
+  "validation": {
+    "native": "tests/history-assembly-1991-list-quota-view.test.cjs",
+    "legacy": "tests/history-early-seat-map.test.cjs",
+    "browser": "tests/browser-smoke.mjs tests actual coverage dialog, 8 party groups, 160 nominations, 100 seats, verified 6/2/1/1 and 0/4 pending. Require protected CI and online verification before claiming fixed."
+  }
+}
