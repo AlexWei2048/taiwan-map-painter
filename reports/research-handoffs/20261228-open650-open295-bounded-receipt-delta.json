@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+  "basisHead": "549f482fb7997c9d64689ea96b8d5f23e1933cfe",
+  "status": "candidate draft; release proof deferred until protected publication",
+  "proofPath": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+  "proofBlob": "cd7c1bd6e02ad3fa74fb5d45bb2c348ae287791e",
+  "receiptDrafts": [
+    {
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "proof": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+      "number": 650,
+      "head": "69e690d4f714d10b56afcb0180a13ee9d56de896",
+      "reviewId": "20261228-open-650-bounded-station-notice-replay",
+      "taskKeys": [
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉"
+      ],
+      "remaining": [
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉"
+      ],
+      "retainedTaskKeys": [
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "f5e0da0552fedaa34f34146a22275a23b5df9a89"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "kind": "audit",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+          "kind": "evidence",
+          "blob": "4abd6af49ca7db6b2aab494c740415e3a46b0291"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open650-nanzhuang-final1419-compatibility.json",
+          "kind": "audit",
+          "blob": "427158f7a6decae918bb9e57827f3dc674e5603f"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open650-nanzhuang-notice-replay.json",
+          "kind": "audit",
+          "blob": "294159ddf5808ce1d74252c975016f1f13c62fe3"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+          "blob": "cd7c1bd6e02ad3fa74fb5d45bb2c348ae287791e",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinkCandidateIncrement": 1,
+        "announcedVillageAssignmentsCandidateIncrement": 9,
+        "scope": "南庄签章选前设所公告，铜锣既有资料复核；发布前仅候选事实",
+        "candidateHead": "549f482fb7997c9d64689ea96b8d5f23e1933cfe"
+      },
+      "exclusions": [
+        "9项公告辖村不等于投票日实际对应、村里票表或法定界。铜锣第三候选性别及两场独立原表、边界、实际村里任务全保留。#650其他研究文件未认证。"
+      ]
+    },
+    {
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "bounded_candidate_scope_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "proof": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+      "number": 295,
+      "head": "f8515481b5506ef53408d9bef0d1ca711fd862df",
+      "reviewId": "20261228-open-295-bounded-liu-incumbency-replay",
+      "taskKeys": [
+        "35b9dc2eb5a099eebc39f09f"
+      ],
+      "remaining": [
+        "35b9dc2eb5a099eebc39f09f"
+      ],
+      "retainedTaskKeys": [
+        "35b9dc2eb5a099eebc39f09f"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "blob": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "3c33187d510099b14855734b8c2da76adf9b6e0a"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "kind": "audit",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open295-liu-incumbent-compatibility.json",
+          "kind": "audit",
+          "blob": "2710e5f5ed3f9a034aba90e408394ea50b2f0397"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+          "blob": "cd7c1bd6e02ad3fa74fb5d45bb2c348ae287791e",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "netNew": 1,
+        "taskDelta": 0,
+        "candidateIncumbencyFieldIncrement": 1,
+        "scope": "刘松藩当届现任一值，原台中县0/12→1/12。正式保护/部署/线上验收前只计候选增量。",
+        "candidateHead": "549f482fb7997c9d64689ea96b8d5f23e1933cfe"
+      },
+      "exclusions": [
+        "#295连江15设所及其他身份、原票、边界、名录、当选原件不属此窄scope，不作整体结案；原台中县现任任务保留。"
+      ]
+    }
+  ]
+}

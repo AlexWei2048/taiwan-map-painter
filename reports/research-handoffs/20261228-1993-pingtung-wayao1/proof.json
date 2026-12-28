@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "base": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+  "exactElectionDayBoundary": false,
+  "interpretation": "新園鄉瓦窯村係瓦磘村歷史名稱；只接入2011歷史參考形狀，非當屆法定界。原始得票、統計、名稱及報表碼全部不變。",
+  "aliasEvidence": {
+    "url": "https://lcss.moenv.gov.tw/LcssViewPage/ab/History/Activities/111Activity/Lists.aspx",
+    "httpStatus": 200,
+    "sha256": "a82160071bcc44750c20243c01f1038b95fc4468c86a4ee1b34bc78a8b23cf12",
+    "bytes": 226302,
+    "quote": "瓦磘舊地名為「瓦窯」",
+    "county": "屏東縣",
+    "town": "新園鄉",
+    "oldName": "瓦窯村",
+    "referenceName": "瓦磘村",
+    "geometryId": "10013170001"
+  },
+  "priorGeometryEvidence": {
+    "file": "reports/research-handoffs/20261227-1995-2000-historical-glyph24/proof.json",
+    "sha256": "4e09c8ed96615bdbab2e554d95e04a7a55370ce8418648def545e6b29bf16eca",
+    "topology": {
+      "valid": true,
+      "area": 6.379384262254998,
+      "oldShapeExists": false,
+      "oldPathExact": false,
+      "oldSymDiff": null,
+      "positiveOverlap": [],
+      "sourceSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "sourceExact": true,
+      "invalid": [],
+      "pairOverlap": []
+    },
+    "historicalCodebook": [
+      [
+        "1317001",
+        "L6939@P66: 1317001 屏東縣新園鄉 瓦　村"
+      ]
+    ]
+  },
+  "topology": {
+    "10013": {
+      "10013170001": {
+        "valid": true,
+        "invalid": [],
+        "positiveOverlap": [],
+        "sourceExact": true,
+        "existing": false,
+        "oldSHA256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"
+      }
+    }
+  },
+  "shards": {
+    "10013:1993-mayor-regional": {
+      "electionDate": "1993-11-27",
+      "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1993-mayor-bracketed-rosters",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1993县市长历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "nccu:1993:10013:ef7137331287cb36f281",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "formalParentTown": "新园乡",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": null,
+            "originalReportingKey": null,
+            "originalTownKey": "屏東縣|新園鄉",
+            "districtCode": "00",
+            "contestId": "1993-mayor:屏东县:regional:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1477,
+              "ballots_cast": 1200,
+              "valid_votes": 1191,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "1993-mayor:屏东县:regional:屏东县:1",
+                600
+              ],
+              [
+                "1993-mayor:屏东县:regional:屏东县:2",
+                1
+              ],
+              [
+                "1993-mayor:屏东县:regional:屏东县:3",
+                5
+              ],
+              [
+                "1993-mayor:屏东县:regional:屏东县:4",
+                585
+              ]
+            ],
+            "sourceGrain": "nccu_aggregate_village_record",
+            "sourceId": "nccu-village-direct",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "invalidVotesBasis": "printed"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 246,
+        "g": 0,
+        "l": 179,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "href": "https://vote.nccu.edu.tw/cec/vote22.asp?pass1=N9AA;I%3E:9;889;9?",
+            "status": 200,
+            "bytes": 5210,
+            "hash": "02bd4764afc16251cef2b988ef819db7320deb01905f818e075fb003c7ffdf42",
+            "pin": "02bd4764afc16251cef2b988ef819db7320deb01905f818e075fb003c7ffdf42",
+            "cells": 60
+          },
+          {
+            "href": "https://vote.nccu.edu.tw/cec/vote32.asp?pass1=N9AA;I%3E:9;88899;9?8888",
+            "status": 200,
+            "bytes": 5789,
+            "hash": "d8339a02bc8287e8cb2734bff47f87df11a219b5ddbf26ff92f917b39bc8f229",
+            "pin": "d8339a02bc8287e8cb2734bff47f87df11a219b5ddbf26ff92f917b39bc8f229",
+            "cells": 15
+          },
+          {
+            "href": "https://vote.nccu.edu.tw/cec/vote32.asp?pass1=N9AA;I%3E:9;888:9;9?8888",
+            "status": 200,
+            "bytes": 5737,
+            "hash": "37f36180b00f2d955093b7092e34d4ff001ea2fbe4c2f9cb891de10546955b1f",
+            "pin": "37f36180b00f2d955093b7092e34d4ff001ea2fbe4c2f9cb891de10546955b1f",
+            "cells": 15
+          },
+          {
+            "href": "https://vote.nccu.edu.tw/cec/vote32.asp?pass1=N9AA;I%3E:9;888;9;9?8888",
+            "status": 200,
+            "bytes": 5747,
+            "hash": "c41a1c5b699f96589b3e74f671a6001ec7f60b088b9c1aa8981f128ff5fde124",
+            "pin": "c41a1c5b699f96589b3e74f671a6001ec7f60b088b9c1aa8981f128ff5fde124",
+            "cells": 15
+          },
+          {
+            "href": "https://vote.nccu.edu.tw/cec/vote32.asp?pass1=N9AA;I%3E:9;888%3C9;9?8888",
+            "status": 200,
+            "bytes": 5837,
+            "hash": "23844b3f063d5986a6f75b36ccf009f2ddc73c9dc8346cfe7dcac05bb34e23ca",
+            "pin": "23844b3f063d5986a6f75b36ccf009f2ddc73c9dc8346cfe7dcac05bb34e23ca",
+            "cells": 15
+          }
+        ],
+        "units": 15,
+        "n": 60,
+        "t": 60,
+        "errorN": 0,
+        "parentStats": [
+          [
+            26776,
+            20651,
+            20407,
+            244
+          ]
+        ],
+        "parentVotes": [
+          [
+            1,
+            8445
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            90
+          ],
+          [
+            4,
+            11843
+          ]
+        ],
+        "sumstats": [
+          26776,
+          20651,
+          20407,
+          244
+        ],
+        "sumvotes": [
+          [
+            1,
+            8445
+          ],
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            90
+          ],
+          [
+            4,
+            11843
+          ]
+        ],
+        "parentOK": true,
+        "sourceBasis": "NCCU directly re-fetched five original 1993 archival tables; original TaiwanVotes same-family mirror prior cross-check exact e837eeb632465f3f48887487ed1368761dc5b751abe654ba76eccb7ece5fed70 but current fetch HTTP403. Official parent checked by reconciler; no CEC contemporaneous electronic file.",
+        "townOfficial": "新園鄉",
+        "contestId": "1993-mayor:屏东县:regional:屏东县"
+      }
+    }
+  },
+  "summary": {
+    "scopes": 1,
+    "links": 1,
+    "positive": 1,
+    "zero": 0,
+    "sourceVoteCells": 60,
+    "sourceStats": 60
+  }
+}

@@ -1301,7 +1301,7 @@
           "votes": 87946,
           "elected_as_listed": true,
           "gender": null,
-          "incumbent": null,
+          "incumbent": true,
           "nomination": null
         },
         {
@@ -5634,6 +5634,103 @@
           "status": "原清册与公告存在差异，仍待全表闭合及后续更正原件，不改正式票值"
         }
       ]
+    },
+    "pr295IncumbencyEvidence": {
+      "schemaVersion": 1,
+      "reviewScope": "One verified continuous service incumbent field; no votes, party recommendation, term winner or map added",
+      "researchPR": 295,
+      "fixedHead": "f8515481b5506ef53408d9bef0d1ca711fd862df",
+      "date": "1989-12-02",
+      "office": "legislative",
+      "incumbent": {
+        "county": "臺中縣",
+        "district": "臺灣省第六選舉區",
+        "electorate": "regional",
+        "number": 4,
+        "name": "劉松藩",
+        "votes": 87946,
+        "previous": null,
+        "value": true,
+        "electedAsListed": true,
+        "rawInitialWinnerNoticeAlreadyEstablished": true
+      },
+      "sourceControls": [
+        {
+          "id": "biography",
+          "url": "https://aam.ly.gov.tw/PWFILE.do/59273",
+          "bytes": 5138114,
+          "sha256": "796975979f8b207cc4184f0fbb7e24cc2bad7fcff27fd764ae9d0952ce7881b3",
+          "pages": [
+            34,
+            37,
+            177,
+            178
+          ],
+          "physicalPrinted": [
+            [
+              34,
+              25
+            ],
+            [
+              37,
+              28
+            ],
+            [
+              177,
+              168
+            ],
+            [
+              178,
+              169
+            ]
+          ],
+          "status": "official institution biography, original publication bytes independently downloaded exact #295 fingerprint",
+          "support": [
+            "1986第五次增額及1989第六次增額均當選",
+            "1989-05-12在任提案",
+            "明载数度连任、1990-02任副院长"
+          ]
+        },
+        {
+          "id": "short-biography",
+          "url": "https://aam.ly.gov.tw/PWFILE.do/58555",
+          "sha256": "26027140f79093d38520b634bee86396b45006f460b87915c3ce20da8c18a507",
+          "bytes": 661986,
+          "pages": [
+            3
+          ],
+          "status": "official official publication another short version; corroboration not independent original vote record"
+        },
+        {
+          "id": "continuous-service",
+          "url": "https://aam.ly.gov.tw/P000011_02.do/52",
+          "textExcerpt": "中華民國立法院第1屆（第1~6次增額立委）、第2、3、4、5屆立法委員",
+          "additional": "官方历任院长名录，动态HTML正文核对；请求间非正文动态token变动，不采用整页固定hash"
+        },
+        {
+          "id": "career-length",
+          "url": "https://aam.ly.gov.tw/P000061_02.do/92",
+          "textExcerpt": "從第一屆增額立開始到第五屆立委，總共32年立委資歷",
+          "additional": "同一官方机构作者，佐证连续服务，不视独立选务原件"
+        },
+        {
+          "id": "polling-date",
+          "url": "https://aam.ly.gov.tw/P000011_02.do/6",
+          "textExcerpt": "75年12月6日、78年12月2日舉行6次立法委員增額選舉",
+          "additional": "院方明确两次届期选举日，不推断单纯前届当选"
+        }
+      ],
+      "taskId": "35b9dc2eb5a099eebc39f09f",
+      "remainingScope": "原台中县12人现任核实字段从0/12到1/12，保留整条任务和其它票、推荐、正式公告、地图缺口。未获取投票日分钟级在任名册；明确连续第一至第六次任职和32年国会履历，任期证据非仅前届当选推断。",
+      "newFields": {
+        "incumbent": 1,
+        "formalVotes": 0,
+        "formalCandidates": 0,
+        "formalStatistics": 0,
+        "mapCoverage": 0
+      },
+      "closureApproved": false,
+      "freezeApproved": false
     }
   }
 }

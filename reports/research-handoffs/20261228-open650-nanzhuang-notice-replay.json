@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-28",
+  "baseMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+  "basisHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+  "sourcePR": 650,
+  "sourcePRHead": "69e690d4f714d10b56afcb0180a13ee9d56de896",
+  "scope": "2020苗栗南庄、铜锣补选选前公告的实际采用核验；追加南庄村里设所公告原件。其他PR范围不作结案。",
+  "githubStateAtReview": "open",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "originalPRFile": {
+    "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+    "prBlob": "4abd6af49ca7db6b2aab494c740415e3a46b0291",
+    "mainBlob": "4abd6af49ca7db6b2aab494c740415e3a46b0291"
+  },
+  "existingNotices": [
+    {
+      "contestId": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "existingCandidates": [
+        {
+          "number": 1,
+          "name": "黃順源",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 1501,
+          "elected": false,
+          "incumbent": false,
+          "party_sources": [
+            "https://www.cna.com.tw/news/aloc/202002180365.aspx"
+          ]
+        },
+        {
+          "number": 2,
+          "name": "羅春蓮",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 2233,
+          "elected": true,
+          "incumbent": false,
+          "party_sources": [
+            "https://www.cna.com.tw/news/aloc/202002180365.aspx"
+          ]
+        },
+        {
+          "number": 3,
+          "name": "徐沐蘭",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 605,
+          "elected": false,
+          "incumbent": false,
+          "party_sources": [
+            "https://www.cna.com.tw/news/aloc/202002180365.aspx"
+          ]
+        }
+      ],
+      "existingTurnout": {
+        "electorate": 8305,
+        "ballots": 4380,
+        "valid": 4339,
+        "invalid": 41
+      },
+      "electionNotice": {
+        "date": "2020-02-10",
+        "documentNumber": "苗縣選一字第1093150021號",
+        "source": "https://web.cec.gov.tw/api/file/874a2f24-0d4a-4819-bb39-29c61f48507c.pdf#page=1",
+        "sourceSha256": "c452f336e457553fc1aedb5b579583bec0a1b6f6dc8dcfe96165d968a22a2f15",
+        "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+        "sourceEvidenceLevel": "signed-county-election-commission-notice",
+        "legalScopeText": "苗栗縣南庄鄉",
+        "seats": 1,
+        "pollDate": "2020-03-21",
+        "bytes": 230800,
+        "pages": 1,
+        "httpStatus": 200,
+        "visualReview": {
+          "page": 1,
+          "seal": true,
+          "signature": true
+        }
+      },
+      "registrationNotice": {
+        "date": "2020-02-12",
+        "documentNumber": "苗縣選一字第1093150022號",
+        "source": "https://web.cec.gov.tw/api/file/523bbc7e-bed9-428e-aed1-9957c53d4504.pdf#page=1",
+        "sourceSha256": "695636a32d569d30a9477a44cbb27c9c5a724b79c653e91a9f1369ee169e8ede",
+        "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+        "sourceEvidenceLevel": "signed-county-election-commission-notice",
+        "registrationPeriod": {
+          "start": "2020-02-16",
+          "end": "2020-02-18",
+          "days": 3
+        },
+        "bytes": 492638,
+        "pages": 2,
+        "httpStatus": 200,
+        "visualReview": {
+          "page1Seal": true,
+          "page2Signature": true,
+          "registrationPeriodReadFromPage": 1
+        }
+      },
+      "countNewFields": 0
+    },
+    {
+      "contestId": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "existingCandidates": [
+        {
+          "number": 1,
+          "name": "古素馨",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 3078,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "謝昌年",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 3411,
+          "elected": true,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "劉彥村",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 1118,
+          "elected": false,
+          "incumbent": false
+        }
+      ],
+      "existingTurnout": {
+        "electorate": 14756,
+        "ballots": 7679,
+        "valid": 7607,
+        "invalid": 72
+      },
+      "electionNotice": {
+        "date": "2020-04-06",
+        "documentNumber": "苗縣選一字第1093150078號",
+        "source": "https://web.cec.gov.tw/api/file/c690e03a-11e8-4339-afed-46ceff39f69b.pdf#page=1",
+        "sourceSha256": "71a341ab778c8d37f6e0c2a74e735e5ac06bbbffbe74c46b4351b0b818ec9df4",
+        "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+        "sourceEvidenceLevel": "signed-county-election-commission-notice",
+        "legalScopeText": "苗栗縣銅鑼鄉",
+        "seats": 1,
+        "pollDate": "2020-05-16",
+        "bytes": 215702,
+        "pages": 1,
+        "httpStatus": 200,
+        "visualReview": {
+          "page": 1,
+          "seal": true,
+          "signature": true
+        }
+      },
+      "registrationNotice": {
+        "date": "2020-04-08",
+        "documentNumber": "苗縣選一字第1093150079號",
+        "source": "https://web.cec.gov.tw/api/file/36f3a4c8-05ed-4ad6-a65d-a29ab1d2e419.pdf#page=1",
+        "sourceSha256": "dff9c854e8e155c2b19edc8cccd19370e104b6fb31409cb05979d58b1c90d832",
+        "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+        "sourceEvidenceLevel": "signed-county-election-commission-notice",
+        "registrationPeriod": {
+          "start": "2020-04-12",
+          "end": "2020-04-14",
+          "days": 3
+        },
+        "bytes": 485925,
+        "pages": 2,
+        "httpStatus": 200,
+        "visualReview": {
+          "page1Seal": true,
+          "page2Signature": true,
+          "registrationPeriodReadFromPage": 1
+        }
+      },
+      "countNewFields": 0
+    }
+  ],
+  "additionalNotice": {
+    "issuer": "苗栗縣選舉委員會",
+    "issueDate": "2020-02-16",
+    "documentNumber": "苗縣選一字第1093150034號",
+    "source": "https://web.cec.gov.tw/api/file/b3489b85-ba54-4b29-bfd0-dd4e3d8e8bbd.pdf#page=1",
+    "sourceSha256": "1213a6958e202d20d862d695172df44c34ef4678b0a5a59f903194b4dedd4893",
+    "article": "https://web.cec.gov.tw/mlec/article/30643",
+    "evidenceReport": "reports/research-handoffs/20261228-open650-nanzhuang-notice-replay.json",
+    "sourceEvidenceLevel": "signed-pre-election-polling-place-notice",
+    "announcedAssignments": [
+      {
+        "station": "1",
+        "village": "東村",
+        "location": "南庄國中活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 1
+      },
+      {
+        "station": "2",
+        "village": "西村",
+        "location": "南庄國中活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 2
+      },
+      {
+        "station": "3",
+        "village": "南江村",
+        "location": "南江社區活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 3
+      },
+      {
+        "station": "4",
+        "village": "田美村",
+        "location": "獅山社區第一活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 4
+      },
+      {
+        "station": "5",
+        "village": "獅山村",
+        "location": "獅山社區第二活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 5
+      },
+      {
+        "station": "6",
+        "village": "南富村",
+        "location": "南富社區活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 6
+      },
+      {
+        "station": "7",
+        "village": "員林村",
+        "location": "珍喜文康中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 7
+      },
+      {
+        "station": "8",
+        "village": "蓬萊村",
+        "location": "蓬萊國小四年級教室",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 8
+      },
+      {
+        "station": "9",
+        "village": "東河村",
+        "location": "東河國小多功能活動中心",
+        "scopeAsPrinted": "全村",
+        "page": 1,
+        "tableRow": 9
+      }
+    ],
+    "actualElectionDayMappingVerified": false,
+    "geometryCertified": false,
+    "originalReturnsObtained": false
+  },
+  "additionalNoticeDirectBytes": 252269,
+  "additionalNoticeVisualReview": {
+    "page": 1,
+    "seal": true,
+    "signature": true,
+    "tableCompleteRows": 9,
+    "allNineVillageScopesReadAsPrinted": true,
+    "retrievedStatus": 200
+  },
+  "onlineBaseline": {
+    "merge": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+    "pagesRun": 52220430141,
+    "verifyLiveRun": 52220431572,
+    "exactPublicFiles": {
+      "assets/history-by-elections.json": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "history-by-election-ui.js": "e1f1924db22d1dac9ec40e846459a200c14a2bd3",
+      "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json": "4abd6af49ca7db6b2aab494c740415e3a46b0291",
+      "reports/by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "reports/village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+      "reports/research-handoffs/20261224-650-four-notices-replay.json": "0170a2915f6fc7d0753bcc89276e94631f9e50d1"
+    },
+    "scope": "HTTPS原始字节Git blob精确比对，未声称新候选已上线。"
+  },
+  "archiveListChecks": {
+    "official2020CommitteeArticleList": "https://web.cec.gov.tw/api/mlec/article/list?id=4565&page=1&keyword=&beginDate=&endDate=&webRoute=mlec",
+    "committeeArticles": [
+      31011,
+      31348,
+      31636,
+      31954
+    ],
+    "publishedAttachmentFindings": "376–379仅各自会议PDF，无附正式清册/统计表，不能视无原件；中央选委会补选苗栗公告目录公布6场，未含2020两场。县级公告南庄设所页原件取得。"
+  },
+  "remainingCore": [
+    {
+      "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+      "nature": "by-election",
+      "contestId": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "year": 2020,
+      "date": "2020-05-16",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "field": "primary-source",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2",
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "会议执行记录实载2020-05-23已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-05-22单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2947d467-1432-44ce-91d7-a205ac8d782e.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/9633bb98-9a97-41b6-b33c-67fd4b9afc2b.pdf#page=4"
+        ],
+        "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+        "researchPR": 537,
+        "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      },
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+    },
+    {
+      "taskId": "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+      "nature": "by-election",
+      "contestId": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "year": 2020,
+      "date": "2020-03-21",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "南庄鄉",
+      "field": "primary-source",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4",
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "会议执行记录实载2020-03-27已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-03-27单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c6a339c6-e1a0-4077-aaa8-cbd27a5820b5.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4"
+        ],
+        "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+        "researchPR": 537,
+        "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      },
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+    },
+    {
+      "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+      "nature": "by-election",
+      "contestId": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "year": 2020,
+      "date": "2020-05-16",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "field": "gender",
+      "priority": 4,
+      "missingCount": 1,
+      "source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2",
+      "research": {
+        "date": "2026-12-03",
+        "state": "pending",
+        "findings": "同期中时转载、中央社及客家电视报道均明确候选人身份与登记事实，但未明确刘彥村性别；不能以名字、职业、外表或称谓推断。需取得当届选举公报。",
+        "sources": [
+          "https://ctinews.com/news/items/M9n6D4j4aR",
+          "https://www.cna.com.tw/news/aloc/202005110055.aspx",
+          "https://n.yam.com/Article/20200512992398"
+        ],
+        "acceptance": "仍需满足原任务验收条件，未关闭。"
+      },
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+    }
+  ],
+  "remainingVillage": [
+    {
+      "id": "village:by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-05-16",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "ballot": "regional",
+      "state": "missing",
+      "expectedVillages": null,
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "original_returns",
+        "statistics",
+        "boundary",
+        "mapping"
+      ]
+    },
+    {
+      "id": "village:by:township:2020-03-21:苗栗县:南庄鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-03-21",
+      "county": "苗栗县",
+      "district": "南庄鄉",
+      "ballot": "regional",
+      "state": "missing",
+      "expectedVillages": null,
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "original_returns",
+        "statistics",
+        "boundary",
+        "mapping"
+      ]
+    }
+  ],
+  "limitations": [
+    "新增公告是投票前官方名义配置，实际投票日名单、是否有更正、正式对应及逐所票表待核。",
+    "不认定正式村里票表、投票统计、地图几何、跨年关系。",
+    "南庄与铜锣正式当选公告原张未取得，铜锣三号性别不由名字、外表或职业推断，正式推荐及适用票表继续待核。",
+    "无新得票/统计/候选字段、无地图或任务净减；新增可公开复核的单乡镇范围来源1条及九条原印名义辖村，不作实际映射计数。",
+    "不使用已领未投与实际投票混同；不涉及其他#650变更范围。"
+  ]
+}
