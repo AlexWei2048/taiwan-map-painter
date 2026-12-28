@@ -3,10 +3,11 @@ const assert=require('node:assert/strict'),crypto=require('node:crypto'),fs=requ
 const ROOT=path.resolve(__dirname,'..'),file='assets/village-precincts/2026-miaoli-executive-intake.json',FIELDS=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT,p))).digest('hex');
 const add=(m,k,v)=>m.set(k,(m.get(k)||0)+v);
+const {assertHistorySHA}=require('./history-2026-snapshot-digest.cjs');
 function audit(read){
  const manifest=read(file),history=read('assets/history-2026.json'),groups={};
  assert.equal(manifest.schemaVersion,1);assert.equal(manifest.countyCode,'10005');
- assert.equal(manifest.date,'2026-11-28');assert.equal(sha('assets/history-2026.json'),manifest.historySha256);
+ assert.equal(manifest.date,'2026-11-28');assertHistorySHA(fs.readFileSync(path.join(ROOT,'assets/history-2026.json')),history,manifest.historySha256);
  assert.deepEqual(Object.keys(manifest.groups).sort(),['mayor','township']);
  assert.equal(manifest.newVillageVoteCells,0);assert.equal(manifest.newVillageMappings,0);assert.equal(manifest.newExactBoundaries,0);
  for(const [office,expectedVotes,expectedContests] of [['mayor',1016,1],['township',1177,18]]){

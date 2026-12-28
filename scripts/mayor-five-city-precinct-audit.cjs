@@ -5,9 +5,10 @@ const ROOT=path.resolve(__dirname,'..'),file='assets/village-precincts/2026-mayo
 const FIELDS=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
 const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT,p))).digest('hex');
 const add=(m,k,v)=>m.set(k,(m.get(k)||0)+v);
+const {assertHistorySHA}=require('./history-2026-snapshot-digest.cjs');
 function audit(read){
  const report=read(file),data=read(report.file),history=read('assets/history-2026.json');
- assert.equal(sha(report.file),report.sha256);assert.equal(sha('assets/history-2026.json'),report.historySha256);
+ assert.equal(sha(report.file),report.sha256);assertHistorySHA(fs.readFileSync(path.join(ROOT,'assets/history-2026.json')),history,report.historySha256);
  assert.equal(data.office,'mayor');assert.equal(data.date,'2026-11-28');assert.equal(data.ballot,'regional');
  assert.equal(data.source.sha256,report.sourceArchive.sha256);
  assert.deepEqual(data.voteFields,['candidateId','ballotNumber','votes','sourceColumn']);
@@ -62,4 +63,4 @@ function audit(read){
  assert.equal(report.totals.stations,8901);assert.equal(report.totals.candidateCells,36335);
  return {file,stationRows:data.stations.length,voteCells,regionalUnitsChecked:seenUnits.size,townsChecked:towns.size,groups};
 }
-module.exports={audit};
+module.exports={audit,assertHistorySHA};
