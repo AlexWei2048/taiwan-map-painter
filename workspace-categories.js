@@ -86,7 +86,7 @@
    if(desired==='analysis'&&destination){
     const {office,year,county,level,villageTown,villageUnit,villageBallot,electorate}=destination;
     const archive=window.HistoryElectionCatalog.archiveMap(office,Number(year));
-    if(archive||level==='village'){
+    if(archive||(level==='village'&&destination.villageView!=='trends')){
      detail={mode:level==='village'?'village':'early',seed:{office,year:window.HistoryLocal.cycleYear(Number(year),office),county:county||'',town:villageTown||'',unit:villageUnit||'',ballot:villageBallot||electorate||''}};
      destination={mode:'history',office,year:archive?window.HistoryElectionCatalog.mapYears(office,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1):year,county:'',view:'trends',analysis:'overview'};
     }
