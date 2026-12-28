@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual published same number/head/scope replacement input for PR87; not a second vote increment, not PR closure; preserve every other old stale receipt object.",
+  "actualMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+  "actualTree": "198348cf96cf3fa857d660cf6b1acd6a340052ab",
+  "oldLedgerBlob": "b9513548618dda6a629b5835f93629906e856692",
+  "oldReceiptCount": 358,
+  "priorReceipt": {
+    "number": 87,
+    "head": "1cc178c0e9cb30bdab6681faa562e106d3c6d6bd",
+    "reviewActor": "main-chat",
+    "reviewedBy": "蛋卷（正式发布执行者）",
+    "reviewedAtMain": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+    "reviewId": "20261221-87-assembly-1996-live-partial",
+    "scope": "data",
+    "disposition": "verified",
+    "closureApproved": false,
+    "freezeApproved": false,
+    "taskKeys": [
+      "3994bda15b3100fd2b2be9c4",
+      "da8d9f96f6fa0081330ebc61",
+      "e31936a0a4e8ec6e84d2f471"
+    ],
+    "remaining": [
+      "62项政大逐人现任差异中，45项已由公开运行时按独立复核采纳；17项仍需当届任期原证，吴国重不以上届当选或仅第三届文件补认。",
+      "徐志仁旧政党差异不在本部分回执内；不据此批准结案或冻结。"
+    ],
+    "dependencies": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "kind": "production",
+        "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+      },
+      {
+        "kind": "runtime",
+        "path": "history-assembly-1996.js",
+        "blob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/evidence.json",
+        "blob": "dc90fed38cc2bf3d0875519f6629f091e7c7c77d"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+        "blob": "e46a160e803661d1d39f954083906623351bb852"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+        "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+        "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+        "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/pr-backlog/20261221-pr87-assembly96-live-partial-0530.json",
+        "blob": "1cf5d8855915fb7c33ac0cfa8e258bb8fb071467"
+      }
+    ],
+    "review": {
+      "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr87-assembly96-live-partial-0530.json",
+      "onlineIndependentFiles": 7,
+      "alreadyPublished": 45,
+      "remainingDifferingCandidateFields": 17,
+      "netNew": 0
+    }
+  },
+  "fixedResearchPR": {
+    "number": 87,
+    "head": "1cc178c0e9cb30bdab6681faa562e106d3c6d6bd",
+    "state": "open",
+    "scope": "data",
+    "files": [
+      {
+        "path": "reports/research-handoffs/1996-assembly-nccu-incumbency-crosscheck.md",
+        "prBlob": "94c7eff7b0e78951bb741e8f29aa6085d1991e21",
+        "publishedBlob": "94c7eff7b0e78951bb741e8f29aa6085d1991e21",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/discrepancies.csv",
+        "prBlob": "074a1f738df295ca7ed231d1fe3c3d93b9d2ed13",
+        "publishedBlob": "074a1f738df295ca7ed231d1fe3c3d93b9d2ed13",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/evidence.json",
+        "prBlob": "dc90fed38cc2bf3d0875519f6629f091e7c7c77d",
+        "publishedBlob": "dc90fed38cc2bf3d0875519f6629f091e7c7c77d",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/miaoli-nantou-bulletin-fields.csv",
+        "prBlob": "4a9332b95f232b914e5a59252a568517f9ef6225",
+        "publishedBlob": "4a9332b95f232b914e5a59252a568517f9ef6225",
+        "exact": true
+      }
+    ]
+  },
+  "scopeActualRuntimeReplay": {
+    "previousProofPath": "reports/research-handoffs/20261228-1427-prior147-scope-compatibility.json",
+    "proofBlob": "11567983f0a6bb51ddb7a5552eef99f4aa5840fb",
+    "actualAssemblyRuntimeBlob": "b590573edb7c9b66fb7751ab700fa86e53dd942b",
+    "all21InputBlobsExactOnPublishedMain": true,
+    "nativeWorkspaceReplay": {
+      "oldPositive44": true,
+      "newPositive45": true,
+      "all44Exact": true,
+      "negativeMapExact": true,
+      "bulletinIdentityMapExact": true,
+      "rows": 3161,
+      "candidacies": 432,
+      "leafDifferences": 64,
+      "onlyWuCandidateAnd8ProjectedRowsMetadata": true,
+      "fullScopeValidationErrors": 0,
+      "oldAndNewDataInputs": [
+        {
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+          "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+          "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+          "blob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+          "blob": "e46a160e803661d1d39f954083906623351bb852"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+          "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+          "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+        },
+        {
+          "path": "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+          "blob": "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+          "blob": "c4f943fe5933717cc3e33a542564b2b99418e896"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+          "blob": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+          "blob": "1a2f30af0c70d55eef54fcd84396376d1b424879"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+          "blob": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+          "blob": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+          "blob": "c144b6d0786e69df798f2654d366cf64a61b7338"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+          "blob": "b937eea0ad35516173ed9a07a5d182425f771729"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+          "blob": "048b81cc15d7558fb6f34c886a6ef38eea852115"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json",
+          "blob": "49f06a4c96cc387a483f6f7499e2ced54ebaa088"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json",
+          "blob": "7ffba001b3f33326d8f8a6675fe9e4ac7770313e"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json",
+          "blob": "dfeba2286ba55711dabdba2cba554d52b7246bb3"
+        }
+      ]
+    },
+    "actualCoverageReplay": {
+      "filesRead34": true,
+      "counties25": true,
+      "unchangedCounties24": true,
+      "soleChangedCounty": "南投县",
+      "allPreviousSectionsRetained": true,
+      "allPreviousMetricsRetained": true,
+      "addedNationalMetric": [
+        {
+          "group": "identity",
+          "label": "二、三届逐人任期证据裁定（南投县）",
+          "complete": 1,
+          "total": 1
+        }
+      ],
+      "countyMetricChange": {
+        "removed": [
+          {
+            "key": "incumbent_at_election",
+            "label": "区域候选人现任（含逐人证据裁定）",
+            "complete": 2,
+            "total": 11,
+            "group": "identity",
+            "auditField": "incumbent_at_election",
+            "auditState": "conflict"
+          }
+        ],
+        "added": [
+          {
+            "key": "incumbent_at_election",
+            "label": "区域候选人现任（含逐人证据裁定）",
+            "complete": 3,
+            "total": 11,
+            "group": "identity",
+            "auditField": "incumbent_at_election",
+            "auditState": "unverified"
+          },
+          {
+            "group": "identity",
+            "label": "二、三届逐人任期证据裁定（南投县）",
+            "complete": 1,
+            "total": 1
+          }
+        ]
+      },
+      "countySectionsRemoved": [],
+      "countySectionsAdded": [
+        "1996年南投县吴国重现任逐人裁定"
+      ],
+      "nationalSectionsRemoved": [],
+      "nationalSectionsAdded": [
+        "1996年南投县吴国重现任逐人裁定"
+      ],
+      "nationalNoteChange": {
+        "removed": [],
+        "added": [
+          "1996、1998两届原公报及总统府法定任期与政大Y共同核实吴国重投票日现任；原镜像N留档，当选人现任汇总2/2闭合，其余8人仍须逐人核实。"
+        ]
+      }
+    },
+    "priorCandidate62DiscrepanciesReplay": {
+      "deltaPath": "reports/research-handoffs/20261228-open87-nantou-wu-adoption-receipt-delta.json",
+      "deltaBlob": "86d89e1c632384f05b9e80f00e6b185625c86cd7",
+      "prior45": 45,
+      "current47": 47,
+      "remaining15": [
+        {
+          "name": "謝仲瑜",
+          "districtCode": "02|000|01",
+          "number": 2,
+          "incumbent": null
+        },
+        {
+          "name": "于樹潔",
+          "districtCode": "02|000|02",
+          "number": 1,
+          "incumbent": null
+        },
+        {
+          "name": "黃哲三",
+          "districtCode": "02|000|02",
+          "number": 3,
+          "incumbent": null
+        },
+        {
+          "name": "蔡信德",
+          "districtCode": "02|000|02",
+          "number": 7,
+          "incumbent": null
+        },
+        {
+          "name": "吳靜瑜",
+          "districtCode": "02|000|02",
+          "number": 8,
+          "incumbent": null
+        },
+        {
+          "name": "陳村雄",
+          "districtCode": "02|000|02",
+          "number": 13,
+          "incumbent": null
+        },
+        {
+          "name": "劉孟昌",
+          "districtCode": "02|000|02",
+          "number": 14,
+          "incumbent": null
+        },
+        {
+          "name": "廖正國",
+          "districtCode": "01|000|01",
+          "number": 9,
+          "incumbent": null
+        },
+        {
+          "name": "汪志冰",
+          "districtCode": "01|000|01",
+          "number": 17,
+          "incumbent": null
+        },
+        {
+          "name": "張玲",
+          "districtCode": "01|000|03",
+          "number": 7,
+          "incumbent": null
+        },
+        {
+          "name": "何穎怡",
+          "districtCode": "01|000|03",
+          "number": 10,
+          "incumbent": null
+        },
+        {
+          "name": "戴維揚",
+          "districtCode": "01|000|03",
+          "number": 17,
+          "incumbent": null
+        },
+        {
+          "name": "陳重熙",
+          "districtCode": "03|007|02",
+          "number": 1,
+          "incumbent": null
+        },
+        {
+          "name": "陳繁雄",
+          "districtCode": "03|007|04",
+          "number": 4,
+          "incumbent": null
+        },
+        {
+          "name": "王振廷",
+          "districtCode": "03|011|02",
+          "number": 7,
+          "incumbent": null
+        }
+      ],
+      "opposite": 0
+    }
+  },
+  "actualPublishedIndependentBrowser": {
+    "actor": "authorized root release team, actual online browser inspection after merge",
+    "site": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "selection": "1996 National Assembly regional / Nantou district 1 / ballot 1 Wu Guozhong",
+    "observed": {
+      "name": "吳國重",
+      "votes": 36456,
+      "gender": "male",
+      "incumbent": true,
+      "elected": true,
+      "geometry": "historical reference approximation only",
+      "countyIncumbentCompleteness": "3/11; 8 remaining unknown",
+      "boundary": "0/2, unverified",
+      "source": "partial verification",
+      "ancillaryElectedIncumbentConflict": "2/2 proven; old mirror0 vs NCCU2 closed"
+    },
+    "publicProofLink": "https://alexwei2048.github.io/taiwan-map-painter/reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json",
+    "publicProofContents": {
+      "researchPR": 87,
+      "rawIncumbent": false,
+      "nccuRaw": "Y",
+      "proposedIncumbent": true
+    },
+    "releasePR": 1427,
+    "pagesRun": 52337709725,
+    "pagesSuccess": true,
+    "verifyLiveRun": 52337712345,
+    "verifyLiveSuccess": true,
+    "root42PublicFilesExact": true
+  },
+  "actualTaskLibrary": {
+    "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6",
+    "taskCount": 5405,
+    "originalEight": [
+      "3994bda15b3100fd2b2be9c4",
+      "da8d9f96f6fa0081330ebc61",
+      "e31936a0a4e8ec6e84d2f471",
+      "833b10d06954187f952d88d9",
+      "1c4a954dd6f79d4ffcc65bac",
+      "57099cda56e25fac35382cd2",
+      "c9aec0fdf75167cc897b9a08",
+      "f3072c0ad9c7288ae849ad91"
+    ],
+    "retainedSeven": [
+      {
+        "taskId": "1c4a954dd6f79d4ffcc65bac",
+        "county": "南投县",
+        "field": "geography_verification",
+        "level": "county",
+        "recordId": "",
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ]
+      },
+      {
+        "taskId": "57099cda56e25fac35382cd2",
+        "county": "南投县",
+        "field": "historical_boundary",
+        "level": "county",
+        "recordId": "historical_boundary",
+        "notes": [
+          "当届原始选区边界：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
+        ]
+      },
+      {
+        "taskId": "c9aec0fdf75167cc897b9a08",
+        "county": "南投县",
+        "field": "source_verification",
+        "level": "county",
+        "recordId": "",
+        "notes": [
+          "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+          "独立证据尚未通过；不等于原始票表缺失"
+        ]
+      },
+      {
+        "taskId": "f3072c0ad9c7288ae849ad91",
+        "county": "南投县",
+        "field": "boundary_verification",
+        "level": "county",
+        "recordId": "",
+        "notes": [
+          "独立证据尚未通过；不等于原始票表缺失"
+        ]
+      },
+      {
+        "taskId": "3994bda15b3100fd2b2be9c4",
+        "county": "苗栗县",
+        "field": "incumbent_at_election",
+        "level": "county",
+        "recordId": "incumbent_at_election",
+        "notes": [
+          "区域候选人现任（含逐人证据裁定）：2 / 13；专项统计及来源核查，不等同缺失候选人数。"
+        ]
+      },
+      {
+        "taskId": "da8d9f96f6fa0081330ebc61",
+        "county": "南投县",
+        "field": "incumbent_at_election",
+        "level": "county",
+        "recordId": "incumbent_at_election",
+        "notes": [
+          "区域候选人现任（含逐人证据裁定）：3 / 11；专项统计及来源核查，不等同缺失候选人数。"
+        ]
+      },
+      {
+        "taskId": "e31936a0a4e8ec6e84d2f471",
+        "county": "新竹县",
+        "field": "incumbent_at_election",
+        "level": "county",
+        "recordId": "incumbent_at_election",
+        "notes": [
+          "区域候选人现任（含逐人证据裁定）：1 / 8；专项统计及来源核查，不等同缺失候选人数。"
+        ]
+      }
+    ],
+    "removedOne": [
+      "833b10d06954187f952d88d9"
+    ],
+    "removedPreviouslyCountedIn1427": true,
+    "otherIdentitiesNoInference": true
+  },
+  "actualDependencyPins": [
+    {
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    },
+    {
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+    },
+    {
+      "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+      "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/evidence.json",
+      "blob": "dc90fed38cc2bf3d0875519f6629f091e7c7c77d"
+    },
+    {
+      "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+      "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+    },
+    {
+      "path": "reports/pr-backlog/20261221-pr87-assembly96-live-partial-0530.json",
+      "blob": "1cf5d8855915fb7c33ac0cfa8e258bb8fb071467"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+      "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+      "blob": "e46a160e803661d1d39f954083906623351bb852"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "911ced8e2d0f54ec90bdb284aa6da2d9120dd60b"
+    },
+    {
+      "path": "history-assembly-1996.js",
+      "blob": "b590573edb7c9b66fb7751ab700fa86e53dd942b"
+    },
+    {
+      "path": "map-v60.html",
+      "blob": "1f3c7d683eab767cb7c89ef45acc82565d8c4c4d"
+    },
+    {
+      "path": "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json",
+      "blob": "1711f6a8b12a64515bd47506bbdcefc2452c1d41"
+    },
+    {
+      "path": "tests/history-assembly-1996-wu-two-terms.test.cjs",
+      "blob": "43ee8af706ddd75ed07d5ae9c1bdc68021974800"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json",
+      "blob": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956"
+    },
+    {
+      "path": "reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json",
+      "blob": "dfeba2286ba55711dabdba2cba554d52b7246bb3"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json",
+      "blob": "c4f943fe5933717cc3e33a542564b2b99418e896"
+    },
+    {
+      "path": "index.html",
+      "blob": "e99ee4e34a77ed13c6d4ae589baffc2f4e315a38"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "009a83b1eb5f454a064253db7eee518396a32f02"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json",
+      "blob": "1a2f30af0c70d55eef54fcd84396376d1b424879"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json",
+      "blob": "49f06a4c96cc387a483f6f7499e2ced54ebaa088"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json",
+      "blob": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json",
+      "blob": "048b81cc15d7558fb6f34c886a6ef38eea852115"
+    },
+    {
+      "path": "reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json",
+      "blob": "7ffba001b3f33326d8f8a6675fe9e4ac7770313e"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+      "blob": "b937eea0ad35516173ed9a07a5d182425f771729"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json",
+      "blob": "c144b6d0786e69df798f2654d366cf64a61b7338"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json",
+      "blob": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a"
+    },
+    {
+      "path": "reports/research-handoffs/20261228-open87-nantou-wu-adoption-receipt-delta.json",
+      "blob": "86d89e1c632384f05b9e80f00e6b185625c86cd7"
+    },
+    {
+      "path": "reports/research-handoffs/1996-assembly-nccu-incumbency-crosscheck.md",
+      "blob": "94c7eff7b0e78951bb741e8f29aa6085d1991e21"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/miaoli-nantou-bulletin-fields.csv",
+      "blob": "4a9332b95f232b914e5a59252a568517f9ef6225"
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/discrepancies.csv",
+      "blob": "074a1f738df295ca7ed231d1fe3c3d93b9d2ed13"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "blob": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "blob": "6ab93dd92f910000d9481ea68ffa4664bbd270d1"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+      "blob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+    },
+    {
+      "path": "reports/research-handoffs/20261228-1427-prior147-scope-compatibility.json",
+      "blob": "11567983f0a6bb51ddb7a5552eef99f4aa5840fb"
+    },
+    {
+      "path": "reports/research-handoffs/20261228-1427-generated-164-scope-four-penghu-receipt-proof.json",
+      "blob": "431e1c2a23cfe865e870cd90e1682d76a2b9811a"
+    }
+  ],
+  "limits": [
+    "No new votes/stats/geometry fields and no new data gap reduction in the receipt replacement itself: Wu incumbent and county ancillary task were already counted in #1427.",
+    "The old remaining historical conflicts must not be inferred from current party, initial winner, source citation, or aggregate county count. 15 original discrepancy candidates still unresolved, including separate 8 Nantou county-wide unknown incumbent candidate identities.",
+    "Only one matching existing receipt will be replaced in next generated release; not append; do not authorize closure or freeze. Other 163 historical stale objects remain literally unchanged."
+  ]
+}
