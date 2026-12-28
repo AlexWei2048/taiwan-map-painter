@@ -1,6 +1,6 @@
 # 数据完整性审计
 
-数据基准：`9a9d4e7b598dfb28a403d814f8b8ee4526ae622f`。行数为任务记录数，非缺失候选人总数。
+数据基准：`e1ad9780b2129e910ca17bf38c66d12016a7a6b2`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
@@ -54,7 +54,6 @@
 - regional_town_returns: 1
 - minority_incumbent: 1
 - external_evidence: 1
-- votes: 1
 
 ## 年度覆盖
 
