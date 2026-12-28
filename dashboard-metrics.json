@@ -1,25 +1,24 @@
 {
   "schemaVersion": 1,
   "source": "authenticated GitHub feed + fixed-main generated reports",
-  "main": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
-  "asOf": "2026-12-28T16:33:17.777Z",
-  "feedCommit": "9404b4431e0970d3217705d20d201e41c746c04b",
+  "main": "4c06befe281a882a515f052dcd0ed28efa8739a8",
+  "asOf": "2026-12-28T17:15:03.856Z",
+  "feedCommit": "fb47247841f971bc9630c4823488de65ec0a2dbd",
   "publication": {
-    "pagesRun": 52337709725,
-    "verifyLiveRun": 52337712345,
-    "verifiedAt": "2026-12-28T16:35:08Z",
-    "verifyLiveCompletedAt": "2026-12-28T16:35:08Z",
-    "historicalCouncilTownIntegrationRun": 52337712263,
+    "pagesRun": 52345263653,
+    "verifyLiveRun": 52345266258,
+    "verifiedAt": "2026-12-28T17:17:25Z",
+    "verifyLiveCompletedAt": "2026-12-28T17:17:25Z",
     "independentPublicCheck": {
       "source": "Root independent production browser and Git blob checks",
       "status": "verified",
-      "filesMatched": 42,
-      "filesChecked": 42,
-      "scope": "42/42 changed public files byte-identical to fixed main afb68436. Actual Miaoli 167 historical matching paths +50 old location references, exact 21 Zhunan colored; first village actual 13 candidate votes sum1202. Changhua482 historical matching paths +104 old location references, exact40 Yuanlin all colored; East Donghe village actual 11 candidate votes sum712, party sum305. Both show 2011 historical reference, not election-day legal boundary. Nantou 1996 National Assembly Wu scope: D1 36,456 votes, male/incumbent/elected, formal identity coverage 3/11 (8 held), elected incumbency 2/2 resolved, source/boundary still pending. Actual citation link confirmed. Keelung 1994 council district6 Anle real browser: candidate #9 Li Cifu male, independent, 719 votes (3.25%), not elected; incumbency remains missing; valid ballots22,097, 5 seats, women quota1, all 9 candidates unchanged; actual updated cache loaded.",
-      "referenceMapAssociationsAdded": 61,
+      "scope": "All 30 changed public files byte-identical to fixed main 4c06befe. Actual Hsinchu map shows 173 paths, 172 colored strict matches (150 existing +22 new) and one location-only hint; 13 Xinfeng, 9 Baoshan. Fuxing village 6 candidate votes sum696; Shuangxi village 10 candidate votes sum2497. Source table and 2011-01 historical reference (not election-day legal boundary) visible. Taitung 2026 county council: 56 candidates, 16 districts,64 statistics,30 elected formally sourced; 23 explicit incumbents remain confirmed, 33 source blank held; legal boundary not falsely complete. #87 prior scoped receipt updated (358 unique keys, no duplication), 7 remaining tasks held, neither closed nor frozen.",
+      "filesMatched": 30,
+      "filesChecked": 30,
+      "referenceMapAssociationsAdded": 22,
       "scopeCaveats": [
-        "No new legal election-day geometry claimed.",
-        "Existing votes and statistical units unchanged."
+        "No additional legal election-day geometry, ballots, candidates or voting statistics claimed.",
+        "#87 scope recovered only; missing tasks remain."
       ]
     }
   },
@@ -32,8 +31,8 @@
   },
   "queues": {
     "regularCore": {
-      "count": 5405,
-      "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+      "count": 5404,
+      "blob": "2f4fdba02510a99320d57cbfd2d2100463716274"
     },
     "byElectionCore": {
       "count": 101,
@@ -50,11 +49,11 @@
     "regularVillage": {
       "count": 26641,
       "discovery": 171,
-      "blob": "ef67f4f86642c0bf0df12959a0629cbc4afb17e9"
+      "blob": "c1ed2de016fa276bb6904d3e4650d18701da57c1"
     }
   },
   "villageUnitGaps": {
-    "total": 450027,
+    "total": 450005,
     "taskUnitPairs": 322981,
     "dedupeKey": [
       "taskId",
@@ -63,7 +62,7 @@
     ],
     "byField": {
       "official_village_code": 320408,
-      "reference_geometry_match": 81978,
+      "reference_geometry_match": 81956,
       "village_statistics:ballots_cast": 11503,
       "village_statistics:invalid_votes": 11505,
       "village_statistics:valid_votes": 8284,
@@ -78,29 +77,26 @@
   },
   "receipts": {
     "total": 358,
-    "validDependencyPins": 194,
-    "staleDependencyPins": 164,
+    "validDependencyPins": 195,
+    "staleDependencyPins": 163,
     "openPRReferenced": 30,
     "nonOpenPRReferenced": 328,
     "validNonOpenPRReferenced": 175,
-    "validOpenFixedHead": 19,
+    "validOpenFixedHead": 20,
     "validClosureApprovedOpen": 0,
     "validClosureApprovedAll": 5,
     "meaning": "Pin-valid means every listed dependency path matches its exact blob at main; not full PR acceptance, release verification or closure; non-open is not necessarily merged; stale means changed/missing dependencies, not invalid data.",
-    "ledgerBlob": "b9513548618dda6a629b5835f93629906e856692",
+    "ledgerBlob": "738ea5e3bc095c4d8f41f726ed63dfb261398725",
     "priorRelease": {
-      "main": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
-      "total": 354,
-      "validDependencyPins": 190,
+      "main": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+      "total": 358,
+      "validDependencyPins": 194,
       "staleDependencyPins": 164
     },
-    "newScopedReceipts": [
-      187,
-      193,
-      194,
-      195
+    "restoredScopedReceipts": [
+      87
     ],
-    "reviewMeaning": "Four narrowly verified existing adopted Penghu scopes; no assertion of new PR closure, no newly added data from these four receipts; old 164 stale retained."
+    "reviewMeaning": "Existing #87 scoped receipt restored to exact dependency pins; not a new receipt, closure or independent adoption of previously unused data. Old 163 stale retained."
   },
   "daily": [
     {
@@ -329,17 +325,17 @@
     },
     {
       "beijingDate": "2026-12-29",
-      "sourceMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
-      "feed": "9404b4431e0970d3217705d20d201e41c746c04b",
-      "asOf": "2026-12-28T16:33:17.777Z",
+      "sourceMain": "4c06befe281a882a515f052dcd0ed28efa8739a8",
+      "feed": "fb47247841f971bc9630c4823488de65ec0a2dbd",
+      "asOf": "2026-12-28T17:15:03.856Z",
       "openPR": 69,
-      "publishedVerifiedAt": "2026-12-28T16:35:08Z",
-      "verifyLiveRun": 52337712345,
-      "pagesRun": 52337709725,
+      "publishedVerifiedAt": "2026-12-28T17:17:25Z",
+      "verifyLiveRun": 52345266258,
+      "pagesRun": 52345263653,
       "queues": {
         "regularCore": {
-          "count": 5405,
-          "blob": "4802d2631c7c7ddfb2b2ccf7d92506fcebdc4ee6"
+          "count": 5404,
+          "blob": "2f4fdba02510a99320d57cbfd2d2100463716274"
         },
         "byElectionCore": {
           "count": 101,
@@ -356,11 +352,11 @@
         "regularVillage": {
           "count": 26641,
           "discovery": 171,
-          "blob": "ef67f4f86642c0bf0df12959a0629cbc4afb17e9"
+          "blob": "c1ed2de016fa276bb6904d3e4650d18701da57c1"
         }
       },
       "villageUnitGaps": {
-        "total": 450027,
+        "total": 450005,
         "taskUnitPairs": 322981,
         "dedupeKey": [
           "taskId",
@@ -369,7 +365,7 @@
         ],
         "byField": {
           "official_village_code": 320408,
-          "reference_geometry_match": 81978,
+          "reference_geometry_match": 81956,
           "village_statistics:ballots_cast": 11503,
           "village_statistics:invalid_votes": 11505,
           "village_statistics:valid_votes": 8284,
@@ -430,18 +426,18 @@
         "discovery": 171
       }
     },
-    "approxWindowMinutes": 1535,
+    "approxWindowMinutes": 1577,
     "deltaOpen": -1,
-    "deltaRegularCore": -15,
-    "meaning": "Nearest actual snapshot at or before cutoff; no interpolation. Observation interval about 25h35m because there is no closer verified prior sample; not exact 24h.",
+    "deltaRegularCore": -16,
+    "meaning": "Nearest actual snapshot at or before cutoff; no interpolation. Observation interval about 26h17m because no closer verified prior sample; not exact 24h.",
     "taskDelta": {
       "core": {
         "key": "taskId",
-        "removed": 15,
+        "removed": 16,
         "added": 0,
-        "net": -15,
+        "net": -16,
         "removedByField": {
-          "source_verification": 12,
+          "source_verification": 13,
           "source_conflict": 1,
           "votes": 1,
           "gender": 1
@@ -455,11 +451,11 @@
           "unitId",
           "field"
         ],
-        "removed": 401,
+        "removed": 423,
         "added": 1,
-        "net": -400,
+        "net": -422,
         "removedByField": {
-          "reference_geometry_match": 397,
+          "reference_geometry_match": 419,
           "shared_village_partial_return": 2,
           "historical_geometry": 2
         },
@@ -481,8 +477,8 @@
     "previousPublishedWindow": {
       "baseline": {
         "sourceMain": "01c59e9b97dd351594d3b2f430d4bd87902486f6",
-        "feed": "f4a8211351d9665373c011f00dc9b5a194f9cdca",
-        "asOf": "2026-12-27T14:33:37.332Z",
+        "feed": "1c108154e508c4376e37bb2324e9c4863db76758",
+        "asOf": "2026-12-27T14:58:07.555Z",
         "openPR": 70,
         "pagesRun": 52120501849,
         "verifyLiveRun": 52120503472,
@@ -524,22 +520,24 @@
           "discovery": 171
         }
       },
-      "approxWindowMinutes": 1452,
+      "approxWindowMinutes": 1535,
       "deltaOpen": -1,
-      "deltaRegularCore": -13,
-      "meaning": "Nearest actual snapshot at or before cutoff; no interpolation; approximately 24h12m observation interval, not exact 24h.",
+      "deltaRegularCore": -15,
+      "meaning": "Nearest actual snapshot at or before cutoff; no interpolation. Observation interval about 25h35m because there is no closer verified prior sample; not exact 24h.",
       "taskDelta": {
         "core": {
           "key": "taskId",
-          "removed": 13,
+          "removed": 15,
           "added": 0,
-          "net": -13,
+          "net": -15,
           "removedByField": {
             "source_verification": 12,
-            "votes": 1
+            "source_conflict": 1,
+            "votes": 1,
+            "gender": 1
           },
           "addedByField": {},
-          "unchangedKeysWithMetadataChanges": 6
+          "unchangedKeysWithMetadataChanges": 8
         },
         "village": {
           "key": [
@@ -547,13 +545,13 @@
             "unitId",
             "field"
           ],
-          "removed": 340,
+          "removed": 401,
           "added": 1,
-          "net": -339,
+          "net": -400,
           "removedByField": {
-            "reference_geometry_match": 336,
-            "historical_geometry": 2,
-            "shared_village_partial_return": 2
+            "reference_geometry_match": 397,
+            "shared_village_partial_return": 2,
+            "historical_geometry": 2
           },
           "addedByField": {
             "official_village_code": 1
@@ -573,44 +571,38 @@
   },
   "limitations": [
     "Historical daily village data unavailable within prior connector limits; unavailable daily points remain omitted rather than interpolated.",
-    "Current 450027 enumerated unit-field gaps only; scope-level tasks without unitGaps excluded. Task objects and per-field gaps cannot be equated or added.",
+    "Current 450005 enumerated unit-field gaps only; scope-level tasks without unitGaps excluded. Task objects and per-field gaps cannot be equated or added.",
     "Official_village_code +1 in comparison period is genuine newly discovered gap on Tongde reporting unit from #1426, not an invented data loss. Historical reference map associations are not necessarily election-day legal geometry.",
     "Pin revalidation or a scoped receipt for already-used material is not synonymous with actual new data adoption or closure."
   ],
   "latestReleaseDelta": {
-    "releasePR": 1427,
-    "previousMain": "ed5c659f2ddf5de8480b6b5494a2a6639c27c6bf",
-    "regularCoreTaskObjectsDelta": -2,
+    "releasePR": 1428,
+    "previousMain": "afb684367a4f0525669989c1e53e7f2bb3b4f924",
+    "regularCoreTaskObjectsDelta": -1,
     "regularCoreRemovedByField": {
-      "source_conflict": 1,
-      "gender": 1
+      "source_verification": 1
     },
     "regularCoreRemovedKeys": [
-      "833b10d06954187f952d88d9",
-      "8acaca5cc089daca4fbc6518"
+      "a3619577574831a4e04fbb74"
     ],
     "regularVillageTaskObjectsDelta": 0,
     "regularVillageUnitGaps": {
-      "removed": 61,
+      "removed": 22,
       "added": 0,
-      "delta": -61,
+      "delta": -22,
       "byRemovedField": {
-        "reference_geometry_match": 61
+        "reference_geometry_match": 22
       },
       "byAddedField": {}
     },
-    "ledgerReceiptsAdded": 4,
-    "pinValidDelta": 4,
-    "pinStaleDelta": 0,
+    "ledgerReceiptsAdded": 0,
+    "pinValidDelta": 1,
+    "pinStaleDelta": -1,
     "rawStatisticalUnitsAdded": 0,
     "votesAdded": 0,
     "votingStatisticsAdded": 0,
     "newCandidateRecordsAdded": 0,
-    "referenceMapAssociationsAdded": 61,
-    "legalBoundaryIncrease": 0,
-    "identityFieldCorrections": {
-      "nantou1996NationalAssemblyIncumbency": 1,
-      "keelung1994CouncilGender": 1
-    }
+    "referenceMapAssociationsAdded": 22,
+    "legalBoundaryIncrease": 0
   }
 }
