@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "scope": "Open PR 119 bounded actual adoption of 1998 Lienchiang candidate returns/tenure and 1996 Nangan one printed plains cell, original newspaper hash replay; not whole PR closure",
+  "openPR": {
+    "number": 119,
+    "head": "f4f270400fdd46316d1da3eb6f1ddd6a215aa4c4",
+    "closureApproved": false
+  },
+  "actualLiveMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+  "publicBase": "https://alexwei2048.github.io/taiwan-map-painter/",
+  "publicExactChecks": 12,
+  "runtime": "Node ran actual public history-local.js and history-coverage.js with actual public JSON bytes matching fixed online main; not an independent browser interaction",
+  "candidateBase": "913a8d6a33df13fb2434da49e774fd0c44c03338",
+  "runtimePaths": [
+    {
+      "path": "history-local.js",
+      "liveSha": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "candidateSha": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "identical": true
+    },
+    {
+      "path": "history-query-cache.js",
+      "liveSha": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "candidateSha": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "identical": true
+    },
+    {
+      "path": "history-jianshi-recount.js",
+      "liveSha": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+      "candidateSha": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+      "identical": true
+    },
+    {
+      "path": "history-coverage.js",
+      "liveSha": "50a5304ed5e6547646cc03172420a0e7c2a6f950",
+      "candidateSha": "046b97de7bdd4e4b9c3a0d42ee64234389e5994f",
+      "identical": false
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "candidateSha": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "identical": true,
+      "liveSha": "c48d770280f510f24869cc3ca72f2f878215abdc"
+    },
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "liveSha": "72966e76bb558091e8b66207282441490ded1db7",
+      "candidateSha": "72966e76bb558091e8b66207282441490ded1db7",
+      "identical": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json",
+      "liveSha": "d092018c7810ecf232b60360b5b024b7ac8ab35b",
+      "candidateSha": "d092018c7810ecf232b60360b5b024b7ac8ab35b",
+      "identical": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/evidence.json",
+      "liveSha": "7be6d675514f184a4275103d947b080410d6dc52",
+      "candidateSha": "7be6d675514f184a4275103d947b080410d6dc52",
+      "identical": true
+    },
+    {
+      "path": "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json",
+      "liveSha": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "candidateSha": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+      "identical": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "liveSha": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "candidateSha": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+      "identical": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "liveSha": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "candidateSha": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+      "identical": true
+    },
+    {
+      "path": "reports/coverage-evidence-v2.json",
+      "liveSha": "c51392842c669cc166b4404f5a4eb692884adb51",
+      "candidateSha": "c51392842c669cc166b4404f5a4eb692884adb51",
+      "identical": true
+    }
+  ],
+  "compatibility": {
+    "targetAppendAssembly1996NanganPartialFunctionByteEqual": true,
+    "unchangedOther11Inputs": true,
+    "changedFile": "history-coverage.js",
+    "targetConsumerCallUnchanged": true,
+    "sourceFunctionLength": 2463
+  },
+  "originalDownloads": [
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+      "bytes": 46380991,
+      "sha256": "a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f",
+      "page": 47,
+      "printedPage": 2,
+      "kind": "contemporary newspaper, not signed official return",
+      "method": "full PDF direct re-download and SHA-256 exact to fixed PR evidence; original transcription independently used by exact runtime comparator; no fresh visual-read claim"
+    },
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+      "bytes": 44263119,
+      "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56",
+      "page": 48,
+      "printedPage": 2,
+      "kind": "contemporary newspaper, not signed official return",
+      "method": "full PDF direct re-download and SHA-256 exact to fixed PR evidence; original transcription independently used by exact runtime comparator; no fresh visual-read claim"
+    }
+  ],
+  "archive": {
+    "originalFileCount": 6,
+    "exactCurrentFiles": 4,
+    "missingFixedFiles": [
+      {
+        "path": "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/NANGAN-PLAINS-REPLAY.md",
+        "blob": "5df1ae635bf7e88588104221523cd91a8467ca67",
+        "equivalent": "Current original source and bounded table-only runtime proof; not file-identical"
+      },
+      {
+        "path": "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/replay-nangan.cjs",
+        "blob": "febeb8207abfb8666661509be7804f480218d6ac",
+        "equivalent": "tests/history-1996-nangan-partial-plains.test.cjs and actual runtime comparator on public bytes; not file-identical"
+      }
+    ],
+    "exactFiles": [
+      [
+        "reports/research-handoffs/lienchiang-1996-1998-contemporary-returns.md",
+        "10dbd154a9f44e39e34a1819c9f3d903fc90bcd5"
+      ],
+      [
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/evidence.json",
+        "822d2143c78b8d668e93b9b33b7a346c9acf63f9"
+      ],
+      [
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json",
+        "084281088dc28924bdc2216982c4eb0a3d33c5f2"
+      ],
+      [
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/verify.py",
+        "8ba5e7bca0fa120ef8ea2bd410af541c55b5b99f"
+      ]
+    ]
+  },
+  "runtimeResult": {
+    "candidateVotesMatched": 24,
+    "statisticsMatched": 32,
+    "identityFieldsMatched": 4,
+    "identity": [
+      [
+        "东引乡",
+        "林日福",
+        true
+      ],
+      [
+        "南竿乡",
+        "陳瑄健",
+        false
+      ],
+      [
+        "南竿乡",
+        "陳秀華",
+        false
+      ],
+      [
+        "莒光乡",
+        "王大捷",
+        true
+      ]
+    ],
+    "womenReserved": 1,
+    "womenOriginalNoticeVerified": false,
+    "partialPlains": [
+      [
+        "南竿乡",
+        1,
+        "廖国栋",
+        1
+      ]
+    ],
+    "partialMetric": [
+      1,
+      7
+    ],
+    "partialMapRenderable": false,
+    "countyVotes": null,
+    "townStatistics": null,
+    "otherTownVotes": null,
+    "existingVisibleSource": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+    "existingVisibleSourceConsumer": "history-coverage.js appendAssembly1996NanganPartial centralEarlySections links array; original URL already provided, no duplicate link"
+  },
+  "remainingTaskKeys": [
+    {
+      "taskId": "0e5b66b2e8d922d40ae8042b",
+      "year": 1996,
+      "office": "national-assembly",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "451233b1788dbcd53c3d2539",
+      "year": 1996,
+      "office": "national-assembly",
+      "field": "historical_boundary"
+    },
+    {
+      "taskId": "a0e111f9f57d5e51e820bc4c",
+      "year": 1996,
+      "office": "national-assembly",
+      "field": "source_verification"
+    },
+    {
+      "taskId": "f11f2ee2bb379a87a5ad56f5",
+      "year": 1996,
+      "office": "national-assembly",
+      "field": "geography_verification"
+    },
+    {
+      "taskId": "9883def5f1f2387798c17769",
+      "year": 1998,
+      "office": "council",
+      "field": "geography_verification"
+    },
+    {
+      "taskId": "aed8e840e1ac1766151e6e21",
+      "year": 1998,
+      "office": "council",
+      "field": "source_verification"
+    },
+    {
+      "taskId": "f6405ffa20eb87c7f89598bb",
+      "year": 1998,
+      "office": "council",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "17a509c1d888ce37535b7a18",
+      "year": 1998,
+      "office": "township",
+      "field": "source_verification"
+    },
+    {
+      "taskId": "59378e2b9e8e25ee99897b15",
+      "year": 1998,
+      "office": "township",
+      "field": "geography_verification"
+    },
+    {
+      "taskId": "a4c0af5730b8d788ec1524ef",
+      "year": 1998,
+      "office": "township",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "228c56abb239535b7875f0e0",
+      "year": 1996,
+      "office": "national-assembly",
+      "field": "town_returns"
+    }
+  ],
+  "holds": [
+    "1996 incomplete national indigenous town returns, no other township blanks inferred; official signed return and independent sources remain",
+    "1998 formal women-reservation allocation and continuous tenure evidence for secondary Wang remain distinct; no geometry certified",
+    "two PR files missing as exact archive bytes, no claim of 6/6",
+    "not whole PR closure"
+  ],
+  "net": {
+    "formalVotes": 0,
+    "candidates": 0,
+    "statistics": 0,
+    "mapAssociations": 0,
+    "taskReduction": 0,
+    "sourceLinks": 0
+  },
+  "reviewStatus": "evidence-only no-ref candidate; actual narrow original re-fetch and runtime verification, not new data or release"
+}
