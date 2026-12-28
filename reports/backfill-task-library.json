@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "06c4969be031e2635d8e0afbd497e5d25090c73d",
+  "revision": "f33b1503d0e43237b42c28e3e050933f225bc2d6",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5404,
+  "taskCount": 5402,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3670,
+    "P3": 3668,
     "P4": 744
   },
   "byYear": {
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 144
+    "2026": 142
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 294,
-    "council": 1712,
+    "council": 1710,
     "township": 829,
     "national-assembly": 457,
     "mayor": 656,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4086,
+    "unverified": 4084,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -115096,30 +115096,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0a8815e5c76156987e211805",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0b06f997b83a7a6c2d7705ca",
       "year": 2026,
       "office": "council",
@@ -115586,30 +115562,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a187f86f28da81fb6474e6e3",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
