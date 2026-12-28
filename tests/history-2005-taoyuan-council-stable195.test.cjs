@@ -13,3 +13,13 @@ test('2005 Taoyuan original 462 council returns add exactly 195 historical refer
  const mayor=read('assets/village-elections/2005-mayor-regional/10003.json'),ind=read('assets/village-elections/2005-council-plains/10003.json'),older=read('assets/village-elections/2004-legislative-regional/10003.json');for(const n of [mayor,ind,older])a.ok(!V.shardGeometrySelection(g,n).files.includes(P.geometry.selectedPath));
  const ui=fs.readFileSync('history-villages.js','utf8');a.ok(ui.includes('"assets/village-elections/2005-council-regional/10003.json":"?v=20261228-taoyuan2005-council195-v1"'));a.ok(ui.includes(P.geometry.selectedPath+"'?'?v=20261228-taoyuan2005-council195-v1"));
 });
+
+test('production evaluator admits only the exact manifest-path wrapper, retaining immutable original shard guard',()=>{
+ const file='assets/village-elections/2005-council-regional/10003.json',s=read(file),g=read('assets/village-geography.json'),E=require('../scripts/village-evaluation.cjs');
+ const plan=V.shardGeometrySelection(g,s),rows=plan.files.flatMap(read),matches=V.shardReferenceMatches(s,rows);
+ const issues=s.units.flatMap(u=>[...(!u.sourceCode?[{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:['official_village_code']}]:[]),...(!matches.has(u.id)?[{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:['reference_geometry_match']}]:[])]);
+ const old=R.reconcile(s),errors=[],result=E.evaluate({...s,file},{issues},[],errors);
+ a.deepEqual(old,{checks:182,issues:[]});a.deepEqual(errors,[]);a.equal(result.checks,182);a.equal(result.state,'partial');a.equal(result.matched,268);a.equal(result.exactBoundaries,0);a.equal(result.missingCodes,462);
+ for(const bad of [{...s,file:'wrong.json'},{...s,file,unexpectedField:true},{...s,file:undefined}])a.deepEqual(R.reconcile(bad),{checks:0,issues:[{scope:s.county,field:'taoyuan2005_council_reference',state:'conflict'}]});
+ const bad=structuredClone({...s,file});bad.units[0].votes[0][1]++;a.deepEqual(R.reconcile(bad),{checks:0,issues:[{scope:s.county,field:'taoyuan2005_council_reference',state:'conflict'}]});
+});
