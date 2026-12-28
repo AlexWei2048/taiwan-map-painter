@@ -11,4 +11,20 @@ test('Nantou 1996 one-term testimony changes only one candidate and seven associ
  const county=after.candidacies.filter(c=>c.contest_id.includes('03|008'));assert.deepEqual([county.length,county.filter(c=>c.incumbent_at_election===true).length,county.filter(c=>c.incumbent_at_election===false).length,county.filter(c=>c.incumbent_at_election===null).length],[11,1,1,9]);assert.equal(county.find(x=>x.candidate_name_official==='吳國重').incumbent_at_election,null);assert.equal(county.find(x=>x.candidate_name_official==='馬長風').incumbent_at_election,null);
 });
 test('Nantou source proof rejects changed testimony, official digest, votes or NCCU variant',async()=>{const b=await load();for(const [obj,key,val] of [['records','votes',38500],['document','sha256','bad'],['participant','observed','兩屆'],['opponent','observed','兩屆'],['nccu','observed',[]]]){const bad=structuredClone(b.incumbentEvidence);(obj==='records'?bad[11][obj][0]:bad[11][obj])[key]=val;assert.throws(()=>A.nonIncumbentAdjudications(b.regional,bad),/南投单届任职/);}});
-test('Nantou full coverage preserves the county conflict while increasing the candidate field count',async()=>{const C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));const c=result.counties.find(x=>x.county==='南投县'),m=c.metrics.find(x=>x.key==='incumbent_at_election');assert.deepEqual([m.complete,m.total,m.auditState],[2,11,'conflict']);assert(c.verificationReports.includes('reports/research-handoffs/20261227-assembly96-nantou-single-term.json'));assert(result.all.verificationReports.includes('reports/research-handoffs/20261227-assembly96-nantou-single-term.json'));});
+test('Nantou full coverage preserves both the prior individual ruling and new independent Wu ruling',async()=>{
+ const C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+ const result=await C.loadExpansionCoverage('national-assembly',1996,norm,async p=>({ok:true,json:async()=>read(p)}));
+ const c=result.counties.find(x=>x.county==='南投县'),m=c.metrics.find(x=>x.key==='incumbent_at_election');
+ assert.deepEqual([m.complete,m.total,m.auditState],[3,11,'unverified']);
+ assert.deepEqual([c.contests,c.candidates,c.townRows,c.towns],[2,11,72,13]);
+ assert.deepEqual([c.rosterVerified,c.status,c.dataStatus,c.verificationStatus],[true,'core','partial','partial']);
+ assert.deepEqual(c.incumbencyAggregateReview,{original:0,reference:2,afterAdjudication:2,status:'reconciled',source:'sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json'});
+ assert.deepEqual(c.metrics.find(x=>x.label==='当届原始选区边界'),{group:'geography',label:'当届原始选区边界',complete:0,total:2});
+ assert.equal(result.all.status,'conflict');
+ for(const target of [c,result.all])for(const path of ['reports/research-handoffs/20261227-assembly96-nantou-single-term.json','reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json'])assert(target.verificationReports.includes(path));
+ assert.deepEqual(c.centralEarlySections.find(x=>x.title==='1996年南投县非现任逐人裁定').rows[0].slice(0,5),['南投县第二选区',3,'汤火圣','否','否']);
+ assert.deepEqual(c.centralEarlySections.find(x=>x.title==='1996年南投县吴国重现任逐人裁定').rows[0].slice(0,5),['南投县第一选区',1,'吴国重','否','是']);
+ const b=await load(),after=A.workspaceSnapshot(b),county=after.candidacies.filter(x=>x.contest_id.includes('03|008'));
+ assert.deepEqual([county.length,county.filter(x=>x.incumbent_at_election===true).length,county.filter(x=>x.incumbent_at_election===false).length,county.filter(x=>x.incumbent_at_election===null).length],[11,2,1,8]);
+ assert.equal(county.find(x=>x.candidate_name_official==='馬長風').incumbent_at_election,null);
+});

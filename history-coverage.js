@@ -5584,7 +5584,22 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
     if(e.county===key('南投縣')&&nonIncumbents.has('03|008|02:3')){
      const meta=nonIncumbents.get('03|008|02:3');
-     if(nonIncumbents.size!==(nonIncumbents.has('03|001|02:5')?12:7)||complete!==2||cs.length!==11)throw Error('1996南投非现任覆盖范围错误');
+     const wu=resolved.get('03|008|01:1');
+     // The old two adjudications remain exact; only the separately pinned Wu proof
+     // may add one established identity and close the elected-member aggregate.
+     const localPositive=ds.flatMap(d=>d.candidates.map(c=>d.code+':'+c.number)).filter(k=>resolved.has(k)).sort();
+     const localNegative=ds.flatMap(d=>d.candidates.map(c=>d.code+':'+c.number)).filter(k=>nonIncumbents.has(k)).sort();
+     if(nonIncumbents.size!==(nonIncumbents.has('03|001|02:5')?12:7)||complete!==(wu?3:2)||cs.length!==11||
+        JSON.stringify(localPositive)!==JSON.stringify(wu?['03|008|01:1','03|008|02:5']:['03|008|02:5'])||
+        JSON.stringify(localNegative)!==JSON.stringify(['03|008|02:3'])||ds.length!==2||
+        currentElected!==(wu?2:1)||profile?.mirror.incumbent!==0||profile?.nccu.incumbent!==2||
+        aggregateClosed!==!!wu)throw Error('1996南投非现任覆盖范围错误');
+     if(wu){
+      const d=ds.find(d=>d.code==='03|008|01'),c=d?.candidates.find(c=>c.number===1);
+      if(c?.name!=='吳國重'||c.votes!==36456||c.elected!==true||c.incumbent!==false||wu.incumbent_evidence_path!==A.incumbentEvidencePaths[15])throw Error('1996南投吴国重现任覆盖范围错误');
+      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'二、三届逐人任期证据裁定（南投县）',complete:1,total:1}],
+       '1996、1998两届原公报及总统府法定任期与政大Y共同核实吴国重投票日现任；原镜像N留档，当选人现任汇总2/2闭合，其余8人仍须逐人核实。',[A.incumbentEvidencePaths[15]],{title:'1996年南投县吴国重现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm(d.district),1,norm(c.name),'否','是',wu.incumbent_evidence]],links:[['1996当届公报',wu.incumbent_source],['1998当届公报',wu.incumbent_additional_source]]});
+     }
      for(const target of [e,result.all])addArchiveReview(target,[{group:'identity',label:'任期逐人证据裁定（南投县）',complete:1,total:1}],'当届公报、本人及同次选举对手独立回述仅任一届、立法院第三届履历与政大N确认湯火聖非现任；其余现任及来源冲突保留。',[A.incumbentEvidencePaths[11]],{title:'1996年南投县非现任逐人裁定',headers:['选区','号次','姓名','原镜像','裁定','证据'],rows:[[norm('南投縣第二選區'),3,norm('湯火聖'),'否','否',meta.incumbent_evidence]],links:[['本人任期回述',meta.incumbent_source],['同次选举对手回述',meta.incumbent_additional_source]]});
     }
     if(e.county===key('雲林縣')&&nonIncumbents.has('03|009|02:1')){
