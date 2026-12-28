@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "base": "6f40e87971dba263205f67969a39a8c208dd9307",
+  "exactElectionDayBoundary": false,
+  "interpretation": "新園鄉瓦窯村係瓦磘村歷史名稱；2011歷史參考形狀，非當屆法定界。原始得票、統計、名稱、報表碼均保留。",
+  "aliasEvidence": {
+    "url": "https://lcss.moenv.gov.tw/LcssViewPage/ab/History/Activities/111Activity/Lists.aspx",
+    "httpStatus": 200,
+    "sha256": "a82160071bcc44750c20243c01f1038b95fc4468c86a4ee1b34bc78a8b23cf12",
+    "bytes": 226302,
+    "quote": "瓦磘舊地名為「瓦窯」",
+    "county": "屏東縣",
+    "town": "新園鄉",
+    "oldName": "瓦窯村",
+    "referenceName": "瓦磘村",
+    "geometryId": "10013170001"
+  },
+  "priorGeometryEvidence": {
+    "file": "reports/research-handoffs/20261227-1995-2000-historical-glyph24/proof.json",
+    "sha256": "4e09c8ed96615bdbab2e554d95e04a7a55370ce8418648def545e6b29bf16eca",
+    "topology": {
+      "valid": true,
+      "area": 6.379384262254998,
+      "oldShapeExists": false,
+      "oldPathExact": false,
+      "oldSymDiff": null,
+      "positiveOverlap": [],
+      "sourceSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "sourceExact": true,
+      "invalid": [],
+      "pairOverlap": []
+    },
+    "historicalCodebook": [
+      [
+        "1317001",
+        "L6939@P66: 1317001 屏東縣新園鄉 瓦　村"
+      ]
+    ]
+  },
+  "shards": {
+    "10013:2005-national-assembly-party": {
+      "electionDate": "2005-05-14",
+      "version": "atlas-segis-201101-2005-national-assembly-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2005-national-assembly-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2005年国大名单票历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:00:017:0309",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0309",
+            "originalReportingKey": "03:013:00:017:0309",
+            "districtCode": "00",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1636,
+              "ballots_cast": 394,
+              "valid_votes": 386,
+              "invalid_votes": 8
+            },
+            "votes": [
+              [
+                "2005-national-assembly:list:1",
+                23
+              ],
+              [
+                "2005-national-assembly:list:2",
+                0
+              ],
+              [
+                "2005-national-assembly:list:3",
+                3
+              ],
+              [
+                "2005-national-assembly:list:4",
+                6
+              ],
+              [
+                "2005-national-assembly:list:5",
+                6
+              ],
+              [
+                "2005-national-assembly:list:6",
+                2
+              ],
+              [
+                "2005-national-assembly:list:7",
+                3
+              ],
+              [
+                "2005-national-assembly:list:8",
+                224
+              ],
+              [
+                "2005-national-assembly:list:9",
+                3
+              ],
+              [
+                "2005-national-assembly:list:10",
+                112
+              ],
+              [
+                "2005-national-assembly:list:11",
+                4
+              ],
+              [
+                "2005-national-assembly:list:12",
+                0
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "sourceId": "direct-votes",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 321,
+        "g": 0,
+        "l": 102,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "v",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 2180077,
+            "hash": "0b2e33c15bcd0b58279b224a6b84c7d0c9669323599229bf23bb924696b6c9a6",
+            "pin": "0b2e33c15bcd0b58279b224a6b84c7d0c9669323599229bf23bb924696b6c9a6"
+          },
+          {
+            "k": "p",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 245881,
+            "hash": "1c69d32e305f5da32ca910d44bad44b01a4ac17b211a4652b53adb19dad9082b",
+            "pin": "1c69d32e305f5da32ca910d44bad44b01a4ac17b211a4652b53adb19dad9082b"
+          },
+          {
+            "k": "d",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18350,
+            "hash": "9d48b67af9922eafa395b054b96a54f227b5a062964f00e1fe08733a8a495917",
+            "pin": "9d48b67af9922eafa395b054b96a54f227b5a062964f00e1fe08733a8a495917"
+          },
+          {
+            "k": "dv",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 160482,
+            "hash": "c0f06ff50f8a2ff91fe024de33ce10c2519e53deb1991a5da16b77b9c7f7488c",
+            "pin": null
+          }
+        ],
+        "scope": "03:013:00:017",
+        "units": 15,
+        "parentStats": [
+          29960,
+          6764,
+          6707,
+          57
+        ],
+        "parentVotes": [
+          [
+            1,
+            586
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            46
+          ],
+          [
+            4,
+            74
+          ],
+          [
+            5,
+            334
+          ],
+          [
+            6,
+            16
+          ],
+          [
+            7,
+            33
+          ],
+          [
+            8,
+            4063
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            10,
+            1481
+          ],
+          [
+            11,
+            28
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            23
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            224
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            10,
+            112
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "sourceTargetStats": [
+          1636,
+          394,
+          386,
+          8
+        ],
+        "votesCompared": 180,
+        "statisticsCompared": 60,
+        "pairedTicket": false
+      }
+    },
+    "10013:1995-legislative-regional": {
+      "electionDate": "1995-12-02",
+      "version": "atlas-segis-201101-1995-legislative-regional-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1995-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1995区域民代历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:01:017:0313",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0313",
+            "originalReportingKey": "03:013:01:017:0313",
+            "districtCode": "01",
+            "contestId": "legislative:1995:regional:屏东县:屏东县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1505,
+              "ballots_cast": 1076,
+              "valid_votes": 1071,
+              "invalid_votes": 5
+            },
+            "votes": [
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:1:林国龙",
+                237
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:2:曾永权",
+                168
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:3:亓允文",
+                15
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:4:郭廷才",
+                207
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:5:李景雯",
+                20
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:6:苏嘉全",
+                208
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:7:郑朝明",
+                200
+              ],
+              [
+                "legislative:1995:regional:屏东县:屏东县选举区:8:邱子正",
+                16
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 170,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "v",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 1816400,
+            "hash": "41048fb2c9c29cf0157f00b5841bd7620501bb816acd2324d30363b26d3093f2",
+            "pin": "41048fb2c9c29cf0157f00b5841bd7620501bb816acd2324d30363b26d3093f2"
+          },
+          {
+            "k": "p",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 248123,
+            "hash": "e693cabe8b38810b2551bd88b70bd1278ba21dc25f6c099e874cb6b7da288880",
+            "pin": "e693cabe8b38810b2551bd88b70bd1278ba21dc25f6c099e874cb6b7da288880"
+          },
+          {
+            "k": "d",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18169,
+            "hash": "778ffc11a3bceaf2920d8ebe2bc8de0abfe7a0a631b8d7440fc5aa6c330c5a8f",
+            "pin": "778ffc11a3bceaf2920d8ebe2bc8de0abfe7a0a631b8d7440fc5aa6c330c5a8f"
+          },
+          {
+            "k": "dv",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 132533,
+            "hash": "a73a108bd73196bac3700a18d292d01d905e7c13effe5c75ed15adf5b0869cf6",
+            "pin": "a73a108bd73196bac3700a18d292d01d905e7c13effe5c75ed15adf5b0869cf6"
+          }
+        ],
+        "scope": "03:013:01:017",
+        "units": 15,
+        "parentStats": [
+          27516,
+          19048,
+          18886,
+          162
+        ],
+        "parentVotes": [
+          [
+            1,
+            3708
+          ],
+          [
+            2,
+            2962
+          ],
+          [
+            3,
+            284
+          ],
+          [
+            4,
+            2807
+          ],
+          [
+            5,
+            307
+          ],
+          [
+            6,
+            4453
+          ],
+          [
+            7,
+            3532
+          ],
+          [
+            8,
+            833
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            237
+          ],
+          [
+            2,
+            168
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            4,
+            207
+          ],
+          [
+            5,
+            20
+          ],
+          [
+            6,
+            208
+          ],
+          [
+            7,
+            200
+          ],
+          [
+            8,
+            16
+          ]
+        ],
+        "sourceTargetStats": [
+          1505,
+          1076,
+          1071,
+          5
+        ],
+        "votesCompared": 120,
+        "statisticsCompared": 60,
+        "pairedTicket": false
+      }
+    },
+    "10013:1996-president-regional": {
+      "electionDate": "1996-03-23",
+      "version": "atlas-segis-201101-1996-president-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1996-president-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1996年选举历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:00:170:0313",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0313",
+            "originalReportingKey": "10:013:00:170:0313",
+            "archiveReportingKey": "03:013:00:017:0313",
+            "districtCode": "00",
+            "contestId": "president:1996:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1515,
+              "ballots_cast": 1242,
+              "valid_votes": 1228,
+              "invalid_votes": 14
+            },
+            "votes": [
+              [
+                "president:1996:屏东县:1:陈履安",
+                67
+              ],
+              [
+                "president:1996:屏东县:2:李登辉",
+                840
+              ],
+              [
+                "president:1996:屏东县:3:彭明敏",
+                296
+              ],
+              [
+                "president:1996:屏东县:4:林洋港",
+                25
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 277,
+        "g": 0,
+        "l": 152,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "status": 200,
+            "bytes": 1804603,
+            "hash": "7c2f8422f3df63be4185e23bd0dda4ae4afee55e8b4c25ccf5158d5a21d51836",
+            "pin": "7c2f8422f3df63be4185e23bd0dda4ae4afee55e8b4c25ccf5158d5a21d51836",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_013_00_000_0000.json",
+            "k": "v"
+          },
+          {
+            "status": 200,
+            "bytes": 247120,
+            "hash": "5e6ffd48bdf7e83e2a3fbbc8fa1d8a8941f468361a540a95d73004241dabb37f",
+            "pin": "5e6ffd48bdf7e83e2a3fbbc8fa1d8a8941f468361a540a95d73004241dabb37f",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_013_00_000_0000.json",
+            "k": "p"
+          },
+          {
+            "status": 200,
+            "bytes": 18115,
+            "hash": "946009df14861cf3674f301bb2e81b3dce80e2693d2127065f8d14c1b8121392",
+            "pin": "946009df14861cf3674f301bb2e81b3dce80e2693d2127065f8d14c1b8121392",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_013_00_000_0000.json",
+            "k": "d"
+          },
+          {
+            "status": 200,
+            "bytes": 131699,
+            "hash": "52d4e696202c077f5c42c0de51024768be469f913e0380195358fd2e5b078f1f",
+            "pin": null,
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_013_00_000_0000.json",
+            "k": "dv"
+          }
+        ],
+        "scope": "10:013:00:170",
+        "units": 15,
+        "parentStats": [
+          27736,
+          22109,
+          21906,
+          203
+        ],
+        "parentVotes": [
+          [
+            1,
+            1042
+          ],
+          [
+            2,
+            14527
+          ],
+          [
+            3,
+            5786
+          ],
+          [
+            4,
+            551
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            67
+          ],
+          [
+            2,
+            840
+          ],
+          [
+            3,
+            296
+          ],
+          [
+            4,
+            25
+          ]
+        ],
+        "sourceTargetStats": [
+          1515,
+          1242,
+          1228,
+          14
+        ],
+        "votesCompared": 60,
+        "statisticsCompared": 60,
+        "pairedTicket": true
+      }
+    },
+    "10013:2004-president-regional": {
+      "electionDate": "2004-03-20",
+      "version": "atlas-segis-201101-2004-presidential-initial-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2004-presidential-initial-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2004领导人初始开票历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "10:013:00:170:0311",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0311",
+            "originalReportingKey": "10:013:00:170:0311",
+            "archiveReportingKey": "03:013:00:017:0311",
+            "profileArchiveReportingKey": "03013:017:0311",
+            "districtCode": "00",
+            "contestId": "president:2004:屏东县",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1624,
+              "ballots_cast": 1364,
+              "valid_votes": 1314,
+              "invalid_votes": 50
+            },
+            "votes": [
+              [
+                "president:2004:屏东县:1:陈水扁",
+                895
+              ],
+              [
+                "president:2004:屏东县:2:连战",
+                419
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "tallyBasis": "initial_opening_2004_03_20"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 307,
+        "g": 0,
+        "l": 121,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "status": 200,
+            "bytes": 908205,
+            "hash": "894b02f89d1c4735100ea16af35ead61d01342d75c9fe1b95fe597188f3fcf7c",
+            "pin": "894b02f89d1c4735100ea16af35ead61d01342d75c9fe1b95fe597188f3fcf7c",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/10_013_00_000_0000.json",
+            "k": "v"
+          },
+          {
+            "status": 200,
+            "bytes": 246451,
+            "hash": "1ca17ec8fc324aa4207569f414f7ee8a93f3a55c5a1123a43b5b161977076960",
+            "pin": "1ca17ec8fc324aa4207569f414f7ee8a93f3a55c5a1123a43b5b161977076960",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/10_013_00_000_0000.json",
+            "k": "p"
+          },
+          {
+            "status": 200,
+            "bytes": 18126,
+            "hash": "3ae8e8924a89675409b2e28e69e8047bc6dd13a295ac13bf108e0217115fe829",
+            "pin": "3ae8e8924a89675409b2e28e69e8047bc6dd13a295ac13bf108e0217115fe829",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/10_013_00_000_0000.json",
+            "k": "d"
+          },
+          {
+            "status": 200,
+            "bytes": 66515,
+            "hash": "d0046cb7f68519ce1281dbaa170ed7f6ab7ed63bf8c9143eae617fdd4357a5a9",
+            "pin": "d0046cb7f68519ce1281dbaa170ed7f6ab7ed63bf8c9143eae617fdd4357a5a9",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/10_013_00_000_0000.json",
+            "k": "dv"
+          }
+        ],
+        "scope": "10:013:00:170",
+        "units": 15,
+        "parentStats": [
+          29909,
+          24212,
+          23526,
+          686
+        ],
+        "parentVotes": [
+          [
+            1,
+            16516
+          ],
+          [
+            2,
+            7010
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            895
+          ],
+          [
+            2,
+            419
+          ]
+        ],
+        "sourceTargetStats": [
+          1624,
+          1364,
+          1314,
+          50
+        ],
+        "votesCompared": 30,
+        "statisticsCompared": 60,
+        "pairedTicket": true
+      }
+    },
+    "10013:1998-legislative-regional": {
+      "electionDate": "1998-12-05",
+      "version": "atlas-segis-201101-1998-legislative-regional-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-1998-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（1998区域民代历史参考）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:01:017:0313",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0313",
+            "originalReportingKey": "03:013:01:017:0313",
+            "districtCode": "01",
+            "contestId": "legislative:1998:regional:屏东县:屏东县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1565,
+              "ballots_cast": 1238,
+              "valid_votes": 1229,
+              "invalid_votes": 9
+            },
+            "votes": [
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:1:林淼塘",
+                0
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:2:郑朝明",
+                245
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:3:刘煜基",
+                2
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:4:李景雯",
+                27
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:5:廖婉汝",
+                37
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:6:伍泽元",
+                209
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:7:邱彰",
+                43
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:8:邱茂男",
+                35
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:9:曾永权",
+                88
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:10:曹启鸿",
+                72
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:11:林渊熙",
+                99
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:12:林正家",
+                1
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:13:郭廷才",
+                307
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:14:蔡豪",
+                17
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:15:亓允文",
+                3
+              ],
+              [
+                "legislative:1998:regional:屏东县:屏东县选举区:16:余慎",
+                44
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 256,
+        "g": 0,
+        "l": 168,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "v",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 3648841,
+            "hash": "8e0d8ba4bacea045ea75591a8f5439772f5c201d1c8bcf8b53b1f96573ddee61",
+            "pin": "8e0d8ba4bacea045ea75591a8f5439772f5c201d1c8bcf8b53b1f96573ddee61"
+          },
+          {
+            "k": "p",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 248187,
+            "hash": "06684d3cd4271a39a348607d29255f2b9e4861cb392362f8497de84282f99685",
+            "pin": "06684d3cd4271a39a348607d29255f2b9e4861cb392362f8497de84282f99685"
+          },
+          {
+            "k": "d",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18176,
+            "hash": "6c745d54edd37e9861af3733b25187fe0fff51665c278699b12914933c218876",
+            "pin": "6c745d54edd37e9861af3733b25187fe0fff51665c278699b12914933c218876"
+          },
+          {
+            "k": "dv",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 266260,
+            "hash": "e5ed77dbc347d726a96b78bdd68489d19c0c21b89b4e1484618bc7ea55230773",
+            "pin": "e5ed77dbc347d726a96b78bdd68489d19c0c21b89b4e1484618bc7ea55230773"
+          }
+        ],
+        "scope": "03:013:01:017",
+        "units": 15,
+        "parentStats": [
+          28415,
+          20960,
+          20773,
+          187
+        ],
+        "parentVotes": [
+          [
+            1,
+            28
+          ],
+          [
+            2,
+            3181
+          ],
+          [
+            3,
+            52
+          ],
+          [
+            4,
+            556
+          ],
+          [
+            5,
+            882
+          ],
+          [
+            6,
+            2827
+          ],
+          [
+            7,
+            1351
+          ],
+          [
+            8,
+            1398
+          ],
+          [
+            9,
+            2194
+          ],
+          [
+            10,
+            1792
+          ],
+          [
+            11,
+            1231
+          ],
+          [
+            12,
+            25
+          ],
+          [
+            13,
+            3248
+          ],
+          [
+            14,
+            1343
+          ],
+          [
+            15,
+            38
+          ],
+          [
+            16,
+            627
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            245
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            27
+          ],
+          [
+            5,
+            37
+          ],
+          [
+            6,
+            209
+          ],
+          [
+            7,
+            43
+          ],
+          [
+            8,
+            35
+          ],
+          [
+            9,
+            88
+          ],
+          [
+            10,
+            72
+          ],
+          [
+            11,
+            99
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            13,
+            307
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            16,
+            44
+          ]
+        ],
+        "sourceTargetStats": [
+          1565,
+          1238,
+          1229,
+          9
+        ],
+        "votesCompared": 240,
+        "statisticsCompared": 60,
+        "pairedTicket": false
+      }
+    },
+    "10013:2004-legislative-regional": {
+      "electionDate": "2004-12-11",
+      "version": "atlas-segis-201101-2004-legislative-regional-corroborated",
+      "oldPlan": {
+        "status": "historical_reference",
+        "version": "atlas-segis-201101-2004-legislative-regional-corroborated",
+        "date": "2011-01-01",
+        "displayDate": "2011-01（2004年区域民代历史参考，投票日之后）",
+        "files": [
+          "assets/village-history/2011-01-01/10013-2008-reference.json"
+        ],
+        "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+        "sha256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+        "exactElectionDayBoundary": false
+      },
+      "extraFile": "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json",
+      "extraSHA256": "7c6ec3ad23cfc08d1c2e62808226eb21838495596246df3e898a1d548ca1a285",
+      "rows": [
+        {
+          "unit": {
+            "id": "03:013:01:017:0309",
+            "county": "屏东县",
+            "countyOfficial": "屏東縣",
+            "countyCode": "10013",
+            "town": "新园乡",
+            "townOfficial": "新園鄉",
+            "townCode": "10013170",
+            "name": "瓦窑村",
+            "nameOfficial": "瓦窯村",
+            "sourceCode": null,
+            "originalReportingCode": "0309",
+            "originalReportingKey": "03:013:01:017:0309",
+            "districtCode": "01",
+            "contestId": "legislative:2004:regional:屏东县:屏东县选举区",
+            "unitType": "village",
+            "memberSourceCodes": [],
+            "statistics": {
+              "registered_voters": 1632,
+              "ballots_cast": 1182,
+              "valid_votes": 1180,
+              "invalid_votes": 2
+            },
+            "votes": [
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:1:林渊熙",
+                8
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:2:邱议莹",
+                49
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:3:林育生",
+                106
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:4:伍锦霖",
+                222
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:5:蔡豪",
+                220
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:6:洪辉祥",
+                9
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:7:潘孟安",
+                53
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:8:廖婉汝",
+                48
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:9:蓝群杰",
+                33
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:10:李景雯",
+                19
+              ],
+              [
+                "legislative:2004:regional:屏东县:屏东县选举区:11:郑朝明",
+                413
+              ]
+            ],
+            "sourceGrain": "official_aggregate_village_record",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "geoId": "10013170001"
+        }
+      ],
+      "oldCounts": {
+        "m": 361,
+        "g": 0,
+        "l": 65,
+        "targetMap": false,
+        "targetGroup": false,
+        "targetLocation": false,
+        "targetGeometry": false
+      },
+      "sourceReplay": {
+        "sources": [
+          {
+            "k": "v",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 2491532,
+            "hash": "1755f9c3d625319f38cc33a689b03dfa890aa41fd257d01c0da7e5fbdc09924d",
+            "pin": "1755f9c3d625319f38cc33a689b03dfa890aa41fd257d01c0da7e5fbdc09924d"
+          },
+          {
+            "k": "p",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 246624,
+            "hash": "d98f70efb35eaef241e5dddacbeb2be5738f2414c2046c67c99976bbe6ba4262",
+            "pin": "d98f70efb35eaef241e5dddacbeb2be5738f2414c2046c67c99976bbe6ba4262"
+          },
+          {
+            "k": "d",
+            "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 18165,
+            "hash": "276bca53e9e65fef8d53b85e80097272d7bece447be21a6f0273b5e767d9a640",
+            "pin": "276bca53e9e65fef8d53b85e80097272d7bece447be21a6f0273b5e767d9a640"
+          },
+          {
+            "k": "dv",
+            "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_013_00_000_0000.json",
+            "status": 200,
+            "bytes": 183310,
+            "hash": "5ecbd3842a90cfafc48e884d714d5cb954b3704b4eb52d5decde1cbc3811efcf",
+            "pin": null
+          }
+        ],
+        "scope": "03:013:01:017",
+        "units": 15,
+        "parentStats": [
+          29916,
+          19494,
+          19393,
+          101
+        ],
+        "parentVotes": [
+          [
+            1,
+            250
+          ],
+          [
+            2,
+            2138
+          ],
+          [
+            3,
+            2130
+          ],
+          [
+            4,
+            3378
+          ],
+          [
+            5,
+            2173
+          ],
+          [
+            6,
+            124
+          ],
+          [
+            7,
+            2234
+          ],
+          [
+            8,
+            1491
+          ],
+          [
+            9,
+            1007
+          ],
+          [
+            10,
+            288
+          ],
+          [
+            11,
+            4180
+          ]
+        ],
+        "sourceTargetVotes": [
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            49
+          ],
+          [
+            3,
+            106
+          ],
+          [
+            4,
+            222
+          ],
+          [
+            5,
+            220
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            53
+          ],
+          [
+            8,
+            48
+          ],
+          [
+            9,
+            33
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            11,
+            413
+          ]
+        ],
+        "sourceTargetStats": [
+          1632,
+          1182,
+          1180,
+          2
+        ],
+        "votesCompared": 165,
+        "statisticsCompared": 60,
+        "pairedTicket": false
+      }
+    }
+  },
+  "topology": {
+    "10013": {
+      "10013170001": {
+        "valid": true,
+        "invalid": [],
+        "positiveOverlap": [],
+        "sourceExact": true,
+        "existing": false,
+        "oldSHA256": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"
+      }
+    }
+  },
+  "summary": {
+    "maps": 6,
+    "units": 90,
+    "cells": 795,
+    "statistics": 360
+  }
+}

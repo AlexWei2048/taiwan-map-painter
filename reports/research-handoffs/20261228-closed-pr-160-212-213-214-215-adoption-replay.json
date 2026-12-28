@@ -1,0 +1,5227 @@
+{
+  "schemaVersion": 1,
+  "scope": "Five previously closed research PRs lacking machine-readable receipts; actual historical adoption independently replayed, no new formal data or map increment",
+  "baselineMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+  "baselineTree": "1fea1e1964cfba575e2fb024ea81ac38395a9742",
+  "baselineCurrentRelease": [
+    {
+      "n": 1416,
+      "merged": true,
+      "mergeSha": "468b424e40d8eafeeb0037f899290e113ad43e74",
+      "head": "110f281d3ec78630c092721333a5676570d3f138",
+      "mergedAt": "2026-12-28T03:07:42Z"
+    },
+    {
+      "n": 211,
+      "merged": true,
+      "mergeSha": "417b414e1e01a32077ce9ac4cf0e92809e30db72",
+      "head": "5cc46c692452d1450818c3adb402800f5dddc839",
+      "mergedAt": "2026-12-06T04:33:05Z"
+    },
+    {
+      "n": 216,
+      "merged": true,
+      "mergeSha": "a423e47c7341c5431fca8bae714bb510631317b6",
+      "head": "c5627de72102d4c133ed408fa1a6a2f0b9ca938d",
+      "mergedAt": "2026-12-06T04:53:16Z"
+    },
+    {
+      "n": 968,
+      "merged": true,
+      "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+      "head": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+      "mergedAt": "2026-12-15T11:32:51Z"
+    }
+  ],
+  "actualReleaseRuns": {
+    "pages": 52214498660,
+    "verifyLive": 52214501339,
+    "regression": 52211501644,
+    "visual": 52211501694
+  },
+  "fixedResearchHeads": [
+    {
+      "number": 160,
+      "head": "d62556a570ff9f753285a8ef7ec9b8247203f159",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-taipei-township-official-overview.md",
+          "sha": "7df2fb5360b04fc2365fb912cd0636943e8cbe24",
+          "status": "added",
+          "current": "7df2fb5360b04fc2365fb912cd0636943e8cbe24",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/OVERVIEW-INTAKE.md",
+          "sha": "5260c17d9af4e2aaa38ce25fce574865106fbbd1",
+          "status": "added",
+          "current": "5260c17d9af4e2aaa38ce25fce574865106fbbd1",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/candidate-overview-intake.json",
+          "sha": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+          "status": "added",
+          "current": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/evidence-overview.json",
+          "sha": "77ef8eed7bf7c43d024c350433425fb0221de17f",
+          "status": "added",
+          "current": "77ef8eed7bf7c43d024c350433425fb0221de17f",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/official-overview.csv",
+          "sha": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+          "status": "added",
+          "current": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/overview-reconciliation.json",
+          "sha": "e9c1f1c7b19728c3d461578e996514839a87860f",
+          "status": "added",
+          "current": "e9c1f1c7b19728c3d461578e996514839a87860f",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/raw/official-overview.pdf",
+          "sha": "d3e9658eeb5654328da33dce956e743314a0727a",
+          "status": "added",
+          "current": "d3e9658eeb5654328da33dce956e743314a0727a",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/remaining.json",
+          "sha": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3",
+          "status": "added",
+          "current": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-overview-intake.py",
+          "sha": "0644817fc8576dbb2a6d78af0bd1765b694d9caf",
+          "status": "added",
+          "current": "0644817fc8576dbb2a6d78af0bd1765b694d9caf",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-transcription.csv",
+          "sha": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+          "status": "added",
+          "current": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/research-package.json",
+          "sha": "483445fadbbf12cd815bab70e847069dc253ce89",
+          "status": "added",
+          "current": "483445fadbbf12cd815bab70e847069dc253ce89",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/source.json",
+          "sha": "4910bbeaa7dbd96651611aa6b380eac56dde960a",
+          "status": "added",
+          "current": "4910bbeaa7dbd96651611aa6b380eac56dde960a",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taipei-township-official-overview/verify.py",
+          "sha": "0635457c9abc02ae5114ea35b414434a4edfa02a",
+          "status": "added",
+          "current": "0635457c9abc02ae5114ea35b414434a4edfa02a",
+          "originalVerified": true
+        }
+      ]
+    },
+    {
+      "number": 212,
+      "head": "fc9545c4eef437aed2e8293fe5fc9f3947379097",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-lienchiang-council-denominators.md",
+          "sha": "9d5c9f514b6d341222b805ab1adf937df668e544",
+          "status": "added",
+          "current": "9d5c9f514b6d341222b805ab1adf937df668e544",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-handoff.md",
+          "sha": "42fabf13c4288205b1b15757bb37996a33736f68",
+          "status": "added",
+          "current": "42fabf13c4288205b1b15757bb37996a33736f68",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-roster.json",
+          "sha": "a1c6d0cc81ed52dc05926a09da802db510e54daa",
+          "status": "added",
+          "current": "a1c6d0cc81ed52dc05926a09da802db510e54daa",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/registration-and-winners.json",
+          "sha": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc",
+          "status": "added",
+          "current": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify-qualification-roster.cjs",
+          "sha": "a90b6855bb2752ab57793a23cdac1fae5caae4a1",
+          "status": "added",
+          "current": "a90b6855bb2752ab57793a23cdac1fae5caae4a1",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify.cjs",
+          "sha": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a",
+          "status": "added",
+          "current": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a",
+          "originalVerified": true
+        }
+      ]
+    },
+    {
+      "number": 213,
+      "head": "94f9c9ad687646eaa64f2a1f4694bc1286e4d15e",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-1994-nantou-council-county-profile.md",
+          "sha": "3f927b7bcf4d511d7b747ddee5bfbd719971e011",
+          "status": "added",
+          "current": "3f927b7bcf4d511d7b747ddee5bfbd719971e011",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/check.py",
+          "sha": "72ab18de62ab5a02784e77cfe63ebb3abf75bd13",
+          "status": "added",
+          "current": "4fa0b5cfc702c4989629ef24fe806c72ab17f0ff",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+          "sha": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+          "status": "added",
+          "current": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+          "originalVerified": true
+        }
+      ]
+    },
+    {
+      "number": 214,
+      "head": "969983cb2218d4f35c97de90d31cffea7aa36679",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/nantou-yearbook-executive-legislative.md",
+          "sha": "064877a9638a2dd893b5fb1b04e013bcca5f7878",
+          "status": "added",
+          "current": "064877a9638a2dd893b5fb1b04e013bcca5f7878",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/check.py",
+          "sha": "7ed4e6c292d229524caf09de727d67026089a2fb",
+          "status": "added",
+          "current": "7ed4e6c292d229524caf09de727d67026089a2fb",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+          "sha": "4544077064953350dd32e8636c46642f3a4b86f2",
+          "status": "added",
+          "current": "4544077064953350dd32e8636c46642f3a4b86f2",
+          "originalVerified": true
+        }
+      ]
+    },
+    {
+      "number": 215,
+      "head": "de15c0c83c1568e74115ee521462182b5c138cc9",
+      "state": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/2005-nantou-council-scope-and-winners.md",
+          "sha": "8d591a2107ff2cddb4555b2c4c5363e110c6b256",
+          "status": "added",
+          "current": "8d591a2107ff2cddb4555b2c4c5363e110c6b256",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/check.py",
+          "sha": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00",
+          "status": "added",
+          "current": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00",
+          "originalVerified": true
+        },
+        {
+          "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/evidence.json",
+          "sha": "0c450cb89ff843f9b83d616e5058cecce9817cb8",
+          "status": "added",
+          "current": "0c450cb89ff843f9b83d616e5058cecce9817cb8",
+          "originalVerified": true
+        }
+      ]
+    }
+  ],
+  "directExternalOriginals": [
+    {
+      "id": "212 Jan",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+      "sha": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "http": 200,
+      "bytes": 36977397,
+      "actual": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "exact": true,
+      "pages": 52
+    },
+    {
+      "id": "212 Feb",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
+      "sha": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+      "http": 200,
+      "bytes": 31213825,
+      "actual": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+      "exact": true,
+      "pages": 43
+    },
+    {
+      "id": "215 1",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC1%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "3ba77a17b3169dbd352acd89b97ef98a047ecea19bd8859c9a46dae8d47eefae",
+      "http": 200,
+      "bytes": 8221972,
+      "actual": "3ba77a17b3169dbd352acd89b97ef98a047ecea19bd8859c9a46dae8d47eefae",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 2",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "277cbf2056027030f16ae481eeaa1d34d68e7bbe936020cd83d6fc96573f994a",
+      "http": 200,
+      "bytes": 5999579,
+      "actual": "277cbf2056027030f16ae481eeaa1d34d68e7bbe936020cd83d6fc96573f994a",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 3",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "158e8afca89c853701899d0b8cc3acfab5a34475bc471cd5215b814424a5c981",
+      "http": 200,
+      "bytes": 5085331,
+      "actual": "158e8afca89c853701899d0b8cc3acfab5a34475bc471cd5215b814424a5c981",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 4",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "6d21710214b21c1661e9c92d312695f28be739f0085d8ab22047014544c6593e",
+      "http": 200,
+      "bytes": 4924160,
+      "actual": "6d21710214b21c1661e9c92d312695f28be739f0085d8ab22047014544c6593e",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 5",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC5%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "a2aa82971cb5c241bd3044012558804e1c6b5303c081cf21a736514a0d94872b",
+      "http": 200,
+      "bytes": 5870795,
+      "actual": "a2aa82971cb5c241bd3044012558804e1c6b5303c081cf21a736514a0d94872b",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 6,7",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC6,7%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "sha": "7e2a666b587a6bbaf3409b58bd904b0f3e5a19a8478d1c225558a7118fe5702b",
+      "http": 200,
+      "bytes": 7325628,
+      "actual": "7e2a666b587a6bbaf3409b58bd904b0f3e5a19a8478d1c225558a7118fe5702b",
+      "exact": true,
+      "pages": 1
+    },
+    {
+      "id": "215 magazine",
+      "url": "https://www.nantou.gov.tw/ebook/pages/ebook_131.pdf",
+      "sha": "33a63c1a342a244080208f8e1fd9d65b52908ec502d201cd672303f39be5c14b",
+      "http": 200,
+      "bytes": 15422626,
+      "actual": "33a63c1a342a244080208f8e1fd9d65b52908ec502d201cd672303f39be5c14b",
+      "exact": true,
+      "pages": 80
+    },
+    {
+      "id": "160 CEC",
+      "url": "https://web.cec.gov.tw/api/file/dc55f0b4-0509-4111-abed-c753b29f781f.pdf",
+      "sha": "4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8",
+      "http": 200,
+      "bytes": 256301,
+      "actual": "4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8",
+      "exact": true,
+      "pages": 2
+    },
+    {
+      "id": "212 qualification Dec",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_12.pdf",
+      "expected": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+      "actual": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+      "bytes": 45810185,
+      "pages": 62,
+      "status": 200,
+      "exact": true,
+      "pdfTextVerification": null
+    },
+    {
+      "id": "212 elected roll",
+      "url": "https://web.cec.gov.tw/api/file/d1b78f48-6c7a-4251-ad4a-d274a731ec5b.pdf",
+      "expected": null,
+      "actual": "0ff5162e805fa9b198c916abacb251cf3e912ebd68820a9f1cadd084b6d36fba",
+      "bytes": 51662,
+      "pages": 1,
+      "status": 200,
+      "exact": true,
+      "pdfTextVerification": {
+        "firstElectionTitle": true,
+        "namesAndVotesPresent": true
+      }
+    }
+  ],
+  "directYearbook": {
+    "url": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+    "bytes": 3870235,
+    "sha256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+    "readMethod": "In-memory libarchive raw RAR + xlrd official XLS. All four member fingerprints and original rows checked.",
+    "members": [
+      [
+        "3-11.xls",
+        72704,
+        "2cbb9c11220742731feae521436fd43d0c5fc94c83102e562b2aab5f3b7f7e6d",
+        1
+      ],
+      [
+        "3-7.xls",
+        54784,
+        "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+        29
+      ],
+      [
+        "3-8.xls",
+        35328,
+        "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+        21
+      ],
+      [
+        "3-9.xls",
+        45568,
+        "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+        2
+      ]
+    ],
+    "totalRawRows": 53,
+    "mismatchCount": 0
+  },
+  "liveFiles": [
+    {
+      "path": "history-coverage.js",
+      "sha": "a5d99e138da60ce585d4798e2131470057ac40a9",
+      "http": 200,
+      "actual": "a5d99e138da60ce585d4798e2131470057ac40a9",
+      "bytes": 1219075,
+      "exact": true
+    },
+    {
+      "path": "history-local.js",
+      "sha": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "http": 200,
+      "actual": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "bytes": 148552,
+      "exact": true
+    },
+    {
+      "path": "history-query-cache.js",
+      "sha": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "http": 200,
+      "actual": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "bytes": 2260,
+      "exact": true
+    },
+    {
+      "path": "history-early-mayor-map.js",
+      "sha": "3d99a2ad2f6ef310c6806cbf4a9ecfe7db445a5c",
+      "http": 200,
+      "actual": "3d99a2ad2f6ef310c6806cbf4a9ecfe7db445a5c",
+      "bytes": 11334,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/township-taipei-1990-official.json",
+      "sha": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "http": 200,
+      "actual": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "bytes": 35501,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "sha": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+      "http": 200,
+      "actual": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+      "bytes": 1602764,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2005.json",
+      "sha": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "http": 200,
+      "actual": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "bytes": 2339467,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-council-supplement.json",
+      "sha": "72966e76bb558091e8b66207282441490ded1db7",
+      "http": 200,
+      "actual": "72966e76bb558091e8b66207282441490ded1db7",
+      "bytes": 151308,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "sha": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "http": 200,
+      "actual": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "bytes": 152782,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-1992.json",
+      "sha": "853fc7a8fa2f0ddf2ba053a6209ed9244cadd1aa",
+      "http": 200,
+      "actual": "853fc7a8fa2f0ddf2ba053a6209ed9244cadd1aa",
+      "bytes": 13715,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-1995.json",
+      "sha": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259",
+      "http": 200,
+      "actual": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259",
+      "bytes": 36893,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-1998.json",
+      "sha": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "http": 200,
+      "actual": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "bytes": 38207,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-2001.json",
+      "sha": "111fbc6ccf8441db332f500c4ed63ecbfdf66b0d",
+      "http": 200,
+      "actual": "111fbc6ccf8441db332f500c4ed63ecbfdf66b0d",
+      "bytes": 129549,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-2004.json",
+      "sha": "c109308788527e9b85f755613befcc272851eee7",
+      "http": 200,
+      "actual": "c109308788527e9b85f755613befcc272851eee7",
+      "bytes": 44651,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-2008.json",
+      "sha": "4602f148f7a95cdb4004362e14fe41ed03d50796",
+      "http": 200,
+      "actual": "4602f148f7a95cdb4004362e14fe41ed03d50796",
+      "bytes": 58845,
+      "exact": true
+    },
+    {
+      "path": "assets/history-legislative-turnout-2012.json",
+      "sha": "2590f6951998aab3a35fe0c4cf8b1c3de4bc996c",
+      "http": 200,
+      "actual": "2590f6951998aab3a35fe0c4cf8b1c3de4bc996c",
+      "bytes": 57608,
+      "exact": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "sha": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "http": 200,
+      "actual": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "bytes": 1139418,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+      "sha": "03201094735275203fc75d92bd50715240f3b6bf",
+      "http": 200,
+      "actual": "03201094735275203fc75d92bd50715240f3b6bf",
+      "bytes": 23159,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-1993.json",
+      "sha": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "http": 200,
+      "actual": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "bytes": 419442,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-1997.json",
+      "sha": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "http": 200,
+      "actual": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "bytes": 416152,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2001.json",
+      "sha": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8",
+      "http": 200,
+      "actual": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8",
+      "bytes": 430872,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2009.json",
+      "sha": "6a21144cf2028bcea8183e9e75f920e99cc189c3",
+      "http": 200,
+      "actual": "6a21144cf2028bcea8183e9e75f920e99cc189c3",
+      "bytes": 1381535,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2014.json",
+      "sha": "e6f1d273d46e6866decce523174726a0a6669430",
+      "http": 200,
+      "actual": "e6f1d273d46e6866decce523174726a0a6669430",
+      "bytes": 2067400,
+      "exact": true
+    },
+    {
+      "path": "assets/history-local-2018.json",
+      "sha": "5fb5c2c95b5a0d18f226a75b072e21582c8087aa",
+      "http": 200,
+      "actual": "5fb5c2c95b5a0d18f226a75b072e21582c8087aa",
+      "bytes": 2285668,
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/2005-nantou-council-scope-and-winners.md",
+      "sha": "8d591a2107ff2cddb4555b2c4c5363e110c6b256",
+      "http": 200,
+      "actual": "8d591a2107ff2cddb4555b2c4c5363e110c6b256",
+      "bytes": 3297,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/evidence.json",
+      "sha": "0c450cb89ff843f9b83d616e5058cecce9817cb8",
+      "http": 200,
+      "actual": "0c450cb89ff843f9b83d616e5058cecce9817cb8",
+      "bytes": 13689,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2005-nantou-council-scope-and-winners/check.py",
+      "sha": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00",
+      "http": 200,
+      "actual": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00",
+      "bytes": 3860,
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/nantou-yearbook-executive-legislative.md",
+      "sha": "064877a9638a2dd893b5fb1b04e013bcca5f7878",
+      "http": 200,
+      "actual": "064877a9638a2dd893b5fb1b04e013bcca5f7878",
+      "bytes": 3412,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json",
+      "sha": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "http": 200,
+      "actual": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "bytes": 3171,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+      "sha": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "http": 200,
+      "actual": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "bytes": 41041,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/nantou-yearbook-executive-legislative/check.py",
+      "sha": "7ed4e6c292d229524caf09de727d67026089a2fb",
+      "http": 200,
+      "actual": "7ed4e6c292d229524caf09de727d67026089a2fb",
+      "bytes": 8293,
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/1990-1994-nantou-council-county-profile.md",
+      "sha": "3f927b7bcf4d511d7b747ddee5bfbd719971e011",
+      "http": 200,
+      "actual": "3f927b7bcf4d511d7b747ddee5bfbd719971e011",
+      "bytes": 2570,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify.cjs",
+      "sha": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a",
+      "http": 200,
+      "actual": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a",
+      "bytes": 1643,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-roster.json",
+      "sha": "a1c6d0cc81ed52dc05926a09da802db510e54daa",
+      "http": 200,
+      "actual": "a1c6d0cc81ed52dc05926a09da802db510e54daa",
+      "bytes": 3920,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify-qualification-roster.cjs",
+      "sha": "a90b6855bb2752ab57793a23cdac1fae5caae4a1",
+      "http": 200,
+      "actual": "a90b6855bb2752ab57793a23cdac1fae5caae4a1",
+      "bytes": 1375,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-handoff.md",
+      "sha": "42fabf13c4288205b1b15757bb37996a33736f68",
+      "http": 200,
+      "actual": "42fabf13c4288205b1b15757bb37996a33736f68",
+      "bytes": 1819,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/registration-and-winners.json",
+      "sha": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc",
+      "http": 200,
+      "actual": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc",
+      "bytes": 1755,
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/1994-lienchiang-council-denominators.md",
+      "sha": "9d5c9f514b6d341222b805ab1adf937df668e544",
+      "http": 200,
+      "actual": "9d5c9f514b6d341222b805ab1adf937df668e544",
+      "bytes": 2225,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/verify.py",
+      "sha": "0635457c9abc02ae5114ea35b414434a4edfa02a",
+      "http": 200,
+      "actual": "0635457c9abc02ae5114ea35b414434a4edfa02a",
+      "bytes": 2641,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/source.json",
+      "sha": "4910bbeaa7dbd96651611aa6b380eac56dde960a",
+      "http": 200,
+      "actual": "4910bbeaa7dbd96651611aa6b380eac56dde960a",
+      "bytes": 1421,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-transcription.csv",
+      "sha": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "http": 200,
+      "actual": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "bytes": 2007,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-overview-intake.py",
+      "sha": "0644817fc8576dbb2a6d78af0bd1765b694d9caf",
+      "http": 200,
+      "actual": "0644817fc8576dbb2a6d78af0bd1765b694d9caf",
+      "bytes": 4811,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/overview-reconciliation.json",
+      "sha": "e9c1f1c7b19728c3d461578e996514839a87860f",
+      "http": 200,
+      "actual": "e9c1f1c7b19728c3d461578e996514839a87860f",
+      "bytes": 5131,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/remaining.json",
+      "sha": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3",
+      "http": 200,
+      "actual": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3",
+      "bytes": 327,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/evidence-overview.json",
+      "sha": "77ef8eed7bf7c43d024c350433425fb0221de17f",
+      "http": 200,
+      "actual": "77ef8eed7bf7c43d024c350433425fb0221de17f",
+      "bytes": 1187,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/official-overview.csv",
+      "sha": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "http": 200,
+      "actual": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "bytes": 2007,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/OVERVIEW-INTAKE.md",
+      "sha": "5260c17d9af4e2aaa38ce25fce574865106fbbd1",
+      "http": 200,
+      "actual": "5260c17d9af4e2aaa38ce25fce574865106fbbd1",
+      "bytes": 1380,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/candidate-overview-intake.json",
+      "sha": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+      "http": 200,
+      "actual": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+      "bytes": 19475,
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/1990-taipei-township-official-overview.md",
+      "sha": "7df2fb5360b04fc2365fb912cd0636943e8cbe24",
+      "http": 200,
+      "actual": "7df2fb5360b04fc2365fb912cd0636943e8cbe24",
+      "bytes": 1916,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/research-package.json",
+      "sha": "483445fadbbf12cd815bab70e847069dc253ce89",
+      "http": 200,
+      "actual": "483445fadbbf12cd815bab70e847069dc253ce89",
+      "bytes": 9774,
+      "exact": true
+    }
+  ],
+  "actualRuntime": {
+    "town160": {
+      "rows": [
+        {
+          "town": "總計",
+          "expected": {
+            "ballots_cast": 1146382,
+            "valid_votes": 1100600,
+            "invalid_votes": 45782
+          },
+          "actual": {
+            "registered_voters": 1752767,
+            "ballots_cast": 1146382,
+            "valid_votes": 1100600,
+            "invalid_votes": 45782
+          },
+          "exact": true
+        },
+        {
+          "town": "板橋市",
+          "expected": {
+            "registered_voters": 301484,
+            "ballots_cast": 204148,
+            "valid_votes": 198830,
+            "invalid_votes": 5318
+          },
+          "actual": {
+            "registered_voters": 301484,
+            "ballots_cast": 204148,
+            "valid_votes": 198830,
+            "invalid_votes": 5318
+          },
+          "exact": true
+        },
+        {
+          "town": "三重市",
+          "expected": {
+            "registered_voters": 218825,
+            "ballots_cast": 141872,
+            "valid_votes": 137766,
+            "invalid_votes": 4106
+          },
+          "actual": {
+            "registered_voters": 218825,
+            "ballots_cast": 141872,
+            "valid_votes": 137766,
+            "invalid_votes": 4106
+          },
+          "exact": true
+        },
+        {
+          "town": "中和市",
+          "expected": {
+            "registered_voters": 222139,
+            "ballots_cast": 129516,
+            "valid_votes": 113598,
+            "invalid_votes": 15918
+          },
+          "actual": {
+            "registered_voters": 222139,
+            "ballots_cast": 129516,
+            "valid_votes": 113598,
+            "invalid_votes": 15918
+          },
+          "exact": true
+        },
+        {
+          "town": "永和市",
+          "expected": {
+            "registered_voters": 152039,
+            "ballots_cast": 81451,
+            "valid_votes": 78393,
+            "invalid_votes": 3058
+          },
+          "actual": {
+            "registered_voters": 152039,
+            "ballots_cast": 81451,
+            "valid_votes": 78393,
+            "invalid_votes": 3058
+          },
+          "exact": true
+        },
+        {
+          "town": "新莊市",
+          "expected": {
+            "registered_voters": 152798,
+            "ballots_cast": 104565,
+            "valid_votes": 101241,
+            "invalid_votes": 3324
+          },
+          "actual": {
+            "registered_voters": 152798,
+            "ballots_cast": 104565,
+            "valid_votes": 101241,
+            "invalid_votes": 3324
+          },
+          "exact": true
+        },
+        {
+          "town": "新店市",
+          "expected": {
+            "registered_voters": 143804,
+            "ballots_cast": 79292,
+            "valid_votes": 77224,
+            "invalid_votes": 2068
+          },
+          "actual": {
+            "registered_voters": 143804,
+            "ballots_cast": 79292,
+            "valid_votes": 77224,
+            "invalid_votes": 2068
+          },
+          "exact": true
+        },
+        {
+          "town": "樹林鎮",
+          "expected": {
+            "registered_voters": 60042,
+            "ballots_cast": 36926,
+            "valid_votes": 35164,
+            "invalid_votes": 1762
+          },
+          "actual": {
+            "registered_voters": 60042,
+            "ballots_cast": 36926,
+            "valid_votes": 35164,
+            "invalid_votes": 1762
+          },
+          "exact": true
+        },
+        {
+          "town": "鶯歌鎮",
+          "expected": {
+            "registered_voters": 36719,
+            "ballots_cast": 27409,
+            "valid_votes": 26738,
+            "invalid_votes": 671
+          },
+          "actual": {
+            "registered_voters": 36719,
+            "ballots_cast": 27409,
+            "valid_votes": 26738,
+            "invalid_votes": 671
+          },
+          "exact": true
+        },
+        {
+          "town": "三峽鎮",
+          "expected": {
+            "registered_voters": 35889,
+            "ballots_cast": 25602,
+            "valid_votes": 24755,
+            "invalid_votes": 847
+          },
+          "actual": {
+            "registered_voters": 35889,
+            "ballots_cast": 25602,
+            "valid_votes": 24755,
+            "invalid_votes": 847
+          },
+          "exact": true
+        },
+        {
+          "town": "淡水鎮",
+          "expected": {
+            "registered_voters": 49486,
+            "ballots_cast": 36791,
+            "valid_votes": 35843,
+            "invalid_votes": 948
+          },
+          "actual": {
+            "registered_voters": 49486,
+            "ballots_cast": 36791,
+            "valid_votes": 35843,
+            "invalid_votes": 948
+          },
+          "exact": true
+        },
+        {
+          "town": "汐止鎮",
+          "expected": {
+            "registered_voters": 54388,
+            "ballots_cast": 36343,
+            "valid_votes": 35471,
+            "invalid_votes": 872
+          },
+          "actual": {
+            "registered_voters": 54388,
+            "ballots_cast": 36343,
+            "valid_votes": 35471,
+            "invalid_votes": 872
+          },
+          "exact": true
+        },
+        {
+          "town": "瑞芳鎮",
+          "expected": {
+            "registered_voters": 35615,
+            "ballots_cast": 23933,
+            "valid_votes": 23456,
+            "invalid_votes": 477
+          },
+          "actual": {
+            "registered_voters": 35615,
+            "ballots_cast": 23933,
+            "valid_votes": 23456,
+            "invalid_votes": 477
+          },
+          "exact": true
+        },
+        {
+          "town": "土城鄉",
+          "expected": {
+            "registered_voters": 73028,
+            "ballots_cast": 49049,
+            "valid_votes": 47735,
+            "invalid_votes": 1314
+          },
+          "actual": {
+            "registered_voters": 73028,
+            "ballots_cast": 49049,
+            "valid_votes": 47735,
+            "invalid_votes": 1314
+          },
+          "exact": true
+        },
+        {
+          "town": "蘆洲鄉",
+          "expected": {
+            "registered_voters": 52642,
+            "ballots_cast": 40561,
+            "valid_votes": 38823,
+            "invalid_votes": 1738
+          },
+          "actual": {
+            "registered_voters": 52642,
+            "ballots_cast": 40561,
+            "valid_votes": 38823,
+            "invalid_votes": 1738
+          },
+          "exact": true
+        },
+        {
+          "town": "五股鄉",
+          "expected": {
+            "registered_voters": 25992,
+            "ballots_cast": 20623,
+            "valid_votes": 19999,
+            "invalid_votes": 624
+          },
+          "actual": {
+            "registered_voters": 25992,
+            "ballots_cast": 20623,
+            "valid_votes": 19999,
+            "invalid_votes": 624
+          },
+          "exact": true
+        },
+        {
+          "town": "泰山鄉",
+          "expected": {
+            "registered_voters": 27935,
+            "ballots_cast": 21468,
+            "valid_votes": 20780,
+            "invalid_votes": 688
+          },
+          "actual": {
+            "registered_voters": 27935,
+            "ballots_cast": 21468,
+            "valid_votes": 20780,
+            "invalid_votes": 688
+          },
+          "exact": true
+        },
+        {
+          "town": "林口鄉",
+          "expected": {
+            "registered_voters": 18105,
+            "ballots_cast": 16165,
+            "valid_votes": 15744,
+            "invalid_votes": 421
+          },
+          "actual": {
+            "registered_voters": 18105,
+            "ballots_cast": 16165,
+            "valid_votes": 15744,
+            "invalid_votes": 421
+          },
+          "exact": true
+        },
+        {
+          "town": "深坑鄉",
+          "expected": {
+            "registered_voters": 7736,
+            "ballots_cast": 6217,
+            "valid_votes": 6049,
+            "invalid_votes": 168
+          },
+          "actual": {
+            "registered_voters": 7736,
+            "ballots_cast": 6217,
+            "valid_votes": 6049,
+            "invalid_votes": 168
+          },
+          "exact": true
+        },
+        {
+          "town": "石碇鄉",
+          "expected": {
+            "registered_voters": 4933,
+            "ballots_cast": 4015,
+            "valid_votes": 3936,
+            "invalid_votes": 79
+          },
+          "actual": {
+            "registered_voters": 4933,
+            "ballots_cast": 4015,
+            "valid_votes": 3936,
+            "invalid_votes": 79
+          },
+          "exact": true
+        },
+        {
+          "town": "坪林鄉",
+          "expected": {
+            "registered_voters": 3682,
+            "ballots_cast": 3356,
+            "valid_votes": 3301,
+            "invalid_votes": 55
+          },
+          "actual": {
+            "registered_voters": 3682,
+            "ballots_cast": 3356,
+            "valid_votes": 3301,
+            "invalid_votes": 55
+          },
+          "exact": true
+        },
+        {
+          "town": "三芝鄉",
+          "expected": {
+            "registered_voters": 10404,
+            "ballots_cast": 7923,
+            "valid_votes": 7745,
+            "invalid_votes": 178
+          },
+          "actual": {
+            "registered_voters": 10404,
+            "ballots_cast": 7923,
+            "valid_votes": 7745,
+            "invalid_votes": 178
+          },
+          "exact": true
+        },
+        {
+          "town": "石門鄉",
+          "expected": {
+            "registered_voters": 6171,
+            "ballots_cast": 5416,
+            "valid_votes": 5337,
+            "invalid_votes": 79
+          },
+          "actual": {
+            "registered_voters": 6171,
+            "ballots_cast": 5416,
+            "valid_votes": 5337,
+            "invalid_votes": 79
+          },
+          "exact": true
+        },
+        {
+          "town": "八里鄉",
+          "expected": {
+            "registered_voters": 10100,
+            "ballots_cast": 8794,
+            "valid_votes": 8596,
+            "invalid_votes": 198
+          },
+          "actual": {
+            "registered_voters": 10100,
+            "ballots_cast": 8794,
+            "valid_votes": 8596,
+            "invalid_votes": 198
+          },
+          "exact": true
+        },
+        {
+          "town": "平溪鄉",
+          "expected": {
+            "registered_voters": 5328,
+            "ballots_cast": 4390,
+            "valid_votes": 4306,
+            "invalid_votes": 84
+          },
+          "actual": {
+            "registered_voters": 5328,
+            "ballots_cast": 4390,
+            "valid_votes": 4306,
+            "invalid_votes": 84
+          },
+          "exact": true
+        },
+        {
+          "town": "雙溪鄉",
+          "expected": {
+            "registered_voters": 8520,
+            "ballots_cast": 4560,
+            "valid_votes": 4235,
+            "invalid_votes": 325
+          },
+          "actual": {
+            "registered_voters": 8520,
+            "ballots_cast": 4560,
+            "valid_votes": 4235,
+            "invalid_votes": 325
+          },
+          "exact": true
+        },
+        {
+          "town": "貢寮鄉",
+          "expected": {
+            "registered_voters": 9504,
+            "ballots_cast": 6542,
+            "valid_votes": 6409,
+            "invalid_votes": 133
+          },
+          "actual": {
+            "registered_voters": 9504,
+            "ballots_cast": 6542,
+            "valid_votes": 6409,
+            "invalid_votes": 133
+          },
+          "exact": true
+        },
+        {
+          "town": "金山鄉",
+          "expected": {
+            "registered_voters": 11653,
+            "ballots_cast": 8571,
+            "valid_votes": 8450,
+            "invalid_votes": 121
+          },
+          "actual": {
+            "registered_voters": 11653,
+            "ballots_cast": 8571,
+            "valid_votes": 8450,
+            "invalid_votes": 121
+          },
+          "exact": true
+        },
+        {
+          "town": "萬里鄉",
+          "expected": {
+            "registered_voters": 11700,
+            "ballots_cast": 9330,
+            "valid_votes": 9144,
+            "invalid_votes": 186
+          },
+          "actual": {
+            "registered_voters": 11700,
+            "ballots_cast": 9330,
+            "valid_votes": 9144,
+            "invalid_votes": 186
+          },
+          "exact": true
+        },
+        {
+          "town": "烏來鄉",
+          "expected": {
+            "registered_voters": 2106,
+            "ballots_cast": 1554,
+            "valid_votes": 1532,
+            "invalid_votes": 22
+          },
+          "actual": {
+            "registered_voters": 2106,
+            "ballots_cast": 1554,
+            "valid_votes": 1532,
+            "invalid_votes": 22
+          },
+          "exact": true
+        }
+      ],
+      "allExact": true,
+      "townCount": 29,
+      "candidateCount": 78,
+      "allTownVoteTotals": true,
+      "countyStats": {
+        "registered_voters": 1752767,
+        "ballots_cast": 1146382,
+        "valid_votes": 1100600,
+        "invalid_votes": 45782
+      },
+      "notes": [
+        "1990-01-20 原台北县选委会原件（印刷395–398页）。原印空白不等同“无”；候选人票之和不等同已核的选举概况。",
+        "续修台北县志引当届选务实录：全县选举人数 1,752,767，公布投票率 65.40%。不从投票率回填投票人数。",
+        "对读县志与公所资料核正蔡火石、刘文秀；双溪林庆麒保留县志写法异文。",
+        "只展示已核原县乡镇市长档案，不使用现代行政区或显示地图；本级就是乡镇市选区，不重复算作分乡镇得票。",
+        "独立重取原台北县选委会印383–384页概况表，29乡镇四项及县级四项闭合；县级选举人数已有，新增3个县级统计。中和原印58.26%，按原数计算58.30%。保留旧县志统计及原印异文。"
+      ],
+      "metrics": [
+        {
+          "group": "coverage",
+          "label": "原台北县取得候选人结果的乡镇市选区",
+          "complete": 29,
+          "total": 29
+        },
+        {
+          "group": "core",
+          "label": "原表候选人票数",
+          "complete": 78,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "候选号次",
+          "complete": 78,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "可读姓名",
+          "complete": 74,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "性别",
+          "complete": 78,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "原表党籍（含明确“无”，不等于推荐）",
+          "complete": 74,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "正式推荐政党",
+          "complete": 0,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "原表当选席次",
+          "complete": 29,
+          "total": 29
+        },
+        {
+          "group": "identity",
+          "label": "现任身份",
+          "complete": 0,
+          "total": 78
+        },
+        {
+          "group": "statistics",
+          "label": "原县已有全县选举人数",
+          "complete": 1,
+          "total": 1
+        },
+        {
+          "group": "statistics",
+          "label": "原县已有公布投票率",
+          "complete": 1,
+          "total": 1
+        },
+        {
+          "group": "statistics",
+          "label": "独立原表四项投票统计",
+          "complete": 29,
+          "total": 29
+        }
+      ],
+      "siteSection": {
+        "title": "1990年原台北县乡镇市长选举概况（当届原表）",
+        "headers": [
+          "乡镇市",
+          "选举人数",
+          "投票人数",
+          "有效票",
+          "无效票"
+        ],
+        "rows": [
+          [
+            "原台北县合计",
+            1752767,
+            1146382,
+            1100600,
+            45782
+          ],
+          [
+            "板桥市",
+            301484,
+            204148,
+            198830,
+            5318
+          ],
+          [
+            "三重市",
+            218825,
+            141872,
+            137766,
+            4106
+          ],
+          [
+            "中和市",
+            222139,
+            129516,
+            113598,
+            15918
+          ],
+          [
+            "永和市",
+            152039,
+            81451,
+            78393,
+            3058
+          ],
+          [
+            "新庄市",
+            152798,
+            104565,
+            101241,
+            3324
+          ],
+          [
+            "新店市",
+            143804,
+            79292,
+            77224,
+            2068
+          ],
+          [
+            "树林镇",
+            60042,
+            36926,
+            35164,
+            1762
+          ],
+          [
+            "莺歌镇",
+            36719,
+            27409,
+            26738,
+            671
+          ],
+          [
+            "三峡镇",
+            35889,
+            25602,
+            24755,
+            847
+          ],
+          [
+            "淡水镇",
+            49486,
+            36791,
+            35843,
+            948
+          ],
+          [
+            "汐止镇",
+            54388,
+            36343,
+            35471,
+            872
+          ],
+          [
+            "瑞芳镇",
+            35615,
+            23933,
+            23456,
+            477
+          ],
+          [
+            "土城乡",
+            73028,
+            49049,
+            47735,
+            1314
+          ],
+          [
+            "芦洲乡",
+            52642,
+            40561,
+            38823,
+            1738
+          ],
+          [
+            "五股乡",
+            25992,
+            20623,
+            19999,
+            624
+          ],
+          [
+            "泰山乡",
+            27935,
+            21468,
+            20780,
+            688
+          ],
+          [
+            "林口乡",
+            18105,
+            16165,
+            15744,
+            421
+          ],
+          [
+            "深坑乡",
+            7736,
+            6217,
+            6049,
+            168
+          ],
+          [
+            "石碇乡",
+            4933,
+            4015,
+            3936,
+            79
+          ],
+          [
+            "坪林乡",
+            3682,
+            3356,
+            3301,
+            55
+          ],
+          [
+            "三芝乡",
+            10404,
+            7923,
+            7745,
+            178
+          ],
+          [
+            "石门乡",
+            6171,
+            5416,
+            5337,
+            79
+          ],
+          [
+            "八里乡",
+            10100,
+            8794,
+            8596,
+            198
+          ],
+          [
+            "平溪乡",
+            5328,
+            4390,
+            4306,
+            84
+          ],
+          [
+            "双溪乡",
+            8520,
+            4560,
+            4235,
+            325
+          ],
+          [
+            "贡寮乡",
+            9504,
+            6542,
+            6409,
+            133
+          ],
+          [
+            "金山乡",
+            11653,
+            8571,
+            8450,
+            121
+          ],
+          [
+            "万里乡",
+            11700,
+            9330,
+            9144,
+            186
+          ],
+          [
+            "乌来乡",
+            2106,
+            1554,
+            1532,
+            22
+          ]
+        ],
+        "links": [
+          [
+            "当届选举概况原表",
+            "https://web.cec.gov.tw/api/file/dc55f0b4-0509-4111-abed-c753b29f781f.pdf"
+          ]
+        ]
+      }
+    },
+    "lienchiang212": {
+      "registration": [
+        {
+          "district": 1,
+          "source": 2000,
+          "actual": 2000,
+          "votes": 1595,
+          "cast": null,
+          "invalid": null
+        },
+        {
+          "district": 2,
+          "source": 711,
+          "actual": 711,
+          "votes": 579,
+          "cast": null,
+          "invalid": null
+        },
+        {
+          "district": 3,
+          "source": 394,
+          "actual": 394,
+          "votes": 352,
+          "cast": null,
+          "invalid": null
+        },
+        {
+          "district": 4,
+          "source": 423,
+          "actual": 423,
+          "votes": 296,
+          "cast": null,
+          "invalid": null
+        }
+      ],
+      "winners": [
+        {
+          "id": 1,
+          "name": "葉世福",
+          "votes": 305,
+          "actual": 305,
+          "elected": true
+        },
+        {
+          "id": 1,
+          "name": "曹以雄",
+          "votes": 299,
+          "actual": 299,
+          "elected": true
+        },
+        {
+          "id": 1,
+          "name": "陳書建",
+          "votes": 295,
+          "actual": 295,
+          "elected": true
+        },
+        {
+          "id": 1,
+          "name": "陳振清",
+          "votes": 258,
+          "actual": 258,
+          "elected": true
+        },
+        {
+          "id": 1,
+          "name": "李金梅",
+          "votes": 85,
+          "actual": 85,
+          "elected": true
+        },
+        {
+          "id": 2,
+          "name": "陳功漢",
+          "votes": 196,
+          "actual": 196,
+          "elected": true
+        },
+        {
+          "id": 2,
+          "name": "陳貴忠",
+          "votes": 176,
+          "actual": 176,
+          "elected": true
+        },
+        {
+          "id": 3,
+          "name": "陳寶官",
+          "votes": 183,
+          "actual": 183,
+          "elected": true
+        },
+        {
+          "id": 4,
+          "name": "陳杭輝",
+          "votes": 192,
+          "actual": 192,
+          "elected": true
+        }
+      ]
+    },
+    "nantou213": {
+      "county90": {
+        "registered_voters": 343760,
+        "ballots_cast": 256067,
+        "valid_votes": 251024,
+        "invalid_votes": 5043,
+        "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+        "sourceLocator": "A19:Q19"
+      },
+      "county94": {
+        "county": "南投縣",
+        "election_date": "1994-01-29",
+        "term": "第十三屆",
+        "registered_voters": 360037,
+        "candidate_count": 73,
+        "male_candidates": 64,
+        "female_candidates": 9,
+        "ballots_cast": 275659,
+        "valid_votes": 271015,
+        "invalid_votes": 4644,
+        "elected_count": 37,
+        "male_elected": 31,
+        "female_elected": 6,
+        "source_url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+        "source_locator": "110年南投縣統計要覽 03行政組織/3-9.xls 工作表3-9 A20:Q20",
+        "source_archive_url": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+        "source_archive_sha256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+        "source_sha256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+        "level": "county",
+        "method": "official_yearbook_county_total_crosschecked_with_seven_constituencies",
+        "limitations": "全縣彙總，不分攤到七個選區；性別匯總不補逐人字段。",
+        "researchPR": 213
+      },
+      "scope90": {
+        "candidateCount": 0,
+        "status": "conflict",
+        "rosterVerified": false,
+        "notes": [
+          "南投县1990年当届议事录37人（男29、女8），七区名册与逐人题名录对账；单次宣誓18人、连任17人均非个人当选或现任字段。未取得正式候选票表及边界。",
+          "南投县1990年第12届县议员：县政府统计要览3-9第19行，县级四项完整，候选71及当选37为汇总；当选性别年表28男9女、议事录29男8女仍冲突。未取得逐人票表，不分摊七区。"
+        ]
+      },
+      "district94": [
+        {
+          "district": 1,
+          "electorate": "regional",
+          "statistics": [
+            93031,
+            72575,
+            71356,
+            1219
+          ]
+        },
+        {
+          "district": 2,
+          "electorate": "regional",
+          "statistics": [
+            73564,
+            59293,
+            58258,
+            1035
+          ]
+        },
+        {
+          "district": 3,
+          "electorate": "regional",
+          "statistics": [
+            45567,
+            32826,
+            32391,
+            435
+          ]
+        },
+        {
+          "district": 4,
+          "electorate": "regional",
+          "statistics": [
+            57088,
+            43948,
+            43233,
+            715
+          ]
+        },
+        {
+          "district": 5,
+          "electorate": "regional",
+          "statistics": [
+            77286,
+            57621,
+            56555,
+            1066
+          ]
+        },
+        {
+          "district": 6,
+          "electorate": "mountain",
+          "statistics": [
+            5369,
+            3792,
+            3736,
+            56
+          ]
+        },
+        {
+          "district": 7,
+          "electorate": "mountain",
+          "statistics": [
+            8132,
+            5604,
+            5486,
+            118
+          ]
+        }
+      ]
+    },
+    "nantou214": {
+      "early89": {
+        "county": "南投縣",
+        "candidates": [
+          {
+            "name": "陳啟吉",
+            "votes": 131444,
+            "number": 1,
+            "party": "無黨籍",
+            "gender": "男",
+            "incumbent": false,
+            "elected": false,
+            "secondaryVoteAgreement": true,
+            "publishedStudyFields": {
+              "gender": {
+                "pdfPage": 9,
+                "printedPage": 119,
+                "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json"
+              },
+              "elected": {
+                "pdfPage": 9,
+                "printedPage": 119,
+                "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json"
+              }
+            },
+            "incumbentEvidence": {
+              "source": "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json",
+              "officeHolder": "吳敦義",
+              "decision": "姓名身份独立档案相互印证；投票日同一法定职位另有实际在任者。"
+            }
+          },
+          {
+            "name": "林源朗",
+            "votes": 135743,
+            "number": 2,
+            "party": "中國國民黨",
+            "gender": "男",
+            "incumbent": false,
+            "elected": true,
+            "secondaryVoteAgreement": true,
+            "incumbentEvidence": {
+              "source": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+              "officeHolder": "吳敦義",
+              "decision": "同一法定职位实际在任任期覆盖投票日；当届候选号次、姓名、票数逐键对照。并非以现职空白或上届当选记录推定。"
+            }
+          },
+          {
+            "name": "楊國平",
+            "votes": 2130,
+            "number": 3,
+            "party": "無黨籍",
+            "gender": "男",
+            "incumbent": false,
+            "elected": false,
+            "secondaryVoteAgreement": true,
+            "publishedStudyFields": {
+              "gender": {
+                "pdfPage": 9,
+                "printedPage": 119,
+                "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+              },
+              "elected": {
+                "pdfPage": 9,
+                "printedPage": 119,
+                "source": "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json"
+              }
+            },
+            "incumbentEvidence": {
+              "source": "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json",
+              "officeHolder": "吳敦義",
+              "decision": "同一法定职位实际在任任期覆盖投票日；当届候选号次、姓名、票数逐键对照。并非以现职空白或上届当选记录推定。"
+            }
+          }
+        ],
+        "sourceVoteSum": 269317,
+        "registered_voters": 343186,
+        "ballots_cast": 275278,
+        "valid_votes": 269317,
+        "invalid_votes": 5961,
+        "countyStatisticsSource": {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第22行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621"
+        }
+      },
+      "siteSection": [
+        {
+          "title": "1989南投县长县级投票统计",
+          "headers": [
+            "地区",
+            "选举人数",
+            "投票人数",
+            "有效票",
+            "无效票"
+          ],
+          "rows": [
+            [
+              "南投县",
+              343186,
+              275278,
+              269317,
+              5961
+            ]
+          ],
+          "links": [
+            [
+              "县政府统计要览",
+              "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746"
+            ]
+          ]
+        }
+      ],
+      "sourceNotes": [
+        "现有票表来自二手资料，票数合计不等同正式有效票；不根据得票高低擅自补当选标记。",
+        "完整候选人名录及官方票表待核。",
+        "省选委会1989年12月9日正式当选公告印411，核实林源朗、男、135,743票当选；其余候选人号次、推荐、身份与投票统计不由当选公告推断。",
+        "南投县政府统计要览3-8第22行，县选委会资料：四项县级投票统计与三人票数合计闭合；不推个人性别、推荐、现任或乡镇票。",
+        "何金铭《选举研究》表1及方法页，逐人核对当届姓名、号次、票数，仅补此前空白的号次、性别、明确落选；既有当选人、票数、政党和现任不变。原登记和签章原件仍待核。",
+        "1989投票日同一法定职位实际在任者为吴敦义；2项候选人非现任身份经当届完整名录及独立任期证据复核。",
+        "同期研究表原页与独立姓名档案、实际同职任期交叉核验，仅补原空白字段；非签章登记原件。"
+      ]
+    },
+    "pins": {
+      "history-coverage.js": "a5d99e138da60ce585d4798e2131470057ac40a9",
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+      "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+      "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+      "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+      "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+      "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+      "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+      "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+      "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+      "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+      "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+      "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+      "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+      "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+      "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+      "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+      "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+      "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+      "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+      "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+      "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+      "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+      "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+      "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+      "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+      "sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+      "sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+      "sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+      "sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+      "sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+      "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+      "sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+      "sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+      "sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+      "sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+      "sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+      "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+      "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+      "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+      "sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+      "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+      "sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+      "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+      "sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+      "sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+      "sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+      "sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+      "sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+      "sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+      "sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+      "sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+      "sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+      "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+      "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+      "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+      "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+      "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+      "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+      "sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+      "sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+      "sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919"
+    },
+    "lcQualification": {
+      "council": [
+        {
+          "district": 1,
+          "scopeEqual": true,
+          "sourceMembershipEqual": true,
+          "ballotNamesEqual": true
+        },
+        {
+          "district": 2,
+          "scopeEqual": true,
+          "sourceMembershipEqual": true,
+          "ballotNamesEqual": true
+        },
+        {
+          "district": 3,
+          "scopeEqual": true,
+          "sourceMembershipEqual": true,
+          "ballotNamesEqual": true
+        },
+        {
+          "district": 4,
+          "scopeEqual": true,
+          "sourceMembershipEqual": true,
+          "ballotNamesEqual": true
+        }
+      ],
+      "town": [
+        {
+          "town": "南竿鄉",
+          "namesEqual": true,
+          "noBallotClaim": true
+        },
+        {
+          "town": "北竿鄉",
+          "namesEqual": true,
+          "noBallotClaim": true
+        },
+        {
+          "town": "莒光鄉",
+          "namesEqual": true,
+          "noBallotClaim": true
+        },
+        {
+          "town": "東引鄉",
+          "namesEqual": true,
+          "noBallotClaim": true
+        }
+      ],
+      "originalPriorTaskIds": {
+        "council_independent_roster": "cdb5541ae256af5572b5a1a7",
+        "council_gender_still_missing": "2b03187ec5a592b34d2c467e",
+        "township_party_still_missing": "277ea5a4f31d3bcfd82f4ce5"
+      }
+    },
+    "lcLaterIndependentFields": [
+      {
+        "candidacy_id": "1994-council-counties:连江县:regional:第1选举区:6",
+        "contest_id": "1994-council-counties:连江县:regional:第1选举区",
+        "ballot_number": "6",
+        "candidate_name": "陈书建",
+        "candidate_name_official": "陳書建",
+        "party_name": "中国国民党",
+        "party_name_official": "中國國民黨",
+        "party_source": null,
+        "gender": "男",
+        "gender_source": null,
+        "incumbent_at_election": false,
+        "incumbent_source": {
+          "value": false,
+          "source_url": "https://www.mtcc.gov.tw/ch/content/7231?mcid=108570",
+          "secondary_source": "https://www.mtcc.gov.tw/ch/content/7229",
+          "corroboration_url": "https://client.matsu.idv.tw/gov/council/meeting/ZD_0102.pdf#page=5",
+          "source_locator": "临时议会12人名录陈书平生于1955；第一届陈书建生于1957，姓名、生年和履历分别对应；原议事录索引亦列陈书平。",
+          "source_report": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+          "election_date": "1994-01-29",
+          "method": "complete_term_roster_identity_disambiguation",
+          "confidence": "official_roster_crosscheck",
+          "basis": "排除相似姓名混同，依完整临时名册交叉判断；非投票日任免簿，原网页字节及PDF未取得。",
+          "original_name": "陳書建",
+          "ballot_number": 6,
+          "votes": 295
+        },
+        "votes": 295,
+        "vote_share": 18.495297805642632,
+        "elected_official": true
+      },
+      {
+        "candidacy_id": "1994-council-counties:连江县:regional:第4选举区:1",
+        "contest_id": "1994-council-counties:连江县:regional:第4选举区",
+        "ballot_number": "1",
+        "candidate_name": "陈凤仪",
+        "candidate_name_official": "陳鳳儀",
+        "party_name": "中国国民党",
+        "party_name_official": "中國國民黨",
+        "party_source": {
+          "value": "中國國民黨",
+          "source_url": "https://client.matsu.idv.tw/literature/matsunews/1993_12.pdf#page=55",
+          "source_sha256": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+          "source_locator": "第2版，PDF55，登記截止後十五名縣議員候選人名單",
+          "method": "contemporaneous_registration_close_party_recommendation",
+          "basis": "四選區十五名登記候選人；他們均為中國國民黨推薦候選人。四鄉鄉長各一人登記。",
+          "report": "reports/1994-matsu-nomination-evidence-20261202.json",
+          "previous_value": "",
+          "corroboration_url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=31"
+        },
+        "gender": "女",
+        "gender_source": {
+          "value": "女",
+          "source_url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=9",
+          "source_sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "source_locator": "1994-01-05《馬祖日報》第二版，PDF第9页，中央「東引西線無戰事　未聞煙硝味」报道，直接明确陳鳳儀为当地首位女性候选人，并与陳杭輝竞争县议员。",
+          "secondary_source": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97267",
+          "source_report": "sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json",
+          "method": "contemporaneous_explicit_gender_official_results_identity_crosscheck",
+          "confidence": "contemporaneous_news_and_official_results",
+          "election_date": "1994-01-29",
+          "original_name": "陳鳳儀",
+          "ballot_number": 1,
+          "votes": 104
+        },
+        "incumbent_at_election": false,
+        "incumbent_source": {
+          "value": false,
+          "source_url": "https://www.mtcc.gov.tw/ch/content/7231?mcid=108570",
+          "secondary_source": "https://client.matsu.idv.tw/gov/council/meeting/LS_0102.pdf",
+          "chronology_source": "https://www.mtcc.gov.tw/ch/content/7228",
+          "source_locator": "臨時縣議會議員簡歷12人；臨時縣議會議事錄第一次定期大會席次表（印刷頁11）；議會簡介記載12名民選諮詢代表改聘。",
+          "election_date": "1994-01-29",
+          "method": "complete_term_roster_nonmatch",
+          "confidence": "official_roster_crosscheck",
+          "basis": "同縣候選人姓名未列在相互核對的12人臨時縣議會名錄；任期名錄推定，非投票日逐人任職證明。",
+          "original_name": "陳鳳儀",
+          "ballot_number": 1,
+          "votes": 104
+        },
+        "votes": 104,
+        "vote_share": 35.13513513513514,
+        "elected_official": false
+      }
+    ],
+    "nt215": {
+      "districts": [
+        {
+          "district": 1,
+          "scopeEqual": true,
+          "seatCount": 10,
+          "quota": 2,
+          "group": null,
+          "expectedQuota": 2
+        },
+        {
+          "district": 2,
+          "scopeEqual": true,
+          "seatCount": 8,
+          "quota": 2,
+          "group": null,
+          "expectedQuota": 2
+        },
+        {
+          "district": 3,
+          "scopeEqual": true,
+          "seatCount": 4,
+          "quota": 1,
+          "group": null,
+          "expectedQuota": 1
+        },
+        {
+          "district": 4,
+          "scopeEqual": true,
+          "seatCount": 5,
+          "quota": 1,
+          "group": null,
+          "expectedQuota": 1
+        },
+        {
+          "district": 5,
+          "scopeEqual": true,
+          "seatCount": 8,
+          "quota": 2,
+          "group": null,
+          "expectedQuota": 2
+        },
+        {
+          "district": 6,
+          "scopeEqual": true,
+          "seatCount": 1,
+          "quota": 0,
+          "group": {
+            "id": "2005:南投县:mountain",
+            "county": "南投县",
+            "electorate": "mountain",
+            "districts": [
+              6,
+              7
+            ],
+            "contestIds": [
+              "2005-council:南投县:mountain:第6选举区",
+              "2005-council:南投县:mountain:第7选举区"
+            ],
+            "reserved": 0,
+            "source": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL001122?date=20020821",
+            "method": "statutory"
+          },
+          "expectedQuota": 0
+        },
+        {
+          "district": 7,
+          "scopeEqual": true,
+          "seatCount": 1,
+          "quota": 0,
+          "group": {
+            "id": "2005:南投县:mountain",
+            "county": "南投县",
+            "electorate": "mountain",
+            "districts": [
+              6,
+              7
+            ],
+            "contestIds": [
+              "2005-council:南投县:mountain:第6选举区",
+              "2005-council:南投县:mountain:第7选举区"
+            ],
+            "reserved": 0,
+            "source": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL001122?date=20020821",
+            "method": "statutory"
+          },
+          "expectedQuota": 0
+        }
+      ],
+      "nonwinners": [
+        {
+          "district": 1,
+          "name_as_printed": "魏清彬",
+          "name_in_current_data": "魏清彬",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 1,
+          "name_as_printed": "吳正行",
+          "name_in_current_data": "吳正行",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 1,
+          "name_as_printed": "許孟晪",
+          "name_in_current_data": "許孟晪",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 2,
+          "name_as_printed": "李合元",
+          "name_in_current_data": "李合元",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 3,
+          "name_as_printed": "謝明謀",
+          "name_in_current_data": "謝明謀",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 5,
+          "name_as_printed": "廖志城",
+          "name_in_current_data": "廖志城",
+          "incumbent": true,
+          "elected": false
+        },
+        {
+          "district": 5,
+          "name_as_printed": "陳貴參",
+          "name_in_current_data": "陳貴叁",
+          "incumbent": true,
+          "elected": false
+        }
+      ],
+      "candidateIncumbents": 29,
+      "winnerIncumbents": 22,
+      "winners": [
+        {
+          "source": {
+            "district": 1,
+            "name": "張啟訓",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 6388
+          },
+          "actual": {
+            "name": "張啟訓",
+            "votes": 6388,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "吳棋祥",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 6287
+          },
+          "actual": {
+            "name": "吳棋祥",
+            "votes": 6287,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "宋懷琳",
+            "gender": "女",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 6250
+          },
+          "actual": {
+            "name": "宋懷琳",
+            "votes": 6250,
+            "gender": "女",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "賴燕雪",
+            "gender": "女",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 5943
+          },
+          "actual": {
+            "name": "賴燕雪",
+            "votes": 5943,
+            "gender": "女",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "莊文斌",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 5315
+          },
+          "actual": {
+            "name": "莊文斌",
+            "votes": 5315,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "李添興",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 4567
+          },
+          "actual": {
+            "name": "李添興",
+            "votes": 4567,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "林憶如",
+            "gender": "女",
+            "recommendation_as_printed": null,
+            "votes": 4500
+          },
+          "actual": {
+            "name": "林憶如",
+            "votes": 4500,
+            "gender": "女",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "曾芳春",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 4416
+          },
+          "actual": {
+            "name": "曾芳春",
+            "votes": 4416,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "游宏達",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 4169
+          },
+          "actual": {
+            "name": "游宏達",
+            "votes": 4169,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 1,
+            "name": "蔡明源",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 4118
+          },
+          "actual": {
+            "name": "蔡明源",
+            "votes": 4118,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "洪盛雄",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 6863
+          },
+          "actual": {
+            "name": "洪盛雄",
+            "votes": 6863,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "賴忠政",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 6710
+          },
+          "actual": {
+            "name": "賴忠政",
+            "votes": 6710,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "張永輝",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 5405
+          },
+          "actual": {
+            "name": "張永輝",
+            "votes": 5405,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "簡沛霖",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 5298
+          },
+          "actual": {
+            "name": "簡沛霖",
+            "votes": 5298,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "張經魁",
+            "gender": "男",
+            "recommendation_as_printed": "親民黨",
+            "votes": 5180
+          },
+          "actual": {
+            "name": "張經魁",
+            "votes": 5180,
+            "gender": "男",
+            "party": "親民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "林永鴻",
+            "gender": "男",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 5134
+          },
+          "actual": {
+            "name": "林永鴻",
+            "votes": 5134,
+            "gender": "男",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "黃秀女",
+            "gender": "女",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 4567
+          },
+          "actual": {
+            "name": "黃秀女",
+            "votes": 4567,
+            "gender": "女",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 2,
+            "name": "廖梓佑",
+            "gender": "女",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 3265
+          },
+          "actual": {
+            "name": "廖梓佑",
+            "votes": 3265,
+            "gender": "女",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 3,
+            "name": "陳錦倫",
+            "gender": "男",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 7213
+          },
+          "actual": {
+            "name": "陳錦倫",
+            "votes": 7213,
+            "gender": "男",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 3,
+            "name": "陳垂堂",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 7127
+          },
+          "actual": {
+            "name": "陳垂堂",
+            "votes": 7127,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 3,
+            "name": "李崇慶",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 7053
+          },
+          "actual": {
+            "name": "李崇慶",
+            "votes": 7053,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 3,
+            "name": "陳淑惠",
+            "gender": "女",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 3942
+          },
+          "actual": {
+            "name": "陳淑惠",
+            "votes": 3942,
+            "gender": "女",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "name": "林民政",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 8904
+          },
+          "actual": {
+            "name": "林民政",
+            "votes": 8904,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "name": "何勝豐",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 7736
+          },
+          "actual": {
+            "name": "何勝豐",
+            "votes": 7736,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "name": "蔡宜助",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 5591
+          },
+          "actual": {
+            "name": "蔡宜助",
+            "votes": 5591,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "name": "康誌合",
+            "gender": "男",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 4638
+          },
+          "actual": {
+            "name": "康誌合",
+            "votes": 4638,
+            "gender": "男",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 4,
+            "name": "許素霞",
+            "gender": "女",
+            "recommendation_as_printed": null,
+            "votes": 4341
+          },
+          "actual": {
+            "name": "許素霞",
+            "votes": 4341,
+            "gender": "女",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "戴世詮",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 6529
+          },
+          "actual": {
+            "name": "戴世詮",
+            "votes": 6529,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "李增全",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 5972
+          },
+          "actual": {
+            "name": "李增全",
+            "votes": 5972,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "潘一全",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 5873
+          },
+          "actual": {
+            "name": "潘一全",
+            "votes": 5873,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "周義雄",
+            "gender": "男",
+            "recommendation_as_printed": "親民黨",
+            "votes": 5872
+          },
+          "actual": {
+            "name": "周義雄",
+            "votes": 5872,
+            "gender": "男",
+            "party": "親民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "鄭文銅",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 5582
+          },
+          "actual": {
+            "name": "鄭文銅",
+            "votes": 5582,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "吳國昌",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 5578
+          },
+          "actual": {
+            "name": "吳國昌",
+            "votes": 5578,
+            "gender": "男",
+            "party": "無"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "許阿甘",
+            "gender": "女",
+            "recommendation_as_printed": "民主進步黨",
+            "votes": 2516
+          },
+          "actual": {
+            "name": "許阿甘",
+            "votes": 2516,
+            "gender": "女",
+            "party": "民主進步黨"
+          }
+        },
+        {
+          "source": {
+            "district": 5,
+            "name": "王彩雲",
+            "gender": "女",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 1679
+          },
+          "actual": {
+            "name": "王彩雲",
+            "votes": 1679,
+            "gender": "女",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 6,
+            "name": "松秋明",
+            "gender": "男",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 2817
+          },
+          "actual": {
+            "name": "松秋明",
+            "votes": 2817,
+            "gender": "男",
+            "party": "中國國民黨"
+          }
+        },
+        {
+          "source": {
+            "district": 7,
+            "name": "謝汪汕",
+            "gender": "男",
+            "recommendation_as_printed": null,
+            "votes": 3535
+          },
+          "actual": {
+            "name": "謝汪汕",
+            "votes": 3535,
+            "gender": "男",
+            "party": "無"
+          }
+        }
+      ]
+    },
+    "nt214Other50": [
+      {
+        "table": "3-7",
+        "row": 14,
+        "year": 1989,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+        "raw": [
+          259582,
+          204107,
+          196115,
+          7992
+        ],
+        "formal": [
+          259582,
+          204107,
+          196115,
+          7992
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 15,
+        "year": 1992,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-1992.json",
+        "raw": [
+          345373,
+          247094,
+          243346,
+          3748
+        ],
+        "formal": [
+          345373,
+          247094,
+          243346,
+          3748
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 16,
+        "year": 1995,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-1995.json",
+        "raw": [
+          355190,
+          223750,
+          221102,
+          2648
+        ],
+        "formal": [
+          355190,
+          223750,
+          221102,
+          2648
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 17,
+        "year": 1998,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-1998.json",
+        "raw": [
+          362368,
+          243625,
+          241112,
+          2513
+        ],
+        "formal": [
+          362368,
+          243625,
+          241112,
+          2513
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 18,
+        "year": 2001,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-2001.json",
+        "raw": [
+          371042,
+          249798,
+          247254,
+          2544
+        ],
+        "formal": [
+          371042,
+          249798,
+          247254,
+          2544
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 19,
+        "year": 2004,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-2004.json",
+        "raw": [
+          379609,
+          217403,
+          215726,
+          1677
+        ],
+        "formal": [
+          379609,
+          217403,
+          215726,
+          1677
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 20,
+        "year": 2008,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-2008.json",
+        "raw": [
+          385155,
+          206709,
+          203398,
+          3311
+        ],
+        "formal": [
+          385155,
+          206709,
+          203398,
+          3311
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 21,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          390987,
+          279523,
+          275014,
+          4509
+        ],
+        "formal": [
+          390987,
+          279523,
+          275014,
+          4509
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 22,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "南投市",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          79261,
+          59247,
+          58421,
+          826
+        ],
+        "formal": [
+          79261,
+          59247,
+          58421,
+          826
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 23,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "埔里鎮",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          63876,
+          44179,
+          43349,
+          830
+        ],
+        "formal": [
+          63876,
+          44179,
+          43349,
+          830
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 24,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "草屯鎮",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          76425,
+          56676,
+          55672,
+          1004
+        ],
+        "formal": [
+          76425,
+          56676,
+          55672,
+          1004
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 25,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "竹山鎮",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          45744,
+          32192,
+          31691,
+          501
+        ],
+        "formal": [
+          45744,
+          32192,
+          31691,
+          501
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 26,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "集集鎮",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          9414,
+          6720,
+          6629,
+          91
+        ],
+        "formal": [
+          9414,
+          6720,
+          6629,
+          91
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 27,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "名間鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          32370,
+          23689,
+          23391,
+          298
+        ],
+        "formal": [
+          32370,
+          23689,
+          23391,
+          298
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 28,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "鹿谷鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          15659,
+          10929,
+          10778,
+          151
+        ],
+        "formal": [
+          15659,
+          10929,
+          10778,
+          151
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 29,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "中寮鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          13257,
+          9194,
+          9027,
+          167
+        ],
+        "formal": [
+          13257,
+          9194,
+          9027,
+          167
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 30,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "魚池鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          13570,
+          9011,
+          8850,
+          161
+        ],
+        "formal": [
+          13570,
+          9011,
+          8850,
+          161
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 31,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "國姓鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          16681,
+          11197,
+          10984,
+          213
+        ],
+        "formal": [
+          16681,
+          11197,
+          10984,
+          213
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 32,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "水里鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          15853,
+          10751,
+          10587,
+          164
+        ],
+        "formal": [
+          15853,
+          10751,
+          10587,
+          164
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 33,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "信義鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          6112,
+          4021,
+          3958,
+          63
+        ],
+        "formal": [
+          6112,
+          4021,
+          3958,
+          63
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 34,
+        "year": 2012,
+        "office": "legislative",
+        "nature": "regular",
+        "town": "仁愛鄉",
+        "path": "assets/history-legislative-turnout-2012.json",
+        "raw": [
+          2765,
+          1717,
+          1677,
+          40
+        ],
+        "formal": [
+          2765,
+          1717,
+          1677,
+          40
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 35,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": null,
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          205390,
+          76132,
+          75692,
+          440
+        ],
+        "formal": [
+          205390,
+          76132,
+          75692,
+          440
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 37,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "南投市",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          80402,
+          31155,
+          30966,
+          189
+        ],
+        "formal": [
+          80402,
+          31155,
+          30966,
+          189
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 38,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "名間鄉",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          32598,
+          12617,
+          12534,
+          83
+        ],
+        "formal": [
+          32598,
+          12617,
+          12534,
+          83
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 39,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "集集鎮",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          9389,
+          3656,
+          3632,
+          24
+        ],
+        "formal": [
+          9389,
+          3656,
+          3632,
+          24
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 40,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "竹山鎮",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          45765,
+          15903,
+          15818,
+          85
+        ],
+        "formal": [
+          45765,
+          15903,
+          15818,
+          85
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 41,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "鹿谷鄉",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          15766,
+          5537,
+          5520,
+          17
+        ],
+        "formal": [
+          15766,
+          5537,
+          5520,
+          17
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 42,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "水里鄉",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          15417,
+          5339,
+          5310,
+          29
+        ],
+        "formal": [
+          15417,
+          5339,
+          5310,
+          29
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-7",
+        "row": 43,
+        "year": 2015,
+        "office": "legislative",
+        "nature": "by-election",
+        "town": "信義鄉",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          6053,
+          1925,
+          1912,
+          13
+        ],
+        "formal": [
+          6053,
+          1925,
+          1912,
+          13
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 22,
+        "year": 1989,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+        "raw": [
+          343186,
+          275278,
+          269317,
+          5961
+        ],
+        "formal": [
+          343186,
+          275278,
+          269317,
+          5961
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 23,
+        "year": 1993,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-1993.json",
+        "raw": [
+          359172,
+          244133,
+          240985,
+          3148
+        ],
+        "formal": [
+          359172,
+          244133,
+          240985,
+          3148
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 24,
+        "year": 1997,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-1997.json",
+        "raw": [
+          373740,
+          251405,
+          248970,
+          2435
+        ],
+        "formal": [
+          373740,
+          251405,
+          248970,
+          2435
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 25,
+        "year": 2001,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-2001.json",
+        "raw": [
+          386973,
+          260502,
+          257243,
+          3259
+        ],
+        "formal": [
+          386973,
+          260502,
+          257243,
+          3259
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 26,
+        "year": 2005,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-2005.json",
+        "raw": [
+          398903,
+          281147,
+          275344,
+          5803
+        ],
+        "formal": [
+          398903,
+          281147,
+          275344,
+          5803
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 27,
+        "year": 2009,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-2009.json",
+        "raw": [
+          408006,
+          276424,
+          269217,
+          7207
+        ],
+        "formal": [
+          408006,
+          276424,
+          269217,
+          7207
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 28,
+        "year": 2014,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-2014.json",
+        "raw": [
+          414091,
+          302736,
+          293080,
+          9656
+        ],
+        "formal": [
+          414091,
+          302736,
+          293080,
+          9656
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 29,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": null,
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          413222,
+          300608,
+          292845,
+          7763
+        ],
+        "formal": [
+          413222,
+          300608,
+          292845,
+          7763
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 30,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "南投市",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          81532,
+          58678,
+          57350,
+          1328
+        ],
+        "formal": [
+          81532,
+          58678,
+          57350,
+          1328
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 31,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "埔里鎮",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          66384,
+          46445,
+          45144,
+          1301
+        ],
+        "formal": [
+          66384,
+          46445,
+          45144,
+          1301
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 32,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "草屯鎮",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          80078,
+          56435,
+          55356,
+          1079
+        ],
+        "formal": [
+          80078,
+          56435,
+          55356,
+          1079
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 33,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "竹山鎮",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          45532,
+          32014,
+          31122,
+          892
+        ],
+        "formal": [
+          45532,
+          32014,
+          31122,
+          892
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 34,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "集集鎮",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          9331,
+          7156,
+          6956,
+          200
+        ],
+        "formal": [
+          9331,
+          7156,
+          6956,
+          200
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 35,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "名間鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          32334,
+          24614,
+          23832,
+          782
+        ],
+        "formal": [
+          32334,
+          24614,
+          23832,
+          782
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 36,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "鹿谷鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          15538,
+          11580,
+          11252,
+          328
+        ],
+        "formal": [
+          15538,
+          11580,
+          11252,
+          328
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 37,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "中寮鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          12803,
+          10146,
+          9871,
+          275
+        ],
+        "formal": [
+          12803,
+          10146,
+          9871,
+          275
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 38,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "魚池鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          13548,
+          10201,
+          9871,
+          330
+        ],
+        "formal": [
+          13548,
+          10201,
+          9871,
+          330
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 39,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "國姓鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          16169,
+          12294,
+          11951,
+          343
+        ],
+        "formal": [
+          16169,
+          12294,
+          11951,
+          343
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 40,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "水里鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          15013,
+          11253,
+          10905,
+          348
+        ],
+        "formal": [
+          15013,
+          11253,
+          10905,
+          348
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 41,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "信義鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          12837,
+          10084,
+          9760,
+          324
+        ],
+        "formal": [
+          12837,
+          10084,
+          9760,
+          324
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-8",
+        "row": 42,
+        "year": 2018,
+        "office": "mayor",
+        "nature": "regular",
+        "town": "仁愛鄉",
+        "path": "assets/history-local-2018.json",
+        "raw": [
+          12123,
+          9708,
+          9475,
+          233
+        ],
+        "formal": [
+          12123,
+          9708,
+          9475,
+          233
+        ],
+        "equal": true
+      },
+      {
+        "table": "3-11",
+        "row": 25,
+        "year": 2011,
+        "office": "township",
+        "nature": "by-election",
+        "town": "草屯鎮",
+        "path": "assets/history-by-elections.json",
+        "raw": [
+          76214,
+          34810,
+          34566,
+          244
+        ],
+        "formal": [
+          76214,
+          34810,
+          34566,
+          244
+        ],
+        "equal": true
+      }
+    ],
+    "localRuntimePins": {
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "assets/history-local-1994-council.json": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+      "assets/history-local-council-supplement.json": "72966e76bb558091e8b66207282441490ded1db7",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "sources/history-1994-changhua-council-profile.json": "d07b737646194d1725ddc0567ede9e6e4e1d4f5b",
+      "assets/history-local-1994.json": "41960b454cea19a88e44326d0690c8b8212ad149",
+      "assets/history-local-1998.json": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "assets/history-local-2002.json": "9c25813d230886641d87b3914c833bc3b3d6869b",
+      "history-jianshi-recount.js": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d",
+      "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "assets/history-local-2005.json": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "assets/history-local-2006.json": "35bd84ceb3f0b5331b5856e4a0431bf2876d4083"
+    }
+  },
+  "generatedQueue": {
+    "coreBlob": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+    "remainingByResearch": {
+      "160": [
+        {
+          "taskId": "113322691b9c6a818f10975d",
+          "year": 1990,
+          "office": "township",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "265181fc18d6e0de48d8d4fa",
+          "year": 1990,
+          "office": "township",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "719d920e5bbda1c5c716975d",
+          "year": 1990,
+          "office": "township",
+          "field": "source_verification",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "72b4a0590c92bb9f4d2d05b6",
+          "year": 1990,
+          "office": "township",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "新北市／台北县",
+          "district": "",
+          "auditStatus": "unverified"
+        }
+      ],
+      "212": [
+        {
+          "taskId": "0f283554959af5ba89158bd3",
+          "year": 1994,
+          "office": "council",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第3选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "220dbcc17d6717eb5d16a68a",
+          "year": 1994,
+          "office": "council",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第2选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "2689d4e451febf7eedd12952",
+          "year": 1994,
+          "office": "council",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第1选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "281aeefa1bdd7f3b80bad70e",
+          "year": 1994,
+          "office": "council",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第2选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "6b4568f7ed4f0b48f4f6c2bc",
+          "year": 1994,
+          "office": "council",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第1选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "7ccc38fa6ce5f6bb6f5d2b50",
+          "year": 1994,
+          "office": "council",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第3选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "a7ed49f6d1e3da8a4b31b64c",
+          "year": 1994,
+          "office": "council",
+          "field": "source_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "aa51c37fb5df284395e61cb2",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_statistics",
+          "level": "town",
+          "county": "连江县",
+          "district": "第2选举区",
+          "auditStatus": "partial"
+        },
+        {
+          "taskId": "b3c5ce8396863f24b8577484",
+          "year": 1994,
+          "office": "council",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "c27a9666c8661860a6a5042d",
+          "year": 1994,
+          "office": "council",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第4选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "c9505df1960b43c360a00479",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_statistics",
+          "level": "town",
+          "county": "连江县",
+          "district": "第3选举区",
+          "auditStatus": "partial"
+        },
+        {
+          "taskId": "cd3398817b16bc43ae5c74dd",
+          "year": 1994,
+          "office": "council",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "第4选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "e220eb192ca5cdee7beea7fd",
+          "year": 1994,
+          "office": "council",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "f80c1980644b9b34c4acd3a1",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_statistics",
+          "level": "town",
+          "county": "连江县",
+          "district": "第4选举区",
+          "auditStatus": "partial"
+        },
+        {
+          "taskId": "fe8a4c3fa970abedda4d21f1",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_statistics",
+          "level": "town",
+          "county": "连江县",
+          "district": "第1选举区",
+          "auditStatus": "partial"
+        },
+        {
+          "taskId": "277ea5a4f31d3bcfd82f4ce5",
+          "year": 1994,
+          "office": "township",
+          "field": "party",
+          "level": "candidate",
+          "county": "连江县",
+          "district": "莒光乡",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "3203b87e3e501f8cb7363d30",
+          "year": 1994,
+          "office": "township",
+          "field": "source_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "79497125258971d416d168b3",
+          "year": 1994,
+          "office": "township",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "莒光乡",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "95c9d7c6c9da344364756ed3",
+          "year": 1994,
+          "office": "township",
+          "field": "ballots_cast",
+          "level": "contest",
+          "county": "连江县",
+          "district": "南竿乡",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "af93d5e89af49fc102d2e97f",
+          "year": 1994,
+          "office": "township",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "d4029a500b7c4ab96f520306",
+          "year": 1994,
+          "office": "township",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "南竿乡",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "d5c5e736eee462125e0f55aa",
+          "year": 1994,
+          "office": "township",
+          "field": "invalid_votes",
+          "level": "contest",
+          "county": "连江县",
+          "district": "莒光乡",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "f99d75a70791cc07ba3f62af",
+          "year": 1994,
+          "office": "township",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "连江县",
+          "district": "",
+          "auditStatus": "unverified"
+        }
+      ],
+      "213": [
+        {
+          "taskId": "11202ed1262ed3e1c7c0ec76",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第5选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "18ce8a23389d632c89c9c39b",
+          "year": 1994,
+          "office": "council",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "4993a72702de6cc84bb817f1",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第2选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "5ee659309d047c918ca6671c",
+          "year": 1994,
+          "office": "council",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "69fe0161eaee6449ee6ae5ca",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第1选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "6e5571a22bd0cd7da512b47e",
+          "year": 1994,
+          "office": "council",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "73f8e3f41f88e815d9d1588d",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第6选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "81b6ea9a071f480117ebd70c",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第4选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "9bced1aa99d203084f46d333",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第3选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "d8520f1d0f05c134797232b1",
+          "year": 1994,
+          "office": "council",
+          "field": "council_town_returns",
+          "level": "contest",
+          "county": "南投县",
+          "district": "第7选举区",
+          "auditStatus": "missing"
+        },
+        {
+          "taskId": "f41bafcbfc7c67562bc5f5b8",
+          "year": 1994,
+          "office": "council",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "e0a2cbaffe013d094aeac281",
+          "year": 1990,
+          "office": "council",
+          "field": "source_conflict",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "conflict"
+        },
+        {
+          "taskId": "588571a117c7ddfb2ae473d9",
+          "year": 1990,
+          "office": "council",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "82607cccc212eeb500eb2385",
+          "year": 1990,
+          "office": "council",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "82a437feaf6936854957ad06",
+          "year": 1990,
+          "office": "council",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "e797951f8a7565425fb69b4c",
+          "year": 1990,
+          "office": "council",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        }
+      ],
+      "214": [
+        {
+          "taskId": "467f1b86fc927dc063c9c78a",
+          "year": 1989,
+          "office": "legislative",
+          "field": "town_returns",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "9d4c1e82f535b63fad0452a6",
+          "year": 1989,
+          "office": "legislative",
+          "field": "turnout",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "036ff5a04ce62e24b04b634e",
+          "year": 1989,
+          "office": "legislative",
+          "field": "elected",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "3298057d17ecead11ab2642c",
+          "year": 1989,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "354843fabef3145dd675b33a",
+          "year": 1989,
+          "office": "legislative",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "56a643e34d201ed7e51046c3",
+          "year": 1989,
+          "office": "legislative",
+          "field": "party",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "7195fea8161bb91e80b64551",
+          "year": 1989,
+          "office": "legislative",
+          "field": "elected",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "73f76a819ec853d2f0a323e7",
+          "year": 1989,
+          "office": "legislative",
+          "field": "county_returns",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "80d1a3eaa4d5221823b11218",
+          "year": 1989,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "a67cc8b8fcdbeeb03cd5c0e5",
+          "year": 1989,
+          "office": "legislative",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "d67d4d481416a639d9f00e27",
+          "year": 1989,
+          "office": "legislative",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "de72c53097d67935684bf6f0",
+          "year": 1989,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "43af4e49a9ad7a3c6e5d9393",
+          "year": 1989,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "4caa06343c112eac5e403a1b",
+          "year": 1989,
+          "office": "mayor",
+          "field": "independent_roster",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "d7499d4a951bae6a891525ee",
+          "year": 1989,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "f7262a20271e62f13469e03d",
+          "year": 1989,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "0957446e622aa7d3f72a7096",
+          "year": 1992,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "5af76de18002f545ff783ae9",
+          "year": 1992,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "94f1899666c6d72719c845bf",
+          "year": 1992,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "01f685b8c3853002c83c037b",
+          "year": 1994,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "1afc8adac20efd5dd8693842",
+          "year": 1994,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "1b147b1abb400d06009ac19f",
+          "year": 1994,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "03eb9cbfa3ca3c50ac48ed75",
+          "year": 1995,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "731842c06c36ff68bc71e014",
+          "year": 1995,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "f1fb3ebe05523c43d5544fa4",
+          "year": 1995,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "9ba9a06712d9a6cf1a6f7036",
+          "year": 1998,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "c2aaed538c70acfea08e3005",
+          "year": 1998,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "ebffb8346cf90c993c62dcb2",
+          "year": 1998,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "5ad32d294c49ce50415a7321",
+          "year": 1998,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "665a474ad1945f9b8d667b79",
+          "year": 1998,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "e9f3dd7f27f0d435e0d0139a",
+          "year": 1998,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "3fd051f63131f65215f47401",
+          "year": 2001,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "459e82ce3539adadae102598",
+          "year": 2001,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "815b4cff0c5e1c10ca063809",
+          "year": 2001,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "304516ba3788af89f8e46118",
+          "year": 2002,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "bc426ebb9e5387c578b5bcd4",
+          "year": 2002,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "dc497347bfcf01ac894153df",
+          "year": 2002,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "8c9413a14e8a90cacb339206",
+          "year": 2004,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "98c6d148233d6c5e99020e9e",
+          "year": 2004,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "e0555b62f9fd5b66bbe2d252",
+          "year": 2004,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "056abdc961703334999bfa16",
+          "year": 2006,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "652aef5d83a4260d10acf5f5",
+          "year": 2006,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "d0507b3563f957afb9d846c1",
+          "year": 2006,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "34e176093c2930a670db910d",
+          "year": 2008,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "5430ed66c2deeada5a99046a",
+          "year": 2008,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "a2e605a296fbf613730aee50",
+          "year": 2008,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "0f10ad88f921c3cd52932bd8",
+          "year": 2010,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "7d88e809d112d6723c2965aa",
+          "year": 2010,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "18d5a3eaa8f313d2b9800abe",
+          "year": 2012,
+          "office": "legislative",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "c48a8280f8dff6401e90012f",
+          "year": 2012,
+          "office": "legislative",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "e6a41c1f708ca43e7ae68f60",
+          "year": 2012,
+          "office": "legislative",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "1866914472e3f1050dc7c17c",
+          "year": 2014,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "70946483cb4d0ae873880f98",
+          "year": 2014,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "ab50754fb808505bc1fcf6f3",
+          "year": 2014,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "9607a3f1f9e4ac0d0633180c",
+          "year": 2018,
+          "office": "mayor",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "b56eeb5e00f0661aacee9e4d",
+          "year": 2018,
+          "office": "mayor",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "ff968d6618ec311c7acc8fe1",
+          "year": 2018,
+          "office": "mayor",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "9bd10340f8fc4903dd7bdcb4",
+          "year": 1989,
+          "office": "legislative",
+          "field": "gender",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "ae4687b9b69a64b139ba8ad3",
+          "year": 1989,
+          "office": "legislative",
+          "field": "incumbent_at_election",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        }
+      ],
+      "215": [
+        {
+          "taskId": "26bb203ffa1599411cad1cbc",
+          "year": 2006,
+          "office": "council",
+          "field": "boundary_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "4a22afe9398dd5bce685df69",
+          "year": 2006,
+          "office": "council",
+          "field": "geography_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        },
+        {
+          "taskId": "c55dab198d167eea4b06a7ae",
+          "year": 2006,
+          "office": "council",
+          "field": "source_verification",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "auditStatus": "unverified"
+        }
+      ]
+    },
+    "uniqueRetainedKeys": [
+      "113322691b9c6a818f10975d",
+      "265181fc18d6e0de48d8d4fa",
+      "719d920e5bbda1c5c716975d",
+      "72b4a0590c92bb9f4d2d05b6",
+      "0f283554959af5ba89158bd3",
+      "220dbcc17d6717eb5d16a68a",
+      "2689d4e451febf7eedd12952",
+      "281aeefa1bdd7f3b80bad70e",
+      "6b4568f7ed4f0b48f4f6c2bc",
+      "7ccc38fa6ce5f6bb6f5d2b50",
+      "a7ed49f6d1e3da8a4b31b64c",
+      "aa51c37fb5df284395e61cb2",
+      "b3c5ce8396863f24b8577484",
+      "c27a9666c8661860a6a5042d",
+      "c9505df1960b43c360a00479",
+      "cd3398817b16bc43ae5c74dd",
+      "e220eb192ca5cdee7beea7fd",
+      "f80c1980644b9b34c4acd3a1",
+      "fe8a4c3fa970abedda4d21f1",
+      "277ea5a4f31d3bcfd82f4ce5",
+      "3203b87e3e501f8cb7363d30",
+      "79497125258971d416d168b3",
+      "95c9d7c6c9da344364756ed3",
+      "af93d5e89af49fc102d2e97f",
+      "d4029a500b7c4ab96f520306",
+      "d5c5e736eee462125e0f55aa",
+      "f99d75a70791cc07ba3f62af",
+      "11202ed1262ed3e1c7c0ec76",
+      "18ce8a23389d632c89c9c39b",
+      "4993a72702de6cc84bb817f1",
+      "5ee659309d047c918ca6671c",
+      "69fe0161eaee6449ee6ae5ca",
+      "6e5571a22bd0cd7da512b47e",
+      "73f8e3f41f88e815d9d1588d",
+      "81b6ea9a071f480117ebd70c",
+      "9bced1aa99d203084f46d333",
+      "d8520f1d0f05c134797232b1",
+      "f41bafcbfc7c67562bc5f5b8",
+      "e0a2cbaffe013d094aeac281",
+      "588571a117c7ddfb2ae473d9",
+      "82607cccc212eeb500eb2385",
+      "82a437feaf6936854957ad06",
+      "e797951f8a7565425fb69b4c",
+      "467f1b86fc927dc063c9c78a",
+      "9d4c1e82f535b63fad0452a6",
+      "036ff5a04ce62e24b04b634e",
+      "3298057d17ecead11ab2642c",
+      "354843fabef3145dd675b33a",
+      "56a643e34d201ed7e51046c3",
+      "7195fea8161bb91e80b64551",
+      "73f76a819ec853d2f0a323e7",
+      "80d1a3eaa4d5221823b11218",
+      "a67cc8b8fcdbeeb03cd5c0e5",
+      "d67d4d481416a639d9f00e27",
+      "de72c53097d67935684bf6f0",
+      "43af4e49a9ad7a3c6e5d9393",
+      "4caa06343c112eac5e403a1b",
+      "d7499d4a951bae6a891525ee",
+      "f7262a20271e62f13469e03d",
+      "0957446e622aa7d3f72a7096",
+      "5af76de18002f545ff783ae9",
+      "94f1899666c6d72719c845bf",
+      "01f685b8c3853002c83c037b",
+      "1afc8adac20efd5dd8693842",
+      "1b147b1abb400d06009ac19f",
+      "03eb9cbfa3ca3c50ac48ed75",
+      "731842c06c36ff68bc71e014",
+      "f1fb3ebe05523c43d5544fa4",
+      "9ba9a06712d9a6cf1a6f7036",
+      "c2aaed538c70acfea08e3005",
+      "ebffb8346cf90c993c62dcb2",
+      "5ad32d294c49ce50415a7321",
+      "665a474ad1945f9b8d667b79",
+      "e9f3dd7f27f0d435e0d0139a",
+      "3fd051f63131f65215f47401",
+      "459e82ce3539adadae102598",
+      "815b4cff0c5e1c10ca063809",
+      "304516ba3788af89f8e46118",
+      "bc426ebb9e5387c578b5bcd4",
+      "dc497347bfcf01ac894153df",
+      "8c9413a14e8a90cacb339206",
+      "98c6d148233d6c5e99020e9e",
+      "e0555b62f9fd5b66bbe2d252",
+      "056abdc961703334999bfa16",
+      "652aef5d83a4260d10acf5f5",
+      "d0507b3563f957afb9d846c1",
+      "34e176093c2930a670db910d",
+      "5430ed66c2deeada5a99046a",
+      "a2e605a296fbf613730aee50",
+      "0f10ad88f921c3cd52932bd8",
+      "7d88e809d112d6723c2965aa",
+      "18d5a3eaa8f313d2b9800abe",
+      "c48a8280f8dff6401e90012f",
+      "e6a41c1f708ca43e7ae68f60",
+      "1866914472e3f1050dc7c17c",
+      "70946483cb4d0ae873880f98",
+      "ab50754fb808505bc1fcf6f3",
+      "9607a3f1f9e4ac0d0633180c",
+      "b56eeb5e00f0661aacee9e4d",
+      "ff968d6618ec311c7acc8fe1",
+      "9bd10340f8fc4903dd7bdcb4",
+      "ae4687b9b69a64b139ba8ad3",
+      "26bb203ffa1599411cad1cbc",
+      "4a22afe9398dd5bce685df69",
+      "c55dab198d167eea4b06a7ae"
+    ],
+    "byElectionBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "nt214CheckedByElectionScopeKeys": [],
+    "notes": "2015-02-07 legislative and 2011-01-08 township checked by-election records have no current by-election core task. No village or all-source completion inferred. #212 old independent roster/gender IDs no longer current; current source/gender/identity evidence belongs later separate replays, only actual current keys retained."
+  },
+  "classification": {
+    "160": "Formerly adopted #968 119 formal statistics fields; 29 towns plus county; old 78 candidate votes unchanged, no map; recommendation, incumbent, 4 unclear names, geography/boundary/source unresolved.",
+    "212": "Formerly adopted #211 plus qualification supplemental archive; 4 denominators and 9 formal winner votes, 15 candidate names/numbers, 4 chiefs preliminary names. Qualification evidence does not establish full official losing results or ballot counts; Chen Fengyi gender and Chen Shujian incumbent resolved by later different evidence; Wang Dajie recommendation remains null.",
+    "213": "Formerly adopted #216 county profiles 7 missing formal county statistics; original 1990 elected sex aggregate conflict remains; 1994 7 districts independently supplemented later, not allocated via county totals. Current script changed only adding explicit guarded later 19 non-elected male adjudications; not counted in this PR.",
+    "214": "Formerly adopted #216 four 1989 Nantou mayor county statistics; 50 other preexisting groups 200 values independently checked. Original 1995 date variant retained, no vote/date overwrite. Source-verification tasks held.",
+    "215": "Previously adopted evidence: 7 district written scope and quota values were already formal, 37 winners/18 named recommendations match; 7 named nonwinners confirm incumbency; no new quota or fields. 19 unprinted recommendations no inference, alias variant retained, legal geometry unverified."
+  },
+  "limits": [
+    "Historical ingestion and current verified adoption recorded, no duplicate vote/candidate/stats/map increment or newly adopted unimplemented data. Each research PR closure already historical; current draft no action to close/freeze.",
+    "PDF scanned original hashes exact; prior visual transcription/closure comments and current raw/runtime field checks; no fresh full visual OCR asserted. 1994 elected roll embedded text fresh read.",
+    "Official published direct bytes 50/50 exactly match pinned baseline. Runtime module actual replay (JS) with explicit original files; this is not an independent full browser UI or full formal CI rerun.",
+    "No refs or ledger changed; draft requires next candidate generated queue re-pins and coverage compatibility as appropriate."
+  ]
+}

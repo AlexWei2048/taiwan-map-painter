@@ -1,0 +1,4554 @@
+{
+  "schemaVersion": 1,
+  "scope": "Detached next candidate 117 existing receipt scopes and five historical drafts compatibility; not publication or generated final ledger",
+  "base": {
+    "head": "6f40e87971dba263205f67969a39a8c208dd9307",
+    "tree": "5a23d9ec1d821e50a0e687d7354222a5d9cc97df"
+  },
+  "candidate": "e621842aef2bba01f181610b571a59618ca7cd75",
+  "candidateTree": "d18874e691e704ca78e83b5b5d6c0d5c4f5d430b",
+  "baselineLedger": "ecb8a71a8bf3128d236b262d5b3dee2369ea1507",
+  "counts": {
+    "old": 312,
+    "valid": 148,
+    "affected": 117,
+    "untouched": 31,
+    "staleHeld": 164,
+    "newHistoricalDrafts": 5,
+    "afterIfGenerated": 317
+  },
+  "affected": [
+    {
+      "number": 347,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 564,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 346,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 168,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 518,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 522,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 530,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 563,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 568,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 181,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 285,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 287,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 288,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 290,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 185,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 217,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 218,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 219,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 220,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 222,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 223,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 224,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 226,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 227,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 228,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 229,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 230,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 148,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 281,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 282,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 283,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 284,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 291,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 292,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 134,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 136,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 138,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 140,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 141,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 143,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 145,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 146,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 150,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 151,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 152,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 153,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 197,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 357,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 340,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 341,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 342,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 415,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 416,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 158,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 122,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 129,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+          "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 772,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "4513ba129a007423866cc8c35bf320e717233377",
+          "new": "87ae121a386f980eb5b41338a098407830ce19e4",
+          "beforeExact": true
+        },
+        {
+          "path": "history-villages.js",
+          "old": "e3224774156bf2c8444138dbade2c365fb3b4afc",
+          "new": "bf9890fbfcb7839f40117eee79d28065ee097e0e",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 823,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "4513ba129a007423866cc8c35bf320e717233377",
+          "new": "87ae121a386f980eb5b41338a098407830ce19e4",
+          "beforeExact": true
+        },
+        {
+          "path": "history-villages.js",
+          "old": "e3224774156bf2c8444138dbade2c365fb3b4afc",
+          "new": "bf9890fbfcb7839f40117eee79d28065ee097e0e",
+          "beforeExact": true
+        }
+      ]
+    },
+    {
+      "number": 807,
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "4513ba129a007423866cc8c35bf320e717233377",
+          "new": "87ae121a386f980eb5b41338a098407830ce19e4",
+          "beforeExact": true
+        },
+        {
+          "path": "history-villages.js",
+          "old": "e3224774156bf2c8444138dbade2c365fb3b4afc",
+          "new": "bf9890fbfcb7839f40117eee79d28065ee097e0e",
+          "beforeExact": true
+        }
+      ]
+    }
+  ],
+  "untouched": [
+    199,
+    323,
+    371,
+    572,
+    615,
+    619,
+    620,
+    624,
+    627,
+    887,
+    350,
+    600,
+    104,
+    203,
+    278,
+    249,
+    336,
+    313,
+    319,
+    320,
+    412,
+    445,
+    441,
+    358,
+    361,
+    363,
+    155,
+    156,
+    97,
+    102,
+    116
+  ],
+  "staleHeld": [
+    86,
+    87,
+    88,
+    108,
+    112,
+    121,
+    124,
+    125,
+    127,
+    131,
+    147,
+    154,
+    159,
+    161,
+    164,
+    165,
+    166,
+    167,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    182,
+    184,
+    189,
+    190,
+    192,
+    286,
+    293,
+    294,
+    297,
+    298,
+    301,
+    310,
+    314,
+    335,
+    337,
+    338,
+    339,
+    343,
+    344,
+    345,
+    362,
+    365,
+    377,
+    379,
+    383,
+    389,
+    390,
+    391,
+    396,
+    400,
+    403,
+    406,
+    409,
+    410,
+    411,
+    413,
+    414,
+    418,
+    419,
+    436,
+    453,
+    454,
+    456,
+    459,
+    461,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    551,
+    552,
+    553,
+    557,
+    560,
+    569,
+    570,
+    571,
+    576,
+    604,
+    605,
+    606,
+    614,
+    622,
+    632,
+    637,
+    638,
+    639,
+    641,
+    642,
+    655,
+    761,
+    777,
+    786,
+    790,
+    798,
+    803,
+    806,
+    811,
+    814,
+    815,
+    816,
+    817,
+    820,
+    822,
+    824,
+    825,
+    826,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    841,
+    842,
+    843,
+    844,
+    845,
+    847,
+    848,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    864,
+    865,
+    868,
+    869,
+    871,
+    873,
+    882,
+    883,
+    889,
+    899,
+    303,
+    306,
+    352,
+    582,
+    308,
+    420
+  ],
+  "oldAffectedPinMismatch": [],
+  "staleNewPinCoincidenceCount": 0,
+  "actualRuntime": {
+    "historical": {
+      "runs": [
+        {
+          "office": "national-assembly",
+          "year": 1991,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "governor",
+          "year": 1994,
+          "equal": true,
+          "changed": [],
+          "status": "core"
+        },
+        {
+          "office": "provincial-council",
+          "year": 1994,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "national-assembly",
+          "year": 1996,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "provincial-council",
+          "year": 1989,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "mayor",
+          "year": 1989,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "township",
+          "year": 1990,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "council",
+          "year": 1990,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "legislative",
+          "year": 1989,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        },
+        {
+          "office": "council",
+          "year": 1989,
+          "equal": true,
+          "changed": [],
+          "status": "conflict"
+        }
+      ],
+      "oldPins": {
+        "history-coverage.js": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+        "sources/history-expansion/national-assembly-taipei-1991-official.json": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+        "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+        "reports/history-expansion-national-assembly-1991-roster-inventory.json": "97146f419f5bdb14da3c5f088b8189696529463f",
+        "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+        "sources/history-expansion/national-assembly-1991-list-text-review.json": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+        "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json": "586cf49095a9539633e162c6a498a216eb6d8255",
+        "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+        "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+        "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+        "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json": "766509a8f05f07b75c7313e869ef5753357e4422",
+        "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+        "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json": "451c040ebfdccc690337842871951ff9e421f10e",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+        "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json": "db1b77079b91eed686ea785078290cbca0187053",
+        "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json": "bcf296b3144af580870610347420464edc458024",
+        "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+        "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+        "sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json": "8b7b5ea171da5a704819870f9d911528336161db",
+        "sources/history-expansion/national-assembly-1991-city-winner-review.json": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+        "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+        "sources/history-expansion/national-assembly-1991-central-winner-review.json": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+        "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json": "d92da09a962af202f783d67a7f7703e03440a097",
+        "sources/history-expansion/national-assembly-1991-south-winner-review.json": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+        "sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+        "reports/research-handoffs/20261223-lienchiang1991-original-winners.json": "78962a1f158c0b5087501c51a0900cb2971eada8",
+        "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+        "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+        "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json": "1170a05c2235914de3d967a3c8b17d4511053b89",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+        "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+        "history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+        "assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274",
+        "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+        "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+        "reports/history-expansion-governor-1994-nccu-direct-integration.json": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b",
+        "history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+        "assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+        "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json": "5754e2a8264e44cf510f7cb789ca853e856a6d33",
+        "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json": "a15b905698f7956766415d243c9ed8b29359c5f5",
+        "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json": "2f925d8906f2ec29415ecf06571811561d37465c",
+        "assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+        "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+        "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json": "594250745800ca522adf286ca22e2d662b6136a0",
+        "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json": "608729707d5082508361881690826094b25cfd4c",
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+        "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+        "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+        "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+        "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+        "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+        "history-assembly-1996.js": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+        "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+        "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+        "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+        "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+        "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+        "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+        "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+        "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+        "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+        "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+        "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+        "reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+        "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+        "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json": "49f06a4c96cc387a483f6f7499e2ced54ebaa088",
+        "reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json": "7ffba001b3f33326d8f8a6675fe9e4ac7770313e",
+        "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+        "sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0",
+        "sources/history-expansion/early-election-aggregate-staging.json": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984",
+        "sources/history-expansion/provincial-council-yilan-1989-1998-official.json": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e",
+        "sources/history-expansion/provincial-council-kaohsiung-1989-official.json": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35",
+        "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+        "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c",
+        "sources/history-expansion/provincial-council-taipei-1989-official.json": "982a3da7fc0ce38eec77575a20346f482e1bfbdb",
+        "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json": "98ee71a875d5d96ee8100db203af1adfb2b74c59",
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+        "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+        "history-early-seat-map.js": "6c2fd7b02b247dfc849250cf58432b11192195cf",
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+        "sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+        "sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+        "sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+        "sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+        "sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+        "sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+        "sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+        "sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+        "sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+        "sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+        "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+        "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+        "sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+        "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+        "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+        "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+        "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+        "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+        "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+        "sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+        "sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+        "sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919",
+        "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+        "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+        "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+        "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+        "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+        "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+        "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+        "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+        "sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+        "sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+        "sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+        "sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+        "sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+        "sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+        "sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+        "sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+        "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+        "sources/history-expansion/research/1989-taipei-city-council/evidence.json": "f91fbda4070452b310257295bcb533721e11ddc5",
+        "sources/history-expansion/kaohsiung-city-1989-independent-roster.json": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e"
+      },
+      "newPins": {
+        "history-coverage.js": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json": "d7c4bf88c55eac0503fc4cbbe21f633b7348a4e6",
+        "sources/history-expansion/national-assembly-yilan-1991-1996-official.json": "6ab93dd92f910000d9481ea68ffa4664bbd270d1",
+        "sources/history-expansion/national-assembly-taipei-1991-official.json": "5aa047f75e035523aa0a100491b729dbafd63ed0",
+        "sources/history-expansion/national-assembly-kaohsiung-1991-official.json": "b3ce7bad242f58226f8659192e7842e0fc5f2093",
+        "sources/history-expansion/national-assembly-1991-1996-regional-scope-crosswalk.json": "e8d78daabbcb700b85f8e2daf4835d0218dfb97b",
+        "reports/history-expansion-national-assembly-1991-roster-inventory.json": "97146f419f5bdb14da3c5f088b8189696529463f",
+        "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json": "494dd3f0a1dc2cbdc15d3d36f4833bfc5734f710",
+        "sources/history-expansion/national-assembly-1991-list-text-review.json": "7b75602b7f4156341551a9d232ae6813dc9c1602",
+        "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json": "0e80a94eff5b94299de54f4138f867ff351adfb4",
+        "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json": "586cf49095a9539633e162c6a498a216eb6d8255",
+        "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json": "df677268327b85c3a5c6fd98324ca1ff03a9b3df",
+        "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json": "cb564cef3340636bf1285341d5d2e15c27ae3f9e",
+        "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408",
+        "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7",
+        "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json": "3a018d458907deb6a5f5829e2e122ba011e43dac",
+        "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json": "766509a8f05f07b75c7313e869ef5753357e4422",
+        "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json": "defc95288e4efdd03c51e60e7d9c666d83c0ff01",
+        "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json": "451c040ebfdccc690337842871951ff9e421f10e",
+        "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json": "be468c5b7bd3f4054245b43d7669c353e6f6eb43",
+        "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json": "db1b77079b91eed686ea785078290cbca0187053",
+        "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json": "bcf296b3144af580870610347420464edc458024",
+        "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json": "4f466edad17e2bd30a4d8156bcb7429e1684b68b",
+        "sources/history-expansion/national-assembly-1991-east-island-minority-winner-review.json": "35bfb00dc26c69f4cc3782b7df72ef41e31db46b",
+        "sources/history-expansion/research/1991-assembly-east-island-minority-winners/evidence.json": "8b7b5ea171da5a704819870f9d911528336161db",
+        "sources/history-expansion/national-assembly-1991-city-winner-review.json": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4",
+        "sources/history-expansion/research/1991-assembly-taipei-kaohsiung-city-official-winners/evidence.json": "685f7db29d069053615b8ca4d3f55ed40e4fe022",
+        "sources/history-expansion/national-assembly-1991-central-winner-review.json": "b55180473e1f4f59f2ee80bb0c05893e20255733",
+        "sources/history-expansion/research/1991-assembly-central-gazette-winners/evidence.json": "d92da09a962af202f783d67a7f7703e03440a097",
+        "sources/history-expansion/national-assembly-1991-south-winner-review.json": "4e7f98d0e8e30bf0f6546b1f74298b416df2b8ab",
+        "sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json": "cf9f203f7e09e5f41e4625d90f78905a64401853",
+        "reports/research-handoffs/20261223-lienchiang1991-original-winners.json": "78962a1f158c0b5087501c51a0900cb2971eada8",
+        "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+        "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226",
+        "reports/research-handoffs/20261223-penghu1991-partial-town-candidates.json": "1170a05c2235914de3d967a3c8b17d4511053b89",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json": "32973a8fef9e686b9511acef1eb31c98671eb4d7",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7",
+        "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json": "62ed1472e6e49a7a2a96896d62b2cf9695453121",
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+        "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json": "eb4976847a5e0636a792f60053cd5c9be8b56d08",
+        "history-governor.js": "66bc89391f879799a9c6c5115ac1bdb0804bf431",
+        "assets/history-governor-1994.json": "9a6f4dfbab73f06888c552e2553068c353efc274",
+        "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+        "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c",
+        "reports/history-expansion-governor-1994-nccu-direct-integration.json": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b",
+        "history-provincial-council.js": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+        "assets/history-provincial-council-1994.json": "ce812580a7159b099febee68f69bae2105071320",
+        "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json": "5754e2a8264e44cf510f7cb789ca853e856a6d33",
+        "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json": "a15b905698f7956766415d243c9ed8b29359c5f5",
+        "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json": "2f925d8906f2ec29415ecf06571811561d37465c",
+        "assets/history-provincial-council-1994-adjudications.json": "0a815a302ceafc02d49329d549a1893eff8b6305",
+        "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+        "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json": "594250745800ca522adf286ca22e2d662b6136a0",
+        "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json": "608729707d5082508361881690826094b25cfd4c",
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+        "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json": "7afcf8902049510f317b4f9b32b1a3c2bd2339b0",
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+        "sources/history-expansion/national-assembly-1996-list-election-evidence.json": "870e3854a5a476f15fbb78f3da05c218831e5309",
+        "sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json": "12d68bc3678bdb5656cec5918336d24de970341c",
+        "sources/history-expansion/national-assembly-1996-nccu-party-count-review.json": "368e78627e87d336f69415eef810699cd8558483",
+        "sources/history-expansion/national-assembly-1996-kaohsiung-county-original-review.json": "06e287c8a530f6ccae06dd84f14991b465eaab59",
+        "sources/history-expansion/national-assembly-taipei-1996-original-review.json": "3af640d78bd06a574442fcdc4cdc54d804d6275e",
+        "history-assembly-1996.js": "c00c4a0c45d615d3ad6e592487ac360095c9a10d",
+        "reports/history-expansion-1996-assembly-nccu-town-verification.json": "ccb000eef60ed686fe914d8460fe0f032408b11f",
+        "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json": "e46a160e803661d1d39f954083906623351bb852",
+        "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4",
+        "reports/research-handoffs/20261207-assembly96-incumbency-34.json": "2c4813a6ba58be10afb8d4c440cee9d08a517a97",
+        "reports/research-handoffs/20261207-assembly96-registration-285-290.json": "89dfac6983928322f68bbe1a908120ed67a256f3",
+        "reports/research-handoffs/20261207-assembly96-four-additional-rosters.json": "501799380545b2ef2824f6eb33cb885b5cd55a86",
+        "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/nangan-plains-candidate.json": "084281088dc28924bdc2216982c4eb0a3d33c5f2",
+        "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json": "a98c96813944835571555372ff1016c228fe8131",
+        "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json": "8614a6bc4e97943aea501330161512c6db4a2f90",
+        "reports/research-handoffs/20261225-assembly96-changhua-current-occupation.json": "1711f6a8b12a64515bd47506bbdcefc2452c1d41",
+        "reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json": "c4f943fe5933717cc3e33a542564b2b99418e896",
+        "reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json": "840a71ec09b174e8e22ecd3c949e5d23ce9b5956",
+        "reports/research-handoffs/20261226-assembly96-taichung-county-first-candidacy.json": "1a2f30af0c70d55eef54fcd84396376d1b424879",
+        "reports/research-handoffs/20261226-assembly96-pingtung-first-candidacy.json": "709b9f743d3efa1fe69f625d02e6b8d44c7d380a",
+        "reports/research-handoffs/20261226-assembly96-kaohsiung-single-term.json": "5fe5565392d378bf9d66e1ba2b4124bfe02ff644",
+        "reports/research-handoffs/20261227-assembly96-yunlin-first-candidacy.json": "c144b6d0786e69df798f2654d366cf64a61b7338",
+        "reports/research-handoffs/20261227-assembly96-nantou-single-term.json": "b937eea0ad35516173ed9a07a5d182425f771729",
+        "reports/research-handoffs/20261227-assembly96-tainan-current-occupation.json": "048b81cc15d7558fb6f34c886a6ef38eea852115",
+        "reports/research-handoffs/20261227-assembly96-taipei-county-lin-service.json": "49f06a4c96cc387a483f6f7499e2ced54ebaa088",
+        "reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json": "7ffba001b3f33326d8f8a6675fe9e4ac7770313e",
+        "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json": "df8d95cf7a3552c2c4d05d0fb6fad067816737b6",
+        "sources/history-expansion/provincial-council-1989-secondary-staging.json": "2e96280570e2bc5668f4046880888f58f6b409e0",
+        "sources/history-expansion/early-election-aggregate-staging.json": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984",
+        "sources/history-expansion/provincial-council-yilan-1989-1998-official.json": "a0ed8d607a9767039b3070c470cdcc8e2be0cb7e",
+        "sources/history-expansion/provincial-council-kaohsiung-1989-official.json": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35",
+        "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json": "8a82e5651d870d657fc940a32de7b75e860c4cd0",
+        "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c",
+        "sources/history-expansion/provincial-council-taipei-1989-official.json": "982a3da7fc0ce38eec77575a20346f482e1bfbdb",
+        "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json": "98ee71a875d5d96ee8100db203af1adfb2b74c59",
+        "sources/history-expansion/research/1989-1990-taoyuan/evidence.json": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f",
+        "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+        "history-early-seat-map.js": "6c2fd7b02b247dfc849250cf58432b11192195cf",
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json": "0c005678d4dfa1be3b0403855b2e239ba24c9e34",
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json": "b5c9ab5d46ba6cda801961d428d9751b44f035bb",
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json": "b1421febb786eda8135147eebfa6479a5ae93f09",
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json": "eb94b7692c88b7ba9499c217e0764db6978f8728",
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json": "ac4308897df1560d70650604a29fcfefa10aeac6",
+        "sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+        "sources/history-expansion/mayor-kaohsiung-1989-official.json": "925358a1330e7b67d0771ddbbf4dc6ab92f5d164",
+        "sources/history-expansion/mayor-yilan-1989-official.json": "42e86031e157a544736cc95470d1e68892e3c383",
+        "sources/history-expansion/mayor-taipei-1989-official.json": "d829bef5d61de26a5758bcab9a76593d33706838",
+        "sources/history-expansion/mayor-1989-provincial-winners-p411.json": "c695f4201895aa2b340370a23ff0bf931ded0dcc",
+        "sources/history-expansion/mayor-pingtung-1989-official.json": "8d305f507dac5451966a109b9226c419252dea1d",
+        "sources/history-expansion/mayor-1989-incumbents-review.json": "677ba68a88e0d996a9afb1696db170868add7f04",
+        "sources/history-expansion/penghu-mayor-1989-and-1993-review.json": "8141566d50f41095659cf15aeb09d451c0268739",
+        "sources/history-expansion/mayor-1989-four-local-winner-evidence.json": "e69df260e3fa23540ae47f3026ea6e047bebc955",
+        "sources/history-expansion/mayor-1989-final-three-winner-evidence.json": "7f21857a72752ecf6e80a432674d2aeaf2c7eec5",
+        "sources/history-expansion/keelung-1989-1990-profiles-review.json": "65e001d7faf456c98f438eaa11301bfd9e2acd4d",
+        "sources/history-expansion/tainan-1989-and-1990-yearbook-review.json": "96e7c38e38e980527d7daf342b04305ff61c71d0",
+        "sources/history-expansion/changhua-1989-1990-yearbook-review.json": "f48b94ed3b71c9c9e20a0b08f4e305e192c70125",
+        "sources/history-expansion/miaoli-1989-1990-primary-records.json": "efa1893414f769a6213baaba93a601eef0cfef93",
+        "sources/history-expansion/mayor-hsinchu-1989-1993-adjudications.json": "2412e27e096c198a08dac1a8aea205d022ce3734",
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+        "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+        "sources/history-expansion/mayor-1989-taipei-hsinchu-table1.json": "7b58e3aeb96df6291426eb36626eab562c2cc5a8",
+        "reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json": "24d1808e5fe7d49544393012441ed3f023a14be1",
+        "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json": "6a476a64eae15160be5b83452c6bc543281232e4",
+        "sources/history-expansion/mayor-1989-office-tenure-review-20261225.json": "a41cd6c5be4cbaa3978d7a4c691a74d6faa79c37",
+        "sources/history-expansion/mayor-1989-office-tenure-remaining-20261225.json": "5e7b663a92899d7fd2101dd06dd16f45e16f8ad3",
+        "sources/history-expansion/mayor-1989-two-identity-variants-20261225.json": "5705ffb6750169eac0f4fa831b6a920dc116c77d",
+        "sources/history-expansion/mayor-1989-taoyuan-gender-exhaustion-20261225.json": "a64e7fa7e6750745dd2e2effad72f26dd780ce2d",
+        "sources/history-expansion/mayor-kaohsiung-1989-nomination.json": "eb30257d5cdc52a9d37c89a896e9874f02d2b94e",
+        "sources/history-expansion/mayor-penghu-1989-nomination.json": "93f390a8102bd7ce7acfc963af4b570795b236f6",
+        "sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json": "3850b42f6fb80f80318bab8640cf3173cf846919",
+        "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+        "sources/history-expansion/township-yilan-1990-official.json": "933b182bebe683412088bfd2bc960600b0b2d7fa",
+        "sources/history-expansion/penghu-1990-review.json": "c0d587091fa33aee04a2f6c1158f15a790c9f1e0",
+        "sources/history-expansion/taitung-1990-local-winners-review.json": "19792b25943a0dcabaf32017babb09d307af7f58",
+        "sources/history-expansion/research/1990-nantou-yunlin/yunlin-1990-council-and-kouhu.json": "c8526d48ca5be7ce0fdd7ff48173a1f2e643da05",
+        "sources/history-expansion/research/1990-1994-taitung-city-guanshan/municipal-township-statistics.json": "013e5a16b2f8f112bca47b85f5532a418228f367",
+        "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json": "73f297c97e14a1e8b9dee4dba8a2fb518b378149",
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json": "8b46704a628c2ad6e4ff3f4b44312fb4c8dc4bcd",
+        "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json": "4d1612b1a4de8c470526419ae6c1ce50f2dc69d9",
+        "sources/history-expansion/research/1990-yunlin-townships-yearbooks/evidence.json": "24d1f51c08754b2b5ac695c6cbee26a17ff8b311",
+        "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json": "2862f913195b4f42350ae283700e25b0fc81d249",
+        "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+        "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json": "f526b8f6029d58a867e49bc88f0d178e3c529fe8",
+        "sources/history-expansion/research/1990-taichung-taiping-wuqi-longjing/evidence.json": "f13a96977b9ee25a603451049e121806ada6aa61",
+        "sources/history-expansion/research/1990-waipu-township-returns/reviewed-profile.json": "e7b92e00669ebea1af2be17da93e3642521b7d23",
+        "sources/history-expansion/research/20261211-1990-douliu-mayor-turnout/evidence.json": "a8255163c9a30d985b542ca50c4a79c6bbb38482",
+        "sources/history-expansion/township-kaohsiung-1990-official.json": "edd23c3847543978daf5778e4ff89dfe279f95fc",
+        "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-longtan-daxi-reviewed-profile-20261227.json": "dab10bec00dd611c820ce81518f8ff4a27f6fafb",
+        "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/1990-daxi-museum-original-replay-20261227.json": "d4ad1e777d91a1d752dcd688d762e806fcce292e",
+        "sources/history-expansion/research/1990-qingshui-term-incumbency/evidence.json": "62151482a4907fbf2952226ae13a8b13eb5f46be",
+        "sources/history-expansion/council-yilan-1990-official.json": "7c8b1fddbbd9a40a51174221fd8f823f99d8c09e",
+        "sources/history-expansion/council-taipei-1990-turnout.json": "8c480753d056551764317ecdc83e45405c42f36f",
+        "sources/history-expansion/council-kaohsiung-1990-official.json": "1e68e83abb8cc21bb9a462b1329e6d66ecf37eeb",
+        "sources/history-expansion/council-taipei-1990-official.json": "2ebb842439661b0d6a24b7a633ca5e7ce52e8cd2",
+        "sources/history-expansion/keelung-1990-council-winners-review.json": "656024274ebc3cf291973c14555fc97f0b086652",
+        "sources/history-expansion/tainan-1990-council-term-roster-review.json": "825c06c030a015b988961ac8014ccdc7b4105033",
+        "sources/history-expansion/hsinchu-city-1990-council-review.json": "30280e6753d8b65b5f5246f6fb66ab587943387f",
+        "sources/history-expansion/chiayi-city-1990-council-review.json": "eb95e3da27c136c8e37a553ffe117607d61cfc1b",
+        "sources/history-expansion/hualien-1990-council-profile-review.json": "00a6cb87e71c3acd5f918be732b0991d63fb30ea",
+        "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/returns-staging.json": "d7b673f9e945c3c445998512939bf32afaf62887",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/source-evidence.json": "133b43e78ea6d2cd2a1de0cb6a18d297c9c43420",
+        "sources/history-expansion/research/1990-hsinchu-city-council-returns/incumbency-official-term2-20261227.json": "86ad3a9b5d69bac33a898fa7baf16144491b59cd",
+        "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+        "sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json": "5cec4b7a17545e8e1f584cec0b13b6f5148c8983",
+        "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8",
+        "sources/history-expansion/research/1989-taipei-city-council/evidence.json": "f91fbda4070452b310257295bcb533721e11ddc5",
+        "sources/history-expansion/kaohsiung-city-1989-independent-roster.json": "f5152772a3e160e598ab1214d5365304dfa0ed06",
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e"
+      }
+    },
+    "council2026": {
+      "snapshotEqual": true,
+      "counties": [
+        {
+          "county": "台北市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新北市／台北县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "桃园市／桃园县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "台中市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "台南市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "高雄市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "基隆市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新竹市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "新竹县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "苗栗县",
+          "equal": false,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": [
+            {
+              "kind": "candidate_records",
+              "passed": true,
+              "actual": [
+                [
+                  "council:10005:01:001",
+                  "杨明烨",
+                  "7",
+                  "中国国民党",
+                  "男",
+                  true,
+                  true,
+                  7010
+                ],
+                [
+                  "council:10005:01:002",
+                  "曾美露",
+                  "4",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  4628
+                ],
+                [
+                  "council:10005:01:003",
+                  "孙素娥",
+                  "11",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  4470
+                ],
+                [
+                  "council:10005:01:004",
+                  "郑碧玉",
+                  "14",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  3941
+                ],
+                [
+                  "council:10005:01:005",
+                  "张志宇",
+                  "9",
+                  "中国国民党",
+                  "男",
+                  true,
+                  false,
+                  2850
+                ],
+                [
+                  "council:10005:01:006",
+                  "黄万盛",
+                  "15",
+                  "中国国民党",
+                  "男",
+                  false,
+                  false,
+                  3493
+                ],
+                [
+                  "council:10005:01:007",
+                  "徐筱菁",
+                  "5",
+                  "民主进步党",
+                  "女",
+                  true,
+                  true,
+                  5725
+                ],
+                [
+                  "council:10005:01:008",
+                  "许樱萍",
+                  "3",
+                  "民主进步党",
+                  "女",
+                  true,
+                  true,
+                  6921
+                ],
+                [
+                  "council:10005:01:009",
+                  "魏汉相",
+                  "6",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  1389
+                ],
+                [
+                  "council:10005:01:010",
+                  "林志豪",
+                  "13",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  2224
+                ],
+                [
+                  "council:10005:01:011",
+                  "彭贤淳",
+                  "1",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  3395
+                ],
+                [
+                  "council:10005:01:012",
+                  "汤维岳",
+                  "10",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  4404
+                ],
+                [
+                  "council:10005:01:013",
+                  "彭晧宇",
+                  "12",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  7250
+                ],
+                [
+                  "council:10005:01:014",
+                  "吕晟",
+                  "2",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  4631
+                ],
+                [
+                  "council:10005:01:015",
+                  "巫召清",
+                  "8",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  3242
+                ],
+                [
+                  "council:10005:02:001",
+                  "黎尚安",
+                  "1",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  9844
+                ],
+                [
+                  "council:10005:02:002",
+                  "罗贵星",
+                  "2",
+                  "民主进步党",
+                  "男",
+                  true,
+                  true,
+                  6789
+                ],
+                [
+                  "council:10005:02:003",
+                  "谢昌年",
+                  "3",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  4545
+                ],
+                [
+                  "council:10005:03:001",
+                  "翁杰",
+                  "1",
+                  "民主进步党",
+                  "男",
+                  true,
+                  true,
+                  8603
+                ],
+                [
+                  "council:10005:03:002",
+                  "杜文卿",
+                  "5",
+                  "民主进步党",
+                  "男",
+                  false,
+                  false,
+                  4389
+                ],
+                [
+                  "council:10005:03:003",
+                  "周玉满",
+                  "7",
+                  "无党籍",
+                  "女",
+                  true,
+                  true,
+                  5957
+                ],
+                [
+                  "council:10005:03:004",
+                  "陈荟茗",
+                  "6",
+                  "无党籍",
+                  "女",
+                  false,
+                  true,
+                  7026
+                ],
+                [
+                  "council:10005:03:005",
+                  "郭汶沂",
+                  "4",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  5818
+                ],
+                [
+                  "council:10005:03:006",
+                  "王建鑫",
+                  "2",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  2518
+                ],
+                [
+                  "council:10005:03:007",
+                  "徐瑞辕",
+                  "3",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  7627
+                ],
+                [
+                  "council:10005:04:001",
+                  "李文斌",
+                  "5",
+                  "中国国民党",
+                  "男",
+                  true,
+                  true,
+                  9610
+                ],
+                [
+                  "council:10005:04:002",
+                  "林宝珠",
+                  "3",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  4966
+                ],
+                [
+                  "council:10005:04:003",
+                  "廖秀红",
+                  "9",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  4905
+                ],
+                [
+                  "council:10005:04:004",
+                  "廖英利",
+                  "1",
+                  "中国国民党",
+                  "女",
+                  true,
+                  false,
+                  4770
+                ],
+                [
+                  "council:10005:04:005",
+                  "邱毓兴",
+                  "6",
+                  "民主进步党",
+                  "男",
+                  true,
+                  true,
+                  8545
+                ],
+                [
+                  "council:10005:04:006",
+                  "吴亭亭",
+                  "4",
+                  "民主进步党",
+                  "女",
+                  false,
+                  true,
+                  6966
+                ],
+                [
+                  "council:10005:04:007",
+                  "蔡君婷",
+                  "12",
+                  "台湾民众党",
+                  "女",
+                  false,
+                  true,
+                  6473
+                ],
+                [
+                  "council:10005:04:008",
+                  "吴翌立",
+                  "7",
+                  "时代力量",
+                  "女",
+                  false,
+                  false,
+                  2600
+                ],
+                [
+                  "council:10005:04:009",
+                  "郑秋风",
+                  "2",
+                  "无党籍",
+                  "男",
+                  true,
+                  true,
+                  5477
+                ],
+                [
+                  "council:10005:04:010",
+                  "陈碧华",
+                  "11",
+                  "无党籍",
+                  "女",
+                  true,
+                  true,
+                  5344
+                ],
+                [
+                  "council:10005:04:011",
+                  "张佳玲",
+                  "10",
+                  "无党籍",
+                  "女",
+                  true,
+                  true,
+                  7475
+                ],
+                [
+                  "council:10005:04:012",
+                  "谢美香",
+                  "8",
+                  "无党籍",
+                  "女",
+                  false,
+                  false,
+                  1731
+                ],
+                [
+                  "council:10005:05:001",
+                  "张淑芬",
+                  "12",
+                  "中国国民党",
+                  "女",
+                  true,
+                  true,
+                  8468
+                ],
+                [
+                  "council:10005:05:002",
+                  "郑聚然",
+                  "7",
+                  "中国国民党",
+                  "男",
+                  true,
+                  true,
+                  5084
+                ],
+                [
+                  "council:10005:05:003",
+                  "陈光轩",
+                  "6",
+                  "民主进步党",
+                  "男",
+                  true,
+                  true,
+                  7992
+                ],
+                [
+                  "council:10005:05:004",
+                  "陈诗弦",
+                  "11",
+                  "民主进步党",
+                  "男",
+                  false,
+                  true,
+                  6406
+                ],
+                [
+                  "council:10005:05:005",
+                  "林志学",
+                  "8",
+                  "台湾民众党",
+                  "男",
+                  false,
+                  false,
+                  4127
+                ],
+                [
+                  "council:10005:05:006",
+                  "萧咏萱",
+                  "4",
+                  "无党籍",
+                  "女",
+                  true,
+                  true,
+                  5425
+                ],
+                [
+                  "council:10005:05:007",
+                  "温俊勇",
+                  "10",
+                  "无党籍",
+                  "男",
+                  true,
+                  false,
+                  2276
+                ],
+                [
+                  "council:10005:05:008",
+                  "陈永贤",
+                  "3",
+                  "无党籍",
+                  "男",
+                  true,
+                  true,
+                  4598
+                ],
+                [
+                  "council:10005:05:009",
+                  "古益弦",
+                  "5",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  1022
+                ],
+                [
+                  "council:10005:05:010",
+                  "彭茜柔",
+                  "1",
+                  "无党籍",
+                  "女",
+                  false,
+                  true,
+                  6761
+                ],
+                [
+                  "council:10005:05:011",
+                  "黎焕强",
+                  "9",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  4457
+                ],
+                [
+                  "council:10005:05:012",
+                  "钟孟儒",
+                  "2",
+                  "无党籍",
+                  "女",
+                  false,
+                  false,
+                  2884
+                ],
+                [
+                  "council:10005:06:001",
+                  "杨恭林",
+                  "1",
+                  "无党籍",
+                  "男",
+                  true,
+                  true,
+                  6653
+                ],
+                [
+                  "council:10005:06:002",
+                  "詹锦章",
+                  "3",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  4353
+                ],
+                [
+                  "council:10005:06:003",
+                  "盛瑛",
+                  "2",
+                  "无党籍",
+                  "女",
+                  false,
+                  true,
+                  8336
+                ],
+                [
+                  "council:10005:07:001",
+                  "风志雄",
+                  "2",
+                  "无党籍",
+                  "男",
+                  false,
+                  true,
+                  1111
+                ],
+                [
+                  "council:10005:07:002",
+                  "朱仲一Kalih.Tahes.Didiyun",
+                  "1",
+                  "无党籍",
+                  "男",
+                  false,
+                  false,
+                  984
+                ],
+                [
+                  "council:10005:08:001",
+                  "刘美兰Iwan.Sigiy",
+                  "2",
+                  "中国国民党",
+                  "女",
+                  true,
+                  false,
+                  1909
+                ],
+                [
+                  "council:10005:08:002",
+                  "黄茹君HakingYumaʼ",
+                  "1",
+                  "无党籍",
+                  "女",
+                  false,
+                  true,
+                  1972
+                ]
+              ],
+              "report": "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json"
+            },
+            {
+              "kind": "council_district_profiles",
+              "passed": true,
+              "actual": [
+                [
+                  "council:10005:01",
+                  105388,
+                  67073,
+                  65573,
+                  1500
+                ],
+                [
+                  "council:10005:02",
+                  31534,
+                  22347,
+                  21178,
+                  1169
+                ],
+                [
+                  "council:10005:03",
+                  63384,
+                  43129,
+                  41938,
+                  1191
+                ],
+                [
+                  "council:10005:04",
+                  110990,
+                  70728,
+                  68862,
+                  1866
+                ],
+                [
+                  "council:10005:05",
+                  97565,
+                  60700,
+                  59500,
+                  1200
+                ],
+                [
+                  "council:10005:06",
+                  27992,
+                  19971,
+                  19342,
+                  629
+                ],
+                [
+                  "council:10005:07",
+                  3711,
+                  2152,
+                  2095,
+                  57
+                ],
+                [
+                  "council:10005:08",
+                  5393,
+                  3964,
+                  3881,
+                  83
+                ]
+              ],
+              "report": "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json"
+            }
+          ]
+        },
+        {
+          "county": "彰化县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "南投县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "云林县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "嘉义市",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "嘉义县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "屏东县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "澎湖县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "宜兰县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "花莲县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "台东县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": false,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "金门县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": true,
+            "boundary": false
+          },
+          "added": []
+        },
+        {
+          "county": "连江县",
+          "equal": true,
+          "old": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "new": {
+            "roster": true,
+            "source": true,
+            "geography": false,
+            "boundary": false
+          },
+          "added": []
+        }
+      ],
+      "oldAll": "conflict",
+      "newAll": "conflict",
+      "oldPins": {
+        "history-coverage.js": "cf603d4a25aa8d75bf5f2e7cfa02798f9a26d7a2",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      },
+      "newPins": {
+        "history-coverage.js": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      }
+    },
+    "miaoliFailClosed": [
+      {
+        "id": "bad fingerprint",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "candidate count",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "incumbency",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "electorate",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "subtotal",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "totals",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "declaration name",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "declaration bytes",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "winner count",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "winner gender",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "prior proof",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "geography",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "boundary",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "missing workbook",
+        "source": false,
+        "noProof": true
+      },
+      {
+        "id": "changed production votes",
+        "source": false,
+        "noProof": true
+      }
+    ],
+    "miaoliBinaryOriginalFiles": [
+      {
+        "path": "sources/history-expansion/research/2026-miaoli-council-original/regional-candidates.xlsx",
+        "git": "ee308d178c77e20764a75cce81f4c3693128d251",
+        "exactGit": true,
+        "shaExact": true,
+        "sheetExact": true,
+        "bytes": 39806
+      },
+      {
+        "path": "sources/history-expansion/research/2026-miaoli-council-original/plains-candidates.xlsx",
+        "git": "58c8cf510b9be66b7436e6e83ed67e66b05764cb",
+        "exactGit": true,
+        "shaExact": true,
+        "sheetExact": true,
+        "bytes": 17622
+      },
+      {
+        "path": "sources/history-expansion/research/2026-miaoli-council-original/mountain-candidates.xlsx",
+        "git": "c57f2493883de70c7a73528f15c102061aceffb6",
+        "exactGit": true,
+        "shaExact": true,
+        "sheetExact": true,
+        "bytes": 17616
+      },
+      {
+        "path": "sources/history-expansion/research/2026-miaoli-council-original/official-precinct-workbook-10005.xls.gz",
+        "git": "abdb485324df83bddccde015a8362f7bd4c1ab68",
+        "exactGit": true,
+        "gzipExact": true,
+        "workbookExact": true,
+        "sheets": [
+          "第1選舉區",
+          "第2選舉區",
+          "第3選舉區",
+          "第4選舉區",
+          "第5選舉區",
+          "第6選舉區",
+          "第7選舉區",
+          "第8選舉區"
+        ],
+        "bytes": 420864
+      }
+    ],
+    "sixPingtungReferences": {
+      "result": [
+        {
+          "k": "10013:2005-national-assembly-party",
+          "path": "assets/village-elections/2005-national-assembly-party/10013.json",
+          "oldCount": 321,
+          "newCount": 322,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "03:013:00:017:0309",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "03:013:00:017:0309"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "k": "v",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 2180077,
+                "hash": "0b2e33c15bcd0b58279b224a6b84c7d0c9669323599229bf23bb924696b6c9a6",
+                "pin": "0b2e33c15bcd0b58279b224a6b84c7d0c9669323599229bf23bb924696b6c9a6"
+              },
+              {
+                "k": "p",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 245881,
+                "hash": "1c69d32e305f5da32ca910d44bad44b01a4ac17b211a4652b53adb19dad9082b",
+                "pin": "1c69d32e305f5da32ca910d44bad44b01a4ac17b211a4652b53adb19dad9082b"
+              },
+              {
+                "k": "d",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 18350,
+                "hash": "9d48b67af9922eafa395b054b96a54f227b5a062964f00e1fe08733a8a495917",
+                "pin": "9d48b67af9922eafa395b054b96a54f227b5a062964f00e1fe08733a8a495917"
+              },
+              {
+                "k": "dv",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 160482,
+                "hash": "c0f06ff50f8a2ff91fe024de33ce10c2519e53deb1991a5da16b77b9c7f7488c",
+                "pin": null
+              }
+            ],
+            "scope": "03:013:00:017",
+            "units": 15,
+            "parentStats": [
+              29960,
+              6764,
+              6707,
+              57
+            ],
+            "parentVotes": [
+              [
+                1,
+                586
+              ],
+              [
+                2,
+                14
+              ],
+              [
+                3,
+                46
+              ],
+              [
+                4,
+                74
+              ],
+              [
+                5,
+                334
+              ],
+              [
+                6,
+                16
+              ],
+              [
+                7,
+                33
+              ],
+              [
+                8,
+                4063
+              ],
+              [
+                9,
+                23
+              ],
+              [
+                10,
+                1481
+              ],
+              [
+                11,
+                28
+              ],
+              [
+                12,
+                9
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                23
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                8,
+                224
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                10,
+                112
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                12,
+                0
+              ]
+            ],
+            "sourceTargetStats": [
+              1636,
+              394,
+              386,
+              8
+            ],
+            "votesCompared": 180,
+            "statisticsCompared": 60,
+            "pairedTicket": false
+          }
+        },
+        {
+          "k": "10013:1995-legislative-regional",
+          "path": "assets/village-elections/1995-legislative-regional/10013.json",
+          "oldCount": 256,
+          "newCount": 257,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "03:013:01:017:0313",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "03:013:01:017:0313"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "k": "v",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 1816400,
+                "hash": "41048fb2c9c29cf0157f00b5841bd7620501bb816acd2324d30363b26d3093f2",
+                "pin": "41048fb2c9c29cf0157f00b5841bd7620501bb816acd2324d30363b26d3093f2"
+              },
+              {
+                "k": "p",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 248123,
+                "hash": "e693cabe8b38810b2551bd88b70bd1278ba21dc25f6c099e874cb6b7da288880",
+                "pin": "e693cabe8b38810b2551bd88b70bd1278ba21dc25f6c099e874cb6b7da288880"
+              },
+              {
+                "k": "d",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 18169,
+                "hash": "778ffc11a3bceaf2920d8ebe2bc8de0abfe7a0a631b8d7440fc5aa6c330c5a8f",
+                "pin": "778ffc11a3bceaf2920d8ebe2bc8de0abfe7a0a631b8d7440fc5aa6c330c5a8f"
+              },
+              {
+                "k": "dv",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/6237bc063b6f73a057e6fc4a0d857f54/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 132533,
+                "hash": "a73a108bd73196bac3700a18d292d01d905e7c13effe5c75ed15adf5b0869cf6",
+                "pin": "a73a108bd73196bac3700a18d292d01d905e7c13effe5c75ed15adf5b0869cf6"
+              }
+            ],
+            "scope": "03:013:01:017",
+            "units": 15,
+            "parentStats": [
+              27516,
+              19048,
+              18886,
+              162
+            ],
+            "parentVotes": [
+              [
+                1,
+                3708
+              ],
+              [
+                2,
+                2962
+              ],
+              [
+                3,
+                284
+              ],
+              [
+                4,
+                2807
+              ],
+              [
+                5,
+                307
+              ],
+              [
+                6,
+                4453
+              ],
+              [
+                7,
+                3532
+              ],
+              [
+                8,
+                833
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                237
+              ],
+              [
+                2,
+                168
+              ],
+              [
+                3,
+                15
+              ],
+              [
+                4,
+                207
+              ],
+              [
+                5,
+                20
+              ],
+              [
+                6,
+                208
+              ],
+              [
+                7,
+                200
+              ],
+              [
+                8,
+                16
+              ]
+            ],
+            "sourceTargetStats": [
+              1505,
+              1076,
+              1071,
+              5
+            ],
+            "votesCompared": 120,
+            "statisticsCompared": 60,
+            "pairedTicket": false
+          }
+        },
+        {
+          "k": "10013:1996-president-regional",
+          "path": "assets/village-elections/1996-president-regional/10013.json",
+          "oldCount": 277,
+          "newCount": 278,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "10:013:00:170:0313",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "10:013:00:170:0313"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "status": 200,
+                "bytes": 1804603,
+                "hash": "7c2f8422f3df63be4185e23bd0dda4ae4afee55e8b4c25ccf5158d5a21d51836",
+                "pin": "7c2f8422f3df63be4185e23bd0dda4ae4afee55e8b4c25ccf5158d5a21d51836",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_013_00_000_0000.json",
+                "k": "v"
+              },
+              {
+                "status": 200,
+                "bytes": 247120,
+                "hash": "5e6ffd48bdf7e83e2a3fbbc8fa1d8a8941f468361a540a95d73004241dabb37f",
+                "pin": "5e6ffd48bdf7e83e2a3fbbc8fa1d8a8941f468361a540a95d73004241dabb37f",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/L/10_013_00_000_0000.json",
+                "k": "p"
+              },
+              {
+                "status": 200,
+                "bytes": 18115,
+                "hash": "946009df14861cf3674f301bb2e81b3dce80e2693d2127065f8d14c1b8121392",
+                "pin": "946009df14861cf3674f301bb2e81b3dce80e2693d2127065f8d14c1b8121392",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_013_00_000_0000.json",
+                "k": "d"
+              },
+              {
+                "status": 200,
+                "bytes": 131699,
+                "hash": "52d4e696202c077f5c42c0de51024768be469f913e0380195358fd2e5b078f1f",
+                "pin": null,
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/c818e628012243a0ea7eb3c3c3b81565/D/10_013_00_000_0000.json",
+                "k": "dv"
+              }
+            ],
+            "scope": "10:013:00:170",
+            "units": 15,
+            "parentStats": [
+              27736,
+              22109,
+              21906,
+              203
+            ],
+            "parentVotes": [
+              [
+                1,
+                1042
+              ],
+              [
+                2,
+                14527
+              ],
+              [
+                3,
+                5786
+              ],
+              [
+                4,
+                551
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                67
+              ],
+              [
+                2,
+                840
+              ],
+              [
+                3,
+                296
+              ],
+              [
+                4,
+                25
+              ]
+            ],
+            "sourceTargetStats": [
+              1515,
+              1242,
+              1228,
+              14
+            ],
+            "votesCompared": 60,
+            "statisticsCompared": 60,
+            "pairedTicket": true
+          }
+        },
+        {
+          "k": "10013:2004-president-regional",
+          "path": "assets/village-elections/2004-president-regional/10013.json",
+          "oldCount": 307,
+          "newCount": 308,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "10:013:00:170:0311",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "10:013:00:170:0311"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "status": 200,
+                "bytes": 908205,
+                "hash": "894b02f89d1c4735100ea16af35ead61d01342d75c9fe1b95fe597188f3fcf7c",
+                "pin": "894b02f89d1c4735100ea16af35ead61d01342d75c9fe1b95fe597188f3fcf7c",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/10_013_00_000_0000.json",
+                "k": "v"
+              },
+              {
+                "status": 200,
+                "bytes": 246451,
+                "hash": "1ca17ec8fc324aa4207569f414f7ee8a93f3a55c5a1123a43b5b161977076960",
+                "pin": "1ca17ec8fc324aa4207569f414f7ee8a93f3a55c5a1123a43b5b161977076960",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/L/10_013_00_000_0000.json",
+                "k": "p"
+              },
+              {
+                "status": 200,
+                "bytes": 18126,
+                "hash": "3ae8e8924a89675409b2e28e69e8047bc6dd13a295ac13bf108e0217115fe829",
+                "pin": "3ae8e8924a89675409b2e28e69e8047bc6dd13a295ac13bf108e0217115fe829",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/10_013_00_000_0000.json",
+                "k": "d"
+              },
+              {
+                "status": 200,
+                "bytes": 66515,
+                "hash": "d0046cb7f68519ce1281dbaa170ed7f6ab7ed63bf8c9143eae617fdd4357a5a9",
+                "pin": "d0046cb7f68519ce1281dbaa170ed7f6ab7ed63bf8c9143eae617fdd4357a5a9",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/38b0ef91b5866696f58891ecf69cb3c7/D/10_013_00_000_0000.json",
+                "k": "dv"
+              }
+            ],
+            "scope": "10:013:00:170",
+            "units": 15,
+            "parentStats": [
+              29909,
+              24212,
+              23526,
+              686
+            ],
+            "parentVotes": [
+              [
+                1,
+                16516
+              ],
+              [
+                2,
+                7010
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                895
+              ],
+              [
+                2,
+                419
+              ]
+            ],
+            "sourceTargetStats": [
+              1624,
+              1364,
+              1314,
+              50
+            ],
+            "votesCompared": 30,
+            "statisticsCompared": 60,
+            "pairedTicket": true
+          }
+        },
+        {
+          "k": "10013:1998-legislative-regional",
+          "path": "assets/village-elections/1998-legislative-regional/10013.json",
+          "oldCount": 256,
+          "newCount": 257,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "03:013:01:017:0313",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "03:013:01:017:0313"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "k": "v",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 3648841,
+                "hash": "8e0d8ba4bacea045ea75591a8f5439772f5c201d1c8bcf8b53b1f96573ddee61",
+                "pin": "8e0d8ba4bacea045ea75591a8f5439772f5c201d1c8bcf8b53b1f96573ddee61"
+              },
+              {
+                "k": "p",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 248187,
+                "hash": "06684d3cd4271a39a348607d29255f2b9e4861cb392362f8497de84282f99685",
+                "pin": "06684d3cd4271a39a348607d29255f2b9e4861cb392362f8497de84282f99685"
+              },
+              {
+                "k": "d",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 18176,
+                "hash": "6c745d54edd37e9861af3733b25187fe0fff51665c278699b12914933c218876",
+                "pin": "6c745d54edd37e9861af3733b25187fe0fff51665c278699b12914933c218876"
+              },
+              {
+                "k": "dv",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/b09574a77dbe889722955d9fd9f3cb6b/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 266260,
+                "hash": "e5ed77dbc347d726a96b78bdd68489d19c0c21b89b4e1484618bc7ea55230773",
+                "pin": "e5ed77dbc347d726a96b78bdd68489d19c0c21b89b4e1484618bc7ea55230773"
+              }
+            ],
+            "scope": "03:013:01:017",
+            "units": 15,
+            "parentStats": [
+              28415,
+              20960,
+              20773,
+              187
+            ],
+            "parentVotes": [
+              [
+                1,
+                28
+              ],
+              [
+                2,
+                3181
+              ],
+              [
+                3,
+                52
+              ],
+              [
+                4,
+                556
+              ],
+              [
+                5,
+                882
+              ],
+              [
+                6,
+                2827
+              ],
+              [
+                7,
+                1351
+              ],
+              [
+                8,
+                1398
+              ],
+              [
+                9,
+                2194
+              ],
+              [
+                10,
+                1792
+              ],
+              [
+                11,
+                1231
+              ],
+              [
+                12,
+                25
+              ],
+              [
+                13,
+                3248
+              ],
+              [
+                14,
+                1343
+              ],
+              [
+                15,
+                38
+              ],
+              [
+                16,
+                627
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                245
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                27
+              ],
+              [
+                5,
+                37
+              ],
+              [
+                6,
+                209
+              ],
+              [
+                7,
+                43
+              ],
+              [
+                8,
+                35
+              ],
+              [
+                9,
+                88
+              ],
+              [
+                10,
+                72
+              ],
+              [
+                11,
+                99
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                13,
+                307
+              ],
+              [
+                14,
+                17
+              ],
+              [
+                15,
+                3
+              ],
+              [
+                16,
+                44
+              ]
+            ],
+            "sourceTargetStats": [
+              1565,
+              1238,
+              1229,
+              9
+            ],
+            "votesCompared": 240,
+            "statisticsCompared": 60,
+            "pairedTicket": false
+          }
+        },
+        {
+          "k": "10013:2004-legislative-regional",
+          "path": "assets/village-elections/2004-legislative-regional/10013.json",
+          "oldCount": 361,
+          "newCount": 362,
+          "originalPayloadEqual": true,
+          "oldReferenceDeepEqual": true,
+          "groupDeepEqual": true,
+          "displayLocationsDeepEqual": true,
+          "issues": [],
+          "exactElectionDayBoundary": false,
+          "added": [
+            {
+              "id": "03:013:01:017:0309",
+              "geometry": "10013170001",
+              "exactElectionDayBoundary": false,
+              "sourceReportingKey": "03:013:01:017:0309"
+            }
+          ],
+          "sourceReplay": {
+            "sources": [
+              {
+                "k": "v",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 2491532,
+                "hash": "1755f9c3d625319f38cc33a689b03dfa890aa41fd257d01c0da7e5fbdc09924d",
+                "pin": "1755f9c3d625319f38cc33a689b03dfa890aa41fd257d01c0da7e5fbdc09924d"
+              },
+              {
+                "k": "p",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 246624,
+                "hash": "d98f70efb35eaef241e5dddacbeb2be5738f2414c2046c67c99976bbe6ba4262",
+                "pin": "d98f70efb35eaef241e5dddacbeb2be5738f2414c2046c67c99976bbe6ba4262"
+              },
+              {
+                "k": "d",
+                "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 18165,
+                "hash": "276bca53e9e65fef8d53b85e80097272d7bece447be21a6f0273b5e767d9a640",
+                "pin": "276bca53e9e65fef8d53b85e80097272d7bece447be21a6f0273b5e767d9a640"
+              },
+              {
+                "k": "dv",
+                "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_013_00_000_0000.json",
+                "status": 200,
+                "bytes": 183310,
+                "hash": "5ecbd3842a90cfafc48e884d714d5cb954b3704b4eb52d5decde1cbc3811efcf",
+                "pin": null
+              }
+            ],
+            "scope": "03:013:01:017",
+            "units": 15,
+            "parentStats": [
+              29916,
+              19494,
+              19393,
+              101
+            ],
+            "parentVotes": [
+              [
+                1,
+                250
+              ],
+              [
+                2,
+                2138
+              ],
+              [
+                3,
+                2130
+              ],
+              [
+                4,
+                3378
+              ],
+              [
+                5,
+                2173
+              ],
+              [
+                6,
+                124
+              ],
+              [
+                7,
+                2234
+              ],
+              [
+                8,
+                1491
+              ],
+              [
+                9,
+                1007
+              ],
+              [
+                10,
+                288
+              ],
+              [
+                11,
+                4180
+              ]
+            ],
+            "sourceTargetVotes": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                49
+              ],
+              [
+                3,
+                106
+              ],
+              [
+                4,
+                222
+              ],
+              [
+                5,
+                220
+              ],
+              [
+                6,
+                9
+              ],
+              [
+                7,
+                53
+              ],
+              [
+                8,
+                48
+              ],
+              [
+                9,
+                33
+              ],
+              [
+                10,
+                19
+              ],
+              [
+                11,
+                413
+              ]
+            ],
+            "sourceTargetStats": [
+              1632,
+              1182,
+              1180,
+              2
+            ],
+            "votesCompared": 165,
+            "statisticsCompared": 60,
+            "pairedTicket": false
+          }
+        }
+      ],
+      "pinsOld": {
+        "history-village-core.js": "4513ba129a007423866cc8c35bf320e717233377",
+        "assets/village-geography.json": "b0861d0ddec27df090447b56fa7a40a47219eab0",
+        "assets/village-elections/2005-national-assembly-party/10013.json": "043c75474b58d1dae25d3124c2198001366f367c",
+        "assets/village-elections/1995-legislative-regional/10013.json": "5226125c4a723c102b5931120a7927a7c42d7519",
+        "assets/village-elections/1996-president-regional/10013.json": "bada38b7b63098d8ae2b0348eb68676de8214bad",
+        "assets/village-elections/2004-president-regional/10013.json": "9a07cab7387c459c8e880a364f5b14df296753e2",
+        "assets/village-elections/1998-legislative-regional/10013.json": "f4f66b7f3feed9576bc3ac33464d7201e244acdc",
+        "assets/village-elections/2004-legislative-regional/10013.json": "13a9a3b67d1cf49b2ca28e8c8d6feb06f64a1140"
+      },
+      "pinsNew": {
+        "history-village-core.js": "87ae121a386f980eb5b41338a098407830ce19e4",
+        "assets/village-geography.json": "fa85776b627cfb42d65cbae44db094ac67be6657",
+        "reports/research-handoffs/20261228-1995-2005-pingtung-wayao6/proof.json": "719933f1fc6ad9f7afbde2991c24c3085a99a244",
+        "assets/village-elections/2005-national-assembly-party/10013.json": "6e4b6f8b5eddfa0e6f67de80797fe82af7b6bcce",
+        "assets/village-history/2011-01-01/10013-2008-reference.json": "6fd433012a72ff121e6144a1df4a0ea83bbd89b7",
+        "assets/village-history/2011-01-01/10013-2012-southern-central-glyph-reference.json": "274a2a2a77e0eef396cf065afb2d6d012a96ab56",
+        "assets/village-elections/1995-legislative-regional/10013.json": "11e761618c727408f0babc84c406e60bd551c489",
+        "assets/village-elections/1996-president-regional/10013.json": "b734d083c6ebaa399eb1512552c50cf294200fcf",
+        "assets/village-elections/2004-president-regional/10013.json": "f59d42cc761d163a240416c4547f5efabe4dc0e8",
+        "assets/village-elections/1998-legislative-regional/10013.json": "f8f3ab9f34a9471a37956e66e6c889bcea2b61a7",
+        "assets/village-elections/2004-legislative-regional/10013.json": "ece5a73d44ac2eea4e40395b994de48f5f0e3d1f"
+      }
+    },
+    "threeOpenPRs": {
+      "result": [
+        {
+          "path": "assets/village-elections/2026-council-mountain/10010.json",
+          "reportingUnits": [
+            42,
+            42
+          ],
+          "planEqual": true,
+          "shardEqual": true,
+          "refs": [
+            42,
+            42
+          ],
+          "refsEqual": true,
+          "groups": [
+            0,
+            0
+          ],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "issues": []
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10002.json",
+          "reportingUnits": [
+            209,
+            209
+          ],
+          "planEqual": true,
+          "shardEqual": true,
+          "refs": [
+            199,
+            199
+          ],
+          "refsEqual": true,
+          "groups": [
+            10,
+            10
+          ],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "issues": []
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10002.json",
+          "reportingUnits": [
+            222,
+            222
+          ],
+          "planEqual": true,
+          "shardEqual": true,
+          "refs": [
+            218,
+            218
+          ],
+          "refsEqual": true,
+          "groups": [
+            4,
+            4
+          ],
+          "groupsEqual": true,
+          "locationsEqual": true,
+          "issues": []
+        }
+      ],
+      "old": {
+        "history-village-core.js": "4513ba129a007423866cc8c35bf320e717233377",
+        "assets/village-geography.json": "b0861d0ddec27df090447b56fa7a40a47219eab0",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e"
+      },
+      "new": {
+        "history-village-core.js": "87ae121a386f980eb5b41338a098407830ce19e4",
+        "assets/village-geography.json": "fa85776b627cfb42d65cbae44db094ac67be6657",
+        "assets/village-elections/2026-council-mountain/10010.json": "b57a433c35543d208cf89e3c90469ff10eb39565",
+        "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+        "assets/village-elections/2026-council-mountain/10002.json": "ae37c55ee162c0f0000364fed088a74eefda826d",
+        "assets/village-history/2026-11-26-council-canonical/10002.json": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+        "assets/village-elections/2026-council-plains/10002.json": "82e121bc2c0c311e305687e9ba64aa5d174cc41e"
+      }
+    }
+  },
+  "fiveDrafts": {
+    "proof": {
+      "path": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "sha": "2a2dc09007326335f4b28a100a764fc7ba2af0f3"
+    },
+    "retainedActualKeys": {
+      "n": 105,
+      "allOldPresent": true,
+      "allNewPresent": true,
+      "allDeepEqual": true,
+      "keys": [
+        "113322691b9c6a818f10975d",
+        "265181fc18d6e0de48d8d4fa",
+        "719d920e5bbda1c5c716975d",
+        "72b4a0590c92bb9f4d2d05b6",
+        "0f283554959af5ba89158bd3",
+        "220dbcc17d6717eb5d16a68a",
+        "2689d4e451febf7eedd12952",
+        "281aeefa1bdd7f3b80bad70e",
+        "6b4568f7ed4f0b48f4f6c2bc",
+        "7ccc38fa6ce5f6bb6f5d2b50",
+        "a7ed49f6d1e3da8a4b31b64c",
+        "aa51c37fb5df284395e61cb2",
+        "b3c5ce8396863f24b8577484",
+        "c27a9666c8661860a6a5042d",
+        "c9505df1960b43c360a00479",
+        "cd3398817b16bc43ae5c74dd",
+        "e220eb192ca5cdee7beea7fd",
+        "f80c1980644b9b34c4acd3a1",
+        "fe8a4c3fa970abedda4d21f1",
+        "277ea5a4f31d3bcfd82f4ce5",
+        "3203b87e3e501f8cb7363d30",
+        "79497125258971d416d168b3",
+        "95c9d7c6c9da344364756ed3",
+        "af93d5e89af49fc102d2e97f",
+        "d4029a500b7c4ab96f520306",
+        "d5c5e736eee462125e0f55aa",
+        "f99d75a70791cc07ba3f62af",
+        "11202ed1262ed3e1c7c0ec76",
+        "18ce8a23389d632c89c9c39b",
+        "4993a72702de6cc84bb817f1",
+        "5ee659309d047c918ca6671c",
+        "69fe0161eaee6449ee6ae5ca",
+        "6e5571a22bd0cd7da512b47e",
+        "73f8e3f41f88e815d9d1588d",
+        "81b6ea9a071f480117ebd70c",
+        "9bced1aa99d203084f46d333",
+        "d8520f1d0f05c134797232b1",
+        "f41bafcbfc7c67562bc5f5b8",
+        "e0a2cbaffe013d094aeac281",
+        "588571a117c7ddfb2ae473d9",
+        "82607cccc212eeb500eb2385",
+        "82a437feaf6936854957ad06",
+        "e797951f8a7565425fb69b4c",
+        "467f1b86fc927dc063c9c78a",
+        "9d4c1e82f535b63fad0452a6",
+        "036ff5a04ce62e24b04b634e",
+        "3298057d17ecead11ab2642c",
+        "354843fabef3145dd675b33a",
+        "56a643e34d201ed7e51046c3",
+        "7195fea8161bb91e80b64551",
+        "73f76a819ec853d2f0a323e7",
+        "80d1a3eaa4d5221823b11218",
+        "a67cc8b8fcdbeeb03cd5c0e5",
+        "d67d4d481416a639d9f00e27",
+        "de72c53097d67935684bf6f0",
+        "43af4e49a9ad7a3c6e5d9393",
+        "4caa06343c112eac5e403a1b",
+        "d7499d4a951bae6a891525ee",
+        "f7262a20271e62f13469e03d",
+        "0957446e622aa7d3f72a7096",
+        "5af76de18002f545ff783ae9",
+        "94f1899666c6d72719c845bf",
+        "01f685b8c3853002c83c037b",
+        "1afc8adac20efd5dd8693842",
+        "1b147b1abb400d06009ac19f",
+        "03eb9cbfa3ca3c50ac48ed75",
+        "731842c06c36ff68bc71e014",
+        "f1fb3ebe05523c43d5544fa4",
+        "9ba9a06712d9a6cf1a6f7036",
+        "c2aaed538c70acfea08e3005",
+        "ebffb8346cf90c993c62dcb2",
+        "5ad32d294c49ce50415a7321",
+        "665a474ad1945f9b8d667b79",
+        "e9f3dd7f27f0d435e0d0139a",
+        "3fd051f63131f65215f47401",
+        "459e82ce3539adadae102598",
+        "815b4cff0c5e1c10ca063809",
+        "304516ba3788af89f8e46118",
+        "bc426ebb9e5387c578b5bcd4",
+        "dc497347bfcf01ac894153df",
+        "8c9413a14e8a90cacb339206",
+        "98c6d148233d6c5e99020e9e",
+        "e0555b62f9fd5b66bbe2d252",
+        "056abdc961703334999bfa16",
+        "652aef5d83a4260d10acf5f5",
+        "d0507b3563f957afb9d846c1",
+        "34e176093c2930a670db910d",
+        "5430ed66c2deeada5a99046a",
+        "a2e605a296fbf613730aee50",
+        "0f10ad88f921c3cd52932bd8",
+        "7d88e809d112d6723c2965aa",
+        "18d5a3eaa8f313d2b9800abe",
+        "c48a8280f8dff6401e90012f",
+        "e6a41c1f708ca43e7ae68f60",
+        "1866914472e3f1050dc7c17c",
+        "70946483cb4d0ae873880f98",
+        "ab50754fb808505bc1fcf6f3",
+        "9607a3f1f9e4ac0d0633180c",
+        "b56eeb5e00f0661aacee9e4d",
+        "ff968d6618ec311c7acc8fe1",
+        "9bd10340f8fc4903dd7bdcb4",
+        "ae4687b9b69a64b139ba8ad3",
+        "26bb203ffa1599411cad1cbc",
+        "4a22afe9398dd5bce685df69",
+        "c55dab198d167eea4b06a7ae"
+      ],
+      "miaoli": [
+        {
+          "id": "53120929cfb0e527c3f5bdc6",
+          "field": "source_verification",
+          "status": "unverified"
+        },
+        {
+          "id": "e335bc12111d058d9611c53e",
+          "field": "boundary_verification",
+          "status": "unverified"
+        },
+        {
+          "id": "e98972204c9b148f2a55c378",
+          "field": "geography_verification",
+          "status": "unverified"
+        }
+      ]
+    },
+    "drafts": [
+      {
+        "number": 160,
+        "pins": [
+          {
+            "path": "history-coverage.js",
+            "old": "a5d99e138da60ce585d4798e2131470057ac40a9",
+            "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "new": "c6892ceb367579493f11e76505af59b52779c095"
+          }
+        ],
+        "retained": [
+          "113322691b9c6a818f10975d",
+          "265181fc18d6e0de48d8d4fa",
+          "719d920e5bbda1c5c716975d",
+          "72b4a0590c92bb9f4d2d05b6"
+        ],
+        "closureApproved": false,
+        "freezeApproved": false
+      },
+      {
+        "number": 212,
+        "pins": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "new": "c6892ceb367579493f11e76505af59b52779c095"
+          }
+        ],
+        "retained": [
+          "0f283554959af5ba89158bd3",
+          "220dbcc17d6717eb5d16a68a",
+          "2689d4e451febf7eedd12952",
+          "281aeefa1bdd7f3b80bad70e",
+          "6b4568f7ed4f0b48f4f6c2bc",
+          "7ccc38fa6ce5f6bb6f5d2b50",
+          "a7ed49f6d1e3da8a4b31b64c",
+          "aa51c37fb5df284395e61cb2",
+          "b3c5ce8396863f24b8577484",
+          "c27a9666c8661860a6a5042d",
+          "c9505df1960b43c360a00479",
+          "cd3398817b16bc43ae5c74dd",
+          "e220eb192ca5cdee7beea7fd",
+          "f80c1980644b9b34c4acd3a1",
+          "fe8a4c3fa970abedda4d21f1",
+          "277ea5a4f31d3bcfd82f4ce5",
+          "3203b87e3e501f8cb7363d30",
+          "79497125258971d416d168b3",
+          "95c9d7c6c9da344364756ed3",
+          "af93d5e89af49fc102d2e97f",
+          "d4029a500b7c4ab96f520306",
+          "d5c5e736eee462125e0f55aa",
+          "f99d75a70791cc07ba3f62af"
+        ],
+        "closureApproved": false,
+        "freezeApproved": false
+      },
+      {
+        "number": 213,
+        "pins": [
+          {
+            "path": "history-coverage.js",
+            "old": "a5d99e138da60ce585d4798e2131470057ac40a9",
+            "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "new": "c6892ceb367579493f11e76505af59b52779c095"
+          }
+        ],
+        "retained": [
+          "11202ed1262ed3e1c7c0ec76",
+          "18ce8a23389d632c89c9c39b",
+          "4993a72702de6cc84bb817f1",
+          "5ee659309d047c918ca6671c",
+          "69fe0161eaee6449ee6ae5ca",
+          "6e5571a22bd0cd7da512b47e",
+          "73f8e3f41f88e815d9d1588d",
+          "81b6ea9a071f480117ebd70c",
+          "9bced1aa99d203084f46d333",
+          "d8520f1d0f05c134797232b1",
+          "f41bafcbfc7c67562bc5f5b8",
+          "e0a2cbaffe013d094aeac281",
+          "588571a117c7ddfb2ae473d9",
+          "82607cccc212eeb500eb2385",
+          "82a437feaf6936854957ad06",
+          "e797951f8a7565425fb69b4c"
+        ],
+        "closureApproved": false,
+        "freezeApproved": false
+      },
+      {
+        "number": 214,
+        "pins": [
+          {
+            "path": "history-coverage.js",
+            "old": "a5d99e138da60ce585d4798e2131470057ac40a9",
+            "new": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "new": "c6892ceb367579493f11e76505af59b52779c095"
+          }
+        ],
+        "retained": [
+          "467f1b86fc927dc063c9c78a",
+          "9d4c1e82f535b63fad0452a6",
+          "036ff5a04ce62e24b04b634e",
+          "3298057d17ecead11ab2642c",
+          "354843fabef3145dd675b33a",
+          "56a643e34d201ed7e51046c3",
+          "7195fea8161bb91e80b64551",
+          "73f76a819ec853d2f0a323e7",
+          "80d1a3eaa4d5221823b11218",
+          "a67cc8b8fcdbeeb03cd5c0e5",
+          "d67d4d481416a639d9f00e27",
+          "de72c53097d67935684bf6f0",
+          "43af4e49a9ad7a3c6e5d9393",
+          "4caa06343c112eac5e403a1b",
+          "d7499d4a951bae6a891525ee",
+          "f7262a20271e62f13469e03d",
+          "0957446e622aa7d3f72a7096",
+          "5af76de18002f545ff783ae9",
+          "94f1899666c6d72719c845bf",
+          "01f685b8c3853002c83c037b",
+          "1afc8adac20efd5dd8693842",
+          "1b147b1abb400d06009ac19f",
+          "03eb9cbfa3ca3c50ac48ed75",
+          "731842c06c36ff68bc71e014",
+          "f1fb3ebe05523c43d5544fa4",
+          "9ba9a06712d9a6cf1a6f7036",
+          "c2aaed538c70acfea08e3005",
+          "ebffb8346cf90c993c62dcb2",
+          "5ad32d294c49ce50415a7321",
+          "665a474ad1945f9b8d667b79",
+          "e9f3dd7f27f0d435e0d0139a",
+          "3fd051f63131f65215f47401",
+          "459e82ce3539adadae102598",
+          "815b4cff0c5e1c10ca063809",
+          "304516ba3788af89f8e46118",
+          "bc426ebb9e5387c578b5bcd4",
+          "dc497347bfcf01ac894153df",
+          "8c9413a14e8a90cacb339206",
+          "98c6d148233d6c5e99020e9e",
+          "e0555b62f9fd5b66bbe2d252",
+          "056abdc961703334999bfa16",
+          "652aef5d83a4260d10acf5f5",
+          "d0507b3563f957afb9d846c1",
+          "34e176093c2930a670db910d",
+          "5430ed66c2deeada5a99046a",
+          "a2e605a296fbf613730aee50",
+          "0f10ad88f921c3cd52932bd8",
+          "7d88e809d112d6723c2965aa",
+          "18d5a3eaa8f313d2b9800abe",
+          "c48a8280f8dff6401e90012f",
+          "e6a41c1f708ca43e7ae68f60",
+          "1866914472e3f1050dc7c17c",
+          "70946483cb4d0ae873880f98",
+          "ab50754fb808505bc1fcf6f3",
+          "9607a3f1f9e4ac0d0633180c",
+          "b56eeb5e00f0661aacee9e4d",
+          "ff968d6618ec311c7acc8fe1",
+          "9bd10340f8fc4903dd7bdcb4",
+          "ae4687b9b69a64b139ba8ad3"
+        ],
+        "closureApproved": false,
+        "freezeApproved": false
+      },
+      {
+        "number": 215,
+        "pins": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "new": "c6892ceb367579493f11e76505af59b52779c095"
+          }
+        ],
+        "retained": [
+          "26bb203ffa1599411cad1cbc",
+          "4a22afe9398dd5bce685df69",
+          "c55dab198d167eea4b06a7ae"
+        ],
+        "closureApproved": false,
+        "freezeApproved": false
+      }
+    ],
+    "actualPins": {
+      "AGENTS.md": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "history-coverage.js": "7f049e17b7a6aa8e6892b7917b985a41ef274bd1",
+      "history-early-local-archive.js": "7cdfdb3ef692673e7847af51d43be747b37b2957",
+      "history-election-catalog.js": "8b77623fe643e3a9b280298424526ad58a256745",
+      "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+      "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "history-early-mayor-map.js": "3d99a2ad2f6ef310c6806cbf4a9ecfe7db445a5c",
+      "config/election-data-requirements.json": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "docs/collaboration-v2.md": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "docs/election-data-standard.md": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "docs/release-process.md": "5c25a32088775c46af8451c880e0115337442b66",
+      "docs/village-elections.md": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+      "assets/history-local-1994.json": "41960b454cea19a88e44326d0690c8b8212ad149",
+      "assets/history-local-1994-council.json": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+      "assets/history-local-council-supplement.json": "72966e76bb558091e8b66207282441490ded1db7",
+      "assets/history-legislative-turnout-1992.json": "853fc7a8fa2f0ddf2ba053a6209ed9244cadd1aa",
+      "assets/history-legislative-turnout-1995.json": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259",
+      "assets/history-legislative-turnout-1998.json": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "assets/history-legislative-turnout-2001.json": "111fbc6ccf8441db332f500c4ed63ecbfdf66b0d",
+      "assets/history-legislative-turnout-2004.json": "c109308788527e9b85f755613befcc272851eee7",
+      "assets/history-legislative-turnout-2008.json": "4602f148f7a95cdb4004362e14fe41ed03d50796",
+      "assets/history-legislative-turnout-2012.json": "2590f6951998aab3a35fe0c4cf8b1c3de4bc996c",
+      "assets/history-by-elections.json": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "assets/history-local-1997.json": "92b9d2ffc6c7b7468585033dbd99c5f23ec45372",
+      "assets/history-local-2001.json": "c42ef0f94e72303b3f5e6da4b0017247441ba2e8",
+      "assets/history-local-2005.json": "4c86be7e87201f5334503a177874580bc9040bc5",
+      "assets/history-local-2009.json": "6a21144cf2028bcea8183e9e75f920e99cc189c3",
+      "assets/history-local-2014.json": "e6f1d273d46e6866decce523174726a0a6669430",
+      "assets/history-local-2018.json": "5fb5c2c95b5a0d18f226a75b072e21582c8087aa",
+      "scripts/pr_review_cache.py": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "reports/backfill-task-library.json": "c6892ceb367579493f11e76505af59b52779c095",
+      "reports/by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+      "sources/history-expansion/township-taipei-1990-official.json": "a646f38780f4dcf2ed7f1470c8fe0c06be4e1162",
+      "sources/history-expansion/legislative-1989-secondary-staging.json": "f947802286a998f6016d97e0152933e9733fb9d0",
+      "sources/history-expansion/mayor-1989-secondary-staging.json": "03201094735275203fc75d92bd50715240f3b6bf",
+      "reports/research-handoffs/1990-taipei-township-official-overview.md": "7df2fb5360b04fc2365fb912cd0636943e8cbe24",
+      "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json": "2a2dc09007326335f4b28a100a764fc7ba2af0f3",
+      "reports/research-handoffs/1994-lienchiang-council-denominators.md": "9d5c9f514b6d341222b805ab1adf937df668e544",
+      "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json": "b1cb809131ab52cb1ba18cf92ca5711746f3c355",
+      "reports/research-handoffs/1990-1994-nantou-council-county-profile.md": "3f927b7bcf4d511d7b747ddee5bfbd719971e011",
+      "reports/research-handoffs/nantou-yearbook-executive-legislative.md": "064877a9638a2dd893b5fb1b04e013bcca5f7878",
+      "reports/research-handoffs/2005-nantou-council-scope-and-winners.md": "8d591a2107ff2cddb4555b2c4c5363e110c6b256",
+      "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8",
+      "sources/history-expansion/research/1994-nantou-council-gender-exhaustion/evidence.json": "4349f1f13b2f0468d067c29d4ee87ad80ca4f94a",
+      "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-handoff.md": "42fabf13c4288205b1b15757bb37996a33736f68",
+      "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-roster.json": "a1c6d0cc81ed52dc05926a09da802db510e54daa",
+      "sources/history-expansion/research/1994-lienchiang-council-denominators/registration-and-winners.json": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc",
+      "sources/history-expansion/research/1994-lienchiang-council-denominators/verify-qualification-roster.cjs": "a90b6855bb2752ab57793a23cdac1fae5caae4a1",
+      "sources/history-expansion/research/1994-lienchiang-council-denominators/verify.cjs": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a",
+      "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json": "64b6de792f4bc5b2bb778ca02d3d2b8171d222f7",
+      "sources/history-expansion/research/2005-nantou-council-scope-and-winners/check.py": "a7dac6bc32da47591ca75643c8a0a5f6e20f9a00",
+      "sources/history-expansion/research/2005-nantou-council-scope-and-winners/evidence.json": "0c450cb89ff843f9b83d616e5058cecce9817cb8",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/OVERVIEW-INTAKE.md": "5260c17d9af4e2aaa38ce25fce574865106fbbd1",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/candidate-overview-intake.json": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/evidence-overview.json": "77ef8eed7bf7c43d024c350433425fb0221de17f",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/official-overview.csv": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/overview-reconciliation.json": "e9c1f1c7b19728c3d461578e996514839a87860f",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/remaining.json": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/replay-overview-intake.py": "0644817fc8576dbb2a6d78af0bd1765b694d9caf",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/replay-transcription.csv": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/research-package.json": "483445fadbbf12cd815bab70e847069dc253ce89",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/source.json": "4910bbeaa7dbd96651611aa6b380eac56dde960a",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/verify.py": "0635457c9abc02ae5114ea35b414434a4edfa02a",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/check.py": "7ed4e6c292d229524caf09de727d67026089a2fb",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json": "4544077064953350dd32e8636c46642f3a4b86f2",
+      "sources/history-expansion/research/1994-lienchiang-council-d4-gender/evidence.json": "56d60bc2fe4f49f626a51dec6710f0a6ac4cb5b5",
+      "sources/history-expansion/research/1990-1994-nantou-council-county-profile/check.py": "4fa0b5cfc702c4989629ef24fe806c72ab17f0ff",
+      "sources/history-expansion/research/1990-1994-nantou-council-county-profile/county-profiles.json": "82ee4631896892d2ef6ec836e36bf429f02d4568",
+      "sources/history-expansion/research/1990-taipei-township-official-overview/raw/official-overview.pdf": "d3e9658eeb5654328da33dce956e743314a0727a"
+    }
+  },
+  "compatibilityLimits": [
+    "Coverage diff purely 2026-council Miaoli source proof; historical ten cycles complete deep equality, all other council counties deep equal. Other older archive/early model proof preserved by unchanged relevant function and source paths; no fresh 6 archive browser/model replay claimed.",
+    "Three official archived candidate XLSX and compressed precinct XLS bytes independently read from exact candidate raw GitHub, git SHA/SHA256/sheet XML/gzip decoded workbook fingerprints exact. No fresh original CEC XLSX download or fresh OCR claimed; source origin and actual original read independently established in prior candidate proof.",
+    "Miaoli 56 candidate objects and 8 district statistics unchanged; 27 printed incumbent yes and29 blank, blanks not used as new false. Expected one source task removal after generator; boundary and geography remain.",
+    "Six reference-map changes original shard exact after new metadata removal, previous links/group/locations exact. Historical reference not legal boundary. All previous source counts and 3 open PRs actual dynamic scope compatible; original direct source audits remain in proof; no duplicate credit.",
+    "Five historical adoption receipts original prior published proof retained, all 105 real keys present deep equal across reserved1416 and1417. Recheck actual new generated queue before final 317. No refs or ledger changed; no current-source publication claim."
+  ]
+}
