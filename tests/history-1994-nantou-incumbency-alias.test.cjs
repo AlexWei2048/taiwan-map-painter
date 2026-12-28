@@ -13,6 +13,8 @@ test('1994 Nantou identity crosswalk adds two runtime incumbencies without chang
  });
  assert.equal(reqs.filter(x=>/^assets\/history-local-1994-council\.json\?v=[^&]+$/.test(x)).length,1);
  assert.match(local.trendSummarySourceVersion(),/history-local-1994-council\.json\?v=20261224-taoyuan1994-incumbency-v1-keelung1994-gender-v1-keelung1994-wu-baoyu-v1"/);
+ assert.ok(reqs.some(x=>x.startsWith('assets/history-local-1994-council.json?v=')&&x.endsWith('-keelung1994-li-cifu-gender-v1')));
+ assert.ok(!local.trendSummarySourceVersion().includes('-keelung1994-li-cifu-gender-v1'),'gender-only addition does not invalidate numerical trend summaries');
  assert.equal(local.trendSummarySourceVersion(),JSON.parse(await fs.readFile(path.join(__dirname,'..','assets/history-trend-summary-v1/council-0.json'),'utf8')).sourceVersion);
  const ids=new Set(evidence.rows.map(r=>r.recordId));
  assert.equal(ids.size,2);

@@ -162,13 +162,14 @@ function exactCentral2005CouncilFeature(s,plan,x){
 }
 test('2005 council dated reference admits exactly 195 Taoyuan and four central objects under independent pinned gates',()=>{
  for(const cc of ['10003','10007','10009']){
-  const s=read('assets/village-elections/2005-council-regional/'+cc+'.json'),plan=V.shardGeometrySelection(registry,s),a=cc==='10003'?s.taoyuan2005CouncilReference:s.centralCountyCouncilReference,extra=read(plan.files.at(-1)),f=plan.files.flatMap(read),m=V.shardReferenceMatches(s,f),fn=cc==='10003'?exactTaoyuan2005CouncilFeature:exactCentral2005CouncilFeature;
+  const s=read('assets/village-elections/2005-council-regional/'+cc+'.json'),plan=V.shardGeometrySelection(registry,s),a=cc==='10003'?s.taoyuan2005CouncilReference:s.centralCountyCouncilReference,extra=read(cc==='10003'?plan.files.at(-1):a.extraFile),f=plan.files.flatMap(read),m=V.shardReferenceMatches(s,f),fn=cc==='10003'?exactTaoyuan2005CouncilFeature:exactCentral2005CouncilFeature;
+  if(cc!=='10003')assert.ok(plan.files.includes(a.extraFile));
   assert.equal(extra.length,({10003:195,10007:3,10009:1})[cc]);assert.ok(extra.every(x=>fn(s,plan,x)));assert.ok(f.every(x=>exactDatedFeature(s,plan,x)));
   if(cc==='10003'){assert.equal(extra.filter(x=>!x.id.startsWith(x.townId)).length,55);assert.equal(extra.filter(x=>x.townId==='1000305A').length,26);assert.equal(extra.filter(x=>x.townId==='1000304A').length,29);assert.equal(m.size,268);}
   for(const x of extra){const id=Object.keys(a.unitCodes).find(id=>a.unitCodes[id]===x.id),u=s.units.find(u=>u.id===id),match=m.get(id);assert.equal(match.sourceReportingKey,u.originalReportingKey);assert.equal(match.nameOfficial,u.nameOfficial);assert.equal(match.exactElectionDayBoundary,false);assert.equal(match.townId,u.townCode);}
   const x=extra[0],id=Object.keys(a.unitCodes).find(id=>a.unitCodes[id]===x.id);
   for(const delta of [{nameOfficial:'not original'},{townId:'00000000'},{geoOriginalId:'00000000000'},{d:x.d+'Z'}])assert.equal(fn(s,plan,{...x,...delta}),false);
-  assert.equal(fn({...s,year:2008},plan,x),false);assert.equal(fn(s,{...plan,files:plan.files.slice(0,-1)},x),false);assert.equal(fn(s,{...plan,exactElectionDayBoundary:true},x),false);
+  assert.equal(fn({...s,year:2008},plan,x),false);assert.equal(fn(s,{...plan,files:plan.files.slice(0,-1)},x),false);if(cc!=='10003')assert.equal(fn(s,{...plan,files:plan.files.filter(f=>f!==a.extraFile)},x),false);assert.equal(fn(s,{...plan,exactElectionDayBoundary:true},x),false);
   const bad={...s,units:s.units.map(u=>u.id===id?{...u,votes:u.votes.map(([k,n],i)=>[k,i===0?n+1:n])}:u)};assert.equal(fn(bad,plan,x),false);
  }
 });
