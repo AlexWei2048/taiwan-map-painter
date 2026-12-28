@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "a961fafa8c06a8a260fc95a6d09c6142b09a54ff",
+  "revision": "1269f027dd775c1d0f79405f9692d154cbf4dedc",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5418,
+  "taskCount": 5417,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 193,
-    "P3": 3682,
+    "P3": 3681,
     "P4": 745
   },
   "byYear": {
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 155
+    "2026": 154
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 294,
-    "council": 1719,
+    "council": 1718,
     "township": 835,
     "national-assembly": 458,
     "mayor": 656,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 48,
     "missing": 1034,
-    "unverified": 4096,
+    "unverified": 4095,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -115465,30 +115465,6 @@
       "electorate": "",
       "level": "county",
       "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "53120929cfb0e527c3f5bdc6",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
       "district": "",
       "recordId": "",
       "name": "",
