@@ -31,7 +31,7 @@ test('Correct previously cached name strings without changing unrelated text',()
   assert.ok(row);assert.equal(row.candidate_name,name);assert.equal(row.candidate_name_official,official);assert.equal(row.votes,votes);assert.equal(convert(official),correct);assert.equal(convert(name),correct);
   const originalRow=original.rows.find(r=>r.type==='township'&&r.name===name&&r.votes===votes&&r.number==='3');assert.ok(originalRow);
   assert.ok(!cache.includes('"name":"'+wrong+'"'));
-  for(const level of ['county','town']){const rows=township.years['1998'][level].voteRows;assert.equal(rows.length,1);assert.equal(rows[0].complete,false);assert.equal(rows[0].reason,'得票资料不完整');assert.equal(rows[0].valid,null);assert.deepEqual(rows[0].votes,{});assert.equal(rows[0].candidateDetails,undefined);}
+  for(const level of ['county','town']){const rows=township.years['1998'][level].voteRows;assert.equal(rows.length,1);assert.equal(rows[0].complete,false);assert.equal(rows[0].reason,'同范围有效票未能对账');assert.equal(rows[0].valid,null);assert.deepEqual(rows[0].votes,{});assert.equal(rows[0].candidateDetails,undefined);}
  }
  assert.equal(N.correct('魏耀干 · 乾燥 · 多烈-尤干'),'魏耀乾 · 乾燥 · 多烈-尤干');
 });
