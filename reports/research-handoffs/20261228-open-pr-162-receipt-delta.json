@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-28",
+  "baseMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+  "basisHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+  "receipts": [
+    {
+      "number": 162,
+      "head": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-open-162-bounded-original-runtime-replay",
+      "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "classification": "previously_adopted_historical_candidate_identity_and_internal_ballot_accounting",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "2b65d747efff9a799d1e80ef",
+        "851521a3c4e4be2591a07df4",
+        "8fb83eb49aafea6d8ef3843c",
+        "f01a13d7a761a99a7c2f0119",
+        "63c7ab5b14e10cfed38af2f6",
+        "7e191e1466bbf2f7a34a6cc3",
+        "db6d526b225aa69bfd1fc6d8",
+        "a3e6bfd8a5d89dd883838424",
+        "aea2de2925201faaa397a048",
+        "b995eea57854b8b7a88e95bc",
+        "4eb3737bf0b9871a2654ee79",
+        "57fef3bae48408043bcfd182",
+        "82c6ae456feb5b606405a451"
+      ],
+      "remaining": [
+        "2b65d747efff9a799d1e80ef",
+        "851521a3c4e4be2591a07df4",
+        "8fb83eb49aafea6d8ef3843c",
+        "f01a13d7a761a99a7c2f0119",
+        "63c7ab5b14e10cfed38af2f6",
+        "7e191e1466bbf2f7a34a6cc3",
+        "db6d526b225aa69bfd1fc6d8",
+        "a3e6bfd8a5d89dd883838424",
+        "aea2de2925201faaa397a048",
+        "b995eea57854b8b7a88e95bc",
+        "4eb3737bf0b9871a2654ee79",
+        "57fef3bae48408043bcfd182",
+        "82c6ae456feb5b606405a451"
+      ],
+      "retainedTaskKeys": [
+        "2b65d747efff9a799d1e80ef",
+        "851521a3c4e4be2591a07df4",
+        "8fb83eb49aafea6d8ef3843c",
+        "f01a13d7a761a99a7c2f0119",
+        "63c7ab5b14e10cfed38af2f6",
+        "7e191e1466bbf2f7a34a6cc3",
+        "db6d526b225aa69bfd1fc6d8",
+        "a3e6bfd8a5d89dd883838424",
+        "aea2de2925201faaa397a048",
+        "b995eea57854b8b7a88e95bc",
+        "4eb3737bf0b9871a2654ee79",
+        "57fef3bae48408043bcfd182",
+        "82c6ae456feb5b606405a451"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/history-expansion-taoyuan-1989-1990-tasks.json",
+          "blob": "11fe7d22a045612d170c16d8e187266e018691f7",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "421fb918bb9e9ebdee6f1a85a76d91b760857679",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/history-legislative-1992.json",
+          "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-1998.json",
+          "blob": "0271246eda49bf9448249ecfd5877be89326eaa6",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-2001.json",
+          "blob": "cba535785d1ab2b5e6b5ab66a6377714adb70721",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-1992-local.json",
+          "blob": "8213099b14b8381f8547a75319a14a5ad727775d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-2001-local.json",
+          "blob": "4c1bb771b87d582fc37430813ca74047022ae52d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1993.json",
+          "blob": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+          "blob": "d1f68238761440b92b57ada935b9a110631b0392",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+          "blob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+          "blob": "b2038b573c1fbdb688561225076c0fc1041ee317",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+          "blob": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+          "blob": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+          "blob": "a60459de0e72aa36c5785774006c065009662ab0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+          "blob": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+          "blob": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+          "blob": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261228-open-pr-162-adoption-replay.json",
+          "blob": "0e99f3aa6b954d1ea58681ff018f984d8755a89c",
+          "kind": "audit"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-open-pr-162-adoption-replay.json",
+      "release": {
+        "releasePR": 1417,
+        "releaseHead": "6f40e87971dba263205f67969a39a8c208dd9307",
+        "mergeSha": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+        "regressionRun": 52216932017,
+        "visualRun": 52216932040,
+        "pagesRun": 52220430141,
+        "verifyLiveRun": 52220431572,
+        "status": "success"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "scope": "实际候选和选区层24性别、17原印现任与24候选票，杨梅内部票券原表；13真实任务保留，六历史档案记录不冒充四队列计数。",
+        "sourceEvidenceAndSiteReplay": true,
+        "generatedTaskKeysRetained": 13
+      },
+      "exclusions": [
+        "不将1992党籍列冒充正式提名原件；1992现任本原表不载，不新增或删除现存结果。",
+        "新竹县全票种来源、地理、法定边界仍未完整核实，保留12真实核心任务；杨梅源核验旧任务未因内部6票补录关闭。",
+        "桃园龙潭/大溪1990当选回顾仅为旁证，不升级为正式当选结果；1993补选不创建推定场次。",
+        "24性别与17适用现任合计41项既有身份字段，以及24既有票和杨梅内部票券统计复验；新增正式票数、候选、统计、地图、缺口净减均为0；不作全PR结案。"
+      ]
+    }
+  ],
+  "scope": "仅新增未写正式台账的窄范围候选回执"
+}

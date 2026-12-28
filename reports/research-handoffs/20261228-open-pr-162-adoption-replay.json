@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-28",
+  "sourcePR": 162,
+  "sourcePRHead": "b73f6110c4d1254e4222833812f8138743c9eb61",
+  "reviewedAtMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+  "basisHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+  "scope": "已开放PR的既有实际采用窄范围：1992/1995/1998/2001新竹县区域民代候选24条和1993县长杨梅镇内部票券统计。其余1990/1993乡镇首长线索不结案。",
+  "closureApproved": false,
+  "freezeApproved": false,
+  "sourcePRFiles": [
+    {
+      "path": "reports/research-handoffs/1990-taoyuan-and-1992-2001-hsinchu-evidence.md",
+      "prBlob": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "mainBlob": "b2038b573c1fbdb688561225076c0fc1041ee317",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/evidence.json",
+      "prBlob": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "mainBlob": "c167acbee8854d9d85e060015ca8bf77a183a7f1",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv",
+      "prBlob": "d1f68238761440b92b57ada935b9a110631b0392",
+      "mainBlob": "d1f68238761440b92b57ada935b9a110631b0392",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods",
+      "prBlob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "mainBlob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/remaining.json",
+      "prBlob": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "mainBlob": "86122fece27c81d48c8b6eda7011fdfaec2bdd83",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/replay-yangmei-intake.py",
+      "prBlob": "a60459de0e72aa36c5785774006c065009662ab0",
+      "mainBlob": "a60459de0e72aa36c5785774006c065009662ab0",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/research-package.json",
+      "prBlob": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "mainBlob": "4b9ff604bf210616a9f26d3c7e1d5e1dff7a494e",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/source-current.json",
+      "prBlob": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "mainBlob": "23c0fdc6c98626f61ed5fd04c94ef6a864a585d8",
+      "same": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/yangmei-intake.json",
+      "prBlob": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "mainBlob": "d0f5e441712a268d53ccdccf82f80b4cf410bd29",
+      "same": true
+    }
+  ],
+  "originalPDF": {
+    "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+    "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+    "bytes": 24366758,
+    "pages": 626,
+    "httpStatus": 200,
+    "physicalPages": [
+      192,
+      193,
+      194,
+      198,
+      203
+    ],
+    "printedTables": [
+      "3-1-16",
+      "3-1-18",
+      "3-1-23",
+      "3-1-28"
+    ],
+    "method": "PyMuPDF从直接重取原件五页文字层提取行号、姓名、性别、正式推荐或1992党籍、票数、当选标记及适用是否现任。逐条验证研究CSV对应表格连续单元格唯一匹配，1992未载现任。",
+    "columns": [
+      "year",
+      "ballot_number",
+      "name_as_printed",
+      "gender_as_printed",
+      "party_as_printed",
+      "votes",
+      "elected",
+      "incumbent_at_election",
+      "pdf_page",
+      "printed_page"
+    ],
+    "rows": [
+      [
+        "1992",
+        "1",
+        "張宗明",
+        "男",
+        "中國全民福利黨",
+        "677",
+        "false",
+        "",
+        "192",
+        "191"
+      ],
+      [
+        "1992",
+        "2",
+        "徐益權",
+        "男",
+        "中國國民黨",
+        "42835",
+        "false",
+        "",
+        "192",
+        "191"
+      ],
+      [
+        "1992",
+        "3",
+        "林光華",
+        "男",
+        "民主進步黨",
+        "70731",
+        "true",
+        "",
+        "192",
+        "191"
+      ],
+      [
+        "1992",
+        "4",
+        "羅美文",
+        "男",
+        "勞動黨",
+        "9661",
+        "false",
+        "",
+        "193",
+        "192"
+      ],
+      [
+        "1992",
+        "5",
+        "彭賢璋",
+        "男",
+        "中華社會民主黨",
+        "1720",
+        "false",
+        "",
+        "193",
+        "192"
+      ],
+      [
+        "1992",
+        "6",
+        "陳欽鴻",
+        "男",
+        "真理黨",
+        "2226",
+        "false",
+        "",
+        "193",
+        "192"
+      ],
+      [
+        "1992",
+        "7",
+        "吳東昇",
+        "男",
+        "中國國民黨",
+        "57231",
+        "true",
+        "",
+        "193",
+        "192"
+      ],
+      [
+        "1995",
+        "1",
+        "鄭永金",
+        "男",
+        "中國國民黨",
+        "63254",
+        "true",
+        "false",
+        "194",
+        "193"
+      ],
+      [
+        "1995",
+        "2",
+        "林光華",
+        "男",
+        "民主進步黨",
+        "60249",
+        "true",
+        "true",
+        "194",
+        "193"
+      ],
+      [
+        "1995",
+        "3",
+        "徐益權",
+        "男",
+        "中國國民黨",
+        "24859",
+        "false",
+        "false",
+        "194",
+        "193"
+      ],
+      [
+        "1995",
+        "4",
+        "彭鳳貞",
+        "女",
+        "新黨",
+        "21351",
+        "false",
+        "false",
+        "194",
+        "193"
+      ],
+      [
+        "1998",
+        "1",
+        "鄭永金",
+        "男",
+        "中國國民黨",
+        "46176",
+        "true",
+        "true",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "2",
+        "田昭容",
+        "女",
+        "新黨",
+        "13121",
+        "false",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "3",
+        "葉國全",
+        "男",
+        "建國黨",
+        "882",
+        "false",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "4",
+        "張學舜",
+        "男",
+        "民主進步黨",
+        "47172",
+        "true",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "5",
+        "邱鏡淳",
+        "男",
+        "中國國民黨",
+        "49688",
+        "true",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "6",
+        "羅世洞",
+        "男",
+        "民主聯盟",
+        "9282",
+        "false",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "1998",
+        "7",
+        "徐能安",
+        "男",
+        "無",
+        "430",
+        "false",
+        "false",
+        "198",
+        "197"
+      ],
+      [
+        "2001",
+        "1",
+        "邱鏡淳",
+        "男",
+        "中國國民黨",
+        "64673",
+        "true",
+        "true",
+        "203",
+        "202"
+      ],
+      [
+        "2001",
+        "2",
+        "張學舜",
+        "男",
+        "民主進步黨",
+        "52175",
+        "true",
+        "true",
+        "203",
+        "202"
+      ],
+      [
+        "2001",
+        "3",
+        "田昭容",
+        "女",
+        "無",
+        "20376",
+        "false",
+        "false",
+        "203",
+        "202"
+      ],
+      [
+        "2001",
+        "4",
+        "黃煥吉",
+        "男",
+        "台灣團結聯盟",
+        "23307",
+        "false",
+        "false",
+        "203",
+        "202"
+      ],
+      [
+        "2001",
+        "5",
+        "陳進興",
+        "男",
+        "親民黨",
+        "40842",
+        "true",
+        "false",
+        "203",
+        "202"
+      ],
+      [
+        "2001",
+        "6",
+        "潘懷宗",
+        "男",
+        "新黨",
+        "2734",
+        "false",
+        "false",
+        "203",
+        "202"
+      ]
+    ],
+    "exactRows": 24,
+    "genderVerified": 24,
+    "applicableIncumbentsVerified": 17,
+    "original1992Incumbents": "原表无此列；现存正式值未由本次资料推断或改变"
+  },
+  "actualRuntime": {
+    "method": "真实Node/V8执行线上 history-query-cache.js、assets/history-legislative-candidates.js、history-legislative.js，调用HistoryLegislative.load四届原分片和两地方补充。逐条对账candidate及district rows；全部24名票数、性别、正式当选和17明载现任精确一致；四场有效票按逐候选加总闭合。",
+    "counts": [
+      7,
+      4,
+      7,
+      6
+    ],
+    "candidateRowsVerified": 24,
+    "genderVerified": 24,
+    "applicableIncumbentsVerified": 17,
+    "allPriorValuesUnchanged": true
+  },
+  "yangmei": {
+    "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+    "sha256": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+    "bytes": 28517,
+    "originalGithubAndPagesBytesExact": true,
+    "sheet": "市長選舉概況",
+    "row": 8,
+    "cell": "L8",
+    "date": "1993-11-27",
+    "office": "mayor",
+    "historicalCounty": "桃園縣",
+    "historicalTown": "楊梅鎮",
+    "controls": {
+      "registered_voters": 64298,
+      "ballots_cast": 45706,
+      "valid_votes": 44648,
+      "invalid_votes": 1058,
+      "issued_not_cast": 6
+    },
+    "sourcePrintedAs": "第十二屆；市長選舉概況表3-5，印26–27页",
+    "method": "ZIP/XML原始ODS单元格直接检查已領未投票數 / Num. of Abandon Vote明确标题；正式assets/history-local-1993.json唯一乡镇记录现有五个值完全相同。",
+    "exposure": "内部票券证据；用户已要求访客隐藏已领未投，不计用户可见或必需字段增量。"
+  },
+  "online": {
+    "verifiedMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+    "pagesRun": 52220430141,
+    "verifyLiveRun": 52220431572,
+    "exactPublicFileBlobs": {
+      "assets/history-legislative-1992.json": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e",
+      "assets/history-legislative-1995.json": "7e6803b0a0f16fe267a67a245500f96ae1b4820e",
+      "assets/history-legislative-1998.json": "0271246eda49bf9448249ecfd5877be89326eaa6",
+      "assets/history-legislative-2001.json": "cba535785d1ab2b5e6b5ab66a6377714adb70721",
+      "assets/history-legislative-1992-local.json": "8213099b14b8381f8547a75319a14a5ad727775d",
+      "assets/history-legislative-2001-local.json": "4c1bb771b87d582fc37430813ca74047022ae52d",
+      "assets/history-legislative-candidates.js": "f6815c1834737a36dd535781680af6d9c54bf596",
+      "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "history-legislative.js": "2e2eb711326d6ec838484e567c5ef3246d58c87e",
+      "assets/history-local-1993.json": "d2d8fb90ae0ee73c02db7c807f5f72cb9f66a742",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/hsinchu-regional.csv": "d1f68238761440b92b57ada935b9a110631b0392",
+      "sources/history-expansion/research/1990-taoyuan-and-1992-2001-hsinchu-evidence/raw/yangmei.ods": "87dad2a144dcfea7ec30ef66cb0669c38a405407"
+    },
+    "exactPublicFileCount": 12
+  },
+  "remainingCore": {
+    "previousQueueBlob": "c6892ceb367579493f11e76505af59b52779c095",
+    "currentQueuedReleaseBlob": "421fb918bb9e9ebdee6f1a85a76d91b760857679",
+    "all13ObjectsDeepEqual": true,
+    "keys": [
+      {
+        "taskId": "2b65d747efff9a799d1e80ef",
+        "year": 1992,
+        "field": "geography_verification"
+      },
+      {
+        "taskId": "851521a3c4e4be2591a07df4",
+        "year": 1992,
+        "field": "source_verification"
+      },
+      {
+        "taskId": "8fb83eb49aafea6d8ef3843c",
+        "year": 1992,
+        "field": "boundary_verification"
+      },
+      {
+        "taskId": "f01a13d7a761a99a7c2f0119",
+        "year": 1994,
+        "field": "source_verification"
+      },
+      {
+        "taskId": "63c7ab5b14e10cfed38af2f6",
+        "year": 1995,
+        "field": "boundary_verification"
+      },
+      {
+        "taskId": "7e191e1466bbf2f7a34a6cc3",
+        "year": 1995,
+        "field": "source_verification"
+      },
+      {
+        "taskId": "db6d526b225aa69bfd1fc6d8",
+        "year": 1995,
+        "field": "geography_verification"
+      },
+      {
+        "taskId": "a3e6bfd8a5d89dd883838424",
+        "year": 1998,
+        "field": "source_verification"
+      },
+      {
+        "taskId": "aea2de2925201faaa397a048",
+        "year": 1998,
+        "field": "geography_verification"
+      },
+      {
+        "taskId": "b995eea57854b8b7a88e95bc",
+        "year": 1998,
+        "field": "boundary_verification"
+      },
+      {
+        "taskId": "4eb3737bf0b9871a2654ee79",
+        "year": 2001,
+        "field": "source_verification"
+      },
+      {
+        "taskId": "57fef3bae48408043bcfd182",
+        "year": 2001,
+        "field": "geography_verification"
+      },
+      {
+        "taskId": "82c6ae456feb5b606405a451",
+        "year": 2001,
+        "field": "boundary_verification"
+      }
+    ]
+  },
+  "remainingEarlyArchive": {
+    "path": "reports/history-expansion-taoyuan-1989-1990-tasks.json",
+    "blob": "11fe7d22a045612d170c16d8e187266e018691f7",
+    "actualRecords": [
+      {
+        "taskId": "early|1990|township|原桃园县|candidate_results",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "candidate_results",
+        "status": "pending"
+      },
+      {
+        "taskId": "early|1990|township|原桃园县|gender",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "gender",
+        "status": "pending"
+      },
+      {
+        "taskId": "early|1990|township|原桃园县|formal_nomination",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "formal_nomination",
+        "status": "pending"
+      },
+      {
+        "taskId": "early|1990|township|原桃园县|incumbent",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "incumbent",
+        "status": "pending"
+      },
+      {
+        "taskId": "early|1990|township|原桃园县|town_statistics",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "town_statistics",
+        "status": "pending"
+      },
+      {
+        "taskId": "early|1990|township|原桃园县|winner_roster",
+        "year": 1990,
+        "office": "township",
+        "county": "原桃园县",
+        "field": "winner_roster",
+        "status": "pending"
+      }
+    ],
+    "scope": "这些属于历史补充档案，不冒充四队列任务；龙潭大溪1990尚缺正式原始票表及公告，龙潭1993补选日期未核。"
+  },
+  "exclusions": [
+    "不将1992党籍列冒充正式提名原件；1992现任本原表不载，不新增或删除现存结果。",
+    "新竹县全票种来源、地理、法定边界仍未完整核实，保留12真实核心任务；杨梅源核验旧任务未因内部6票补录关闭。",
+    "桃园龙潭/大溪1990当选回顾仅为旁证，不升级为正式当选结果；1993补选不创建推定场次。",
+    "24性别与17适用现任合计41项既有身份字段，以及24既有票和杨梅内部票券统计复验；新增正式票数、候选、统计、地图、缺口净减均为0；不作全PR结案。"
+  ]
+}
