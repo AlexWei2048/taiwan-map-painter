@@ -1,0 +1,1192 @@
+{
+  "schemaVersion": 1,
+  "scope": "Candidate-only compatibility and actual Native Node proof for single explicit incumbent, no closure or deployment",
+  "candidate": "6fc03d8159994c1b5fc4cdf2edb3c7bd95a2ac21",
+  "tree": "db9c4a25ce967bd4d6c3467c31cd2012059dd6c6",
+  "productionBaseline": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+  "parentLedger": "3a9e500e4326958aea269462bb90b196b64797dc",
+  "previousCompatibilityProof": "0ada3ff88d9affdca725c5ac5bcf20761c614da0",
+  "sourceProofInProduction": "sources/history-expansion/legislative-1989-secondary-staging.json#localResearch.pr295IncumbencyEvidence",
+  "target": {
+    "county": "臺中縣",
+    "district": "臺灣省第六選舉區",
+    "electorate": "regional",
+    "number": 4,
+    "name": "劉松藩",
+    "votes": 87946,
+    "previous": null,
+    "value": true,
+    "electedAsListed": true,
+    "rawInitialWinnerNoticeAlreadyEstablished": true
+  },
+  "checks": {
+    "nativePinnedFiles": 27,
+    "nativeTestsPassed": 8,
+    "nativeTestsFailed": 0,
+    "exactOldStagingGitBlobAfterDeletingOneFieldAndProof": "f947802286a998f6016d97e0152933e9733fb9d0",
+    "aggregateIdentityCoverage": [
+      0,
+      1,
+      12
+    ],
+    "nativeFirstWinnerCount": 83,
+    "oldMetadataGender": 71,
+    "oldExplicitNomination": 25,
+    "newNetFields": 1,
+    "newCandidateCount": 0,
+    "newVoteCount": 0,
+    "newStatsCount": 0,
+    "newMapCount": 0,
+    "remainingTaskId": "35b9dc2eb5a099eebc39f09f",
+    "expectedTaskDelta": 0
+  },
+  "compatibleAffected": [
+    {
+      "number": 347,
+      "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "oldProof": "reports/research-handoffs/20261227-pr347-adopted-original-online-closure-scope.json",
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f947802286a998f6016d97e0152933e9733fb9d0",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 168,
+      "head": "712fd1ace3c405b4f50a1587bc6094f6a7f369e1",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "remaining": [],
+      "oldProof": "reports/research-handoffs/20261226-168-original-delivery-acceptance.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 73,
+      "head": "74369867f73ad7c66305768c5593264e36504613",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "4a228e324450ed27df180d82",
+        "554d40378665f1ec8b5450f2",
+        "b13c5e95a1d4770091409f14",
+        "159c53f3721271d143cb2155",
+        "4065f98d4628bdd81c257b5c",
+        "5c5bc56ebeee28a566625d48",
+        "6cd448046608555c98fea593",
+        "707cafe9813ec26b1a0a05ce",
+        "91ff0a20ea03df56d509f909",
+        "a95021fa14c4c5210a74a0d1",
+        "ab22472a2b3a38bc0462de4a",
+        "bd50d9a546e4030bf6082a04",
+        "ccc46a7910614ce66a6a7d1b",
+        "d6e810188738a9d84593d282",
+        "d78e5d5fe739ad0b702467af",
+        "de14b451bc1b7004fad5d3b1",
+        "07ca4e699c845b5fc0f0cf96",
+        "0e17fb67f3e2480863cf3732",
+        "1c0de18853f56d8d87299b8b",
+        "1dce30c53491158111642cfe",
+        "20abc181024f19a6f97faff5",
+        "24e8592770b1a48e9a7fb6a1",
+        "288c5b349f9fa9ed672cfeed",
+        "3490e97a6e542413ddd5bafb",
+        "37e2a1bb0c4f8b6c36bdcefa",
+        "39bd57002e19725a9ecaf72f",
+        "3c12f1f9b61b5765847aa287",
+        "4357b0b8422bab85ba47356e",
+        "43d1e3a3d5af7f8c1a72376a",
+        "4ef659bfe63c42a9b713c7e4",
+        "4fa629463c41bf3dd479188f",
+        "547df7ff14078cf10d72ab65",
+        "549015b7be7be7802251db92",
+        "54cf0ab7e6de4b46b0c0a1dc",
+        "553769408a632ae3934fb278",
+        "598c165a5e3d6067647689cd",
+        "5a2778396ca8d346572a3b83",
+        "5b1daab0ea0ffacc70ad17cd",
+        "5b23ad53d03faadc261a30e8",
+        "5fff7d2e8ab78596701ed731",
+        "6476108bccee611bd4727961",
+        "6da414762949642d8efb44bb",
+        "83ddcbeb5605b3b22a27df33",
+        "84af2ca2facdb89052101eb5",
+        "8befdf79881ba2b151e40c76",
+        "8d7b8a17b096be91658d5d2e",
+        "97c402236827729e8b4ce5be",
+        "98462f624bd52d3ca44237d4",
+        "a46c9772026098255d6f5353",
+        "a879e4b75586064855a041ca",
+        "aa288f582e50a8a14a26eded",
+        "ace347997292bea94e1fa301",
+        "baa26759a74148f4aac10a52",
+        "bae0d3993ea726151e9ab338",
+        "bec987731b82c57458ff0f05",
+        "cae57b8c7c9b5fcd8e18d5e8",
+        "d9cf05c41d24999786459140",
+        "de3d6b98c691904af497c20b",
+        "e5c840f6219e37e97b87e7fd",
+        "e66c906b6ed97503f2b988d1"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 74,
+      "head": "8339f4482c5f5a7e9f2ad8733a62f480ba986075",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "0c87459e0e0cc355bf8d4f76",
+        "34188c3b685d0f2cdb24c203",
+        "62c6a2b18fb367346094b8a7",
+        "70718d77256eb0de3415acc6",
+        "718addcea97a17d70aab3e65",
+        "729eccbe23b9e8c63b041a86",
+        "822728bd525cb97a0cfc1c33",
+        "9c43e022004b6ad99dc6bd03",
+        "a498eb7bd81311db8a3d8bb0",
+        "c1fdc4cd6880d19342543707",
+        "025f4cf2f7f3aea84882903d",
+        "03ef015e0bd49bed19a83dfb",
+        "0e37b7e5624597dbb4e2821c",
+        "119a05a58c766e9fcc79b1e9",
+        "14813aedc320fd39535f829c",
+        "15ff3e4dabb10f5f73b7dd80",
+        "16fa838ddbf131273f061999",
+        "211c7f450642384aad4f3790",
+        "227efe57fdbe4dc163ecd4fd",
+        "246744f3e639d74f6ae6968f",
+        "2da7b30a367217562e21b067",
+        "31122355a2258845be0db2f7",
+        "3d8f6ccda84bb4de6ccb25f7",
+        "4d3ec180ecb9516b95cdf357",
+        "56eed2f221b1e158fe1015f3",
+        "676f7a07b12e341867dc1ce7",
+        "69bce8039f87c6bf26ca77b3",
+        "6d869410317b27a8585593e3",
+        "780cf625417d44ddf67bf043",
+        "799ac3fe3d0eefb026ca7834",
+        "7bef747b41f419d914fd32f5",
+        "a19b1af74059d73fb7659899",
+        "a226a80eefb1c411eb5075ec",
+        "a8a7d744aa9f0d7e78c4c2b1",
+        "ab0bcea678d400417797fdf1",
+        "af5a436c4418b4f6031f40ff",
+        "b355c62bae3ce6431e1d08c8",
+        "b40ba14fe991ed4282744106",
+        "be761658b0988c5e7a280e57",
+        "cb8dc9325cffbf37659a93ac",
+        "cc312a05ce8f61c025e1d074",
+        "cef7322947487837dcf899e3",
+        "d256e05ef058622fbd70d331",
+        "da38a4fa4786befb6cf4e8d4",
+        "e1160b5ee02561510432f311",
+        "e50404fac8ffd582f0dcfc7e",
+        "ebb6e6faea732a3ca8967015",
+        "ec7175139244731885215fbe",
+        "fd01285c781a63f1c07d9ad3"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 75,
+      "head": "5d57a899ab4fa65a76849c1d1de202f6ceb1fdd8",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "ee3cdae1bd036ded96bb3d42",
+        "03305a99a1731af8febf4440",
+        "195e9b64cf41acff4167d31f",
+        "3580fc8a4dd0d9d819747ca5",
+        "7838c1c1a8f3320fb12ebd56",
+        "7f8accea33b1f207d749ffdd",
+        "806a30f623a4b6bb1ada3887",
+        "09ae74faea90d5cceb72233b",
+        "277b71771323c0b8552a74d6",
+        "39d00df19e8c07561b63167e",
+        "596a90a791ac618fcbc458bf",
+        "6460a064097798716c3ca618",
+        "662ceed282fca94f5912652d",
+        "6752e0a25db3bdc68c22a703",
+        "6ddc5c448b04540457a6d1ae",
+        "6f89536de7d4e5a5ee582995",
+        "798fad3da7ce7194761ef530",
+        "88f3fe377652d9c8755608ee",
+        "8f870f86a3c037eaaad57c10",
+        "982363ffbc4754f5fb937fae",
+        "9f50532e25d8c76b2897dff5",
+        "a44618a6f0b9006d51d7c4df",
+        "b5f3a95e4f4e3fdaaf56fed3",
+        "bb725df6203b92cf84fc1eee",
+        "caa975f92abce6439c17f17e",
+        "ce912b90607a23683613f847",
+        "db97b74ddb76d808cfb17015",
+        "e714481c7c6dee303810b6af",
+        "e9f0e5b3cc7cb9ba3da371b2",
+        "ede2277ebc2b00668ba98d3b",
+        "f705cadafb3c137513c579d2",
+        "f8d23a1933d1d66b7345a374"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 77,
+      "head": "32c50c44447a35b0d6e8810fdae8dad33625b887",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "e05619441ad45a2e8ecf879d",
+        "3b7505d44625f39a7d71b12c",
+        "715829ed986b66590352f6c0",
+        "b6dbdf8d0fef5f89777812c5",
+        "fd9c22b308c3f90d17ca12b2",
+        "07f266cff5ff56c23fbbd44d",
+        "340d8b9f80e8debc7b2a9f04",
+        "384cb0673def56c600d29d09",
+        "3d2aff30a030b2c554dcdac6",
+        "43bf96d574271a885463b5e5",
+        "73cae40f20c5e30616d4ee1d",
+        "93b1e4f6449c236134d6f881",
+        "9e2c750fa2d2ebb8ef3c08be",
+        "a37b9f839b9e4b4a4934ea3a",
+        "abebb1892cf4e4f7bdb2be72",
+        "af94f660ac1949eee5554d5f",
+        "c4af85e98c65a016f35019b1",
+        "e0c13da82b7898869000999e",
+        "f62ac9689a489bc9351fe83f",
+        "f783b05b31fae24d3dcba20a",
+        "feb4ae875139c634fd944868"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 79,
+      "head": "75836e068e2e3d043b5b8f25c24bf2b5e2da3acd",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "0d75776d40b007e70f75175a",
+        "abfefaddaee01cc375a2db2a",
+        "dae8de8d84af9bc8a9259ed7",
+        "e47d7e6c0c6e0f8628c02e2c",
+        "f31c073fff147e88e8b8d0d0",
+        "2063212967b257c7316ed19c",
+        "319eec75720aac2ad09f4962",
+        "4fb0f5f78edb74b250226bd8",
+        "50c59fabe2f4755b19858fa5",
+        "79b62e95d4cf78e8243c36b2",
+        "7dd610d5a680a07b0e5bb066",
+        "86535c669192a8e7e1b28d54",
+        "87fff0c1fa6f20c81ae802f7",
+        "98fe6f35394d4ffab982b6db",
+        "a5424524adde16eea1f2124f",
+        "a71dab50e32de6ff68e3ce30",
+        "c2377b452f20ec7be92769ce",
+        "cce8f5ca0f7a00928c5e7761",
+        "e4798ea96a6c5ad464e6facc",
+        "e55d5ada2b106a27fbf12f35"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 81,
+      "head": "77623179bd7305bfd1a65b4c7e46497caedc64b7",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "2232c824836bfaaae6b0a7ab",
+        "e1a65d9d9410de01318d42c6",
+        "5dc64580370785f885b90d68",
+        "6ca6a4bebee5b689b050b61e",
+        "714d38dd3a83f89afe18d014",
+        "f4047cebac00078c5a42c254",
+        "086b0a86760f18e9b23b2dfe",
+        "0989773160979e441f29800b",
+        "22b0c6627771a12f83e5c122",
+        "27931c69014794a9fa40d4c6",
+        "2b21f353a8eff9713f0c0755",
+        "4aa8912e4b7cce7dc7cc4c33",
+        "4f167b7d55b03ef2c9d8bc94",
+        "568c3d61b6649cf6f94b0b6f",
+        "6107e1861e92063cb5a8e67b",
+        "664967b3aad79bf9aa57ab30",
+        "6ed1aa25b52d58328d86a331",
+        "9438ba8fe5154d6eddf7b248",
+        "b13d916bfd1ac0397f196568",
+        "b1db0558549e0b7b5b6f9e1d",
+        "be9075079d43ab756acf9199",
+        "d8092b5e414718bc9f139065",
+        "f0ec45c2da32e800dad27134",
+        "f71fb1f2e1a88e1dcd1a1b38"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 82,
+      "head": "8828383a3c75db15fe7882a925d7ddf444cbbef6",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "7840b234be7f4cac67d89ec8",
+        "b0b829c42b3c716f764e67cf",
+        "d5eaf4d93f4516b6d1c87627",
+        "03ef1313831cd26539e581f9",
+        "1ba355c3a6ba73550b79d0b6",
+        "26cb06b47f898035393b8f49",
+        "29add8c808cab3593cc191a3",
+        "35fdcc57bfb311ac7f1ba69b",
+        "3a11b31611ac94e4a6b5cb17",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "858ce54a071f6d9d957f7f73",
+        "9c5dc27107e1e104edf91468",
+        "9dfaf601502bbd990e344140",
+        "b4b59c8b890320168f2b413c",
+        "fe225b082ecbe2063157feff"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-closed-pr-1991-1996-registration-and-identity-scope-reuse.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 84,
+      "head": "468a5b5651654e13c377c052003c86769ce19466",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "451e26a36f97d4b004d1a12d",
+        "02d5959e1caf98d3361a2b63",
+        "0867f6e02d18687f41b6ef95",
+        "2e88ce3d6b21348003abe542",
+        "3843fddf292a8c4ba4563136",
+        "3f15a765518e559ba4cfb229",
+        "4a5ca92610b0fd591ad26e77",
+        "6fbb2af25af496ca35304ba0",
+        "d0879a98ccaa21b1a98f7304",
+        "f6ffb55e9cdd59538d7ba9a1"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 291,
+      "head": "ac7bb56e960e1466e39229c12ab4f602cc8486d6",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f947802286a998f6016d97e0152933e9733fb9d0",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 292,
+      "head": "81fa6008e1ca81564196dc23dbe7440a644a99e6",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "oldProof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "fe5d827cca398bcb86e9df9ec4235734efb81656",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f947802286a998f6016d97e0152933e9733fb9d0",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 122,
+      "head": "0bd857273b3b226a083494f70e24e07c2c60fb77",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "7cad37e4c90bc681b7de54e1",
+        "d7b54ec5eb5cbc259aa2ef97",
+        "12095af996a4284d6369e8ec",
+        "631b5eab73bc14502c9a57f5",
+        "6f8ac86b7a328a79889944af",
+        "7ece053d5bf8ca488e701da6",
+        "862ce54029744ed7a848be29",
+        "9e778833992f68fcc5ee8541",
+        "c07481fb5f5783136797355b",
+        "e228b513d37e952074b78651",
+        "f3dbda22e42e712b43a3cf48",
+        "fca598ed5b3ab14e5ae31bd5",
+        "15fbb3439a4cb22de7424b0c",
+        "9a8bd1c6496ce30739362625"
+      ],
+      "oldProof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f947802286a998f6016d97e0152933e9733fb9d0",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ],
+      "mentionsLiu": false
+    },
+    {
+      "number": 214,
+      "head": "969983cb2218d4f35c97de90d31cffea7aa36679",
+      "previouslyStale": false,
+      "scope": "data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "467f1b86fc927dc063c9c78a",
+        "9d4c1e82f535b63fad0452a6",
+        "036ff5a04ce62e24b04b634e",
+        "3298057d17ecead11ab2642c",
+        "354843fabef3145dd675b33a",
+        "56a643e34d201ed7e51046c3",
+        "7195fea8161bb91e80b64551",
+        "73f76a819ec853d2f0a323e7",
+        "80d1a3eaa4d5221823b11218",
+        "a67cc8b8fcdbeeb03cd5c0e5",
+        "d67d4d481416a639d9f00e27",
+        "de72c53097d67935684bf6f0",
+        "43af4e49a9ad7a3c6e5d9393",
+        "4caa06343c112eac5e403a1b",
+        "d7499d4a951bae6a891525ee",
+        "f7262a20271e62f13469e03d",
+        "0957446e622aa7d3f72a7096",
+        "5af76de18002f545ff783ae9",
+        "94f1899666c6d72719c845bf",
+        "01f685b8c3853002c83c037b",
+        "1afc8adac20efd5dd8693842",
+        "1b147b1abb400d06009ac19f",
+        "03eb9cbfa3ca3c50ac48ed75",
+        "731842c06c36ff68bc71e014",
+        "f1fb3ebe05523c43d5544fa4",
+        "9ba9a06712d9a6cf1a6f7036",
+        "c2aaed538c70acfea08e3005",
+        "ebffb8346cf90c993c62dcb2",
+        "5ad32d294c49ce50415a7321",
+        "665a474ad1945f9b8d667b79",
+        "e9f3dd7f27f0d435e0d0139a",
+        "3fd051f63131f65215f47401",
+        "459e82ce3539adadae102598",
+        "815b4cff0c5e1c10ca063809",
+        "304516ba3788af89f8e46118",
+        "bc426ebb9e5387c578b5bcd4",
+        "dc497347bfcf01ac894153df",
+        "8c9413a14e8a90cacb339206",
+        "98c6d148233d6c5e99020e9e",
+        "e0555b62f9fd5b66bbe2d252",
+        "056abdc961703334999bfa16",
+        "652aef5d83a4260d10acf5f5",
+        "d0507b3563f957afb9d846c1",
+        "34e176093c2930a670db910d",
+        "5430ed66c2deeada5a99046a",
+        "a2e605a296fbf613730aee50",
+        "0f10ad88f921c3cd52932bd8",
+        "7d88e809d112d6723c2965aa",
+        "18d5a3eaa8f313d2b9800abe",
+        "c48a8280f8dff6401e90012f",
+        "e6a41c1f708ca43e7ae68f60",
+        "1866914472e3f1050dc7c17c",
+        "70946483cb4d0ae873880f98",
+        "ab50754fb808505bc1fcf6f3",
+        "9607a3f1f9e4ac0d0633180c",
+        "b56eeb5e00f0661aacee9e4d",
+        "ff968d6618ec311c7acc8fe1",
+        "9bd10340f8fc4903dd7bdcb4",
+        "ae4687b9b69a64b139ba8ad3"
+      ],
+      "oldProof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "evidence",
+          "old": "f947802286a998f6016d97e0152933e9733fb9d0",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ],
+      "mentionsLiu": false
+    }
+  ],
+  "heldStale": [
+    {
+      "number": 86,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 124,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "3c38b80aa7a65a3db1d5fbe977e9b96b57bfd40f",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "ed404a15d32bf1797f263096383480339310ca4f",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 169,
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "5d8477ab740c04dc238de3d4287a28f230a0d924",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ]
+    },
+    {
+      "number": 170,
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "5d8477ab740c04dc238de3d4287a28f230a0d924",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ]
+    },
+    {
+      "number": 176,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "c5634a89f8a1e85ff727f77bc847a212ec98ebde",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        }
+      ]
+    },
+    {
+      "number": 177,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 182,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "ed404a15d32bf1797f263096383480339310ca4f",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 286,
+      "dependencies": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 293,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 294,
+      "dependencies": [
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "old": "3a70e226d7d62bc90ef9b53f05dbcd32f4477932",
+          "new": "c1edf4f5fac70d6bfc951ad850937681a4eb3719"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 297,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "4dbcb0df7396b2fe9e9e65c044a71503bb78b354",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 298,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "88b950ca6fdaa99033a582f6eed3468399484f1c",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 301,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 343,
+      "dependencies": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "1ef3fd9762c2e8374a8a030b9906b11346d43e30",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "ed404a15d32bf1797f263096383480339310ca4f",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 345,
+      "dependencies": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 365,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "a964fd54cefd4c5bc24fe538584e47673a6aad2a",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 396,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 400,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 406,
+      "dependencies": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "c48f99ba74c55d8f0de49d3f96b7e5ffa11311d6",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "58fefcec98f62b106fc56f5dde678a61b4ae5f82",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 409,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 410,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 411,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 456,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 474,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        }
+      ]
+    },
+    {
+      "number": 497,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 569,
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "old": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+          "new": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        }
+      ]
+    },
+    {
+      "number": 637,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "ed404a15d32bf1797f263096383480339310ca4f",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 786,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "85a5583c77a6e4f1fbc9b2cf2edcf6607c1f9a70",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 790,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "a4b1da8b05f3866f421cd44d25bed6be6d2bd88c",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 806,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "3f618d4c61339e688f70bceaafa360d57ce19313",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 811,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 833,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "1acd28d734804a9c6bc265db20a01dd956a49801",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 864,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "d1580c3ce17c8f4bbad59a3917a0905401df3f04",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 873,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "fef34fa967435eb7d74c7d302dcad930ddaed3f2",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 882,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "3f618d4c61339e688f70bceaafa360d57ce19313",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    },
+    {
+      "number": 883,
+      "dependencies": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "old": "9e959532a03c88b9fc75caf510885592ac0eab5b",
+          "new": "b82412d16ebbaf9ed8cd4c3ded4924fea31d0036"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "old": "666b1230b913182730b06400d6e5db32ba5b2346",
+          "new": "790169eda296595503f7fb2f5060828b268df016"
+        }
+      ]
+    },
+    {
+      "number": 420,
+      "dependencies": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "old": "dd8ad71ab666111538db9e004d82f8edb7e63411",
+          "new": "83037210047a7da162e9c611d8dfa75f6dab2c87"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "14 previously valid historical receipts still require coordinator re-pin after combined immutable runtime and generated artifact verification; old stale set not promoted",
+    "Research PR remains open; 11 other original Taichung county current incumbency fields pending",
+    "Source, registration, electoral result, geography, and legal boundary certification not promoted",
+    "The added function touches the one exact 1989 regional row; prior 1991/1996/2005 branches unchanged; no 33 old scope or receipt re-acceptance claimed"
+  ]
+}

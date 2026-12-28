@@ -1,0 +1,698 @@
+{
+  "schemaVersion": 1,
+  "scope": "Protected candidate display name convergence in exactly two Hualien 2026 derived source checks; compatibility-only candidate before generation",
+  "parent": "d675efc43cc07a19b3472e13171d2efec0fc036d",
+  "candidate": "5a10b74a90343d1236472ed80e07b152a6d5da07",
+  "candidateTree": "d2bf54b82b3331974bc534a516bac21b9c725127",
+  "previousCompatibility": {
+    "path": "reports/research-handoffs/20261228-next-134-scope-keelung-three-maps-nanzhuang-liu-five-closed-compatibility.json",
+    "blob": "cd7c1bd6e02ad3fa74fb5d45bb2c348ae287791e",
+    "counts": {
+      "baseline": 323,
+      "valid": 159,
+      "affected": 134,
+      "untouched": 25,
+      "staleHeld": 164,
+      "newPreviouslyAdoptedClosedScopes": 5,
+      "newBoundedOpenScopes": 2,
+      "expectedAfterGeneration": 330
+    }
+  },
+  "actualPins": {
+    "app": [
+      {
+        "path": "app.js",
+        "side": "old",
+        "sha": "14496452b6031347eb1b588385f40001a61064ed"
+      },
+      {
+        "path": "app.js",
+        "side": "new",
+        "sha": "14496452b6031347eb1b588385f40001a61064ed"
+      },
+      {
+        "path": "candidate-name-normalization.js",
+        "side": "old",
+        "sha": "16ff781e8578ab819276afb1837a5830a4343283"
+      },
+      {
+        "path": "candidate-name-normalization.js",
+        "side": "new",
+        "sha": "16ff781e8578ab819276afb1837a5830a4343283"
+      },
+      {
+        "path": "history-coverage.js",
+        "side": "old",
+        "sha": "3c33187d510099b14855734b8c2da76adf9b6e0a"
+      },
+      {
+        "path": "history-coverage.js",
+        "side": "new",
+        "sha": "b06f2727bb08b7e544126e4844893f0ca8153610"
+      },
+      {
+        "path": "history-core.js",
+        "side": "old",
+        "sha": "6824266beaf11809980e7a1bf161f3a95c156f29"
+      },
+      {
+        "path": "history-core.js",
+        "side": "new",
+        "sha": "6824266beaf11809980e7a1bf161f3a95c156f29"
+      },
+      {
+        "path": "history-cec-2026-recount.js",
+        "side": "old",
+        "sha": "b65873692a9532731e60d3e986a78cef954bd096"
+      },
+      {
+        "path": "history-cec-2026-recount.js",
+        "side": "new",
+        "sha": "b65873692a9532731e60d3e986a78cef954bd096"
+      },
+      {
+        "path": "assets/history-2026-winner-notices.json",
+        "side": "old",
+        "sha": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d"
+      },
+      {
+        "path": "assets/history-2026-winner-notices.json",
+        "side": "new",
+        "sha": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d"
+      },
+      {
+        "path": "assets/history-2026.json",
+        "side": "old",
+        "sha": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+      },
+      {
+        "path": "assets/history-2026.json",
+        "side": "new",
+        "sha": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+      }
+    ],
+    "runtime": [
+      {
+        "history-coverage.js": "3c33187d510099b14855734b8c2da76adf9b6e0a",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+        "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      },
+      {
+        "history-coverage.js": "b06f2727bb08b7e544126e4844893f0ca8153610",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+        "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      }
+    ],
+    "onlyChangedRuntimePath": [
+      "history-coverage.js"
+    ]
+  },
+  "counts": {
+    "oldValidCoverageDependencies": 117,
+    "oldAlreadyStaleCoverageDependencies": 47,
+    "overallAffectedStill": 134,
+    "overallUnaffectedStill": 25,
+    "staleHeldStill": 164,
+    "newOpenCoverageDependency": [
+      295
+    ],
+    "fiveClosedPinsUnchanged": true
+  },
+  "validCoverageReceiptNumbers": [
+    347,
+    564,
+    346,
+    168,
+    518,
+    522,
+    530,
+    563,
+    568,
+    73,
+    74,
+    75,
+    77,
+    79,
+    81,
+    82,
+    181,
+    285,
+    287,
+    288,
+    290,
+    106,
+    185,
+    279,
+    217,
+    218,
+    219,
+    220,
+    222,
+    223,
+    224,
+    226,
+    227,
+    228,
+    229,
+    230,
+    233,
+    234,
+    235,
+    51,
+    53,
+    54,
+    84,
+    107,
+    110,
+    148,
+    274,
+    275,
+    277,
+    280,
+    281,
+    282,
+    283,
+    284,
+    291,
+    292,
+    134,
+    136,
+    138,
+    140,
+    141,
+    143,
+    145,
+    146,
+    150,
+    151,
+    152,
+    240,
+    241,
+    244,
+    245,
+    246,
+    268,
+    270,
+    271,
+    272,
+    273,
+    153,
+    197,
+    253,
+    255,
+    257,
+    236,
+    238,
+    357,
+    340,
+    341,
+    342,
+    415,
+    416,
+    89,
+    90,
+    91,
+    158,
+    92,
+    93,
+    94,
+    95,
+    49,
+    56,
+    61,
+    62,
+    100,
+    101,
+    58,
+    64,
+    66,
+    68,
+    69,
+    71,
+    109,
+    122,
+    129,
+    149,
+    160,
+    213,
+    214
+  ],
+  "heldCoverageReceiptNumbers": [
+    88,
+    112,
+    121,
+    124,
+    125,
+    127,
+    147,
+    154,
+    161,
+    164,
+    165,
+    166,
+    167,
+    171,
+    172,
+    173,
+    174,
+    175,
+    177,
+    182,
+    192,
+    293,
+    297,
+    298,
+    301,
+    339,
+    344,
+    377,
+    389,
+    418,
+    453,
+    454,
+    456,
+    463,
+    474,
+    476,
+    483,
+    484,
+    490,
+    497,
+    515,
+    557,
+    569,
+    606,
+    639,
+    642,
+    873
+  ],
+  "oldPinFromPriorCandidate": "3c33187d510099b14855734b8c2da76adf9b6e0a",
+  "newPin": "b06f2727bb08b7e544126e4844893f0ca8153610",
+  "actualRuntime": {
+    "snapshotEqual": true,
+    "changedCounties": [
+      {
+        "county": "花莲县",
+        "equal": false,
+        "old": {
+          "roster": true,
+          "source": true,
+          "geography": false,
+          "boundary": false
+        },
+        "new": {
+          "roster": true,
+          "source": true,
+          "geography": false,
+          "boundary": false
+        },
+        "oldChecks": {
+          "passed": 6,
+          "conflicts": 2,
+          "unread": 0,
+          "total": 8
+        },
+        "newChecks": {
+          "passed": 8,
+          "conflicts": 0,
+          "unread": 0,
+          "total": 8
+        },
+        "oldDisplay": "conflict",
+        "newDisplay": "provisional",
+        "diffKeys": [
+          "coverageNotes",
+          "status",
+          "sourceState",
+          "verificationChecks",
+          "verificationSummary",
+          "verifiedFieldCount",
+          "verificationStatus"
+        ]
+      }
+    ],
+    "national": {
+      "old": {
+        "roster": true,
+        "source": false,
+        "geography": false,
+        "boundary": false
+      },
+      "new": {
+        "roster": true,
+        "source": false,
+        "geography": false,
+        "boundary": false
+      },
+      "changedKeys": [
+        "verificationChecks",
+        "verificationSummary",
+        "verifiedFieldCount"
+      ]
+    },
+    "checks": [
+      [
+        {
+          "report": "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json",
+          "passed": false,
+          "expected": [
+            "council:10015:03:010",
+            "郑干龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "actual": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "rows": 55
+        },
+        {
+          "report": "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json",
+          "passed": false,
+          "expected": [
+            "council:10015:03:010",
+            "郑干龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "actual": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "rows": 55
+        }
+      ],
+      [
+        {
+          "report": "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json",
+          "passed": true,
+          "expected": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "actual": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "rows": 55
+        },
+        {
+          "report": "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json",
+          "passed": true,
+          "expected": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "actual": [
+            "council:10015:03:010",
+            "郑乾龙",
+            "2",
+            "无党籍",
+            "男",
+            true,
+            4218
+          ],
+          "rows": 55
+        }
+      ]
+    ],
+    "pins": [
+      {
+        "history-coverage.js": "3c33187d510099b14855734b8c2da76adf9b6e0a",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+        "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      },
+      {
+        "history-coverage.js": "b06f2727bb08b7e544126e4844893f0ca8153610",
+        "history-local.js": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9",
+        "history-query-cache.js": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+        "history-core.js": "6824266beaf11809980e7a1bf161f3a95c156f29",
+        "history-cec-2026-recount.js": "b65873692a9532731e60d3e986a78cef954bd096",
+        "assets/opencc.js": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+        "candidate-name-normalization.js": "16ff781e8578ab819276afb1837a5830a4343283",
+        "app.js": "14496452b6031347eb1b588385f40001a61064ed",
+        "assets/history-2026.json": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+        "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+        "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51",
+        "sources/history-council-town-profiles-2026-new-taipei.json": "8eb45ef19315d3d99e6402564c087adb9391afe0",
+        "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json": "3ece3649143c82354a19377a152685a5791df472",
+        "sources/election-2026/results-staging/tainan-council-overview-20261129.json": "4af30d8f0e367a261a91eeda25aff97bd021c2e7",
+        "sources/election-2026/results-staging/council-town-st-20261204.json": "8066b6a7b28bab3ad7e7e2cd57bba7b6d8ccb1e3",
+        "sources/election-2026/results-staging/council-town-st-remaining-20261204.json": "97715bf67616842c8b3eff4402fc4522638e3b9c",
+        "reports/2026-council-district-notice.json": "682345b1d00a77721fb6ccab929763695e7e96ec",
+        "sources/history-expansion/research/2026-penghu-council-county-original/evidence.json": "ed005a771141a62d834a81a36370d8d8101f089c",
+        "sources/history-expansion/research/2026-penghu-council-county-original/candidate-verification-20261227.json": "b4f54e1d13565ca64e9872524a4ab2471764a28b",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json": "80fa61175799d73d25d967bd35759f903f1498c2",
+        "sources/history-expansion/research/2026-kinmen-council-county-original/candidate-verification-20261227.json": "43be699a263a15cdf406ad36cc06fd089f246f2a",
+        "sources/history-expansion/research/2026-lienchiang-council-original/candidate-verification-20261227.json": "605e6e1ab1b9f6ff33d57fad5913e5a061b3eb31",
+        "sources/history-expansion/research/2026-chiayi-city-council-original/candidate-verification-20261227.json": "162ff232f952d325dbc3010d2bd50bc7a5928022",
+        "sources/history-expansion/research/2026-yilan-council-original/public-workbook-incumbent-replay-20261227.json": "0247d0336e3b4506c67a16f50ae9106d6eab5e3a",
+        "sources/history-expansion/research/2026-hualien-council-original/public-result-incumbent-replay-20261227.json": "5cd868fef8d55518d98c9e56f8eb093bdf9126c5",
+        "sources/history-expansion/research/2026-hualien-council-original/complete-original-source-replay-20261228.json": "0d76245261edfe363ebfd9e804e95b828f321ceb",
+        "sources/history-expansion/research/2026-nantou-council-original/public-result-incumbent-replay-20261227.json": "e328df19f8ad0339e247d942a5a4cfb4ab2b94c0",
+        "sources/history-expansion/research/2026-chiayi-county-council-original/candidate-verification-20261227.json": "4354ed299f33c50db7a175484578c6af46d28750",
+        "sources/history-expansion/research/2026-miaoli-council-original/public-result-incumbent-replay-20261227.json": "7ac7ea7bc550652e88dd27d2b90056d7c6a692e5",
+        "sources/history-expansion/research/2026-miaoli-council-original/complete-original-source-replay-20261228.json": "3472ddc5494fc8d88f9df92148ae055c197c8752",
+        "sources/history-expansion/research/2026-keelung-city-council-original/partial-incumbent-replay-20261227.json": "262bcacbda4f71a3374ed550c6448b6b65fc51a4",
+        "sources/history-expansion/research/2026-keelung-city-council-original/public-result-replay-20261227.json": "5c5230628cfe3563052a0c163719b9dc8af9265a",
+        "sources/history-expansion/research/2026-keelung-city-council-original/complete-original-source-replay-20261228.json": "4796bcdad08ce376806b7c11fc674487944e6568",
+        "sources/history-expansion/research/2026-hsinchu-city-council-original/candidate-verification-20261227.json": "3b46f982bd7d72dad52eb69557645b7c86ea8396"
+      }
+    ]
+  },
+  "negativeCases": {
+    "negative": [
+      {
+        "field": "candidate_name",
+        "value": "郑干龙",
+        "source": false,
+        "checks": [],
+        "rejected": true
+      },
+      {
+        "field": "candidate_name_official",
+        "value": "鄭干龍",
+        "source": false,
+        "checks": [],
+        "rejected": true
+      },
+      {
+        "field": "ballot_number",
+        "value": "3",
+        "source": false,
+        "checks": [],
+        "rejected": true
+      },
+      {
+        "field": "votes",
+        "value": 4219,
+        "source": false,
+        "checks": [],
+        "rejected": true
+      },
+      {
+        "field": "contest_id",
+        "value": "council:10015:04",
+        "source": false,
+        "checks": [],
+        "rejected": true
+      },
+      {
+        "field": "party_name_official",
+        "value": "中国国民党",
+        "source": false,
+        "checks": [],
+        "rejected": true
+      }
+    ],
+    "browserNativeChecksEqual": true,
+    "browserDisplay": "已核验（本县市；全台仍待完整核验）",
+    "allDisplay": "来源冲突",
+    "candidateUntouched": {
+      "candidacy_id": "council:10015:03:010",
+      "candidate_id": "council:10015:03:010",
+      "contest_id": "council:10015:03",
+      "ballot_number": "2",
+      "candidate_name": "郑乾龙",
+      "candidate_name_official": "鄭乾龍",
+      "gender": "男",
+      "incumbent_at_election": true,
+      "party_id": null,
+      "party_name": "无党籍",
+      "party_name_official": "无党籍",
+      "votes": 4218,
+      "vote_share": 8.269777,
+      "elected_official": true,
+      "elected_mark": "*"
+    }
+  },
+  "nationalSummary": {
+    "old": {
+      "passed": 88,
+      "conflicts": 4,
+      "unread": 0,
+      "total": 92
+    },
+    "new": {
+      "passed": 90,
+      "conflicts": 2,
+      "unread": 0,
+      "total": 92
+    },
+    "sourceStateBefore": "conflict",
+    "sourceStateAfter": "conflict",
+    "evidenceDimensionsBefore": {
+      "roster": true,
+      "source": false,
+      "geography": false,
+      "boundary": false
+    },
+    "evidenceDimensionsAfter": {
+      "roster": true,
+      "source": false,
+      "geography": false,
+      "boundary": false
+    },
+    "otherCountyCount": 21,
+    "remainingTrueConflicts": 2
+  },
+  "noNewData": {
+    "votes": 0,
+    "statistics": 0,
+    "candidates": 0,
+    "incumbency": 0,
+    "maps": 0,
+    "coreTaskDelta": 0,
+    "sourceKeyAlreadyResolvedPreviously": "f17d9d0aa0b8aefce41dd482",
+    "originalElectionDatasetDeepEqual": true
+  },
+  "limits": [
+    "Most original historical functions unchanged by directly scoped helper. Previous actual proof remains bound except new coverage blob; only Hualien two source check outputs differ. Other 21 county objects deep equal; national sourceState remains conflict because two unrelated real conflicts remain.",
+    "Negative six mutations reject source promotion; no candidate ID, ballot, official name, vote or party normalization elsewhere. Original Hualien data and proof unchanged. New #295 draft coverage dependency must be repinned only after generation; five closed receipts unchanged."
+  ]
+}

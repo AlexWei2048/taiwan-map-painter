@@ -1,0 +1,1007 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+  "basisHead": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+  "status": "detached candidate; no formal ledger mutation",
+  "proofPath": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+  "proofBlob": "a55659e8b8eaaf37663885d10a198e29a5281bb2",
+  "receiptDrafts": [
+    {
+      "number": 261,
+      "head": "6de26acdad78afeb8ad4b289e73ac39dccf2035a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-261-actual-adoption-chain-replay",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:261:original-delivery"
+      ],
+      "remaining": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "retainedTaskKeys": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json",
+          "blob": "9fef3b1ac3226b2ba599795fc033b42621ef338f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-nccu-adjudication-acceptance.json",
+          "blob": "311fd92e6868205d0ec0e0231c944236d561ec76"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-pingtung-1998-2002-original-acceptance.test.cjs",
+          "blob": "cc66a9eae826cbd332a79cd0bb85b1c6f3109432"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261206-1998-pingtung-council-early-returns.md",
+          "blob": "9e73de784b562d34f70e7f7e4664fd4de89f268f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/district-statistics-differences.csv",
+          "blob": "f3df2627e86c21b203214db526708d79244ca0f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/name-variants.csv",
+          "blob": "3c5a5b343c8dd76611776d06f281b36a1a90b1e4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/source.json",
+          "blob": "503e1dab139264e909a0128cdc3d80b8259a9138"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-and-district-statistics.csv",
+          "blob": "bf65cef47ecb1b014522e6798ea94fc3199a4f12"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-candidate-returns.csv",
+          "blob": "0eaf8a161a188668baf93882c8719a91d580fec9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-profile-differences.csv",
+          "blob": "82d08f22660953fd268366c4a4641bb7ae124750"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-profile-missing.csv",
+          "blob": "a86ceee7f4cccaa38f4bdd37537e9cb8228cd948"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/verify.py",
+          "blob": "949c9e6087da8c2c3660d8a011723883b1e6df1f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/vote-discrepancies.csv",
+          "blob": "3aacf3f933c71c46ac8be82fde4c5c6f3620d297"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+          "blob": "a55659e8b8eaaf37663885d10a198e29a5281bb2"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+      "release": {
+        "releasePR": 1418,
+        "releaseHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+        "mergeSha": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+        "regressionRun": 52222735324,
+        "visualRun": 52222735255,
+        "pagesRun": 52225158560,
+        "verifyLiveRun": 52225159610,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 267,
+        "mergeSha": "d0a14c625b36627b9afc7338891009af8a70648a"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "1998 districts7–16 153 town candidate votes, 67 groups 266/268 stats, two related district total differences explicitly not a separate net reduction."
+      },
+      "exclusions": [
+        "No new formal votes, statistics, candidates, maps or task count decrease; previous adoption only.",
+        "Other actual fields and legal geometry, scope source or conflict status not claimed closed."
+      ]
+    },
+    {
+      "number": 262,
+      "head": "da849fbe0bbcd011375f0187bd5e920b22795b88",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-262-actual-adoption-chain-replay",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:262:original-delivery"
+      ],
+      "remaining": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "retainedTaskKeys": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json",
+          "blob": "9fef3b1ac3226b2ba599795fc033b42621ef338f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-nccu-adjudication-acceptance.json",
+          "blob": "311fd92e6868205d0ec0e0231c944236d561ec76"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-pingtung-1998-2002-original-acceptance.test.cjs",
+          "blob": "cc66a9eae826cbd332a79cd0bb85b1c6f3109432"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261206-1998-pingtung-council-regional-1-6.md",
+          "blob": "5ca274f88186c2c9de19df00d4f6f39e28ba3786"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/differences.csv",
+          "blob": "21353fc06034fd00381c2e4ac7d29b5524300c37"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/district-town-statistics.csv",
+          "blob": "ab06849b289d33c6d922a25c9a2ae61bb2a454c4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/source.json",
+          "blob": "1c38f75cbda4685fc04794dd3b7ac88b25634ba2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/town-candidate-votes.csv",
+          "blob": "6daf0e3a729e0edf440733862372e350cda31622"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/verify.py",
+          "blob": "9c6bfb2906b7f29ef1e42bd9716f4fa4778f3db5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+          "blob": "a55659e8b8eaaf37663885d10a198e29a5281bb2"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+      "release": {
+        "releasePR": 1418,
+        "releaseHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+        "mergeSha": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+        "regressionRun": 52222735324,
+        "visualRun": 52222735255,
+        "pagesRun": 52225158560,
+        "verifyLiveRun": 52225159610,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 267,
+        "mergeSha": "d0a14c625b36627b9afc7338891009af8a70648a"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "1998 districts1–6 538 town candidate votes and 32 groups 128 stats, four name variants preserved."
+      },
+      "exclusions": [
+        "No new formal votes, statistics, candidates, maps or task count decrease; previous adoption only.",
+        "Other actual fields and legal geometry, scope source or conflict status not claimed closed."
+      ]
+    },
+    {
+      "number": 265,
+      "head": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-265-actual-adoption-chain-replay",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:265:original-delivery"
+      ],
+      "remaining": [
+        "1a73c77a73ca4baa24b4b22f",
+        "a5210e5d95cdbabc0ed1711a",
+        "a885a2a54041d1083ff8ea52"
+      ],
+      "retainedTaskKeys": [
+        "1a73c77a73ca4baa24b4b22f",
+        "a5210e5d95cdbabc0ed1711a",
+        "a885a2a54041d1083ff8ea52"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-2002.json",
+          "blob": "e7df8e6fe9c476e81372873e79c38806c480d8a7"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-2002.json",
+          "blob": "39bef3d7b2bef53b09be11fd6b4932b767a02bd1"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-2002-taipei-nccu-adjudication-20261201.json",
+          "blob": "8c110103ee9ff7cad68b2dff014317ebfe1ef828"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json",
+          "blob": "9fef3b1ac3226b2ba599795fc033b42621ef338f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-nccu-adjudication-acceptance.json",
+          "blob": "311fd92e6868205d0ec0e0231c944236d561ec76"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-pingtung-1998-2002-original-acceptance.test.cjs",
+          "blob": "cc66a9eae826cbd332a79cd0bb85b1c6f3109432"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/20261206-2002-pingtung-council-original-returns.md",
+          "blob": "2fb42d738f00d3c0c4bb93464d60095ba47be1fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/differences.csv",
+          "blob": "cb524cbfb11cc793780e7899ea11e502f88838c1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/district-town-statistics.csv",
+          "blob": "a6512b290378961fcd28731168e4a4e3eae2153d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/district1-precinct-sums.csv",
+          "blob": "d0c1318e193f297deedd096c43db784f641b9e9d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/internal-arithmetic.csv",
+          "blob": "212f3093f17d7c1f23d57d8630319d5126675d3c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/nccu-district-statistics.csv",
+          "blob": "422508ebe4ff1c6c221c5626a8298d2b12ee808a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/source.json",
+          "blob": "6e01332a5e642dcf9fb16bb0034552778dfac493"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/town-candidate-votes.csv",
+          "blob": "dfbd77f0e1dbdf63ec7a8f4e9c65819aeab09ce1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/verify.py",
+          "blob": "8da40acf6b356c3a1e28a80e3d8a187354ad0dda"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+          "blob": "a55659e8b8eaaf37663885d10a198e29a5281bb2"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+      "release": {
+        "releasePR": 1418,
+        "releaseHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+        "mergeSha": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+        "regressionRun": 52222735324,
+        "visualRun": 52222735255,
+        "pagesRun": 52225158560,
+        "verifyLiveRun": 52225159610,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 267,
+        "mergeSha": "d0a14c625b36627b9afc7338891009af8a70648a"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "2002 16 districts, 614 town candidate votes, 99 groups 395/396 stats, Sandimen corrected in previous #267; original 278 registration and 184 internal ticket conflict retained."
+      },
+      "exclusions": [
+        "No new formal votes, statistics, candidates, maps or task count decrease; previous adoption only.",
+        "Other actual fields and legal geometry, scope source or conflict status not claimed closed."
+      ]
+    },
+    {
+      "number": 266,
+      "head": "860d462a88951bdf2dca425bbf69de37945a4548",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-266-actual-adoption-chain-replay",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:266:original-delivery"
+      ],
+      "remaining": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "retainedTaskKeys": [
+        "11c27a07f53862a6398bd0de",
+        "557d6b16f9272357594fe873",
+        "b603faef578b4b70c98f6792",
+        "bfbf257199846f48d3cf6793"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "1412b21dafdbc8440edd02e3c8b4dc274f6384c9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "72966e76bb558091e8b66207282441490ded1db7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-jianshi-recount.js",
+          "blob": "0139f82ea10b2ef99bddaa5e6427d6cc3fb5a64d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-council-town-1998.json",
+          "blob": "a3b21d276e2574204735859073d311f038b341d1"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-town-profiles-1998.json",
+          "blob": "55974305b1df7085364e3f521c2147f1f2402f80"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-council-nccu-town-verification-20261201.json",
+          "blob": "4cbbd6dec9291a79664d517da0ad1f78a6b395ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json",
+          "blob": "9fef3b1ac3226b2ba599795fc033b42621ef338f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-pingtung-1998-nccu-adjudication-acceptance.json",
+          "blob": "311fd92e6868205d0ec0e0231c944236d561ec76"
+        },
+        {
+          "kind": "audit",
+          "path": "tests/history-pingtung-1998-2002-original-acceptance.test.cjs",
+          "blob": "cc66a9eae826cbd332a79cd0bb85b1c6f3109432"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/1998-pingtung-council-source-adjudication.md",
+          "blob": "2b12158b1385755c2e21369ff1ed44a3f65290a6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/additional-differences.csv",
+          "blob": "d9e8940b72dd612e61da5ba71af154f4affbb2e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/candidacies.csv",
+          "blob": "8c7e0fe3a9747a7ee1418e074b78fc0a5c6ddc24"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/district-8-9-town-returns.csv",
+          "blob": "195bb9c9b3c2b60b8d8f4d878d429508a895905f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/district-returns.csv",
+          "blob": "f6a2efe0897fe0f13948630894af8b4fe1e0068d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/resolutions.csv",
+          "blob": "2fcc58ab9616455523d69342af12381dd5669041"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/source.json",
+          "blob": "340df81063997f43f4af928934a0f47d65863d6f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/verify.py",
+          "blob": "87e24935dd26f8f4e7c6cadf65d9668adc254bcb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+          "blob": "a55659e8b8eaaf37663885d10a198e29a5281bb2"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+      "release": {
+        "releasePR": 1418,
+        "releaseHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+        "mergeSha": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+        "regressionRun": 52222735324,
+        "visualRun": 52222735255,
+        "pagesRun": 52225158560,
+        "verifyLiveRun": 52225159610,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 267,
+        "mergeSha": "d0a14c625b36627b9afc7338891009af8a70648a"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "1998 NCCU direct 133 candidacies 798 exact fields, 16 district64 and 38 town152 exact; 10 paper/current conflicts kept under prior adjudication, no boundary/whole source claim."
+      },
+      "exclusions": [
+        "No new formal votes, statistics, candidates, maps or task count decrease; previous adoption only.",
+        "Other actual fields and legal geometry, scope source or conflict status not claimed closed."
+      ]
+    },
+    {
+      "number": 200,
+      "head": "96123567ce7eec1d87a18b099a079379d053497d",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed-200-actual-adoption-chain-replay",
+      "reviewedAtMain": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "previously_adopted_research_scope_reconfirmed_no_new_data",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "closed-research:200:original-delivery"
+      ],
+      "remaining": [
+        "48beca3b8e91eb42d5facf63",
+        "4b21d2f28d3ad40b5e47b11e",
+        "ad056beb7d4817057800b535",
+        "40f2c8eba3c69926c9a2bc81",
+        "806ee709d058a67f1f467dc5",
+        "8f5613d087423e951cc875cb"
+      ],
+      "retainedTaskKeys": [
+        "48beca3b8e91eb42d5facf63",
+        "4b21d2f28d3ad40b5e47b11e",
+        "ad056beb7d4817057800b535",
+        "40f2c8eba3c69926c9a2bc81",
+        "806ee709d058a67f1f467dc5",
+        "8f5613d087423e951cc875cb"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "1bb787a604227b5ebd488a206d5919259446823f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "2e2eb711326d6ec838484e567c5ef3246d58c87e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-1992.json",
+          "blob": "83cbc90eff04e94c4f2e2938c045db3dfcc2175e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-1992-local.json",
+          "blob": "8213099b14b8381f8547a75319a14a5ad727775d"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-legislative-candidates.js",
+          "blob": "f6815c1834737a36dd535781680af6d9c54bf596"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-1995.json",
+          "blob": "7e6803b0a0f16fe267a67a245500f96ae1b4820e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-turnout-1995.json",
+          "blob": "ab2a5fdec5cc503bc8b07f8c9e44d9fa793e6259"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative-turnout.js",
+          "blob": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261206-legislative-runtime-dedup-acceptance.json",
+          "blob": "f5ed5717c5930d5547011eb98c7ad2c7a43270c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "reports/research-handoffs/1992-1995-yilan-legislative.md",
+          "blob": "20850b472be303aa336c2522810281ef2c889e94"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-1995-yilan-legislative/candidate-evidence.csv",
+          "blob": "2c19e335cdb518150933b612f5f41c8c276345ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-1995-yilan-legislative/gender-suggestions.json",
+          "blob": "d85ef99c3c86dafd2164d54aa8e581018cf8f483"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-1995-yilan-legislative/reconcile.py",
+          "blob": "c93c8ab2a5e5ce6a8215cfdc6d193996e112984b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-1995-yilan-legislative/regional-town-votes.csv",
+          "blob": "fbd7612282a26b6048ebc75a1a4b82ffa9f17b90"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+          "blob": "a55659e8b8eaaf37663885d10a198e29a5281bb2"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-200-261-262-265-266-adoption-replay.json",
+      "release": {
+        "releasePR": 1418,
+        "releaseHead": "ab348040fd03e2b36d06f9c8025218af835191ca",
+        "mergeSha": "24c0f750cbf5af06e31f8c645df74ffef1e3fc1d",
+        "regressionRun": 52222735324,
+        "visualRun": 52222735255,
+        "pagesRun": 52225158560,
+        "verifyLiveRun": 52225159610,
+        "status": "success"
+      },
+      "initialRelease": {
+        "releasePR": 204,
+        "mergeSha": "298b8158fc29420f47edd4d178267b51f17ffdef"
+      },
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "newlyReconfirmedReceiptScope": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "scope": "44 current gender exact; 44 scope-valid vote cells and eight regional winners exact; 95/96 town votes, Jiaoxi and Lin Tiensheng/Tian Maofa conflicts kept."
+      },
+      "exclusions": [
+        "No new formal votes, statistics, candidates, maps or task count decrease; previous adoption only.",
+        "Other actual fields and legal geometry, scope source or conflict status not claimed closed."
+      ]
+    }
+  ]
+}

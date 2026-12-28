@@ -1,0 +1,1240 @@
+{
+  "schemaVersion": 1,
+  "scope": "Compatibility of #650 bounded Nanzhuang signed pre-election notice atop fixed #1419 candidate; no production release, no closure, no counts attributed to pre-existing data",
+  "parent": "f705ebc5d76ebd0296d4e49bd6945568c1fc9cc9",
+  "parentTree": "c0d9e525334654c1ac405f5335c4dec2908f25a5",
+  "priorNativeCandidate": "4c8e1522af42b7a52fc5b2108dc23bc02c40d584",
+  "parentLedger": {
+    "blob": "3a9e500e4326958aea269462bb90b196b64797dc",
+    "total": 323,
+    "valid": 159,
+    "stale": 164,
+    "compatibilityProofBlob": "0ada3ff88d9affdca725c5ac5bcf20761c614da0"
+  },
+  "changedProductionPaths": {
+    "history-loader.js": {
+      "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+      "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+    },
+    "index.html": {
+      "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+      "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+    },
+    "map-v60.html": {
+      "old": "84a72ff943f94490f251e1b944ee408c90efb097",
+      "new": "781a993bac53fc51911e5c951fbf7c6ab56875b5"
+    },
+    "assets/history-by-elections.json": {
+      "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+      "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+    }
+  },
+  "exactOriginalProductionComparison": {
+    "count": 173,
+    "allPriorObjectsDeepEqualAfterRemovingOnly": [
+      "town_scope_source",
+      "town_scope_notice"
+    ],
+    "oldBlobRestored": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+    "allUnchangedAssetsInherited": true,
+    "threeEntryCacheFilesOnlyChangedByOneMarker": true,
+    "nativeNodePriorPinPass": 2,
+    "oldUIExistingSourceRouteUnmodified": true
+  },
+  "counts": {
+    "affectedPreviouslyValid": 15,
+    "affectedAlreadyStale": 45,
+    "totalAffected": 60,
+    "newSourceLink": 1,
+    "announcedWholeVillageScopes": 9,
+    "newFormalCandidates": 0,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "newMaps": 0,
+    "retainedCoreTasks": 3,
+    "retainedVillageTasks": 2
+  },
+  "eligibleAffected": [
+    {
+      "number": 323,
+      "stale": false,
+      "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261226-priority47-part3-pr323-reuse.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "village:by:legislative:2011-03-05:高雄市:4",
+        "village:by:legislative:2011-03-05:台南市:4",
+        "village:by:legislative:2009-03-28:台北市:6",
+        "village:by:legislative:2009-03-14:苗栗县:1"
+      ],
+      "taskKeys": [
+        "closed-research:323:original-delivery"
+      ]
+    },
+    {
+      "number": 624,
+      "stale": false,
+      "head": "9fb25d2c8c9ff7e784e7cbcf1c876b0c1cecab1e",
+      "scope": "data",
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261226-closed-pr-641-642-624-627-620-reuse-verification.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:2004-07-17:高雄市:5#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:624:original-delivery"
+      ]
+    },
+    {
+      "number": 627,
+      "stale": false,
+      "head": "9d48823ad28078846b4ed87bf320701b767b2b94",
+      "scope": "data",
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261226-closed-pr-641-642-624-627-620-reuse-verification.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:627:original-delivery"
+      ]
+    },
+    {
+      "number": 600,
+      "stale": false,
+      "head": "633a8204f0c51fe6060e64b8ea0b2b89c76ae719",
+      "scope": "research_archive",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261226-priority47-part5-518-522-530-563-568-600-reuse.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:township:2008-05-11:台北县:烏來鄉#tickets",
+        "by:township:2008-05-11:台北县:瑞芳鎮#primary-source",
+        "by:township:2008-05-11:台北县:瑞芳鎮#turnout",
+        "by:township:2008-05-11:台北县:瑞芳鎮#party",
+        "by:township:2008-05-11:台北县:瑞芳鎮#gender"
+      ],
+      "taskKeys": [
+        "closed-research:600:original-delivery"
+      ]
+    },
+    {
+      "number": 278,
+      "stale": false,
+      "head": "33361591f0415732992dac2b7edbe5322caa6533",
+      "scope": "research_archive",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261226-priority47-remaining21-narrow-uptake-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:1997-01-19:屏东县:16#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:278:original-delivery"
+      ]
+    },
+    {
+      "number": 249,
+      "stale": false,
+      "head": "379e90224543468aee64d307f80009cf808f2d68",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-236-238-249-adoption-scope-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "village:by:council:2007-12-22:台中市:7"
+      ],
+      "taskKeys": [
+        "closed-research:249:original-delivery"
+      ]
+    },
+    {
+      "number": 336,
+      "stale": false,
+      "head": "e4a05ba37f40e230c941a8a80a9920f9c4d1b4d3",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-308-336-357-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "village:by:township:2008-01-26:云林县:斗六市",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "taskKeys": [
+        "closed-research:336:original-delivery"
+      ]
+    },
+    {
+      "number": 313,
+      "stale": false,
+      "head": "7cc4f55920b451400b265d1c36c3478274c6cef5",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "village:by:legislative:2010-01-09:桃園县:2",
+        "village:by:legislative:2010-01-09:台中县:3",
+        "village:by:legislative:2010-01-09:台东县:all"
+      ],
+      "taskKeys": [
+        "closed-research:313:original-delivery"
+      ]
+    },
+    {
+      "number": 319,
+      "stale": false,
+      "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "village:by:legislative:2010-02-27:花蓮县:all",
+        "village:by:legislative:2010-02-27:桃園县:3",
+        "village:by:legislative:2010-02-27:新竹县:all"
+      ],
+      "taskKeys": [
+        "closed-research:319:original-delivery"
+      ]
+    },
+    {
+      "number": 320,
+      "stale": false,
+      "head": "98792c0789962b0ae017668387364a11c204ab91",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-313-319-320-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "village:by:legislative:2010-02-27:新竹县:all",
+        "village:by:legislative:2010-02-27:嘉義县:2"
+      ],
+      "taskKeys": [
+        "closed-research:320:original-delivery"
+      ]
+    },
+    {
+      "number": 412,
+      "stale": false,
+      "head": "23077627f62044ee796c03e103287bc5ab41ca27",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-412-441-445-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:412:original-delivery"
+      ]
+    },
+    {
+      "number": 445,
+      "stale": false,
+      "head": "dda54891c0732744a5e6700b5fd97aa16abe5d61",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-412-441-445-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:445:original-delivery"
+      ]
+    },
+    {
+      "number": 441,
+      "stale": false,
+      "head": "d8b90cb47afc18eaf72e0eba918356630988a65d",
+      "scope": "data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "kind": "production",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-412-441-445-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:1999-04-17:台南县:8#tickets"
+      ],
+      "taskKeys": [
+        "closed-research:441:original-delivery"
+      ]
+    },
+    {
+      "number": 116,
+      "stale": false,
+      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
+      "scope": "data",
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261227-closed-pr-109-116-122-129-149-adoption-runtime-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "by:council:2004-07-17:高雄市:2#tickets",
+        "by:council:2004-07-17:高雄市:3#tickets",
+        "by:council:2004-07-17:高雄市:4#tickets",
+        "by:council:2004-07-17:高雄市:5#tickets",
+        "by:council:2004-07-17:高雄市:indigenous#tickets",
+        "village:by:council:2004-07-17:高雄市:indigenous",
+        "village:by:council:2004-07-17:高雄市:5",
+        "village:by:council:2004-07-17:高雄市:4",
+        "village:by:council:2004-07-17:高雄市:3",
+        "village:by:council:2004-07-17:高雄市:2"
+      ],
+      "taskKeys": [
+        "closed-research:116:original-delivery"
+      ]
+    },
+    {
+      "number": 214,
+      "stale": false,
+      "head": "969983cb2218d4f35c97de90d31cffea7aa36679",
+      "scope": "data",
+      "pins": [
+        {
+          "kind": "evidence",
+          "path": "assets/history-by-elections.json",
+          "blob": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ],
+      "proof": "reports/research-handoffs/20261228-closed-pr-160-212-213-214-215-adoption-replay.json",
+      "mentionsNewScope": false,
+      "closureApproved": false,
+      "freezeApproved": false,
+      "remaining": [
+        "467f1b86fc927dc063c9c78a",
+        "9d4c1e82f535b63fad0452a6",
+        "036ff5a04ce62e24b04b634e",
+        "3298057d17ecead11ab2642c",
+        "354843fabef3145dd675b33a",
+        "56a643e34d201ed7e51046c3",
+        "7195fea8161bb91e80b64551",
+        "73f76a819ec853d2f0a323e7",
+        "80d1a3eaa4d5221823b11218",
+        "a67cc8b8fcdbeeb03cd5c0e5",
+        "d67d4d481416a639d9f00e27",
+        "de72c53097d67935684bf6f0",
+        "43af4e49a9ad7a3c6e5d9393",
+        "4caa06343c112eac5e403a1b",
+        "d7499d4a951bae6a891525ee",
+        "f7262a20271e62f13469e03d",
+        "0957446e622aa7d3f72a7096",
+        "5af76de18002f545ff783ae9",
+        "94f1899666c6d72719c845bf",
+        "01f685b8c3853002c83c037b",
+        "1afc8adac20efd5dd8693842",
+        "1b147b1abb400d06009ac19f",
+        "03eb9cbfa3ca3c50ac48ed75",
+        "731842c06c36ff68bc71e014",
+        "f1fb3ebe05523c43d5544fa4",
+        "9ba9a06712d9a6cf1a6f7036",
+        "c2aaed538c70acfea08e3005",
+        "ebffb8346cf90c993c62dcb2",
+        "5ad32d294c49ce50415a7321",
+        "665a474ad1945f9b8d667b79",
+        "e9f3dd7f27f0d435e0d0139a",
+        "3fd051f63131f65215f47401",
+        "459e82ce3539adadae102598",
+        "815b4cff0c5e1c10ca063809",
+        "304516ba3788af89f8e46118",
+        "bc426ebb9e5387c578b5bcd4",
+        "dc497347bfcf01ac894153df",
+        "8c9413a14e8a90cacb339206",
+        "98c6d148233d6c5e99020e9e",
+        "e0555b62f9fd5b66bbe2d252",
+        "056abdc961703334999bfa16",
+        "652aef5d83a4260d10acf5f5",
+        "d0507b3563f957afb9d846c1",
+        "34e176093c2930a670db910d",
+        "5430ed66c2deeada5a99046a",
+        "a2e605a296fbf613730aee50",
+        "0f10ad88f921c3cd52932bd8",
+        "7d88e809d112d6723c2965aa",
+        "18d5a3eaa8f313d2b9800abe",
+        "c48a8280f8dff6401e90012f",
+        "e6a41c1f708ca43e7ae68f60",
+        "1866914472e3f1050dc7c17c",
+        "70946483cb4d0ae873880f98",
+        "ab50754fb808505bc1fcf6f3",
+        "9607a3f1f9e4ac0d0633180c",
+        "b56eeb5e00f0661aacee9e4d",
+        "ff968d6618ec311c7acc8fe1",
+        "9bd10340f8fc4903dd7bdcb4",
+        "ae4687b9b69a64b139ba8ad3"
+      ],
+      "taskKeys": [
+        "closed-research:214:original-delivery"
+      ]
+    }
+  ],
+  "heldStale": [
+    {
+      "number": 86,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 121,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 125,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 159,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 173,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "assets/history-by-elections.json",
+          "blob": "11950cade350eb6daa31c17dae04d8596111297e",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 184,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 286,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 314,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 335,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 337,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "e623c8aa981da8cd5a02a7872965ffd1deb80f98",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 338,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 343,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "1ef3fd9762c2e8374a8a030b9906b11346d43e30",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 345,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 365,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "a964fd54cefd4c5bc24fe538584e47673a6aad2a",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 396,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 400,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 406,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "c48f99ba74c55d8f0de49d3f96b7e5ffa11311d6",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "58fefcec98f62b106fc56f5dde678a61b4ae5f82",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 409,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 410,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 411,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 419,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 436,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 453,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 456,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 461,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 474,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        }
+      ]
+    },
+    {
+      "number": 476,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        }
+      ]
+    },
+    {
+      "number": 497,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 604,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 605,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "d23cd9f7f33a9f6390e1974bbad9c45fc3b0e74a",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 622,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "bbdf4b0a140aef2804e13e60aa998493f6cf74d9",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 632,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 637,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 655,
+      "pins": [
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        }
+      ]
+    },
+    {
+      "number": 786,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "85a5583c77a6e4f1fbc9b2cf2edcf6607c1f9a70",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 790,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "a4b1da8b05f3866f421cd44d25bed6be6d2bd88c",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 806,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 811,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 833,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "1acd28d734804a9c6bc265db20a01dd956a49801",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 864,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "d1580c3ce17c8f4bbad59a3917a0905401df3f04",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 873,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 882,
+      "pins": [
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "3f618d4c61339e688f70bceaafa360d57ce19313",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    },
+    {
+      "number": 883,
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "9e959532a03c88b9fc75caf510885592ac0eab5b",
+          "old": "5b7b3c340e4f4256440db0ba0cedfad4f312fbfb",
+          "new": "2d9a255b69f7a059bfa5b10ac474f5a249425efb"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "666b1230b913182730b06400d6e5db32ba5b2346",
+          "old": "84a72ff943f94490f251e1b944ee408c90efb097",
+          "new": "781a993bac53fc51911e5c951fbf7c6ab56875b5"
+        }
+      ]
+    },
+    {
+      "number": 420,
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "518a56729fc7b67518ad329ba40dffb0ec97760a",
+          "old": "1470c5ac1f9554a5b77a1d7cb6686c22c5d50eff",
+          "new": "120facc6a142b4df61ad83c8d9dcb67f79c06eca"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "dd8ad71ab666111538db9e004d82f8edb7e63411",
+          "old": "a83a63c3fea59bc00aaf8ba902235a08f262134a",
+          "new": "096dd323e43363ac8a3e929fe765166c1d572235"
+        }
+      ]
+    }
+  ],
+  "exactCacheTestUpdates": [
+    {
+      "path": "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+      "oldBlob": "622125e6a2ff3d0d33e382f56f6014ea84898337",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-2008-metro-stable-roster-reference.test.cjs",
+      "oldBlob": "cd76b98676ba16c68c599d21dc027cd0d1869be7",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-2010-metro-glyph18.test.cjs",
+      "oldBlob": "3ec548de307e3c13a270940c4f8146ae296c01e4",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs",
+      "oldBlob": "4021f94725c946d85cc148f7df651409708bffb5",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+      "oldBlob": "ca832e59c308b424bb1db44b149ce596ec48d7c2",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-2024-keelung-president-source-verification.test.cjs",
+      "oldBlob": "d1999c6e29fea8292a9361a1c824e272340e46f1",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+      "oldBlob": "9173837c050b32ee76d7d41dd1f220756be70df6",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-assembly-1996-yunlin-cache.test.cjs",
+      "oldBlob": "4b2dbaf26660c287b2f34a12695108d10c161f40",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-city-council-1989-incumbency.test.cjs",
+      "oldBlob": "eb9ea7166a6bedd11eb83625a6cad5c530a5fb07",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-council-town-coverage-count.test.cjs",
+      "oldBlob": "20e3178cfddb8d39d9f1608e6f8b2f357ae8f2b5",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/history-taitung-lugu-retrospective-winners.test.cjs",
+      "oldBlob": "21d17a73a24faf048a239100ecb0f4d52f66e752",
+      "exactMarkerAdditions": 2
+    },
+    {
+      "path": "tests/history-taoyuan2012-stable-roster-reference.test.cjs",
+      "oldBlob": "42d385cb5d8785a071e5cfa117a2e4e1f42904f9",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/kaohsiung-2026-mountain161-assets-version.test.cjs",
+      "oldBlob": "de7eb66f8edf69ee67a65a8c48cba1133d44653b",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/kaohsiung-2026-plains112-assets-version.test.cjs",
+      "oldBlob": "f25c3fcc0fe73c14046985cad53e65ef683b38e6",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/tainan-2026-eight-assets-version.test.cjs",
+      "oldBlob": "a1e8b00fc80cc841ae64517a1e6c1e3ff66f594a",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/taoyuan-2014-name-display.test.cjs",
+      "oldBlob": "a6d64e848135873d9da18f5105f01d9c15ab1109",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/taoyuan-2026-bade-assets-version.test.cjs",
+      "oldBlob": "6e77d3ca9cd54000ced5002003a173c30285f8b2",
+      "exactMarkerAdditions": 1
+    },
+    {
+      "path": "tests/taoyuan-2026-mountain137-assets-version.test.cjs",
+      "oldBlob": "a56e43df2c6f62ff3c90c3dd18722696cfbf3119",
+      "exactMarkerAdditions": 1
+    }
+  ],
+  "limits": [
+    "Historical receipt scope compatibility only, not fresh original evidence for old stale receipts",
+    "No estimate or use of pre-election announcement as actual polling day result, roster, or legal geometry",
+    "No change to dashboard/ledger generation script; affected valid receipt pins must be updated by formal release coordinator only after actual generation/online proof",
+    "No change to exact prior test assertions except new cache version marker"
+  ]
+}
