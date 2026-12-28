@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "scope": "append-only bounded source-link reuse; not adoption/closure proof until release",
+  "baseLedgerCount": 336,
+  "expectedPriorIntegratedLedgerCount": 342,
+  "expectedLedgerCountAfterPriorAndThisDelta": 347,
+  "priorActualMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+  "candidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+  "baseMainPreparation": "ac25b150532ae1e0cd70a6c643d5e06a6a1f966a",
+  "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+  "sourceProofPin": "51c1c5277d6029907f8c1557ea03eabdf5fd8810",
+  "taskLibrary": {
+    "path": "reports/backfill-task-library.json",
+    "oldBlob": "02811247881c039b7b088f01b682991af5290f35",
+    "newBlob": "02811247881c039b7b088f01b682991af5290f35",
+    "retainedCount": 98,
+    "allOriginalObjectsDeepEqual": true,
+    "uniqueKeys": 98,
+    "keysByPR": {
+      "180": [
+        "7840b234be7f4cac67d89ec8",
+        "03ef1313831cd26539e581f9",
+        "26cb06b47f898035393b8f49",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "b4b59c8b890320168f2b413c",
+        "48cbd7de642f13909004f696",
+        "9885976173b1fa23a8d0a99f",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "e266960f0298d44fbeee02c0",
+        "95071c69f6749ae75fde728a"
+      ],
+      "191": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "299": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "300": [
+        "526d7003e568aac28a6ee0f8",
+        "7378a731c0ac21efd61626ff",
+        "0d6418284fc375aedb3f5a86",
+        "13d684f80d867daef1048d08",
+        "33abed90396a585a1fadb593",
+        "5c6625d9d6999416224bcc24",
+        "6bf14157ff456006ceb08ef2",
+        "97e32d705885a67455c8f431",
+        "c7372b4de5ac2e79bc978c41",
+        "cae2ec55e73db689211fc3b6",
+        "d6115d6528d1276a79986c94",
+        "f027bc1e0279004af0f004bc",
+        "22267e144f3834b52a2fc7f5",
+        "2cc5b9c3b26e072932893b27"
+      ],
+      "302": [
+        "3f9662a27ec86497f1ba46fb",
+        "447e376cf7015d613f6b3fd6",
+        "9e5eab1183419daa9d7c4bbe",
+        "b8e181bdb627f40a5c6bf179",
+        "d1d2649078f444e2b25305eb",
+        "ec62d6f869f63020008e5e9f",
+        "0f5995aef1f8a03e5f3a2d30",
+        "13c785170d2612ed243868fa",
+        "2371bb3c0c13fa99da6b5ac0",
+        "312f6ba08544aa55e607de62",
+        "33089a6032cf687fcd47ffe5",
+        "378b6460110a7b80451305da",
+        "3f218974c74ce63fa43562c0",
+        "4abaaf0422b764d1ef2808cd",
+        "4d9ae4f6f635f8f722738d7f",
+        "501ae82b07900b57136737a7",
+        "5a55db6658c478c2fdc6ef45",
+        "5fbd27c8e99fdc3d12ca4e0a",
+        "668e8febb3c7c6d926a27e4d",
+        "74223b623e181be2bd8c4e2c",
+        "769c314688d53d48f51d827e",
+        "76f18cae415dd544d2379582",
+        "7f8481ee540094caf7d74fe7",
+        "81ff42aeb4ebd066ff2e8cd9",
+        "86f7be1cc7d10b825662edbb",
+        "9244be383345fb40d511a4e5",
+        "b0d735540bb51418b13dc721",
+        "b42d27a955df40e6cc4e142b",
+        "be2f18fbc5013f2f69129f8b",
+        "c8e864c0b5c2522ae43fbee9",
+        "cb7888435417f7232c8571f3",
+        "cccae8fd3b2f56e8dd9b70ac",
+        "d6160cea80444f28ad350e19",
+        "e72f4bb42dbe3fce46292eb0",
+        "ecea9e7821483db9b047272d",
+        "efec20a0b58d737e406775ba",
+        "5b93ba247c060ae108fdf3cd",
+        "5d5743a489b9f309d2fc6c14",
+        "6dd3302a1dffea86aa8070df",
+        "8f8125f0178690aaf8527035",
+        "ca5810ebc22e11cf9230dc88",
+        "e034a0643122b7531c2706a3"
+      ]
+    }
+  },
+  "sourceLinksCandidateIncrement": 14,
+  "dataIncrement": 0,
+  "taskDelta": 0,
+  "allOriginalArchivesExact": true,
+  "freshPDFCount": 13,
+  "sourceLawWebOriginalVerified": true,
+  "noDuplicateExistingReceipt": true,
+  "receiptNumbers": [
+    180,
+    191,
+    299,
+    300,
+    302
+  ],
+  "receipts": [
+    {
+      "number": 180,
+      "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed180-actual-scoped-original-source-link-adoption-candidate",
+      "reviewedAtMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "7840b234be7f4cac67d89ec8",
+        "03ef1313831cd26539e581f9",
+        "26cb06b47f898035393b8f49",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "b4b59c8b890320168f2b413c",
+        "48cbd7de642f13909004f696",
+        "9885976173b1fa23a8d0a99f",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "e266960f0298d44fbeee02c0",
+        "95071c69f6749ae75fde728a"
+      ],
+      "remaining": [
+        "7840b234be7f4cac67d89ec8",
+        "03ef1313831cd26539e581f9",
+        "26cb06b47f898035393b8f49",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "b4b59c8b890320168f2b413c",
+        "48cbd7de642f13909004f696",
+        "9885976173b1fa23a8d0a99f",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "e266960f0298d44fbeee02c0",
+        "95071c69f6749ae75fde728a"
+      ],
+      "retainedTaskKeys": [
+        "7840b234be7f4cac67d89ec8",
+        "03ef1313831cd26539e581f9",
+        "26cb06b47f898035393b8f49",
+        "42dce251ae52cff2f0eb6063",
+        "42ef3ef85da6e429c1cb5516",
+        "5038aedd7b52b9a4139e1f3a",
+        "5ef0f3c9b640116eb5495a40",
+        "7d63ff1dac2ebfa1d413fcb5",
+        "b4b59c8b890320168f2b413c",
+        "48cbd7de642f13909004f696",
+        "9885976173b1fa23a8d0a99f",
+        "b3e223f45b4c3a45a6a1ecb0",
+        "e266960f0298d44fbeee02c0",
+        "95071c69f6749ae75fde728a"
+      ],
+      "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+          "blob": "51c1c5277d6029907f8c1557ea03eabdf5fd8810"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f4accd7b1d9a3860d485856821abfafc01baad47"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1989-1996-archived-source-links.test.cjs",
+          "blob": "e3036d232af8557df2e3f480f651cb111dcca566"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "c00c4a0c45d615d3ad6e592487ac360095c9a10d"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+          "blob": "bcf296b3144af580870610347420464edc458024"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-1996-assembly-kaohsiung-city-returns.md",
+          "blob": "4a8b0ec4df667bb7d690af60b1066206f60bd573"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/candidate-vote-observations.csv",
+          "blob": "ee161137261d1cc368c17f7a4a2acbced3293526"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+          "blob": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/verify.py",
+          "blob": "95882f7259d39d318d64e23317131a8c24cd0831"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 3,
+        "actualCandidateRuntimeVerified": true,
+        "formalAdoptionPreviouslyPublished": false,
+        "scope": "1991/1996原高雄市两区：原1991已有30候选29原印票一致、14当选、11文字行政区，平地/山地市内四统计现有；1996已有29票、15初当选、8+7席全市共享妇保1。本候选新增3直接原件链接，非新增法定值。",
+        "oldFieldsExact": [
+          "既有30候选29原印票一致",
+          "14初当选/11文字范围",
+          "平地山地8统计",
+          "1996 29既有票/15初当选/共享妇保1"
+        ],
+        "currentCandidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "generatedTaskKeysRetained": 14,
+        "originalArchivesExact": 4,
+        "originalPDFsFreshExact": 3,
+        "originalLawWebTextReopened": false
+      },
+      "exclusions": [
+        "黄丁全旧原表35155与正式39155差4000保留，非新裁定",
+        "少数民族市级统计非独立选区或席次，不推分区票",
+        "1996两区8+7及妇保1已有，不重复计；个人现任/法定矢量等未核项保留",
+        "新增原件链接尚未正式上线；须唯一发布协调者复验当前固定候选、全部保护、Pages及实际线上字节。",
+        "无新增正式票/统计/候选/法律地图，无关闭真实任务或改变已结案PR状态；非全范围验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "githubMergedAt": null,
+      "originalGitHubState": {
+        "state": "closed",
+        "merged": false,
+        "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a"
+      }
+    },
+    {
+      "number": 191,
+      "head": "57abf99b8af0abd86abdc2845e0386574a9b1550",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed191-actual-scoped-original-source-link-adoption-candidate",
+      "reviewedAtMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "remaining": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "retainedTaskKeys": [
+        "2a65222ba787ac3010ba7344",
+        "217b88b94b51c0b69cbaf500",
+        "228c56abb239535b7875f0e0",
+        "27c8bda88942d69c9a8dd8a1",
+        "84b85c47d729231780f62426",
+        "c4af3dcfb55b4a2bbcdb7330",
+        "65526f0f5eb71b59297a8402",
+        "8d3cb63b9c5e88f67760bef6",
+        "a6f9625de49d78815c2eb89a",
+        "a90d289eeeeac8cfb61788f9",
+        "b2f6788ea8d15adce6974916",
+        "c10edc25133b256d3a72c137",
+        "f0d8c6eb7f9a6fd746ee61df"
+      ],
+      "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+          "blob": "51c1c5277d6029907f8c1557ea03eabdf5fd8810"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f4accd7b1d9a3860d485856821abfafc01baad47"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1989-1996-archived-source-links.test.cjs",
+          "blob": "e3036d232af8557df2e3f480f651cb111dcca566"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "c00c4a0c45d615d3ad6e592487ac360095c9a10d"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-list-election-evidence.json",
+          "blob": "870e3854a5a476f15fbb78f3da05c218831e5309"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-initial-results-cec-retrospective.md",
+          "blob": "de6e4d6816e42f557b444fa6dc58a3cde86db29f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/check.py",
+          "blob": "c09650de7691b2cc7fe34330e825d5e3aff86ae6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/evidence.json",
+          "blob": "84277bedecc6684026ed33c1263d31b44ad56614"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/initial-winners-comparison.csv",
+          "blob": "9b41c9fc6404443c20b41bebda83254bdd51eab2"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 3,
+        "actualCandidateRuntimeVerified": true,
+        "formalAdoptionPreviouslyPublished": false,
+        "scope": "1996名单回述核验：254次会议四组83席与16名具名原始当选、225次会议王智初始当选；274次会议仅一审回述。本候选新增3会议原件链接。",
+        "oldFieldsExact": [
+          "既有83组席/16+1具名原始当选",
+          "王智初始当选真，终局null"
+        ],
+        "currentCandidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "generatedTaskKeysRetained": 13,
+        "originalArchivesExact": 4,
+        "originalPDFsFreshExact": 3,
+        "originalLawWebTextReopened": false
+      },
+      "exclusions": [
+        "既有17具名初当选不可扩成83席全名单正式核验",
+        "王智终局法院裁定原件待核，274次并非终局",
+        "原始名单、名次、初当选及所有任务不改",
+        "新增原件链接尚未正式上线；须唯一发布协调者复验当前固定候选、全部保护、Pages及实际线上字节。",
+        "无新增正式票/统计/候选/法律地图，无关闭真实任务或改变已结案PR状态；非全范围验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "githubMergedAt": null,
+      "originalGitHubState": {
+        "state": "closed",
+        "merged": false,
+        "head": "57abf99b8af0abd86abdc2845e0386574a9b1550"
+      }
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed299-actual-scoped-original-source-link-adoption-candidate",
+      "reviewedAtMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "merged",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "remaining": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "retainedTaskKeys": [
+        "d1f30fa9c36ed515d5bbf71c",
+        "25ef45a45ec837dbc8e9785c",
+        "4affdfb22a1ba26da6755b1d",
+        "0795f5e07c2892d60867bbfe",
+        "0e639931e7aa432c4c76d9be",
+        "4380b73979a0ef35110587cb",
+        "4c379c7a97a8a451d44c28a1",
+        "8bd902376512d6291ec53d45",
+        "b5d52b21d1db5e8f22880bb6",
+        "b715398cf642067bd2e8944a",
+        "bd1870403b360a6435eb077d",
+        "d50a66b86e867d00fff10e36",
+        "fb00ba64a1f5c1d0675bba5d",
+        "31cbff2b5bc6c679d7e88d68",
+        "d689f76bb833e10254abf891"
+      ],
+      "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+          "blob": "51c1c5277d6029907f8c1557ea03eabdf5fd8810"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f4accd7b1d9a3860d485856821abfafc01baad47"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1989-1996-archived-source-links.test.cjs",
+          "blob": "e3036d232af8557df2e3f480f651cb111dcca566"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-legislative-overseas-appointments.md",
+          "blob": "137491686a5803769918cc315dfdab6666092ecb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/evidence.json",
+          "blob": "93a9d71b3f1c3119e1071c575e983a2f0caa3260"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/roster-comparison.csv",
+          "blob": "39a8f129917a8a9ec014a192e4e07882e459c769"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/statutory-seats.csv",
+          "blob": "3dbd88baef4681ac1ae6ca7c763cce510b8c49bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/verify.py",
+          "blob": "080a9c3c04924b355f18404af9fbe233c292553f"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 1,
+        "actualCandidateRuntimeVerified": true,
+        "formalAdoptionPreviouslyPublished": false,
+        "scope": "1989海外遴选总统府第5054号公报附表九组29法定席，另10监察席排除。本候选新增唯一官方法条链接；不采完整名单或实际当选。",
+        "oldFieldsExact": [
+          "九组2/5/6/6/1/2/1/1/5=29法定席，仅附表"
+        ],
+        "currentCandidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "generatedTaskKeysRetained": 15,
+        "originalArchivesExact": 5,
+        "originalPDFsFreshExact": 0,
+        "originalLawWebTextReopened": true
+      },
+      "exclusions": [
+        "1989当年遴选正式名录/任命原件未取得，候选人、推荐、性别及名次仍未核",
+        "不是直接投票；无候选人票/投票率/本岛乡镇地理适用性",
+        "不得从二手27名名单、党籍或席次推导正式当选",
+        "新增原件链接尚未正式上线；须唯一发布协调者复验当前固定候选、全部保护、Pages及实际线上字节。",
+        "无新增正式票/统计/候选/法律地图，无关闭真实任务或改变已结案PR状态；非全范围验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "githubMergedAt": "2026-12-07T04:01:08Z",
+      "originalGitHubState": {
+        "state": "closed",
+        "merged": true,
+        "head": "604140fe8858efb4229532561307dac61dbd76a7"
+      }
+    },
+    {
+      "number": 300,
+      "head": "cf19f779e5df7886d210641b8ce718f1a8947c4b",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed300-actual-scoped-original-source-link-adoption-candidate",
+      "reviewedAtMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "merged",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "526d7003e568aac28a6ee0f8",
+        "7378a731c0ac21efd61626ff",
+        "0d6418284fc375aedb3f5a86",
+        "13d684f80d867daef1048d08",
+        "33abed90396a585a1fadb593",
+        "5c6625d9d6999416224bcc24",
+        "6bf14157ff456006ceb08ef2",
+        "97e32d705885a67455c8f431",
+        "c7372b4de5ac2e79bc978c41",
+        "cae2ec55e73db689211fc3b6",
+        "d6115d6528d1276a79986c94",
+        "f027bc1e0279004af0f004bc",
+        "22267e144f3834b52a2fc7f5",
+        "2cc5b9c3b26e072932893b27"
+      ],
+      "remaining": [
+        "526d7003e568aac28a6ee0f8",
+        "7378a731c0ac21efd61626ff",
+        "0d6418284fc375aedb3f5a86",
+        "13d684f80d867daef1048d08",
+        "33abed90396a585a1fadb593",
+        "5c6625d9d6999416224bcc24",
+        "6bf14157ff456006ceb08ef2",
+        "97e32d705885a67455c8f431",
+        "c7372b4de5ac2e79bc978c41",
+        "cae2ec55e73db689211fc3b6",
+        "d6115d6528d1276a79986c94",
+        "f027bc1e0279004af0f004bc",
+        "22267e144f3834b52a2fc7f5",
+        "2cc5b9c3b26e072932893b27"
+      ],
+      "retainedTaskKeys": [
+        "526d7003e568aac28a6ee0f8",
+        "7378a731c0ac21efd61626ff",
+        "0d6418284fc375aedb3f5a86",
+        "13d684f80d867daef1048d08",
+        "33abed90396a585a1fadb593",
+        "5c6625d9d6999416224bcc24",
+        "6bf14157ff456006ceb08ef2",
+        "97e32d705885a67455c8f431",
+        "c7372b4de5ac2e79bc978c41",
+        "cae2ec55e73db689211fc3b6",
+        "d6115d6528d1276a79986c94",
+        "f027bc1e0279004af0f004bc",
+        "22267e144f3834b52a2fc7f5",
+        "2cc5b9c3b26e072932893b27"
+      ],
+      "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+          "blob": "51c1c5277d6029907f8c1557ea03eabdf5fd8810"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f4accd7b1d9a3860d485856821abfafc01baad47"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1989-1996-archived-source-links.test.cjs",
+          "blob": "e3036d232af8557df2e3f480f651cb111dcca566"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-taipei-legislative-boundaries.md",
+          "blob": "e35aa76fe249f5966bef9bb0447ffe6c719d01bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/evidence.json",
+          "blob": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/verify.py",
+          "blob": "c0fd8bab4354c1888ad4629a81ddc804cb84f375"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 4,
+        "actualCandidateRuntimeVerified": true,
+        "formalAdoptionPreviouslyPublished": false,
+        "scope": "1989台北市两区旧行政范围16名、两区各6名原始当选者既有核验；本候选新增4原件链接，展示同期报告口径及未核冲突。",
+        "oldFieldsExact": [
+          "16旧行政区文字/12既有当选",
+          "实投1046880与回顾1064880并存",
+          "注册1519847与户政1752952分口径"
+        ],
+        "currentCandidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "generatedTaskKeysRetained": 14,
+        "originalArchivesExact": 3,
+        "originalPDFsFreshExact": 4,
+        "originalLawWebTextReopened": false
+      },
+      "exclusions": [
+        "市选委会回顾实投1064880 vs正式现档1046880（差18000），不得裁定或补票",
+        "户政篇造册1752952口径未核，不能换成1519847",
+        "妇保原公告正式确数争议及历史法定矢量边界保持待核",
+        "新增原件链接尚未正式上线；须唯一发布协调者复验当前固定候选、全部保护、Pages及实际线上字节。",
+        "无新增正式票/统计/候选/法律地图，无关闭真实任务或改变已结案PR状态；非全范围验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "githubMergedAt": "2026-12-07T04:01:13Z",
+      "originalGitHubState": {
+        "state": "closed",
+        "merged": true,
+        "head": "cf19f779e5df7886d210641b8ce718f1a8947c4b"
+      }
+    },
+    {
+      "number": 302,
+      "head": "27b344a26e25ea17d278cca4f16aad47007e23a5",
+      "reviewActor": "dot",
+      "reviewedBy": "蛋卷（Alex授权的项目维护助手）",
+      "reviewId": "20261228-closed302-actual-scoped-original-source-link-adoption-candidate",
+      "reviewedAtMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "merged",
+      "classification": "bounded_candidate_source_link_adoption_pending_protected_release",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "3f9662a27ec86497f1ba46fb",
+        "447e376cf7015d613f6b3fd6",
+        "9e5eab1183419daa9d7c4bbe",
+        "b8e181bdb627f40a5c6bf179",
+        "d1d2649078f444e2b25305eb",
+        "ec62d6f869f63020008e5e9f",
+        "0f5995aef1f8a03e5f3a2d30",
+        "13c785170d2612ed243868fa",
+        "2371bb3c0c13fa99da6b5ac0",
+        "312f6ba08544aa55e607de62",
+        "33089a6032cf687fcd47ffe5",
+        "378b6460110a7b80451305da",
+        "3f218974c74ce63fa43562c0",
+        "4abaaf0422b764d1ef2808cd",
+        "4d9ae4f6f635f8f722738d7f",
+        "501ae82b07900b57136737a7",
+        "5a55db6658c478c2fdc6ef45",
+        "5fbd27c8e99fdc3d12ca4e0a",
+        "668e8febb3c7c6d926a27e4d",
+        "74223b623e181be2bd8c4e2c",
+        "769c314688d53d48f51d827e",
+        "76f18cae415dd544d2379582",
+        "7f8481ee540094caf7d74fe7",
+        "81ff42aeb4ebd066ff2e8cd9",
+        "86f7be1cc7d10b825662edbb",
+        "9244be383345fb40d511a4e5",
+        "b0d735540bb51418b13dc721",
+        "b42d27a955df40e6cc4e142b",
+        "be2f18fbc5013f2f69129f8b",
+        "c8e864c0b5c2522ae43fbee9",
+        "cb7888435417f7232c8571f3",
+        "cccae8fd3b2f56e8dd9b70ac",
+        "d6160cea80444f28ad350e19",
+        "e72f4bb42dbe3fce46292eb0",
+        "ecea9e7821483db9b047272d",
+        "efec20a0b58d737e406775ba",
+        "5b93ba247c060ae108fdf3cd",
+        "5d5743a489b9f309d2fc6c14",
+        "6dd3302a1dffea86aa8070df",
+        "8f8125f0178690aaf8527035",
+        "ca5810ebc22e11cf9230dc88",
+        "e034a0643122b7531c2706a3"
+      ],
+      "remaining": [
+        "3f9662a27ec86497f1ba46fb",
+        "447e376cf7015d613f6b3fd6",
+        "9e5eab1183419daa9d7c4bbe",
+        "b8e181bdb627f40a5c6bf179",
+        "d1d2649078f444e2b25305eb",
+        "ec62d6f869f63020008e5e9f",
+        "0f5995aef1f8a03e5f3a2d30",
+        "13c785170d2612ed243868fa",
+        "2371bb3c0c13fa99da6b5ac0",
+        "312f6ba08544aa55e607de62",
+        "33089a6032cf687fcd47ffe5",
+        "378b6460110a7b80451305da",
+        "3f218974c74ce63fa43562c0",
+        "4abaaf0422b764d1ef2808cd",
+        "4d9ae4f6f635f8f722738d7f",
+        "501ae82b07900b57136737a7",
+        "5a55db6658c478c2fdc6ef45",
+        "5fbd27c8e99fdc3d12ca4e0a",
+        "668e8febb3c7c6d926a27e4d",
+        "74223b623e181be2bd8c4e2c",
+        "769c314688d53d48f51d827e",
+        "76f18cae415dd544d2379582",
+        "7f8481ee540094caf7d74fe7",
+        "81ff42aeb4ebd066ff2e8cd9",
+        "86f7be1cc7d10b825662edbb",
+        "9244be383345fb40d511a4e5",
+        "b0d735540bb51418b13dc721",
+        "b42d27a955df40e6cc4e142b",
+        "be2f18fbc5013f2f69129f8b",
+        "c8e864c0b5c2522ae43fbee9",
+        "cb7888435417f7232c8571f3",
+        "cccae8fd3b2f56e8dd9b70ac",
+        "d6160cea80444f28ad350e19",
+        "e72f4bb42dbe3fce46292eb0",
+        "ecea9e7821483db9b047272d",
+        "efec20a0b58d737e406775ba",
+        "5b93ba247c060ae108fdf3cd",
+        "5d5743a489b9f309d2fc6c14",
+        "6dd3302a1dffea86aa8070df",
+        "8f8125f0178690aaf8527035",
+        "ca5810ebc22e11cf9230dc88",
+        "e034a0643122b7531c2706a3"
+      ],
+      "retainedTaskKeys": [
+        "3f9662a27ec86497f1ba46fb",
+        "447e376cf7015d613f6b3fd6",
+        "9e5eab1183419daa9d7c4bbe",
+        "b8e181bdb627f40a5c6bf179",
+        "d1d2649078f444e2b25305eb",
+        "ec62d6f869f63020008e5e9f",
+        "0f5995aef1f8a03e5f3a2d30",
+        "13c785170d2612ed243868fa",
+        "2371bb3c0c13fa99da6b5ac0",
+        "312f6ba08544aa55e607de62",
+        "33089a6032cf687fcd47ffe5",
+        "378b6460110a7b80451305da",
+        "3f218974c74ce63fa43562c0",
+        "4abaaf0422b764d1ef2808cd",
+        "4d9ae4f6f635f8f722738d7f",
+        "501ae82b07900b57136737a7",
+        "5a55db6658c478c2fdc6ef45",
+        "5fbd27c8e99fdc3d12ca4e0a",
+        "668e8febb3c7c6d926a27e4d",
+        "74223b623e181be2bd8c4e2c",
+        "769c314688d53d48f51d827e",
+        "76f18cae415dd544d2379582",
+        "7f8481ee540094caf7d74fe7",
+        "81ff42aeb4ebd066ff2e8cd9",
+        "86f7be1cc7d10b825662edbb",
+        "9244be383345fb40d511a4e5",
+        "b0d735540bb51418b13dc721",
+        "b42d27a955df40e6cc4e142b",
+        "be2f18fbc5013f2f69129f8b",
+        "c8e864c0b5c2522ae43fbee9",
+        "cb7888435417f7232c8571f3",
+        "cccae8fd3b2f56e8dd9b70ac",
+        "d6160cea80444f28ad350e19",
+        "e72f4bb42dbe3fce46292eb0",
+        "ecea9e7821483db9b047272d",
+        "efec20a0b58d737e406775ba",
+        "5b93ba247c060ae108fdf3cd",
+        "5d5743a489b9f309d2fc6c14",
+        "6dd3302a1dffea86aa8070df",
+        "8f8125f0178690aaf8527035",
+        "ca5810ebc22e11cf9230dc88",
+        "e034a0643122b7531c2706a3"
+      ],
+      "proof": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/backfill-task-library.json",
+          "blob": "02811247881c039b7b088f01b682991af5290f35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/narrow-runtime-source-reuse.json",
+          "blob": "51c1c5277d6029907f8c1557ea03eabdf5fd8810"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f4accd7b1d9a3860d485856821abfafc01baad47"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "e474a784a00ee8e56cd60db3e88c749e2d580b09"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-1989-1996-archived-source-links.test.cjs",
+          "blob": "e3036d232af8557df2e3f480f651cb111dcca566"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "c1bcb2c77c860acd7e607952cef32b4f38195c16"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-legislative-three-local-yearbooks.md",
+          "blob": "954ea96168fbc6ffe7307547d131d7bca387fad0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/evidence.json",
+          "blob": "bfa3325bebe69d58eae298935c1bc0239ecbf9c1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/verify.py",
+          "blob": "cc6465fc403c0a1064dd5f9b066d721beefa56a5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/yearbook-observations.csv",
+          "blob": "7fdfe830b2075631b6a0c9546f1436781ad21207"
+        }
+      ],
+      "review": {
+        "netNew": 0,
+        "taskDelta": 0,
+        "sourceLinksCandidateIncrement": 3,
+        "actualCandidateRuntimeVerified": true,
+        "formalAdoptionPreviouslyPublished": false,
+        "scope": "1989旧台北县、基隆市、旧台南县地方统计要览各4统计原印对照：10相等2冲突；本候选新增3真实来源链接，现有统计不变。",
+        "oldFieldsExact": [
+          "12原印聚合指标，10同2冲突",
+          "零正式数据增量"
+        ],
+        "currentCandidate": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "generatedTaskKeysRetained": 42,
+        "originalArchivesExact": 4,
+        "originalPDFsFreshExact": 3,
+        "originalLawWebTextReopened": false
+      },
+      "exclusions": [
+        "旧台南县年报实投419947/有效405675 vs现档417947/403675各差2000，保留两版本，不分摊",
+        "其他10项只是县聚合值证据，不核准整区逐人票、分乡/村级统计或正式边界",
+        "新增原件链接尚未正式上线；须唯一发布协调者复验当前固定候选、全部保护、Pages及实际线上字节。",
+        "无新增正式票/统计/候选/法律地图，无关闭真实任务或改变已结案PR状态；非全范围验收。"
+      ],
+      "releasePending": {
+        "candidatePR": null,
+        "generatedHead": null,
+        "preparedHead": "f0ccab93069f3a8bcb9125c4efc0c7682d1aabbc",
+        "status": "no-ref-candidate-pending-integration-protection-deployment-online-verification"
+      },
+      "githubMergedAt": "2026-12-07T04:01:17Z",
+      "originalGitHubState": {
+        "state": "closed",
+        "merged": true,
+        "head": "27b344a26e25ea17d278cca4f16aad47007e23a5"
+      }
+    }
+  ],
+  "checks": {
+    "allDependenciesCandidateExact": true,
+    "uniquePinnedPaths": 38,
+    "totalReceiptDependencyOccurrences": 89,
+    "allFiveCurrentPRHeadsExact": true,
+    "closedNonMerged": 2,
+    "merged": 3,
+    "noDuplicateReceiptAtFixedBaseline": true,
+    "oldTaskObjectsExact": 98,
+    "sourceOriginalDataUnchanged": true,
+    "publicationNotClaimed": true
+  }
+}

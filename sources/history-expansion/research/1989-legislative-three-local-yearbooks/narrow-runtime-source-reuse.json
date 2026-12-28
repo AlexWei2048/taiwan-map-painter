@@ -1,0 +1,3382 @@
+{
+  "schemaVersion": 1,
+  "office": "legislative",
+  "year": 1989,
+  "date": "1989-12-02",
+  "scope": "Source links and partial local original corroboration only; no new core data, no inferred election-day boundaries",
+  "originalResearch": [
+    {
+      "pr": 300,
+      "blob": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56"
+    },
+    {
+      "pr": 302,
+      "blob": "bfa3325bebe69d58eae298935c1bc0239ecbf9c1"
+    },
+    {
+      "pr": 299,
+      "blob": "93a9d71b3f1c3119e1071c575e983a2f0caa3260"
+    }
+  ],
+  "taipei": {
+    "sources": {
+      "cityHistory": {
+        "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=cb65840f-95c6-42b5-858a-04e52e006c5a#page=234",
+        "title": "續修臺北市志 卷三・政事志 自治與選舉篇",
+        "pdfPage": 234,
+        "printedPage": 220,
+        "pdfSha256": "10105b641d31b33fd0a7fd3bcbbd22a06eacaf013317f19293c80bb5f12317b8",
+        "primarySourcesAsCited": [
+          "中選會選舉實錄頁1之202–208、2之325–328",
+          "總統府公報第5144號印4–11（法定範圍）",
+          "總統府公報第5179號印5–10（當選名單，市志註56標1989-12-11；其他目錄線索有5179與5180差異，未見原刊）"
+        ],
+        "scopeWarning": "书同页关于上一届期满的西元年份及对国大选举的叙述有疑，未采录。"
+      },
+      "daanHistory": {
+        "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414323280.pdf#page=12",
+        "title": "臺北市大安區志・政事篇",
+        "pdfPage": 12,
+        "printedPage": 117,
+        "pdfSha256": "3b04e3cb380fb15a02e1c4d78098bb2d43ff8bdbc6f35426aa99d8f5206740d5",
+        "role": "confirms same municipal coverage and winners; common upstream not ruled out"
+      },
+      "electionCommissionCitySummary": {
+        "url": "https://web.cec.gov.tw/api/file/6ad1d358-fcb2-4e46-b0bf-2b707b2df7e5.pdf#page=1",
+        "pdfPage": 1,
+        "pdfSha256": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+        "reportedRegisteredVoters": 1519847,
+        "reportedBallotsCast": 1064880,
+        "reportedTurnoutPercent": "69.10"
+      },
+      "cityHistoryHouseholdChapter": {
+        "url": "https://www-ws.gov.taipei/001/Upload/430/relfile/41653/7561488/97e7b171-3985-4a8d-8464-656bbac0438c.pdf#page=112",
+        "title": "續修臺北市志 戶政警消與役政篇",
+        "pdfPage": 112,
+        "printedPage": 94,
+        "pdfSha256": "3ebb0bb0c2897ebaac0468e0d34b6d756cc0d89e55ca6ea424c0af169ea143e2",
+        "legislativeVotersAsReported": 1752952,
+        "footnote": "125: 臺北市政紀要 (1990), p.10",
+        "status": "scope-not-reconciled-to-regional-ballots"
+      }
+    },
+    "districts": [
+      {
+        "district": "臺北市第一選舉區",
+        "periodDistricts": [
+          "士林",
+          "北投",
+          "大同",
+          "松山",
+          "內湖",
+          "南港"
+        ],
+        "seats": 6,
+        "reportedTurnoutPercent": "72.22",
+        "winnersAsPrinted": [
+          "趙少康",
+          "謝長廷",
+          "陳水扁",
+          "周荃",
+          "趙振鵬",
+          "丁守中"
+        ],
+        "femaleExplicitlyPrinted": [
+          "周荃"
+        ]
+      },
+      {
+        "district": "臺北市第二選舉區",
+        "periodDistricts": [
+          "中山",
+          "建成",
+          "延平",
+          "大安",
+          "城中",
+          "龍山",
+          "古亭",
+          "雙園",
+          "景美",
+          "木柵"
+        ],
+        "seats": 6,
+        "reportedTurnoutPercent": "65.51",
+        "winnersAsPrinted": [
+          "郁慕明",
+          "洪冬桂",
+          "林鈺祥",
+          "張志民",
+          "葉菊蘭",
+          "林正杰"
+        ],
+        "femaleExplicitlyPrinted": [
+          "洪冬桂",
+          "葉菊蘭"
+        ]
+      }
+    ],
+    "conflicts": {
+      "registeredVoters": "选委会汇总的1519847与暂存两区之和一致，但市志户政篇的造册叙述为1752952；两者覆盖口径未核，不强行归类。",
+      "ballotsCast": "暂存两区合计1046880；选委会回顾表印1064880、69.10%，该表自身复算为70.06%，而两区暂存投票率各自与市志印值相符。保留原值不裁定。",
+      "womenReservedSeats": "市志自治篇写台北市总计1；#296所引张世贤表六列北区、南区各1。以第5144号公告原件为待核，不能用实际女性当选人数替代名额。"
+    }
+  },
+  "localYearbooks": {
+    "sources": {
+      "ntpc": {
+        "publisher": "新北市政府主計處",
+        "title": "新北市統計要覽・行政組織",
+        "url": "https://www.bas.ntpc.gov.tw/uploaddowndoc?dis=bas22&file=bas22%2F201910081453432.pdf&filedisplay=3-%E8%A1%8C%E6%94%BF%E7%B5%84%E7%B9%94.pdf&flag=doc",
+        "pdfPages": [
+          14,
+          15
+        ],
+        "printedPages": [
+          "3-14",
+          "3-15"
+        ],
+        "table": "3-7",
+        "sha256": "2522731e1932162bd3a291dee7423c91b4c757b8664b8f790a9a359432f47ba8",
+        "record": "第01屆增額 78/12/02",
+        "attribution": "新北市選舉委員會、中央選舉委員會"
+      },
+      "klcg": {
+        "publisher": "基隆市政府主計處",
+        "title": "基隆市統計要覽・行政組織",
+        "url": "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1729125789434.pdf",
+        "pdfPages": [
+          29,
+          30
+        ],
+        "printedPages": [
+          "3-28",
+          "3-29"
+        ],
+        "table": "3-7",
+        "sha256": "4df899db4034c09f6ef5f0648b6348b0a113b8bbcf29bbab2b521f93f049500b",
+        "record": "第一屆 78 12 02",
+        "attribution": "中央選舉委員會"
+      },
+      "tncg": {
+        "publisher": "臺南市政府主計處",
+        "title": "臺南市統計要覽・行政組織",
+        "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+        "pdfPages": [
+          160,
+          161
+        ],
+        "table": "3-7",
+        "sha256": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+        "record": "第 1 屆(增額) 78/12/02",
+        "attribution": "中文頁印台南市選委會；英文續表印 Eelection Commission of Tainan County",
+        "caveat": "同表長註提 75/12/06 大選區，該日不同於本行明印 78/12/02；不把前屆地域套在本行。"
+      }
+    },
+    "rows": [
+      {
+        "county": "臺北縣",
+        "district": "臺灣省第一選舉區",
+        "source": "ntpc",
+        "values": [
+          1495683,
+          1109086,
+          1070420,
+          38666
+        ]
+      },
+      {
+        "county": "基隆市",
+        "district": "臺灣省第十七選舉區",
+        "source": "klcg",
+        "values": [
+          187099,
+          134930,
+          130744,
+          4186
+        ]
+      },
+      {
+        "county": "臺南縣",
+        "district": "臺灣省第十一選舉區",
+        "source": "tncg",
+        "values": [
+          555793,
+          419947,
+          405675,
+          14272
+        ]
+      }
+    ],
+    "comparison": {
+      "staging": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "matchingCoreFields": 10,
+      "fieldsInConflict": 2,
+      "conflicts": [
+        {
+          "county": "臺南縣",
+          "field": "ballots_cast",
+          "yearbook": 419947,
+          "staging": 417947,
+          "difference": 2000
+        },
+        {
+          "county": "臺南縣",
+          "field": "valid_votes",
+          "yearbook": 405675,
+          "staging": 403675,
+          "difference": 2000
+        }
+      ],
+      "decision": "retain_both_pending_candidate_returns",
+      "scope": "county aggregates and printed demographic counts only, not independent verification of individual ballots or names",
+      "taskIds": [
+        "4abaaf0422b764d1ef2808cd",
+        "4d9ae4f6f635f8f722738d7f",
+        "ecea9e7821483db9b047272d"
+      ]
+    }
+  },
+  "overseas": {
+    "primaryLaw": {
+      "url": "https://www.president.gov.tw/Page/294/37040",
+      "officialGazetteNumber": 5054,
+      "orderDate": "1989-02-23",
+      "gazetteDate": "1989-02-24",
+      "references": [
+        "Article 2",
+        "Article 4 and annex",
+        "Article 7",
+        "Article 11",
+        "Article 14"
+      ],
+      "statutorySeatTotal": 29,
+      "monitorSeatsExcluded": 10,
+      "geographicGroups": 8,
+      "atLargeGroups": 1
+    },
+    "applicability": {
+      "individual_vote_count": "not_applicable_in_appointment",
+      "turnout_statistics": "not_applicable_in_appointment",
+      "ordinary_taiwan_township_geography": "not_applicable_in_appointment",
+      "formal_notice_status": "unverified",
+      "candidate_universe_and_registered_nominators": "unverified",
+      "original_order": "unverified",
+      "gender": "unverified",
+      "party_nomination": "not inferred from party label; law speaks of overseas associations or individuals"
+    },
+    "formalOutcomeAnnouncementDate": null,
+    "officialAppendixSeats": [
+      2,
+      5,
+      6,
+      6,
+      1,
+      2,
+      1,
+      1,
+      5
+    ],
+    "officialWebsiteReopened": true
+  },
+  "legalScopeSource": "sources/history-expansion/research/1989-legislative-statutory-seats-and-taipei-scope/evidence.json",
+  "legalOriginalSeatAnnouncement": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+  "directOriginalSourceStatus": "13 fixed HTTP200 PDFs byte identities verified; #302 original published text re-read; not fresh per-page transcription",
+  "freshDownloads": [
+    {
+      "n": 180,
+      "k": "city_1991",
+      "url": "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf",
+      "sha": "82022fa4c4b9acd0af5283aaf10a3c2f7ebe53ff559807b2f004ce2e21c49a8b",
+      "status": 200,
+      "bytes": 697148,
+      "actual": "82022fa4c4b9acd0af5283aaf10a3c2f7ebe53ff559807b2f004ce2e21c49a8b",
+      "match": true
+    },
+    {
+      "n": 180,
+      "k": "province_1996",
+      "url": "https://web.cec.gov.tw/api/file/8a10703d-ba43-49b7-8293-7ba18d0d01cb.pdf",
+      "sha": "5ad031ddf9df6b7f859db14da37522b80e542974d50dc82a65b704bba8f29cb8",
+      "status": 200,
+      "bytes": 341356,
+      "actual": "5ad031ddf9df6b7f859db14da37522b80e542974d50dc82a65b704bba8f29cb8",
+      "match": true
+    },
+    {
+      "n": 180,
+      "k": "municipal_aggregate",
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221670/08ffff65-fb5c-46f9-ae26-2b66c136ae25.pdf",
+      "sha": "2016a9addb6752c390196e32ac43a7148ccc27f701eacc14bf312a11d416f8d1",
+      "status": 200,
+      "bytes": 5199511,
+      "actual": "2016a9addb6752c390196e32ac43a7148ccc27f701eacc14bf312a11d416f8d1",
+      "match": true
+    },
+    {
+      "n": 191,
+      "k": "cec254",
+      "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf",
+      "sha": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+      "status": 200,
+      "bytes": 442917,
+      "actual": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+      "match": true
+    },
+    {
+      "n": 191,
+      "k": "cec225",
+      "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+      "sha": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "status": 200,
+      "bytes": 467502,
+      "actual": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "match": true
+    },
+    {
+      "n": 191,
+      "k": "cec274",
+      "url": "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf",
+      "sha": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1",
+      "status": 200,
+      "bytes": 817151,
+      "actual": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1",
+      "match": true
+    },
+    {
+      "n": 300,
+      "k": "cityHistory",
+      "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=cb65840f-95c6-42b5-858a-04e52e006c5a",
+      "sha": "10105b641d31b33fd0a7fd3bcbbd22a06eacaf013317f19293c80bb5f12317b8",
+      "status": 200,
+      "bytes": 5310934,
+      "actual": "10105b641d31b33fd0a7fd3bcbbd22a06eacaf013317f19293c80bb5f12317b8",
+      "match": true
+    },
+    {
+      "n": 300,
+      "k": "daanHistory",
+      "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414323280.pdf",
+      "sha": "3b04e3cb380fb15a02e1c4d78098bb2d43ff8bdbc6f35426aa99d8f5206740d5",
+      "status": 200,
+      "bytes": 1171746,
+      "actual": "3b04e3cb380fb15a02e1c4d78098bb2d43ff8bdbc6f35426aa99d8f5206740d5",
+      "match": true
+    },
+    {
+      "n": 300,
+      "k": "electionCommissionCitySummary",
+      "url": "https://web.cec.gov.tw/api/file/6ad1d358-fcb2-4e46-b0bf-2b707b2df7e5.pdf",
+      "sha": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+      "status": 200,
+      "bytes": 54293,
+      "actual": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+      "match": true
+    },
+    {
+      "n": 300,
+      "k": "cityHistoryHouseholdChapter",
+      "url": "https://www-ws.gov.taipei/001/Upload/430/relfile/41653/7561488/97e7b171-3985-4a8d-8464-656bbac0438c.pdf",
+      "sha": "3ebb0bb0c2897ebaac0468e0d34b6d756cc0d89e55ca6ea424c0af169ea143e2",
+      "status": 200,
+      "bytes": 19241240,
+      "actual": "3ebb0bb0c2897ebaac0468e0d34b6d756cc0d89e55ca6ea424c0af169ea143e2",
+      "match": true
+    },
+    {
+      "n": 302,
+      "k": "ntpc",
+      "url": "https://www.bas.ntpc.gov.tw/uploaddowndoc?dis=bas22&file=bas22%2F201910081453432.pdf&filedisplay=3-%E8%A1%8C%E6%94%BF%E7%B5%84%E7%B9%94.pdf&flag=doc",
+      "sha": "2522731e1932162bd3a291dee7423c91b4c757b8664b8f790a9a359432f47ba8",
+      "status": 200,
+      "bytes": 823983,
+      "actual": "2522731e1932162bd3a291dee7423c91b4c757b8664b8f790a9a359432f47ba8",
+      "match": true
+    },
+    {
+      "n": 302,
+      "k": "klcg",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1729125789434.pdf",
+      "sha": "4df899db4034c09f6ef5f0648b6348b0a113b8bbcf29bbab2b521f93f049500b",
+      "status": 200,
+      "bytes": 1053737,
+      "actual": "4df899db4034c09f6ef5f0648b6348b0a113b8bbcf29bbab2b521f93f049500b",
+      "match": true
+    },
+    {
+      "n": 302,
+      "k": "tncg",
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+      "sha": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+      "status": 200,
+      "bytes": 4857498,
+      "actual": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+      "match": true
+    }
+  ],
+  "retainedTasks": [
+    "d1f30fa9c36ed515d5bbf71c",
+    "25ef45a45ec837dbc8e9785c",
+    "3f9662a27ec86497f1ba46fb",
+    "447e376cf7015d613f6b3fd6",
+    "4affdfb22a1ba26da6755b1d",
+    "526d7003e568aac28a6ee0f8",
+    "7378a731c0ac21efd61626ff",
+    "9e5eab1183419daa9d7c4bbe",
+    "b8e181bdb627f40a5c6bf179",
+    "d1d2649078f444e2b25305eb",
+    "ec62d6f869f63020008e5e9f",
+    "0795f5e07c2892d60867bbfe",
+    "0d6418284fc375aedb3f5a86",
+    "0e639931e7aa432c4c76d9be",
+    "0f5995aef1f8a03e5f3a2d30",
+    "13c785170d2612ed243868fa",
+    "13d684f80d867daef1048d08",
+    "2371bb3c0c13fa99da6b5ac0",
+    "312f6ba08544aa55e607de62",
+    "33089a6032cf687fcd47ffe5",
+    "33abed90396a585a1fadb593",
+    "378b6460110a7b80451305da",
+    "3f218974c74ce63fa43562c0",
+    "4380b73979a0ef35110587cb",
+    "4abaaf0422b764d1ef2808cd",
+    "4c379c7a97a8a451d44c28a1",
+    "4d9ae4f6f635f8f722738d7f",
+    "501ae82b07900b57136737a7",
+    "5a55db6658c478c2fdc6ef45",
+    "5c6625d9d6999416224bcc24",
+    "5fbd27c8e99fdc3d12ca4e0a",
+    "668e8febb3c7c6d926a27e4d",
+    "6bf14157ff456006ceb08ef2",
+    "74223b623e181be2bd8c4e2c",
+    "769c314688d53d48f51d827e",
+    "76f18cae415dd544d2379582",
+    "7f8481ee540094caf7d74fe7",
+    "81ff42aeb4ebd066ff2e8cd9",
+    "86f7be1cc7d10b825662edbb",
+    "8bd902376512d6291ec53d45",
+    "9244be383345fb40d511a4e5",
+    "97e32d705885a67455c8f431",
+    "b0d735540bb51418b13dc721",
+    "b42d27a955df40e6cc4e142b",
+    "b5d52b21d1db5e8f22880bb6",
+    "b715398cf642067bd2e8944a",
+    "bd1870403b360a6435eb077d",
+    "be2f18fbc5013f2f69129f8b",
+    "c7372b4de5ac2e79bc978c41",
+    "c8e864c0b5c2522ae43fbee9",
+    "cae2ec55e73db689211fc3b6",
+    "cb7888435417f7232c8571f3",
+    "cccae8fd3b2f56e8dd9b70ac",
+    "d50a66b86e867d00fff10e36",
+    "d6115d6528d1276a79986c94",
+    "d6160cea80444f28ad350e19",
+    "e72f4bb42dbe3fce46292eb0",
+    "ecea9e7821483db9b047272d",
+    "efec20a0b58d737e406775ba",
+    "f027bc1e0279004af0f004bc",
+    "fb00ba64a1f5c1d0675bba5d",
+    "22267e144f3834b52a2fc7f5",
+    "2cc5b9c3b26e072932893b27",
+    "31cbff2b5bc6c679d7e88d68",
+    "5b93ba247c060ae108fdf3cd",
+    "5d5743a489b9f309d2fc6c14",
+    "6dd3302a1dffea86aa8070df",
+    "8f8125f0178690aaf8527035",
+    "ca5810ebc22e11cf9230dc88",
+    "d689f76bb833e10254abf891",
+    "e034a0643122b7531c2706a3"
+  ],
+  "fixedOriginalArchive": [
+    {
+      "number": 180,
+      "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a",
+      "path": "reports/research-handoffs/1991-1996-assembly-kaohsiung-city-returns.md",
+      "old": "4a8b0ec4df667bb7d690af60b1066206f60bd573",
+      "current": "4a8b0ec4df667bb7d690af60b1066206f60bd573",
+      "equal": true
+    },
+    {
+      "number": 180,
+      "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a",
+      "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/candidate-vote-observations.csv",
+      "old": "ee161137261d1cc368c17f7a4a2acbced3293526",
+      "current": "ee161137261d1cc368c17f7a4a2acbced3293526",
+      "equal": true
+    },
+    {
+      "number": 180,
+      "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a",
+      "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json",
+      "old": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "current": "3c18ff6545422af3bf68521eb1eec4fa87ba33f0",
+      "equal": true
+    },
+    {
+      "number": 180,
+      "head": "ccd38aee7478278cd20ea250b753b6dc5ac5a44a",
+      "path": "sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/verify.py",
+      "old": "95882f7259d39d318d64e23317131a8c24cd0831",
+      "current": "95882f7259d39d318d64e23317131a8c24cd0831",
+      "equal": true
+    },
+    {
+      "number": 191,
+      "head": "57abf99b8af0abd86abdc2845e0386574a9b1550",
+      "path": "reports/research-handoffs/1996-assembly-initial-results-cec-retrospective.md",
+      "old": "de6e4d6816e42f557b444fa6dc58a3cde86db29f",
+      "current": "de6e4d6816e42f557b444fa6dc58a3cde86db29f",
+      "equal": true
+    },
+    {
+      "number": 191,
+      "head": "57abf99b8af0abd86abdc2845e0386574a9b1550",
+      "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/check.py",
+      "old": "c09650de7691b2cc7fe34330e825d5e3aff86ae6",
+      "current": "c09650de7691b2cc7fe34330e825d5e3aff86ae6",
+      "equal": true
+    },
+    {
+      "number": 191,
+      "head": "57abf99b8af0abd86abdc2845e0386574a9b1550",
+      "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/evidence.json",
+      "old": "84277bedecc6684026ed33c1263d31b44ad56614",
+      "current": "84277bedecc6684026ed33c1263d31b44ad56614",
+      "equal": true
+    },
+    {
+      "number": 191,
+      "head": "57abf99b8af0abd86abdc2845e0386574a9b1550",
+      "path": "sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/initial-winners-comparison.csv",
+      "old": "9b41c9fc6404443c20b41bebda83254bdd51eab2",
+      "current": "9b41c9fc6404443c20b41bebda83254bdd51eab2",
+      "equal": true
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "path": "reports/research-handoffs/1989-legislative-overseas-appointments.md",
+      "old": "137491686a5803769918cc315dfdab6666092ecb",
+      "current": "137491686a5803769918cc315dfdab6666092ecb",
+      "equal": true
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/evidence.json",
+      "old": "93a9d71b3f1c3119e1071c575e983a2f0caa3260",
+      "current": "93a9d71b3f1c3119e1071c575e983a2f0caa3260",
+      "equal": true
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/roster-comparison.csv",
+      "old": "39a8f129917a8a9ec014a192e4e07882e459c769",
+      "current": "39a8f129917a8a9ec014a192e4e07882e459c769",
+      "equal": true
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/statutory-seats.csv",
+      "old": "3dbd88baef4681ac1ae6ca7c763cce510b8c49bb",
+      "current": "3dbd88baef4681ac1ae6ca7c763cce510b8c49bb",
+      "equal": true
+    },
+    {
+      "number": 299,
+      "head": "604140fe8858efb4229532561307dac61dbd76a7",
+      "path": "sources/history-expansion/research/1989-legislative-overseas-appointments/verify.py",
+      "old": "080a9c3c04924b355f18404af9fbe233c292553f",
+      "current": "080a9c3c04924b355f18404af9fbe233c292553f",
+      "equal": true
+    },
+    {
+      "number": 300,
+      "head": "cf19f779e5df7886d210641b8ce718f1a8947c4b",
+      "path": "reports/research-handoffs/1989-taipei-legislative-boundaries.md",
+      "old": "e35aa76fe249f5966bef9bb0447ffe6c719d01bf",
+      "current": "e35aa76fe249f5966bef9bb0447ffe6c719d01bf",
+      "equal": true
+    },
+    {
+      "number": 300,
+      "head": "cf19f779e5df7886d210641b8ce718f1a8947c4b",
+      "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/evidence.json",
+      "old": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56",
+      "current": "ab5e663ec16fcfdf4432c2e8e1c1caee0705bc56",
+      "equal": true
+    },
+    {
+      "number": 300,
+      "head": "cf19f779e5df7886d210641b8ce718f1a8947c4b",
+      "path": "sources/history-expansion/research/1989-taipei-legislative-boundaries/verify.py",
+      "old": "c0fd8bab4354c1888ad4629a81ddc804cb84f375",
+      "current": "c0fd8bab4354c1888ad4629a81ddc804cb84f375",
+      "equal": true
+    },
+    {
+      "number": 302,
+      "head": "27b344a26e25ea17d278cca4f16aad47007e23a5",
+      "path": "reports/research-handoffs/1989-legislative-three-local-yearbooks.md",
+      "old": "954ea96168fbc6ffe7307547d131d7bca387fad0",
+      "current": "954ea96168fbc6ffe7307547d131d7bca387fad0",
+      "equal": true
+    },
+    {
+      "number": 302,
+      "head": "27b344a26e25ea17d278cca4f16aad47007e23a5",
+      "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/evidence.json",
+      "old": "bfa3325bebe69d58eae298935c1bc0239ecbf9c1",
+      "current": "bfa3325bebe69d58eae298935c1bc0239ecbf9c1",
+      "equal": true
+    },
+    {
+      "number": 302,
+      "head": "27b344a26e25ea17d278cca4f16aad47007e23a5",
+      "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/verify.py",
+      "old": "cc6465fc403c0a1064dd5f9b066d721beefa56a5",
+      "current": "cc6465fc403c0a1064dd5f9b066d721beefa56a5",
+      "equal": true
+    },
+    {
+      "number": 302,
+      "head": "27b344a26e25ea17d278cca4f16aad47007e23a5",
+      "path": "sources/history-expansion/research/1989-legislative-three-local-yearbooks/yearbook-observations.csv",
+      "old": "7fdfe830b2075631b6a0c9546f1436781ad21207",
+      "current": "7fdfe830b2075631b6a0c9546f1436781ad21207",
+      "equal": true
+    }
+  ],
+  "newLinksByPR": {
+    "180": 3,
+    "191": 3,
+    "299": 1,
+    "300": 4,
+    "302": 3
+  },
+  "positiveOriginalDataIncrement": 0,
+  "noTaskClosure": true,
+  "releaseStatus": "pending",
+  "v8NegativeResults": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "runtime": {
+    "1989": {
+      "oldValuesExact": true,
+      "sections": [
+        [
+          "台北市",
+          [
+            {
+              "title": "台北市志、区志及选委会回顾表（两区文字范围）",
+              "headers": [
+                "选区",
+                "旧行政区",
+                "原志当选人"
+              ],
+              "rows": [
+                [
+                  "台北市第一選舉區",
+                  "士林、北投、大同、松山、內湖、南港",
+                  "趙少康、謝長廷、陳水扁、周荃、趙振鵬、丁守中"
+                ],
+                [
+                  "台北市第二選舉區",
+                  "中山、建成、延平、大安、城中、龍山、古亭、雙园、景美、木柵",
+                  "郁慕明、洪冬桂、林鈺祥、張志民、葉菊蘭、林正杰"
+                ]
+              ],
+              "links": [
+                [
+                  "台北市志",
+                  "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=cb65840f-95c6-42b5-858a-04e52e006c5a#page=234"
+                ],
+                [
+                  "大安区志",
+                  "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414323280.pdf#page=12"
+                ],
+                [
+                  "市选委会回顾表",
+                  "https://web.cec.gov.tw/api/file/6ad1d358-fcb2-4e46-b0bf-2b707b2df7e5.pdf#page=1"
+                ],
+                [
+                  "市志户政篇（口径待核）",
+                  "https://www-ws.gov.taipei/001/Upload/430/relfile/41653/7561488/97e7b171-3985-4a8d-8464-656bbac0438c.pdf#page=112"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "新北市／台北县",
+          [
+            {
+              "title": "地方统计年报四项对照（仅县级）",
+              "headers": [
+                "项目",
+                "年报原印",
+                "现有档案",
+                "差"
+              ],
+              "rows": [
+                [
+                  "选举人数",
+                  1495683,
+                  1495683,
+                  0
+                ],
+                [
+                  "实投",
+                  1109086,
+                  1109086,
+                  0
+                ],
+                [
+                  "有效",
+                  1070420,
+                  1070420,
+                  0
+                ],
+                [
+                  "无效",
+                  38666,
+                  38666,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "县市统计要览表3-7",
+                  "https://www.bas.ntpc.gov.tw/uploaddowndoc?dis=bas22&file=bas22%2F201910081453432.pdf&filedisplay=3-%E8%A1%8C%E6%94%BF%E7%B5%84%E7%B9%94.pdf&flag=doc#page=14"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "原台南县",
+          [
+            {
+              "title": "地方统计年报四项对照（仅县级）",
+              "headers": [
+                "项目",
+                "年报原印",
+                "现有档案",
+                "差"
+              ],
+              "rows": [
+                [
+                  "选举人数",
+                  555793,
+                  555793,
+                  0
+                ],
+                [
+                  "实投",
+                  419947,
+                  417947,
+                  2000
+                ],
+                [
+                  "有效",
+                  405675,
+                  403675,
+                  2000
+                ],
+                [
+                  "无效",
+                  14272,
+                  14272,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "县市统计要览表3-7",
+                  "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf#page=160"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "基隆市",
+          [
+            {
+              "title": "地方统计年报四项对照（仅县级）",
+              "headers": [
+                "项目",
+                "年报原印",
+                "现有档案",
+                "差"
+              ],
+              "rows": [
+                [
+                  "选举人数",
+                  187099,
+                  187099,
+                  0
+                ],
+                [
+                  "实投",
+                  134930,
+                  134930,
+                  0
+                ],
+                [
+                  "有效",
+                  130744,
+                  130744,
+                  0
+                ],
+                [
+                  "无效",
+                  4186,
+                  4186,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "县市统计要览表3-7",
+                  "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1729125789434.pdf#page=29"
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "all": [
+        {
+          "title": "1989海外遴选法定名额（非直接投票）",
+          "headers": [
+            "地区",
+            "法定席次"
+          ],
+          "rows": [
+            [
+              "东北亚",
+              2
+            ],
+            [
+              "港澳",
+              5
+            ],
+            [
+              "亚洲其他",
+              6
+            ],
+            [
+              "北美洲",
+              6
+            ],
+            [
+              "中南美洲",
+              1
+            ],
+            [
+              "欧洲",
+              2
+            ],
+            [
+              "非洲",
+              1
+            ],
+            [
+              "大洋洲",
+              1
+            ],
+            [
+              "不分区",
+              5
+            ]
+          ],
+          "links": [
+            [
+              "总统府公报第5054号第4、14条及附表",
+              "https://www.president.gov.tw/Page/294/37040"
+            ]
+          ]
+        }
+      ]
+    },
+    "1991": {
+      "nonDisplayExact": true,
+      "oldSections": [
+        [
+          "原高雄市",
+          [
+            {
+              "title": "1991年当届屏东及原高雄市区域代表公报",
+              "headers": [
+                "选区",
+                "号次",
+                "公报原印姓名",
+                "暂存票表姓名",
+                "性别",
+                "原印党籍栏",
+                "明确登记推荐",
+                "姓名核验"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  1,
+                  "黃丁全",
+                  "黃丁全",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  2,
+                  "林孟丹",
+                  "林孟丹",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  3,
+                  "李陳彩華",
+                  "李陳彩華",
+                  "女",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  4,
+                  "趙幸男",
+                  "趙幸男",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  5,
+                  "林永堅",
+                  "林永堅",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  6,
+                  "涂奇祥",
+                  "涂奇祥",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  7,
+                  "楊坤立",
+                  "楊坤立",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  8,
+                  "馬維邦",
+                  "馬維邦",
+                  "男",
+                  "中國老兵統一黨推薦",
+                  "中國老兵統一黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  9,
+                  "周信男",
+                  "周信男",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  10,
+                  "顏明聖",
+                  "顏明聖",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  11,
+                  "曹錫榮",
+                  "曹錫榮",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  12,
+                  "楊宏吉",
+                  "楊宏吉",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  13,
+                  "黃俊源",
+                  "黃俊源",
+                  "男",
+                  "中華社會民主黨推薦",
+                  "中華社會民主黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  14,
+                  "江綺雯",
+                  "江綺雯",
+                  "女",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  15,
+                  "劉憲同",
+                  "劉憲同",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  16,
+                  "葉耀鵬",
+                  "葉耀鵬",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  17,
+                  "蔡朝鵬",
+                  "蔡朝鵬",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  18,
+                  "李明助",
+                  "李明助",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  1,
+                  "劉貞祥",
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  2,
+                  "王耀南",
+                  "王耀南",
+                  "男",
+                  "工黨推薦",
+                  "工黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  3,
+                  "蔡東益",
+                  "蔡東益",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  4,
+                  "劉孟昌",
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  5,
+                  "朱有福",
+                  "朱有福",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  6,
+                  "宋景源",
+                  "宋景源",
+                  "男",
+                  "原印空白（待核）",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  7,
+                  "鄭進豐",
+                  "鄭進豐",
+                  "男",
+                  "中華社會民主黨推薦",
+                  "中華社會民主黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  8,
+                  "吳建國",
+                  "吳建國",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  9,
+                  "王文正",
+                  "王文正",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  10,
+                  "周平德",
+                  "周平德",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  11,
+                  "黃雄鵬",
+                  "黃雄鵬",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  12,
+                  "陳菊",
+                  "陳菊",
+                  "女",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/01高雄市北區選舉國大代表.pdf"
+                ],
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/02高雄市南區選舉國大代表.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1991年原高雄市选区原称",
+              "headers": [
+                "选区",
+                "原印名称"
+              ],
+              "rows": [
+                [
+                  1,
+                  "第一選舉區（北區）"
+                ],
+                [
+                  2,
+                  "第二選舉區（南區）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/01高雄市北區選舉國大代表.pdf"
+                ],
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/02高雄市南區選舉國大代表.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "查看1991年台北市及原高雄市首次当选公告",
+              "headers": [
+                "县市",
+                "选区",
+                "参考号次",
+                "姓名",
+                "性别",
+                "公告党籍",
+                "得票",
+                "公告页"
+              ],
+              "rows": [
+                [
+                  "高雄市",
+                  1,
+                  14,
+                  "江綺雯",
+                  "女",
+                  "中國國民黨",
+                  52805,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  1,
+                  "黃丁全",
+                  "男",
+                  "中國國民黨",
+                  39155,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  9,
+                  "周信男",
+                  "男",
+                  "中國國民黨",
+                  35910,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  4,
+                  "趙幸男",
+                  "男",
+                  "中國國民黨",
+                  32829,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  15,
+                  "劉憲同",
+                  "男",
+                  "中國國民黨",
+                  30286,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  2,
+                  "林孟丹",
+                  "男",
+                  "中國國民黨",
+                  28061,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  10,
+                  "顏明聖",
+                  "男",
+                  "民主進步黨",
+                  26056,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  8,
+                  "吳建國",
+                  "男",
+                  "中國國民黨",
+                  46368,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  10,
+                  "周平德",
+                  "男",
+                  "民主進步黨",
+                  45254,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  9,
+                  "王文正",
+                  "男",
+                  "中國國民黨",
+                  37176,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  5,
+                  "朱有福",
+                  "男",
+                  "中國國民黨",
+                  33585,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  4,
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨",
+                  33246,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  1,
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨",
+                  31384,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  12,
+                  "陳菊",
+                  "女",
+                  "民主進步黨",
+                  24785,
+                  48
+                ]
+              ],
+              "links": [
+                [
+                  "首次当选公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html#page=1"
+                ]
+              ]
+            },
+            {
+              "title": "1991原高雄市少数民族市内统计（非独立席次）",
+              "headers": [
+                "票种",
+                "选举人数",
+                "实投",
+                "有效票",
+                "无效票"
+              ],
+              "rows": [
+                [
+                  "平地",
+                  1979,
+                  725,
+                  690,
+                  35
+                ],
+                [
+                  "山地",
+                  529,
+                  263,
+                  252,
+                  11
+                ]
+              ],
+              "links": [
+                [
+                  "高雄市选举史印刷134页",
+                  "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf#page=1"
+                ]
+              ]
+            },
+            {
+              "title": "1991年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄市",
+                  14,
+                  1,
+                  "—",
+                  "当届选举公告＋法条"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40726"
+                ],
+                [
+                  "当届席次原件 1",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            },
+            {
+              "title": "1991年当届公告法定区域范围（非历史测绘边界）",
+              "headers": [
+                "选区",
+                "应选席次",
+                "公告原列行政区",
+                "原刊页"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  7,
+                  "鹽埕區、鼓山區、旗津區、左營區、楠梓區、三民區",
+                  21
+                ],
+                [
+                  "第2选区",
+                  7,
+                  "新興區、前金區、苓雅區、前鎮區、小港區",
+                  21
+                ]
+              ],
+              "links": [
+                [
+                  "当届选举公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "原高雄县",
+          [
+            {
+              "title": "1991年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄县",
+                  12,
+                  1,
+                  "—",
+                  "当届选举公告＋法条"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40726"
+                ],
+                [
+                  "当届席次原件 1",
+                  "https://web.cec.gov.tw/api/file/2c3ef538-812f-40ff-a99b-f54218a7146b.pdf"
+                ],
+                [
+                  "当届席次原件 2",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            },
+            {
+              "title": "1991年当届公告法定区域范围（非历史测绘边界）",
+              "headers": [
+                "选区",
+                "应选席次",
+                "公告原列行政区",
+                "原刊页"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  3,
+                  "鳳山市",
+                  23
+                ],
+                [
+                  "第2选区",
+                  3,
+                  "鳥松鄉、仁武鄉、大社鄉、大樹鄉、林园鄉、大寮鄉",
+                  23
+                ],
+                [
+                  "第3选区",
+                  4,
+                  "岡山鎮、梓官鄉、彌陀鄉、橋頭鄉、燕巢鄉、阿莲鄉、田寮鄉、永安鄉、茄萣鄉、路竹鄉、湖內鄉",
+                  23
+                ],
+                [
+                  "第4选区",
+                  2,
+                  "旗山鎮、美濃鎮、六龜鄉、內门鄉、杉林鄉、甲仙鄉、三民鄉、茂林鄉、桃源鄉",
+                  23
+                ]
+              ],
+              "links": [
+                [
+                  "当届选举公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "newSections": [
+        [
+          "原高雄市",
+          [
+            {
+              "title": "1991年当届屏东及原高雄市区域代表公报",
+              "headers": [
+                "选区",
+                "号次",
+                "公报原印姓名",
+                "暂存票表姓名",
+                "性别",
+                "原印党籍栏",
+                "明确登记推荐",
+                "姓名核验"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  1,
+                  "黃丁全",
+                  "黃丁全",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  2,
+                  "林孟丹",
+                  "林孟丹",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  3,
+                  "李陳彩華",
+                  "李陳彩華",
+                  "女",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  4,
+                  "趙幸男",
+                  "趙幸男",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  5,
+                  "林永堅",
+                  "林永堅",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  6,
+                  "涂奇祥",
+                  "涂奇祥",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  7,
+                  "楊坤立",
+                  "楊坤立",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  8,
+                  "馬維邦",
+                  "馬維邦",
+                  "男",
+                  "中國老兵統一黨推薦",
+                  "中國老兵統一黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  9,
+                  "周信男",
+                  "周信男",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  10,
+                  "顏明聖",
+                  "顏明聖",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  11,
+                  "曹錫榮",
+                  "曹錫榮",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  12,
+                  "楊宏吉",
+                  "楊宏吉",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  13,
+                  "黃俊源",
+                  "黃俊源",
+                  "男",
+                  "中華社會民主黨推薦",
+                  "中華社會民主黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  14,
+                  "江綺雯",
+                  "江綺雯",
+                  "女",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  15,
+                  "劉憲同",
+                  "劉憲同",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  16,
+                  "葉耀鵬",
+                  "葉耀鵬",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  17,
+                  "蔡朝鵬",
+                  "蔡朝鵬",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第1选区",
+                  18,
+                  "李明助",
+                  "李明助",
+                  "男",
+                  "無",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  1,
+                  "劉貞祥",
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  2,
+                  "王耀南",
+                  "王耀南",
+                  "男",
+                  "工黨推薦",
+                  "工黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  3,
+                  "蔡東益",
+                  "蔡東益",
+                  "男",
+                  "全國民主非政黨聯盟推薦",
+                  "全國民主非政黨聯盟",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  4,
+                  "劉孟昌",
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  5,
+                  "朱有福",
+                  "朱有福",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  6,
+                  "宋景源",
+                  "宋景源",
+                  "男",
+                  "原印空白（待核）",
+                  null,
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  7,
+                  "鄭進豐",
+                  "鄭進豐",
+                  "男",
+                  "中華社會民主黨推薦",
+                  "中華社會民主黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  8,
+                  "吳建國",
+                  "吳建國",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  9,
+                  "王文正",
+                  "王文正",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  10,
+                  "周平德",
+                  "周平德",
+                  "男",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  11,
+                  "黃雄鵬",
+                  "黃雄鵬",
+                  "男",
+                  "中國國民黨推薦",
+                  "中國國民黨",
+                  "一致"
+                ],
+                [
+                  "第2选区",
+                  12,
+                  "陳菊",
+                  "陳菊",
+                  "女",
+                  "民主進步黨推薦",
+                  "民主進步黨",
+                  "一致"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/01高雄市北區選舉國大代表.pdf"
+                ],
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/02高雄市南區選舉國大代表.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1991年原高雄市选区原称",
+              "headers": [
+                "选区",
+                "原印名称"
+              ],
+              "rows": [
+                [
+                  1,
+                  "第一選舉區（北區）"
+                ],
+                [
+                  2,
+                  "第二選舉區（南區）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/01高雄市北區選舉國大代表.pdf"
+                ],
+                [
+                  "当届公报第1页",
+                  "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/06高雄市/02高雄市南區選舉國大代表.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "查看1991年台北市及原高雄市首次当选公告",
+              "headers": [
+                "县市",
+                "选区",
+                "参考号次",
+                "姓名",
+                "性别",
+                "公告党籍",
+                "得票",
+                "公告页"
+              ],
+              "rows": [
+                [
+                  "高雄市",
+                  1,
+                  14,
+                  "江綺雯",
+                  "女",
+                  "中國國民黨",
+                  52805,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  1,
+                  "黃丁全",
+                  "男",
+                  "中國國民黨",
+                  39155,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  9,
+                  "周信男",
+                  "男",
+                  "中國國民黨",
+                  35910,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  4,
+                  "趙幸男",
+                  "男",
+                  "中國國民黨",
+                  32829,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  15,
+                  "劉憲同",
+                  "男",
+                  "中國國民黨",
+                  30286,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  2,
+                  "林孟丹",
+                  "男",
+                  "中國國民黨",
+                  28061,
+                  48
+                ],
+                [
+                  "高雄市",
+                  1,
+                  10,
+                  "顏明聖",
+                  "男",
+                  "民主進步黨",
+                  26056,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  8,
+                  "吳建國",
+                  "男",
+                  "中國國民黨",
+                  46368,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  10,
+                  "周平德",
+                  "男",
+                  "民主進步黨",
+                  45254,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  9,
+                  "王文正",
+                  "男",
+                  "中國國民黨",
+                  37176,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  5,
+                  "朱有福",
+                  "男",
+                  "中國國民黨",
+                  33585,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  4,
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨",
+                  33246,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  1,
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨",
+                  31384,
+                  48
+                ],
+                [
+                  "高雄市",
+                  2,
+                  12,
+                  "陳菊",
+                  "女",
+                  "民主進步黨",
+                  24785,
+                  48
+                ]
+              ],
+              "links": [
+                [
+                  "首次当选公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html#page=1"
+                ]
+              ]
+            },
+            {
+              "title": "1991原高雄市少数民族市内统计（非独立席次）",
+              "headers": [
+                "票种",
+                "选举人数",
+                "实投",
+                "有效票",
+                "无效票"
+              ],
+              "rows": [
+                [
+                  "平地",
+                  1979,
+                  725,
+                  690,
+                  35
+                ],
+                [
+                  "山地",
+                  529,
+                  263,
+                  252,
+                  11
+                ]
+              ],
+              "links": [
+                [
+                  "高雄市选举史印刷134页",
+                  "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf#page=1"
+                ],
+                [
+                  "高雄市行政概况印35页",
+                  "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221670/08ffff65-fb5c-46f9-ae26-2b66c136ae25.pdf#page=45"
+                ]
+              ]
+            },
+            {
+              "title": "1991年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄市",
+                  14,
+                  1,
+                  "—",
+                  "当届选举公告＋法条"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40726"
+                ],
+                [
+                  "当届席次原件 1",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            },
+            {
+              "title": "1991年当届公告法定区域范围（非历史测绘边界）",
+              "headers": [
+                "选区",
+                "应选席次",
+                "公告原列行政区",
+                "原刊页"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  7,
+                  "鹽埕區、鼓山區、旗津區、左營區、楠梓區、三民區",
+                  21
+                ],
+                [
+                  "第2选区",
+                  7,
+                  "新興區、前金區、苓雅區、前鎮區、小港區",
+                  21
+                ]
+              ],
+              "links": [
+                [
+                  "当届选举公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "原高雄县",
+          [
+            {
+              "title": "1991年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄县",
+                  12,
+                  1,
+                  "—",
+                  "当届选举公告＋法条"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40726"
+                ],
+                [
+                  "当届席次原件 1",
+                  "https://web.cec.gov.tw/api/file/2c3ef538-812f-40ff-a99b-f54218a7146b.pdf"
+                ],
+                [
+                  "当届席次原件 2",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            },
+            {
+              "title": "1991年当届公告法定区域范围（非历史测绘边界）",
+              "headers": [
+                "选区",
+                "应选席次",
+                "公告原列行政区",
+                "原刊页"
+              ],
+              "rows": [
+                [
+                  "第1选区",
+                  3,
+                  "鳳山市",
+                  23
+                ],
+                [
+                  "第2选区",
+                  3,
+                  "鳥松鄉、仁武鄉、大社鄉、大樹鄉、林园鄉、大寮鄉",
+                  23
+                ],
+                [
+                  "第3选区",
+                  4,
+                  "岡山鎮、梓官鄉、彌陀鄉、橋頭鄉、燕巢鄉、阿莲鄉、田寮鄉、永安鄉、茄萣鄉、路竹鄉、湖內鄉",
+                  23
+                ],
+                [
+                  "第4选区",
+                  2,
+                  "旗山鎮、美濃鎮、六龜鄉、內门鄉、杉林鄉、甲仙鄉、三民鄉、茂林鄉、桃源鄉",
+                  23
+                ]
+              ],
+              "links": [
+                [
+                  "当届选举公告",
+                  "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html"
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "newNational": []
+    },
+    "1996": {
+      "nonDisplayExact": true,
+      "oldSections": [
+        [
+          "原高雄市",
+          [
+            {
+              "title": "1996年政大逐乡候选票独立核验",
+              "headers": [
+                "选区",
+                "报告地区",
+                "一致票格",
+                "双方未刊"
+              ],
+              "rows": [
+                [
+                  "高雄市第一選區",
+                  6,
+                  90,
+                  0
+                ],
+                [
+                  "高雄市第二選區",
+                  5,
+                  70,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "高雄市第一選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3C%3E%3C89888888"
+                ],
+                [
+                  "高雄市第二選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3C%3E%3C8%3A888888"
+                ]
+              ]
+            },
+            {
+              "title": "1996年现任身份逐人裁定",
+              "headers": [
+                "选区",
+                "号次",
+                "姓名",
+                "原值",
+                "裁定",
+                "证据"
+              ],
+              "rows": [
+                [
+                  "高雄市第一選區",
+                  4,
+                  "劉憲同",
+                  "否",
+                  "是",
+                  "國民大會主席團主席（北區區域候選人4號經歷；研究PR #284）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "任期交叉证据",
+                  "https://catalog.digitalarchives.tw/item/00/60/99/1e.html"
+                ]
+              ]
+            },
+            {
+              "title": "1996年追加独立登记名录",
+              "headers": [
+                "选区代码",
+                "号次",
+                "姓名",
+                "原印性别",
+                "原印推荐"
+              ],
+              "rows": [
+                [
+                  "02|000|01",
+                  1,
+                  "蔡財源",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  2,
+                  "謝仲瑜",
+                  "男",
+                  "新黨"
+                ],
+                [
+                  "02|000|01",
+                  3,
+                  "李昆澤",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  4,
+                  "劉憲同",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  5,
+                  "黃李玉惠",
+                  "女",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  6,
+                  "叢樹貴",
+                  "女",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  7,
+                  "張榮顯",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  8,
+                  "林仙龍",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  9,
+                  "荊溪昱",
+                  "男",
+                  "新黨"
+                ],
+                [
+                  "02|000|01",
+                  10,
+                  "蘇明賢",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  11,
+                  "顏明聖",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  12,
+                  "鄭德耀",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  13,
+                  "張益郎",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  14,
+                  "周信男",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  15,
+                  "戴榮聖",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  1,
+                  "于樹潔",
+                  "女",
+                  "新黨"
+                ],
+                [
+                  "02|000|02",
+                  2,
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  3,
+                  "黃哲三",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  4,
+                  "林杰正",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  5,
+                  "朱逢基",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  6,
+                  "林景元",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  7,
+                  "蔡信德",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  8,
+                  "吳靜瑜",
+                  "女",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  9,
+                  "王思民",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  10,
+                  "郭建智",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  11,
+                  "黃慶林",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  12,
+                  "蘇淑娟",
+                  "女",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  13,
+                  "陳村雄",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  14,
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨"
+                ]
+              ],
+              "links": [
+                [
+                  "公报 1",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "公报 2",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1996年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄市",
+                  15,
+                  1,
+                  "—",
+                  "已对账席次＋法条计算"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40712"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "原高雄县",
+          [
+            {
+              "title": "1996年政大逐乡候选票独立核验",
+              "headers": [
+                "选区",
+                "报告地区",
+                "一致票格",
+                "双方未刊"
+              ],
+              "rows": [
+                [
+                  "高雄县第一選區",
+                  1,
+                  6,
+                  0
+                ],
+                [
+                  "高雄县第二選區",
+                  6,
+                  42,
+                  0
+                ],
+                [
+                  "高雄县第三選區",
+                  11,
+                  99,
+                  0
+                ],
+                [
+                  "高雄县第四選區",
+                  9,
+                  36,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "高雄县第一選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A89888888"
+                ],
+                [
+                  "高雄县第二選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3A888888"
+                ],
+                [
+                  "高雄县第三選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3B888888"
+                ],
+                [
+                  "高雄县第四選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3C888888"
+                ]
+              ]
+            },
+            {
+              "title": "1996年现任身份逐人裁定",
+              "headers": [
+                "选区",
+                "号次",
+                "姓名",
+                "原值",
+                "裁定",
+                "证据"
+              ],
+              "rows": [
+                [
+                  "高雄县第一選區",
+                  4,
+                  "陳三思",
+                  "否",
+                  "是",
+                  "現任國民大會代表（區域候選人第一選區4號學經歷第六項；研究PR #281）"
+                ],
+                [
+                  "高雄县第二選區",
+                  2,
+                  "吳光訓",
+                  "否",
+                  "是",
+                  "第二屆國大代表（區域候選人第二選區2號學經歷第二項；研究PR #281）"
+                ],
+                [
+                  "高雄县第三選區",
+                  6,
+                  "盧文峰",
+                  "否",
+                  "是",
+                  "現任國大代表（區域候選人第三選區6號學經歷第七項；研究PR #281）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/01%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/02%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1996年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄县",
+                  12,
+                  1,
+                  "—",
+                  "已对账席次＋法条计算"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40712"
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "newSections": [
+        [
+          "原高雄市",
+          [
+            {
+              "title": "1996年政大逐乡候选票独立核验",
+              "headers": [
+                "选区",
+                "报告地区",
+                "一致票格",
+                "双方未刊"
+              ],
+              "rows": [
+                [
+                  "高雄市第一選區",
+                  6,
+                  90,
+                  0
+                ],
+                [
+                  "高雄市第二選區",
+                  5,
+                  70,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "高雄市第一選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3C%3E%3C89888888"
+                ],
+                [
+                  "高雄市第二選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3C%3E%3C8%3A888888"
+                ]
+              ]
+            },
+            {
+              "title": "1996年现任身份逐人裁定",
+              "headers": [
+                "选区",
+                "号次",
+                "姓名",
+                "原值",
+                "裁定",
+                "证据"
+              ],
+              "rows": [
+                [
+                  "高雄市第一選區",
+                  4,
+                  "劉憲同",
+                  "否",
+                  "是",
+                  "國民大會主席團主席（北區區域候選人4號經歷；研究PR #284）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "任期交叉证据",
+                  "https://catalog.digitalarchives.tw/item/00/60/99/1e.html"
+                ]
+              ]
+            },
+            {
+              "title": "1996年追加独立登记名录",
+              "headers": [
+                "选区代码",
+                "号次",
+                "姓名",
+                "原印性别",
+                "原印推荐"
+              ],
+              "rows": [
+                [
+                  "02|000|01",
+                  1,
+                  "蔡財源",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  2,
+                  "謝仲瑜",
+                  "男",
+                  "新黨"
+                ],
+                [
+                  "02|000|01",
+                  3,
+                  "李昆澤",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  4,
+                  "劉憲同",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  5,
+                  "黃李玉惠",
+                  "女",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  6,
+                  "叢樹貴",
+                  "女",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  7,
+                  "張榮顯",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  8,
+                  "林仙龍",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  9,
+                  "荊溪昱",
+                  "男",
+                  "新黨"
+                ],
+                [
+                  "02|000|01",
+                  10,
+                  "蘇明賢",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  11,
+                  "顏明聖",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|01",
+                  12,
+                  "鄭德耀",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  13,
+                  "張益郎",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|01",
+                  14,
+                  "周信男",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|01",
+                  15,
+                  "戴榮聖",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  1,
+                  "于樹潔",
+                  "女",
+                  "新黨"
+                ],
+                [
+                  "02|000|02",
+                  2,
+                  "劉貞祥",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  3,
+                  "黃哲三",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  4,
+                  "林杰正",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  5,
+                  "朱逢基",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  6,
+                  "林景元",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  7,
+                  "蔡信德",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  8,
+                  "吳靜瑜",
+                  "女",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  9,
+                  "王思民",
+                  "男",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  10,
+                  "郭建智",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  11,
+                  "黃慶林",
+                  "男",
+                  "民主進步黨"
+                ],
+                [
+                  "02|000|02",
+                  12,
+                  "蘇淑娟",
+                  "女",
+                  "原印空白"
+                ],
+                [
+                  "02|000|02",
+                  13,
+                  "陳村雄",
+                  "男",
+                  "中國國民黨"
+                ],
+                [
+                  "02|000|02",
+                  14,
+                  "劉孟昌",
+                  "男",
+                  "中國國民黨"
+                ]
+              ],
+              "links": [
+                [
+                  "公报 1",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "公报 2",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1996原高雄市两区共用妇保名额",
+              "headers": [
+                "地区",
+                "法定席次"
+              ],
+              "rows": [
+                [
+                  "第1区",
+                  8
+                ],
+                [
+                  "第2区",
+                  7
+                ],
+                [
+                  "全市共享妇保",
+                  1
+                ]
+              ],
+              "links": [
+                [
+                  "台湾省选务实录印267页",
+                  "https://web.cec.gov.tw/api/file/8a10703d-ba43-49b7-8293-7ba18d0d01cb.pdf#page=1"
+                ],
+                [
+                  "高雄市行政概况印35页",
+                  "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221670/08ffff65-fb5c-46f9-ae26-2b66c136ae25.pdf#page=45"
+                ]
+              ]
+            },
+            {
+              "title": "1996年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄市",
+                  15,
+                  1,
+                  "—",
+                  "已对账席次＋法条计算"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40712"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "原高雄县",
+          [
+            {
+              "title": "1996年政大逐乡候选票独立核验",
+              "headers": [
+                "选区",
+                "报告地区",
+                "一致票格",
+                "双方未刊"
+              ],
+              "rows": [
+                [
+                  "高雄县第一選區",
+                  1,
+                  6,
+                  0
+                ],
+                [
+                  "高雄县第二選區",
+                  6,
+                  42,
+                  0
+                ],
+                [
+                  "高雄县第三選區",
+                  11,
+                  99,
+                  0
+                ],
+                [
+                  "高雄县第四選區",
+                  9,
+                  36,
+                  0
+                ]
+              ],
+              "links": [
+                [
+                  "高雄县第一選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A89888888"
+                ],
+                [
+                  "高雄县第二選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3A888888"
+                ],
+                [
+                  "高雄县第三選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3B888888"
+                ],
+                [
+                  "高雄县第四選區政大逐乡票",
+                  "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A9%3A8%3C888888"
+                ]
+              ]
+            },
+            {
+              "title": "1996年现任身份逐人裁定",
+              "headers": [
+                "选区",
+                "号次",
+                "姓名",
+                "原值",
+                "裁定",
+                "证据"
+              ],
+              "rows": [
+                [
+                  "高雄县第一選區",
+                  4,
+                  "陳三思",
+                  "否",
+                  "是",
+                  "現任國民大會代表（區域候選人第一選區4號學經歷第六項；研究PR #281）"
+                ],
+                [
+                  "高雄县第二選區",
+                  2,
+                  "吳光訓",
+                  "否",
+                  "是",
+                  "第二屆國大代表（區域候選人第二選區2號學經歷第二項；研究PR #281）"
+                ],
+                [
+                  "高雄县第三選區",
+                  6,
+                  "盧文峰",
+                  "否",
+                  "是",
+                  "現任國大代表（區域候選人第三選區6號學經歷第七項；研究PR #281）"
+                ]
+              ],
+              "links": [
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/01%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ],
+                [
+                  "当届公报",
+                  "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/02%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+                ]
+              ]
+            },
+            {
+              "title": "1996年法定妇女保障名额（县市共享组）",
+              "headers": [
+                "县市组",
+                "应选席次",
+                "法定妇保",
+                "暂算妇保",
+                "依据"
+              ],
+              "rows": [
+                [
+                  "原高雄县",
+                  12,
+                  1,
+                  "—",
+                  "已对账席次＋法条计算"
+                ]
+              ],
+              "links": [
+                [
+                  "当届法条公报",
+                  "https://www.president.gov.tw/Page/294/40712"
+                ]
+              ]
+            }
+          ]
+        ]
+      ],
+      "newNational": [
+        {
+          "title": "1996旧制名单会议回述原件（不等于完整首次公告）",
+          "headers": [
+            "会议",
+            "证据范围"
+          ],
+          "rows": [
+            [
+              "第254次",
+              "四组83席，16名具名当选"
+            ],
+            [
+              "第225次",
+              "王智初始当选及一审判决"
+            ],
+            [
+              "第274次",
+              "回述一审，未证终局"
+            ]
+          ],
+          "links": [
+            [
+              "第254次会议印20–21页",
+              "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf#page=10"
+            ],
+            [
+              "第225次会议印12–13页",
+              "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf#page=2"
+            ],
+            [
+              "第274次会议印102页",
+              "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf#page=26"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "remainingScopeByPR": {
+    "180": [
+      "7840b234be7f4cac67d89ec8",
+      "03ef1313831cd26539e581f9",
+      "26cb06b47f898035393b8f49",
+      "42dce251ae52cff2f0eb6063",
+      "42ef3ef85da6e429c1cb5516",
+      "5038aedd7b52b9a4139e1f3a",
+      "5ef0f3c9b640116eb5495a40",
+      "7d63ff1dac2ebfa1d413fcb5",
+      "b4b59c8b890320168f2b413c",
+      "48cbd7de642f13909004f696",
+      "9885976173b1fa23a8d0a99f",
+      "b3e223f45b4c3a45a6a1ecb0",
+      "e266960f0298d44fbeee02c0",
+      "95071c69f6749ae75fde728a"
+    ],
+    "191": [
+      "2a65222ba787ac3010ba7344",
+      "217b88b94b51c0b69cbaf500",
+      "228c56abb239535b7875f0e0",
+      "27c8bda88942d69c9a8dd8a1",
+      "84b85c47d729231780f62426",
+      "c4af3dcfb55b4a2bbcdb7330",
+      "65526f0f5eb71b59297a8402",
+      "8d3cb63b9c5e88f67760bef6",
+      "a6f9625de49d78815c2eb89a",
+      "a90d289eeeeac8cfb61788f9",
+      "b2f6788ea8d15adce6974916",
+      "c10edc25133b256d3a72c137",
+      "f0d8c6eb7f9a6fd746ee61df"
+    ],
+    "299": [
+      "d1f30fa9c36ed515d5bbf71c",
+      "25ef45a45ec837dbc8e9785c",
+      "4affdfb22a1ba26da6755b1d",
+      "0795f5e07c2892d60867bbfe",
+      "0e639931e7aa432c4c76d9be",
+      "4380b73979a0ef35110587cb",
+      "4c379c7a97a8a451d44c28a1",
+      "8bd902376512d6291ec53d45",
+      "b5d52b21d1db5e8f22880bb6",
+      "b715398cf642067bd2e8944a",
+      "bd1870403b360a6435eb077d",
+      "d50a66b86e867d00fff10e36",
+      "fb00ba64a1f5c1d0675bba5d",
+      "31cbff2b5bc6c679d7e88d68",
+      "d689f76bb833e10254abf891"
+    ],
+    "300": [
+      "526d7003e568aac28a6ee0f8",
+      "7378a731c0ac21efd61626ff",
+      "0d6418284fc375aedb3f5a86",
+      "13d684f80d867daef1048d08",
+      "33abed90396a585a1fadb593",
+      "5c6625d9d6999416224bcc24",
+      "6bf14157ff456006ceb08ef2",
+      "97e32d705885a67455c8f431",
+      "c7372b4de5ac2e79bc978c41",
+      "cae2ec55e73db689211fc3b6",
+      "d6115d6528d1276a79986c94",
+      "f027bc1e0279004af0f004bc",
+      "22267e144f3834b52a2fc7f5",
+      "2cc5b9c3b26e072932893b27"
+    ],
+    "302": [
+      "3f9662a27ec86497f1ba46fb",
+      "447e376cf7015d613f6b3fd6",
+      "9e5eab1183419daa9d7c4bbe",
+      "b8e181bdb627f40a5c6bf179",
+      "d1d2649078f444e2b25305eb",
+      "ec62d6f869f63020008e5e9f",
+      "0f5995aef1f8a03e5f3a2d30",
+      "13c785170d2612ed243868fa",
+      "2371bb3c0c13fa99da6b5ac0",
+      "312f6ba08544aa55e607de62",
+      "33089a6032cf687fcd47ffe5",
+      "378b6460110a7b80451305da",
+      "3f218974c74ce63fa43562c0",
+      "4abaaf0422b764d1ef2808cd",
+      "4d9ae4f6f635f8f722738d7f",
+      "501ae82b07900b57136737a7",
+      "5a55db6658c478c2fdc6ef45",
+      "5fbd27c8e99fdc3d12ca4e0a",
+      "668e8febb3c7c6d926a27e4d",
+      "74223b623e181be2bd8c4e2c",
+      "769c314688d53d48f51d827e",
+      "76f18cae415dd544d2379582",
+      "7f8481ee540094caf7d74fe7",
+      "81ff42aeb4ebd066ff2e8cd9",
+      "86f7be1cc7d10b825662edbb",
+      "9244be383345fb40d511a4e5",
+      "b0d735540bb51418b13dc721",
+      "b42d27a955df40e6cc4e142b",
+      "be2f18fbc5013f2f69129f8b",
+      "c8e864c0b5c2522ae43fbee9",
+      "cb7888435417f7232c8571f3",
+      "cccae8fd3b2f56e8dd9b70ac",
+      "d6160cea80444f28ad350e19",
+      "e72f4bb42dbe3fce46292eb0",
+      "ecea9e7821483db9b047272d",
+      "efec20a0b58d737e406775ba",
+      "5b93ba247c060ae108fdf3cd",
+      "5d5743a489b9f309d2fc6c14",
+      "6dd3302a1dffea86aa8070df",
+      "8f8125f0178690aaf8527035",
+      "ca5810ebc22e11cf9230dc88",
+      "e034a0643122b7531c2706a3"
+    ]
+  },
+  "queueBlob": "02811247881c039b7b088f01b682991af5290f35"
+}
