@@ -132,11 +132,12 @@ function presentationUnit(s,u){
  if(!id||s.year!==2014||s.nature!=='regular'||s.electionDate!=='2014-11-29'||s.countyCode!=='68000'||s.county!=='桃园市'||s.historicalReferenceScope?.version!==(key==='mayor-regional'?'atlas-10309-six-metro-mayor-corroborated':'atlas-10309-metro-council-corroborated')||u?.id!==id||u.countyCode!=='68000'||u.townCode!=='68000110'||u.townOfficial!=='新屋區'||u.unitType!=='village'||u.sourceCode!=='680001100020'||u.originalReportingCode!=='0020'||u.nameOfficial!=='槊榔里'||u.name!=='槊榔里')return u;
  return {...u,name:'槺榔里',villageDisplayNote:taoyuan2014KanglangDisplayNote};
 }
-function spectrumUnits(s){return C.reportingUnits(s).map(u=>{
+function spectrumUnits(s){return C.reportingUnits(s).map(u=>displayUnit(s,u))}
+function displayUnit(s,u){
  // Hsinchu 2026 legacy intake kept internal town keys while later verified rows use official directory codes. Normalize presentation only, not original stored unit identity.
  if(s.year===2026&&s.office==='council'&&s.countyCode==='10004'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages'&&/^source:2026-mayor:10004:/.test(u.townCode)&&/^\d{3}$/.test(u.cecTownId))return {...u,townCode:'10004'+u.cecTownId};
  return presentationUnit(s,u);
-})}
+}
 let comparisonCache;
 function comparisonData(){
  if(pending||error||!loaded||!$('villageMap'))return null;
@@ -162,7 +163,7 @@ function comparisonData(){
 }
 async function loadDataset(d,run,registry,geometryRunCache){
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length)return null;const shards=await Promise.all(entries.map(shard));
- const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>spectrumUnits(s)),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
+ const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>C.reportingUnits(s).map(u=>displayUnit(s,u))),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
  const groups=new Map();for(const s of shards){const plan=C.shardGeometrySelection(registry,s);geometryByCounty.set(s.countyCode,plan);if(plan.status==='boundary_pending')continue;const key=JSON.stringify(plan.files);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
