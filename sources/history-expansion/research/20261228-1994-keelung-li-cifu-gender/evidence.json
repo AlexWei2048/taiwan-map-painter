@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-28",
+  "baseMain": "4791ff44f2eab3d43af3e626bff50b72b47cf227",
+  "baseDataBlob": "91661ff210cf7955acc1ef71ca3ab70b9634fc25",
+  "target": {
+    "taskId": "8acaca5cc089daca4fbc6518",
+    "recordId": "1994-council-counties:基隆市:regional:第6选举区:9",
+    "date": "1994-01-29",
+    "county": "基隆市",
+    "districtNumber": 6,
+    "scope": [
+      "安樂區"
+    ],
+    "number": 9,
+    "name": "李賜福",
+    "votes": 719,
+    "party": "無黨籍",
+    "elected": false,
+    "oldGender": "",
+    "proposedGender": "男",
+    "targetBirthDate": null
+  },
+  "sources": [
+    {
+      "id": "cec-1992",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/081%E5%B9%B4%E7%AC%AC2%E5%B1%86/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/%E5%9F%BA%E9%9A%86%E5%B8%82%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+      "sha256": "93be0918760ccc611a43a2bc899d4df0dd0e36a87d2d88555b5b8befb238c7ad",
+      "bytes": 11955218,
+      "page": 1,
+      "locator": "區域台灣省第十七選區基隆市候選2號，上右方第四欄；原頁1983.78×1452.24點；4倍目驗欄(x1418,y170至x1558,y310)",
+      "observed": {
+        "name": "李賜福",
+        "gender": "男",
+        "agePrinted": 36,
+        "birthplace": "臺灣省基隆市",
+        "partyPrinted": "中華社會民主黨",
+        "residenceDistrict": "安樂區"
+      },
+      "access": "HTTP200 original PDF, visual scan read; no detailed personal address retained"
+    },
+    {
+      "id": "cec-1991",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/080%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%86%E5%B8%82/01%E5%9F%BA%E9%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "abe64243276740e7c00ac92c34bd73584f32ef32906f32b022097184f458217b",
+      "bytes": 10569216,
+      "page": 1,
+      "locator": "區域臺灣省基隆市候選9號，上半右組最左欄；原頁1681.92×1219.68點；5倍目驗(x770,y145至x842,y264)",
+      "observed": {
+        "name": "李賜福",
+        "gender": "男",
+        "agePrinted": 35,
+        "birthplace": "臺灣省基隆市",
+        "partyPrinted": "中華社會民主黨推薦",
+        "sameLocalAddressAs1992": true
+      },
+      "access": "HTTP200 original PDF inspected; no detailed personal address retained"
+    },
+    {
+      "id": "nccu-1992",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3AI8888888888iii%28%28",
+      "observed": {
+        "name": "李賜福",
+        "number": 2,
+        "county": "基隆市",
+        "genderRaw": "M",
+        "birthYear": 1957,
+        "party": "中華社會民主黨",
+        "votes": 3856,
+        "elected": false
+      },
+      "access": "search index exact candidate row; fresh direct HTTP503; corroboration only"
+    },
+    {
+      "id": "keelung-city-ncl",
+      "url": "https://tm.ncl.edu.tw/article?u=017_087_0000837311",
+      "sha256": "691a21e16a0dffc315486c22782c057ffe9520c4789f4c164702991a1b1e259d",
+      "bytes": 44422,
+      "source": "基隆市政府《重修基隆市志》卷首大事記，2003；國家圖書館臺灣記憶",
+      "observed": "第二屆立法委員候選人座談及號次抽籤結果，第2號李賜福；同市正式候選人身分與號次",
+      "access": "HTTP200 public archival metadata"
+    }
+  ],
+  "decision": "Two independent-year CEC original ballot forms explicitly print 男, same name, same city, same political role and address identity across 1991-1992; 1992 residence is precisely the 1994 council district 安樂區, one exact unique 1994 candidate matching that name in the city and national 1994 archive. Not a name-sex inference. Retain the limitation: 1994 original gender field and birth date not acquired, no inference of 1994 party, incumbency, or precise boundary. The NCCU indexed candidate row independently agrees with the sex; the NCL city record confirms the earlier candidate's official identity and number; 1994 source remains provisional. Other 19 unknown genders not assigned from aggregate."
+}

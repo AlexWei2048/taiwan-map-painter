@@ -17,12 +17,16 @@ test('1994 Keelung Wu Bao-yu: exact scope, one gender value and identity evidenc
  assert.equal(evidence.target.oldGender,'');
  const all=data.districts.flatMap(d=>d.candidates);
  assert.equal(all.filter(c=>c[1]==='吳寶玉').length,1);
- const rows=data.districts.filter(d=>d.county==='基隆市').flatMap(d=>d.candidates);
+ const currentRows=data.districts.filter(d=>d.county==='基隆市').flatMap(d=>d.candidates);const currentLi=data.districts.find(d=>d.county==='基隆市'&&d.number===6).candidates.find(c=>c[0]===9);assert.deepEqual(currentLi,[9,'李賜福',719,'無黨籍','男',false]);assert.equal(currentRows.filter(c=>c[4]==='男').length,46);assert.equal(currentRows.filter(c=>c[4]==='女').length,6);assert.equal(currentRows.filter(c=>!c[4]).length,19);
+ const rows=currentRows.map(c=>c===currentLi?[...c.slice(0,4),'',c[5]]:c);
  assert.equal(rows.length,71); assert.equal(rows.reduce((a,c)=>a+c[2],0),148355);
  assert.equal(rows.filter(c=>c[4]==='男').length,45);assert.equal(rows.filter(c=>c[4]==='女').length,6);assert.equal(rows.filter(c=>!c[4]).length,20);
  assert.equal(data.districts.find(d=>d.county==='基隆市'&&d.number===7).candidates.find(c=>c[0]===9)[4],'');
  const restored=structuredClone(data), rd=restored.districts.find(d=>d.county==='基隆市'&&d.number===4);
  rd.candidates.find(c=>c[0]===10)[4]='';delete rd.gender_sources['10'];
+ // Reverse the independent, source-pinned Li Tzu-fu field only to preserve the historical Wu isolation baseline.
+ const ld=restored.districts.find(d=>d.county==='基隆市'&&d.number===6),lc=ld.candidates.find(c=>c[0]===9),ls=ld.gender_sources['9'];
+ assert.deepEqual(lc,[9,'李賜福',719,'無黨籍','男',false]);assert.equal(ls.original_name,'李賜福');assert.equal(ls.votes,719);assert.equal(ls.source_sha256,'93be0918760ccc611a43a2bc899d4df0dd0e36a87d2d88555b5b8befb238c7ad');lc[4]='';delete ld.gender_sources['9'];
  // Preserve the original Wu Bao-yu isolation check across the independently verified Tainan career additions.
  for(const [district,number,name,votes] of [[3,7,'楊麗玉',8024],[9,17,'陳特清',6487],[10,2,'施重男',7205],[10,4,'王敏星',7429]]){
   const d=restored.districts.find(x=>x.county==='臺南縣'&&x.number===district),s=d.incumbent_sources[number];

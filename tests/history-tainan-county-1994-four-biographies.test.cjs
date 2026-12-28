@@ -21,7 +21,7 @@ test('1994 Tainan source guard rejects stale identities, votes, prior cache, inv
 test('1994 four Tainan nonincumbents flow through native cycle loader to actual candidacies and map rows; aggregate trend source version stable',async()=>{
  const urls=[],fetcher=async url=>{urls.push(url);return {ok:true,json:()=>read(url)}};
  const s=await L.loadCycle(1994,'council',fetcher);
- assert.ok(urls.some(u=>u.startsWith(rawPath+'?v=')&&u.endsWith('-tainan1994-four-biographies-v1')));
+ assert.ok(urls.some(u=>u.startsWith(rawPath+'?v=')&&u.endsWith('-tainan1994-four-biographies-v1-keelung1994-li-cifu-gender-v1')));
  assert.ok(!L.trendSummarySourceVersion().includes('-tainan1994-four-biographies-v1'));
  const county=s.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:台南县:regional:'));
  assert.equal(county.length,97);assert.deepEqual([true,false,null].map(v=>county.filter(c=>c.incumbent_at_election===v).length),[26,8,63]);

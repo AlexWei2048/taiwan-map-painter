@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "electionDate": "1996-03-23",
+  "electorate": "regional",
+  "historicalCounty": "南投縣",
+  "fixedParent": "36bdabdd870e8514e32e84716b1deebf27ba4f6e",
+  "researchPR": 87,
+  "researchHead": "1cc178c0e9cb30bdab6681faa562e106d3c6d6bd",
+  "record": {
+    "districtCode": "03|008|01",
+    "number": 1,
+    "name": "吳國重",
+    "gender": "男",
+    "party": "中國國民黨",
+    "votes": 36456,
+    "elected": true,
+    "rawIncumbent": false,
+    "priorEffectiveIncumbent": null,
+    "nccuRaw": "Y",
+    "proposedIncumbent": true
+  },
+  "document": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/01%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+    "bytes": 9767636,
+    "sha256": "278d993b60ffa7ec820b6877d9e455526c6c74c2cccd964fafbff0cc0068dee2",
+    "page": 1,
+    "locator": "第一選區候選1號右上欄；原圖1978.56×1378.08pt，歷經欄crop [1603,316,1700,460] 6×",
+    "observed": "國民黨國大黨團副書記長",
+    "access": "HTTP 200 independently re-downloaded and visually verified; the experience field does not alone say current holder"
+  },
+  "laterOriginal": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/087%E5%B9%B4%E7%AC%AC4%E5%B1%86/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+    "bytes": 11985199,
+    "sha256": "098d6966b7ff4b4dc4bf34a159dce661390f093592f1e7c6f926cd507678099e",
+    "page": 1,
+    "locator": "第四屆立委南投縣候選3號吳國重，原圖1956.96×1359.36pt，經歷欄第8項 [1368,182,1480,395] 5×高清復閱",
+    "observed": "國民大會二、三屆國大代表。",
+    "occupation": "國代",
+    "access": "direct HTTP200; original visual text confirmed; no residential address retained"
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+    "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+    "raw": "Y",
+    "sourcePath": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/evidence.json",
+    "access": "existing #87 fixed original candidate table replay; fresh direct request HTTP503, do not claim new download",
+    "observed": "南投縣第一選區第1號吳國重，政大逐人Y、原正式镜像N；票数与当选不改"
+  },
+  "termStart": {
+    "url": "https://www.president.gov.tw/Page/294/40726",
+    "sha256": "15ff30c5348cc670f611c981714da30dd972322ce5473a4a408871bc09306bda",
+    "gazette": 5403,
+    "article": 5,
+    "date": "1991-05-01",
+    "termStart": "1992-01-01"
+  },
+  "termEnd": {
+    "url": "https://www.president.gov.tw/Page/294/40712",
+    "sha256": "45b27485da4f6f9a3c06a15cf3884def906611e4293dcaab0380ea3675d51d6d",
+    "gazette": 5903,
+    "date": "1994-08-01",
+    "termEnd": "1996-05-19",
+    "thirdTermStart": "1996-05-20",
+    "observed": "第二屆國民大會代表任期至中華民國八十五年五月十九日止"
+  },
+  "priorHold": {
+    "path": "reports/research-handoffs/20261227-assembly96-nantou-single-term.json",
+    "candidate": "吳國重",
+    "reason": "1996仅有党团经历未直接写现任；本次新增1998同一人明确二、三届原履历和法定起讫，解此个人证据矛盾，不撤原档"
+  },
+  "retainedTaskIds": [
+    "833b10d06954187f952d88d9",
+    "1c4a954dd6f79d4ffcc65bac",
+    "57099cda56e25fac35382cd2",
+    "c9aec0fdf75167cc897b9a08",
+    "f3072c0ad9c7288ae849ad91",
+    "da8d9f96f6fa0081330ebc61"
+  ],
+  "specificTask": {
+    "taskId": "da8d9f96f6fa0081330ebc61",
+    "field": "incumbent_at_election",
+    "recordId": "national-assembly:1996:regional:03|008|01:1",
+    "scope": "county-level grouped incumbent conflict retained",
+    "before": "2/11",
+    "afterCandidate": "3/11",
+    "taskNetChange": 0
+  },
+  "decision": "One existing candidate incumbent null→true only. Two original CEC bulletins and official term start/end cross-verify same person at 1996 poll; not inferring from election winner alone. Preserve raw N, original vote 36456, ballot, gender, party, elected and all other scopes."
+}

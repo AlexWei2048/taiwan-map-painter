@@ -35,7 +35,8 @@ test('#88: the official current-term evidence changes only three effective field
 test('#88: stale vote or wrong candidate identity is rejected instead of applied',async()=>{
  const b=await load(); const proof=b.incumbentEvidence;
  assert.equal(proof.length,15);
- assert.equal(A.incumbentEvidencePaths.length,15);
+ assert.equal(A.incumbentEvidencePaths.length,16);
+ assert.equal(A.incumbentEvidencePaths[15],'reports/research-handoffs/20261228-assembly96-nantou-wu-two-terms.json');
  assert.equal(A.incumbentEvidencePaths[14],'reports/research-handoffs/20261228-assembly96-taipei-county-green-newcomers5.json');
  assert.equal(A.incumbentEvidencePaths[5],'reports/research-handoffs/20261226-assembly96-tainan-first-candidacy.json');
  assert.equal(A.incumbentEvidencePaths[6],'reports/research-handoffs/20261226-assembly96-tainan-county-first-candidacy.json');
