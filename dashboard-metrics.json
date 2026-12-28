@@ -1,25 +1,33 @@
 {
   "schemaVersion": 1,
   "source": "authenticated GitHub feed + fixed-main generated reports",
-  "main": "bd2de674b7773aad99a34a53a46a400c756f3318",
-  "asOf": "2026-12-28T07:36:13.368Z",
-  "feedCommit": "bbf40fd889ce5c982f0c7e5e0db6c47a2ba7b98f",
+  "main": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+  "asOf": "2026-12-28T08:01:13.299Z",
+  "feedCommit": "feaae10535093801fe53c1f6d1ae02de9e886dff",
   "publication": {
-    "pagesRun": 52245616789,
-    "verifyLiveRun": 52245618701,
-    "verifiedAt": "2026-12-28T07:13:37Z"
+    "pagesRun": 52252687878,
+    "verifyLiveRun": 52252689915,
+    "verifiedAt": "2026-12-28T08:03:20Z",
+    "independentPublicCheck": {
+      "source": "GitHub #901 Main Chat at 2026-12-28T08:04:27Z; root independent raw-public comparison",
+      "scope": "four generated queue files byte-identical between main and Pages; full 48/48 checked public files exact",
+      "status": "verified",
+      "filesMatched": 48,
+      "filesChecked": 48,
+      "checkedAt": "2026-12-28T08:07:29.461Z"
+    }
   },
   "open": {
-    "total": 70,
+    "total": 69,
     "research": 61,
-    "pendingRelease": 1422,
-    "pendingReleaseHead": "b8e68c5c53ac2787eda342fdaad8e46b0dd281e9",
-    "pendingIncludedInOpen": true
+    "pendingRelease": null,
+    "pendingReleaseHead": null,
+    "pendingIncludedInOpen": false
   },
   "queues": {
     "regularCore": {
-      "count": 5414,
-      "blob": "02811247881c039b7b088f01b682991af5290f35"
+      "count": 5413,
+      "blob": "b04fb2fe082a9fe0989720404b6224af98515eaf"
     },
     "byElectionCore": {
       "count": 101,
@@ -36,11 +44,11 @@
     "regularVillage": {
       "count": 26641,
       "discovery": 171,
-      "blob": "47fd4f734c0fc0ba6249599dad25e8dfb3251ca3"
+      "blob": "e1be5e4b7bd13a849f4f43d3d4bce3905b5ecdcd"
     }
   },
   "villageUnitGaps": {
-    "total": 450302,
+    "total": 450294,
     "taskUnitPairs": 322980,
     "dedupeKey": [
       "taskId",
@@ -49,7 +57,7 @@
     ],
     "byField": {
       "official_village_code": 320407,
-      "reference_geometry_match": 82254,
+      "reference_geometry_match": 82246,
       "village_statistics:ballots_cast": 11503,
       "village_statistics:invalid_votes": 11505,
       "village_statistics:valid_votes": 8284,
@@ -58,16 +66,18 @@
       "unsplit_combined_source_unit": 2024,
       "historical_geometry": 3920,
       "ballot_specific_scope_difference": 2
-    }
+    },
+    "coveredTasks": 16526,
+    "tasksWithoutUnitDetail": 10115
   },
   "receipts": {
-    "total": 336,
-    "validDependencyPins": 172,
+    "total": 342,
+    "validDependencyPins": 178,
     "staleDependencyPins": 164,
-    "openPRReferenced": 22,
-    "nonOpenPRReferenced": 314,
-    "validNonOpenPRReferenced": 161,
-    "validOpenFixedHead": 11,
+    "openPRReferenced": 23,
+    "nonOpenPRReferenced": 319,
+    "validNonOpenPRReferenced": 166,
+    "validOpenFixedHead": 12,
     "validClosureApprovedOpen": 0,
     "validClosureApprovedAll": 5,
     "meaning": "Pin-valid means every listed dependency path matches its exact blob at main; not full PR acceptance, release verification or closure; non-open is not necessarily merged; stale means changed/missing dependencies, not invalid data."
@@ -243,17 +253,17 @@
     },
     {
       "beijingDate": "2026-12-28",
-      "sourceMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
-      "feed": "bbf40fd889ce5c982f0c7e5e0db6c47a2ba7b98f",
-      "asOf": "2026-12-28T07:36:13.368Z",
-      "openPR": 70,
-      "publishedVerifiedAt": "2026-12-28T07:13:37Z",
-      "verifyLiveRun": 52245618701,
-      "pagesRun": 52245616789,
+      "sourceMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "feed": "feaae10535093801fe53c1f6d1ae02de9e886dff",
+      "asOf": "2026-12-28T08:01:13.299Z",
+      "openPR": 69,
+      "publishedVerifiedAt": "2026-12-28T08:03:20Z",
+      "verifyLiveRun": 52252689915,
+      "pagesRun": 52252687878,
       "queues": {
         "regularCore": {
-          "count": 5414,
-          "blob": "02811247881c039b7b088f01b682991af5290f35"
+          "count": 5413,
+          "blob": "b04fb2fe082a9fe0989720404b6224af98515eaf"
         },
         "byElectionCore": {
           "count": 101,
@@ -270,30 +280,53 @@
         "regularVillage": {
           "count": 26641,
           "discovery": 171,
-          "blob": "47fd4f734c0fc0ba6249599dad25e8dfb3251ca3"
+          "blob": "e1be5e4b7bd13a849f4f43d3d4bce3905b5ecdcd"
         }
+      },
+      "villageUnitGaps": {
+        "total": 450294,
+        "taskUnitPairs": 322980,
+        "dedupeKey": [
+          "taskId",
+          "unitId",
+          "field"
+        ],
+        "byField": {
+          "official_village_code": 320407,
+          "reference_geometry_match": 82246,
+          "village_statistics:ballots_cast": 11503,
+          "village_statistics:invalid_votes": 11505,
+          "village_statistics:valid_votes": 8284,
+          "village_statistics:registered_voters": 8509,
+          "shared_village_partial_return": 1894,
+          "unsplit_combined_source_unit": 2024,
+          "historical_geometry": 3920,
+          "ballot_specific_scope_difference": 2
+        },
+        "coveredTasks": 16526,
+        "tasksWithoutUnitDetail": 10115
       }
     }
   ],
   "last24h": {
     "baseline": {
-      "sourceMain": "df4b6905ef16d57d662f11009136387bd2101942",
-      "feed": "def3c8be1bc22aae71310cf2a569b6d8c52f9db1",
-      "asOf": "2026-12-27T07:16:06.615Z",
+      "sourceMain": "5dacb5126a3314fea9c048cd94595737f93616f3",
+      "feed": "08ffdba109cae95b6d8ecb69826c4e1f00521938",
+      "asOf": "2026-12-27T07:59:57.549Z",
       "openPR": 71,
-      "pagesRun": 52071022106,
-      "verifyLiveRun": 52071023248,
+      "pagesRun": 52076104948,
+      "verifyLiveRun": 52076106309,
       "coreCount": 5454,
-      "coreBlob": "442871c57efd2274a0f5d706c7f9fd69cdf14c89"
+      "coreBlob": "ec38c7af3790d6a98fbfb3fb27186c4a236d5bd9"
     },
-    "approxWindowMinutes": 1460,
-    "deltaOpen": -1,
-    "deltaRegularCore": -40,
-    "meaning": "Nearest actual snapshot at or before cutoff; no interpolation; 24h20m observation interval, not exact 24h."
+    "approxWindowMinutes": 1441,
+    "deltaOpen": -2,
+    "deltaRegularCore": -41,
+    "meaning": "Nearest actual snapshot at or before cutoff; no interpolation; 24h01m observation interval, not exact 24h."
   },
   "limitations": [
     "Historical regular-village source file exceeds connector limit; unavailable daily village points omitted instead of interpolated.",
     "Current 450302 is enumerated unit-field gaps only; scope-level missing tasks without unitGaps excluded. Task objects and per-field gaps cannot be added or equated.",
-    "This source-only additive candidate does not change dashboard-feed schema, Sites code or permissions, repository refs, or automation. Pending #1422 not published."
+    "This source-only additive candidate does not change dashboard-feed schema, Sites code or permissions, repository refs, or automation."
   ]
 }
