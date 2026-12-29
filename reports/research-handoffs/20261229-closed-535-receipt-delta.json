@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "65d4e4a655a8f699be7d699e314ed95e7e088004",
+  "receipts": [
+    {
+      "number": 535,
+      "head": "af3cae4b2139dba8f08808f1d391471ca7542c02",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-535-lienchiang1998-source",
+      "reviewedAtMain": "65d4e4a655a8f699be7d699e314ed95e7e088004",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "17a509c1d888ce37535b7a18",
+        "438eea7de1dca14896040380",
+        "59378e2b9e8e25ee99897b15",
+        "9883def5f1f2387798c17769",
+        "a4c0af5730b8d788ec1524ef",
+        "aed8e840e1ac1766151e6e21",
+        "f6405ffa20eb87c7f89598bb"
+      ],
+      "remaining": [
+        "17a509c1d888ce37535b7a18",
+        "438eea7de1dca14896040380",
+        "59378e2b9e8e25ee99897b15",
+        "9883def5f1f2387798c17769",
+        "a4c0af5730b8d788ec1524ef",
+        "aed8e840e1ac1766151e6e21",
+        "f6405ffa20eb87c7f89598bb"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-council1998-lienchiang-hualien-scope.md",
+          "kind": "audit",
+          "blob": "9d699d3e1fad027d525619f9a3c78428df10d98f"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-lienchiang1998-contemporary-returns-addendum.md",
+          "kind": "audit",
+          "blob": "c46506d637512b4f5de7805d2fefe98f0cc1cfcb"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json",
+          "kind": "evidence",
+          "blob": "d092018c7810ecf232b60360b5b024b7ac8ab35b"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/evidence.json",
+          "kind": "evidence",
+          "blob": "7be6d675514f184a4275103d947b080410d6dc52"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/verify.py",
+          "kind": "evidence",
+          "blob": "27eb9db86f9028921262e7e4f3af241f3be98ba3"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/verify_contemporary_returns.py",
+          "kind": "evidence",
+          "blob": "ab31c8497673500962c4671d21e5b378016fc415"
+        },
+        {
+          "path": "assets/history-local-1998.json",
+          "kind": "production",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+          "kind": "evidence",
+          "blob": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/chukuang.txt",
+          "kind": "evidence",
+          "blob": "98ca1892bb372ea15d1033b06b498b654bc5af37"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "d34be05a859fd9b618b7a2a0bd199686c43910f8"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "985a96f0fd09552715b67f4f552296d449ad39af",
+          "kind": "runtime"
+        },
+        {
+          "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+          "blob": "bbeb5e7292e8067055b1fea84b55c28d2ee88352",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/council-proof.json",
+          "blob": "0d3e72964d854459411405749115741d6eebfd2d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/township-proof.json",
+          "blob": "8bf9a23e9343e50fdbbe92738d24ef042a10f98c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-tickets-A.json",
+          "blob": "1b46ddaa252348ff6833fb6b9817974e4c37f541",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-tickets-D.json",
+          "blob": "e2d5591651d167beb81a4ff2df1d56d1c0224ff1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-profiles-A.json",
+          "blob": "f443f57e3c5634c5cb8c111a7d8906b79e6a0b09",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-profiles-D.json",
+          "blob": "baf58bd6e41be489221d2ce2f616d907523704d0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-township-tickets.json",
+          "blob": "498df2e67d1e2d003d0a77b780fc2728d0789455",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-township-profiles.json",
+          "blob": "e3a2a3b0912c01b3bd1666871de45d34af9c33cb",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-535-lienchiang1998-source-receipt-proof.json",
+          "blob": "1eb3727eb8f3febb1388c021639b9f4b9bd64e45",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "scope": "1998连江县议员四区17人16统计及乡镇市长四乡7人16统计，正式票值未改，仅本批源核实候选；保留历史界线、地域及花莲界线缺口",
+        "actualPublishedScopeVerified": true,
+        "actualPublishedMain": "65d4e4a655a8f699be7d699e314ed95e7e088004",
+        "formalAdoptionPreviouslyPublished": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 7,
+        "proofPath": "reports/research-handoffs/20261229-closed-535-lienchiang1998-source-receipt-proof.json",
+        "releasePending": true,
+        "candidateSourceKeys": [
+          "aed8e840e1ac1766151e6e21",
+          "17a509c1d888ce37535b7a18"
+        ],
+        "candidateSourceCandidate": "23a5056c2df1cd76f7185930f7946ea8a4c5609c"
+      },
+      "exclusions": [
+        "Only council contemporaneous paper and previously verified official winner roster support the two original contradictory winner markers; preserve raw CEC and NCCU values.",
+        "Township current municipal tenure pages returned HTTP503, historical archived original extract hash exact; no fresh reread claim. TaiwanVotes HTTP403 not absence.",
+        "Hualien geometry and both Lienchiang geography/boundary gaps retained; no election-day legal boundary claim.",
+        "Source flags are candidate-only until generated exact task changes and online verification. No closure or freeze."
+      ],
+      "releasePending": true
+    }
+  ]
+}

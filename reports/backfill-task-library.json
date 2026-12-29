@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "6eaa28482fe68f60487c412af88aa020a35f931e",
+  "revision": "f2f2dc73a242565d8d1ff1098c24aafae61fe652",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5385,
+  "taskCount": 5382,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3651,
+    "P3": 3648,
     "P4": 744
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1994": 1648,
     "1995": 78,
     "1996": 169,
-    "1998": 283,
+    "1998": 281,
     "2000": 26,
     "2001": 78,
     "2002": 198,
@@ -39,13 +39,13 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 130
+    "2026": 129
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 291,
-    "council": 1709,
-    "township": 818,
+    "council": 1707,
+    "township": 817,
     "national-assembly": 457,
     "mayor": 654,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4067,
+    "unverified": 4064,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -62239,46 +62239,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "aed8e840e1ac1766151e6e21",
-      "year": 1998,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-09",
-        "state": "unresolved",
-        "researchPRs": [
-          535
-        ],
-        "checkedSources": [
-          {
-            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
-            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
-            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
-          }
-        ],
-        "decision": "17名议员候选、16项四区统计逐键相符，明示推荐16条、1空白保留原库；现任7项运行态裁定另见交接。",
-        "acceptance": "原件、未刊性别及其他个人字段独立核验仍待查。",
-        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
-      },
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b24362b86e0d9c05678a764b",
       "year": 1998,
       "office": "council",
@@ -66594,46 +66554,6 @@
       ],
       "priority": "P3",
       "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "17a509c1d888ce37535b7a18",
-      "year": 1998,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-09",
-        "state": "unresolved",
-        "researchPRs": [
-          535
-        ],
-        "checkedSources": [
-          {
-            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
-            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
-            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
-          }
-        ],
-        "decision": "7名乡长候选、16项四乡统计及7条明示推荐逐键相符；林日福现任由乡志连续任期证实。",
-        "acceptance": "原件、未刊性别和其他个人字段待独立核验。",
-        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
-      },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
@@ -115456,30 +115376,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a7c078d123e4bc8560405334",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ac6614edc1f41761de0db89a",
       "year": 2026,
       "office": "council",
@@ -142014,6 +141910,48 @@
           "sources/history-expansion/research/1998-yilan-council-d10-career-crosscheck/evidence.json"
         ],
         "adjudicationReport": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "aed8e840e1ac1766151e6e21",
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+          }
+        ],
+        "decision": "17名议员候选、16项四区统计逐键相符，明示推荐16条、1空白保留原库；现任7项运行态裁定另见交接。",
+        "acceptance": "原件、未刊性别及其他个人字段独立核验仍待查。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "17a509c1d888ce37535b7a18",
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+          }
+        ],
+        "decision": "7名乡长候选、16项四乡统计及7条明示推荐逐键相符；林日福现任由乡志连续任期证实。",
+        "acceptance": "原件、未刊性别和其他个人字段待独立核验。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },
