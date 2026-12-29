@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "1bb3b7ce3db871cfa978e31af3b97432111a9724",
+  "scope": "1998-01-24 金门县金沙镇第七届镇长号次1黄清壈 election-day incumbent only",
+  "id": "1998-township:金门县:regional:金沙镇:1",
+  "rawAsset": "assets/history-local-1998.json",
+  "rawAssetBlob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+  "identity": {
+    "officialName": "黃清壈",
+    "displayName": "黄清𡒄",
+    "birthYear": 1945,
+    "gender": "男",
+    "party": "中國國民黨",
+    "votes": 3203,
+    "elected": true,
+    "rawCECIncumbent": "N",
+    "rawNCCUIncumbent": false,
+    "adjudicatedIncumbent": true
+  },
+  "sources": {
+    "cec": {
+      "path": "sources/history-expansion/research/20261229-kinmen1998-township-source/cec-tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_017_00_000_0000.json",
+      "sha256": "cd73ff323787bc9d2d7899ea40d4c8fee13dccbef47789976c6a8c39a26e9011",
+      "bytes": 7556,
+      "blob": "66aae223aaabe98be1b682c7408d3f0f090c8be1"
+    },
+    "historicalGazette": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "bytes": 6032454,
+      "pages": [
+        130,
+        157,
+        158,
+        159
+      ],
+      "priorExactProof": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json",
+      "priorExactProofBlob": "df4f2abd262012fa3f9b178098e50e169367edc6",
+      "priorHistoricalPR": 465,
+      "notes": "1994当选表县志异体黃清塗；现行县报正式人名黃清壈独立核对；1998县志第158页同名当选；第159页第七届宣誓；第157页15名登记。"
+    },
+    "countyHandover": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/107680/",
+      "bytes": 73660,
+      "sha256": "d697e59bc86e2ab7dd33666a9f582e38cf4893c3332d09b673d470a64b793a6c",
+      "publishedDate": "2002-03-03",
+      "role": "县府报导，县长监交，明确前任连续两届八年任期"
+    },
+    "townHandover": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/107681/",
+      "bytes": 76230,
+      "sha256": "1b1803815e21ef3588c95dbed62396e4d052619810606ee6f80a88f8f68a2227",
+      "publishedDate": "2002-03-03",
+      "role": "金沙镇公所送旧迎新，前任本人述政八年；同报同记者，互为旁证非独立媒体"
+    },
+    "priorElectionChronicle": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1279/244295/?cprint=pt",
+      "bytes": 45107,
+      "sha256": "8f669aec2536046e43aae2faaf9c67e2737ec34914506da7fd3e3a2bbe9e971c",
+      "notes": "1994-01-29 金沙镇第六届当选原名黃清壈"
+    },
+    "townOfficialRoster": {
+      "url": "https://kinsha.kinmen.gov.tw/cp.aspx?n=21C776182A8900C0",
+      "http": 503,
+      "status": "unavailable for fresh raw read; not asserted exact"
+    },
+    "nccu": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>9:@888888iii((",
+      "report": "reports/nccu-candidate-roster-verification-20261201.json",
+      "originalNKept": true
+    },
+    "taiwanVotes": {
+      "url": "https://www.taiwanvotes.tw/en/%E9%87%91%E9%96%80%E7%B8%A3/%E9%87%91%E6%B2%99%E9%8E%AE/",
+      "summary": "1997/98 township candidate exact 3203,73.36%,elected,turnout78.00%; no incumbent flag independently available"
+    }
+  },
+  "decision": "真实连续任期证明覆盖投票日期；不是根据上届胜选推断。保留原中选会及政大N与原始字段，正式展示只纠正唯一布尔值。县议员44条及其他县未核，不扩大范围。",
+  "verification": {
+    "candidates": 1,
+    "rows": 1,
+    "negative": 12
+  },
+  "candidateScopeNoClosure": true
+}

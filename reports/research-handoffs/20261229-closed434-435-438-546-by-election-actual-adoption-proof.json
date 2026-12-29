@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "scope": "Four previously unreceipted, actually published historical research scopes, exact 12 pre-existing candidate fields. No new vote/statistics/fields/maps, no closure/freeze.",
+  "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+  "actualVerifyRun": 52527373679,
+  "previousOfficialLedger": "c37b5aaeb21994d38ad0863c51ad49a244aa1957",
+  "actualPublicBytes": [
+    {
+      "path": "history-loader.js",
+      "bytes": 47513,
+      "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30",
+      "http": 200,
+      "expected": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30",
+      "exact": true
+    },
+    {
+      "path": "history-by-election-ui.js",
+      "bytes": 136218,
+      "blob": "aefa42414885910efdadca5fceb248dee623e381",
+      "http": 200,
+      "expected": "aefa42414885910efdadca5fceb248dee623e381",
+      "exact": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 103666,
+      "blob": "5299d96894df574d97c903549d55d13d5408f1cc",
+      "http": 200,
+      "expected": "5299d96894df574d97c903549d55d13d5408f1cc",
+      "exact": true
+    },
+    {
+      "path": "history-by-election-core.js",
+      "bytes": 134155,
+      "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+      "http": 200,
+      "expected": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+      "exact": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "bytes": 1166748,
+      "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+      "http": 200,
+      "expected": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+      "exact": true
+    }
+  ],
+  "actualRuntimeManifest": {
+    "contestCount": 173,
+    "validationIssues": [],
+    "uiReadPath": "history-by-election-ui.js actual partial_candidate_returns fallback and ordinary candidateRows render field mapping; UI table and CSV use gender and incumbent, true false distinguish unknown in CSV. Actual live asset+index+loader+core+ui exact. Not claiming interactive screenshot."
+  },
+  "scopes": [
+    {
+      "number": 434,
+      "originalHead": "5e797822c15a942d16e4ae96ad9874836e77c835",
+      "originalPRStatus": "closed_unmerged",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/20261208-linkou-by-election-incumbency.md",
+          "original": "8e9c611664f790307de4e8509e477edeb7a65598",
+          "current": "8e9c611664f790307de4e8509e477edeb7a65598",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2007-linkou-by-election-incumbency/evidence.json",
+          "original": "9cd201354b9ae5e0d741ed87aec85b25914802bd",
+          "current": "9cd201354b9ae5e0d741ed87aec85b25914802bd",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2007-linkou-by-election-incumbency/verify.py",
+          "original": "f00f5e69e444e537c8b5793c8235be7425d0efae",
+          "current": "f00f5e69e444e537c8b5793c8235be7425d0efae",
+          "exact": true
+        }
+      ],
+      "contestId": "by:township:2007-07-22:台北县:林口鄉",
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳建財",
+          "incumbent",
+          false
+        ],
+        [
+          "王忠廉",
+          "incumbent",
+          false
+        ],
+        [
+          "蔡宗一",
+          "incumbent",
+          false
+        ]
+      ],
+      "originalTaskKeys": [
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "remainingCurrentContestKeys": [
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "sourceProofSummary": "官方公所动态HTML现时任期三日期明确相同；三份县选委会PDF SHA原字节一致，原报道动态内容不用于三项现任裁定。",
+      "archiveSourceFetchReplay": [
+        [
+          434,
+          "leaders",
+          200,
+          139959,
+          "c1722a198d48eaa7fbf0127eb8e4d1d30ade4f95463d0945b7e071bfcbdf3a66",
+          false,
+          "041c6266f72d8abd925dd15318b0d3257d0c22f6"
+        ],
+        [
+          434,
+          "merit",
+          200,
+          74403,
+          "e3d22ff80b75f2158e46b1cec34de55c174082b92d2a9ed9c39f37bcec36ee9d",
+          false,
+          "d2a7bbbf841cfdeb1527ebbbc2646b1caf13512e"
+        ],
+        [
+          434,
+          "roster",
+          200,
+          28659,
+          "fc5896438d1ceb7350372653c14fd8fe92067680fdd5d1c87949f507a19f0ad0",
+          true,
+          "3282c954950f687fb1e1640037a3db7d6055b942"
+        ],
+        [
+          434,
+          "plan",
+          200,
+          165703,
+          "3200455921e870617ee96cc991243df2af1629a50da7211114aed1b6d386a91c",
+          true,
+          "fd6451c0aa6c5c2b8d155067df03ac34f9fa99ca"
+        ],
+        [
+          434,
+          "returns",
+          200,
+          158820,
+          "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+          true,
+          "4d52f3356183b3f3fccac4f23e3f598668c3ee6b"
+        ]
+      ],
+      "actualRuntime": {
+        "id": "by:township:2007-07-22:台北县:林口鄉",
+        "candidateRows": null,
+        "visibleFallback": [
+          [
+            "陳建財",
+            "男",
+            false,
+            null
+          ],
+          [
+            "王忠廉",
+            "男",
+            false,
+            null
+          ],
+          [
+            "蔡宗一",
+            "男",
+            false,
+            8844
+          ]
+        ],
+        "status": "catalog-only",
+        "turnout": null
+      },
+      "existingFormalDataOnly": true,
+      "sourceCaveat": "官方公所动态HTML现时任期三日期明确相同；三份县选委会PDF SHA原字节一致，原报道动态内容不用于三项现任裁定。",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "netNewVotes": 0,
+      "newFormalData": 0,
+      "newMapCount": 0,
+      "taskDelta": 0
+    },
+    {
+      "number": 435,
+      "originalHead": "3960c1de9e040634b65f0428deeafaa2b99ad205",
+      "originalPRStatus": "closed_unmerged",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/20261208-douliu2008-identity-and-tenure.md",
+          "original": "4a618af0c0b2d549497069951fa6958de9f00562",
+          "current": "4a618af0c0b2d549497069951fa6958de9f00562",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/evidence.json",
+          "original": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b",
+          "current": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/verify.py",
+          "original": "f133c7007c6b385360436381bb1304aede743856",
+          "current": "f133c7007c6b385360436381bb1304aede743856",
+          "exact": true
+        }
+      ],
+      "contestId": "by:township:2008-01-26:云林县:斗六市",
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳慶興",
+          "gender",
+          "男"
+        ],
+        [
+          "張和平",
+          "incumbent",
+          false
+        ]
+      ],
+      "originalTaskKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets"
+      ],
+      "remainingCurrentContestKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets"
+      ],
+      "sourceProofSummary": "原CSV SHA＋两人原始同场字段精确，现时CNA文章具名同场；原Wayback503/法院镜像403，未冒称重读；独立县选委会第96年第6次原PDF明确2007-11-16辞职生效，原后续报道明确2008-01-26补选。仅这两个原建议，不重复后续#461其他三人现任。不处理宝山乡5+2=7大于选民6的异文。",
+      "archiveSourceFetchReplay": [
+        [
+          435,
+          "cec2002",
+          200,
+          48850,
+          "f717951a3e1f0c78782faaf87b3ddf14e30686eb600b2c00ff67221133a10e1e",
+          true,
+          "12c8dffa3f4eb2339012b5486b16ec4102c4ca53"
+        ],
+        [
+          435,
+          "cna2008",
+          "HTTP Error 503: Service Unavailable"
+        ],
+        [
+          435,
+          "civilJudgment",
+          "HTTP Error 403: Forbidden"
+        ],
+        [
+          435,
+          "contemporaneousTenure",
+          200,
+          49544,
+          "679bd85dea326d904e4466d28155531c74b71cb45a476d669080aa511fed4353",
+          false,
+          "0f81a5ab68a1410140f9107254cd1e796dae1a49"
+        ],
+        [
+          435,
+          "countyMinutes",
+          200,
+          113616,
+          "b02a6c2ac73a817fad92a473a49bb70bd2c4796b7f92d782ff692e3a30173244",
+          true,
+          "1afb948caeef932d5da9cc33730014fb4aa589ba"
+        ]
+      ],
+      "actualRuntime": {
+        "id": "by:township:2008-01-26:云林县:斗六市",
+        "candidateRows": null,
+        "visibleFallback": [
+          [
+            "張和平",
+            "男",
+            false,
+            10392
+          ],
+          [
+            "高孟定",
+            "男",
+            false,
+            6407
+          ],
+          [
+            "周秀月",
+            "女",
+            false,
+            3971
+          ],
+          [
+            "陳慶興",
+            "男",
+            false,
+            2959
+          ]
+        ],
+        "status": "catalog-only",
+        "turnout": null
+      },
+      "existingFormalDataOnly": true,
+      "sourceCaveat": "原CSV SHA＋两人原始同场字段精确，现时CNA文章具名同场；原Wayback503/法院镜像403，未冒称重读；独立县选委会第96年第6次原PDF明确2007-11-16辞职生效，原后续报道明确2008-01-26补选。仅这两个原建议，不重复后续#461其他三人现任。不处理宝山乡5+2=7大于选民6的异文。",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "netNewVotes": 0,
+      "newFormalData": 0,
+      "newMapCount": 0,
+      "taskDelta": 0
+    },
+    {
+      "number": 438,
+      "originalHead": "76c5bdd70bba857c5652708947544a236ddb63eb",
+      "originalPRStatus": "closed_unmerged",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/20261208-changhua2007-d9-fields.md",
+          "original": "c0b8ed058fb5c13628fe2651bbd8f2e9a2d663d4",
+          "current": "c0b8ed058fb5c13628fe2651bbd8f2e9a2d663d4",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json",
+          "original": "7dbb339ae9d12ab0b7c37ff9efed06c2809253e1",
+          "current": "7dbb339ae9d12ab0b7c37ff9efed06c2809253e1",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/verify.py",
+          "original": "3fb3aac2e5972e772694a9016af81b8da1bb4162",
+          "current": "3fb3aac2e5972e772694a9016af81b8da1bb4162",
+          "exact": true
+        }
+      ],
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳榮妹",
+          "incumbent",
+          false
+        ],
+        [
+          "林清和",
+          "incumbent",
+          false
+        ],
+        [
+          "卡照‧撒都",
+          "incumbent",
+          false
+        ],
+        [
+          "林信美",
+          "incumbent",
+          false
+        ],
+        [
+          "高明亮",
+          "incumbent",
+          false
+        ],
+        [
+          "卡照‧撒都",
+          "gender",
+          "男"
+        ]
+      ],
+      "originalTaskKeys": [
+        "by:council:2007-04-15:彰化县:9#tickets"
+      ],
+      "remainingCurrentContestKeys": [
+        "by:council:2007-04-15:彰化县:9#tickets"
+      ],
+      "sourceProofSummary": "官方第243/244次会纪原文件SHA相同，CP950实际五名登记及2007-04-15票283、率60.79明确；县议会动态HTML日期、离任人和接任人实际重读。2005当届第9区公报原扫描SHA精确，公开索引明确第5号卡照．撒都男性（同名同届同职同区，不移植号次/党籍）。",
+      "archiveSourceFetchReplay": [
+        [
+          438,
+          "registration",
+          200,
+          31976,
+          "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+          true,
+          "17a3981d3a584af09257b5dc71aeaab3f4f3a2dc"
+        ],
+        [
+          438,
+          "election",
+          200,
+          32313,
+          "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+          true,
+          "225a261307a447b00cbdc712f62df8aecbaf7b15"
+        ],
+        [
+          438,
+          "tenure",
+          200,
+          95020,
+          "64fcee0ad6b638ed89fc7df81dd112fd036df33e940953860e738e3b4d20064a",
+          false,
+          "04fcf05b7d5cade3e24119892fa51e1f3a678d9a"
+        ],
+        [
+          438,
+          "roster",
+          200,
+          51578,
+          "a53b2a04b9132ce1a635bc8ae0f0f6f0041bd58eed2da3539501ca016c8ad9ca",
+          false,
+          "6ea8c7ba62cc50bd7fe9e0da29ae0512245cb998"
+        ],
+        [
+          438,
+          "regularBulletin",
+          200,
+          6948520,
+          "08c3882db6bdd33367348eb4dfe95d4cf87ee6f9ef510958c26b865aee9e59a6",
+          true,
+          "70fb427b9c7df526194e4e2e8a8ca13ad826efcd"
+        ]
+      ],
+      "actualRuntime": {
+        "id": "by:council:2007-04-15:彰化县:9",
+        "candidateRows": null,
+        "visibleFallback": [
+          [
+            "陳榮妹",
+            "女",
+            false,
+            283
+          ],
+          [
+            "林清和",
+            null,
+            false,
+            null
+          ],
+          [
+            "卡照‧撒都",
+            "男",
+            false,
+            null
+          ],
+          [
+            "林信美",
+            null,
+            false,
+            null
+          ],
+          [
+            "高明亮",
+            null,
+            false,
+            null
+          ]
+        ],
+        "status": "catalog-only",
+        "turnout": null
+      },
+      "existingFormalDataOnly": true,
+      "sourceCaveat": "官方第243/244次会纪原文件SHA相同，CP950实际五名登记及2007-04-15票283、率60.79明确；县议会动态HTML日期、离任人和接任人实际重读。2005当届第9区公报原扫描SHA精确，公开索引明确第5号卡照．撒都男性（同名同届同职同区，不移植号次/党籍）。",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "netNewVotes": 0,
+      "newFormalData": 0,
+      "newMapCount": 0,
+      "taskDelta": 0
+    },
+    {
+      "number": 546,
+      "originalHead": "8c8723440abf2c2f5239671d5273ac2de81e2458",
+      "originalPRStatus": "closed_unmerged",
+      "originalFiles": [
+        {
+          "path": "reports/research-handoffs/20261209-baisha-2007-2008-candidate-follow-up.md",
+          "original": "f6d91b3b8e3a2379801de2d8089f80425e870b6d",
+          "current": "f6d91b3b8e3a2379801de2d8089f80425e870b6d",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/baisha-2007-2008-follow-up/evidence.json",
+          "original": "fa1da11be8c9451aa23871d47ecae8c7682032a8",
+          "current": "fa1da11be8c9451aa23871d47ecae8c7682032a8",
+          "exact": true
+        }
+      ],
+      "contestId": "by:council:2008-04-12:澎湖县:3",
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳定國",
+          "gender",
+          "男"
+        ]
+      ],
+      "originalTaskKeys": [
+        "by:council:2008-04-12:澎湖县:3#gender"
+      ],
+      "remainingCurrentContestKeys": [
+        "by:council:2008-04-12:澎湖县:3#gender",
+        "by:council:2008-04-12:澎湖县:3#party"
+      ],
+      "sourceProofSummary": "原2008会纪及2014/2018两原公告扫描SHA精确；2008会纪当选与当日日期可读，当前正式2014替代同SHA原公报、2018官方结果表原文具名陳定國(男)。不推同届正式推荐。2007县公报仅索引，不能借2008无效票55，保留。",
+      "archiveSourceFetchReplay": [
+        [
+          546,
+          "cec2008",
+          200,
+          298255,
+          "69bc309abf6c4f511d743c2ad9d274807a0f13d7b7667b78f700e209112f2f90",
+          true,
+          "91145e8c43783c0ac2bde94a9864de99dd81cead"
+        ],
+        [
+          546,
+          "gaz2014",
+          200,
+          23517435,
+          "0dd07be1f147ed2368096295cffafe3ca49071127a41ac4d70015e8ba73aed93",
+          true,
+          "fe6c8d4eb9ff1a8b4448b6d7df5a4fad50ee1408"
+        ],
+        [
+          546,
+          "gaz2018",
+          200,
+          14765128,
+          "bad9a972e95572580070c4d206c208a8d2dd413a117337f24f9d160fb5dd7cba",
+          true,
+          "329ba0a82f05e76ca47d48fde9cfdbd53f3032c3"
+        ]
+      ],
+      "actualRuntime": {
+        "id": "by:council:2008-04-12:澎湖县:3",
+        "candidateRows": [
+          {
+            "number": 2,
+            "name": "陳定國",
+            "votes": 2006,
+            "elected": true,
+            "gender": "男",
+            "party": "政党资料缺失",
+            "incumbent": false,
+            "gender_sources": [
+              "https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=2",
+              "https://eebulletin.cec.gov.tw/103/18%E6%BE%8E%E6%B9%96%E7%B8%A3/%E9%84%89%E5%B8%82%E9%95%B7/%E6%BE%8E%E6%B9%96%E7%B8%A3%E4%B8%83%E7%BE%8E%E9%84%89%E9%95%B7.pdf#page=2",
+              "https://web.cec.gov.tw/api/file/9c76bd18-001d-4798-aa62-673f3e276495.pdf#page=3"
+            ],
+            "gender_source_status": "cross-checked-other-records",
+            "gender_source_note": "2008第377次会议确认当选；2014正式公报列男且履历第16届县议员，2018县表1-2再次确认男。仅核性别，不移填后届推荐。",
+            "share": 56.33249087335018
+          },
+          {
+            "number": 1,
+            "name": "胡清旗",
+            "votes": 1555,
+            "elected": false,
+            "gender": null,
+            "party": "政党资料缺失",
+            "incumbent": false,
+            "share": 43.66750912664982
+          }
+        ],
+        "visibleFallback": [
+          [
+            "陳定國",
+            "男",
+            false,
+            2006
+          ],
+          [
+            "胡清旗",
+            null,
+            false,
+            1555
+          ]
+        ],
+        "status": "district-results",
+        "turnout": {
+          "electorate": 7308,
+          "ballots": 3616,
+          "valid": 3561,
+          "invalid": 55
+        }
+      },
+      "existingFormalDataOnly": true,
+      "sourceCaveat": "原2008会纪及2014/2018两原公告扫描SHA精确；2008会纪当选与当日日期可读，当前正式2014替代同SHA原公报、2018官方结果表原文具名陳定國(男)。不推同届正式推荐。2007县公报仅索引，不能借2008无效票55，保留。",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "netNewVotes": 0,
+      "newFormalData": 0,
+      "newMapCount": 0,
+      "taskDelta": 0
+    }
+  ],
+  "rawPrimarySourceReread": {
+    "archive18": 18,
+    "exact11": 11,
+    "dynamicChanged": 5,
+    "blocked2": 2,
+    "sourceTextChecks": [
+      [
+        "leaders",
+        200,
+        139959,
+        "984c529719aabef9eecc8798c96ee8f58765f957e33b2f308a90ed243c70e17e",
+        [
+          [
+            "黃世榮",
+            "07年8月1日~2008年10月6日（補選） 洪樓根鄉長 屆別：臺北縣林口鄉第十三任鄉長 任期：2000年12月6日~2001年7月26日（代理） 陳建財鄉長 屆別：臺北縣林口鄉第十四任鄉長 任期：2002年3月1日~2006年2月28日 黃世榮鄉長 屆別：臺北縣林口鄉第十五任鄉長 任期：2006年6月16日~2007年7月31日（代理） 2008年10月7日~2009年7月14日（代理） 莊茂盛鄉長 屆別：臺北縣林口鄉第十五任鄉長 任期：2009年7月15日~2010年12月24日（代理） 民選前林口鄉歷任鄉長 鄉鎮市別 屆別 姓名 備註 林口鄉 1 陳水源 1947.01.01~1948.02.01 林口鄉 1 林家齊 1948.02.01~1948.12.31 林口鄉 2 王金生 1949.01.01~1"
+          ],
+          [
+            "蔡宗一",
+            "任鄉長 任期：1977年12月30日~1982年2月28日 1982年3月1日~1986年2月28日 黃茂松鄉長 屆別：臺北縣林口鄉第十、十一任鄉長 任期：1986年3月1日~1990年2月28日 1990年3月1日~1994年2月28日 蔡宗一鄉長 屆別：臺北縣林口鄉第十二、十三、十五任鄉長 任期：1994年3月1日~1998年2月28日 1998年3月1日~2000年12月5日 2001年7月27日~2002年2月28日 2006年3月1日~2006年6月15日（就任） 2007年8月1日~2008年10月6日（補選） 洪樓根鄉長 屆別：臺北縣林口鄉第十三任鄉長 任期：2000年12月6日~2001年7月26日（代理） 陳建財鄉長 屆別：臺北縣林口鄉第十四任鄉長 任期：2002年3月1日~2006年2月28"
+          ],
+          [
+            "陳建財",
+            "1年7月27日~2002年2月28日 2006年3月1日~2006年6月15日（就任） 2007年8月1日~2008年10月6日（補選） 洪樓根鄉長 屆別：臺北縣林口鄉第十三任鄉長 任期：2000年12月6日~2001年7月26日（代理） 陳建財鄉長 屆別：臺北縣林口鄉第十四任鄉長 任期：2002年3月1日~2006年2月28日 黃世榮鄉長 屆別：臺北縣林口鄉第十五任鄉長 任期：2006年6月16日~2007年7月31日（代理） 2008年10月7日~2009年7月14日（代理） 莊茂盛鄉長 屆別：臺北縣林口鄉第十五任鄉長 任期：2009年7月15日~2010年12月24日（代理） 民選前林口鄉歷任鄉長 鄉鎮市別 屆別 姓名 備註 林口鄉 1 陳水源 1947.01.01~1948.02.01 林口鄉 1 林家"
+          ]
+        ]
+      ],
+      [
+        "tenure",
+        200,
+        95020,
+        "9bf9f89c96482d70c1452983b3434a4eddef10401f648318d38ed4d286e6caf4",
+        [
+          [
+            "張新男",
+            "議員五人 第八選舉區選出議員五人 第九選舉區選出議員一人 合計五十四人，男性議員三十八人，女性議員十六人。並於九十四年三月一日於本會舉行宣誓就職典禮，分別選出正、副議長，選舉結果白鴻森以四十一票當選為議長，蕭景田以四十票當選為副議長。 本屆張新男議員、白鴻森議長及張宗興議員分別於九十五年十二月十三日，九十八年四月二日及九十八年十二月二十四日解除職權，並由陳榮妹議員、林茂明議員及陳勝彥議員分別於九十六年四月二十六日，九十八年六月一日及九十九年一月二十日遞補遺缺。 蕭景田議員於九十七年二月一日辭職轉任立法委員，並由楊福地議員於九十七年二月一日補當選為副議長，九十八年六月二十三日由謝典霖議員補當選為議長。另林國珍議員於九十七年十二月一日因病逝世。 TOP 第十七屆 第十七屆議員於九十八年十二月五日舉行投票改選，全縣分"
+          ],
+          [
+            "陳榮妹",
+            "年三月一日於本會舉行宣誓就職典禮，分別選出正、副議長，選舉結果白鴻森以四十一票當選為議長，蕭景田以四十票當選為副議長。 本屆張新男議員、白鴻森議長及張宗興議員分別於九十五年十二月十三日，九十八年四月二日及九十八年十二月二十四日解除職權，並由陳榮妹議員、林茂明議員及陳勝彥議員分別於九十六年四月二十六日，九十八年六月一日及九十九年一月二十日遞補遺缺。 蕭景田議員於九十七年二月一日辭職轉任立法委員，並由楊福地議員於九十七年二月一日補當選為副議長，九十八年六月二十三日由謝典霖議員補當選為議長。另林國珍議員於九十七年十二月一日因病逝世。 TOP 第十七屆 第十七屆議員於九十八年十二月五日舉行投票改選，全縣分為九個選舉區投票： 第一選舉區選出議員十三人 第二選舉區選出議員七人 第三選舉區選出議員六人 第四選舉區選出議員八人"
+          ]
+        ]
+      ],
+      [
+        "roster",
+        200,
+        51578,
+        "6beb3afc367c3ebe027458327273e44c658aad91357308ea8b789394017927c7",
+        [
+          [
+            "張新男",
+            "洪宗熠 男 二林鎮 洪進南 男 二林鎮 洪和炉 男 二林鎮 洪麗娜 女 田中鎮 游振雄 男 員林鎮 張良烟 男 大村鄉 張宗興 男 和美鎮 張國棟 男 二林鎮 張雪如 女 員林鎮 張東正 男 彰化市 張永泉 男 埔心鄉 張錦昆 男 員林鎮 張新男 男 台東縣 (95.12.13離任) 曹明正 男 員林鎮 梁禎祥 男 秀水鄉 許原龍 男 彰化市 陳素月 女 員林鎮 陳榮妹 女 和美鎮 陳錦玉 女 和美鎮 陳奭堯 男 田中鎮 粘禮淞 男 福興鄉 曾世勇 男 彰化市 游振雄 男 員林鎮 黃秀芳 女 彰化市 黃振彥 男 鹿港鎮 黃錦滄 男 埔鹽鄉 楊福地 男 溪湖鎮 楊福建 男 溪湖鎮 楊竣程 男 鹿港鎮 楊淑鳳 女 溪湖鎮 葉麗娟 女 永靖鄉 趙惠如 女 彰化市 劉錦昌 男 社頭鄉 劉淑芳 女 田尾鄉 蔡端欉 男 和"
+          ],
+          [
+            "陳榮妹",
+            " 男 和美鎮 張國棟 男 二林鎮 張雪如 女 員林鎮 張東正 男 彰化市 張永泉 男 埔心鄉 張錦昆 男 員林鎮 張新男 男 台東縣 (95.12.13離任) 曹明正 男 員林鎮 梁禎祥 男 秀水鄉 許原龍 男 彰化市 陳素月 女 員林鎮 陳榮妹 女 和美鎮 陳錦玉 女 和美鎮 陳奭堯 男 田中鎮 粘禮淞 男 福興鄉 曾世勇 男 彰化市 游振雄 男 員林鎮 黃秀芳 女 彰化市 黃振彥 男 鹿港鎮 黃錦滄 男 埔鹽鄉 楊福地 男 溪湖鎮 楊福建 男 溪湖鎮 楊竣程 男 鹿港鎮 楊淑鳳 女 溪湖鎮 葉麗娟 女 永靖鄉 趙惠如 女 彰化市 劉錦昌 男 社頭鄉 劉淑芳 女 田尾鄉 蔡端欉 男 和美鎮 謝成家 男 埤頭鄉 謝典霖 男 溪州鄉 盧盈宏 男 彰化市 賴清美 女 和美鎮 賴岸璋 男 彰化市 蕭淑芬 女 社頭鄉 "
+          ]
+        ]
+      ],
+      [
+        "contemporaneous",
+        200,
+        49544,
+        "679bd85dea326d904e4466d28155531c74b71cb45a476d669080aa511fed4353",
+        [
+          [
+            "張和平",
+            "台東縣議長任內涉及貪汙被判刑，竟連宣誓就職都不可得，經過短期的抗爭及行政訴訟，吳俊立斷然「辭職」，並由「前妻」鄺麗貞獲得國民黨提名參加補選，並成為台東縣政史上第一位女縣長。最近的例子就是一月二十六日的斗六市長補選，民國九十五年二月上任的市長張和平，因為涉嫌貪污為法院判刑，雲林縣政府依法將之「停職」，但張和平於去年十一月「辭職」，並重新投入雲林縣政府「被迫」依法辦理的補選，且再度當選市長。 蘇貞昌 以「民進黨執政的雲林縣要補選斗六市長」為對比，批判國民黨「連人民補選土城市長的權利都要剝奪」，根本是魚目混珠的政治詮釋。 土城市長所遺任期若不足兩年，台北 縣政府即可依法「派員代理」，平心而論，補選，國民黨不見得會輸，但「派代」總是絕無風險的選項，換成了民進黨，會放棄政治考慮嗎？ 民國八十九年政權輪替後，民進黨籍地方行"
+          ],
+          [
+            "辭職",
+            "因為回顧 台灣 有關補選不補選的歷史，一直是政治層面多於法律層面思考的問題，甚至法律都是配合政治的需要而修改。 最有名的例子就是民國八十五年十二月三十一日台灣省長宋楚瑜抗議「凍省」而宣布「請辭」，按照〈 省縣自治法〉第六十條的規定：「省長…辭職…，應辦理補選。但所遺任期不足一年者，不再補選。…」，省長必須「依法」辦理補選。如果省長補選，無論是誰投入補選，就政治層面而言，立即形同於對國、民兩黨聯手「凍省」進行「公民投票」。所以 國民黨 主導的中央政府一方面在法無明文規定的情況下，以「立法精神」解釋省長辭職應經行政院「核定」方始生效，為「不補選」的政治考量找尋法律依據，同時全力動員黨內人脈運作，終於讓宋楚瑜於隔年一月二十一日宣告「請辭待命」，才化解了一場政治風暴。當時 民進黨 可曾說過一句「應依法補選」的話？原因很"
+          ]
+        ]
+      ],
+      [
+        "CNA",
+        200,
+        99529,
+        "43f9ff3d30cbb36c5a64610e94a04ba4ea8db4db9b37e3724d3769530504b6c2",
+        [
+          [
+            "陳慶興",
+            "完成投票後，約半小時即陸續傳回開票結果，開票過程也相當順利；張和平競選總部在下午五時不到，就燃放鞭炮慶祝當選。 開票統計結果依序為：中國國民黨張和平一萬零三百九十二票、民主進步黨高孟定六千四百零七票、中國國民黨周秀月三千九百七十一票、無黨籍陳慶興二千九百五十九票。 var scripts_to_load = []; var contentObj = document.getElementById(\"epoch_socail_span\").parentElement; var iframes = contentObj.querySelectorAll(\"iframe\"); if (hasStorage && localStorage.getItem(\"EpochOnetrustActiveGroups\").ind"
+          ],
+          [
+            "張和平",
+            " 斗六市長補選 國民黨張和平宣布當選 | 大紀元 if (/com\\.epochtimes\\./i.test(navigator.userAgent)) { window.isApp = true; window.onEtAppReady = function () { document.querySelector(\"html\").classList.add(\"theme-app\"); if (window.location.href.includes(\"theme=dark\")) { docum"
+          ]
+        ]
+      ],
+      [
+        "county461",
+        200,
+        216229,
+        "35024afbcad2aa4c0ad634c6c9e725bb1357416e95c995e579b729cb71b92dd7",
+        [
+          [
+            "張和平",
+            "上，始為該選舉區之選舉人。 （三）關於陳委員之建議因牽涉到選舉公報編印之規定，須和承辦組 研議。 （四）投票所工作人員講習時將特別要求工作人員應保持行政中立不 可建議或干擾選舉人是否領取公投票。 決定：准予備查。 三、本縣斗六市第8 屆市長張和平於本（96）年11 月16 日請辭並自當日 生效，依「地方制度法」82 條第3 項規定，鄉鎮市長及村里長辭職， 所遺任期逾2 年，應自事實發生之日起3 個月內完成補選工作，投票 日訂為1 月26 日，報請公鑒。 決定：准予備查。 貳、討論事項： 一、第7 屆立法委員選舉雲林縣第1 選舉區、第2 選舉區候選人之政見 稿、競選辦事處等資料，提請審查案。 吳委員紹駟：候選人蔡桓生政見第13 點：全額補助未婚女性性交易 費優惠原則，以符兩性平等原則。已違背社會善良習俗， 第14"
+          ],
+          [
+            "辭職",
+            "工作人員講習時將特別要求工作人員應保持行政中立不 可建議或干擾選舉人是否領取公投票。 決定：准予備查。 三、本縣斗六市第8 屆市長張和平於本（96）年11 月16 日請辭並自當日 生效，依「地方制度法」82 條第3 項規定，鄉鎮市長及村里長辭職， 所遺任期逾2 年，應自事實發生之日起3 個月內完成補選工作，投票 日訂為1 月26 日，報請公鑒。 決定：准予備查。 貳、討論事項： 一、第7 屆立法委員選舉雲林縣第1 選舉區、第2 選舉區候選人之政見 稿、競選辦事處等資料，提請審查案。 吳委員紹駟：候選人蔡桓生政見第13 點：全額補助未婚女性性交易 費優惠原則，以符兩性平等原則。已違背社會善良習俗， 第14 點主張將台灣成為美國第51 州暨候選人黃國華證見 第1 點：凍憲除罪；第2 點：凍憲凍債之助張均有爭議。 黃"
+          ]
+        ]
+      ],
+      [
+        "cec2002",
+        "HTTP Error 404: Not Found"
+      ],
+      [
+        "gaz2014actual",
+        200,
+        23517435,
+        "0dd07be1f147ed2368096295cffafe3ca49071127a41ac4d70015e8ba73aed93",
+        [
+          [
+            "陳定國",
+            null
+          ]
+        ]
+      ],
+      [
+        "gaz2018actual",
+        200,
+        822064,
+        "009ca0ff23eb47b9287e06787572105377c218ebab29551934504508ac7ca84e",
+        [
+          [
+            "陳定國",
+            "13 14 15 16 17 18 19 20 21 22 1 2 3 107年11月24日 第3選舉區 第4選舉區 第5選舉區 第6選舉區 選舉區別 2名 1名 1名 1名 陳進兩 (男) 成萬貫 (男) 宋國進 (男) 魏長源 (男) 陳定國 (男) 吳凱旋 (男) 李添進 (男) 林玄立 (男) 陳佩真 (女) 鐘順祥 (男) 蔡國欽 (男) 夏晨榮 (男) 張仁和 (男) 5 2 4 2 1 3 2 1 3 2 1 1 2 無 無黨團結聯盟 無 無 無 無 無 無 無 無 無 無 無 1,422 1,348 1,879 1,664 1,184 380 3,306 512 2,015 647 230 996 910 ◎ ◎ ◎ ◎ ◎ 2 / 2 頁 列印日期︰ 編造單位︰ 頁次： 排序 應 選 名 額 "
+          ]
+        ]
+      ]
+    ],
+    "originalPDFReplay": [
+      [
+        434,
+        "roster",
+        28659,
+        true,
+        [
+          [
+            "陳建財",
+            "臺北縣林口鄉第15 屆鄉長補選候選人名單 \n選舉種類 \n選舉區 \n候選人號次 \n候選人姓名 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n1 \n陳建財 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n2 \n王忠廉 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n3 \n蔡宗一 \n \n"
+          ],
+          [
+            "王忠廉",
+            "種類 \n選舉區 \n候選人號次 \n候選人姓名 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n1 \n陳建財 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n2 \n王忠廉 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n3 \n蔡宗一 \n \n"
+          ],
+          [
+            "蔡宗一",
+            "15 屆鄉長補選 \n林口鄉 \n1 \n陳建財 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n2 \n王忠廉 \n林\n口\n鄉 \n第15 屆鄉長補選 \n林口鄉 \n3 \n蔡宗一 \n \n"
+          ],
+          [
+            "8,844",
+            null
+          ]
+        ]
+      ],
+      [
+        434,
+        "returns",
+        158820,
+        true,
+        [
+          [
+            "陳建財",
+            null
+          ],
+          [
+            "王忠廉",
+            null
+          ],
+          [
+            "蔡宗一",
+            "    3 \n \n1.依本會第264 次委員會議決議辦理。 \n2.林口鄉第15 屆鄉長補選於96 年6 月13 日起至6 月15 日止受\n理候選人申請登記，共有蔡宗一等3 人登記；永和市勵行里、\n中溪里、潭墘里第8 屆里長補選於96 年7 月9 日起至7 月11\n日止受理候選人申請登記，勵行里共有洪敏等2 人登記，中溪\n里僅林佳慧1 人登記，潭墘里共有阮汪淑華等3 人登記。上揭\n候選人積極資格經本"
+          ],
+          [
+            "8,844",
+            "6 年7 月8 日（星期日）投票，開票\n結果，候選人蘇有仁得13,663 票當選；林口鄉鄉長補選於96\n年7 月22 日（星期日）投票，開票結果，候選人蔡宗一得8,844\n票當選；三重市光明里里長補選於96 年7 月8 日（星期日）\n投票，開票結果，候選人李政達得726 票當選；永和市勵行\n里、中溪里、潭墘里長補選於96 年8 月12 日（星期日）投\n票，開票結果，勵行里候選人洪敏得365 票當選"
+          ]
+        ]
+      ],
+      [
+        438,
+        "registration",
+        31976,
+        true,
+        [
+          [
+            "陳榮妹",
+            null
+          ],
+          [
+            "林清和",
+            null
+          ],
+          [
+            "卡照",
+            null
+          ],
+          [
+            "林信美",
+            null
+          ],
+          [
+            "高明亮",
+            null
+          ],
+          [
+            "283",
+            null
+          ],
+          [
+            "60.79",
+            null
+          ]
+        ]
+      ],
+      [
+        438,
+        "election",
+        32313,
+        true,
+        [
+          [
+            "陳榮妹",
+            null
+          ],
+          [
+            "林清和",
+            null
+          ],
+          [
+            "卡照",
+            null
+          ],
+          [
+            "林信美",
+            null
+          ],
+          [
+            "高明亮",
+            null
+          ],
+          [
+            "283",
+            " ���|���]�}�^�������A�L�{���M���Q�A�g�}���p�����G���O���G��ĳ���ɿ�ѳ��a�f�k�h�o�� 283 ������B�u��m���ɿ�ѽ��R�S�k�h�o�� 4,520 ������B�M�����M�n���Ѷ����A�Z�k�h�o�� 223 ������B�Ф����s�ܨ��ѳ����{�k�h�o�� 487 "
+          ],
+          [
+            "60.79",
+            "� 487 ������]�Ԧp���� 1 �B 2 �^�A���жQ�| \r\n�f�d�C  \r\n \r\n �]�G�^������ĳ���ɿ�벼�v�� 60.79 �H�A�u��m���ɿ�벼�v�� 57.46 �H�A�M�n�������ɿ�벼�v�� 52.91 �H�B�s�ܨ����ɿ�벼�v�� 57.66 �H�C  \r\n \r\n \r\n�]�T�^�������L�����"
+          ]
+        ]
+      ],
+      [
+        438,
+        "roster",
+        51578,
+        false,
+        [
+          [
+            "陳榮妹",
+            "\t\t\t 許原龍 \r\n\t\t\t 男 \r\n\t\t\t 彰化市 \r\n\t\t \r\n\t\t \r\n\t\t\t 陳素月 \r\n\t\t\t 女 \r\n\t\t\t 員林鎮 \r\n\t\t \r\n\t\t \r\n\t\t\t 陳榮妹 \r\n\t\t\t 女 \r\n\t\t\t 和美鎮 \r\n\t\t \r\n\t\t \r\n\t\t\t 陳錦玉 \r\n\t\t\t 女 \r\n\t\t\t 和美鎮 \r\n\t\t \r\n\t\t \r\n\t\t\t 陳奭堯 \r\n\t\t\t 男 \r\n\t\t\t 田中鎮 \r\n\t\t \r\n\t\t \r\n\t\t\t 粘禮淞 \r\n"
+          ],
+          [
+            "林清和",
+            null
+          ],
+          [
+            "卡照",
+            null
+          ],
+          [
+            "林信美",
+            null
+          ],
+          [
+            "高明亮",
+            null
+          ],
+          [
+            "283",
+            null
+          ],
+          [
+            "60.79",
+            null
+          ]
+        ]
+      ],
+      [
+        438,
+        "regularBulletin",
+        6948520,
+        true,
+        [
+          [
+            "陳榮妹",
+            null
+          ],
+          [
+            "林清和",
+            null
+          ],
+          [
+            "卡照",
+            null
+          ],
+          [
+            "林信美",
+            null
+          ],
+          [
+            "高明亮",
+            null
+          ],
+          [
+            "283",
+            null
+          ],
+          [
+            "60.79",
+            null
+          ]
+        ]
+      ],
+      [
+        546,
+        "cec2008",
+        298255,
+        true,
+        [
+          [
+            "陳定國",
+            "定，另依本會所\n訂補選工作進行程序表規定，應於本（97）年4 月18\n日公告當選人名單。 \n二、本項補選業於本（97）年4 月12日投（開）票完畢，\n當選人為：陳定國。澎湖縣選舉委員會業將選舉概況\n表、選舉結果清冊及當選人名單函報到會。當選人名\n單審定及公告事宜，前經本會委員同意授權主任委員\n先行核定及公告作業，並依法於4 月18日（星期五）\n公告當選人名單。 \n決議：准予追認。 \n第二案：為審定"
+          ]
+        ]
+      ],
+      [
+        546,
+        "gaz2014",
+        23517435,
+        true,
+        [
+          [
+            "陳定國",
+            null
+          ]
+        ]
+      ],
+      [
+        546,
+        "gaz2018",
+        14765128,
+        true,
+        [
+          [
+            "陳定國",
+            null
+          ]
+        ]
+      ]
+    ],
+    "cp950OfficialRecordReplay": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a [[\"陳榮妹\", \"鎮和南里、田中鎮新庄里第 18 屆里長補選，自 96 年 3 月 9 日起至 3 月 13 日止，分別由本會及相關選務作業中心受理候選人申請登記。縣議員補選計有陳榮妹、林清和、卡照‧撒都、林信美、高明亮等 5 人完成登記；線西鄉鄉長補選計有 蔡麗娟、黃寶川等 2 人完成登記；田中鎮新庄里里長補選 計有陳美認、謝茂仁、陳明欉、鄭有得等 4 人完成登記，和美鎮和南里里長補選則僅有 黃葉翠娥 1 人 完成登記。經查候選人之積極資格、消極資格均\"], [\"林清和\", \"、田中鎮新庄里第 18 屆里長補選，自 96 年 3 月 9 日起至 3 月 13 日止，分別由本會及相關選務作業中心受理候選人申請登記。縣議員補選計有陳榮妹、林清和、卡照‧撒都、林信美、高明亮等 5 人完成登記；線西鄉鄉長補選計有 蔡麗娟、黃寶川等 2 人完成登記；田中鎮新庄里里長補選 計有陳美認、謝茂仁、陳明欉、鄭有得等 4 人完成登記，和美鎮和南里里長補選則僅有 黃葉翠娥 1 人 完成登記。經查候選人之積極資格、消極資格均符合規定\"], [\"卡照\", \"新庄里第 18 屆里長補選，自 96 年 3 月 9 日起至 3 月 13 日止，分別由本會及相關選務作業中心受理候選人申請登記。縣議員補選計有陳榮妹、林清和、卡照‧撒都、林信美、高明亮等 5 人完成登記；線西鄉鄉長補選計有 蔡麗娟、黃寶川等 2 人完成登記；田中鎮新庄里里長補選 計有陳美認、謝茂仁、陳明欉、鄭有得等 4 人完成登記，和美鎮和南里里長補選則僅有 黃葉翠娥 1 人 完成登記。經查候選人之積極資格、消極資格均符合規定，其候選\"], [\"林信美\", \"8 屆里長補選，自 96 年 3 月 9 日起至 3 月 13 日止，分別由本會及相關選務作業中心受理候選人申請登記。縣議員補選計有陳榮妹、林清和、卡照‧撒都、林信美、高明亮等 5 人完成登記；線西鄉鄉長補選計有 蔡麗娟、黃寶川等 2 人完成登記；田中鎮新庄里里長補選 計有陳美認、謝茂仁、陳明欉、鄭有得等 4 人完成登記，和美鎮和南里里長補選則僅有 黃葉翠娥 1 人 完成登記。經查候選人之積極資格、消極資格均符合規定，其候選人資格提請審\"], [\"高明亮\", \"長補選，自 96 年 3 月 9 日起至 3 月 13 日止，分別由本會及相關選務作業中心受理候選人申請登記。縣議員補選計有陳榮妹、林清和、卡照‧撒都、林信美、高明亮等 5 人完成登記；線西鄉鄉長補選計有 蔡麗娟、黃寶川等 2 人完成登記；田中鎮新庄里里長補選 計有陳美認、謝茂仁、陳明欉、鄭有得等 4 人完成登記，和美鎮和南里里長補選則僅有 黃葉翠娥 1 人 完成登記。經查候選人之積極資格、消極資格均符合規定，其候選人資格提請審定（查）\"], [\"283\", null], [\"60.79\", null]]\nd708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e [[\"陳榮妹\", \"第 15 屆鄉長補選、和美鎮和南里、田中鎮新庄里第 18 屆里長補選，經於 4 月 15 日舉行投（開）票完畢，過程平和順利，經開票計票結果分別為：縣議員補選由陳榮妹女士得票 283 票當選、線西鄉長補選由蔡麗娟女士得票 4,520 票當選、和美鎮和南里由黃葉翠娥女士得票 223 票當選、田中鎮新庄里由陳美認女士得票 487 票當選（詳如提案 1 、 2 ），提請貴會 審查。 （二）本次縣議員補選投票率為 60.79 ％，線西鄉長補選投\"], [\"林清和\", null], [\"卡照\", null], [\"林信美\", null], [\"高明亮\", null], [\"283\", \"補選、和美鎮和南里、田中鎮新庄里第 18 屆里長補選，經於 4 月 15 日舉行投（開）票完畢，過程平和順利，經開票計票結果分別為：縣議員補選由陳榮妹女士得票 283 票當選、線西鄉長補選由蔡麗娟女士得票 4,520 票當選、和美鎮和南里由黃葉翠娥女士得票 223 票當選、田中鎮新庄里由陳美認女士得票 487 票當選（詳如提案 1 、 2 ），提請貴會 審查。 （二）本次縣議員補選投票率為 60.79 ％，線西鄉長補選投票率為 57.4\"], [\"60.79\", \"南里由黃葉翠娥女士得票 223 票當選、田中鎮新庄里由陳美認女士得票 487 票當選（詳如提案 1 、 2 ），提請貴會 審查。 （二）本次縣議員補選投票率為 60.79 ％，線西鄉長補選投票率為 57.46 ％，和南里里長補選投票率為 52.91 ％、新庄里長補選投票率為 57.66 ％。 （三）本縣員林鎮仁愛里里長、社頭鄉山湖村村長因案經地檢署執行褫奪公權解除職務及大城鄉山腳村村長於 96 年 4 月 6 日因病逝世，依地方制度法第\"]]\n",
+    "directCSVReplay": "48850 f717951a3e1f0c78782faaf87b3ddf14e30686eb600b2c00ff67221133a10e1e\nutf-8-sig 881\n03,009,01,001,0000,1,陳慶興,1,1,045,99,  ,  ,N, , \n03,009,01,001,0000,4,張和平,1,1,035,99,  ,  ,N,*, \n",
+    "official2005CardVisualSearchLocator": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/15%E5%BD%B0%E5%8C%96%E7%B8%A3/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1"
+  },
+  "taskLibrary": {
+    "byElectionBlob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "byElectionCount": 101,
+    "actualRelatedFiveOtherHolds": {
+      "PR435CoreUnrelated": {
+        "taskId": "7953adec0ae98e28ecc1e904",
+        "year": 1998,
+        "office": "council",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "新竹县",
+        "district": "第11选举区",
+        "recordId": "1998-council:新竹县:mountain:第11选举区",
+        "name": "宝山乡",
+        "field": "council_town_statistics",
+        "auditStatus": "partial",
+        "collectionState": "gap",
+        "verificationState": "pending",
+        "sources": [
+          "assets/history-council-town-1998.json + validated turnout supplements"
+        ],
+        "notes": [
+          "已有可对账字段：valid_votes=5 (town_profile)、ballots_cast=7 (town_profile)、invalid_votes=2 (town_profile)；待补字段：registered_voters；仍需完整原始统计表核验"
+        ],
+        "priority": "P2",
+        "research": null,
+        "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+      },
+      "PR546EarlierDistinctContest": [
+        {
+          "taskId": "by:council:2007-01-27:澎湖县:3#turnout",
+          "nature": "by-election",
+          "contestId": "by:council:2007-01-27:澎湖县:3",
+          "year": 2007,
+          "date": "2007-01-27",
+          "office": "council",
+          "county": "澎湖县",
+          "district": "第3选区",
+          "field": "turnout",
+          "priority": 2,
+          "missingCount": null,
+          "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg",
+          "research": {
+            "date": "2026-12-09",
+            "state": "pending",
+            "findings": "新增官方完整两人候选票合计有效2412；实投仍据同期报道，无效票留空。",
+            "sources": [
+              "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+              "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602260928210.pdf&filedisplay=960202%282%29.pdf&flag=pdf#page=92",
+              "https://github.com/AlexWei2048/taiwan-map-painter/blob/683b62ba5283347e4f3dd41c9ea14de684393081/assets/history-local-2005.json"
+            ],
+            "acceptance": "未满足完整原件验收，继续开放。",
+            "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
+          },
+          "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2007-01-27:澎湖县:3#town",
+          "nature": "by-election",
+          "contestId": "by:council:2007-01-27:澎湖县:3",
+          "year": 2007,
+          "date": "2007-01-27",
+          "office": "council",
+          "county": "澎湖县",
+          "district": "第3选区",
+          "field": "town",
+          "priority": 3,
+          "missingCount": null,
+          "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+          "research": {
+            "date": "2026-12-09",
+            "state": "pending",
+            "findings": "县政府公报确认白沙15所、7271选民、两人票数；完整乡级原表仍缺。",
+            "sources": [
+              "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+              "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602260928210.pdf&filedisplay=960202%282%29.pdf&flag=pdf#page=92",
+              "https://github.com/AlexWei2048/taiwan-map-painter/blob/683b62ba5283347e4f3dd41c9ea14de684393081/assets/history-local-2005.json"
+            ],
+            "acceptance": "未满足完整原件验收，继续开放。",
+            "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
+          },
+          "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2007-01-27:澎湖县:3#party",
+          "nature": "by-election",
+          "contestId": "by:council:2007-01-27:澎湖县:3",
+          "year": 2007,
+          "date": "2007-01-27",
+          "office": "council",
+          "county": "澎湖县",
+          "district": "第3选区",
+          "field": "party",
+          "priority": 4,
+          "missingCount": 2,
+          "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+          "research": null,
+          "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        },
+        {
+          "taskId": "by:council:2007-01-27:澎湖县:3#gender",
+          "nature": "by-election",
+          "contestId": "by:council:2007-01-27:澎湖县:3",
+          "year": 2007,
+          "date": "2007-01-27",
+          "office": "council",
+          "county": "澎湖县",
+          "district": "第3选区",
+          "field": "gender",
+          "priority": 4,
+          "missingCount": 1,
+          "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+          "research": {
+            "date": "2026-12-09",
+            "state": "pending",
+            "findings": "补陈富厚男；洪榮郎1998同名同县不同区，仍待核。",
+            "sources": [
+              "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+              "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602260928210.pdf&filedisplay=960202%282%29.pdf&flag=pdf#page=92",
+              "https://github.com/AlexWei2048/taiwan-map-painter/blob/683b62ba5283347e4f3dd41c9ea14de684393081/assets/history-local-2005.json"
+            ],
+            "acceptance": "未满足完整原件验收，继续开放。",
+            "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
+          },
+          "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+        }
+      ]
+    },
+    "allRelatedActualKeys": [
+      "by:township:2007-07-22:台北县:林口鄉#tickets",
+      "by:township:2008-01-26:云林县:斗六市#tickets",
+      "by:council:2007-04-15:彰化县:9#tickets",
+      "by:council:2008-04-12:澎湖县:3#gender",
+      "by:council:2008-04-12:澎湖县:3#party",
+      "7953adec0ae98e28ecc1e904",
+      "by:council:2007-01-27:澎湖县:3#turnout",
+      "by:council:2007-01-27:澎湖县:3#town",
+      "by:council:2007-01-27:澎湖县:3#party",
+      "by:council:2007-01-27:澎湖县:3#gender"
+    ],
+    "sourceNoQueueChanges": true
+  },
+  "adoptedHistoricalScopeCount": 4,
+  "adoptedHistoricalFieldsPreviouslyPublished": 12,
+  "newFormalData": 0,
+  "newMapCount": 0,
+  "taskDelta": 0,
+  "noClosure": true,
+  "noFreeze": true
+}

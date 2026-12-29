@@ -428,6 +428,16 @@
   return {...shard,candidacies:shard.candidacies.map(c=>c===cs[0]?{...c,incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source:proof}:c),rows:shard.rows.map(r=>r===rs[0]?{...r,incumbent:true}:r)};
  }
 
+ // 1998 Kinmen: keep CEC raw vote and incumbent N, adjudicate only one explicitly continuous term.
+ function enrich1998KinmenTownshipIncumbency(shard){
+  if(shard.year!==1998)return shard;
+  const id="1998-township:金门县:regional:金沙镇:1",contestId='1998-township:金门县:regional:金沙镇';
+  const cs=shard.candidacies.filter(c=>c.candidacy_id===id),ds=shard.contests.filter(d=>d.contest_id===contestId),rs=shard.rows.filter(r=>r.type==='township'&&r.level==='town'&&r.county==='金门县'&&r.electorate==='regional'&&r.town==='金沙镇'&&Number(r.number)===1&&r.name==='黄清𡒄');
+  if(cs.length!==1||ds.length!==1||rs.length!==1||ds[0].election_date!=='1998-01-24'||cs[0].contest_id!==contestId||cs[0].candidate_name!=='黄清𡒄'||cs[0].candidate_name_official!=='黃清壈'||Number(cs[0].ballot_number)!==1||cs[0].birth_year!==1945||cs[0].gender!=='男'||cs[0].party_name_official!=='中國國民黨'||cs[0].votes!==3203||cs[0].elected_official!==true||cs[0].incumbent_at_election!==false||rs[0].votes!==3203||rs[0].elected!==true||rs[0].incumbent!==false)throw Error('1998金门金沙黄清壈任期证据与原始快照不符');
+  const incumbent_source={"source_url":"https://www.kmdn.gov.tw/1117/1271/1272/107680/","source_report":"sources/history-expansion/research/20261229-kinmen1998-township-source/incumbency-proof.json","corroboration_url":"https://www.kmdn.gov.tw/1117/1271/1272/107681/","method":"contemporaneous_county_handover_and_continuous_township_term","election_date":"1998-01-24","note":"2002年县府监交的同期报道明确金沙镇长黄清壈连续两届八年，镇公所交接的同期报道亦同；1994与1998正式当选及1998-03-01宣誓记载与本次唯一候选身份证据吻合。保留中选会及政大原N。"};
+  return {...shard,candidacies:shard.candidacies.map(c=>c===cs[0]?{...c,incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source}:c),rows:shard.rows.map(r=>r===rs[0]?{...r,incumbent:true}:r)};
+ }
+
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -440,6 +450,7 @@
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
    let loaded=enrichLienchiangTownshipTenure(enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))))));
+   loaded=enrich1998KinmenTownshipIncumbency(loaded);
    if(year===1998){
     const judicial=root.HistoryJianshiRecount||(typeof module!=='undefined'&&module.exports?require('./history-jianshi-recount.js'):null);
     if(judicial)loaded=judicial.adjudicate(loaded);
@@ -1214,7 +1225,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
