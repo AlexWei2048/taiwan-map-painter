@@ -6686,12 +6686,49 @@ function verifyPenghuMayor(out,p){
 }
 // Full two-person rolls in Table 1, checked against the separate CNA results dispatch.
 // Newspaper ordering is winner, runner-up. Ballot numbers come only from the study.
+// Table 21 establishes the roster size and turnout only. The press lists two of three.
+function reviewChanghuaRoll1989(out,norm,studyUrl,press){
+ const matches=out.counties.filter(e=>e.earlyMayor1989?.[0]?.county==='彰化縣');
+ if(matches.length!==1)return;
+ const e=matches[0],d=e.earlyMayor1989[0],a=e.changhuaEarlyEvidence,p=a?.archive;
+ if(a?.office!=='mayor'||p?.date!=='1989-12-02'||p.table!==21||p.candidate_count!==3||
+    !out.all.earlyMayor1989.includes(d)||!e.verificationReports.includes(changhuaEarlyPath))return;
+ for(const key of ['registered_voters','ballots_cast']){
+  if(d[key]!=null&&d[key]!==p[key])throw Error('彰化县1989年县级统计不符');
+  d[key]=p[key];
+ }
+ d.countyStatisticsSource={...a.source,locator:'表21，印46–47页'};
+ const dispatch=new Map([['周清玉',296531],['施松輝',285842]]);
+ const rows=[[1,'施松輝',285842,4748,false],[2,'周清玉',296531,4925,true],[3,'白忠信',19710,327,false]];
+ const roster=e.metrics.find(m=>m.label==='已存候选人');
+ const total=rows.reduce((s,r)=>s+r[2],0);
+ if(e.status!=='partial_verified'||e.verificationStatus==='conflict'||e.dataStatus==='conflict'||e.partialArchives||
+    e.earlyAuditGaps.some(g=>g.status==='conflict')||e.contests!==1||e.earlyMayor1989.length!==1||
+    e.candidates!==3||roster?.complete!==3||(roster.total!=null&&roster.total!==3)||d.candidates.length!==3||
+    e.metrics.some(m=>m.group==='core'&&m.complete!==m.total)||!e.verificationReports.includes(mayor1989StudyPath)||
+    !e.mayorWinnerProof?.winners?.some(w=>w.county===d.county&&w.name===p.winner&&w.votes===296531)||
+    d.sourceVoteSum!==total||total>p.ballots_cast||(d.valid_votes!=null&&d.valid_votes!==total)||
+    rows.some(([n,name,v,bp,win])=>{
+     const x=d.candidates.find(c=>c.number===n);
+     return x?.name!==name||x.votes!==v||x.elected!==win||!x.secondaryVoteAgreement||
+      (n!==3&&dispatch.get(name)!==v)||Math.round(v*10000/total)!==bp||(!win&&x.publishedStudyFields?.elected?.printedPage!==119);
+    }))return;
+ roster.total=3;e.rosterVerified=e.rosterCountVerified=true;e.status='core';
+ e.evidenceDimensions={...e.evidenceDimensions,roster:true};
+ e.coverageNotes=e.coverageNotes.filter(n=>!n.startsWith('现有票表来自二手资料')&&n!=='完整候选人名录及官方票表待核。');
+ e.coverageNotes.push('彰化县统计要览表21载3人参选。何金铭表1第119页列出三人号次、得票及结果。中央社另载前两名票数，省选委会公告确认周清玉当选。602,083票为三人合计，县级有效票、无效票和分乡镇票仍待原表核实。');
+ e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1989年彰化县长候选人核对',
+  headers:['号次','姓名','研究表得票','中央社报道得票','结果'],
+  rows:rows.map(([n,name,v,,win])=>[n,norm(name),v,dispatch.get(name)??'未列',win?'当选':'落选']),
+  links:[['县统计要览表21',a.source.url+'#page=72'],['何金铭表1',studyUrl+'#page=9'],['建国日报第七版中央社电',press.url],['省选委会公告印411页',e.mayorWinnerProof.source.url]]}];
+}
 function verifyTwoMayorRolls1989(out,norm){
  if(out.year!==1989||out.office!=='mayor')return out;
  const press={published:'1989-12-04',dispatch:'1989-12-03',page:7,
   url:'https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891204_07.jpg',
   sha256:'fff4c427ead0c8ad10917b7d7db5dc9a6c98d8310eda9e6f0a17d3f9188b1011'};
  const studyUrl="https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf";
+ reviewChanghuaRoll1989(out,norm,studyUrl,press);
  for(const [county,page,rows,dispatch] of [
   ['新竹縣',118,[[1,'范振宗',98569,5108,true],[2,'傅忠雄',94411,4892,false]],[['范振宗',98569],['傅忠雄',94411]]],
   ['臺中市',121,[[1,'許榮淑',131924,3881,false],[2,'林柏榕',207959,6119,true]],[['林柏榕',207959],['許榮淑',131924]]]
