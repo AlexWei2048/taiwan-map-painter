@@ -108,21 +108,21 @@
  }
  function rateBar(value,color){const rate=Number(value);if(value==null||!Number.isFinite(rate)||rate<0||rate>100)return null;const track=create('div','map-stat-track'),fill=create('div','map-stat-fill');track.setAttribute('aria-hidden','true');fill.style.width=rate+'%';if(color)fill.style.backgroundColor=color;track.append(fill);return track}
  function metricCardState(label,value,group,separateBallots=false){
-  const isRate=['投票率','有效率'].includes(label),primary=['people','scope'].includes(group)||isRate||['候选人数','当选人数'].includes(label),unknown=['暂无资料','—','待核','统计待核'].includes(value);
+  const isRate=['投票率','有效率'].includes(label),primary=label!=='当选率'&&(['people','scope'].includes(group)||isRate||['选举人数','候选人数','当选人数'].includes(label)),unknown=['暂无资料','—','待核','统计待核'].includes(value);
   return {isRate,primary,unknown,separate:separateBallots&&isRate};
  }
  function decorateMetrics(node,{separateBallots=false,peopleNote=''}={}){
-  let missing=false,extra=false;
+  let missing=false,extra=false;const missingFields=[];
   for(const card of node.querySelectorAll('.history-overview-card')){const value=card.querySelector('strong')?.textContent||'';const label=card.querySelector('span')?.textContent||'';const {primary,isRate,unknown,separate}=metricCardState(label,value,card.dataset.group,separateBallots);
   card.classList.toggle('map-rail-primary',primary);card.classList.toggle('map-rail-rate',isRate);card.classList.toggle('map-rail-separate',separate);card.classList.toggle('map-rail-missing',unknown);
-  if(unknown&&!separate)missing=true;
+  if(unknown&&!separate){missing=true;if(label)missingFields.push(label)}
   // Do not rewrite the original card text: these cards move into the full overview.
   // Keep a disclosure available for a secondary metric even if its value is unknown.
   if(!primary&&!separate)extra=true;
   if(!/^\d+(?:\.\d+)?%$/.test(value)||card.querySelector('.map-stat-track'))continue;const bar=rateBar(parseFloat(value));if(bar)card.append(bar)}
   node.querySelector('.map-rail-metric-note')?.remove();
   node.classList.toggle('map-rail-separated-ballots',separateBallots);
-  const notes=[...(separateBallots?['投票统计按票种分别列示']:[]),...(missing?['部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
+  const notes=[...(separateBallots?['投票统计按票种分别列示']:[]),...(missing?[missingFields.length?missingFields.join('、')+'待补或待核，详见选举概况':'部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
   if(notes.length)node.append(create('p','map-rail-metric-note',notes.join('；')+'。'));
   return extra;
  }

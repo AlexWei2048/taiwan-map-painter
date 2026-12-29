@@ -12,6 +12,7 @@
  // Store only validated query selections, never prediction data or open dialog state.
  const remembered={history:null,analysis:null};
  function currentRoute(){
+  if(window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.route();
   if(window.HistoryByElection?.active())return window.HistoryByElection.route();
   const view=window.History2022View;
   if(!view?.active())return null;
@@ -44,17 +45,53 @@
   document.body.classList.toggle('analysis-mode',group==='analysis');
   if($c('analysisViews'))$c('analysisViews').hidden=group!=='analysis';
   if($c('analysisResultSection'))$c('analysisResultSection').hidden=group!=='analysis';
-  if($c('historyControlTitle'))$c('historyControlTitle').textContent=group==='analysis'?'观测范围':'选举与范围';
-  if($c('mobileSettingsJump'))$c('mobileSettingsJump').textContent=group==='future'?'地图与设置':group==='analysis'?'观测设置':'选举与设置';
+  if($c('historyControlTitle'))$c('historyControlTitle').textContent='选举与范围';
+  if($c('mobileSettingsJump'))$c('mobileSettingsJump').textContent=group==='future'?'地图与设置':'筛选设置';
   if($c('mobileMapJump'))$c('mobileMapJump').textContent=group==='analysis'?'查看分析':'查看地图';
   if($c('mobileResultsJump')){$c('mobileResultsJump').hidden=group==='analysis';$c('mobileResultsJump').textContent=group==='history'?'结果列表':'地图填色'}
-  const yearLabel=document.querySelector('label[for="historyYear"]');if(yearLabel)yearLabel.textContent=group==='analysis'&&window.HistoryObservation?.tab()==='trends'?'范围参照年份':'选举年份';
+  const yearLabel=document.querySelector('label[for="historyYear"]');if(yearLabel)yearLabel.textContent=group==='analysis'&&window.HistoryObservation?.tab()==='trends'?'行政区划参照年份':'选举年份';
   const referenceHelp=$c('historyReferenceYearHelp');if(referenceHelp)referenceHelp.hidden=group!=='analysis'||window.HistoryObservation?.tab()!=='trends';
   const reset=$c('historyResetFilters');if(reset){const text=group==='analysis'&&window.HistoryObservation?.tab()!=='trends'?'重置地区':'重置地区与指标';reset.textContent=text;reset.title='保留选举类别与年份，'+text}
   const metricLabel=document.querySelector('label[for="historyMetric"]');if(metricLabel)metricLabel.textContent=group==='analysis'?'统计指标':'地图显示内容';
   const countyLabel=document.querySelector('label[for="historyCounty"]');if(countyLabel)countyLabel.textContent=group==='analysis'?'统计范围':'县市';
   const scaleLabel=document.querySelector('label[for="historyScale"]');if(scaleLabel)scaleLabel.textContent=group==='analysis'?'统计层级':'地图层级';
  }
+ // Share the same controls and events across desktop and compact layouts.
+ const filters=$c('historyControls'),toggle=document.createElement('button');
+ toggle.id='compactScope';toggle.type='button';toggle.setAttribute('aria-controls','historyControls');
+ filters.before(toggle);
+ $c('historyAdvancedSettings')?.after($c('historyResetFilters'));
+ const about=$c('siteAbout');
+ if(about){
+  const disclosure=document.createElement('details'),summary=document.createElement('summary');
+  summary.textContent='关于本站';disclosure.className='spectrum-fold';
+  about.before(disclosure);disclosure.append(summary,about);
+  $c('aboutSiteTitle').hidden=true;
+ }
+ function compact(open){
+  document.body.classList.toggle('scope-expanded',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  const national=group==='analysis'&&window.HistoryObservation?.tab()==='trends'&&!$c('historyCounty')?.value&&$c('historyScale')?.value==='county';
+  filters.classList.toggle('national-trends',national);
+  const values=['historyYear','historyOffice','historyCounty','historyScale'].map(id=>$c(id)?.selectedOptions[0]?.textContent);
+  if(national)values.shift();
+  toggle.textContent=(open?'收起筛选':'筛选')+' · '+values.filter(Boolean).join(' · ');
+ }
+ compact(false);
+ toggle.onclick=()=>compact(!document.body.classList.contains('scope-expanded'));
+ filters.addEventListener('change',()=>requestAnimationFrame(()=>compact(document.body.classList.contains('scope-expanded'))));
+ const refreshScope=()=>compact(document.body.classList.contains('scope-expanded'));
+ for(const id of ['historyYear','historyOffice','historyCounty','historyScale'])new MutationObserver(refreshScope).observe($c(id),{childList:true});
+ window.addEventListener('site-route-change',refreshScope);
+ $c('mobileSettingsJump')?.addEventListener('click',()=>{if(group!=='future')compact(true)});
+ for(const id of ['mobileMapJump','mobileResultsJump'])$c(id)?.addEventListener('click',()=>compact(false),true);
+ const appearance=document.querySelector('.settings-panel .section-label');
+ if(appearance){
+  const button=document.createElement('button');button.type='button';button.className='button quiet appearance-toggle';
+  const set=open=>{appearance.parentElement.classList.toggle('appearance-closed',!open);button.textContent=open?'收起':'展开';button.setAttribute('aria-expanded',String(open))};
+  set(false);button.onclick=()=>set(button.getAttribute('aria-expanded')!=='true');appearance.append(button);
+ }
+ window.addEventListener('site-route-commit',refreshScope);
  function selectFuture(){navigation++;transitioning=0;select('future')}
  future.addEventListener('click',()=>{
   remember();
@@ -102,6 +139,7 @@
     notify();return true;
    }
    window.HistoryByElection?.close();
+   if(desired==='analysis'&&window.HistoryEarlyWorkspace?.active())window.HistoryEarlyWorkspace.close();
    if(destination&&(route||prior?.nature==='by-election'||!sameBase(prior,destination))){
     await view.restoreRoute(destination,()=>request===navigation&&isCurrent());
     if(request!==navigation||!isCurrent()||!view.routeReady(destination))return false;
@@ -139,7 +177,7 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=false;const regularOnly=['president','governor'].includes(office.value)||group==='analysis';nature.disabled=regularOnly;if(regularOnly||!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=false;const regularOnly=['president','governor'].includes(office.value)||group==='analysis';nature.disabled=regularOnly;$c('historyNatureBox').hidden=regularOnly;if(regularOnly||!window.HistoryByElection?.active())nature.value='regular'}
  // Numeric early years use the normal query route.
  $c('historyYear')?.addEventListener('change',event=>{
   if(group!=='history'||window.HistoryByElection?.active())return;
