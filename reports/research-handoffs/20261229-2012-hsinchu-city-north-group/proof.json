@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_not_production",
+  "base": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+  "electionDate": "2012-01-14",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "scope": "10018 North district only; preserve whole original 西門里、中央里, 5 ballots; never split or invent votes.",
+  "sourceVerification": "15 CEC original direct ticket/profile files HTTP200 SHA256 equal recorded pins. Exact candidate-number votes and 4 profile totals matched each aggregate; presidential pair duplicates deduplicated only identical ballot candidate number.",
+  "cases": {
+    "president-regional": {
+      "path": "assets/village-elections/2012-president-regional/10018.json",
+      "unit": {
+        "id": "06:014:00:002:0053",
+        "county": "新竹市",
+        "countyOfficial": "新竹市",
+        "countyCode": "10018",
+        "town": "北区",
+        "townOfficial": "北區",
+        "townCode": "10018020",
+        "name": "西门里、中央里",
+        "nameOfficial": "西門里、中央里",
+        "sourceCode": null,
+        "originalReportingCode": "0053",
+        "originalReportingKey": "06:014:00:002:0053",
+        "referenceReportingKey": "06:014:00:002:0053",
+        "districtCode": "00",
+        "unitType": "combined",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 935,
+          "ballots_cast": 696,
+          "valid_votes": 691,
+          "invalid_votes": 5
+        },
+        "votes": [
+          [
+            "00:000:01:1",
+            397
+          ],
+          [
+            "00:000:01:2",
+            277
+          ],
+          [
+            "00:000:01:3",
+            17
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "provenance": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_014_00_000_0000.json",
+          "sha256": "168c4f5f643a7b9d878fafb9ca205eb30fce6eb80c2f7a1cd243a4aab7912e06",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_014_00_000_0000.json",
+          "sha256": "59f68eaa313f706ba12b34c102670a84c0a39e5ed530fab9246f8232fd7d5fc5",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_014_00_000_0000.json",
+          "sha256": "a0af66f3e5a0d06a16e8189cb8cc70ee0996b0e0600278a2a695047b70881347",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rawVotes": [
+        397,
+        277,
+        17
+      ],
+      "rawStats": [
+        935,
+        696,
+        691,
+        5
+      ]
+    },
+    "legislative-regional": {
+      "path": "assets/village-elections/2012-legislative-regional/10018.json",
+      "unit": {
+        "id": "06:014:01:002:0053",
+        "county": "新竹市",
+        "countyOfficial": "新竹市",
+        "countyCode": "10018",
+        "town": "北区",
+        "townOfficial": "北區",
+        "townCode": "10018020",
+        "name": "西门里、中央里",
+        "nameOfficial": "西門里、中央里",
+        "sourceCode": null,
+        "originalReportingCode": "0053",
+        "originalReportingKey": "06:014:01:002:0053",
+        "referenceReportingKey": "06:014:00:002:0053",
+        "districtCode": "01",
+        "unitType": "combined",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 933,
+          "ballots_cast": 694,
+          "valid_votes": 683,
+          "invalid_votes": 11
+        },
+        "votes": [
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:1:王瑄",
+            10
+          ],
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:2:邓秀宝",
+            2
+          ],
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:3:吕学樟",
+            254
+          ],
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:4:王荣德",
+            7
+          ],
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:5:张学舜",
+            408
+          ],
+          [
+            "legislative:2012:regional:新竹市:新竹市第01选区:6:赵福龙",
+            2
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "contestId": "legislative:2012:regional:新竹市:新竹市第01选区"
+      },
+      "provenance": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_014_00_000_0000.json",
+          "sha256": "bbf9b8af5350300cccc96efe18e9fd0c54792fe7f505f7fb436e52926e52d702",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_014_00_000_0000.json",
+          "sha256": "b83fadff3c33c528fbc4d0e6e99bf8c5c9a377d524577c85f46cea58081ad21b",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_014_00_000_0000.json",
+          "sha256": "67f70d09cdbbc2555392eeed8cdf693ac886dd377f90b6431726c69a04cf7ae1",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rawVotes": [
+        10,
+        2,
+        254,
+        7,
+        408,
+        2
+      ],
+      "rawStats": [
+        933,
+        694,
+        683,
+        11
+      ]
+    },
+    "legislative-party": {
+      "path": "assets/village-elections/2012-legislative-party/10018.json",
+      "unit": {
+        "id": "06:014:00:002:0053",
+        "county": "新竹市",
+        "countyOfficial": "新竹市",
+        "countyCode": "10018",
+        "town": "北区",
+        "townOfficial": "北區",
+        "townCode": "10018020",
+        "name": "西门里、中央里",
+        "nameOfficial": "西門里、中央里",
+        "sourceCode": null,
+        "originalReportingCode": "0053",
+        "originalReportingKey": "06:014:00:002:0053",
+        "referenceReportingKey": "06:014:00:002:0053",
+        "districtCode": "00",
+        "unitType": "combined",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 934,
+          "ballots_cast": 694,
+          "valid_votes": 684,
+          "invalid_votes": 10
+        },
+        "votes": [
+          [
+            "00:000:01:1",
+            8
+          ],
+          [
+            "00:000:01:2",
+            5
+          ],
+          [
+            "00:000:01:3",
+            268
+          ],
+          [
+            "00:000:01:4",
+            112
+          ],
+          [
+            "00:000:01:5",
+            223
+          ],
+          [
+            "00:000:01:6",
+            4
+          ],
+          [
+            "00:000:01:7",
+            7
+          ],
+          [
+            "00:000:01:8",
+            16
+          ],
+          [
+            "00:000:01:9",
+            40
+          ],
+          [
+            "00:000:01:10",
+            1
+          ],
+          [
+            "00:000:01:11",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "provenance": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_014_00_000_0000.json",
+          "sha256": "5aeac6db8e77f551dd74ccc8292dbf80f292af02d361c3a47155386abf30b511",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_014_00_000_0000.json",
+          "sha256": "aff0a3c85bda93ff63aa5a32033d913127e9055c53e0f17f4cc45369b1500a76",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_014_00_000_0000.json",
+          "sha256": "b2c7326cd467cd92ff590cb52a9c253ef7e4610fae7f08167fc109b83011c9af",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rawVotes": [
+        8,
+        5,
+        268,
+        112,
+        223,
+        4,
+        7,
+        16,
+        40,
+        1,
+        0
+      ],
+      "rawStats": [
+        934,
+        694,
+        684,
+        10
+      ]
+    },
+    "legislative-plains": {
+      "path": "assets/village-elections/2012-legislative-plains/10018.json",
+      "unit": {
+        "id": "06:014:00:002:0053",
+        "county": "新竹市",
+        "countyOfficial": "新竹市",
+        "countyCode": "10018",
+        "town": "北区",
+        "townOfficial": "北區",
+        "townCode": "10018020",
+        "name": "西门里、中央里",
+        "nameOfficial": "西門里、中央里",
+        "sourceCode": null,
+        "originalReportingCode": "0053",
+        "originalReportingKey": "06:014:00:002:0053",
+        "referenceReportingKey": "06:014:00:002:0053",
+        "districtCode": "00",
+        "unitType": "combined",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+            0
+          ],
+          [
+            "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "provenance": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_014_00_000_0000.json",
+          "sha256": "f71f6a1d51ade90d668e7a426df31571dd00b441195813f8f0c607cb8e1561eb",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_014_00_000_0000.json",
+          "sha256": "0ab09ee1d95d477d1373bfefd6e8612aa7826897bd68b0544c7dbfba2b7b7641",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_014_00_000_0000.json",
+          "sha256": "98880f1f3d7a58f295953c0820faf45395620af8a6ec7b11832c55f4cfefd544",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rawVotes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rawStats": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "legislative-mountain": {
+      "path": "assets/village-elections/2012-legislative-mountain/10018.json",
+      "unit": {
+        "id": "06:014:00:002:0053",
+        "county": "新竹市",
+        "countyOfficial": "新竹市",
+        "countyCode": "10018",
+        "town": "北区",
+        "townOfficial": "北區",
+        "townCode": "10018020",
+        "name": "西门里、中央里",
+        "nameOfficial": "西門里、中央里",
+        "sourceCode": null,
+        "originalReportingCode": "0053",
+        "originalReportingKey": "06:014:00:002:0053",
+        "referenceReportingKey": "06:014:00:002:0053",
+        "districtCode": "00",
+        "unitType": "combined",
+        "memberSourceCodes": [],
+        "statistics": {
+          "registered_voters": 0,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+            0
+          ],
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+            0
+          ],
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+            0
+          ],
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+            0
+          ],
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+            0
+          ],
+          [
+            "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+            0
+          ]
+        ],
+        "sourceGrain": "official_aggregate_village_record",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified"
+      },
+      "provenance": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_014_00_000_0000.json",
+          "sha256": "ca2a4b7bba13d7db605b67b137981d95f26beeba93f4998e7ab260c14eabe05f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_014_00_000_0000.json",
+          "sha256": "e6b906eb43d4431fbffc26c7eefc377c66ede1792f26c89a60d469ab072af5ea",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_014_00_000_0000.json",
+          "sha256": "cb4c19f20e09b9e90df866baf722d9419b2397899bdb5d0849411c61e772b120",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "rawVotes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rawStats": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "geometry": {
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10018.json",
+    "sourceSHA256": "12fd73532ef534ea2c261e5143f9ad19a44aa4c009bc6bd9850b22226e445c33",
+    "priorProof": "reports/research-handoffs/20261225-hsinchu-city2009-whole-group/proof.json",
+    "priorGeometry": "assets/village-history/2011-01-01/10018-2009-whole-group.json",
+    "priorGeometrySHA256": "42d009ebbb6d0d8e089307c396aec6a91a793245dfe60cec49bec88804a38c66",
+    "old2012": "assets/village-history/2011-01-01/10018-2012-reference.json",
+    "old2012SHA256": "0dd5091271eea6ba0a023d0f121d9c88dbc1f12dd5db643228fe4515e1d3cdb1",
+    "old2012PathsCompared": 117,
+    "old2012IdenticalIdPathBoxTo2009": 117,
+    "projectedGeometryValid": true,
+    "groupArea": 0.16351560772100365,
+    "overlapWithAll117Old": [],
+    "memberIds": [
+      "10018020001",
+      "10018020004"
+    ]
+  },
+  "roster": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "snapshots": {
+      "101-12.zip": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+      "98-06.zip": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+      "98-12.zip": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+      "99-03.zip": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+      "99-06.zip": "a1daba08b3184467c79fa53bf8cd8fc4990e0557776723add19c41383e694de9",
+      "99-07.zip": "15af20482b8d624d4a73ce155eefcad15ab29c0b81d994d133fe9eef0e74972a",
+      "99-10.zip": "3105dec6a59bc22b48eb85cfe732c413e141ef0701b4325c163220b1b59b798e",
+      "99-11.zip": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36"
+    },
+    "wholeNorthStableAcrossAllSnapshots": 44,
+    "members": [
+      [
+        [
+          "10018020001",
+          "西門里"
+        ],
+        [
+          "10018020004",
+          "中央里"
+        ]
+      ]
+    ],
+    "yearbooks": [
+      "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011044200.pdf&filedisplay=99abstract.pdf&flag=doc#page=19",
+      "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201609261435270.pdf&filedisplay=100%E5%B9%B4%E6%96%B0%E7%AB%B9%E5%B8%82%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1-%E6%8F%90%E8%A6%81%E5%88%86%E6%9E%90.pdf&flag=doc#page=25"
+    ],
+    "archiveSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "eightArchiveMembersRechecked": true,
+    "codeNamesUnchanged": true
+  },
+  "holds": [
+    {
+      "scope": "10018 East 育賢里、三民里",
+      "reason": "2012 same original roster also has separate 三民里 with nonzero votes; no overlapping whole-group coloration."
+    },
+    {
+      "scope": "10014 Changbin 樟原村、三間村",
+      "reason": "Both villages also have separate original returns, conflicting overlapping extent; retain group as original only."
+    },
+    {
+      "scope": "10014 廣原村",
+      "reason": "Known invalid raw geometry; no inferred boundary."
+    }
+  ],
+  "totals": {
+    "wholeGroups": 5,
+    "positiveGroups": 3,
+    "zeroGroups": 2,
+    "existingVotesChecked": 36,
+    "existingStatsChecked": 20,
+    "formalNewVotes": 0,
+    "formalNewStats": 0,
+    "exactLegalBoundaryClaims": 0
+  }
+}
