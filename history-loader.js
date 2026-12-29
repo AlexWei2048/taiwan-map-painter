@@ -285,6 +285,7 @@
  versions['history-village-core.js']+='-miaoli2012-toufen-three-v1-hsinchu-city2012-north-group-v1-banqiao2005-council125-v1-ruifang2005-mayor30-v1-sanchong2005-township118-v1-zhonghe2005-assembly89-v1-banqiao2005-mayor125-v1-ruifang2005-council30-v1-sanchong2005-assembly118-v1-banqiao2005-township125-v1';
  versions['history-villages.js']+='-miaoli2012-toufen-three-v1-hsinchu-city2012-north-group-v1-banqiao2005-council125-v1-ruifang2005-mayor30-v1-sanchong2005-township118-v1-zhonghe2005-assembly89-v1-banqiao2005-mayor125-v1-ruifang2005-council30-v1-sanchong2005-assembly118-v1-banqiao2005-township125-v1';
  versions['history-local.js']+='-penghu1994-registration-gender-v1-kinmen1998-township-source-v1';
+ for(const file of ['history-coverage.js','history-early-mayor-map.js'])versions[file]='local8990-'+versions[file];
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

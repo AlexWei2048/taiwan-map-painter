@@ -84,6 +84,39 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  assert.deepEqual(hl.candidates,hlOld.candidates);assert.deepEqual(hl.candidates.map(c=>[c.number,c.name,c.votes,c.party,c.elected]),[[1,'吳國棟',83975,null,true],[2,'陳清水',48570,null,false]]);
  assert.deepEqual(keys.map(k=>hl[k]),[226115,137700,132545,5155]);assert.equal(hl.valid_votes+hl.invalid_votes,hl.ballots_cast);assert.equal(hl.candidates.reduce((n,c)=>n+c.votes,0),hl.valid_votes);
  for(const k of keys){assert.equal(hl[k],hlProfile[k]);assert.equal(hlOld[k],null);hl[k]=null;}
+ // Reconcile only the additional, source-checked fields before replaying
+ // the original frozen 69-row fixture. No vote or election outcome is reset.
+ for(const [area,stats,hash] of [
+  ['桃園縣',[788588,595885,574198,21687],'1de801b109f6a0518742470e9c75e6a474bad7ea9f289af42f8ab458709fd6d3'],
+  ['彰化縣',[760886,626613],'be0c3ce57502dc2a3afa5b72effd0150de1557b26fde2f5da59a10fd7daaed07']
+ ]){
+  const d=restored.find(x=>x.county===area);
+  assert.equal(d.countyStatisticsSource.sha256,hash);
+  delete d.countyStatisticsSource;
+  for(const [i,v] of stats.entries()){assert.equal(d[keys[i]],v);d[keys[i]]=null;}
+ }
+ const pages=[
+  [118,'楊良茂 張貴木 傅忠雄'],
+  [119,'楊嘉猷 施松輝 白忠信 陳啟吉 楊國平 張清泉 廖大林'],
+  [120,'何嘉榮 侯海熊 宋彥雄 屠耀生 鄭烈 楊傳廣 許添枝'],
+  [121,'王拓 金國凱 許榮淑 林柏榕'],
+  [122,'李宣鋒 張文英 呂秀惠 龍宜群 周哲宇 黃福卿 陳森茂 蘇裕夫 施治明 陳進興']
+ ];
+ for(const [page,names] of pages)for(const name of names.split(' ')){
+  const ds=restored.filter(x=>x.candidates.some(c=>c.name===name));
+  assert.equal(ds.length,1,name);
+  const d=ds[0],x=d.candidates.find(c=>c.name===name),ev=x.nominationEvidence;
+  assert.equal(ev.source,'reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json');
+  assert.equal(ev.studySha256,'26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f');
+  assert.deepEqual([ev.page,ev.definitionPage],[page,123]);
+  assert.equal(x.party,{'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨','工提':'工黨'}[ev.code]);
+  if(page!==120)assert.deepEqual(ev.table1Key,[d.county,x.number,name,x.votes,x.party,x.elected]);
+  if(name==='何嘉榮'){
+   assert.deepEqual([d.county,x.votes,x.party,ev.previousParty],['嘉義縣',95721,'無黨籍','中國國民黨']);
+   x.party=ev.previousParty;
+  }
+  delete x.nominationEvidence;
+ }
  const taoyuan=restored.find(x=>x.county==='桃園縣').candidates.find(x=>x.name==='曾宗振');assert.equal(taoyuan.gender,'男');assert.match(taoyuan.genderEvidence.source,/taoyuan-gender-exhaustion/);taoyuan.gender=null;delete taoyuan.genderEvidence;
  for(const r of [{county:'南投縣',name:'陳啟吉',fields:{gender:'男',incumbent:false,elected:false},pdfPage:9,holder:'吳敦義'},{county:'臺南縣',name:'李宗藩',fields:{number:2,gender:'男',incumbent:false,elected:false},pdfPage:10,holder:'李雅樵'}]){
   const d=restored.find(x=>x.county===r.county),c=d.candidates.find(x=>x.name===r.name),before=baseline.find(x=>x.county===r.county).candidates.find(x=>x.name===r.name);
