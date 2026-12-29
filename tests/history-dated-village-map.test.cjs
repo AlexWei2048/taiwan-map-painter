@@ -362,7 +362,7 @@ test('Historical reference layers are restricted to the relevant dates and ballo
  assert.equal(wholeUnionCases,84);assert.deepEqual(wholeUnionCaseCounts,{'09007':28,'10015':6,'10013':23,'10018':15,'64000':2,'10007':2,'10010':2,'67000':4,'10016':2});
  // 2005 roster proof adds 531 mayor + 531 regional council + 554 assembly + 525 township strict links; 2004 adds 29 Wanli/Zhongpu and 672 bracketed references; whole-group logic unchanged.
  // 2009 Zhunan 21 × 5 and Penghu 32 × 3: 105 + 96 new individually verified reference links, zero combined-group change.
- assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145+2+12+9+21+5+1+1+10+12+10+20+28+40+32+20+16+72+16+785+345+1526+450+4+4+110+1130+820+318+212+1+88+65+600+176+56+27+15+72+20+65+25+60+43+25+45+5+8+46+26+14+24+10+24+22+2+11+6+9+1+2+12+8+5+3+4+195+61+22+68+16+20+20 +16+5+5+4+15,277+15+55+59+60+2+120+16+4+20+48+24+3+8+14+6+2+7+3+2]);
+ assert.deepEqual([gains,groups],[326944+531+531+554+525+29+672+178+111+605+145+105+96+160+145+640+145+2+12+9+21+5+1+1+10+12+10+20+28+40+32+20+16+72+16+785+345+1526+450+4+4+110+1130+820+318+212+1+88+65+600+176+56+27+15+72+20+65+25+60+43+25+45+5+8+46+26+14+24+10+24+22+2+11+6+9+1+2+12+8+5+3+4+195+61+22+68+16+20+20 +16+5+5+4+15,277+15+55+59+60+2+120+16+4+20+48+24+3+8+14+6+2+7+3+2+5]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
