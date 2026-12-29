@@ -261,6 +261,8 @@
  versions['history-village-core.js']+='-pttd2005-display68-v1';versions['history-villages.js']+='-pttd2005-display68-v1';
  versions['history-coverage.js']+='-hsinchu-county2026-complete-original-source-v1';
  versions['history-coverage.js']+='-yunlin2026-complete-original-source-v1';
+ versions['history-coverage.js']+='-pingtung2026-complete-original-source-v1';
+ versions['history-village-core.js']+='-chiayi2009-county-glyph4-v1';versions['history-villages.js']+='-chiayi2009-county-glyph4-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
