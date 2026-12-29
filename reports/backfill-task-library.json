@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "df57398c7e67fc2801f8fecac0d8ecb898498902",
+  "revision": "db971ce6c07f021ced296759883c0cc051631903",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5396,
+  "taskCount": 5389,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3662,
+    "P3": 3655,
     "P4": 744
   },
   "byYear": {
-    "1989": 625,
+    "1989": 620,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -39,22 +39,22 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 136
+    "2026": 134
   },
   "byOffice": {
     "legislative": 1127,
-    "provincial-council": 294,
+    "provincial-council": 291,
     "council": 1709,
-    "township": 824,
+    "township": 822,
     "national-assembly": 457,
-    "mayor": 656,
+    "mayor": 654,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4078,
+    "unverified": 4071,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -31680,30 +31680,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "57e287a928cd4d7da722b477",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5c727c573651868674741b50",
       "year": 1989,
       "office": "mayor",
@@ -32314,30 +32290,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "aec5e8eaf4531264351df856",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -33098,30 +33050,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0d399c932e78aaa03da85ed6",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0de9847ee395deed46d17a0f",
       "year": 1989,
       "office": "provincial-council",
@@ -33379,30 +33307,6 @@
         "decision": "5乡镇两类选举各10个候选票格已暂存；64所256原始格留档。马公41所、四项统计及正式原表仍缺；省议员许素叶25657/25647异文保留，未裁定。",
         "acceptance": "补齐马公市并取得正式计票清册、分乡镇统计；逐项核对异文后重审，不关闭。"
       },
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1e15c572000376039185bc28",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
@@ -34930,30 +34834,6 @@
       "electorate": "",
       "level": "county",
       "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a38c3344415be2c58c32f814",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -117400,30 +117280,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1a2dd2377aa4f3a99085adbf",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "24c59c9a2d5d408788f22f42",
       "year": 2026,
       "office": "township",
@@ -118178,30 +118034,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f6dd76b35f4d7fc84f632b9e",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
