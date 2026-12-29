@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "65d4e4a655a8f699be7d699e314ed95e7e088004",
+  "pr": 535,
+  "originalHead": "af3cae4b2139dba8f08808f1d391471ca7542c02",
+  "originalFiles": [
+    {
+      "path": "reports/research-handoffs/20261209-council1998-lienchiang-hualien-scope.md",
+      "head": "9d699d3e1fad027d525619f9a3c78428df10d98f",
+      "main": "9d699d3e1fad027d525619f9a3c78428df10d98f",
+      "exact": true
+    },
+    {
+      "path": "reports/research-handoffs/20261209-lienchiang1998-contemporary-returns-addendum.md",
+      "head": "c46506d637512b4f5de7805d2fefe98f0cc1cfcb",
+      "main": "c46506d637512b4f5de7805d2fefe98f0cc1cfcb",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json",
+      "head": "d092018c7810ecf232b60360b5b024b7ac8ab35b",
+      "main": "d092018c7810ecf232b60360b5b024b7ac8ab35b",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/evidence.json",
+      "head": "7be6d675514f184a4275103d947b080410d6dc52",
+      "main": "7be6d675514f184a4275103d947b080410d6dc52",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/verify.py",
+      "head": "27eb9db86f9028921262e7e4f3af241f3be98ba3",
+      "main": "27eb9db86f9028921262e7e4f3af241f3be98ba3",
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/verify_contemporary_returns.py",
+      "head": "ab31c8497673500962c4671d21e5b378016fc415",
+      "main": "ab31c8497673500962c4671d21e5b378016fc415",
+      "exact": true
+    }
+  ],
+  "actualLiveFiles": [
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "bytes": 2316629,
+      "liveExact": true
+    },
+    {
+      "path": "history-local.js",
+      "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e",
+      "bytes": 148695,
+      "liveExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json",
+      "blob": "d092018c7810ecf232b60360b5b024b7ac8ab35b",
+      "bytes": 10378,
+      "liveExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/evidence.json",
+      "blob": "7be6d675514f184a4275103d947b080410d6dc52",
+      "bytes": 5243,
+      "liveExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json",
+      "blob": "238a7dcd69836ad7c79fc3fc16ebe39d9f275935",
+      "bytes": 2843,
+      "liveExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/lienchiang-township-1990-2005-tenure/source-excerpts/chukuang.txt",
+      "blob": "98ca1892bb372ea15d1033b06b498b654bc5af37",
+      "bytes": 103,
+      "liveExact": true
+    }
+  ],
+  "actualSourceCandidate": "23a5056c2df1cd76f7185930f7946ea8a4c5609c",
+  "sourceProofs": [
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/council-proof.json",
+      "sha": "0d3e72964d854459411405749115741d6eebfd2d"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/township-proof.json",
+      "sha": "8bf9a23e9343e50fdbbe92738d24ef042a10f98c"
+    }
+  ],
+  "rawEvidence": [
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-tickets-A.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/01_023_00_000_0000.json",
+      "sha256": "da7a709465dadc3401fcce683fcfb67c4452aa6ca6de0bbb8b65b2c323ce7843",
+      "bytes": 8640,
+      "blob": "1b46ddaa252348ff6833fb6b9817974e4c37f541"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-tickets-D.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/D/01_023_00_000_0000.json",
+      "sha256": "59d96838568548af0a858ae4516c397860aee5cea1f94512687057c32490e04c",
+      "bytes": 8627,
+      "blob": "e2d5591651d167beb81a4ff2df1d56d1c0224ff1"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-profiles-A.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/A/01_023_00_000_0000.json",
+      "sha256": "480ded220e090fbf07fe5cbe177c506168c22300d4b82012dc3913fb7635b31e",
+      "bytes": 2242,
+      "blob": "f443f57e3c5634c5cb8c111a7d8906b79e6a0b09"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-council-profiles-D.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/3912e98c630d7b5d4fcaec36aac02178/D/01_023_00_000_0000.json",
+      "sha256": "b3625e2695b5f1377c5538b97ec06cee10e36a6ea495e79b64be006fed645227",
+      "bytes": 2294,
+      "blob": "baf58bd6e41be489221d2ce2f616d907523704d0"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-township-tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+      "sha256": "fa2d02c3cc02ba8c86878c3f0254523a1f17b7250e4f8a0a7541497c562aed02",
+      "bytes": 3532,
+      "blob": "498df2e67d1e2d003d0a77b780fc2728d0789455"
+    },
+    {
+      "path": "sources/history-expansion/research/20261229-lienchiang1998-source-replay/cec-township-profiles.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/1ede7a634ea2fcf6732faa49a71c5af8/D/03_018_00_000_0000.json",
+      "sha256": "a5f926ec9dc9b79c9133c6e406fe581261d827a0ed8e7480d950a884d14be7e4",
+      "bytes": 2223,
+      "blob": "e3a2a3b0912c01b3bd1666871de45d34af9c33cb"
+    }
+  ],
+  "runtimeBeforeAfter": {
+    "council": {
+      "status": "core",
+      "dimensions": {
+        "roster": true,
+        "source": true,
+        "geography": false,
+        "boundary": false
+      },
+      "sourceBefore": false,
+      "sourceAfter": true,
+      "checks": [
+        [
+          "candidate_records",
+          17,
+          true
+        ],
+        [
+          "council_district_profiles",
+          4,
+          true
+        ]
+      ],
+      "rejects": 13
+    },
+    "township": {
+      "status": "core",
+      "dimensions": {
+        "roster": true,
+        "source": true,
+        "geography": false,
+        "boundary": false
+      },
+      "sourceBefore": false,
+      "sourceAfter": true,
+      "checks": [
+        [
+          "candidate_records",
+          7,
+          true
+        ],
+        [
+          "township_district_profiles",
+          4,
+          true
+        ]
+      ],
+      "rejects": 13
+    }
+  },
+  "scope": "1998 Lienchiang regular council and township-chief source verification only",
+  "candidateNetNew": {
+    "votes": 0,
+    "statistics": 0,
+    "candidates": 0,
+    "identities": 0,
+    "maps": 0
+  },
+  "taskKeys": [
+    "17a509c1d888ce37535b7a18",
+    "438eea7de1dca14896040380",
+    "59378e2b9e8e25ee99897b15",
+    "9883def5f1f2387798c17769",
+    "a4c0af5730b8d788ec1524ef",
+    "aed8e840e1ac1766151e6e21",
+    "f6405ffa20eb87c7f89598bb"
+  ],
+  "expectedSourceKeysRemoved": [
+    "aed8e840e1ac1766151e6e21",
+    "17a509c1d888ce37535b7a18"
+  ],
+  "remainingBeforeGeneration": [
+    "17a509c1d888ce37535b7a18",
+    "438eea7de1dca14896040380",
+    "59378e2b9e8e25ee99897b15",
+    "9883def5f1f2387798c17769",
+    "a4c0af5730b8d788ec1524ef",
+    "aed8e840e1ac1766151e6e21",
+    "f6405ffa20eb87c7f89598bb"
+  ],
+  "remainingAfterGenerationConditional": [
+    "438eea7de1dca14896040380",
+    "59378e2b9e8e25ee99897b15",
+    "9883def5f1f2387798c17769",
+    "a4c0af5730b8d788ec1524ef",
+    "f6405ffa20eb87c7f89598bb"
+  ],
+  "notes": [
+    "Only council contemporaneous paper and previously verified official winner roster support the two original contradictory winner markers; preserve raw CEC and NCCU values.",
+    "Township current municipal tenure pages returned HTTP503, historical archived original extract hash exact; no fresh reread claim. TaiwanVotes HTTP403 not absence.",
+    "Hualien geometry and both Lienchiang geography/boundary gaps retained; no election-day legal boundary claim.",
+    "Source flags are candidate-only until generated exact task changes and online verification. No closure or freeze."
+  ]
+}
