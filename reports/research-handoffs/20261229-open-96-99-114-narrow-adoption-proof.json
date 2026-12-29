@@ -1,0 +1,1992 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "4c06befe281a882a515f052dcd0ed28efa8739a8",
+  "publishedVerifyRun": 52345266258,
+  "sourceProof": {
+    "path": "sources/history-expansion/research/20261229-open-96-99-114-scope-replay/evidence.json",
+    "blob": "80dc339661189c409ecef3946b13a28cbf052d24"
+  },
+  "actualLiveBytes": [
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json",
+      "gitBlob": "f5b92213069fe1f6cd9c1cf635bdabcdbfa6acae",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json",
+      "gitBlob": "a98c96813944835571555372ff1016c228fe8131",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city/mountain-local-intake-candidate.json",
+      "gitBlob": "392c28b43563363c848942ad3a274d25d184b656",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city/local-mountain-source-control.json",
+      "gitBlob": "4f857b0386f99ec6ef0c38d566cc87520d4723dd",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "reports/pr-backlog/20261215-lifecycle-96-city-intake-candidate.json",
+      "gitBlob": "6cea275ff9392f1829906501d96e436c00c2a721",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "history-coverage.js",
+      "gitBlob": "1243905a5c4b567f308561c1fb94eb28750e26a3",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+      "gitBlob": "5be0345d184702ea5de90c221c48b77c76b7ddcc",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "gitBlob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+      "http": 200,
+      "exact": true
+    },
+    {
+      "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "gitBlob": "c1bcb2c77c860acd7e607952cef32b4f38195c16",
+      "http": 200,
+      "exact": true
+    }
+  ],
+  "noNewRawVotes": 0,
+  "noNewAdoption": 0,
+  "noTaskReduction": 0,
+  "scopes": [
+    {
+      "number": 96,
+      "replay": "Unmodified exported legislative1989Coverage against actual fixed source",
+      "localCountyVotes": [
+        2,
+        68,
+        1,
+        7,
+        7,
+        3
+      ],
+      "stats": [
+        165,
+        93,
+        88,
+        5
+      ],
+      "countyVoteRows": 6,
+      "status": "partial_verified",
+      "remainingTasks": [
+        {
+          "taskId": "27af7a38bbb4db576fbf152c",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "新增分乡镇候选票格（部分档案）",
+          "name": "",
+          "field": "town_returns",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "新增分乡镇候选票格（部分档案）：0 / 待核"
+          ],
+          "priority": "P2",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "f488a483e7c0b917baa6050a",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "新增地方非区域票四项统计（非全域票）",
+          "name": "",
+          "field": "turnout",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "新增地方非区域票四项统计（非全域票）：32 / 待核"
+          ],
+          "priority": "P2",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "136f4fa78d6e869fa24b867d",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-07",
+            "state": "unresolved",
+            "researchPRs": [
+              293
+            ],
+            "checkedSources": [
+              {
+                "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/293",
+                "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+                "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+              }
+            ],
+            "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+            "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "165c80eff05194ad491cf538",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "已收录选区票表（应有目录待核）",
+          "name": "",
+          "field": "independent_roster",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "已收录选区票表（应有目录待核）：1 / 待核"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "1a2823f47cd3adb41598379b",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "2f591360b6b11bc283960542",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "39c21ce6a589895fe9ab9c73",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "independent_roster",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "47b128db3970de08d3825882",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "正式推荐政党",
+          "name": "",
+          "field": "party",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "正式推荐政党：2 / 6"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "4e142477d725c3857151142d",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "已收录县市级少数民族候选票格（部分档案）",
+          "name": "",
+          "field": "county_returns",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "已收录县市级少数民族候选票格（部分档案）：6 / 待核"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "75217cd9b22a69b97f60e360",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "正式当选标记独立核实",
+          "name": "",
+          "field": "elected",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "正式当选标记独立核实：1 / 6"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "cbd396bd097bf9b1bb5972d3",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "已收录候选人（应有名录待核）",
+          "name": "",
+          "field": "independent_roster",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "已收录候选人（应有名录待核）：6 / 待核"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "f937ec7cc095bddcdafaa042",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "原计票清册候选与当选标记核对",
+          "name": "",
+          "field": "elected",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "原计票清册候选与当选标记核对：0 / 6"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "ca90fadff3c6bdad3178365d",
+          "year": 1989,
+          "office": "legislative",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "当届现任身份",
+          "name": "",
+          "field": "incumbent_at_election",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/legislative-1989-secondary-staging.json"
+          ],
+          "notes": [
+            "当届现任身份：0 / 6"
+          ],
+          "priority": "P4",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        }
+      ],
+      "holds": [
+        "平地5票格合48，原印有效57差9",
+        "区域两票异文",
+        "职业团体人口口径、地理、当届原签章实录仍待核"
+      ]
+    },
+    {
+      "number": 99,
+      "replay": "Actual appendAssemblyHsinchuLocalReview function exposed only in evaluation, using fixed real regional/minority asset and proof",
+      "runtime": [
+        {
+          "year": 1991,
+          "keys": [
+            "status",
+            "votes",
+            "statistics",
+            "held",
+            "resolvedVariants"
+          ],
+          "votes": 27,
+          "stats": 19,
+          "metrics": [
+            {
+              "group": "geography",
+              "label": "新竹市地方候选票（市志转录待原表）",
+              "complete": 27,
+              "total": 27
+            },
+            {
+              "group": "statistics",
+              "label": "新竹市地方统计（市志转录待原表）",
+              "complete": 19,
+              "total": 20
+            }
+          ],
+          "actualHold": [
+            {
+              "kind": "statistic",
+              "year": 1991,
+              "ballot": "regional",
+              "town": "香山區",
+              "field": "valid_votes",
+              "value": 20643,
+              "page": 845,
+              "table": "4-5",
+              "status": "hold_candidate_and_ballot_subtotal_conflicts"
+            }
+          ],
+          "q": {
+            "status": "local-gazetteer-transcription-original-return-pending",
+            "votes": [
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 1,
+                "name": "郭方修",
+                "baselineName": "郭方修",
+                "value": 6125,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 6125,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 2,
+                "name": "呂學樟",
+                "baselineName": "呂學樟",
+                "value": 12839,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 12839,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 3,
+                "name": "蔡仁堅",
+                "baselineName": "蔡仁堅",
+                "value": 17137,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 17137,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 4,
+                "name": "張一熙",
+                "baselineName": "張一熙",
+                "value": 19510,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 19510,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 5,
+                "name": "任富勇",
+                "baselineName": "任富勇",
+                "value": 7347,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 7347,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "number": 6,
+                "name": "謝治",
+                "baselineName": "謝治",
+                "value": 2333,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced",
+                "acceptedValue": 2333,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 1,
+                "name": "郭方修",
+                "baselineName": "郭方修",
+                "value": 6835,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 6839,
+                "decision": "same-publication-prose-reconciles-city-total"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 2,
+                "name": "呂學樟",
+                "baselineName": "呂學樟",
+                "value": 4031,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 4031,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 3,
+                "name": "蔡仁堅",
+                "baselineName": "蔡仁堅",
+                "value": 16328,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 16328,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 4,
+                "name": "張一熙",
+                "baselineName": "張一熙",
+                "value": 14035,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 14035,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 5,
+                "name": "任富勇",
+                "baselineName": "任富勇",
+                "value": 6999,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 6999,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "number": 6,
+                "name": "謝治",
+                "baselineName": "謝治",
+                "value": 1336,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict",
+                "acceptedValue": 1336,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 1,
+                "name": "郭方修",
+                "baselineName": "郭方修",
+                "value": 3265,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 3269,
+                "decision": "same-publication-prose-reconciles-city-total"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 2,
+                "name": "呂學樟",
+                "baselineName": "呂學樟",
+                "value": 1525,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 1525,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 3,
+                "name": "蔡仁堅",
+                "baselineName": "蔡仁堅",
+                "value": 6844,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 6844,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 4,
+                "name": "張一熙",
+                "baselineName": "張一熙",
+                "value": 2730,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 2730,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 5,
+                "name": "任富勇",
+                "baselineName": "任富勇",
+                "value": 5792,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 5792,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "number": 6,
+                "name": "謝治",
+                "baselineName": "謝治",
+                "value": 474,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts",
+                "acceptedValue": 474,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "number": 1,
+                "name": "張有德",
+                "baselineName": "張有德",
+                "value": 5,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 5,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "number": 2,
+                "name": "林榮輝",
+                "baselineName": "林榮輝",
+                "value": 31,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 31,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "number": 3,
+                "name": "林正二",
+                "baselineName": "林正二",
+                "value": 15,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 15,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "number": 4,
+                "name": "林忠信",
+                "baselineName": "林忠信",
+                "value": 8,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 8,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "number": 1,
+                "name": "江吉明",
+                "baselineName": "江吉明",
+                "value": 13,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 13,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "number": 2,
+                "name": "孔欽海",
+                "baselineName": "孔欽海",
+                "value": 7,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 7,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "number": 3,
+                "name": "翁文德",
+                "baselineName": "翁文德",
+                "value": 33,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 33,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "number": 4,
+                "name": "謝正福",
+                "baselineName": "謝正福",
+                "value": 5,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 5,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "number": 5,
+                "name": "陳正德",
+                "baselineName": "陳正德",
+                "value": 10,
+                "page": 846,
+                "table": "4-7",
+                "status": "add_balanced",
+                "acceptedValue": 10,
+                "decision": "transcribed-secondary"
+              }
+            ],
+            "statistics": [
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "field": "registered_voters",
+                "value": 100028,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "field": "ballots_cast",
+                "value": 66440,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "field": "valid_votes",
+                "value": 65291,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "東區",
+                "field": "invalid_votes",
+                "value": 1149,
+                "page": 845,
+                "table": "4-5",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "field": "registered_voters",
+                "value": 76477,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "field": "ballots_cast",
+                "value": 50487,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "field": "valid_votes",
+                "value": 49568,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "北區",
+                "field": "invalid_votes",
+                "value": 919,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_subtotal_conflict"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "field": "registered_voters",
+                "value": 31281,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "field": "ballots_cast",
+                "value": 21037,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts"
+              },
+              {
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "field": "invalid_votes",
+                "value": 403,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "field": "registered_voters",
+                "value": 180,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "field": "ballots_cast",
+                "value": 62,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "field": "valid_votes",
+                "value": 59,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "plains",
+                "town": "",
+                "field": "invalid_votes",
+                "value": 3,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "field": "registered_voters",
+                "value": 185,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "field": "ballots_cast",
+                "value": 70,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "field": "valid_votes",
+                "value": 68,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              },
+              {
+                "year": 1991,
+                "ballot": "mountain",
+                "town": "",
+                "field": "invalid_votes",
+                "value": 2,
+                "page": 845,
+                "table": "4-6",
+                "status": "add_balanced"
+              }
+            ],
+            "held": [
+              {
+                "kind": "statistic",
+                "year": 1991,
+                "ballot": "regional",
+                "town": "香山區",
+                "field": "valid_votes",
+                "value": 20643,
+                "page": 845,
+                "table": "4-5",
+                "status": "hold_candidate_and_ballot_subtotal_conflicts"
+              }
+            ],
+            "resolvedVariants": []
+          }
+        },
+        {
+          "year": 1996,
+          "keys": [
+            "status",
+            "votes",
+            "statistics",
+            "held",
+            "resolvedVariants"
+          ],
+          "votes": 12,
+          "stats": 8,
+          "metrics": [
+            {
+              "group": "geography",
+              "label": "新竹市地方候选票（市志转录待原表）",
+              "complete": 12,
+              "total": 12
+            },
+            {
+              "group": "statistics",
+              "label": "新竹市地方统计（市志转录待原表）",
+              "complete": 8,
+              "total": 8
+            }
+          ],
+          "actualHold": [],
+          "q": {
+            "status": "local-gazetteer-transcription-original-return-pending",
+            "votes": [
+              {
+                "kind": "vote",
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 1,
+                "name": "林益陸",
+                "baselineName": "林益陸",
+                "value": 77,
+                "page": 851,
+                "table": "4-13",
+                "status": "secondary-reporting-identity-resolved",
+                "originalName": "林益隆",
+                "acceptedValue": 77,
+                "decision": "按当届公报唯一号次及完整名单裁定姓名归属",
+                "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 2,
+                "name": "吳文明",
+                "baselineName": "吳文明",
+                "value": 30,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 30,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 3,
+                "name": "華阿水",
+                "baselineName": "華阿水",
+                "value": 25,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 25,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 4,
+                "name": "李繼生",
+                "baselineName": "李繼生",
+                "value": 15,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 15,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 5,
+                "name": "馮寶成",
+                "baselineName": "馮寶成",
+                "value": 9,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 9,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 1,
+                "name": "廖國棟",
+                "baselineName": "廖國棟",
+                "value": 55,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 55,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 2,
+                "name": "胡大衛",
+                "baselineName": "胡大衛",
+                "value": 12,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 12,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 3,
+                "name": "林忠信",
+                "baselineName": "林忠信",
+                "value": 22,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 22,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 4,
+                "name": "張政治",
+                "baselineName": "張政治",
+                "value": 10,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 10,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 5,
+                "name": "李金利",
+                "baselineName": "李金利",
+                "value": 10,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 10,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 6,
+                "name": "謝中光",
+                "baselineName": "謝中光",
+                "value": 1,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 1,
+                "decision": "transcribed-secondary"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "number": 7,
+                "name": "楊仁煌",
+                "baselineName": "楊仁煌",
+                "value": 50,
+                "page": 851,
+                "table": "4-13",
+                "status": "add_reporting_votes_without_printed_valid_ballot_total",
+                "acceptedValue": 50,
+                "decision": "transcribed-secondary"
+              }
+            ],
+            "statistics": [
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "東區",
+                "field": "registered_voters",
+                "value": 58,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "北區",
+                "field": "registered_voters",
+                "value": 119,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "香山區",
+                "field": "registered_voters",
+                "value": 90,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "plains",
+                "town": "",
+                "field": "registered_voters",
+                "value": 267,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "東區",
+                "field": "registered_voters",
+                "value": 121,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "北區",
+                "field": "registered_voters",
+                "value": 76,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "香山區",
+                "field": "registered_voters",
+                "value": 75,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              },
+              {
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "field": "registered_voters",
+                "value": 272,
+                "page": 851,
+                "table": "4-12",
+                "status": "add_registered_only"
+              }
+            ],
+            "held": [],
+            "resolvedVariants": [
+              {
+                "kind": "vote",
+                "year": 1996,
+                "ballot": "mountain",
+                "town": "",
+                "number": 1,
+                "name": "林益隆",
+                "baselineName": "林益陸",
+                "value": 77,
+                "page": 851,
+                "table": "4-13",
+                "status": "hold_name_variant",
+                "adoptedName": "林益陸",
+                "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json"
+              }
+            ]
+          }
+        }
+      ],
+      "remainingTasks": [
+        {
+          "taskId": "9c43e022004b6ad99dc6bd03",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "town_returns",
+          "name": "",
+          "field": "town_returns",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "区域乡镇投票数据：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P2",
+          "research": {
+            "checkedAt": "2026-12-09",
+            "state": "unresolved",
+            "checkedSources": [
+              {
+                "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+                "locator": "市志印843–846、851页；研究PR #99",
+                "access": "馆藏入口可读，扫描未能重取",
+                "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json"
+              }
+            ],
+            "decision": "已接入地方志转录及闭合校验，正式原表和冲突仍待核；不关闭。",
+            "acceptance": "取得当届原始实录，逐项核对并解决异文。"
+          },
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "a498eb7bd81311db8a3d8bb0",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "turnout",
+          "name": "",
+          "field": "turnout",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "区域选区投票统计：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P2",
+          "research": {
+            "checkedAt": "2026-12-09",
+            "state": "unresolved",
+            "checkedSources": [
+              {
+                "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+                "locator": "市志印843–846、851页；研究PR #99",
+                "access": "馆藏入口可读，扫描未能重取",
+                "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json"
+              }
+            ],
+            "decision": "已接入地方志转录及闭合校验，正式原表和冲突仍待核；不关闭。",
+            "acceptance": "取得当届原始实录，逐项核对并解决异文。"
+          },
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "03ef015e0bd49bed19a83dfb",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "246744f3e639d74f6ae6968f",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "independent_roster",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "区域选区独立原件（非二手暂存）：0 / 1；专项统计及来源核查，不等同缺失候选人数。",
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "31122355a2258845be0db2f7",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a226a80eefb1c411eb5075ec",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "b40ba14fe991ed4282744106",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "direct_identity_review",
+          "name": "",
+          "field": "direct_identity_review",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "区域候选人姓名、号次、推荐、性别、现任及当选逐项原件核验：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "cb8dc9325cffbf37659a93ac",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "fd01285c781a63f1c07d9ad3",
+          "year": 1991,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "candidate_results",
+          "name": "",
+          "field": "candidate_results",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json"
+          ],
+          "notes": [
+            "区域候选人完整票表：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-09",
+            "state": "unresolved",
+            "checkedSources": [
+              {
+                "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+                "locator": "市志印843–846、851页；研究PR #99",
+                "access": "馆藏入口可读，扫描未能重取",
+                "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json"
+              }
+            ],
+            "decision": "已接入地方志转录及闭合校验，正式原表和冲突仍待核；不关闭。",
+            "acceptance": "取得当届原始实录，逐项核对并解决异文。"
+          },
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "2f45a9f884ed640910d1952e",
+          "year": 1996,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "historical_boundary",
+          "name": "",
+          "field": "historical_boundary",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+          ],
+          "notes": [
+            "当届原始选区边界：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "644bc60c766daf31f667b6bb",
+          "year": 1996,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "source_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "依当届原件独立核实；已收录、暂存和已核实分别记录。",
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": {
+            "checkedAt": "2026-12-07",
+            "state": "unresolved",
+            "researchPRs": [
+              287
+            ],
+            "checkedSources": [
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/02%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "eaefd4e89a1bed2767d657f4add168badda77ae1d58ec41c3bd54feb91cbf331",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/03%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "87fb4d21b5ea741e83170e05dddcb30c2c4279042c9cb1cfb902a1e12822f874",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/05%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC5%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "08be41355d494d8c07abcd59d2e47b32f77feb75b0546402bb288fefd7c445f2",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              },
+              {
+                "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+                "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+                "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+                "access": "蛋卷原件转录；本轮按现行镜像逐键复核，未重取全部原件"
+              }
+            ],
+            "decision": "本轮仅登记名录证据，未扩大至正式票表、现任、历史边界或其他核验维度。",
+            "acceptance": "继续按原任务要求取得独立原件，不提前结案。"
+          },
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "ba6fbab6b2a4c85fa5168d60",
+          "year": 1996,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "geography_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "f6f5cde6a7e9384ae4f0a9b1",
+          "year": 1996,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "",
+          "name": "",
+          "field": "boundary_verification",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "reports/coverage-evidence-v2.json"
+          ],
+          "notes": [
+            "独立证据尚未通过；不等于原始票表缺失"
+          ],
+          "priority": "P3",
+          "research": null,
+          "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+        },
+        {
+          "taskId": "a4e7ff741a43d3615edbe991",
+          "year": 1996,
+          "office": "national-assembly",
+          "electorate": "",
+          "level": "county",
+          "county": "新竹市",
+          "district": "",
+          "recordId": "incumbent_at_election",
+          "name": "",
+          "field": "incumbent_at_election",
+          "auditStatus": "unverified",
+          "collectionState": "not_determined",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+          ],
+          "notes": [
+            "区域候选人现任（含逐人证据裁定）：2 / 9；专项统计及来源核查，不等同缺失候选人数。"
+          ],
+          "priority": "P4",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        }
+      ],
+      "holds": [
+        "香山原印有效20643与算术20634，不裁定",
+        "1996地方分区候选票、实投及无效未知",
+        "原始选务实录、当届法界未得"
+      ]
+    },
+    {
+      "number": 114,
+      "replay": "assemblyByElectionCoverage actual fixed input; Hualien original CSV 14 rows×7 actual formal fields =98 exact",
+      "records": [
+        {
+          "id": "1993-10-02|臺中縣|第三選舉區",
+          "sourceReview": "pending",
+          "verification": "official-winner-announcement-image-rechecked; partial-candidate-returns",
+          "statistics": {
+            "registered_voters": null,
+            "ballots_cast": null,
+            "valid_votes": null,
+            "invalid_votes": null
+          },
+          "candidates": [
+            {
+              "number": null,
+              "name": "蘇秀姃",
+              "party": "中國國民黨",
+              "gender": "女",
+              "incumbent": null,
+              "votes": 36278,
+              "elected": true
+            },
+            {
+              "number": null,
+              "name": "周家齊",
+              "party": "民主進步黨",
+              "gender": "男",
+              "incumbent": null,
+              "votes": 34566,
+              "elected": true
+            }
+          ],
+          "townVotes": null,
+          "rosterComplete": false
+        },
+        {
+          "id": "1998-04-25|新竹市|新竹市選舉區",
+          "sourceReview": "pending",
+          "verification": "official-votes-and-winners; other-fields-secondary",
+          "statistics": {
+            "registered_voters": 234589,
+            "ballots_cast": 35240,
+            "valid_votes": 34525,
+            "invalid_votes": 715
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "李榮勝",
+              "party": "中國國民黨",
+              "votes": 22363,
+              "elected": true,
+              "gender": null,
+              "incumbent": null
+            },
+            {
+              "number": 2,
+              "name": "魏秀珍",
+              "party": "民主進步黨",
+              "votes": 12162,
+              "elected": true,
+              "gender": "女",
+              "incumbent": null,
+              "genderEvidence": {
+                "method": "cross-election documented gender and corroborated identity; not original by-election registration",
+                "source": "https://web.cec.gov.tw/api/file/3abd1248-569e-49f5-ba9b-455ad77fea4d.pdf#page=1",
+                "report": "sources/history-expansion/research/1998-1999-assembly-byelection-gender-followup/evidence.json",
+                "references": [
+                  {
+                    "id": "2005-council:新竹市:regional:第2选举区:5",
+                    "blob": "4c86be7e87201f5334503a177874580bc9040bc5",
+                    "gender": "女",
+                    "file": "assets/history-local-2005.json"
+                  },
+                  {
+                    "id": "2009-council:新竹市:regional:第2选举区:5",
+                    "blob": "6a21144cf2028bcea8183e9e75f920e99cc189c3",
+                    "gender": "女",
+                    "file": "assets/history-local-2009.json"
+                  }
+                ],
+                "corroboration": [
+                  "https://www.dpp.org.tw/content_print/media/3849",
+                  "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf"
+                ]
+              }
+            }
+          ],
+          "townVotes": null,
+          "officialReturnEvidence": {
+            "status": "primary-original-independent-replay-verified",
+            "researchPR": 502,
+            "evidenceReport": "sources/history-expansion/research/20261208-hsinchu-city-1998-na-by-election-official/evidence.json",
+            "source": {
+              "landingUrl": "https://web.cec.gov.tw/central/article/17480",
+              "pdfUrl": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+              "meeting": 242,
+              "meetingDate": "1998-04-30",
+              "pdfPages": [
+                1,
+                3,
+                4,
+                5
+              ],
+              "printedPages": [
+                37,
+                39,
+                40,
+                41
+              ],
+              "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+              "bytes": 340537,
+              "locator": "甲第三项第一组选举概况；乙第三案审定当选人；第四案通过公告稿",
+              "method": "直接取得中选会附件，文字提取并对读印刷第37、40页原图"
+            },
+            "directStatistics": {
+              "registered_voters": 234589,
+              "ballots_cast": 35240,
+              "turnout_percent_printed": 15.02
+            },
+            "calculatedStatistics": {
+              "valid_votes": {
+                "value": 34525,
+                "rule": "全部两名候选人票数相加"
+              },
+              "invalid_votes": {
+                "value": 715,
+                "rule": "实投人数减全部候选人票数合计"
+              }
+            },
+            "candidateCount": 2,
+            "winnerCount": 2,
+            "minimumVotesToWin": 11730,
+            "candidateResults": [
+              {
+                "name": "李榮勝",
+                "votes": 22363,
+                "elected": true
+              },
+              {
+                "name": "魏秀珍",
+                "votes": 12162,
+                "elected": true
+              }
+            ],
+            "remaining": [
+              "ballot_number",
+              "party",
+              "gender",
+              "incumbent",
+              "townVotes"
+            ],
+            "reviewNotes": "主聊天逐人及四项统计对账通过；官方附件及发布入口本轮访问失败，原件页图与指纹沿用蛋卷研究；不提升公开完整度或修改正式核验状态。"
+          }
+        }
+      ],
+      "hualien": {
+        "id": "by:legislative:2010-02-27:花蓮县:all",
+        "townFields": 91,
+        "countyFields": 7,
+        "issuedNotCastNotBallots": 1,
+        "townCount": 13
+      },
+      "remainingArchiveScopes": [
+        "1993-10-02|臺中縣|第三選舉區:complete_roster_and_ballots",
+        "1993-10-02|臺中縣|第三選舉區:four_statistics",
+        "1993-10-02|臺中縣|第三選舉區:town_votes_and_identity",
+        "1998-04-25|新竹市|新竹市選舉區:gender_li",
+        "1998-04-25|新竹市|新竹市選舉區:incumbency",
+        "1998-04-25|新竹市|新竹市選舉區:nomination_number_town_source"
+      ],
+      "note": "专项代表补选不在101主补选库分母，以上是明确专项残留标识，不冒充任务库ID；2010花莲正式主补选13乡数据已有，本轮未核村里映射。"
+    }
+  ],
+  "excludedPRs": [
+    {
+      "number": 289,
+      "reason": "两官方性别原件有冲突"
+    },
+    {
+      "number": 196,
+      "reason": "未完成原交付，不复用澎湖窄范围"
+    }
+  ]
+}
