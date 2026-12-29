@@ -1,0 +1,1116 @@
+{
+  "schemaVersion": 1,
+  "mode": "narrow-prior-actual-adoption-only",
+  "baselineMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+  "sourcePRs": [
+    {
+      "number": 465,
+      "head": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
+      "githubState": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-1994-kinhu-mayoral-tenure.md",
+          "head": "56a6078e7b6bb43cd80b344cfd0ce717d4aee64a",
+          "main": "56a6078e7b6bb43cd80b344cfd0ce717d4aee64a",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json",
+          "head": "df4f2abd262012fa3f9b178098e50e169367edc6",
+          "main": "df4f2abd262012fa3f9b178098e50e169367edc6",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/verify.py",
+          "head": "5003bdb9446a72e5e4490b7469be8ef80b9fe10a",
+          "main": "5003bdb9446a72e5e4490b7469be8ef80b9fe10a",
+          "exact": true
+        }
+      ],
+      "remaining": [
+        {
+          "key": "344744717b328defdd759766",
+          "field": "independent_roster",
+          "county": "金门县",
+          "scope": ""
+        },
+        {
+          "key": "6deb62e060a07215de384f9d",
+          "field": "geography_verification",
+          "county": "金门县",
+          "scope": ""
+        },
+        {
+          "key": "8e4a5c878a45a4802ab8247c",
+          "field": "boundary_verification",
+          "county": "金门县",
+          "scope": ""
+        },
+        {
+          "key": "c77f9c1981b758baea13dac1",
+          "field": "source_verification",
+          "county": "金门县",
+          "scope": ""
+        }
+      ]
+    },
+    {
+      "number": 472,
+      "head": "f5f5731225df3bc7d315bedbb370ed682f304f01",
+      "githubState": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-1992-lugu-township-by-election.md",
+          "head": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5",
+          "main": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/check.py",
+          "head": "478319bafc7545fd90227c4a45703366ae3cc8bc",
+          "main": "478319bafc7545fd90227c4a45703366ae3cc8bc",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+          "head": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+          "main": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+          "exact": true
+        }
+      ],
+      "remaining": [
+        {
+          "key": "by:township:1992-10-03:南投县:鹿谷鄉#tickets",
+          "field": "tickets",
+          "county": "南投县",
+          "scope": "鹿谷鄉"
+        },
+        {
+          "key": "village:by:township:1992-10-03:南投县:鹿谷鄉",
+          "field": [
+            "actual_scope",
+            "election_date_roster",
+            "original_returns",
+            "statistics",
+            "boundary",
+            "mapping"
+          ],
+          "county": "南投县",
+          "scope": "鹿谷鄉"
+        }
+      ]
+    },
+    {
+      "number": 487,
+      "head": "d9192f574956c6fa01e3f289be9f1ff33b1f303c",
+      "githubState": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-1994-yunlin-dongshi-taixi.md",
+          "head": "9d14ff281148e0b111947a222592e7d0b7c9db26",
+          "main": "9d14ff281148e0b111947a222592e7d0b7c9db26",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json",
+          "head": "0239c4aa589ccb6e71bff99badb642a9bc4019ef",
+          "main": "0239c4aa589ccb6e71bff99badb642a9bc4019ef",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/profiles.csv",
+          "head": "e29c27259237e68e6d35bc72b304021631e1f60f",
+          "main": "e29c27259237e68e6d35bc72b304021631e1f60f",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/verify.py",
+          "head": "d01ee5da7519790579cd5b97edc9238eb0655f07",
+          "main": "d01ee5da7519790579cd5b97edc9238eb0655f07",
+          "exact": true
+        }
+      ],
+      "remaining": [
+        {
+          "key": "15bda1120672d544a638b6db",
+          "field": "independent_roster",
+          "county": "云林县",
+          "scope": ""
+        },
+        {
+          "key": "75c5c0c228283c90cc361a36",
+          "field": "geography_verification",
+          "county": "云林县",
+          "scope": ""
+        },
+        {
+          "key": "7ef0d1bc8b359e6b816f2610",
+          "field": "boundary_verification",
+          "county": "云林县",
+          "scope": ""
+        },
+        {
+          "key": "c0153c09a3388b6b1f99fcfd",
+          "field": "source_verification",
+          "county": "云林县",
+          "scope": ""
+        }
+      ]
+    },
+    {
+      "number": 533,
+      "head": "a3a24cde706c8a22bfca6a178805b5466f617efa",
+      "githubState": "closed",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "head": "608729707d5082508361881690826094b25cfd4c",
+          "main": "608729707d5082508361881690826094b25cfd4c",
+          "exact": true
+        }
+      ],
+      "remaining": [
+        {
+          "key": "0afc667afd41f2e4c6e2365f",
+          "field": "reserved_seats_plains",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "0de9847ee395deed46d17a0f",
+          "field": "reserved_seats_original_notice",
+          "county": "澎湖县",
+          "scope": ""
+        },
+        {
+          "key": "137bd921cd92d9c7215a7398",
+          "field": "reserved_seats_original_notice",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "1463e02a992df143981f2077",
+          "field": "reserved_seats_mountain",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "28e9d9deb2828c92c6d1d566",
+          "field": "reserved_seats_original_notice",
+          "county": "基隆市",
+          "scope": ""
+        },
+        {
+          "key": "2ea696b263b88a9a97f723a8",
+          "field": "reserved_seats_original_notice",
+          "county": "原台南市",
+          "scope": ""
+        },
+        {
+          "key": "34968862a7a15c0df4a63fa1",
+          "field": "reserved_seats_original_notice",
+          "county": "新竹县",
+          "scope": ""
+        },
+        {
+          "key": "405db75e12e7033b0156b138",
+          "field": "reserved_seats_original_notice",
+          "county": "台东县",
+          "scope": ""
+        },
+        {
+          "key": "47122f6a40a98ca78b34eb7c",
+          "field": "reserved_seats_original_notice",
+          "county": "新竹市",
+          "scope": ""
+        },
+        {
+          "key": "ab3006d59951f652800b2496",
+          "field": "reserved_seats_original_notice",
+          "county": "嘉义县",
+          "scope": ""
+        },
+        {
+          "key": "aee13d7f184d181c0e2d7fc2",
+          "field": "reserved_seats_original_notice",
+          "county": "嘉义市",
+          "scope": ""
+        },
+        {
+          "key": "c4a8be92e1eeaa36ab38f882",
+          "field": "reserved_seats_original_notice",
+          "county": "宜兰县",
+          "scope": ""
+        },
+        {
+          "key": "cc62204cc656de0eaca424f3",
+          "field": "reserved_seats_original_notice",
+          "county": "南投县",
+          "scope": ""
+        },
+        {
+          "key": "d2391a5ff19a8c7473e4bf92",
+          "field": "reserved_seats_original_notice",
+          "county": "苗栗县",
+          "scope": ""
+        },
+        {
+          "key": "fb54eab95389de3831b5f0b7",
+          "field": "reserved_seats_original_notice",
+          "county": "花莲县",
+          "scope": ""
+        },
+        {
+          "key": "1ec587622dab17c0597456a8",
+          "field": "reserved_seats_original_notice",
+          "county": "台东县",
+          "scope": ""
+        },
+        {
+          "key": "4125bc4d53caa04087afd069",
+          "field": "reserved_seats_original_notice",
+          "county": "原高雄县",
+          "scope": ""
+        },
+        {
+          "key": "473853f89ac6d77311659451",
+          "field": "reserved_seats_original_notice",
+          "county": "基隆市",
+          "scope": ""
+        },
+        {
+          "key": "519ce780445e46f50586079b",
+          "field": "reserved_seats_original_notice",
+          "county": "新北市／台北县",
+          "scope": ""
+        },
+        {
+          "key": "563a3502c8561b6fbdc074c7",
+          "field": "reserved_seats_original_notice",
+          "county": "屏东县",
+          "scope": ""
+        },
+        {
+          "key": "5e234f7ac69d3ddd03ad438d",
+          "field": "reserved_seats_original_notice",
+          "county": "原台中市",
+          "scope": ""
+        },
+        {
+          "key": "6fa18d193a83e337651bb81a",
+          "field": "reserved_seats_original_notice",
+          "county": "原台南市",
+          "scope": ""
+        },
+        {
+          "key": "77f9d32b9ea79718cb8687b8",
+          "field": "reserved_seats_original_notice",
+          "county": "澎湖县",
+          "scope": ""
+        },
+        {
+          "key": "782158e7670a2e99f20b6ecc",
+          "field": "reserved_seats_original_notice",
+          "county": "宜兰县",
+          "scope": ""
+        },
+        {
+          "key": "7c9812b203907819b3cb8395",
+          "field": "reserved_seats_original_notice",
+          "county": "花莲县",
+          "scope": ""
+        },
+        {
+          "key": "809c2106c6d929cf5fa4dbb4",
+          "field": "reserved_seats_original_notice",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "81469cf0db691030a6955ba7",
+          "field": "reserved_seats_original_notice",
+          "county": "桃园市／桃园县",
+          "scope": ""
+        },
+        {
+          "key": "83acf30dabc29818fdfe4e07",
+          "field": "reserved_seats_original_notice",
+          "county": "原台南县",
+          "scope": ""
+        },
+        {
+          "key": "98c1f8e09c7a543450ce34ee",
+          "field": "reserved_seats_original_notice",
+          "county": "原台中县",
+          "scope": ""
+        },
+        {
+          "key": "9fbb27bf0b026703bf5d0c08",
+          "field": "reserved_seats_original_notice",
+          "county": "彰化县",
+          "scope": ""
+        },
+        {
+          "key": "a0d0be015936357cf61eabaf",
+          "field": "reserved_seats_plains",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "a63819485bbd44c04c06689b",
+          "field": "reserved_seats_original_notice",
+          "county": "苗栗县",
+          "scope": ""
+        },
+        {
+          "key": "a6c7086f8456f0908a4b0f1f",
+          "field": "reserved_seats_original_notice",
+          "county": "南投县",
+          "scope": ""
+        },
+        {
+          "key": "a897efe9f28320a285e9eff6",
+          "field": "reserved_seats_original_notice",
+          "county": "云林县",
+          "scope": ""
+        },
+        {
+          "key": "aed0a99ce702d0d3846ab8da",
+          "field": "reserved_seats_original_notice",
+          "county": "嘉义市",
+          "scope": ""
+        },
+        {
+          "key": "bcd947f750022da3b0c9beb3",
+          "field": "reserved_seats_original_notice",
+          "county": "嘉义县",
+          "scope": ""
+        },
+        {
+          "key": "caebbd35c4b0cb7b05f334b0",
+          "field": "reserved_seats_mountain",
+          "county": "全部地区",
+          "scope": ""
+        },
+        {
+          "key": "f447278a156c745cc7d8b550",
+          "field": "reserved_seats_original_notice",
+          "county": "新竹市",
+          "scope": ""
+        },
+        {
+          "key": "f46e39c76c7dbae05579d2c2",
+          "field": "reserved_seats_original_notice",
+          "county": "新竹县",
+          "scope": ""
+        },
+        {
+          "key": "early|1989|council|原高雄市|statutory_women_reserved_seats",
+          "field": "statutory_women_reserved_seats",
+          "county": "原高雄市",
+          "scope": ""
+        }
+      ]
+    },
+    {
+      "number": 573,
+      "head": "e72f873c2525dc08558631b6206c3902d06e633a",
+      "githubState": "closed",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261209-mayor-1989-name-variants.md",
+          "head": "56a8874953be95bc4810c0bb5d57f4e1376a0152",
+          "main": "56a8874953be95bc4810c0bb5d57f4e1376a0152",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+          "head": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+          "main": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+          "exact": true
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/verify.py",
+          "head": "e0ac14f9d62f62156ad4d19c2100a90f063d6b57",
+          "main": "e0ac14f9d62f62156ad4d19c2100a90f063d6b57",
+          "exact": true
+        }
+      ],
+      "remaining": [
+        {
+          "key": "458138d41107466d1cc13e5c",
+          "field": "source_verification",
+          "county": "新竹市",
+          "scope": ""
+        },
+        {
+          "key": "4d1aee7a06c8a75f8c26a350",
+          "field": "independent_roster",
+          "county": "原台南县",
+          "scope": ""
+        },
+        {
+          "key": "6d48be66114f575dc4dedfa0",
+          "field": "boundary_verification",
+          "county": "原台南县",
+          "scope": ""
+        },
+        {
+          "key": "84be3f256bfa8e33cf1e31f2",
+          "field": "geography_verification",
+          "county": "新竹市",
+          "scope": ""
+        },
+        {
+          "key": "c14fdbab6b60d48e6ef7743b",
+          "field": "boundary_verification",
+          "county": "新竹市",
+          "scope": ""
+        },
+        {
+          "key": "d446d2b80d4684df8684341a",
+          "field": "source_verification",
+          "county": "原台南县",
+          "scope": ""
+        },
+        {
+          "key": "fb9159e1b556736009cbb995",
+          "field": "geography_verification",
+          "county": "原台南县",
+          "scope": ""
+        }
+      ]
+    }
+  ],
+  "originalExternalReplay": [
+    {
+      "pr": 465,
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 465,
+      "url": "https://ws.kinmen.gov.tw/001/Upload/336/ebook/ebook_206499//pdf/full.pdf",
+      "sha256": "07e9bab3fb954277db9880cde2d50142b537b30a9bda308ca47e7d0436b6006d",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 465,
+      "url": "https://kinhu.kinmen.gov.tw/cp.aspx?Create=1&n=C4535D8A265F96AD",
+      "sha256": "5c4c728ee549f3cba207eb3e92f7de8945adb837ced24b30a372dc33c4b7c16a",
+      "verified": false,
+      "status": 503
+    },
+    {
+      "pr": 465,
+      "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "sha256": "03a3437128bafff70a70d3dc02dd053f6ac4b80695d5b84534c1f015142c3583",
+      "verified": false,
+      "status": 503
+    },
+    {
+      "pr": 487,
+      "url": "https://ws.yunlin.gov.tw/001/Upload/510/relfile/14630/281524/07b2cd27-f12e-4e9a-9254-8c8304fc61fd.pdf",
+      "sha256": "5609ec4fd1a7ceb7093c2e91cbbfa6b0cdf24aeef0273b29c88bd70b7dce510c",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 487,
+      "url": "https://ws.yunlin.gov.tw/001/Upload/501/relfile/22030/572329/0dcf62a1-867d-4e81-b596-805cc8d520f7.pdf",
+      "sha256": "955dee726212e2ca636b128eab5a610645b2fad51526592df89d9e6724546731",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 472,
+      "url": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+      "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 533,
+      "url": "https://cpsr.brubecker.com/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBZFE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b2f8e1f81b898cf0d60d8b0373a3992f8bcc292c/vol.17%20p.87-p.128%20%E5%BC%B5%E4%B8%96%E8%B3%A2-%E7%AB%B6%E9%81%B8%E7%B6%93%E8%B2%BB%E5%85%AC%E8%B2%BB%E8%A3%9C%E5%8A%A9%E4%B9%8B%E7%A0%94%E7%A9%B6.pdf",
+      "sha256": "8b16eca386fa013f2d3e06fa6d4a6801953ddeb2bef4725fb3a603c2b260a0dc",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 533,
+      "url": "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401056107.pdf",
+      "sha256": "c2aa3f72e2ec4d78a3ccdb51bc697748cb40d278a115d94a1cc1cfcee03ddd09",
+      "verified": false,
+      "status": 503
+    },
+    {
+      "pr": 573,
+      "url": "https://web.cec.gov.tw/api/file/a361d0db-46e6-42c4-ac7b-a1df5c5967da.pdf",
+      "sha256": "99b898a616bb4603e2366f08461a0ff47a83a05864f1b23f966dc3a32996b5bd",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 573,
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+      "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+      "verified": true,
+      "status": 200
+    },
+    {
+      "pr": 573,
+      "url": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf",
+      "sha256": "92d4070818644b538783b9a48f6c49df4fee0757a694dcfd10ef32cf959733b6",
+      "verified": true,
+      "status": 200
+    }
+  ],
+  "actualLiveFiles": [
+    {
+      "path": "assets/history-local-1994.json",
+      "blob": "41960b454cea19a88e44326d0690c8b8212ad149",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1994.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "assets/history-local-1998.json",
+      "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1998.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "assets/history-by-elections.json",
+      "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-by-elections.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-local.js",
+      "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-local.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-by-election-core.js",
+      "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-by-election-core.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "1780e9b48e5415bc639c08ebd9e8474fee445f17",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-coverage.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json",
+      "blob": "df4f2abd262012fa3f9b178098e50e169367edc6",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+      "blob": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json",
+      "blob": "0239c4aa589ccb6e71bff99badb642a9bc4019ef",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+      "blob": "608729707d5082508361881690826094b25cfd4c",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+      "blob": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+      "blob": "03201094735275203fc75d92bd50715240f3b6bf",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/mayor-1989-secondary-staging.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+      "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-provincial-council.js",
+      "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-provincial-council.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-early-seat-map.js",
+      "blob": "734f1ee9c53e7528aa6f3483f657d1d7cc8f3a29",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-early-seat-map.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "assets/history-provincial-council-1994.json",
+      "blob": "ce812580a7159b099febee68f69bae2105071320",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "assets/history-provincial-council-1994-adjudications.json",
+      "blob": "0a815a302ceafc02d49329d549a1893eff8b6305",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-provincial-council-1994-adjudications.json",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-query-cache.js",
+      "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-query-cache.js",
+      "mainAndLiveByteExact": true
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "0919604b004670f8798596649da9ead233511869",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-loader.js",
+      "mainAndLiveByteExact": true
+    }
+  ],
+  "runtime": {
+    "local1994": {
+      "calls": [
+        [
+          "assets/history-local-1994.json?v=20261126-municipal-roster-v20261224-qigu1994-v1-guiren-v2-penghu1994-v1-hsinchu1994-township-v1-yilan1994-township-v1-pingtung1994-township-v1-tainan1994-township-v1-taichung1994-township-v1-chiayi1994-township-v1-taoyuan1994-township-v2-taitung1994-township-v1-yunlin1994-township-v1-dongshi-single-candidate-v1",
+          "41960b454cea19a88e44326d0690c8b8212ad149"
+        ],
+        [
+          "assets/history-local-council-supplement.json?v=20261227-quota-provenance-v8&provenance=20261217-chiayi-2014-quota",
+          "72966e76bb558091e8b66207282441490ded1db7"
+        ]
+      ],
+      "k": [
+        {
+          "town": "金湖鎮",
+          "name": "蔡福祿",
+          "gender": "男",
+          "party_membership": "中國國民黨",
+          "votes": 3135,
+          "incumbent_at_election": false,
+          "incumbent_method": "historical_term_roster_crosscheck",
+          "previous_term_holder": "陳永財",
+          "incumbent_source_url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=130",
+          "incumbent_source_locator": "縣志大事志印336頁：83年1月29日當選，3月1日第六屆宣誓交接；第七屆亦於87年3月1日就職。公所歷屆表兩屆均早記一年，採實際選舉與交接順序。非逐日任免直證，未核另行代理任命。",
+          "incumbent_corroboration_url": "https://kinhu.kinmen.gov.tw/cp.aspx?Create=1&n=C4535D8A265F96AD",
+          "incumbent_evidence_report": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json"
+        }
+      ],
+      "y": [
+        {
+          "town": "東勢鄉",
+          "registered_voters": 13765,
+          "ballots_cast": 11316,
+          "valid_votes": 11134,
+          "invalid_votes": 182,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "林勝國",
+          "turnout_pct_as_printed": 82.21,
+          "recomputed_turnout_pct": 82.21
+        },
+        {
+          "town": "臺西鄉",
+          "registered_voters": 21269,
+          "ballots_cast": 17612,
+          "valid_votes": 17291,
+          "invalid_votes": 321,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "林金城",
+          "turnout_pct_as_printed": 82.81,
+          "recomputed_turnout_pct": 82.81
+        }
+      ]
+    },
+    "byElection1992Lugu": {
+      "q": {
+        "stats": [
+          {
+            "status": "official-retrospective-summary",
+            "electorate": 15181,
+            "ballots": 9709,
+            "valid": 9582,
+            "invalid": 127,
+            "reportedTurnoutPercent": 63.95,
+            "sources": [
+              "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
+            ],
+            "notes": "县级官方统计要览所载乡级四项完整，已复算票数等式；候选人总票待原始票表复核，不升级核心完整。 本轮原件重放完全一致，原四项值不变。",
+            "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+            "originalReplay": {
+              "method": "county-yearbook-result-original-member-replayed",
+              "source": "https://www.nantou.gov.tw/getfile.php?path=upload%2F100565_1.rar",
+              "archiveSHA256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+              "memberSHA256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+              "memberCRC32": "1bada754",
+              "sheet": "3-11-1",
+              "excelRow": 10,
+              "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+            }
+          }
+        ],
+        "complete": false,
+        "all": [],
+        "overview": {
+          "registeredVoters": 15181,
+          "ballotsCast": 9709,
+          "validVotes": 9582,
+          "invalidVotes": 127,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 63.954943679599495,
+          "candidateCount": null,
+          "electedCount": null
+        }
+      },
+      "valid": true,
+      "e": {
+        "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+        "office": "township",
+        "year": 1992,
+        "date": "1992-10-03",
+        "county": "南投县",
+        "district": "鹿谷鄉",
+        "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+        "catalogSourceType": "supplemental-official-return",
+        "resultSource": null,
+        "turnoutSource": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+        "townSource": null,
+        "sourceReview": "na",
+        "status": "missing",
+        "tickets": "pending",
+        "turnout": "pending",
+        "town": "na",
+        "partialRoster": {
+          "count": 1,
+          "expected": 4,
+          "complete": false,
+          "knownWinners": 1,
+          "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
+        },
+        "partialTurnout": true,
+        "towns": 0,
+        "number": {
+          "checked": 0,
+          "expected": 0
+        },
+        "gender": {
+          "checked": 0,
+          "expected": 0
+        },
+        "incumbent": {
+          "checked": 0,
+          "expected": 0
+        },
+        "party": {
+          "checked": 0,
+          "expected": 0
+        }
+      }
+    },
+    "provincial1989": {
+      "year": 1989,
+      "seen": [
+        {
+          "path": "config/election-data-requirements.json",
+          "sha": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "sha": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "sources/history-expansion/early-election-aggregate-staging.json",
+          "sha": "9694f9464f6c84f50b0b0ae9d2c87d2bf4a99984"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+          "sha": "8a41dc7187d710f27dec55678f71bf2bd5550d78"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-kaohsiung-1989-official.json",
+          "sha": "c8a2da92710ccf4f9c9d1d4923656a8aa6f69b35"
+        },
+        {
+          "path": "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json",
+          "sha": "8a82e5651d870d657fc940a32de7b75e860c4cd0"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json",
+          "sha": "869e37296aa0d5344b020dc7b3d6ead424e1dd7c"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+          "sha": "a15b905698f7956766415d243c9ed8b29359c5f5"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "sha": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-taipei-1989-official.json",
+          "sha": "982a3da7fc0ce38eec77575a20346f482e1bfbdb"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json",
+          "sha": "98ee71a875d5d96ee8100db203af1adfb2b74c59"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1990-taoyuan/evidence.json",
+          "sha": "aac24d929aa2fb58b2e4a9fc54c128b2aa90829f"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "sha": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "sha": "608729707d5082508361881690826094b25cfd4c"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "sha": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        }
+      ],
+      "quota": 21,
+      "sum": 9,
+      "metrics": [
+        {
+          "key": "reserved_seats_regional",
+          "label": "法定妇女保障名额及适用制度（regional）",
+          "complete": 21,
+          "total": 21,
+          "group": "statistics",
+          "auditField": "reserved_seats_regional",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_plains",
+          "label": "法定妇女保障名额及适用制度（plains）",
+          "complete": 0,
+          "total": 2,
+          "group": "statistics",
+          "auditField": "reserved_seats_plains",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_mountain",
+          "label": "法定妇女保障名额及适用制度（mountain）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_mountain",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "partial",
+          "group": "statistics",
+          "label": "区域妇保：初次公告原印数复核",
+          "complete": 9,
+          "total": 21
+        }
+      ]
+    },
+    "provincial1994": {
+      "year": 1994,
+      "seen": [
+        {
+          "path": "config/election-data-requirements.json",
+          "sha": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json",
+          "sha": "a15b905698f7956766415d243c9ed8b29359c5f5"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-1994-incumbency-review.json",
+          "sha": "2f925d8906f2ec29415ecf06571811561d37465c"
+        },
+        {
+          "path": "reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json",
+          "sha": "5754e2a8264e44cf510f7cb789ca853e856a6d33"
+        },
+        {
+          "path": "assets/history-provincial-council-1994.json",
+          "sha": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "sha": "0a815a302ceafc02d49329d549a1893eff8b6305"
+        },
+        {
+          "path": "assets/history-provincial-council-1994.json",
+          "sha": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "sha": "0a815a302ceafc02d49329d549a1893eff8b6305"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "sha": "d4912fe6ec21601abd14e56ee67800a117eef6e7"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1994-penghu-period-crosschecks/evidence.json",
+          "sha": "090e8893f69ab0eeb26b6700356cb1f1a0f5684c"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json",
+          "sha": "594250745800ca522adf286ca22e2d662b6136a0"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "sha": "608729707d5082508361881690826094b25cfd4c"
+        }
+      ],
+      "quota": 21,
+      "sum": 9,
+      "metrics": [
+        {
+          "key": "reserved_seats_regional",
+          "label": "法定妇女保障名额及适用制度（regional）",
+          "complete": 21,
+          "total": 21,
+          "group": "statistics",
+          "auditField": "reserved_seats_regional",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_plains",
+          "label": "法定妇女保障名额及适用制度（plains）",
+          "complete": 0,
+          "total": 2,
+          "group": "statistics",
+          "auditField": "reserved_seats_plains",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_mountain",
+          "label": "法定妇女保障名额及适用制度（mountain）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_mountain",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "区域妇保原公告独立核验",
+          "complete": 0,
+          "total": 21
+        }
+      ]
+    },
+    "kaohsiung1989": {
+      "office": "council",
+      "year": 1989,
+      "seen": [
+        {
+          "path": "sources/history-expansion/kaohsiung-city-1989-independent-roster.json",
+          "sha": "f5152772a3e160e598ab1214d5365304dfa0ed06"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "sha": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+          "sha": "f91fbda4070452b310257295bcb533721e11ddc5"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json",
+          "sha": "004876a18f6b1f18d5cf86c3eb6ec4903c79c37e"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "sha": "608729707d5082508361881690826094b25cfd4c"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "sha": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        }
+      ],
+      "rows": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "metrics": [
+        {
+          "key": "reserved_seats",
+          "auditField": "reserved_seats",
+          "group": "statistics",
+          "label": "原高雄市法定妇女保障名额（同期转录）",
+          "complete": 6,
+          "total": 6
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "partial",
+          "group": "statistics",
+          "label": "原高雄市妇保：初次公告原印数复核",
+          "complete": 5,
+          "total": 6
+        }
+      ]
+    },
+    "mayor1989Name": {
+      "c": {
+        "name": "李宗藩",
+        "votes": 234237,
+        "number": null,
+        "party": null,
+        "gender": null,
+        "incumbent": null,
+        "elected": null,
+        "prior_name": "李宗潘",
+        "source_review": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json"
+      },
+      "conflictRemoved": 1
+    }
+  },
+  "netNewVotes": 0,
+  "netNewStatistics": 0,
+  "netNewFields": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "priorAdoptionScopeCount": 5,
+  "retainedTaskKeysUnique": 57,
+  "limitations": [
+    "#465: two independent gazette PDF originals exact; two township municipal HTML sources currently HTTP503, retain contradictory term dates and no acting appointment evidence. Existing prior vote count is not newly attributed to this PR.",
+    "#472: archive bytes exact; earlier proven member SHA/CRC remains production pinned; no independent fresh member extraction in this round, candidate roster still incomplete and official signed notice not found.",
+    "#487: two yearbooks exact; eight 1994 stats only as already formally published, prior 1990 winners excluded from adoption claim.",
+    "#533: 1989 explicit scholarly source bytes exact, no signed original from this PR. 1994 derivation actually loaded, independent source PDF retry HTTP503; no new validation or original-notice claim for that subset, all relevant pending original/nonregional tasks retained. Nine province and five Kaohsiung original-positive proofs from separate #175 already adopted, never attributed to #533. No manufactured zeros.",
+    "#573: 1989 Tainan one name exact runtime, 234237 votes unchanged; Hsinchu conflicting prior variant not attributed as resolved by #573, own independent formal proof separate."
+  ]
+}

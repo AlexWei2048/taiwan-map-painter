@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+  "receipts": [
+    {
+      "number": 465,
+      "head": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-465-exact-adoption",
+      "reviewedAtMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "344744717b328defdd759766",
+        "6deb62e060a07215de384f9d",
+        "8e4a5c878a45a4802ab8247c",
+        "c77f9c1981b758baea13dac1"
+      ],
+      "remaining": [
+        "344744717b328defdd759766",
+        "6deb62e060a07215de384f9d",
+        "8e4a5c878a45a4802ab8247c",
+        "c77f9c1981b758baea13dac1"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "0919604b004670f8798596649da9ead233511869"
+        },
+        {
+          "path": "reports/research-handoffs/20261208-1994-kinhu-mayoral-tenure.md",
+          "kind": "audit",
+          "blob": "56a6078e7b6bb43cd80b344cfd0ce717d4aee64a"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/evidence.json",
+          "kind": "evidence",
+          "blob": "df4f2abd262012fa3f9b178098e50e169367edc6"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/verify.py",
+          "kind": "evidence",
+          "blob": "5003bdb9446a72e5e4490b7469be8ef80b9fe10a"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+          "kind": "audit",
+          "blob": "b49abe98eb61b600df15e797f4502a5ae15c8052"
+        }
+      ],
+      "review": {
+        "scope": "1994 金湖镇蔡福祿3135既有票，县志实际交接支持投票日非现任，仅已采用身份范围",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+        "actualPagesRun": 52487175294,
+        "actualLiveVerifyRun": 52487178256,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 4,
+        "proofPath": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+        "releasePending": true
+      },
+      "exclusions": [
+        "仅核实际已有采用范围，非新入库增量，不据此关闭或冻结。",
+        "#465: two independent gazette PDF originals exact; two township municipal HTML sources currently HTTP503, retain contradictory term dates and no acting appointment evidence. Existing prior vote count is not newly attributed to this PR."
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 472,
+      "head": "f5f5731225df3bc7d315bedbb370ed682f304f01",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-472-exact-adoption",
+      "reviewedAtMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:1992-10-03:南投县:鹿谷鄉#tickets",
+        "village:by:township:1992-10-03:南投县:鹿谷鄉"
+      ],
+      "remaining": [
+        "by:township:1992-10-03:南投县:鹿谷鄉#tickets",
+        "village:by:township:1992-10-03:南投县:鹿谷鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "production",
+          "blob": "538353c67e70e63df861da610cd8e65530e77cd0"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json",
+          "kind": "audit",
+          "blob": "fa3dd1d646a38a908748a2197ad5a2a349a5138c"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "0919604b004670f8798596649da9ead233511869"
+        },
+        {
+          "path": "reports/research-handoffs/20261208-1992-lugu-township-by-election.md",
+          "kind": "audit",
+          "blob": "ffab7bbe7f78ec98893b578dd95cecc18621c8e5"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/check.py",
+          "kind": "evidence",
+          "blob": "478319bafc7545fd90227c4a45703366ae3cc8bc"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
+          "kind": "evidence",
+          "blob": "4ebee0bc23a09317e952a3111d43ff05f2aa57f4"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+          "kind": "audit",
+          "blob": "b49abe98eb61b600df15e797f4502a5ae15c8052"
+        }
+      ],
+      "review": {
+        "scope": "1992-10-03鹿谷乡长补选四项统计及既有胜者林民政，部分名单和官方签章公告未完整",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+        "actualPagesRun": 52487175294,
+        "actualLiveVerifyRun": 52487178256,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 2,
+        "proofPath": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+        "releasePending": true
+      },
+      "exclusions": [
+        "仅核实际已有采用范围，非新入库增量，不据此关闭或冻结。",
+        "#472: archive bytes exact; earlier proven member SHA/CRC remains production pinned; no independent fresh member extraction in this round, candidate roster still incomplete and official signed notice not found."
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 487,
+      "head": "d9192f574956c6fa01e3f289be9f1ff33b1f303c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-487-exact-adoption",
+      "reviewedAtMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "15bda1120672d544a638b6db",
+        "75c5c0c228283c90cc361a36",
+        "7ef0d1bc8b359e6b816f2610",
+        "c0153c09a3388b6b1f99fcfd"
+      ],
+      "remaining": [
+        "15bda1120672d544a638b6db",
+        "75c5c0c228283c90cc361a36",
+        "7ef0d1bc8b359e6b816f2610",
+        "c0153c09a3388b6b1f99fcfd"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "41960b454cea19a88e44326d0690c8b8212ad149"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "0919604b004670f8798596649da9ead233511869"
+        },
+        {
+          "path": "reports/research-handoffs/1990-1994-yunlin-dongshi-taixi.md",
+          "kind": "audit",
+          "blob": "9d14ff281148e0b111947a222592e7d0b7c9db26"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json",
+          "kind": "evidence",
+          "blob": "0239c4aa589ccb6e71bff99badb642a9bc4019ef"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/profiles.csv",
+          "kind": "evidence",
+          "blob": "e29c27259237e68e6d35bc72b304021631e1f60f"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/verify.py",
+          "kind": "evidence",
+          "blob": "d01ee5da7519790579cd5b97edc9238eb0655f07"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+          "kind": "audit",
+          "blob": "b49abe98eb61b600df15e797f4502a5ae15c8052"
+        }
+      ],
+      "review": {
+        "scope": "1994云林县东势乡、台西乡四项统计各4条和已刊姓名、原票总和统计率",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+        "actualPagesRun": 52487175294,
+        "actualLiveVerifyRun": 52487178256,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 4,
+        "proofPath": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+        "releasePending": true
+      },
+      "exclusions": [
+        "仅核实际已有采用范围，非新入库增量，不据此关闭或冻结。",
+        "#487: two yearbooks exact; eight 1994 stats only as already formally published, prior 1990 winners excluded from adoption claim."
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 533,
+      "head": "a3a24cde706c8a22bfca6a178805b5466f617efa",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-533-exact-adoption",
+      "reviewedAtMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "0afc667afd41f2e4c6e2365f",
+        "0de9847ee395deed46d17a0f",
+        "137bd921cd92d9c7215a7398",
+        "1463e02a992df143981f2077",
+        "1ec587622dab17c0597456a8",
+        "28e9d9deb2828c92c6d1d566",
+        "2ea696b263b88a9a97f723a8",
+        "34968862a7a15c0df4a63fa1",
+        "405db75e12e7033b0156b138",
+        "4125bc4d53caa04087afd069",
+        "47122f6a40a98ca78b34eb7c",
+        "473853f89ac6d77311659451",
+        "519ce780445e46f50586079b",
+        "563a3502c8561b6fbdc074c7",
+        "5e234f7ac69d3ddd03ad438d",
+        "6fa18d193a83e337651bb81a",
+        "77f9d32b9ea79718cb8687b8",
+        "782158e7670a2e99f20b6ecc",
+        "7c9812b203907819b3cb8395",
+        "809c2106c6d929cf5fa4dbb4",
+        "81469cf0db691030a6955ba7",
+        "83acf30dabc29818fdfe4e07",
+        "98c1f8e09c7a543450ce34ee",
+        "9fbb27bf0b026703bf5d0c08",
+        "a0d0be015936357cf61eabaf",
+        "a63819485bbd44c04c06689b",
+        "a6c7086f8456f0908a4b0f1f",
+        "a897efe9f28320a285e9eff6",
+        "ab3006d59951f652800b2496",
+        "aed0a99ce702d0d3846ab8da",
+        "aee13d7f184d181c0e2d7fc2",
+        "bcd947f750022da3b0c9beb3",
+        "c4a8be92e1eeaa36ab38f882",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc62204cc656de0eaca424f3",
+        "d2391a5ff19a8c7473e4bf92",
+        "early|1989|council|原高雄市|statutory_women_reserved_seats",
+        "f447278a156c745cc7d8b550",
+        "f46e39c76c7dbae05579d2c2",
+        "fb54eab95389de3831b5f0b7"
+      ],
+      "remaining": [
+        "0afc667afd41f2e4c6e2365f",
+        "0de9847ee395deed46d17a0f",
+        "137bd921cd92d9c7215a7398",
+        "1463e02a992df143981f2077",
+        "1ec587622dab17c0597456a8",
+        "28e9d9deb2828c92c6d1d566",
+        "2ea696b263b88a9a97f723a8",
+        "34968862a7a15c0df4a63fa1",
+        "405db75e12e7033b0156b138",
+        "4125bc4d53caa04087afd069",
+        "47122f6a40a98ca78b34eb7c",
+        "473853f89ac6d77311659451",
+        "519ce780445e46f50586079b",
+        "563a3502c8561b6fbdc074c7",
+        "5e234f7ac69d3ddd03ad438d",
+        "6fa18d193a83e337651bb81a",
+        "77f9d32b9ea79718cb8687b8",
+        "782158e7670a2e99f20b6ecc",
+        "7c9812b203907819b3cb8395",
+        "809c2106c6d929cf5fa4dbb4",
+        "81469cf0db691030a6955ba7",
+        "83acf30dabc29818fdfe4e07",
+        "98c1f8e09c7a543450ce34ee",
+        "9fbb27bf0b026703bf5d0c08",
+        "a0d0be015936357cf61eabaf",
+        "a63819485bbd44c04c06689b",
+        "a6c7086f8456f0908a4b0f1f",
+        "a897efe9f28320a285e9eff6",
+        "ab3006d59951f652800b2496",
+        "aed0a99ce702d0d3846ab8da",
+        "aee13d7f184d181c0e2d7fc2",
+        "bcd947f750022da3b0c9beb3",
+        "c4a8be92e1eeaa36ab38f882",
+        "caebbd35c4b0cb7b05f334b0",
+        "cc62204cc656de0eaca424f3",
+        "d2391a5ff19a8c7473e4bf92",
+        "early|1989|council|原高雄市|statutory_women_reserved_seats",
+        "f447278a156c745cc7d8b550",
+        "f46e39c76c7dbae05579d2c2",
+        "fb54eab95389de3831b5f0b7"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "1780e9b48e5415bc639c08ebd9e8474fee445f17"
+        },
+        {
+          "path": "history-early-seat-map.js",
+          "kind": "runtime",
+          "blob": "734f1ee9c53e7528aa6f3483f657d1d7cc8f3a29"
+        },
+        {
+          "path": "history-provincial-council.js",
+          "kind": "runtime",
+          "blob": "bbfad7a4beb6d0b6b551a353a5e322c9317df988"
+        },
+        {
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "kind": "production",
+          "blob": "2e96280570e2bc5668f4046880888f58f6b409e0"
+        },
+        {
+          "path": "assets/history-provincial-council-1994.json",
+          "kind": "production",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "kind": "production",
+          "blob": "0a815a302ceafc02d49329d549a1893eff8b6305"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+          "kind": "evidence",
+          "blob": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
+          "kind": "evidence",
+          "blob": "f96c3f15bcc14c9b5ef968ee165cba81ed352ee8"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "0919604b004670f8798596649da9ead233511869"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+          "kind": "evidence",
+          "blob": "608729707d5082508361881690826094b25cfd4c"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+          "kind": "audit",
+          "blob": "b49abe98eb61b600df15e797f4502a5ae15c8052"
+        }
+      ],
+      "review": {
+        "scope": "1989省议区域21及原高雄市6妇保名额的既有同期转录实际运行；1994区域21仅既有法律/席次派生输出，比较文献原件本轮503，非新核法定原公告",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+        "actualPagesRun": 52487175294,
+        "actualLiveVerifyRun": 52487178256,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 40,
+        "proofPath": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+        "releasePending": true
+      },
+      "exclusions": [
+        "仅核实际已有采用范围，非新入库增量，不据此关闭或冻结。",
+        "#533: 1989 explicit scholarly source bytes exact, no signed original from this PR. 1994 derivation actually loaded, independent source PDF retry HTTP503; no new validation or original-notice claim for that subset, all relevant pending original/nonregional tasks retained. Nine province and five Kaohsiung original-positive proofs from separate #175 already adopted, never attributed to #533. No manufactured zeros."
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 573,
+      "head": "e72f873c2525dc08558631b6206c3902d06e633a",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-573-exact-adoption",
+      "reviewedAtMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "458138d41107466d1cc13e5c",
+        "4d1aee7a06c8a75f8c26a350",
+        "6d48be66114f575dc4dedfa0",
+        "84be3f256bfa8e33cf1e31f2",
+        "c14fdbab6b60d48e6ef7743b",
+        "d446d2b80d4684df8684341a",
+        "fb9159e1b556736009cbb995"
+      ],
+      "remaining": [
+        "458138d41107466d1cc13e5c",
+        "4d1aee7a06c8a75f8c26a350",
+        "6d48be66114f575dc4dedfa0",
+        "84be3f256bfa8e33cf1e31f2",
+        "c14fdbab6b60d48e6ef7743b",
+        "d446d2b80d4684df8684341a",
+        "fb9159e1b556736009cbb995"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "history-coverage.js",
+          "kind": "runtime",
+          "blob": "1780e9b48e5415bc639c08ebd9e8474fee445f17"
+        },
+        {
+          "path": "sources/history-expansion/mayor-1989-secondary-staging.json",
+          "kind": "production",
+          "blob": "03201094735275203fc75d92bd50715240f3b6bf"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "0919604b004670f8798596649da9ead233511869"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-mayor-1989-name-variants.md",
+          "kind": "audit",
+          "blob": "56a8874953be95bc4810c0bb5d57f4e1376a0152"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+          "kind": "evidence",
+          "blob": "93a151d3a45d5d948ba23d8d8c5d242ea0d01c5d"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-mayor-1989-name-variants/verify.py",
+          "kind": "evidence",
+          "blob": "e0ac14f9d62f62156ad4d19c2100a90f063d6b57"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+          "kind": "audit",
+          "blob": "b49abe98eb61b600df15e797f4502a5ae15c8052"
+        }
+      ],
+      "review": {
+        "scope": "1989原台南县长李宗藩234237姓名裁定正式运行；新竹异文不归本PR解决",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cc21b1d87d516d2c2eb88d53fbe99ab8c614c8e6",
+        "actualPagesRun": 52487175294,
+        "actualLiveVerifyRun": 52487178256,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 7,
+        "proofPath": "reports/research-handoffs/20261229-closed-465-472-487-533-573-exact-adoption-proof.json",
+        "releasePending": true
+      },
+      "exclusions": [
+        "仅核实际已有采用范围，非新入库增量，不据此关闭或冻结。",
+        "#573: 1989 Tainan one name exact runtime, 234237 votes unchanged; Hsinchu conflicting prior variant not attributed as resolved by #573, own independent formal proof separate."
+      ],
+      "releasePending": true
+    }
+  ]
+}
