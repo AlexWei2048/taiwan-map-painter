@@ -57,7 +57,9 @@
   const scaleLabel=document.querySelector('label[for="historyScale"]');if(scaleLabel)scaleLabel.textContent=group==='analysis'?'统计层级':'地图层级';
  }
  // Share the same controls and events across desktop and compact layouts.
- const filters=$c('historyControls'),toggle=document.createElement('button');
+ const filters=$c('historyControls');
+ if(filters){
+ const toggle=document.createElement('button');
  toggle.id='compactScope';toggle.type='button';toggle.setAttribute('aria-controls','historyControls');
  filters.before(toggle);
  $c('historyAdvancedSettings')?.after($c('historyResetFilters'));
@@ -73,6 +75,7 @@
   set(false);button.onclick=()=>set(button.getAttribute('aria-expanded')!=='true');appearance.after(button);
  }
  window.addEventListener('site-route-commit',refreshScope);
+ }
  function selectFuture(){navigation++;transitioning=0;select('future')}
  future.addEventListener('click',()=>{
   remember();
