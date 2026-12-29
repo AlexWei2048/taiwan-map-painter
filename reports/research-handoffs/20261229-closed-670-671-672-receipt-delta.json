@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "b41efebb236b7465000be183bba790e170bae20e",
+  "receipts": [
+    {
+      "number": 670,
+      "head": "880afc3498bf05f2ff3ffcad6e14c585407705a4",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-670-kinmen-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "c11edbe1da2058a049d2b48e",
+        "c4553f9105cce44f29541fb9",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "remaining": [
+        "c11edbe1da2058a049d2b48e",
+        "c4553f9105cce44f29541fb9",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-mayor-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/09020.json",
+          "blob": "6796f2187e05d5b4d1a56695838c1d06a67a7306",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-kinmen-magistrate-villages.md",
+          "blob": "6ed46ba1b95386bf376cabdb203da21d774ecb0a",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-magistrate-villages/evidence.json",
+          "blob": "3842728f712c1991537f3e40fd8e4109881b5960",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-magistrate-villages/verify.py",
+          "blob": "d73bf04fd1dae37f4c951f53d32eb0768886646e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-670-671-672-kinmen-adoption/evidence.json",
+          "blob": "159db55046f6f27f88840617ffb5d5b99b0f9feb",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json",
+          "blob": "8abd3064caea154d0b16d560413a38b67e8b4074",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualUnits": 37,
+        "actualVoteCells": 259,
+        "actualStatisticFields": 148,
+        "actualReferenceMatches": 37,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedKeys": 8,
+        "proofPath": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式上线路径旧37村票及四统计，不计新增数据、地图或任务减少。",
+        "所有法定边界、正式行政代码、跨年同一性及余真实任务原样保留；不推缺值，不关/冻结PR。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 671,
+      "head": "4c49381233cd7be9ec0a15a7a86ca1202258badc",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-671-kinmen-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "10aa56a87485a8b50b1d18c9",
+        "3f4e429254543fd50cc1a39d",
+        "afd865e962976694b418fe0c",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "remaining": [
+        "10aa56a87485a8b50b1d18c9",
+        "3f4e429254543fd50cc1a39d",
+        "afd865e962976694b418fe0c",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/09020.json",
+          "blob": "299695788fc3c8ac2b16418d41b7bf9f0074833e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-kinmen-township-villages.md",
+          "blob": "dd7a1121520f8f3de216a8cbc09952d9c124db27",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-township-villages/evidence.json",
+          "blob": "34c0f782cc8e0d333ae2b42cccabd5afcc2731b7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-township-villages/verify.py",
+          "blob": "f11ea7a14988b6729638efbc8bbca8e66be6ed28",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-670-671-672-kinmen-adoption/evidence.json",
+          "blob": "159db55046f6f27f88840617ffb5d5b99b0f9feb",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json",
+          "blob": "8abd3064caea154d0b16d560413a38b67e8b4074",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualUnits": 37,
+        "actualVoteCells": 96,
+        "actualStatisticFields": 148,
+        "actualReferenceMatches": 37,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedKeys": 9,
+        "proofPath": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式上线路径旧37村票及四统计，不计新增数据、地图或任务减少。",
+        "所有法定边界、正式行政代码、跨年同一性及余真实任务原样保留；不推缺值，不关/冻结PR。",
+        "金湖镇2号资格不合空号原值单存，不作候选票。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 672,
+      "head": "81734091bfa0b67ed75d75bbb66312f5c4905196",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-672-kinmen-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "c4130db547caf7ca04ea1ba2",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "remaining": [
+        "c4130db547caf7ca04ea1ba2",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/09020.json",
+          "blob": "3fa14d20e803a78503425faeab68a45ce7351d3f",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-kinmen-council-villages.md",
+          "blob": "5527644eb0afba00cebfb7eaf5fa84a3655c9f3b",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-villages/evidence.json",
+          "blob": "93b09ec93469592f14c67406fb4dc87e4eb4c6b7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kinmen-council-villages/verify.py",
+          "blob": "10128c1514471ddc86d703c2015e92051df25b11",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-670-671-672-kinmen-adoption/evidence.json",
+          "blob": "159db55046f6f27f88840617ffb5d5b99b0f9feb",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json",
+          "blob": "8abd3064caea154d0b16d560413a38b67e8b4074",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualUnits": 37,
+        "actualVoteCells": 500,
+        "actualStatisticFields": 148,
+        "actualReferenceMatches": 37,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedKeys": 7,
+        "proofPath": "reports/research-handoffs/20261229-closed-670-671-672-kinmen-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式上线路径旧37村票及四统计，不计新增数据、地图或任务减少。",
+        "所有法定边界、正式行政代码、跨年同一性及余真实任务原样保留；不推缺值，不关/冻结PR。"
+      ],
+      "releasePending": true
+    }
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "netNew": 0,
+  "taskDelta": 0
+}

@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "b41efebb236b7465000be183bba790e170bae20e",
+  "scope": "Three new append-only narrow open-PR actual adoption verifications; no task deletion",
+  "receipts": [
+    {
+      "number": 762,
+      "head": "016fbc0a315bfd18a35b18cfde44288d57087d35",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-open-762-narrow-published-modern-scope",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "7697b0fa4bdb3affc4146f32",
+        "b2f39f19a2a4d0200a30ef4d",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:信義區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:安樂區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:信義區"
+      ],
+      "remaining": [
+        "7697b0fa4bdb3affc4146f32",
+        "b2f39f19a2a4d0200a30ef4d",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:信義區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:安樂區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:信義區"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-open-762-776-783-adoption/evidence.json",
+          "blob": "1dcbe10fda7493282bbf2b36f03ea5e52e128dd6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json",
+          "blob": "ffedf847d7d3a0fb612137b4e362f27243734a08"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10017.json",
+          "blob": "d481a83401d616d813e08ac0308653ab99172ac1"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10017.json",
+          "blob": "c0f40ccba26da1d6bc49268d39b19b1b1f9aca6c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10017.json",
+          "blob": "e376db1601fc16b4e4009c7820327f3bf5c879d0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-keelung-direct/proof.json",
+          "blob": "b2b1c4129de4cd8466e9a96d89108aa4236b1f16"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261224-keelung-whole-groups/geometry-proof.json",
+          "blob": "783a39db75193c37f04c16a33c6476446c40c839"
+        }
+      ],
+      "review": {
+        "scope": "原576逐所中的当前正式140统计单元、185所原值实际采用，408票格及560统计逐值一致；8原组整显示。其余站范围不据此核完",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 15,
+        "proofPath": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json"
+      },
+      "exclusions": [
+        "原148正选民站717票缺明确范围历史状态保留；本证明只核当前185站、140正式单元。后续来源证据未全面复验，不假定全部原交付吸收。",
+        "仅历史已使用范围核实，不授权关闭/冻结，不声称精确法界、当前所有原件完整或新增原票。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 776,
+      "head": "9e576ccfbe8be2dba47521c1c64306b90757c9f0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-open-776-narrow-published-modern-scope",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "d593b3610105b8dd51a2ffc5",
+        "f9fcee0c84929657f5bdc1ae",
+        "village:2026-council-plains:10004:10004110",
+        "village:2026-council-plains:10004:10004030",
+        "village:2026-council-plains:10004:10004020",
+        "village:2026-council-plains:10004:10004040",
+        "village:2026-council-plains:10004:10004050",
+        "village:2026-council-plains:10004:10004060",
+        "village:2026-council-plains:10004:10004070",
+        "village:2026-council-plains:10004:10004080",
+        "village:2026-council-plains:10004:10004090",
+        "village:2026-council-plains:10004:10004100",
+        "village:2026-council-plains:10004:10004130",
+        "village:2026-council-plains:10004:10004120",
+        "village:2026-council-plains:10004:10004010",
+        "village:2026-council-plains:10004:remaining-print-scope"
+      ],
+      "remaining": [
+        "d593b3610105b8dd51a2ffc5",
+        "f9fcee0c84929657f5bdc1ae",
+        "village:2026-council-plains:10004:10004110",
+        "village:2026-council-plains:10004:10004030",
+        "village:2026-council-plains:10004:10004020",
+        "village:2026-council-plains:10004:10004040",
+        "village:2026-council-plains:10004:10004050",
+        "village:2026-council-plains:10004:10004060",
+        "village:2026-council-plains:10004:10004070",
+        "village:2026-council-plains:10004:10004080",
+        "village:2026-council-plains:10004:10004090",
+        "village:2026-council-plains:10004:10004100",
+        "village:2026-council-plains:10004:10004130",
+        "village:2026-council-plains:10004:10004120",
+        "village:2026-council-plains:10004:10004010",
+        "village:2026-council-plains:10004:remaining-print-scope"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-open-762-776-783-adoption/evidence.json",
+          "blob": "1dcbe10fda7493282bbf2b36f03ea5e52e128dd6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json",
+          "blob": "ffedf847d7d3a0fb612137b4e362f27243734a08"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10004.json",
+          "blob": "24264ffe9e17ad3684263c8ad929c392c0e92985"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10004.json",
+          "blob": "2542c59048fa93429b7e2e0d96ff979abd21f156"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+          "blob": "770d908f060a258f8efc302fa4ebc731a2bfa609"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json",
+          "blob": "93d95b09c886ea72cb71e352c2eed67451094a8d"
+        }
+      ],
+      "review": {
+        "scope": "第12区174/182原单位候选票348格（1208票）已正式显示、43旧站所范围与四统计完全相同；8原正票单位76票尚无普通地图匹配",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 16,
+        "proofPath": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json"
+      },
+      "exclusions": [
+        "原177个有选民所564有效票待查的历史未决范围不得整体清除；本证明仅174正式单元，8原单位未普通地图，后续原报表链接/分组不能推断实际展示。",
+        "原82部分组仅43组站号、四统计相同，不把其他39当已完。",
+        "仅历史已使用范围核实，不授权关闭/冻结，不声称精确法界、当前所有原件完整或新增原票。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 783,
+      "head": "edef440e629fae524a5ecfd80d02a526f4b1b07e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-open-783-narrow-published-modern-scope",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "open",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "a7c078d123e4bc8560405334",
+        "cc9343927456b379cd2c9535",
+        "fa9d2a8c15a8d29ad15eda39",
+        "village:2026-council-mountain:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-mountain:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芬園鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:芬園鄉"
+      ],
+      "remaining": [
+        "a7c078d123e4bc8560405334",
+        "cc9343927456b379cd2c9535",
+        "fa9d2a8c15a8d29ad15eda39",
+        "village:2026-council-mountain:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-mountain:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芬園鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:芬園鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-open-762-776-783-adoption/evidence.json",
+          "blob": "1dcbe10fda7493282bbf2b36f03ea5e52e128dd6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json",
+          "blob": "ffedf847d7d3a0fb612137b4e362f27243734a08"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10007.json",
+          "blob": "67c5384b6a09c14d7e50ab47f395f93aec101f37"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10007.json",
+          "blob": "74f18c257596fb73a5f2968747fb268efe810e99"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10007.json",
+          "blob": "6ec3a9b4358757e3f24203b260f7c9de1c4b5b23"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261223-changhua-783-direct/proof.json",
+          "blob": "3d98f3647cb16a10c35abfe073b2eadd88c87639"
+        }
+      ],
+      "review": {
+        "scope": "原1002单元中884现正式候选票4468格，495原四统计组1980格全同；参考图833单/51整组覆盖已正式单元",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 55,
+        "proofPath": "reports/research-handoffs/20261229-open-762-776-783-adoption-proof.json"
+      },
+      "exclusions": [
+        "118原组未普通地图匹配，不推其全部已用于独立reporting运行；原12站21有效票缺可靠范围保留，不拆原跨村组。",
+        "TaiwanVotes现时403，两份原CSV归档SHA精确且5034原票物理行全复放；不冒充实时直接新下载。",
+        "仅历史已使用范围核实，不授权关闭/冻结，不声称精确法界、当前所有原件完整或新增原票。"
+      ],
+      "releasePending": true
+    }
+  ]
+}

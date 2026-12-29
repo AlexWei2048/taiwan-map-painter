@@ -1,6 +1,8 @@
 'use strict';
 const {test}=require('node:test'),A=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),P=require('../reports/research-handoffs/20261225-2012-miaoli-changhua-stable-roster-reference/proof.json'),fs=require('node:fs'),crypto=require('node:crypto');
 const read=p=>require('../'+p),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+// Preserve earlier proof baselines; the one new reference is separately verified.
+function priorYuanlin(s){const x=s.yuanlin2012DafengReference;if(!x)return s;const fs=require('node:fs'),a=require('node:assert/strict'),hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),file='reports/research-handoffs/20261229-2012-yuanlin-dafeng/proof.json',b=fs.readFileSync(file),p=JSON.parse(b),q=p.shards[s.office+'-'+s.ballot],old={...s};delete old.yuanlin2012DafengReference;a.equal(s.countyCode,'10007');a.equal(s.year,2012);a.equal(x.proofFile,file);a.equal(hash(b),'720d120ab2a9d685c3a146966409845e9a82b54bcc1f37dd6be9775e146d292e');a.equal(x.proofSHA256,hash(b));a.deepEqual(x.unitCodes,q.unitCodes);a.deepEqual(Object.values(x.unitCodes),['10007100030']);a.equal(hash(JSON.stringify(old)+'\n'),q.oldShardSHA256);a.equal(x.exactElectionDayBoundary,false);return old;}
 test('2012 two counties strict map-only expansion retains old evidence geometries and applies all five independent ballots',()=>{
  let maps=0,votes=0,positive=0;
  for(const [cc,q] of Object.entries(P.counties)){
@@ -9,7 +11,7 @@ test('2012 two counties strict map-only expansion retains old evidence geometrie
   A.deepEqual(f.slice(0,old.length),old);A.equal(old.length,gg.verifiedOldPaths);A.equal(f.length-old.length,gg.verifiedNewPaths);
   const by=new Map(prior.map(x=>[x.id,x]));A.equal(by.size,gg.verifiedNewPaths);
   for(const [b,p] of Object.entries(q.shards)){
-   const current=read('assets/village-elections/2012-'+b+'/'+cc+'.json'),s={...current,southernCentralGlyph2012Reference:undefined},plan=V.shardGeometrySelection(g,s),m=V.shardReferenceMatches(s,f);
+   const current=priorYuanlin(read('assets/village-elections/2012-'+b+'/'+cc+'.json')),s={...current,southernCentralGlyph2012Reference:undefined},plan=V.shardGeometrySelection(g,s),m=V.shardReferenceMatches(s,f);
    A.deepEqual(V.validate(s),[]);A.deepEqual(R.reconcile(s).issues,[]);A.equal(m.size,p.after);A.deepEqual(plan.files,[gg.newPath]);A.equal(plan.exactElectionDayBoundary,false);A.equal(plan.date,'2011-01-01');A.equal(V.shardCombinedReferences(s,f).size,0);
    for(const r of p.rows){
     const u=s.units.find(u=>u.id===r.id),x=m.get(u.id),previous=by.get(x.id);

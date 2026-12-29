@@ -262,7 +262,15 @@
  versions['history-coverage.js']+='-hsinchu-county2026-complete-original-source-v1';
  versions['history-coverage.js']+='-yunlin2026-complete-original-source-v1';
  versions['history-coverage.js']+='-pingtung2026-complete-original-source-v1';
+ versions['history-coverage.js']+='-kinmen2026-township-original-source-v1';
+ versions['history-coverage.js']+='-penghu2026-township-original-source-v1';
+ versions['history-coverage.js']+='-yilan2026-township-original-source-v1';
+ versions['history-coverage.js']+='-taitung2026-township-original-source-v1';
  versions['history-village-core.js']+='-chiayi2009-county-glyph4-v1';versions['history-villages.js']+='-chiayi2009-county-glyph4-v1';
+ versions['history-village-core.js']+='-chiayi2012-county-glyph4-v1';versions['history-villages.js']+='-chiayi2012-county-glyph4-v1';
+ versions['history-village-core.js']+='-chiayi2008-county-glyph4-v1';versions['history-villages.js']+='-chiayi2008-county-glyph4-v1';
+ versions['history-village-core.js']+='-chiayi0405-county-glyph4-v1';versions['history-villages.js']+='-chiayi0405-county-glyph4-v1';
+ versions['history-village-core.js']+='-yuanlin-dafeng-v1';versions['history-villages.js']+='-yuanlin-dafeng-v1';
  for(const file of ['history-villages.js','history-early-workspace.js','history-trends-ui.js','history-workspace.js','history-observation-ui.js','history-observation-core.js','history-2022.js'])versions[file]='20261229-atlas-'+versions[file];
  versions['history-trends-ui.js']+='-tooltip-pin1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
