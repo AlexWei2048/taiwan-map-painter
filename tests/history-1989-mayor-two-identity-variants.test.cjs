@@ -30,6 +30,27 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   assert.equal(c.party,party);assert.deepEqual(c.nominationEvidence,evidence);
   c.party=null;delete c.nominationEvidence;
  }
+ // Independently audited later nomination-only evidence must not alter the
+ // frozen identity-variant fixture. Authenticate exactly eight candidate rows
+ // and their exact annotation; restore no party, vote, winner or other field.
+ const nominationScopes=[
+  ['five',[['桃園縣',118,4,'劉邦友',307003,'男','國提','中國國民黨'],['新竹縣',118,1,'范振宗',98569,'男','民提','民主進步黨'],['臺中縣',119,2,'廖了以',351163,'男','國提','中國國民黨'],['彰化縣',119,2,'周清玉',296531,'女','民提','民主進步黨'],['南投縣',119,2,'林源朗',135743,'男','國提','中國國民黨']]],
+  ['three',[['雲林縣',119,4,'廖泉裕',207327,'男','國提','中國國民黨'],['嘉義縣',120,3,'陳適庸',107880,'男','國提','中國國民黨'],['基隆市',121,3,'林水木',88338,'男','國提','中國國民黨']]]
+ ];
+ let nominationCount=0;
+ for(const [scope,expected] of nominationScopes){
+  const source='sources/history-expansion/mayor-1989-'+scope+'-winner-nominations-20261229.json',p=require('../'+source);
+  assert.deepEqual(p.rows,expected);assert.equal(p.study.sha256,'26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f');assert.equal(p.press.sha256,'fff4c427ead0c8ad10917b7d7db5dc9a6c98d8310eda9e6f0a17d3f9188b1011');
+  for(const [county,page,number,name,votes,gender,code,party] of expected){
+   const row=restored.find(d=>d.county===county).candidates.filter(c=>c.number===number);
+   assert.equal(row.length,1);const c=row[0],old=baseline.find(d=>d.county===county).candidates.find(c=>c.number===number);
+   assert.deepEqual([c.name,c.votes,c.gender,c.party,c.elected],[name,votes,gender,party,true]);assert.deepEqual([old.name,old.votes,old.gender,old.party,old.elected],[name,votes,gender,party,true]);assert.equal(old.nominationEvidence,undefined);
+   const annotation=scope==='five'?{source,page,code,definitionPage:123,pressPage:7,officialWinnerPage:411}:{source,page,code,definitionPage:123,pressPage:7,officialWinnerLocator:county==='基隆市'?'017_085_0000835774':'411'};
+   assert.deepEqual(c.nominationEvidence,annotation);assert.equal(records.find(x=>x.name===name&&x.votes===votes).listedParty,false);
+   delete c.nominationEvidence;nominationCount++;
+  }
+ }
+ assert.equal(nominationCount,8);
  // Later county profile integration must reproduce exactly the independently
  // archived Taichung totals, then restore the pre-integration snapshot.
  const ml=restored.find(x=>x.county==='苗栗縣');
