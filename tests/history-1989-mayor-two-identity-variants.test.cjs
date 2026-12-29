@@ -138,5 +138,5 @@ test('1989 two variants reject missing independent evidence, altered vote and na
 test('1989 exact nomination map new cache revision matches preload and runtime',async()=>{
  const L=require('../history-loader.js'),pre=[],seen=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}};
  L.domScriptPreloader(doc)(['history-early-mayor-map.js']);await L.domScriptLoader(doc)('history-early-mayor-map.js');
- assert.deepEqual(pre,seen);assert.equal(seen.length,1);assert.match(seen[0],/^history-early-mayor-map[.]js[?]v=.+-mayor1989-eight-nominations-v1$/);
+ assert.deepEqual(pre,seen);assert.equal(seen.length,1);assert.match(seen[0],/^history-early-mayor-map[.]js[?]v=.+-mayor1989-eight-nominations-v1-local8990-v1$/);
 });
