@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "source": "authenticated GitHub feed + fixed-main generated reports",
-  "main": "818f0540f56e55afc7e702961519b50b5fd242b4",
-  "asOf": "2026-12-29T06:15:54.914Z",
-  "feedCommit": "eb883d70a5e2859bc4cf0b99dc6c52b366d5b9ff",
+  "main": "eb463a63013edd7a89c3169b88bc26a5f8c21165",
+  "asOf": "2026-12-29T07:15:49.897Z",
+  "feedCommit": "1559b19c34e6a82ec0f6bfdc4a230d6f44938290",
   "publication": {
-    "pagesRun": 52461994041,
-    "verifyLiveRun": 52461995568,
-    "verifiedAt": "2026-12-29T06:11:39Z",
-    "verifyLiveCompletedAt": "2026-12-29T06:11:39Z",
+    "pagesRun": 52470156672,
+    "verifyLiveRun": 52470158675,
+    "verifiedAt": "2026-12-29T07:11:06Z",
+    "verifyLiveCompletedAt": "2026-12-29T07:11:06Z",
     "independentPublicCheck": {
       "source": "Root independent production browser and Git blob checks + dashboard agent public reports",
       "status": "verified",
-      "filesMatched": 12,
-      "filesChecked": 12,
+      "filesMatched": 131,
+      "filesChecked": 131,
       "reportFilesMatched": 6,
       "reportFilesChecked": 6,
-      "verifiedAt": "2026-12-29T06:15:54.914Z",
-      "scope": "UI-only #1431. Root production browser confirmed desktop 1989=69 records/21 seats, early spectrum 69/69, two embedded comparison frames, 2020 Kaohsiung by-election 38 towns and boundary, no site JS errors; protected mobile passed. All 12 changed public files and 6 report files exact byte hashes. Data queue and ledger objects unchanged; thirty-one old pin-valid receipt scopes have changed UI dependencies and are now stale pending verified semantic reanchor.",
-      "referenceMapAssociationsAdded": 0
+      "verifiedAt": "2026-12-29T07:15:49.897Z",
+      "scope": "All 131 changed public JS/assets/reports/sources exact raw Git and live blob bytes (138,080,853 bytes); 19 representative real map panels independently checked for actual votes, true zeros and 2011 historical-reference disclaimer. Protected verify-live 53/53 exact public files. Four exact source-verification tasks cleared, 61 historical-reference map associations, no election-day legal boundary claim; 14 new narrow prior research usage receipts, no new raw election data or closure.",
+      "referenceMapAssociationsAdded": 61
     }
   },
   "open": {
@@ -30,8 +30,8 @@
   },
   "queues": {
     "regularCore": {
-      "count": 5401,
-      "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6"
+      "count": 5397,
+      "blob": "ec79248c59816d8b98f554740cdccae7f2088305"
     },
     "byElectionCore": {
       "count": 101,
@@ -48,11 +48,11 @@
     "regularVillage": {
       "count": 26641,
       "discovery": 171,
-      "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89"
+      "blob": "e619496ed0d6a7016082d07ff9beb0881b31b665"
     }
   },
   "villageUnitGaps": {
-    "total": 449921,
+    "total": 449860,
     "taskUnitPairs": 322981,
     "dedupeKey": [
       "taskId",
@@ -61,7 +61,7 @@
     ],
     "byField": {
       "official_village_code": 320408,
-      "reference_geometry_match": 81872,
+      "reference_geometry_match": 81811,
       "village_statistics:ballots_cast": 11503,
       "village_statistics:invalid_votes": 11505,
       "village_statistics:valid_votes": 8284,
@@ -75,19 +75,34 @@
     "tasksWithoutUnitDetail": 10115
   },
   "receipts": {
-    "total": 366,
-    "validDependencyPins": 172,
-    "staleDependencyPins": 194,
-    "openPRReferenced": 33,
-    "nonOpenPRReferenced": 333,
-    "validNonOpenPRReferenced": 163,
-    "validOpenFixedHead": 9,
+    "total": 380,
+    "validDependencyPins": 217,
+    "staleDependencyPins": 163,
+    "openPRReferenced": 36,
+    "nonOpenPRReferenced": 344,
+    "validNonOpenPRReferenced": 191,
+    "validOpenFixedHead": 26,
     "validClosureApprovedOpen": 0,
     "validClosureApprovedAll": 5,
     "meaning": "Pin-valid means every listed dependency path matches its exact blob at main; not full PR acceptance, release verification or closure; non-open is not necessarily merged; stale means changed/missing dependencies, not invalid data.",
-    "ledgerBlob": "99f0f708a2123b448684bd77cf391eed9b11f4e4",
-    "newScopedReceipts": [],
-    "reviewMeaning": "UI-only #1431 leaves raw ledger unchanged: 31 formerly exact scopes changed runtime/test dependency bytes (14 open and 17 non-open). They remain stale, not invalid data or a scope closure; no new adoption or freeze."
+    "ledgerBlob": "3c40bcc2114d0c8ccc05620e15cacfc8a3463c52",
+    "newScopedReceipts": [
+      "670:data",
+      "671:data",
+      "672:data",
+      "698:data",
+      "699:data",
+      "700:data",
+      "703:data",
+      "705:data",
+      "706:data",
+      "707:data",
+      "708:data",
+      "762:data",
+      "776:data",
+      "783:data"
+    ],
+    "reviewMeaning": "Fourteen narrow scope receipts (11 non-open and 3 open), no new formal data adoption, closures or freezes; 31 UI-only stale pins from prior verified #1431 restored after exact semantic reanchor (14 open,17 non-open); 163 old stale scopes preserved. 177 prior affected scopes revalidated."
   },
   "daily": [
     {
@@ -316,18 +331,18 @@
     },
     {
       "beijingDate": "2026-12-29",
-      "sourceMain": "818f0540f56e55afc7e702961519b50b5fd242b4",
-      "feed": "eb883d70a5e2859bc4cf0b99dc6c52b366d5b9ff",
-      "asOf": "2026-12-29T06:15:54.914Z",
+      "sourceMain": "eb463a63013edd7a89c3169b88bc26a5f8c21165",
+      "feed": "1559b19c34e6a82ec0f6bfdc4a230d6f44938290",
+      "asOf": "2026-12-29T07:15:49.897Z",
       "openPR": 69,
-      "publishedVerifiedAt": "2026-12-29T06:11:39Z",
-      "independentVerifiedAt": "2026-12-29T06:15:54.914Z",
-      "verifyLiveRun": 52461995568,
-      "pagesRun": 52461994041,
+      "publishedVerifiedAt": "2026-12-29T07:11:06Z",
+      "independentVerifiedAt": "2026-12-29T07:15:49.897Z",
+      "verifyLiveRun": 52470158675,
+      "pagesRun": 52470156672,
       "queues": {
         "regularCore": {
-          "count": 5401,
-          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6"
+          "count": 5397,
+          "blob": "ec79248c59816d8b98f554740cdccae7f2088305"
         },
         "byElectionCore": {
           "count": 101,
@@ -344,11 +359,11 @@
         "regularVillage": {
           "count": 26641,
           "discovery": 171,
-          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89"
+          "blob": "e619496ed0d6a7016082d07ff9beb0881b31b665"
         }
       },
       "villageUnitGaps": {
-        "total": 449921,
+        "total": 449860,
         "taskUnitPairs": 322981,
         "dedupeKey": [
           "taskId",
@@ -357,7 +372,7 @@
         ],
         "byField": {
           "official_village_code": 320408,
-          "reference_geometry_match": 81872,
+          "reference_geometry_match": 81811,
           "village_statistics:ballots_cast": 11503,
           "village_statistics:invalid_votes": 11505,
           "village_statistics:valid_votes": 8284,
@@ -374,29 +389,29 @@
   ],
   "last24h": {
     "baseline": {
-      "sourceMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
+      "sourceMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
       "feed": null,
-      "asOf": "2026-12-28T06:15:54.914Z",
+      "asOf": "2026-12-28T07:15:49.897Z",
       "openPR": null,
-      "pagesRun": 52236462907,
-      "verifyLiveRun": 52236465154,
-      "coreCount": 5415,
-      "coreBlob": "79806c2d042c63f193b2bafabc519d29c46ab508",
-      "verifiedAt": "2026-12-28T06:07:15Z",
-      "effectiveFrom": "2026-12-28T06:07:06.560Z",
-      "effectiveUntil": "2026-12-28T07:13:02.508Z",
-      "nextPublishedMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
-      "nextPagesRun": 52245616789,
-      "evidence": "Actual Pages deploy success log 2026-12-28T06:07:06.5600452Z and verify-live success completed 06:07:15.4496961Z; next Pages publish actual success 07:13:02.5087621Z. The exact cutoff lies strictly within this verified effective interval, not a nearest sample; no exact PR inventory proof.",
+      "pagesRun": 52245616789,
+      "verifyLiveRun": 52245618701,
+      "coreCount": 5414,
+      "coreBlob": "02811247881c039b7b088f01b682991af5290f35",
+      "verifiedAt": "2026-12-28T07:13:34.014Z",
+      "effectiveFrom": "2026-12-28T07:13:02.508Z",
+      "effectiveUntil": "2026-12-28T08:02:59.831Z",
+      "nextPublishedMain": "99a74d6fadfccd38cc37c0831fcce1329ae0257f",
+      "nextPagesRun": 52252687878,
+      "evidence": "Actual #1421 Pages deploy success 07:13:02.5087621Z and verify-live final log 07:13:34.0148829Z; next #1422 Pages deploy success 08:02:59.8318443Z. Exact cutoff within verified effective interval; no exact PR inventory proof.",
       "reportBlobs": {
         "1994-township-backfill-queue.json": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
-        "backfill-task-library.json": "79806c2d042c63f193b2bafabc519d29c46ab508",
+        "backfill-task-library.json": "02811247881c039b7b088f01b682991af5290f35",
         "by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
-        "village-backfill-queue.json": "4e02f3695861ec875690b75c21e326e8c1c9494a",
+        "village-backfill-queue.json": "47fd4f734c0fc0ba6249599dad25e8dfb3251ca3",
         "village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
       },
       "queues": {
-        "regularCore": 5415,
+        "regularCore": 5414,
         "byElectionCore": 101,
         "regularVillage": 26641,
         "byElectionVillage": 175,
@@ -404,10 +419,10 @@
         "aux1994Township": 214
       },
       "villageUnitGaps": {
-        "total": 450314,
+        "total": 450302,
         "byField": {
           "official_village_code": 320407,
-          "reference_geometry_match": 82266,
+          "reference_geometry_match": 82254,
           "village_statistics:ballots_cast": 11503,
           "village_statistics:invalid_votes": 11505,
           "village_statistics:valid_votes": 8284,
@@ -423,28 +438,28 @@
         "discovery": 171
       },
       "receipts": {
-        "total": 330,
-        "validDependencyPins": 166,
+        "total": 336,
+        "validDependencyPins": 172,
         "staleDependencyPins": 164,
         "validClosureApprovedAll": 5,
-        "ledgerBlob": "71da556703fef54664ca2a58c1eb1ccfc81b63cf"
+        "ledgerBlob": "ced1461031fe3261c695aca295d13e52ae30fba9"
       }
     },
     "approxWindowMinutes": 1440,
     "windowMs": 86400000,
-    "windowStart": "2026-12-28T06:15:54.914Z",
-    "windowEnd": "2026-12-29T06:15:54.914Z",
+    "windowStart": "2026-12-28T07:15:49.897Z",
+    "windowEnd": "2026-12-29T07:15:49.897Z",
     "deltaOpen": null,
-    "deltaRegularCore": -14,
+    "deltaRegularCore": -17,
     "meaning": "Strict rolling 24h using actual effective prior published version at exact cutoff; no interpolation. PR delta unknown without exact cutoff inventory.",
     "taskDelta": {
       "core": {
         "key": "taskId",
-        "removed": 14,
+        "removed": 17,
         "added": 0,
-        "net": -14,
+        "net": -17,
         "removedByField": {
-          "source_verification": 11,
+          "source_verification": 14,
           "source_conflict": 1,
           "gender": 1,
           "votes": 1
@@ -458,11 +473,11 @@
           "unitId",
           "field"
         ],
-        "removed": 394,
+        "removed": 443,
         "added": 1,
-        "net": -393,
+        "net": -442,
         "removedByField": {
-          "reference_geometry_match": 394
+          "reference_geometry_match": 443
         },
         "addedByField": {
           "official_village_code": 1
@@ -479,39 +494,39 @@
       "aux1994Township": 0
     },
     "receiptDelta": {
-      "addedDistinctScopes": 36,
+      "addedDistinctScopes": 44,
       "removedDistinctScopes": 0,
-      "pinValidDelta": 6,
-      "pinStaleDelta": 30,
+      "pinValidDelta": 45,
+      "pinStaleDelta": -1,
       "closureApprovedDelta": 0,
-      "meaning": "Count distinct receipt keys only, not new data or fully adopted PRs; current UI changes 31 exact pins to stale."
+      "meaning": "Count distinct receipt keys only, not new data or fully adopted PRs; 31 previously invalidated UI pins restored after verification."
     },
     "unknown": "PR exact cutoff count unknown; current open69 research61. Gap counts not raw vote or legal boundary additions.",
     "previousPublishedWindow": {
       "baseline": {
-        "sourceMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+        "sourceMain": "9b0c236055bb0c1f9ad2bfe26978a21b1ae8bc6f",
         "feed": null,
-        "asOf": "2026-12-28T03:11:39.000Z",
+        "asOf": "2026-12-28T06:15:54.914Z",
         "openPR": null,
-        "pagesRun": 52214498660,
-        "verifyLiveRun": 52214501339,
-        "coreCount": 5418,
-        "coreBlob": "f74161f8e9dcd8c04ec569a202182f1664b66039",
-        "verifiedAt": "2026-12-28T03:10:15Z",
-        "effectiveFrom": "2026-12-28T03:10:15Z",
-        "effectiveUntil": "2026-12-28T03:58:40Z",
-        "nextPublishedMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
-        "nextPagesRun": 52220430141,
-        "evidence": "Git main at exact cutoff plus Pages/verify success prior to cutoff; no exact PR inventory proof.",
+        "pagesRun": 52236462907,
+        "verifyLiveRun": 52236465154,
+        "coreCount": 5415,
+        "coreBlob": "79806c2d042c63f193b2bafabc519d29c46ab508",
+        "verifiedAt": "2026-12-28T06:07:15Z",
+        "effectiveFrom": "2026-12-28T06:07:06.560Z",
+        "effectiveUntil": "2026-12-28T07:13:02.508Z",
+        "nextPublishedMain": "bd2de674b7773aad99a34a53a46a400c756f3318",
+        "nextPagesRun": 52245616789,
+        "evidence": "Actual Pages deploy success log 2026-12-28T06:07:06.5600452Z and verify-live success completed 06:07:15.4496961Z; next Pages publish actual success 07:13:02.5087621Z. The exact cutoff lies strictly within this verified effective interval, not a nearest sample; no exact PR inventory proof.",
         "reportBlobs": {
           "1994-township-backfill-queue.json": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
-          "backfill-task-library.json": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+          "backfill-task-library.json": "79806c2d042c63f193b2bafabc519d29c46ab508",
           "by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
-          "village-backfill-queue.json": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+          "village-backfill-queue.json": "4e02f3695861ec875690b75c21e326e8c1c9494a",
           "village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
         },
         "queues": {
-          "regularCore": 5418,
+          "regularCore": 5415,
           "byElectionCore": 101,
           "regularVillage": 26641,
           "byElectionVillage": 175,
@@ -519,46 +534,53 @@
           "aux1994Township": 214
         },
         "villageUnitGaps": {
-          "total": 450345,
+          "total": 450314,
           "byField": {
             "official_village_code": 320407,
-            "reference_geometry_match": 82293,
+            "reference_geometry_match": 82266,
             "village_statistics:ballots_cast": 11503,
             "village_statistics:invalid_votes": 11505,
             "village_statistics:valid_votes": 8284,
             "village_statistics:registered_voters": 8509,
-            "shared_village_partial_return": 1896,
+            "shared_village_partial_return": 1894,
             "unsplit_combined_source_unit": 2024,
-            "historical_geometry": 3922,
+            "historical_geometry": 3920,
             "ballot_specific_scope_difference": 2
           },
           "taskUnitPairs": 322980,
           "coveredTasks": 16526,
           "tasksWithoutUnitDetail": 10115,
           "discovery": 171
+        },
+        "receipts": {
+          "total": 330,
+          "validDependencyPins": 166,
+          "staleDependencyPins": 164,
+          "validClosureApprovedAll": 5,
+          "ledgerBlob": "71da556703fef54664ca2a58c1eb1ccfc81b63cf"
         }
       },
       "approxWindowMinutes": 1440,
       "windowMs": 86400000,
-      "windowStart": "2026-12-28T03:11:39.000Z",
-      "windowEnd": "2026-12-29T03:11:39.000Z",
+      "windowStart": "2026-12-28T06:15:54.914Z",
+      "windowEnd": "2026-12-29T06:15:54.914Z",
       "deltaOpen": null,
-      "deltaRegularCore": -17,
-      "meaning": "Strict rolling 24h using effective published version at exact cutoff; no interpolation. PR delta unknown without exact cutoff inventory.",
+      "deltaRegularCore": -14,
+      "meaning": "Strict rolling 24h using actual effective prior published version at exact cutoff; no interpolation. PR delta unknown without exact cutoff inventory.",
       "taskDelta": {
         "core": {
           "key": "taskId",
-          "removed": 17,
+          "removed": 14,
           "added": 0,
-          "net": -17,
+          "net": -14,
           "removedByField": {
-            "source_verification": 14,
+            "source_verification": 11,
             "source_conflict": 1,
             "gender": 1,
             "votes": 1
           },
           "addedByField": {},
-          "unchangedKeysWithMetadataChanges": 8
+          "unchangedKeysWithMetadataChanges": 4
         },
         "village": {
           "key": [
@@ -566,13 +588,11 @@
             "unitId",
             "field"
           ],
-          "removed": 425,
+          "removed": 394,
           "added": 1,
-          "net": -424,
+          "net": -393,
           "removedByField": {
-            "reference_geometry_match": 421,
-            "historical_geometry": 2,
-            "shared_village_partial_return": 2
+            "reference_geometry_match": 394
           },
           "addedByField": {
             "official_village_code": 1
@@ -588,38 +608,159 @@
         "byElectionVillage": 0,
         "aux1994Township": 0
       },
-      "unknown": "PR exact cutoff count unknown; current open70 includes MainChat #1431, research61 unchanged. Gap counts not equivalent to raw vote or legal boundary additions."
+      "receiptDelta": {
+        "addedDistinctScopes": 36,
+        "removedDistinctScopes": 0,
+        "pinValidDelta": 6,
+        "pinStaleDelta": 30,
+        "closureApprovedDelta": 0,
+        "meaning": "Count distinct receipt keys only, not new data or fully adopted PRs; current UI changes 31 exact pins to stale."
+      },
+      "unknown": "PR exact cutoff count unknown; current open69 research61. Gap counts not raw vote or legal boundary additions.",
+      "previousPublishedWindow": {
+        "baseline": {
+          "sourceMain": "468b424e40d8eafeeb0037f899290e113ad43e74",
+          "feed": null,
+          "asOf": "2026-12-28T03:11:39.000Z",
+          "openPR": null,
+          "pagesRun": 52214498660,
+          "verifyLiveRun": 52214501339,
+          "coreCount": 5418,
+          "coreBlob": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+          "verifiedAt": "2026-12-28T03:10:15Z",
+          "effectiveFrom": "2026-12-28T03:10:15Z",
+          "effectiveUntil": "2026-12-28T03:58:40Z",
+          "nextPublishedMain": "b100c9d0bb4ce26098d1eeb889babfb71bcd2f4c",
+          "nextPagesRun": 52220430141,
+          "evidence": "Git main at exact cutoff plus Pages/verify success prior to cutoff; no exact PR inventory proof.",
+          "reportBlobs": {
+            "1994-township-backfill-queue.json": "2c6e9e6332bb090cfdddc1305eb031a0cb33b8ff",
+            "backfill-task-library.json": "f74161f8e9dcd8c04ec569a202182f1664b66039",
+            "by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+            "village-backfill-queue.json": "b8bff37e432feec265bae07b1dfdfdf8d2c2cdee",
+            "village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+          },
+          "queues": {
+            "regularCore": 5418,
+            "byElectionCore": 101,
+            "regularVillage": 26641,
+            "byElectionVillage": 175,
+            "discovery": 171,
+            "aux1994Township": 214
+          },
+          "villageUnitGaps": {
+            "total": 450345,
+            "byField": {
+              "official_village_code": 320407,
+              "reference_geometry_match": 82293,
+              "village_statistics:ballots_cast": 11503,
+              "village_statistics:invalid_votes": 11505,
+              "village_statistics:valid_votes": 8284,
+              "village_statistics:registered_voters": 8509,
+              "shared_village_partial_return": 1896,
+              "unsplit_combined_source_unit": 2024,
+              "historical_geometry": 3922,
+              "ballot_specific_scope_difference": 2
+            },
+            "taskUnitPairs": 322980,
+            "coveredTasks": 16526,
+            "tasksWithoutUnitDetail": 10115,
+            "discovery": 171
+          }
+        },
+        "approxWindowMinutes": 1440,
+        "windowMs": 86400000,
+        "windowStart": "2026-12-28T03:11:39.000Z",
+        "windowEnd": "2026-12-29T03:11:39.000Z",
+        "deltaOpen": null,
+        "deltaRegularCore": -17,
+        "meaning": "Strict rolling 24h using effective published version at exact cutoff; no interpolation. PR delta unknown without exact cutoff inventory.",
+        "taskDelta": {
+          "core": {
+            "key": "taskId",
+            "removed": 17,
+            "added": 0,
+            "net": -17,
+            "removedByField": {
+              "source_verification": 14,
+              "source_conflict": 1,
+              "gender": 1,
+              "votes": 1
+            },
+            "addedByField": {},
+            "unchangedKeysWithMetadataChanges": 8
+          },
+          "village": {
+            "key": [
+              "taskId",
+              "unitId",
+              "field"
+            ],
+            "removed": 425,
+            "added": 1,
+            "net": -424,
+            "removedByField": {
+              "reference_geometry_match": 421,
+              "historical_geometry": 2,
+              "shared_village_partial_return": 2
+            },
+            "addedByField": {
+              "official_village_code": 1
+            },
+            "taskObjectsRemoved": 0,
+            "taskObjectsAdded": 0,
+            "discoveryBefore": 171,
+            "discoveryAfter": 171
+          }
+        },
+        "otherQueueChanges": {
+          "byElectionCore": 0,
+          "byElectionVillage": 0,
+          "aux1994Township": 0
+        },
+        "unknown": "PR exact cutoff count unknown; current open70 includes MainChat #1431, research61 unchanged. Gap counts not equivalent to raw vote or legal boundary additions."
+      }
     }
   },
   "limitations": [
     "Historical daily points without actual data remain missing, not interpolated.",
-    "Current 449921 enumerated unit-field gaps only; scope-level tasks without unitGaps excluded.",
+    "Current 449860 enumerated unit-field gaps only; scope-level tasks without unitGaps excluded.",
     "Legal election-day boundaries must not be inferred from historical reference maps.",
-    "Strict rolling24 baseline exact cutoff effective version; PR count unknown."
+    "Strict rolling24 baseline exact cutoff effective version; PR count unknown.",
+    "Private dashboard Site access remains owner-controlled; authorized Site metadata confirms active custom-access v36; rendering/data endpoint not independently readable from this execution. No permissions changed."
   ],
   "latestReleaseDelta": {
-    "releasePR": 1431,
-    "previousMain": "b41efebb236b7465000be183bba790e170bae20e",
-    "regularCoreTaskObjectsDelta": 0,
-    "regularCoreRemovedByField": {},
-    "regularCoreRemovedKeys": [],
+    "releasePR": 1432,
+    "previousMain": "818f0540f56e55afc7e702961519b50b5fd242b4",
+    "regularCoreTaskObjectsDelta": -4,
+    "regularCoreRemovedByField": {
+      "source_verification": 4
+    },
+    "regularCoreRemovedKeys": [
+      "10aa56a87485a8b50b1d18c9",
+      "4a038094ea0f36473e889e85",
+      "8d4bdcff1a5c2c639aff971a",
+      "c4a33256df239d42c56bca7f"
+    ],
     "regularVillageTaskObjectsDelta": 0,
     "regularVillageUnitGaps": {
-      "removed": 0,
+      "removed": 61,
       "added": 0,
-      "delta": 0,
-      "byRemovedField": {},
+      "delta": -61,
+      "byRemovedField": {
+        "reference_geometry_match": 61
+      },
       "byAddedField": {}
     },
-    "ledgerReceiptsAdded": 0,
-    "pinValidDelta": -31,
-    "pinStaleDelta": 31,
+    "ledgerReceiptsAdded": 14,
+    "pinValidDelta": 45,
+    "pinStaleDelta": -31,
     "rawStatisticalUnitsAdded": 0,
     "votesAdded": 0,
     "votingStatisticsAdded": 0,
     "newCandidateRecordsAdded": 0,
-    "referenceMapAssociationsAdded": 0,
+    "referenceMapAssociationsAdded": 61,
     "legalBoundaryIncrease": 0
   },
-  "feedAsOf": "2026-12-29T06:15:20.127Z"
+  "feedAsOf": "2026-12-29T07:15:12.819Z"
 }
