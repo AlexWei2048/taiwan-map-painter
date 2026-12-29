@@ -6436,8 +6436,57 @@ function appendWinnerNomination1989Three(out,p,norm){
   e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1989年县市长当选人推荐政党核对',headers:['号次','姓名','推荐政党','收录得票'],
    rows:[[number,norm(name),norm(party),votes]],links:[['同期推荐报道',p.press.url],['提名表',p.study.url+'#page='+(page-110)],['提名栏定义',p.study.url+'#page=13'],[kl?'基隆市志':'省选委会当选公告',kl?p.keelungWinnerSource.url:p.officialWinnerSource.url]]}];
  }
- out.all.coverageNotes.push('另三县市当选人推荐政党已逐项核实；现有表列党字段、票数与其他候选人身份不变。');
+ out.all.coverageNotes.push('云林县、嘉义县和基隆市当选人的推荐政党已逐项核实。');
  out.all.verificationReports=[...new Set([...out.all.verificationReports,winnerNomination1989ThreePath])];
+ return reviewPage120Rolls(out,p,norm);
+}
+// Printed table 1, p.120. Only this study explicitly defines its blank nomination cells (p.123).
+function reviewPage120Rolls(out,p,norm){
+ const parties={'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨'};
+ for(const [county,rows,press] of [
+  ['嘉義縣',[['何嘉榮',95721,3667,''],['侯海熊',57421,2200,'民提'],['陳適庸',107880,4133,'國提']],[['陳適庸',107880],['何嘉榮',95721]]],
+  ['臺東縣',[['宋彥雄',22426,2496,''],['屠耀生',2956,329,''],['鄭烈',55193,6142,'國提'],['楊傳廣',8130,905,'民提'],['許添枝',1158,129,'']],[['鄭烈',55193],['宋彥雄',22426]]]
+ ]){
+  const matches=out.counties.filter(e=>e.earlyMayor1989?.[0]?.county===county);
+  if(matches.length!==1)continue;
+  const e=matches[0],d=e.earlyMayor1989[0],xs=d.candidates,cy=county==='嘉義縣';
+  const roster=e.metrics.find(m=>m.label==='已存候选人'),sum=rows.reduce((s,r)=>s+r[1],0);
+  const proof=cy?e.mayorWinnerProof?.winners?.find(w=>w.county===county&&w.name==='陳適庸'&&w.votes===107880):
+    e.mayorLocalWinnerEvidence?.find(w=>w.county===county&&w.name==='鄭烈'&&w.existing_votes===55193);
+  if(!proof||e.status!=='partial_verified'||e.dataStatus==='conflict'||e.verificationStatus==='conflict'||e.partialArchives||
+     e.earlyAuditGaps.some(g=>g.status==='conflict')||e.metrics.some(m=>m.group==='core'&&m.complete!==m.total)||
+     !e.verificationReports.includes(mayor1989StudyPath)||!e.verificationReports.includes(cy?provincialMayor1989WinnerPath:mayor1989LocalWinnerPath)||
+     !out.all.earlyMayor1989.includes(d)||e.contests!==1||e.earlyMayor1989.length!==1||e.candidates!==rows.length||
+     xs.length!==rows.length||roster?.complete!==rows.length||(roster.total!=null&&roster.total!==rows.length)||
+     d.sourceVoteSum!==sum||(d.valid_votes!=null&&d.valid_votes!==sum)||
+     press.some(([name,v])=>!rows.some(r=>r[0]===name&&r[1]===v))||
+     rows.some(([name,v,bp,code],i)=>{
+      const x=xs[i];
+      return x.number!==i+1||x.name!==name||x.votes!==v||!x.secondaryVoteAgreement||x.elected!==(i===2)||
+       x.incumbent!==(cy?i===0:i===2)||x.gender!=='男'||Math.round(v*10000/sum)!==bp||
+       (i!==2&&x.publishedStudyFields?.elected?.printedPage!==120)||
+       (cy&&i===0?!['中國國民黨','無黨籍'].includes(x.party):x.party!==parties[code])||
+       (cy&&i===2?x.nominationEvidence?.source!==winnerNomination1989ThreePath:!!x.nominationEvidence);
+     }))continue;
+  xs.forEach((x,i)=>{
+   if(cy&&i===2)return;
+   const code=rows[i][3];
+   x.nominationEvidence={source:mayor1989StudyPath,studyUrl:p.study.url,studySha256:p.study.sha256,page:120,definitionPage:123,code,previousParty:x.party};
+   x.party=parties[code];
+  });
+  roster.total=rows.length;e.rosterVerified=e.rosterCountVerified=true;e.status='core';
+  e.evidenceDimensions={...e.evidenceDimensions,roster:true};
+  e.coverageNotes=e.coverageNotes.filter(n=>!n.startsWith('现有票表来自二手资料')&&n!=='完整候选人名录及官方票表待核。');
+  const note=cy?'嘉义县何嘉荣原列国民党。何金铭表1提名栏为空，第123页明确空栏指自行参选，按无党籍显示。中央社载国民党推荐陈适庸。':'台东县郑烈获国民党推荐并连任，提名表与中央社当选人简介一致。';
+  e.coverageNotes.push(note+'研究表逐人列票，中央社另列前两名得票。县级投票统计、签章原表及分乡镇票仍待核。');
+  out.all.coverageNotes.push(note);
+  const dispatch=new Map(press);
+  e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1989年县长名册和参选身份核对',
+    headers:['号次','姓名','参选身份','研究表得票','中央社报道得票','结果'],
+    rows:xs.map(x=>[x.number,norm(x.name),norm(x.party),x.votes,dispatch.get(x.name)??'未列',x.elected?'当选':'落选']),
+    links:[['何金铭表1',p.study.url+'#page=10'],['提名栏定义',p.study.url+'#page=13'],['建国日报第七版中央社电',p.press.url],
+     [cy?'省选委会公告印411页':'郑烈连任记录',cy?e.mayorWinnerProof.source.url:proof.source.url]]}];
+ }
  return out;
 }
 const winnerNomination1989FivePath="sources/history-expansion/mayor-1989-five-winner-nominations-20261229.json";

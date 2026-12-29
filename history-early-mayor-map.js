@@ -8,6 +8,15 @@ const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县
 const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东县','新竹市']);
 function nominationVerified(county,p){
  const ev=p?.nominationEvidence;
+ if(ev?.source==='reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json'&&ev.page===120&&ev.definitionPage===123&&
+    ev.studySha256==='26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f'){
+  const rows=county==='嘉义县'?[['何嘉榮',95721,''],['侯海熊',57421,'民提']]:
+   county==='台东县'?[['宋彥雄',22426,''],['屠耀生',2956,''],['鄭烈',55193,'國提'],['楊傳廣',8130,'民提'],['許添枝',1158,'']]:[];
+  const r=rows[p.number-1];
+  return !!r&&Number.isInteger(p.number)&&r[0]===p.name&&r[1]===p.votes&&r[2]===ev.code&&p.elected===(p.number===3)&&
+   p.party===({'':'無黨籍','民提':'民主進步黨','國提':'中國國民黨'})[r[2]];
+ }
+
  if(ev?.source==="sources/history-expansion/mayor-1989-three-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7){
   const row=[["云林县",119,4,"廖泉裕",207327,"男","國提","中國國民黨"],["嘉义县",120,3,"陳適庸",107880,"男","國提","中國國民黨"],["基隆市",121,3,"林水木",88338,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('雲','云').replaceAll('義','义'));
   return !!row&&ev.officialWinnerLocator===(row[0]==='基隆市'?'017_085_0000835774':'411')&&ev.page===row[1]&&p.number===row[2]&&p.name===row[3]&&p.votes===row[4]&&p.gender===row[5]&&ev.code===row[6]&&p.party===row[7]&&p.elected===true;
