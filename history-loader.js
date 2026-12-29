@@ -281,7 +281,7 @@
  versions['history-village-core.js']+='-yuanlin2009-dafeng-v1';
  versions['history-villages.js']+='-yuanlin2009-dafeng-v1';
  versions['history-coverage.js']+='-miaoli2026-township-original-source-v1';
- versions['history-coverage.js']+='-yilan1998-incumbency-note-v1';
+ versions['history-coverage.js']+='-yilan1998-incumbency-note-v1-hsinchu2026-township-original-source-v1-changhua2026-township-original-source-v1';
  versions['history-village-core.js']+='-miaoli2012-toufen-three-v1';
  versions['history-villages.js']+='-miaoli2012-toufen-three-v1';
  versions['history-local.js']+='-penghu1994-registration-gender-v1';
