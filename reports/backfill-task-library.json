@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "4c5422587a912cd088a5198b076758faa8621f7d",
+  "revision": "19c21cf174156e9728175c79a6655641aa67d7e0",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5376,
+  "taskCount": 5375,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3642,
+    "P3": 3641,
     "P4": 744
   },
   "byYear": {
@@ -39,12 +39,12 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 126
+    "2026": 125
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 291,
-    "council": 1704,
+    "council": 1703,
     "township": 816,
     "national-assembly": 457,
     "mayor": 652,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4058,
+    "unverified": 4057,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -114954,30 +114954,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "320a397d7c7186bc19fe93e8",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
