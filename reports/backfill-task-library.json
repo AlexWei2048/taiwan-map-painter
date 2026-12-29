@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "df619e3d68ba8bf6fb66c5546f79cdd36e6bbd5c",
+  "revision": "66c4fe7f4d26e6220afef4a9da9963d49aac5092",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5373,
+  "taskCount": 5371,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3639,
+    "P3": 3637,
     "P4": 744
   },
   "byYear": {
@@ -39,7 +39,7 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 123
+    "2026": 121
   },
   "byOffice": {
     "legislative": 1127,
@@ -47,14 +47,14 @@
     "council": 1701,
     "township": 816,
     "national-assembly": 457,
-    "mayor": 652,
+    "mayor": 650,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4055,
+    "unverified": 4053,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -115856,30 +115856,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "082c7fa616b759718ff4d045",
-      "year": 2026,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "093ec373177b2253ef2990b1",
       "year": 2026,
       "office": "mayor",
@@ -116034,30 +116010,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "2fad1fcd77d030571e6c144f",
-      "year": 2026,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

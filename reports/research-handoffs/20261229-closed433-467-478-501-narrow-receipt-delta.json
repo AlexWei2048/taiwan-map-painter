@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "scope": "Four narrow historical prior-adoption receipts, no new formal data",
+  "preparedParent": "4f5d8397abb734a0faca124572e31bb94d5c8854",
+  "actualPublishedMain": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+  "proofPath": "reports/research-handoffs/20261229-closed433-467-478-501-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 433,
+      "head": "84ab971d5a1d855ae73f8a5ccea2d19417f050e7",
+      "taskKeys": [
+        "by:township:2007-07-08:台北县:鶯歌鎮#tickets",
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "remaining": [
+        "by:township:2007-07-08:台北县:鶯歌鎮#tickets",
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-yingge-by-election-new-vote/evidence.json",
+          "blob": "25f121f241df97f974640d4fd304412a970ef5cd"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "evidence",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "kind": "runtime",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "5975e5156223c46c2012c763fb3595eaa020c533"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "26d9d58c807c9321a6654fcb083a1142580d9260"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed433-467-478-501-actual-adoption-proof.json",
+        "scope": "2007莺歌镇长补选2号正式姓名蘇利昀与3号蘇有仁选举日非现任，原已采用。三原始官方PDF重取；区公所现行原件支持任期。既有游盛政9355为报道差额推导，本轮原报道直读403/Wayback429，不宣称正式票表或重新核实该值。Linkou为相关原任务不属本回执采用。",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "蘇利昀",
+            "name",
+            "蘇利昀"
+          ],
+          [
+            "蘇有仁",
+            "incumbent",
+            false
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "original LTN403 and archive429; derived9355 not reverified",
+        "complete official vote roster, remaining ticket and four turnout",
+        "same-year Linkou still independent"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 467,
+      "head": "e0087d49c6a8b7131021c5b76c36e987f9e60018",
+      "taskKeys": [
+        "by:township:2007-07-08:台北县:鶯歌鎮#tickets"
+      ],
+      "remaining": [
+        "by:township:2007-07-08:台北县:鶯歌鎮#tickets"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2007-yingge-by-election-incumbency.md",
+          "blob": "361fddb7f5284673fa13ea69ab7e8cc01f2fdd8c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-yingge-by-election-incumbency/evidence.json",
+          "blob": "5a67bd6f28d1eed46355aa002d403a9949395fbd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-yingge-by-election-incumbency/verify.py",
+          "blob": "6089a6d220546de3369a094708c89198be8a1982"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "evidence",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "kind": "runtime",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "5975e5156223c46c2012c763fb3595eaa020c533"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "26d9d58c807c9321a6654fcb083a1142580d9260"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed433-467-478-501-actual-adoption-proof.json",
+        "scope": "原已采用两名非现任身份；正式名单原PDF与现行区公所任期表重取，投票日2007-07-08位于毛嘉奇96.04.24–96.07.15代理区间。3号此前已核不重复。",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "游盛政",
+            "incumbent",
+            false
+          ],
+          [
+            "蘇利昀",
+            "incumbent",
+            false
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "complete official vote roster, 2号票数、性别、正式推荐与4 turnout"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 478,
+      "head": "d9e2cbb89dadf5688ffdf2c1366a57e8a8d1f209",
+      "taskKeys": [
+        "by:township:2011-09-17:南投县:集集鎮#turnout",
+        "by:township:2011-09-17:南投县:集集鎮#gender"
+      ],
+      "remaining": [
+        "by:township:2011-09-17:南投县:集集鎮#primary-source"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+          "blob": "aa63a1dc619b8279ef617143f3bc219a26018e19"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "evidence",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "kind": "runtime",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "5975e5156223c46c2012c763fb3595eaa020c533"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "26d9d58c807c9321a6654fcb083a1142580d9260"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed433-467-478-501-actual-adoption-proof.json",
+        "scope": "2011集集镇长补选三项原已采用投票统计；两版南投县政府年鉴原始RAR及3-11工作簿全部SHA精确，独立读原格第36行与现值一致。3男、女性原印-，与旧名册三人合证，仅聚合性别来源已独立复证；官方候选名录当前页面只能核标题和文号，没重新读取完整名单，所以本次不宣称重读逐人性别。无新增值和缺口消除。",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "turnout",
+            "ballots",
+            5619
+          ],
+          [
+            "turnout",
+            "valid",
+            5512
+          ],
+          [
+            "turnout",
+            "invalid",
+            107
+          ]
+        ],
+        "actualExistingFields": 3
+      },
+      "exclusions": [
+        "official full candidate vote return primary-source, two loser values CNA original currently503",
+        "individual original roster/sex not freshly reread; old values and source unchanged"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 501,
+      "head": "c77ce837878e816b815ec3b2dd8bc3613a54192e",
+      "taskKeys": [
+        "by:township:2008-01-19:彰化县:溪州鄉#tickets"
+      ],
+      "remaining": [
+        "by:township:2008-01-19:彰化县:溪州鄉#tickets"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-xizhou-2008-by-election-third-candidate.md",
+          "blob": "19f9173053dd92d95fe25c608046fcfc4990f58a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261208-xizhou-2008-by-election-third-candidate/evidence.json",
+          "blob": "1350069ffa253807ae4e91dbff9de9923030e931"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "evidence",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "kind": "runtime",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "5975e5156223c46c2012c763fb3595eaa020c533"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "26d9d58c807c9321a6654fcb083a1142580d9260"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed433-467-478-501-actual-adoption-proof.json",
+        "scope": "2008溪州乡长补选江淑芬报载参选线索和女性现有。2007同期意向不能证明登记；2022回顾原文明确2008参选。2018原公报第一版第18届乡长候选人性别栏目视江淑芬 女，2018正式推荐党籍不得转填2008；2008正式名册仍不齐。当前已接入性别来源检方网页503，独立公报与原研究证据补强，不改原链接。",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "江淑芬",
+            "name",
+            "江淑芬"
+          ],
+          [
+            "江淑芬",
+            "gender",
+            "女"
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "current MOJ direct503",
+        "2008 official roster complete/ballots/party/winner/turnout, participation secondary only"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

@@ -66,7 +66,7 @@
 | 2005-mayor-regional | 6901 | 6871 | 0 | 30 | 25125 | 5262 | 0 |
 | 1996-president-regional | 7509 | 7492 | 7 | 10 | 30036 | 3705 | 0 |
 | 2000-president-regional | 7696 | 7639 | 51 | 6 | 38480 | 3950 | 0 |
-| 2005-national-assembly-party | 7785 | 7774 | 8 | 3 | 93420 | 5636 | 0 |
+| 2005-national-assembly-party | 7785 | 7774 | 8 | 3 | 93420 | 5754 | 0 |
 | 1997-mayor-regional | 5053 | 5046 | 7 | 0 | 19289 | 2346 | 0 |
 | 2001-mayor-regional | 5113 | 5107 | 6 | 0 | 18910 | 2808 | 0 |
 | 2004-legislative-plains | 520 | 511 | 0 | 9 | 4680 | 440 | 0 |

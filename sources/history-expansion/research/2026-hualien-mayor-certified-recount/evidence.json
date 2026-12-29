@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "mayor",
+  "county": "花莲县",
+  "contestId": "mayor:10015",
+  "taskId": "082c7fa616b759718ff4d045",
+  "candidateBase": "1baad060f6defe4719f6e74c197f6734fbe6308b",
+  "pollingDate": "2026-11-28",
+  "sourceVerified": true,
+  "geographyVerified": false,
+  "boundaryVerified": false,
+  "candidateExportScope": {
+    "county": "花莲县",
+    "contestId": "mayor:10015",
+    "candidates": [
+      {
+        "candidacyId": "mayor:10015:004",
+        "contestId": "mayor:10015",
+        "ballot": 1,
+        "name": "魏嘉賢",
+        "gender": "男",
+        "party": "无党籍",
+        "originalParty": "無黨籍及未經政黨推薦",
+        "votes": 41013,
+        "rate": "24.51%",
+        "elected": false,
+        "incumbent": false,
+        "workbookRow": 30,
+        "originalTCRow": 1
+      },
+      {
+        "candidacyId": "mayor:10015:003",
+        "contestId": "mayor:10015",
+        "ballot": 2,
+        "name": "張峻",
+        "gender": "男",
+        "party": "无党籍",
+        "originalParty": "無黨籍及未經政黨推薦",
+        "votes": 62656,
+        "rate": "37.45%",
+        "elected": false,
+        "incumbent": false,
+        "workbookRow": 31,
+        "originalTCRow": 2
+      },
+      {
+        "candidacyId": "mayor:10015:001",
+        "contestId": "mayor:10015",
+        "ballot": 3,
+        "name": "游淑貞",
+        "gender": "女",
+        "party": "中国国民党",
+        "originalParty": "中國國民黨",
+        "votes": 63013,
+        "rate": "37.66%",
+        "elected": true,
+        "incumbent": false,
+        "workbookRow": 32,
+        "originalTCRow": 3
+      },
+      {
+        "candidacyId": "mayor:10015:002",
+        "contestId": "mayor:10015",
+        "ballot": 4,
+        "name": "羅佩秦",
+        "gender": "男",
+        "party": "台湾工党",
+        "originalParty": "台灣工黨",
+        "votes": 620,
+        "rate": "0.37%",
+        "elected": false,
+        "incumbent": false,
+        "workbookRow": 33,
+        "originalTCRow": 4
+      }
+    ],
+    "stats": {
+      "registered_voters": 264472,
+      "ballots_cast": 169944,
+      "valid_votes": 167302,
+      "invalid_votes": 2642
+    },
+    "profileWorkbookRow": 12,
+    "seats": 1,
+    "tc": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10015000000000000.html",
+      "sha256": "0402289f9359e08d361472065e446d5e4c2ffc834dba2a912166896496be9725",
+      "filename": "TC-10015.html"
+    },
+    "sc": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+      "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+      "filename": "SC-10015.html"
+    },
+    "townStatsOriginalCount": 13,
+    "winnerNoticePhysicalPage": 2,
+    "exportGroup": "county",
+    "priorTurnoutSource": {
+      "kind": "official_cec_counting_overview",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+      "sourceDate": "2026-12-04",
+      "retrievedOn": "2026-12-07",
+      "sourceTimeLiteral": "12/04 13:02",
+      "pendingOfficialTable": false,
+      "verifiedAgainst": [
+        "existing_registered_voters",
+        "candidate_valid_votes",
+        "valid_plus_invalid"
+      ],
+      "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d"
+    },
+    "sourceVerificationEligible": false
+  },
+  "candidateExportRows": [
+    [
+      "魏嘉賢",
+      1,
+      "男",
+      "無黨籍及未經政黨推薦",
+      41013,
+      "24.51%",
+      " ",
+      null
+    ],
+    [
+      "張峻",
+      2,
+      "男",
+      "無黨籍及未經政黨推薦",
+      62656,
+      "37.45%",
+      " ",
+      null
+    ],
+    [
+      "游淑貞",
+      3,
+      "女",
+      "中國國民黨",
+      63013,
+      "37.66%",
+      "*",
+      null
+    ],
+    [
+      "羅佩秦",
+      4,
+      "男",
+      "台灣工黨",
+      620,
+      "0.37%",
+      " ",
+      null
+    ]
+  ],
+  "candidateExportArchive": {
+    "path": "sources/history-expansion/research/2026-county-mayor-cec-results-replay/candidate-results-20261227.xlsx",
+    "sha256": "b7b59e76e623c5215939e389c4d1647a70ee9b28a507ebfa00ffc72bc22937b9",
+    "rows": [
+      30,
+      31,
+      32,
+      33
+    ]
+  },
+  "openingTC": [
+    [
+      "",
+      "1",
+      "魏嘉賢",
+      "男",
+      "41,013",
+      "24.51",
+      "無黨籍及未經政黨推薦"
+    ],
+    [
+      "",
+      "2",
+      "張峻",
+      "男",
+      "62,656",
+      "37.45",
+      "無黨籍及未經政黨推薦"
+    ],
+    [
+      "◎",
+      "3",
+      "游淑貞",
+      "女",
+      "63,013",
+      "37.66",
+      "中國國民黨"
+    ],
+    [
+      "",
+      "4",
+      "羅佩秦",
+      "男",
+      "620",
+      "0.37",
+      "台灣工黨"
+    ]
+  ],
+  "openingSC": [
+    "總計",
+    "264,472",
+    "169,944",
+    "167,302",
+    "2,642",
+    "64.26"
+  ],
+  "workbook": {
+    "archiveUrl": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "archiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "member": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-1-10015(花蓮縣)-115年花蓮縣縣市長選舉候選人在各投開票所得票數一覽表.xls",
+    "memberBytes": 98816,
+    "memberSha256": "19b13f8ec2518b2dd67226d9186381d0fd5b2d674686bbfde0ca36e317af37be",
+    "gzipBytes": 29335,
+    "gzipSha256": "c39221f0df43f47a10abc7c961a9402d8a029486df53a33e29f9f15933cc322f",
+    "stationCount": 344,
+    "stationCandidateVoteCells": 1376,
+    "trueZeroCells": 75,
+    "districtSubtotals": [
+      [
+        "花蓮市",
+        [
+          16360,
+          17350,
+          14931,
+          170
+        ],
+        [
+          79261,
+          49445,
+          48811,
+          634
+        ]
+      ],
+      [
+        "新城鄉",
+        [
+          2646,
+          4030,
+          4223,
+          47
+        ],
+        [
+          17362,
+          11132,
+          10946,
+          186
+        ]
+      ],
+      [
+        "秀林鄉",
+        [
+          2222,
+          3623,
+          3891,
+          37
+        ],
+        [
+          13621,
+          9948,
+          9773,
+          175
+        ]
+      ],
+      [
+        "吉安鄉",
+        [
+          11167,
+          15647,
+          16941,
+          145
+        ],
+        [
+          71647,
+          44475,
+          43900,
+          575
+        ]
+      ],
+      [
+        "壽豐鄉",
+        [
+          1866,
+          3768,
+          4249,
+          32
+        ],
+        [
+          14684,
+          10069,
+          9915,
+          154
+        ]
+      ],
+      [
+        "鳳林鎮",
+        [
+          890,
+          2690,
+          2580,
+          21
+        ],
+        [
+          8773,
+          6284,
+          6181,
+          103
+        ]
+      ],
+      [
+        "光復鄉",
+        [
+          671,
+          4490,
+          1989,
+          33
+        ],
+        [
+          10327,
+          7306,
+          7183,
+          123
+        ]
+      ],
+      [
+        "豐濱鄉",
+        [
+          386,
+          960,
+          1029,
+          23
+        ],
+        [
+          3656,
+          2462,
+          2398,
+          64
+        ]
+      ],
+      [
+        "萬榮鄉",
+        [
+          660,
+          1235,
+          1582,
+          9
+        ],
+        [
+          4943,
+          3546,
+          3486,
+          60
+        ]
+      ],
+      [
+        "瑞穗鄉",
+        [
+          696,
+          2294,
+          2811,
+          18
+        ],
+        [
+          9113,
+          5973,
+          5819,
+          154
+        ]
+      ],
+      [
+        "玉里鎮",
+        [
+          2242,
+          3866,
+          4538,
+          49
+        ],
+        [
+          18271,
+          10942,
+          10695,
+          247
+        ]
+      ],
+      [
+        "富里鄉",
+        [
+          669,
+          1697,
+          2601,
+          26
+        ],
+        [
+          8195,
+          5103,
+          4993,
+          110
+        ]
+      ],
+      [
+        "卓溪鄉",
+        [
+          538,
+          1006,
+          1648,
+          10
+        ],
+        [
+          4619,
+          3259,
+          3202,
+          57
+        ]
+      ]
+    ],
+    "townNames": [
+      "花莲市",
+      "新城乡",
+      "秀林乡",
+      "吉安乡",
+      "寿丰乡",
+      "凤林镇",
+      "光复乡",
+      "丰滨乡",
+      "万荣乡",
+      "瑞穗乡",
+      "玉里镇",
+      "富里乡",
+      "卓溪乡"
+    ],
+    "totals": [
+      41013,
+      62656,
+      63013,
+      620,
+      167302,
+      2642,
+      169944,
+      20,
+      169964,
+      94508,
+      264472
+    ],
+    "stationRowsSHA256": "c284c66780c9328408ab3503cd170b0bad304b4237992e733195d2db8531981a",
+    "labelOnlyRows": [],
+    "gzipPath": "sources/history-expansion/research/2026-hualien-mayor-certified-recount/opening-precinct-workbook-10015.xls.gz",
+    "gitBlob": "63a6f7325b88566e0aabec83d98ed10437659495"
+  },
+  "openingTCSource": {
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10015000000000000.html",
+    "sourceFile": "sources/history-expansion/research/2026-hualien-mayor-certified-recount/opening-tc.html",
+    "bytes": 4610,
+    "sha256": "0402289f9359e08d361472065e446d5e4c2ffc834dba2a912166896496be9725",
+    "gitBlob": "80d7ab2a2c28f125056b1319a55b114985a08ce9"
+  },
+  "openingSCSource": {
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+    "sourceFile": "sources/history-expansion/research/2026-hualien-mayor-certified-recount/opening-sc.html",
+    "bytes": 7651,
+    "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+    "gitBlob": "259286bf52ec190ea9766391e00722bd359c6e3b"
+  },
+  "registration": {
+    "url": "https://web.cec.gov.tw/api/file/6bd6ef5c-b17d-464f-9bd9-a6c216f40dd2.pdf",
+    "bytes": 843172,
+    "sha256": "adbf955cd0f36bef85df427faf8a51450e07faae7638db98ba8db63a301f7a08",
+    "document": "花選一字第1153150362號",
+    "date": "2026-11-17",
+    "physicalPages": [
+      1,
+      2
+    ],
+    "names": [
+      "魏嘉賢",
+      "張峻",
+      "游淑貞",
+      "羅佩秦"
+    ],
+    "imageReviewed": true
+  },
+  "openingWinnerNotice": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "bytes": 1140445,
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "document": "中選務字第1153150417號",
+    "date": "2026-12-04",
+    "physicalPage": 2,
+    "openingWinner": "游淑貞",
+    "openingVotes": 63013,
+    "imageReviewed": true
+  },
+  "court": {
+    "url": "https://www.judicial.gov.tw/tw/dl-280376-468691bb5de447a885ec000a67ac4b61.html",
+    "sourceFile": "sources/history-expansion/research/2026-hualien-mayor-certified-recount/court-recount-115-039.pdf",
+    "bytes": 93835,
+    "sha256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5",
+    "gitBlob": "6f1516516a806f14e566563255f3a5699f9abd1e",
+    "articleUrl": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+    "case": "115年度選聲字第1號",
+    "notice": "115-039",
+    "date": "2026-12-14",
+    "completed": "2026-12-11",
+    "physicalPages": [
+      1,
+      2
+    ],
+    "imageReviewed": true,
+    "stations": 344,
+    "unissued": 94498,
+    "votes": [
+      41006,
+      62548,
+      62786,
+      621
+    ],
+    "invalidVotes": 2993,
+    "actualBallotsCast": null,
+    "lowerLevelReturns": null
+  },
+  "readjudication": {
+    "url": "https://web.cec.gov.tw/central/article/66717",
+    "sourceFile": "sources/history-expansion/research/2026-hualien-mayor-certified-recount/cec-readjudication.html.gz",
+    "bytes": 479883,
+    "sha256": "862656480c832fec3333e919ade8a0174318a2ae1e20ce3a5acc26e625787d85",
+    "gzipSha256": "f5e4a1fdd535cd3925c1adcf7a0b5433b6567f523b14ab4a048c62c21980250c",
+    "gitBlob": "85e7526e0aa93f2e19e17a011b1ec4d28d4ff73b",
+    "courtLetter": "花院節民子115選聲1字第1159010098號",
+    "courtLetterDate": "2026-12-15",
+    "date": "2026-12-18",
+    "votes": [
+      41006,
+      62548,
+      62786,
+      621
+    ],
+    "winner": "游淑貞",
+    "winnerVotes": 62786,
+    "unchangedWinner": true
+  },
+  "incumbency": {
+    "office": "花莲县县长",
+    "officeholder": "徐榛蔚",
+    "termStart": "2022-12-25",
+    "termEnd": "2026-12-25",
+    "rosterUrl": "https://www.hl.gov.tw/cp.aspx?n=32742",
+    "handoverUrl": "https://www.hl.gov.tw/News_Content.aspx?n=32725&s=236068&sms=25832",
+    "access": "直接HTTP下载503；已实读县府公开网页历任县长表，连续任期覆盖投票日，及12/25官方印信交接公告；不从CEC现任空白推定。",
+    "verifiedNonIncumbentCandidates": [
+      "魏嘉賢",
+      "張峻",
+      "游淑貞",
+      "羅佩秦"
+    ]
+  },
+  "finalStats": {
+    "registered_voters": 264472,
+    "valid_votes": 166961,
+    "invalid_votes": 2993,
+    "ballots_cast": null
+  },
+  "pendingLegalProceedings": {
+    "source": "https://www.cna.com.tw/news/aipl/202612170060.aspx",
+    "date": "2026-12-17",
+    "status": "选举无效及当选无效独立诉讼提起，未检得终局判决推翻12/18正式重新审定；不能以提诉替代最后官方结果。"
+  },
+  "threeSources": {
+    "CEC": "11/17签印登记、12/4签印当选、官方TC/SC与归档候选导出、344所原XLS投票统计复放、法院12/14公告与12/18CEC正式重新审定一致。",
+    "NCCU": "未取得2026重计同粒度正式原表。",
+    "TaiwanVotes": "未检得2026重计后独立结果资料，不以初次统计替代重计。"
+  },
+  "limitations": "仅县级正式候选与已公告县级统计来源。初开票13乡镇52票格52项统计全部闭合、原344所1376票格75真零；正式重计只有县级公布，实际投票数和下层重计明细仍未公布，不估算、不分摊、不认定地理或法定边界已核。诉讼仍未定谳。"
+}
