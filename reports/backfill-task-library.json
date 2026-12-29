@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "6f9b197d5625694862ca460522bef2c93e06f39c",
+  "revision": "6eaa28482fe68f60487c412af88aa020a35f931e",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5386,
+  "taskCount": 5385,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3652,
+    "P3": 3651,
     "P4": 744
   },
   "byYear": {
@@ -39,13 +39,13 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 131
+    "2026": 130
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 291,
     "council": 1709,
-    "township": 819,
+    "township": 818,
     "national-assembly": 457,
     "mayor": 654,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4068,
+    "unverified": 4067,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -117674,30 +117674,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "899cc63b00e8ce7ee2dfcdec",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
