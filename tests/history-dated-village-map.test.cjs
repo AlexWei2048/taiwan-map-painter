@@ -44,7 +44,7 @@ function priorSouthernCentral2012Plan(s,plan){
  return eqSouthern(plan,{...p,files:[...p.files,a.extraFile],yuanlin2012DafengReferenceSHA256:a.extraSHA256})?p:plan;
 }
 function exactSouthernCentral2012Plan(s,plan){
- plan=priorSouthernCentral2012Plan(s,plan);
+ const priorPlan=priorSouthernCentral2012Plan(s,plan);if(s.yuanlin2012DafengReference&&priorPlan===plan)return false;plan=priorPlan;
  const p=s.southernCentralGlyph2012Reference,d=registry.southernCentralGlyph2012Reference;
  if(!p||s.year!==2012||s.electionDate!=='2012-01-14'||s.nature!=='regular'||!southernGlyphIds[s.countyCode]||!['president-regional','legislative-regional','legislative-party','legislative-plains','legislative-mountain'].includes(s.office+'-'+s.ballot)||plan.version!=='atlas-segis-201101-2012-national-corroborated'||plan.date!=='2011-01-01'||plan.exactElectionDayBoundary!==false)return false;
  const proof=read(southernProofFile),g=proof.geometry[s.countyCode],rg=d.counties[s.countyCode],q=proof.shards[s.countyCode+':'+s.office+'-'+s.ballot];
