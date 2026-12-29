@@ -62,6 +62,20 @@
  const toggle=document.createElement('button');
  toggle.id='compactScope';toggle.type='button';toggle.setAttribute('aria-controls','historyControls');
  filters.before(toggle);
+ // The compact controls are a view of the same live filters, not a second form.
+ const scopeLabels=['historyOffice','historyNature','historyYear','historyCounty','historyScale','villageTown'];
+ function refreshScope(){
+  const expanded=document.body.classList.contains('scope-expanded');
+  const labels=scopeLabels.map(id=>$c(id)).filter(control=>control&&!control.disabled&&!control.closest('[hidden]')).map(control=>control.selectedOptions?.[0]?.textContent?.trim()).filter(Boolean);
+  toggle.setAttribute('aria-expanded',String(expanded));
+  toggle.textContent=(expanded?'收起筛选':'展开筛选')+(labels.length?' · '+labels.join(' / '):'');
+ }
+ function expandScope(expanded){document.body.classList.toggle('scope-expanded',expanded);refreshScope()}
+ toggle.addEventListener('click',()=>expandScope(toggle.getAttribute('aria-expanded')!=='true'));
+ filters.addEventListener('change',refreshScope);
+ for(const type of ['site-route-change','historysnapshotready','historyselectionchange'])window.addEventListener(type,refreshScope);
+ $c('mobileSettingsJump')?.addEventListener('click',()=>{if(group!=='future')expandScope(true)});
+ refreshScope();
  $c('historyAdvancedSettings')?.after($c('historyResetFilters'));
  const intro=$c('siteAbout')?.querySelector('.site-about-description');
  if(intro){
