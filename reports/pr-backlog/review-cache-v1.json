@@ -105758,7 +105758,7 @@
         {
           "kind": "runtime",
           "path": "tests/helpers/legislative-original-notices.cjs",
-          "blob": "def41cb8a50c122e815a3166ff0621a229b3c72d"
+          "blob": "06f6d4cd2c0bb4e1de8d8b922b1dcdec99a119d4"
         },
         {
           "kind": "runtime",
@@ -105889,6 +105889,26 @@
           "kind": "audit",
           "path": "reports/research-handoffs/20261229-1436-generated-203-scope-five-receipt-proof.json",
           "blob": "980cc1d5d357cc22e2d41941e9bb62d20fd64cd8"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/helpers/prior-gender-source-links.cjs",
+          "blob": "d41145701b37167ecee58a61cd86b583cc7724f8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+          "blob": "1e4f8bd3b20545ed0440a24651a36703a3e955ea"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-niaosong-by-election-fields/evidence.json",
+          "blob": "1fccbbcc13b40d11f4891a470a9c326c734ec72f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/evidence.json",
+          "blob": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b"
         }
       ],
       "review": {
@@ -105928,7 +105948,12 @@
         "latestGeneratedScopeCompatibilityProof": "reports/research-handoffs/20261229-1441-generated-233-scope-two-byelection-receipt-proof.json",
         "latestGeneratedScopeCompatibilityHead": "391e8496868fc554b857dc5f56d78f93b1b21e44",
         "latestGuestbookVisibilityCompatibilityProof": "reports/research-handoffs/20261229-guestbook-temporary-visibility-receipt-compatibility.json",
-        "latestGuestbookVisibilityCompatibilityHead": "21e6de0df75ca75951b978cf82028b89a91f94b7"
+        "latestGuestbookVisibilityCompatibilityHead": "21e6de0df75ca75951b978cf82028b89a91f94b7",
+        "latestExactOldTestCompatibility": {
+          "head": "9d8fd420639bdaba0e370f262092bed772e122d5",
+          "proof": "reports/research-handoffs/20261229-1441-exact-old-by-election-source-uri-test-compatibility.json",
+          "scope": "仅本轮两处真实genderSource URI修复之旧完整快照严格逆投影，#440旧台东证据/任务/原断言不变"
+        }
       },
       "exclusions": [
         "两快照同一县议会网站，不得计成两个独立来源。HTML注释非公开渲染正式任期表，外层示例届次有冲突；不裁定胡振英正式当选。",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "scope": "#440 exact historical test compatibility; unchanged Taitung archive evidence and all four unresolved keys; not a new adoption",
+  "parentTestCommit": "9d8fd420639bdaba0e370f262092bed772e122d5",
+  "testParent": "acedd5800321fba2908495c71cb734be10787cc2",
+  "priorLedgerBlob": "35f29da2ea7de42fcb29563b1a690dbb27362cbd",
+  "generatedSourceRepairProof": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+  "testOnlyChanges": [
+    [
+      "tests/helpers/legislative-original-notices.cjs",
+      "06f6d4cd2c0bb4e1de8d8b922b1dcdec99a119d4"
+    ],
+    [
+      "tests/helpers/prior-gender-source-links.cjs",
+      "d41145701b37167ecee58a61cd86b583cc7724f8"
+    ],
+    [
+      "tests/history-by-election-gender-source-uri.test.cjs",
+      "d42de604a6a54cff96bad92cbf985eed1a7d6362"
+    ]
+  ],
+  "exactPin": {
+    "number": 440,
+    "path": "tests/helpers/legislative-original-notices.cjs",
+    "old": "def41cb8a50c122e815a3166ff0621a229b3c72d",
+    "new": "06f6d4cd2c0bb4e1de8d8b922b1dcdec99a119d4",
+    "addedProofDependencies": [
+      {
+        "kind": "runtime",
+        "path": "tests/helpers/prior-gender-source-links.cjs",
+        "blob": "d41145701b37167ecee58a61cd86b583cc7724f8"
+      },
+      {
+        "kind": "audit",
+        "path": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+        "blob": "1e4f8bd3b20545ed0440a24651a36703a3e955ea"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2007-niaosong-by-election-fields/evidence.json",
+        "blob": "1fccbbcc13b40d11f4891a470a9c326c734ec72f"
+      },
+      {
+        "kind": "evidence",
+        "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/evidence.json",
+        "blob": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b"
+      }
+    ]
+  },
+  "scopeAssertions": {
+    "sharedHelperOnlyTwoLines": true,
+    "oldThreeTestFilesByteIdentical": true,
+    "exactTwoMirroredCurrentRows": true,
+    "fullOlderAssetBlob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+    "fullOlderMirrorBlob": "538353c67e70e63df861da610cd8e65530e77cd0",
+    "negativeControl": "Wrong gender/url/number/status, malformed mirror and unrelated current asset/mirror must reject",
+    "noRuntimeDataChange": true
+  },
+  "allOther403ReceiptsEntirelyIdentical": true,
+  "oldStale163EntirelyIdentical": true,
+  "newAdoption": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "nativeActual": {
+    "passed": 10,
+    "failed": 0,
+    "oldThreeFilesPassed": 5,
+    "newURI2": 2,
+    "negativeControls": 14,
+    "receipt440ThreeTests": 3
+  }
+}
