@@ -1,0 +1,940 @@
+{
+  "schemaVersion": 1,
+  "base": "46a726992954531ebf211419b1157299ad68cfc2",
+  "status": "historical_reference_only",
+  "electionDate": "2012-01-14",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "limitation": "2011年参考边界早于2012投票日并非当届法定界；文化里2009年前名录无记录，不回溯套用2009。三村不分摊、不重构原票，不改源代码、原法定界状态。",
+  "geometry": {
+    "oldFile": "assets/village-history/2011-01-01/10005-2012-stable-reference.json",
+    "oldSHA256": "24914689483f95abbd67d2099e815a1944a0de5cee33d2ddd008edfebfc3e93e",
+    "extraFile": "assets/village-history/2011-01-01/10005-2012-toufen-three-reference.json",
+    "extraSHA256": "c08c3b489cc73fc4c8964e3a35ecc16e912ec6266c67826ee32ecaf2e0d5649f",
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10005.json",
+    "sourceSHA256": "cc9252dd9a7afa970e1e340a17746f332425b75e54886b7a77e45272d4e874e9",
+    "rawTopologyValidCount": 274,
+    "projectedTopologyValidCount": 274,
+    "priorShapes": 271,
+    "priorGeometryEqual": 271,
+    "projectedOriginalPathExact": 265,
+    "sourceRawProps": [
+      {
+        "id": "10005050031",
+        "name": "合興里",
+        "town": "10005050",
+        "county": "10005"
+      },
+      {
+        "id": "10005050032",
+        "name": "文化里",
+        "town": "10005050",
+        "county": "10005"
+      },
+      {
+        "id": "10005050017",
+        "name": "蟠桃里",
+        "town": "10005050",
+        "county": "10005"
+      }
+    ],
+    "maxIntersectionArea": 0,
+    "existingSVGTopologyValidCount": 271,
+    "projection": "rotated Mercator established center 120.97/23.60/275/300, scale 10000; raw arcs stitched and projected 6 decimals. All new polygons checked against actual old SVG polygons as well as source topology."
+  },
+  "officialRISArchive": {
+    "path": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "members": [
+      {
+        "member": "101-12.zip",
+        "memberSHA256": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+        "inner": "vill10112b",
+        "innerSHA256": "0e6205243db07e14635b63c51644b6df3d751d9ee2e33ca625dda61adf159e5d",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372c31303030353035302cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312c31303030353035302ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322c31303030353035302ca4e5a4c6a8bda1402c"
+          }
+        ]
+      },
+      {
+        "member": "99-03.zip",
+        "memberSHA256": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+        "inner": "vill9903b",
+        "innerSHA256": "34763b4a30aa0fa9e7db1d1389aac4c66ec2969835c69b9bc5d419b039f301b5",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322ca4e5a4c6a8bda1402c"
+          }
+        ]
+      },
+      {
+        "member": "99-06.zip",
+        "memberSHA256": "a1daba08b3184467c79fa53bf8cd8fc4990e0557776723add19c41383e694de9",
+        "inner": "vill9906b",
+        "innerSHA256": "7a4bf8c7c7e901bb2b4885c603f9fb1971e29610dd664c2ed7e5416ae5662871",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322ca4e5a4c6a8bda1402c"
+          }
+        ]
+      },
+      {
+        "member": "99-07.zip",
+        "memberSHA256": "15af20482b8d624d4a73ce155eefcad15ab29c0b81d994d133fe9eef0e74972a",
+        "inner": "vill9907b",
+        "innerSHA256": "7a4bf8c7c7e901bb2b4885c603f9fb1971e29610dd664c2ed7e5416ae5662871",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322ca4e5a4c6a8bda1402c"
+          }
+        ]
+      },
+      {
+        "member": "99-10.zip",
+        "memberSHA256": "3105dec6a59bc22b48eb85cfe732c413e141ef0701b4325c163220b1b59b798e",
+        "inner": "vill9910b",
+        "innerSHA256": "9f1528bd49c460c2e6dc1d72e3cc4fdcf99c8208cca6c65ad4d7528e85ed23ea",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322ca4e5a4c6a8bda1402c"
+          }
+        ]
+      },
+      {
+        "member": "99-11.zip",
+        "memberSHA256": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36",
+        "inner": "vill9911b",
+        "innerSHA256": "b490a85e646c9bea30d3582c8908e7f867ab73cdb2037b280455b534b8e37d5a",
+        "rows": [
+          {
+            "code": "10005050017",
+            "name": "蟠桃里",
+            "rawHex": "31303030353035303031372cc2cfaee7a8bda1402c"
+          },
+          {
+            "code": "10005050031",
+            "name": "合興里",
+            "rawHex": "31303030353035303033312ca658bfb3a8bda1402c"
+          },
+          {
+            "code": "10005050032",
+            "name": "文化里",
+            "rawHex": "31303030353035303033322ca4e5a4c6a8bda1402c"
+          }
+        ]
+      }
+    ]
+  },
+  "shards": {
+    "president-regional": {
+      "shard": "assets/village-elections/2012-president-regional/10005.json",
+      "oldShardSHA256": "6a85a5a78466a5d1ff547cfc9c45617256be4eec65c44b50519bd586e8bbcf06",
+      "rawOldShardSHA256": "6a85a5a78466a5d1ff547cfc9c45617256be4eec65c44b50519bd586e8bbcf06",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_004_00_000_0000.json",
+          "sha256": "6f7222f833e8cf7fed011daa8387c83773500c693f084ca049e24e66009dec3f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/L/06_004_00_000_0000.json",
+          "sha256": "fdfd125084cf77d1b82a3d6c1bdbc4b8ae73c181327799078740a040015a55c5",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/fddf766f2a250a2e3688d644fda346d2/D/06_004_00_000_0000.json",
+          "sha256": "dee7d9db95375690d6aad2e7f4da1faeb56a9bb69a4e70ebbbb366200c9b96ac",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "06:004:00:009:0149": "10005050031",
+        "06:004:00:009:0150": "10005050032",
+        "06:004:00:009:0154": "10005050017"
+      },
+      "rows": {
+        "06:004:00:009:0149": {
+          "mapId": "10005050031",
+          "referenceReportingKey": "06:004:00:009:0149",
+          "officialName": "合興里",
+          "votes": [
+            [
+              "00:000:01:1",
+              420
+            ],
+            [
+              "00:000:01:2",
+              1085
+            ],
+            [
+              "00:000:01:3",
+              53
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2033,
+            "ballots_cast": 1566,
+            "valid_votes": 1558,
+            "invalid_votes": 8
+          }
+        },
+        "06:004:00:009:0150": {
+          "mapId": "10005050032",
+          "referenceReportingKey": "06:004:00:009:0150",
+          "officialName": "文化里",
+          "votes": [
+            [
+              "00:000:01:1",
+              587
+            ],
+            [
+              "00:000:01:2",
+              1361
+            ],
+            [
+              "00:000:01:3",
+              57
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2602,
+            "ballots_cast": 2016,
+            "valid_votes": 2005,
+            "invalid_votes": 11
+          }
+        },
+        "06:004:00:009:0154": {
+          "mapId": "10005050017",
+          "referenceReportingKey": "06:004:00:009:0154",
+          "officialName": "蟠桃里",
+          "votes": [
+            [
+              "00:000:01:1",
+              856
+            ],
+            [
+              "00:000:01:2",
+              2461
+            ],
+            [
+              "00:000:01:3",
+              94
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 4509,
+            "ballots_cast": 3436,
+            "valid_votes": 3411,
+            "invalid_votes": 25
+          }
+        }
+      },
+      "priorMatches": 271,
+      "newMatches": 274
+    },
+    "legislative-regional": {
+      "shard": "assets/village-elections/2012-legislative-regional/10005.json",
+      "oldShardSHA256": "45cae124679c935983ee3a7155c5217d1c1a03c8fcf1b8efa3d01c197f2bccf4",
+      "rawOldShardSHA256": "45cae124679c935983ee3a7155c5217d1c1a03c8fcf1b8efa3d01c197f2bccf4",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_004_00_000_0000.json",
+          "sha256": "fc293234b6ac427359d79adbd52a86fa96f642c6ce2f2a63b83f9783917ad355",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/L/06_004_00_000_0000.json",
+          "sha256": "d9522d7c45aafb1f60c32156e04e94c4e7e58dcbb806c63a13a365ef715c11b0",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/081e3c257ceca0979fd3f92797ce4b8a/D/06_004_00_000_0000.json",
+          "sha256": "a8f93ee629516bd2a5b96147d05826c2ec0a6e085130f558427b6541e839ef3f",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "06:004:02:009:0149": "10005050031",
+        "06:004:02:009:0150": "10005050032",
+        "06:004:02:009:0154": "10005050017"
+      },
+      "rows": {
+        "06:004:02:009:0149": {
+          "mapId": "10005050031",
+          "referenceReportingKey": "06:004:00:009:0149",
+          "officialName": "合興里",
+          "votes": [
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:1:杨长镇",
+              421
+            ],
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:2:徐耀昌",
+              1115
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2009,
+            "ballots_cast": 1557,
+            "valid_votes": 1536,
+            "invalid_votes": 21
+          }
+        },
+        "06:004:02:009:0150": {
+          "mapId": "10005050032",
+          "referenceReportingKey": "06:004:00:009:0150",
+          "officialName": "文化里",
+          "votes": [
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:1:杨长镇",
+              573
+            ],
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:2:徐耀昌",
+              1383
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2556,
+            "ballots_cast": 1981,
+            "valid_votes": 1956,
+            "invalid_votes": 25
+          }
+        },
+        "06:004:02:009:0154": {
+          "mapId": "10005050017",
+          "referenceReportingKey": "06:004:00:009:0154",
+          "officialName": "蟠桃里",
+          "votes": [
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:1:杨长镇",
+              840
+            ],
+            [
+              "legislative:2012:regional:苗栗县:苗栗县第02选区:2:徐耀昌",
+              2408
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 4349,
+            "ballots_cast": 3321,
+            "valid_votes": 3248,
+            "invalid_votes": 73
+          }
+        }
+      },
+      "priorMatches": 271,
+      "newMatches": 274
+    },
+    "legislative-party": {
+      "shard": "assets/village-elections/2012-legislative-party/10005.json",
+      "oldShardSHA256": "17b1235a672bbcf5783c4b7bee15dad3d1754f46744639f1b72887f0cf80ba42",
+      "rawOldShardSHA256": "17b1235a672bbcf5783c4b7bee15dad3d1754f46744639f1b72887f0cf80ba42",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_004_00_000_0000.json",
+          "sha256": "2561a72d08a12516a666c1036f78711b0e90445b4f5c843b97a498dc9665c4be",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/L/06_004_00_000_0000.json",
+          "sha256": "3cc8d8db2880890c4f60039c118d132a25f5f864d295d4c6ed1564042aeb0cda",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/49aafb9a733932d689dc0373a81b3966/D/06_004_00_000_0000.json",
+          "sha256": "96ca91a60f11b6b2fd9db8707af71a1da15e804cdb60a1ce6c80ebf9088a3f58",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "06:004:00:009:0149": "10005050031",
+        "06:004:00:009:0150": "10005050032",
+        "06:004:00:009:0154": "10005050017"
+      },
+      "rows": {
+        "06:004:00:009:0149": {
+          "mapId": "10005050031",
+          "referenceReportingKey": "06:004:00:009:0149",
+          "officialName": "合興里",
+          "votes": [
+            [
+              "00:000:01:1",
+              10
+            ],
+            [
+              "00:000:01:2",
+              9
+            ],
+            [
+              "00:000:01:3",
+              353
+            ],
+            [
+              "00:000:01:4",
+              46
+            ],
+            [
+              "00:000:01:5",
+              932
+            ],
+            [
+              "00:000:01:6",
+              18
+            ],
+            [
+              "00:000:01:7",
+              21
+            ],
+            [
+              "00:000:01:8",
+              18
+            ],
+            [
+              "00:000:01:9",
+              128
+            ],
+            [
+              "00:000:01:10",
+              4
+            ],
+            [
+              "00:000:01:11",
+              5
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2034,
+            "ballots_cast": 1566,
+            "valid_votes": 1544,
+            "invalid_votes": 22
+          }
+        },
+        "06:004:00:009:0150": {
+          "mapId": "10005050032",
+          "referenceReportingKey": "06:004:00:009:0150",
+          "officialName": "文化里",
+          "votes": [
+            [
+              "00:000:01:1",
+              25
+            ],
+            [
+              "00:000:01:2",
+              14
+            ],
+            [
+              "00:000:01:3",
+              456
+            ],
+            [
+              "00:000:01:4",
+              68
+            ],
+            [
+              "00:000:01:5",
+              1156
+            ],
+            [
+              "00:000:01:6",
+              28
+            ],
+            [
+              "00:000:01:7",
+              29
+            ],
+            [
+              "00:000:01:8",
+              28
+            ],
+            [
+              "00:000:01:9",
+              171
+            ],
+            [
+              "00:000:01:10",
+              4
+            ],
+            [
+              "00:000:01:11",
+              5
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 2603,
+            "ballots_cast": 2017,
+            "valid_votes": 1984,
+            "invalid_votes": 33
+          }
+        },
+        "06:004:00:009:0154": {
+          "mapId": "10005050017",
+          "referenceReportingKey": "06:004:00:009:0154",
+          "officialName": "蟠桃里",
+          "votes": [
+            [
+              "00:000:01:1",
+              40
+            ],
+            [
+              "00:000:01:2",
+              23
+            ],
+            [
+              "00:000:01:3",
+              705
+            ],
+            [
+              "00:000:01:4",
+              98
+            ],
+            [
+              "00:000:01:5",
+              2036
+            ],
+            [
+              "00:000:01:6",
+              40
+            ],
+            [
+              "00:000:01:7",
+              48
+            ],
+            [
+              "00:000:01:8",
+              46
+            ],
+            [
+              "00:000:01:9",
+              313
+            ],
+            [
+              "00:000:01:10",
+              5
+            ],
+            [
+              "00:000:01:11",
+              6
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 4509,
+            "ballots_cast": 3434,
+            "valid_votes": 3360,
+            "invalid_votes": 74
+          }
+        }
+      },
+      "priorMatches": 271,
+      "newMatches": 274
+    },
+    "legislative-plains": {
+      "shard": "assets/village-elections/2012-legislative-plains/10005.json",
+      "oldShardSHA256": "6ae223771cc7889ce259a1dafb32315cefee25aaae240694b76a2cbac84ab3e8",
+      "rawOldShardSHA256": "6ae223771cc7889ce259a1dafb32315cefee25aaae240694b76a2cbac84ab3e8",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_004_00_000_0000.json",
+          "sha256": "4d47372ba41d8971de8605417965f0ce5a2ea68c7e335cbc76568b0b3e685b11",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/L/06_004_00_000_0000.json",
+          "sha256": "294a844301cc70145f3ced93228fef0f99492491bd7bb8376bcecbab5466a442",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/316878eaf087d5393fa34250806f4f45/D/06_004_00_000_0000.json",
+          "sha256": "e17979d622920e86d4adafc40e5d12ec8536dbc1c0038c1ad77fe903e36f64b2",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "06:004:00:009:0149": "10005050031",
+        "06:004:00:009:0150": "10005050032",
+        "06:004:00:009:0154": "10005050017"
+      },
+      "rows": {
+        "06:004:00:009:0149": {
+          "mapId": "10005050031",
+          "referenceReportingKey": "06:004:00:009:0149",
+          "officialName": "合興里",
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              2
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          }
+        },
+        "06:004:00:009:0150": {
+          "mapId": "10005050032",
+          "referenceReportingKey": "06:004:00:009:0150",
+          "officialName": "文化里",
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              3
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              4
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              1
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              1
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 9,
+            "ballots_cast": 9,
+            "valid_votes": 9,
+            "invalid_votes": 0
+          }
+        },
+        "06:004:00:009:0154": {
+          "mapId": "10005050017",
+          "referenceReportingKey": "06:004:00:009:0154",
+          "officialName": "蟠桃里",
+          "votes": [
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:1:廖国栋",
+              14
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:2:洪国治",
+              14
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:3:忠仁．达禄斯",
+              1
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:4:林金瑛",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:5:詹金福",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:6:林正二",
+              4
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:7:陈连顺",
+              0
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:8:马跃‧比吼 Mayaw‧Biho",
+              1
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:9:郑天财 Sra．Kacaw",
+              3
+            ],
+            [
+              "legislative:2012:plains:全部地区（含金门、马祖）:2012年平地原住民立委选举:10:笛布斯．𫖮赉",
+              5
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 64,
+            "ballots_cast": 44,
+            "valid_votes": 42,
+            "invalid_votes": 2
+          }
+        }
+      },
+      "priorMatches": 271,
+      "newMatches": 274
+    },
+    "legislative-mountain": {
+      "shard": "assets/village-elections/2012-legislative-mountain/10005.json",
+      "oldShardSHA256": "1a1c2d43365c12e61873fdc91a8c40a0e8fe1bd72cbb1e2cb2fde2c8d4a89b1c",
+      "rawOldShardSHA256": "1a1c2d43365c12e61873fdc91a8c40a0e8fe1bd72cbb1e2cb2fde2c8d4a89b1c",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_004_00_000_0000.json",
+          "sha256": "77986e1a0c3b927db7ef149b9952094f2a420bd35421767ea016e85a0a381721",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/L/06_004_00_000_0000.json",
+          "sha256": "0bb8de7b056bca53ae2b8da75fd85c5889858a0122f320dfec73f1f289998009",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/307d44476f8a7ef5d5d4b3c33ecf5c43/D/06_004_00_000_0000.json",
+          "sha256": "b5b8788dbb445d1e4abe4b1541992a24b90de81745fbcd87fbcb5712e1ca56ee",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "06:004:00:009:0149": "10005050031",
+        "06:004:00:009:0150": "10005050032",
+        "06:004:00:009:0154": "10005050017"
+      },
+      "rows": {
+        "06:004:00:009:0149": {
+          "mapId": "10005050031",
+          "referenceReportingKey": "06:004:00:009:0149",
+          "officialName": "合興里",
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        "06:004:00:009:0150": {
+          "mapId": "10005050032",
+          "referenceReportingKey": "06:004:00:009:0150",
+          "officialName": "文化里",
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              3
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 8,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          }
+        },
+        "06:004:00:009:0154": {
+          "mapId": "10005050017",
+          "referenceReportingKey": "06:004:00:009:0154",
+          "officialName": "蟠桃里",
+          "votes": [
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:1:曾智勇",
+              1
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:2:高金素梅",
+              4
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:3:邱文生",
+              0
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:4:孔文吉",
+              5
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:5:瓦历斯‧贝林 Walis‧Perin",
+              4
+            ],
+            [
+              "legislative:2012:mountain:全部地区（含金门、马祖）:2012年山地原住民立委选举:6:简东明 Uliw．Qaljupayare",
+              2
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 23,
+            "ballots_cast": 17,
+            "valid_votes": 16,
+            "invalid_votes": 1
+          }
+        }
+      },
+      "priorMatches": 271,
+      "newMatches": 274
+    }
+  }
+}

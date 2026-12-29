@@ -280,6 +280,10 @@
  versions['history-early-seat-map.js']+='-provincial-kh-hc89-v1';
  versions['history-village-core.js']+='-yuanlin2009-dafeng-v1';
  versions['history-villages.js']+='-yuanlin2009-dafeng-v1';
+ versions['history-coverage.js']+='-miaoli2026-township-original-source-v1';
+ versions['history-village-core.js']+='-miaoli2012-toufen-three-v1';
+ versions['history-villages.js']+='-miaoli2012-toufen-three-v1';
+ versions['history-local.js']+='-penghu1994-registration-gender-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

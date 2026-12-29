@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "46a726992954531ebf211419b1157299ad68cfc2",
+  "status": "candidate_provenance_only_pending_formal_release_and_actual_online_verification",
+  "scope": "1994-01-29 Penghu township candidate prior votes and gender, county council prior candidate votes plus contemporary and pre-poll incumbent flags",
+  "officialDirectOriginals": {
+    "p2": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg",
+      "status": 200,
+      "sha256": "5f69177d1a6945c18c542a16de1ac6b3c21fc010e76042f4464dfe4c595243e2",
+      "bytes": 8819811,
+      "contentType": "image/jpeg"
+    },
+    "p3": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+      "status": 200,
+      "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+      "bytes": 7442488,
+      "contentType": "image/jpeg"
+    },
+    "prepoll": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+      "status": 200,
+      "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+      "bytes": 8766674,
+      "contentType": "image/jpeg"
+    },
+    "register": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+      "status": 200,
+      "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+      "bytes": 10086970,
+      "contentType": "image/jpeg"
+    },
+    "hsieh1990": {
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_16.jpg&imgFolder=rb19900115_90",
+      "status": 200,
+      "sha256": "f40fbbb3e35919c3becfc71aa2d006b258c409b69595a636aa4cc2831eb403d2",
+      "bytes": 446843,
+      "contentType": "Image/JPEG"
+    },
+    "hsu1990": {
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_18.jpg&imgFolder=rb19900115_90",
+      "status": 200,
+      "sha256": "0473b06bd58d76fbba7c954ef39ab372122e127cea57f29be7ed762d51da291e",
+      "bytes": 502366,
+      "contentType": "Image/JPEG"
+    },
+    "hsieh1996": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E6%BE%8E%E6%B9%96%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "status": 200,
+      "sha256": "5832bd504bd27d671a70e982a7638628fdb35b72ffc69b55ee493736d9fc8038",
+      "bytes": 10501815,
+      "contentType": "application/pdf"
+    }
+  },
+  "fixedResearchHeads": [
+    {
+      "number": 424,
+      "head": "f087cd8cd4919cfea068ed684a1b85b83240bfa5",
+      "state": "closed",
+      "merged": false
+    },
+    {
+      "number": 425,
+      "head": "6005392c4e57cbbbd1899988d4e80a1c6bc0863e",
+      "state": "closed",
+      "merged": false
+    },
+    {
+      "number": 492,
+      "head": "250562e2164b3de566ce833bacc2c7a98d05818d",
+      "state": "closed",
+      "merged": false
+    },
+    {
+      "number": 612,
+      "head": "8ea3866bc58d27b114bc59c194d3fdf3374fbce8",
+      "state": "closed",
+      "merged": false
+    }
+  ],
+  "sourceHeadFilesExact": {
+    "424": {
+      "sources/history-expansion/research/1994-penghu-township-contemporary-returns/evidence.json": true,
+      "sources/history-expansion/research/1994-penghu-township-contemporary-returns/candidates.csv": true
+    },
+    "425": {
+      "sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json": true
+    },
+    "492": {
+      "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json": true,
+      "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/fields.csv": true,
+      "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json": true
+    },
+    "612": {
+      "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json": true
+    }
+  },
+  "files": {
+    "assets/history-local-1994.json": {
+      "blob": "41960b454cea19a88e44326d0690c8b8212ad149",
+      "sha256": "3613da6b1c0de16fe30b0859335fef576bc2bf593dd580245c6790a26b2b74a0",
+      "bytes": 1413093,
+      "liveExact": true
+    },
+    "assets/history-local-1994-council.json": {
+      "blob": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7",
+      "sha256": "920161ccc74996cebe03488b4d6955667f45d461d3868ecb59125f016565a004",
+      "bytes": 1604594,
+      "liveExact": true
+    },
+    "history-local.js": {
+      "blob": "b7d1c6e2cab696f09b383b7730d49e7fda23c8ea",
+      "sha256": "a075ddbdeaf4786619113cb7474999a21c793b3aebf920ef9830c960cff84819",
+      "bytes": 148627,
+      "liveExact": true
+    },
+    "history-loader.js": {
+      "blob": "de67265a09a46edb0b5fb85fc85ce0b2190ca303",
+      "sha256": "ea872c9330472341e6404658a78bda88b7eaaf5a8cb91818721b8e09c2aba0d7",
+      "bytes": 46456,
+      "liveExact": true
+    },
+    "reports/backfill-task-library.json": {
+      "blob": "036c0432cf94472d8533fddf524024291edb2958",
+      "sha256": "4564dd3d4acd650fb8b66da2fb872cb0161f6cb05529a762ec9e6b90eaa57b51",
+      "bytes": 5204373,
+      "liveExact": null
+    },
+    "AGENTS.md": {
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "sha256": "08fed59d7b3c4467f40f752226c5b3883b374486423ea1c20bbf57a8a3d615d4",
+      "bytes": 6683,
+      "liveExact": null
+    },
+    "docs/election-data-standard.md": {
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "sha256": "40e1b1b6c4499573520dc42530c5f2a1b4a42a800e57c424eb9b29e075777159",
+      "bytes": 11845,
+      "liveExact": null
+    },
+    "config/election-data-requirements.json": {
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "sha256": "4af6692a521f469de239231cdea28098e6244106d4afaf9aa109f77a602f1cc6",
+      "bytes": 21903,
+      "liveExact": null
+    },
+    "docs/collaboration-v2.md": {
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "sha256": "5daf01b6644822b2ae042737690c220a12505c0e90002d6d22ef519e22aa27fb",
+      "bytes": 8822,
+      "liveExact": null
+    },
+    "docs/release-process.md": {
+      "blob": "5c25a32088775c46af8451c880e0115337442b66",
+      "sha256": "734df24b0f1beee6c99d593a91a09507ecbdd304e6b5a53306145fc8f49e28ab",
+      "bytes": 5234,
+      "liveExact": null
+    },
+    "docs/village-elections.md": {
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "sha256": "1552897dc9df6f0b2dfe9f8d6a19da4184d1f66eddf3b8c6ec66a6c156f37f54",
+      "bytes": 40207,
+      "liveExact": null
+    },
+    "scripts/pr_review_cache.py": {
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "sha256": "e5681abc6ff3e929be5e3fbe405f988f5ff03755582ccc754bedc25e04d5a777",
+      "bytes": 7502,
+      "liveExact": null
+    },
+    "sources/history-1994-township.json": {
+      "blob": "f8cd674b82aff6535d43b6094fc112d9c973c9d6",
+      "sha256": "5d33e85e60bf8523470efd4d2b7816a59817bd2dc27d5678a0e60fc161cbfdd1",
+      "bytes": 759947,
+      "liveExact": null
+    },
+    "scripts/build_history_local.py": {
+      "blob": "d0f01f0152ac3ab78e7de4837036c1ea2b968406",
+      "sha256": "5739a0f3945005f1e26d93792ea306f2eb34332f7a25e0801a98031be6094c65",
+      "bytes": 59838,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-township-contemporary-returns/evidence.json": {
+      "blob": "a8e923341e875687cc072bd058d54b8ed52f6549",
+      "sha256": "ef08b0f5b007d935ff71d7a657239b7f776ecb1a681151fe8ac396a5ad3f339f",
+      "bytes": 8118,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-township-contemporary-returns/candidates.csv": {
+      "blob": "7aaad66036a05ca1c53557191c878086f72d2300",
+      "sha256": "8376ce056248dacd0aa91fb3a22ba06acc151b7fc1b9fb8ff901b12b5c568e21",
+      "bytes": 771,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json": {
+      "blob": "807071c76a891b6b7fecd44a2dba20da283ac2fb",
+      "sha256": "cd395bb8d027f11215091a984b0ccd8682a03edfbdcef51501a8e89bfaf6107f",
+      "bytes": 10675,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json": {
+      "blob": "db83f2737e34caaa35570d34382f280f1b0c77b1",
+      "sha256": "7ed170a3053f0f37d1d8769737f76843b9195fb27edd66a41896c9aae6f06cc3",
+      "bytes": 6151,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/fields.csv": {
+      "blob": "b06b1ceebfc4c20a21435b648fc39dba3d78bc7d",
+      "sha256": "a375771d3b0f0fb2e51ad3f3d1dbf7a4b6322a05d2bc71d0d3d10f8d89f63cd7",
+      "bytes": 850,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json": {
+      "blob": "50bde98831cd49248aa04da7c97b282d3b218ed9",
+      "sha256": "7e7b9643934c85664f8833ba2bf2ea8eb4669bb4e6e52ecb6bb62bdf4443bee0",
+      "bytes": 3653,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json": {
+      "blob": "d1d631f3b77d08a7f4967988718ed250ef8e6b4b",
+      "sha256": "e608db40cb9bf4154ced7a83fefa56a6723bcd56948698de17e58cf377571355",
+      "bytes": 5157,
+      "liveExact": null
+    }
+  },
+  "visualRegistrationReview": {
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+    "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+    "bytes": 10086970,
+    "dimensions": [
+      3000,
+      4000
+    ],
+    "crop": [
+      1000,
+      350,
+      3000,
+      900
+    ],
+    "actualVisualReview": true,
+    "source": "1993-12-28《建國日報》2版右上；縣選委會統一資料名單之記者轉錄",
+    "observed": "馬公謝明璋、湖西李春氣、白沙宋國進、西嶼楊石龍、望安許有竹、七美呂明廣及陳萬允各自原印男；不採報載黨籍或任職替代當屆正式推薦、票號及投票日任免。"
+  },
+  "priorActualUse": {
+    "townshipCandidates": 14,
+    "townshipCandidateVotes": 14,
+    "countyRegistered": 64068,
+    "countyValid": 44187,
+    "countyInvalidReported": 1983,
+    "countyCastDerived": 46170,
+    "countyReportedRate": 72.07,
+    "countyDerivedRate": 72.06,
+    "councilCandidates": 42,
+    "councilNamesExact": 41,
+    "councilNameVariant": {
+      "source": "莊雙喜",
+      "formal": "莊双喜",
+      "district": 4,
+      "number": 2,
+      "votes": 1213
+    },
+    "councilExactVotes": 42,
+    "councilElected": 19,
+    "councilContemporaryIncumbents": {
+      "reelected": 11,
+      "newlyElected": 8
+    },
+    "councilPrepollNewcomers": 9,
+    "prior492GenderFields": 6,
+    "relatedPriorChenWanyunGenderFromOtherResearch": 1,
+    "liveDataAndRuntime": 4,
+    "actualLiveVerifyRun": 52479163542
+  },
+  "newCandidate": {
+    "sourceFile": "sources/history-1994-township.json",
+    "sourceBlob": "9e306e6089533e08664cbe6cb830ff728920263b",
+    "assetFile": "assets/history-local-1994.json",
+    "assetBlob": "5385c398eeb7ab87551b999d9d92d2b1a148c948",
+    "runtimeFile": "history-local.js",
+    "runtimeBlob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e",
+    "allOtherSourceAndAssetFieldsExactAfterSevenEvidenceProjection": true,
+    "provenanceUpgrades": 7,
+    "formalValueDelta": 0,
+    "voteDelta": 0,
+    "mapDelta": 0,
+    "taskDelta": 0,
+    "changes": [
+      {
+        "id": "1994-township:澎湖县:regional:马公市:1",
+        "town": "馬公市",
+        "officialName": "謝明璋",
+        "ballot": 1,
+        "votes": 10838,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "謝明璋",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_16.jpg&imgFolder=rb19900115_90",
+          "source_locator": "同一姓名、同縣；1990馬公市議員候選資料與1996澎湖區域公報的性別均一致。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": null,
+          "support_asset_year": null,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+          "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E6%BE%8E%E6%B9%96%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+        },
+        "newEvidence": {
+          "name": "謝明璋",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 馬公市 謝明璋 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 1,
+          "votes": 10838,
+          "prior_gender_evidence": {
+            "name": "謝明璋",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_16.jpg&imgFolder=rb19900115_90",
+            "source_locator": "同一姓名、同縣；1990馬公市議員候選資料與1996澎湖區域公報的性別均一致。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": null,
+            "support_asset_year": null,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+            "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E6%BE%8E%E6%B9%96%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:湖西乡:2",
+        "town": "湖西鄉",
+        "officialName": "李春氣",
+        "ballot": 2,
+        "votes": 1433,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "李春氣",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "source_locator": "同縣、同名；2002縣議員第2區是湖西，湖西鄉公所的第9–10屆鄉長名錄提供地方身分旁證。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": "2002-council:澎湖县:regional:第2选举区:1",
+          "support_asset_year": 2002,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+          "corroboration_url": "https://www.huxi.gov.tw/ch/home.jsp?id=20"
+        },
+        "newEvidence": {
+          "name": "李春氣",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 湖西鄉 李春氣 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 2,
+          "votes": 1433,
+          "prior_gender_evidence": {
+            "name": "李春氣",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "source_locator": "同縣、同名；2002縣議員第2區是湖西，湖西鄉公所的第9–10屆鄉長名錄提供地方身分旁證。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": "2002-council:澎湖县:regional:第2选举区:1",
+            "support_asset_year": 2002,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+            "corroboration_url": "https://www.huxi.gov.tw/ch/home.jsp?id=20"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:白沙乡:1",
+        "town": "白沙鄉",
+        "officialName": "宋國進",
+        "ballot": 1,
+        "votes": 2124,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "宋國進",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "source_locator": "同鄉同名同職；2018縣議員公報同列男性及白沙鄉長經歷。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": "2005-township:澎湖县:regional:白沙乡:1",
+          "support_asset_year": 2005,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+          "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/107%E5%B9%B4/17%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC6%E9%81%B8%E8%88%89%E5%8D%80%E7%B8%A3%E8%AD%B0%E5%93%A1.pdf"
+        },
+        "newEvidence": {
+          "name": "宋國進",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 白沙鄉 宋國進 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 1,
+          "votes": 2124,
+          "prior_gender_evidence": {
+            "name": "宋國進",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "source_locator": "同鄉同名同職；2018縣議員公報同列男性及白沙鄉長經歷。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": "2005-township:澎湖县:regional:白沙乡:1",
+            "support_asset_year": 2005,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+            "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/107%E5%B9%B4/17%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC6%E9%81%B8%E8%88%89%E5%8D%80%E7%B8%A3%E8%AD%B0%E5%93%A1.pdf"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:西屿乡:1",
+        "town": "西嶼鄉",
+        "officialName": "楊石龍",
+        "ballot": 1,
+        "votes": 2186,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "楊石龍",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "source_locator": "同鄉同名同職；1998選舉資料及2005西嶼鄉長公報相符。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": "1998-township:澎湖县:regional:西屿乡:1",
+          "support_asset_year": 1998,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+          "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC4%E3%80%815%E3%80%816%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf"
+        },
+        "newEvidence": {
+          "name": "楊石龍",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 西嶼鄉 楊石龍 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 1,
+          "votes": 2186,
+          "prior_gender_evidence": {
+            "name": "楊石龍",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "source_locator": "同鄉同名同職；1998選舉資料及2005西嶼鄉長公報相符。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": "1998-township:澎湖县:regional:西屿乡:1",
+            "support_asset_year": 1998,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+            "corroboration_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC4%E3%80%815%E3%80%816%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:望安乡:1",
+        "town": "望安鄉",
+        "officialName": "許有竹",
+        "ballot": 1,
+        "votes": 946,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "許有竹",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "source_locator": "同鄉同名同職；1990望安鄉長候選名錄與1998同職性別相符。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": "1998-township:澎湖县:regional:望安乡:1",
+          "support_asset_year": 1998,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+          "corroboration_url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_18.jpg&imgFolder=rb19900115_90"
+        },
+        "newEvidence": {
+          "name": "許有竹",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 望安鄉 許有竹 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 1,
+          "votes": 946,
+          "prior_gender_evidence": {
+            "name": "許有竹",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "source_locator": "同鄉同名同職；1990望安鄉長候選名錄與1998同職性別相符。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": "1998-township:澎湖县:regional:望安乡:1",
+            "support_asset_year": 1998,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。",
+            "corroboration_url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_18.jpg&imgFolder=rb19900115_90"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:七美乡:2",
+        "town": "七美鄉",
+        "officialName": "呂明廣",
+        "ballot": 2,
+        "votes": 626,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "呂明廣",
+          "value": "男",
+          "method": "cross_election_explicit_gender_identity_linkage",
+          "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "source_locator": "同鄉同名同職；2002(3號)和2005(1號)同鄉長資料也列男。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "support_candidate_id": "1998-township:澎湖县:regional:七美乡:2",
+          "support_asset_year": 1998,
+          "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。"
+        },
+        "newEvidence": {
+          "name": "呂明廣",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 七美鄉 呂明廣 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 2,
+          "votes": 626,
+          "prior_gender_evidence": {
+            "name": "呂明廣",
+            "value": "男",
+            "method": "cross_election_explicit_gender_identity_linkage",
+            "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "source_locator": "同鄉同名同職；2002(3號)和2005(1號)同鄉長資料也列男。",
+            "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+            "support_candidate_id": "1998-township:澎湖县:regional:七美乡:2",
+            "support_asset_year": 1998,
+            "limitation": "非1994當屆登記表直接核實；不移用其他選舉的政黨、號次或現任。"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      },
+      {
+        "id": "1994-township:澎湖县:regional:七美乡:3",
+        "town": "七美鄉",
+        "officialName": "陳萬允",
+        "ballot": 3,
+        "votes": 280,
+        "gender": "男",
+        "oldEvidence": {
+          "name": "陳萬允",
+          "value": "男",
+          "source_url": "https://penghu.info/OBF746CAD0592AEB19E4",
+          "source_locator": "《續修七美鄉志》第623頁所收訪談，署名陳順益的族侄陳萬允。開票表、同鄉履歷與地方文化館藏交叉核對。",
+          "method": "documented_sex_and_election_identity_crosscheck",
+          "confidence": "cross_source_identity_match",
+          "source_report": "sources/history-expansion/research/1994-penghu-qimei-chen-wanyun-gender/evidence.json",
+          "ballot_number": 3,
+          "votes": 280,
+          "corroboration_url": "https://irlib.pccu.edu.tw/bitstream/987654321/1102/1/RRPF890100.pdf#page=91",
+          "corroboration_sha256": "4e0432c0602e4f23933d915e3947c471ce96200f36d8fd523b3d960fe247ced0"
+        },
+        "newEvidence": {
+          "name": "陳萬允",
+          "value": "男",
+          "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+          "source_sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+          "source_locator": "1993-12-28《建國日報》第2版上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長名錄 七美鄉 陳萬允 原文明印（男）；登記順序非票號。",
+          "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "method": "contemporaneous_registration_report_crosschecked_with_existing_candidate_identity",
+          "limitation": "同期記者轉錄縣選委會統一資料，非正式登記公報掃描；僅佐證性別，不採本文政黨／任職描述作正式推薦或投票日現任，亦不移植登記順序作號次。",
+          "ballot_number": 3,
+          "votes": 280,
+          "prior_gender_evidence": {
+            "name": "陳萬允",
+            "value": "男",
+            "source_url": "https://penghu.info/OBF746CAD0592AEB19E4",
+            "source_locator": "《續修七美鄉志》第623頁所收訪談，署名陳順益的族侄陳萬允。開票表、同鄉履歷與地方文化館藏交叉核對。",
+            "method": "documented_sex_and_election_identity_crosscheck",
+            "confidence": "cross_source_identity_match",
+            "source_report": "sources/history-expansion/research/1994-penghu-qimei-chen-wanyun-gender/evidence.json",
+            "ballot_number": 3,
+            "votes": 280,
+            "corroboration_url": "https://irlib.pccu.edu.tw/bitstream/987654321/1102/1/RRPF890100.pdf#page=91",
+            "corroboration_sha256": "4e0432c0602e4f23933d915e3947c471ce96200f36d8fd523b3d960fe247ced0"
+          },
+          "sourceReview": {
+            "primary": {
+              "nccu": {
+                "state": "unchecked"
+              },
+              "taiwanvotes": {
+                "state": "unchecked"
+              },
+              "cec": {
+                "state": "unchecked"
+              }
+            },
+            "external": {
+              "contemporary_registration": {
+                "state": "record",
+                "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+                "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+                "locator": "上方〈縣議員42人登記・鄉市長14人登記〉，鄉市長部份（右至左）；原圖 3000×4000，頁上方 x1050–2950/y380–730。",
+                "value": "男",
+                "interpretation": "原圖HTTP200及SHA精確，視覺核對同期報紙轉錄原欄，與已正式候選人姓名、鄉市、票號／票數身份錨一致。"
+              }
+            },
+            "adjudication": {
+              "value": "男",
+              "evidenceIds": [
+                "contemporary_registration"
+              ],
+              "reason": "更直接的當屆登記旁證，保留已採正式性別及全部原跨屆來源，不裁定黨籍、任職、票數或其他字段。",
+              "reviewer": "蛋卷",
+              "reviewedAt": "2026-12-29"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "remaining": {
+    "township": [
+      "0026b7bda4aae685d934b927",
+      "13622ea4cec0a1fe1bec2576",
+      "1af1844eb0e11b9f2e690fdc",
+      "1ecf1bce6ac2c4c2319aa6d3",
+      "1edbb938791c2e304d39eeda",
+      "7328207c1c6e0ffe5e53893a",
+      "7570deedc56baf8cae43942c",
+      "87748e0b3a434beaba5c87c0",
+      "891624417ea6791198ee75c4",
+      "94c44b727f8c5600500e9200",
+      "a416db8e3863812205cc82b5",
+      "b06f028db7de667491937e58",
+      "bf7d8d7cff47dc0ff239ffd9",
+      "c0f697fa0c6c580b22e15159",
+      "e4f214976018b58fe216d2c7",
+      "f800a7a2451dff61509f56cb",
+      "f8e86336e4c79d17f71592dc",
+      "fa31fce86e31227382c10343"
+    ],
+    "council": [
+      "15b32bfab4f2393ccbc2d325",
+      "4cf5c494f6361c3487e4527a",
+      "c5b7463265efeb4454bed8ef",
+      "49b5abb8066659aca590a206",
+      "50fdba2b8bcc2e5150fbed5f",
+      "55823a87f48f5eb7ea3ba8d8",
+      "627d5891e06da2f592b52252",
+      "826cabac7c4ffc566f538d99",
+      "84973de1a403c168ed0d332a",
+      "b106697d7cbe6c2423830598",
+      "b6af5b035d44c1f4285736b2",
+      "c8791a40bd1c17e922f48c7e",
+      "fb524c7fa6f01f38572d47ff"
+    ]
+  },
+  "limitations": [
+    "報載縣級无效1983、派生实投46170保留原证据；正式 profile_totals 必须为六乡完整统计逐列合计，史料年报缺四乡实投及无效，不能将独立县级数写为乡镇汇总或分摊。72.07/72.06原差保留。",
+    "原名单性别来源升级只增正式来源证据，不计新男女值，不认定三源、正式党籍推荐、任免、法界或选举人统计已全。",
+    "旧42+14候选票及既有现任范围不重复作为新票、地图、字段；七新来源待实际部署和上线独立核验。"
+  ]
+}
