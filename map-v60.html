@@ -2,6 +2,7 @@
 
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#147d68" name="theme-color"/><meta content="岛屿调色盘是一个免费的、面向中国大陆及其他简体中文用户的台湾地区选举可视化工具，主要服务于相关研究者及爱好者，提供交互式地图填色、历届选举数据查询与可视化等功能，致力于让选举数据的获取、分析与呈现更加便捷、直观。" name="description"/><title>岛屿调色盘</title><link rel="icon" type="image/webp" sizes="160x160" href="assets/island-palette-logo.webp?v=20261103"/><link href="style.css?v=20261212-release3" rel="stylesheet"/><link rel="preload" as="fetch" href="assets/map-base.json?v=20261031-split-v25" fetchpriority="high" crossorigin="anonymous"/><style>
 #compactScope,.appearance-toggle{display:none}
+html.comparison-embedded #compactScope,body.comparison-embedded #compactScope{display:none!important}
 body.history-mode .appearance-toggle{display:inline-flex}
 body.history-mode:not(.village-history-mode) .settings-panel.appearance-closed #mapAdvancedAppearance{display:none!important}
 body.village-history-mode .appearance-toggle{display:none}
@@ -26,9 +27,9 @@ body.analysis-mode[data-observation-tab="trends"] #historyControls.national-tren
 .history-candidate-table:not(.village-grouped-table) :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
 .history-candidate-table tr:has([data-elected=true]){font-weight:650}
 @media(max-width:760px){
- body:not(.comparison-embedded):has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}
- body:not(.comparison-embedded):not(.scope-expanded):has(#historyControls:not([hidden])) :is(#historyControls,.settings-panel,#siteAbout){display:none!important}
- body:not(.comparison-embedded):has(#historyControls:not([hidden])) .workspace-tab-hint{display:none}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):not(.scope-expanded):has(#historyControls:not([hidden])) :is(#historyControls,.settings-panel,#siteAbout){display:none!important}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):has(#historyControls:not([hidden])) .workspace-tab-hint{display:none}
  #analysisViews .spectrum-group{width:100%;flex-wrap:nowrap}
  #analysisViews .spectrum-group button{min-width:0;min-height:40px;padding:4px}
  .mobile-map-nav{padding-bottom:env(safe-area-inset-bottom)}

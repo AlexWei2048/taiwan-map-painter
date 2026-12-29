@@ -66,6 +66,7 @@ body:has(#manualBrushTools[hidden]) .canvas-edit-tools #eraser,body.history-mode
 @media(max-width:450px){#partyArchiveForm,#partyArchiveForm:has(label[hidden]){grid-template-columns:1fr}.spectrum-party-options{min-width:0}}
 </style><style>
 #compactScope,.appearance-toggle{display:none}
+html.comparison-embedded #compactScope,body.comparison-embedded #compactScope{display:none!important}
 body.history-mode .appearance-toggle{display:inline-flex}
 body.history-mode:not(.village-history-mode) .settings-panel.appearance-closed #mapAdvancedAppearance{display:none!important}
 body.village-history-mode .appearance-toggle{display:none}
@@ -90,9 +91,9 @@ body.analysis-mode[data-observation-tab="trends"] #historyControls.national-tren
 .history-candidate-table:not(.village-grouped-table) :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
 .history-candidate-table tr:has([data-elected=true]){font-weight:650}
 @media(max-width:760px){
- body:not(.comparison-embedded):has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}
- body:not(.comparison-embedded):not(.scope-expanded):has(#historyControls:not([hidden])) :is(#historyControls,.settings-panel,#siteAbout){display:none!important}
- body:not(.comparison-embedded):has(#historyControls:not([hidden])) .workspace-tab-hint{display:none}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):not(.scope-expanded):has(#historyControls:not([hidden])) :is(#historyControls,.settings-panel,#siteAbout){display:none!important}
+ html:not(.comparison-embedded) body:not(.comparison-embedded):has(#historyControls:not([hidden])) .workspace-tab-hint{display:none}
  #analysisViews .spectrum-group{width:100%;flex-wrap:nowrap}
  #analysisViews .spectrum-group button{min-width:0;min-height:40px;padding:4px}
  .mobile-map-nav{padding-bottom:env(safe-area-inset-bottom)}
