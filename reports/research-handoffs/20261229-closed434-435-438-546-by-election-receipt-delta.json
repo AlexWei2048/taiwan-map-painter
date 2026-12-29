@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "scope": "Candidate-only four existing narrow historical adoption receipts, to be included by sole release after exact generated compatibility review.",
+  "preparedParent": "42d45f40401a018a2e839eec184fe32208dcd225",
+  "proofPath": "reports/research-handoffs/20261229-closed434-435-438-546-by-election-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 434,
+      "head": "5e797822c15a942d16e4ae96ad9874836e77c835",
+      "taskKeys": [
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "remaining": [
+        "by:township:2007-07-22:台北县:林口鄉#tickets"
+      ],
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-linkou-by-election-incumbency.md",
+          "blob": "8e9c611664f790307de4e8509e477edeb7a65598"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-linkou-by-election-incumbency/evidence.json",
+          "blob": "9cd201354b9ae5e0d741ed87aec85b25914802bd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-linkou-by-election-incumbency/verify.py",
+          "blob": "f00f5e69e444e537c8b5793c8235be7425d0efae"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "5299d96894df574d97c903549d55d13d5408f1cc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+      "actualVerifyRun": 52527373679,
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳建財",
+          "incumbent",
+          false
+        ],
+        [
+          "王忠廉",
+          "incumbent",
+          false
+        ],
+        [
+          "蔡宗一",
+          "incumbent",
+          false
+        ]
+      ],
+      "scope": "prior actual adoption only, not new data",
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+        "actualLiveVerifyRun": 52527373679,
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed434-435-438-546-by-election-actual-adoption-proof.json",
+        "scope": "官方公所动态HTML现时任期三日期明确相同；三份县选委会PDF SHA原字节一致，原报道动态内容不用于三项现任裁定。"
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 435,
+      "head": "3960c1de9e040634b65f0428deeafaa2b99ad205",
+      "taskKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets"
+      ],
+      "remaining": [
+        "by:township:2008-01-26:云林县:斗六市#tickets"
+      ],
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-douliu2008-identity-and-tenure.md",
+          "blob": "4a618af0c0b2d549497069951fa6958de9f00562"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/evidence.json",
+          "blob": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2008-douliu-by-election-identity-and-tenure/verify.py",
+          "blob": "f133c7007c6b385360436381bb1304aede743856"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "5299d96894df574d97c903549d55d13d5408f1cc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+      "actualVerifyRun": 52527373679,
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳慶興",
+          "gender",
+          "男"
+        ],
+        [
+          "張和平",
+          "incumbent",
+          false
+        ]
+      ],
+      "scope": "prior actual adoption only, not new data",
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+        "actualLiveVerifyRun": 52527373679,
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed434-435-438-546-by-election-actual-adoption-proof.json",
+        "scope": "原CSV SHA＋两人原始同场字段精确，现时CNA文章具名同场；原Wayback503/法院镜像403，未冒称重读；独立县选委会第96年第6次原PDF明确2007-11-16辞职生效，原后续报道明确2008-01-26补选。仅这两个原建议，不重复后续#461其他三人现任。不处理宝山乡5+2=7大于选民6的异文。"
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 438,
+      "head": "76c5bdd70bba857c5652708947544a236ddb63eb",
+      "taskKeys": [
+        "by:council:2007-04-15:彰化县:9#tickets"
+      ],
+      "remaining": [
+        "by:council:2007-04-15:彰化县:9#tickets"
+      ],
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-changhua2007-d9-fields.md",
+          "blob": "c0b8ed058fb5c13628fe2651bbd8f2e9a2d663d4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json",
+          "blob": "7dbb339ae9d12ab0b7c37ff9efed06c2809253e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/verify.py",
+          "blob": "3fb3aac2e5972e772694a9016af81b8da1bb4162"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "5299d96894df574d97c903549d55d13d5408f1cc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+      "actualVerifyRun": 52527373679,
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳榮妹",
+          "incumbent",
+          false
+        ],
+        [
+          "林清和",
+          "incumbent",
+          false
+        ],
+        [
+          "卡照‧撒都",
+          "incumbent",
+          false
+        ],
+        [
+          "林信美",
+          "incumbent",
+          false
+        ],
+        [
+          "高明亮",
+          "incumbent",
+          false
+        ],
+        [
+          "卡照‧撒都",
+          "gender",
+          "男"
+        ]
+      ],
+      "scope": "prior actual adoption only, not new data",
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+        "actualLiveVerifyRun": 52527373679,
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed434-435-438-546-by-election-actual-adoption-proof.json",
+        "scope": "官方第243/244次会纪原文件SHA相同，CP950实际五名登记及2007-04-15票283、率60.79明确；县议会动态HTML日期、离任人和接任人实际重读。2005当届第9区公报原扫描SHA精确，公开索引明确第5号卡照．撒都男性（同名同届同职同区，不移植号次/党籍）。"
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 546,
+      "head": "8c8723440abf2c2f5239671d5273ac2de81e2458",
+      "taskKeys": [
+        "by:council:2008-04-12:澎湖县:3#gender"
+      ],
+      "remaining": [
+        "by:council:2008-04-12:澎湖县:3#gender",
+        "by:council:2008-04-12:澎湖县:3#party"
+      ],
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-baisha-2007-2008-candidate-follow-up.md",
+          "blob": "f6d91b3b8e3a2379801de2d8089f80425e870b6d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/baisha-2007-2008-follow-up/evidence.json",
+          "blob": "fa1da11be8c9451aa23871d47ecae8c7682032a8"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "5299d96894df574d97c903549d55d13d5408f1cc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+      "actualVerifyRun": 52527373679,
+      "actualPreviouslyAdoptedFields": [
+        [
+          "陳定國",
+          "gender",
+          "男"
+        ]
+      ],
+      "scope": "prior actual adoption only, not new data",
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "42d45f40401a018a2e839eec184fe32208dcd225",
+        "actualLiveVerifyRun": 52527373679,
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed434-435-438-546-by-election-actual-adoption-proof.json",
+        "scope": "原2008会纪及2014/2018两原公告扫描SHA精确；2008会纪当选与当日日期可读，当前正式2014替代同SHA原公报、2018官方结果表原文具名陳定國(男)。不推同届正式推荐。2007县公报仅索引，不能借2008无效票55，保留。"
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

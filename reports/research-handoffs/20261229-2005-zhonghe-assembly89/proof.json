@@ -1,0 +1,5930 @@
+{
+  "schemaVersion": 1,
+  "base": "68c79b28a148e59bf56927e8aebef517edc084b2",
+  "status": "historical_reference_only_candidate",
+  "year": 2005,
+  "electionDate": "2005-05-14",
+  "nature": "regular",
+  "office": "national-assembly",
+  "ballot": "party",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "中和市",
+  "townCode": "10001030",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-national-assembly-party/10001.json",
+  "rawCEC": [
+    {
+      "id": "direct-votes",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_001_00_000_0000.json",
+      "sha256": "49bd3c43463b43989c30967b10398a4e2906fc87ec168064ba12bd28cce635a5",
+      "access": "record",
+      "delivery": "official_public_direct_village_candidate_votes"
+    },
+    {
+      "id": "03001-profiles-L.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/L/03_001_00_000_0000.json",
+      "sha256": "775eac218b834a777e88eaf6b0296aac0fcc664918029deeda2add10e7817b68",
+      "access": "record",
+      "delivery": "official_direct_original_scope"
+    },
+    {
+      "id": "03001-profiles-D.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/N0/00/e479e53600167be4d5a9a9ac82948b3b/D/03_001_00_000_0000.json",
+      "sha256": "e1dd55f20a46b2723ea88aa5e7daf8f7507b4762abff2d0b48f5c9fd81f8eef8",
+      "access": "record",
+      "delivery": "official_direct_original_scope"
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/83123e01-0601-4d17-a03c-4fc00abb7de6.zip",
+      "sha256": "efd1a6cafa06cb14d5a1f59134200c23c89082874a314c1ef9ad669c872fa5b8",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年1月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e4a2240-a073-4322-98d7-bac14942818a.zip",
+      "sha256": "b48f6520ff7335a0dd9d85a2c3a7630174d9064e6074c8a15a48fbaba2cfb400",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年4月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ddde2f82-6879-404f-8e0d-6efe85c03823.zip",
+      "sha256": "674b68647c17bc4185dcacd4edfecd57e5af7f9d19dec97d7af7ebbe1ee1d87e",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年6月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年9月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年12月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年3月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/193fb02d-7098-4474-87d0-7d57e09f1f43.zip",
+      "sha256": "566557825caf1c9144d1a4cfbc2e2ff74e6fcb6d0e7aa43e7e40b3639d8ec0a3",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年6月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/d58b446e-3fc5-4e96-91f5-c3e87636f253.zip",
+      "sha256": "c028347fcb76ea8662291e91c1b6586489fae3587bbbcbb458fbf6d1b20f0051",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年12月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_96年12月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年3月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年6月"
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年12月"
+    }
+  ],
+  "oldShardSHA256": "f2e3f8a0ae7d15e73a39379970ed874f07db8b36243918d50661f208a06c19c2",
+  "oldRuntime": {
+    "matched": 485,
+    "groups": 0,
+    "locations": 367
+  },
+  "expectedRuntime": {
+    "matched": 574,
+    "groups": 0,
+    "locations": 278
+  },
+  "unitCodes": {
+    "03:001:00:003:0246": "10001030001",
+    "03:001:00:003:0247": "10001030007",
+    "03:001:00:003:0248": "10001030008",
+    "03:001:00:003:0249": "10001030009",
+    "03:001:00:003:0250": "10001030093",
+    "03:001:00:003:0251": "10001030073",
+    "03:001:00:003:0252": "10001030010",
+    "03:001:00:003:0253": "10001030011",
+    "03:001:00:003:0254": "10001030012",
+    "03:001:00:003:0255": "10001030013",
+    "03:001:00:003:0256": "10001030014",
+    "03:001:00:003:0257": "10001030015",
+    "03:001:00:003:0258": "10001030016",
+    "03:001:00:003:0260": "10001030018",
+    "03:001:00:003:0261": "10001030019",
+    "03:001:00:003:0262": "10001030025",
+    "03:001:00:003:0263": "10001030026",
+    "03:001:00:003:0264": "10001030002",
+    "03:001:00:003:0265": "10001030003",
+    "03:001:00:003:0266": "10001030004",
+    "03:001:00:003:0267": "10001030005",
+    "03:001:00:003:0268": "10001030083",
+    "03:001:00:003:0269": "10001030006",
+    "03:001:00:003:0270": "10001030084",
+    "03:001:00:003:0271": "10001030074",
+    "03:001:00:003:0272": "10001030020",
+    "03:001:00:003:0273": "10001030021",
+    "03:001:00:003:0274": "10001030075",
+    "03:001:00:003:0275": "10001030022",
+    "03:001:00:003:0276": "10001030023",
+    "03:001:00:003:0277": "10001030024",
+    "03:001:00:003:0278": "10001030027",
+    "03:001:00:003:0279": "10001030028",
+    "03:001:00:003:0280": "10001030076",
+    "03:001:00:003:0281": "10001030029",
+    "03:001:00:003:0283": "10001030031",
+    "03:001:00:003:0284": "10001030032",
+    "03:001:00:003:0285": "10001030077",
+    "03:001:00:003:0286": "10001030072",
+    "03:001:00:003:0287": "10001030033",
+    "03:001:00:003:0288": "10001030092",
+    "03:001:00:003:0289": "10001030034",
+    "03:001:00:003:0290": "10001030035",
+    "03:001:00:003:0291": "10001030036",
+    "03:001:00:003:0292": "10001030037",
+    "03:001:00:003:0293": "10001030038",
+    "03:001:00:003:0294": "10001030039",
+    "03:001:00:003:0295": "10001030078",
+    "03:001:00:003:0297": "10001030079",
+    "03:001:00:003:0298": "10001030041",
+    "03:001:00:003:0299": "10001030042",
+    "03:001:00:003:0300": "10001030043",
+    "03:001:00:003:0301": "10001030080",
+    "03:001:00:003:0302": "10001030044",
+    "03:001:00:003:0303": "10001030081",
+    "03:001:00:003:0304": "10001030082",
+    "03:001:00:003:0305": "10001030045",
+    "03:001:00:003:0306": "10001030046",
+    "03:001:00:003:0307": "10001030047",
+    "03:001:00:003:0308": "10001030048",
+    "03:001:00:003:0309": "10001030049",
+    "03:001:00:003:0310": "10001030050",
+    "03:001:00:003:0311": "10001030051",
+    "03:001:00:003:0312": "10001030052",
+    "03:001:00:003:0313": "10001030085",
+    "03:001:00:003:0314": "10001030053",
+    "03:001:00:003:0315": "10001030086",
+    "03:001:00:003:0317": "10001030055",
+    "03:001:00:003:0318": "10001030056",
+    "03:001:00:003:0319": "10001030087",
+    "03:001:00:003:0320": "10001030057",
+    "03:001:00:003:0321": "10001030088",
+    "03:001:00:003:0322": "10001030058",
+    "03:001:00:003:0323": "10001030089",
+    "03:001:00:003:0324": "10001030059",
+    "03:001:00:003:0325": "10001030060",
+    "03:001:00:003:0326": "10001030061",
+    "03:001:00:003:0327": "10001030062",
+    "03:001:00:003:0328": "10001030063",
+    "03:001:00:003:0329": "10001030090",
+    "03:001:00:003:0330": "10001030064",
+    "03:001:00:003:0331": "10001030065",
+    "03:001:00:003:0332": "10001030066",
+    "03:001:00:003:0333": "10001030067",
+    "03:001:00:003:0334": "10001030068",
+    "03:001:00:003:0335": "10001030069",
+    "03:001:00:003:0336": "10001030091",
+    "03:001:00:003:0337": "10001030070",
+    "03:001:00:003:0338": "10001030071"
+  },
+  "rows": [
+    {
+      "id": "03:001:00:003:0246",
+      "mapId": "10001030001",
+      "name": "中原里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          48
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          38
+        ],
+        [
+          "2005-national-assembly:list:6",
+          7
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          387
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          262
+        ],
+        [
+          "2005-national-assembly:list:11",
+          12
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4016,
+        "ballots_cast": 778,
+        "valid_votes": 772,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030001",
+      "risCode": "10001030001"
+    },
+    {
+      "id": "03:001:00:003:0247",
+      "mapId": "10001030007",
+      "name": "連和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          23
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          4
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          29
+        ],
+        [
+          "2005-national-assembly:list:6",
+          9
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          100
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          231
+        ],
+        [
+          "2005-national-assembly:list:11",
+          12
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1302,
+        "ballots_cast": 410,
+        "valid_votes": 408,
+        "invalid_votes": 2
+      },
+      "geoOriginalId": "65000030007",
+      "risCode": "10001030007"
+    },
+    {
+      "id": "03:001:00:003:0248",
+      "mapId": "10001030008",
+      "name": "連城里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          49
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          30
+        ],
+        [
+          "2005-national-assembly:list:4",
+          5
+        ],
+        [
+          "2005-national-assembly:list:5",
+          109
+        ],
+        [
+          "2005-national-assembly:list:6",
+          21
+        ],
+        [
+          "2005-national-assembly:list:7",
+          5
+        ],
+        [
+          "2005-national-assembly:list:8",
+          415
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          614
+        ],
+        [
+          "2005-national-assembly:list:11",
+          44
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5023,
+        "ballots_cast": 1307,
+        "valid_votes": 1293,
+        "invalid_votes": 14
+      },
+      "geoOriginalId": "65000030008",
+      "risCode": "10001030008"
+    },
+    {
+      "id": "03:001:00:003:0249",
+      "mapId": "10001030009",
+      "name": "力行里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          62
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          18
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          101
+        ],
+        [
+          "2005-national-assembly:list:6",
+          27
+        ],
+        [
+          "2005-national-assembly:list:7",
+          5
+        ],
+        [
+          "2005-national-assembly:list:8",
+          375
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          483
+        ],
+        [
+          "2005-national-assembly:list:11",
+          29
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4437,
+        "ballots_cast": 1113,
+        "valid_votes": 1107,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030009",
+      "risCode": "10001030009"
+    },
+    {
+      "id": "03:001:00:003:0250",
+      "mapId": "10001030093",
+      "name": "正行里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          8
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          8
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          52
+        ],
+        [
+          "2005-national-assembly:list:6",
+          15
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          196
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          258
+        ],
+        [
+          "2005-national-assembly:list:11",
+          16
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2224,
+        "ballots_cast": 562,
+        "valid_votes": 556,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030093",
+      "risCode": "10001030093"
+    },
+    {
+      "id": "03:001:00:003:0251",
+      "mapId": "10001030073",
+      "name": "德行里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          52
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          9
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          83
+        ],
+        [
+          "2005-national-assembly:list:6",
+          22
+        ],
+        [
+          "2005-national-assembly:list:7",
+          6
+        ],
+        [
+          "2005-national-assembly:list:8",
+          297
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          440
+        ],
+        [
+          "2005-national-assembly:list:11",
+          37
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3825,
+        "ballots_cast": 957,
+        "valid_votes": 949,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030073",
+      "risCode": "10001030073"
+    },
+    {
+      "id": "03:001:00:003:0252",
+      "mapId": "10001030010",
+      "name": "枋寮里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          32
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          7
+        ],
+        [
+          "2005-national-assembly:list:4",
+          5
+        ],
+        [
+          "2005-national-assembly:list:5",
+          50
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          319
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          300
+        ],
+        [
+          "2005-national-assembly:list:11",
+          18
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3032,
+        "ballots_cast": 752,
+        "valid_votes": 746,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030010",
+      "risCode": "10001030010"
+    },
+    {
+      "id": "03:001:00:003:0253",
+      "mapId": "10001030011",
+      "name": "漳和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          49
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          64
+        ],
+        [
+          "2005-national-assembly:list:6",
+          12
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          308
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          228
+        ],
+        [
+          "2005-national-assembly:list:11",
+          30
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2810,
+        "ballots_cast": 713,
+        "valid_votes": 705,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030011",
+      "risCode": "10001030011"
+    },
+    {
+      "id": "03:001:00:003:0254",
+      "mapId": "10001030012",
+      "name": "廟美里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          59
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          62
+        ],
+        [
+          "2005-national-assembly:list:6",
+          8
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          365
+        ],
+        [
+          "2005-national-assembly:list:9",
+          5
+        ],
+        [
+          "2005-national-assembly:list:10",
+          399
+        ],
+        [
+          "2005-national-assembly:list:11",
+          19
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3866,
+        "ballots_cast": 950,
+        "valid_votes": 936,
+        "invalid_votes": 14
+      },
+      "geoOriginalId": "65000030012",
+      "risCode": "10001030012"
+    },
+    {
+      "id": "03:001:00:003:0255",
+      "mapId": "10001030013",
+      "name": "福真里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          46
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          51
+        ],
+        [
+          "2005-national-assembly:list:6",
+          10
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          380
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          297
+        ],
+        [
+          "2005-national-assembly:list:11",
+          24
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3453,
+        "ballots_cast": 837,
+        "valid_votes": 825,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030013",
+      "risCode": "10001030013"
+    },
+    {
+      "id": "03:001:00:003:0256",
+      "mapId": "10001030014",
+      "name": "福善里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          40
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          89
+        ],
+        [
+          "2005-national-assembly:list:6",
+          23
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          355
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          408
+        ],
+        [
+          "2005-national-assembly:list:11",
+          16
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3614,
+        "ballots_cast": 971,
+        "valid_votes": 957,
+        "invalid_votes": 14
+      },
+      "geoOriginalId": "65000030014",
+      "risCode": "10001030014"
+    },
+    {
+      "id": "03:001:00:003:0257",
+      "mapId": "10001030015",
+      "name": "福美里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          60
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          13
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          70
+        ],
+        [
+          "2005-national-assembly:list:6",
+          21
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          366
+        ],
+        [
+          "2005-national-assembly:list:9",
+          5
+        ],
+        [
+          "2005-national-assembly:list:10",
+          479
+        ],
+        [
+          "2005-national-assembly:list:11",
+          29
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3998,
+        "ballots_cast": 1061,
+        "valid_votes": 1049,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030015",
+      "risCode": "10001030015"
+    },
+    {
+      "id": "03:001:00:003:0258",
+      "mapId": "10001030016",
+      "name": "福祥里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          55
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          12
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          60
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          415
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          361
+        ],
+        [
+          "2005-national-assembly:list:11",
+          16
+        ],
+        [
+          "2005-national-assembly:list:12",
+          4
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3952,
+        "ballots_cast": 952,
+        "valid_votes": 944,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030016",
+      "risCode": "10001030016"
+    },
+    {
+      "id": "03:001:00:003:0260",
+      "mapId": "10001030018",
+      "name": "福和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          43
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          9
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          56
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          302
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          292
+        ],
+        [
+          "2005-national-assembly:list:11",
+          10
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3262,
+        "ballots_cast": 738,
+        "valid_votes": 731,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030018",
+      "risCode": "10001030018"
+    },
+    {
+      "id": "03:001:00:003:0261",
+      "mapId": "10001030019",
+      "name": "佳和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          53
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          65
+        ],
+        [
+          "2005-national-assembly:list:6",
+          14
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          404
+        ],
+        [
+          "2005-national-assembly:list:9",
+          5
+        ],
+        [
+          "2005-national-assembly:list:10",
+          436
+        ],
+        [
+          "2005-national-assembly:list:11",
+          32
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4117,
+        "ballots_cast": 1045,
+        "valid_votes": 1030,
+        "invalid_votes": 15
+      },
+      "geoOriginalId": "65000030019",
+      "risCode": "10001030019"
+    },
+    {
+      "id": "03:001:00:003:0262",
+      "mapId": "10001030025",
+      "name": "新南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          66
+        ],
+        [
+          "2005-national-assembly:list:2",
+          4
+        ],
+        [
+          "2005-national-assembly:list:3",
+          24
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          139
+        ],
+        [
+          "2005-national-assembly:list:6",
+          28
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          497
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          687
+        ],
+        [
+          "2005-national-assembly:list:11",
+          60
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6517,
+        "ballots_cast": 1538,
+        "valid_votes": 1515,
+        "invalid_votes": 23
+      },
+      "geoOriginalId": "65000030025",
+      "risCode": "10001030025"
+    },
+    {
+      "id": "03:001:00:003:0263",
+      "mapId": "10001030026",
+      "name": "南山里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          39
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          15
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          62
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          353
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          434
+        ],
+        [
+          "2005-national-assembly:list:11",
+          33
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4197,
+        "ballots_cast": 957,
+        "valid_votes": 954,
+        "invalid_votes": 3
+      },
+      "geoOriginalId": "65000030026",
+      "risCode": "10001030026"
+    },
+    {
+      "id": "03:001:00:003:0264",
+      "mapId": "10001030002",
+      "name": "平河里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          90
+        ],
+        [
+          "2005-national-assembly:list:2",
+          14
+        ],
+        [
+          "2005-national-assembly:list:3",
+          30
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          139
+        ],
+        [
+          "2005-national-assembly:list:6",
+          29
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          608
+        ],
+        [
+          "2005-national-assembly:list:9",
+          4
+        ],
+        [
+          "2005-national-assembly:list:10",
+          633
+        ],
+        [
+          "2005-national-assembly:list:11",
+          49
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6912,
+        "ballots_cast": 1606,
+        "valid_votes": 1600,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030002",
+      "risCode": "10001030002"
+    },
+    {
+      "id": "03:001:00:003:0265",
+      "mapId": "10001030003",
+      "name": "信和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          42
+        ],
+        [
+          "2005-national-assembly:list:2",
+          6
+        ],
+        [
+          "2005-national-assembly:list:3",
+          8
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          79
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          365
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          327
+        ],
+        [
+          "2005-national-assembly:list:11",
+          25
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3614,
+        "ballots_cast": 879,
+        "valid_votes": 873,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030003",
+      "risCode": "10001030003"
+    },
+    {
+      "id": "03:001:00:003:0266",
+      "mapId": "10001030004",
+      "name": "仁和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          41
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          19
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          87
+        ],
+        [
+          "2005-national-assembly:list:6",
+          15
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          320
+        ],
+        [
+          "2005-national-assembly:list:9",
+          4
+        ],
+        [
+          "2005-national-assembly:list:10",
+          345
+        ],
+        [
+          "2005-national-assembly:list:11",
+          19
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3607,
+        "ballots_cast": 870,
+        "valid_votes": 858,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030004",
+      "risCode": "10001030004"
+    },
+    {
+      "id": "03:001:00:003:0267",
+      "mapId": "10001030005",
+      "name": "中正里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          33
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          71
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          385
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          346
+        ],
+        [
+          "2005-national-assembly:list:11",
+          14
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3416,
+        "ballots_cast": 898,
+        "valid_votes": 887,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030005",
+      "risCode": "10001030005"
+    },
+    {
+      "id": "03:001:00:003:0268",
+      "mapId": "10001030083",
+      "name": "中山里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          51
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          7
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          39
+        ],
+        [
+          "2005-national-assembly:list:6",
+          10
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          252
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          215
+        ],
+        [
+          "2005-national-assembly:list:11",
+          18
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2209,
+        "ballots_cast": 601,
+        "valid_votes": 596,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030083",
+      "risCode": "10001030083"
+    },
+    {
+      "id": "03:001:00:003:0269",
+      "mapId": "10001030006",
+      "name": "建和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          35
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          105
+        ],
+        [
+          "2005-national-assembly:list:6",
+          22
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          239
+        ],
+        [
+          "2005-national-assembly:list:9",
+          4
+        ],
+        [
+          "2005-national-assembly:list:10",
+          546
+        ],
+        [
+          "2005-national-assembly:list:11",
+          37
+        ],
+        [
+          "2005-national-assembly:list:12",
+          5
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3304,
+        "ballots_cast": 1020,
+        "valid_votes": 1007,
+        "invalid_votes": 13
+      },
+      "geoOriginalId": "65000030006",
+      "risCode": "10001030006"
+    },
+    {
+      "id": "03:001:00:003:0270",
+      "mapId": "10001030084",
+      "name": "碧河里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          23
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          46
+        ],
+        [
+          "2005-national-assembly:list:6",
+          17
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          302
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          243
+        ],
+        [
+          "2005-national-assembly:list:11",
+          18
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2743,
+        "ballots_cast": 675,
+        "valid_votes": 670,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030084",
+      "risCode": "10001030084"
+    },
+    {
+      "id": "03:001:00:003:0271",
+      "mapId": "10001030074",
+      "name": "宜安里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          18
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          4
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          48
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          132
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          216
+        ],
+        [
+          "2005-national-assembly:list:11",
+          21
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1577,
+        "ballots_cast": 458,
+        "valid_votes": 454,
+        "invalid_votes": 4
+      },
+      "geoOriginalId": "65000030074",
+      "risCode": "10001030074"
+    },
+    {
+      "id": "03:001:00:003:0272",
+      "mapId": "10001030020",
+      "name": "安樂里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          36
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          102
+        ],
+        [
+          "2005-national-assembly:list:6",
+          22
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          277
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          419
+        ],
+        [
+          "2005-national-assembly:list:11",
+          56
+        ],
+        [
+          "2005-national-assembly:list:12",
+          7
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3126,
+        "ballots_cast": 943,
+        "valid_votes": 939,
+        "invalid_votes": 4
+      },
+      "geoOriginalId": "65000030020",
+      "risCode": "10001030020"
+    },
+    {
+      "id": "03:001:00:003:0273",
+      "mapId": "10001030021",
+      "name": "安和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          41
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          71
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          222
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          332
+        ],
+        [
+          "2005-national-assembly:list:11",
+          26
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2550,
+        "ballots_cast": 727,
+        "valid_votes": 724,
+        "invalid_votes": 3
+      },
+      "geoOriginalId": "65000030021",
+      "risCode": "10001030021"
+    },
+    {
+      "id": "03:001:00:003:0274",
+      "mapId": "10001030075",
+      "name": "安順里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          51
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          20
+        ],
+        [
+          "2005-national-assembly:list:4",
+          4
+        ],
+        [
+          "2005-national-assembly:list:5",
+          107
+        ],
+        [
+          "2005-national-assembly:list:6",
+          31
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          344
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          522
+        ],
+        [
+          "2005-national-assembly:list:11",
+          62
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3560,
+        "ballots_cast": 1161,
+        "valid_votes": 1150,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030075",
+      "risCode": "10001030075"
+    },
+    {
+      "id": "03:001:00:003:0275",
+      "mapId": "10001030022",
+      "name": "安平里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          36
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          109
+        ],
+        [
+          "2005-national-assembly:list:6",
+          15
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          308
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          588
+        ],
+        [
+          "2005-national-assembly:list:11",
+          52
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4051,
+        "ballots_cast": 1137,
+        "valid_votes": 1128,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030022",
+      "risCode": "10001030022"
+    },
+    {
+      "id": "03:001:00:003:0276",
+      "mapId": "10001030023",
+      "name": "中安里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          41
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          114
+        ],
+        [
+          "2005-national-assembly:list:6",
+          38
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          266
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          530
+        ],
+        [
+          "2005-national-assembly:list:11",
+          74
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3544,
+        "ballots_cast": 1088,
+        "valid_votes": 1081,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030023",
+      "risCode": "10001030023"
+    },
+    {
+      "id": "03:001:00:003:0277",
+      "mapId": "10001030024",
+      "name": "泰安里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          28
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          18
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          105
+        ],
+        [
+          "2005-national-assembly:list:6",
+          18
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          305
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          361
+        ],
+        [
+          "2005-national-assembly:list:11",
+          22
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3265,
+        "ballots_cast": 872,
+        "valid_votes": 865,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030024",
+      "risCode": "10001030024"
+    },
+    {
+      "id": "03:001:00:003:0278",
+      "mapId": "10001030027",
+      "name": "秀山里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          45
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          88
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          309
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          380
+        ],
+        [
+          "2005-national-assembly:list:11",
+          28
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3729,
+        "ballots_cast": 898,
+        "valid_votes": 887,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030027",
+      "risCode": "10001030027"
+    },
+    {
+      "id": "03:001:00:003:0279",
+      "mapId": "10001030028",
+      "name": "秀成里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          22
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          69
+        ],
+        [
+          "2005-national-assembly:list:6",
+          18
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          255
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          294
+        ],
+        [
+          "2005-national-assembly:list:11",
+          41
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2989,
+        "ballots_cast": 723,
+        "valid_votes": 719,
+        "invalid_votes": 4
+      },
+      "geoOriginalId": "65000030028",
+      "risCode": "10001030028"
+    },
+    {
+      "id": "03:001:00:003:0280",
+      "mapId": "10001030076",
+      "name": "秀義里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          24
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          62
+        ],
+        [
+          "2005-national-assembly:list:6",
+          20
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          255
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          294
+        ],
+        [
+          "2005-national-assembly:list:11",
+          19
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2335,
+        "ballots_cast": 703,
+        "valid_votes": 692,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030076",
+      "risCode": "10001030076"
+    },
+    {
+      "id": "03:001:00:003:0281",
+      "mapId": "10001030029",
+      "name": "秀福里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          58
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          12
+        ],
+        [
+          "2005-national-assembly:list:4",
+          4
+        ],
+        [
+          "2005-national-assembly:list:5",
+          123
+        ],
+        [
+          "2005-national-assembly:list:6",
+          24
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          403
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          506
+        ],
+        [
+          "2005-national-assembly:list:11",
+          58
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4145,
+        "ballots_cast": 1202,
+        "valid_votes": 1193,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030029",
+      "risCode": "10001030029"
+    },
+    {
+      "id": "03:001:00:003:0283",
+      "mapId": "10001030031",
+      "name": "秀明里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          34
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          4
+        ],
+        [
+          "2005-national-assembly:list:5",
+          152
+        ],
+        [
+          "2005-national-assembly:list:6",
+          36
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          262
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          582
+        ],
+        [
+          "2005-national-assembly:list:11",
+          48
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4142,
+        "ballots_cast": 1151,
+        "valid_votes": 1140,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030031",
+      "risCode": "10001030031"
+    },
+    {
+      "id": "03:001:00:003:0284",
+      "mapId": "10001030032",
+      "name": "秀峰里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          33
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          92
+        ],
+        [
+          "2005-national-assembly:list:6",
+          31
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          237
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          447
+        ],
+        [
+          "2005-national-assembly:list:11",
+          31
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3442,
+        "ballots_cast": 899,
+        "valid_votes": 887,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030032",
+      "risCode": "10001030032"
+    },
+    {
+      "id": "03:001:00:003:0285",
+      "mapId": "10001030077",
+      "name": "秀士里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          17
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          81
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          162
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          335
+        ],
+        [
+          "2005-national-assembly:list:11",
+          38
+        ],
+        [
+          "2005-national-assembly:list:12",
+          4
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2193,
+        "ballots_cast": 681,
+        "valid_votes": 676,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030077",
+      "risCode": "10001030077"
+    },
+    {
+      "id": "03:001:00:003:0286",
+      "mapId": "10001030072",
+      "name": "秀水里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          27
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          107
+        ],
+        [
+          "2005-national-assembly:list:6",
+          24
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          232
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          525
+        ],
+        [
+          "2005-national-assembly:list:11",
+          30
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3466,
+        "ballots_cast": 974,
+        "valid_votes": 963,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030072",
+      "risCode": "10001030072"
+    },
+    {
+      "id": "03:001:00:003:0287",
+      "mapId": "10001030033",
+      "name": "秀仁里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          36
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          5
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          50
+        ],
+        [
+          "2005-national-assembly:list:6",
+          3
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          201
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          265
+        ],
+        [
+          "2005-national-assembly:list:11",
+          22
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2372,
+        "ballots_cast": 592,
+        "valid_votes": 584,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030033",
+      "risCode": "10001030033"
+    },
+    {
+      "id": "03:001:00:003:0288",
+      "mapId": "10001030092",
+      "name": "正南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          20
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          19
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          73
+        ],
+        [
+          "2005-national-assembly:list:6",
+          24
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          208
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          426
+        ],
+        [
+          "2005-national-assembly:list:11",
+          32
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3241,
+        "ballots_cast": 811,
+        "valid_votes": 806,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030092",
+      "risCode": "10001030092"
+    },
+    {
+      "id": "03:001:00:003:0289",
+      "mapId": "10001030034",
+      "name": "頂南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          25
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          87
+        ],
+        [
+          "2005-national-assembly:list:6",
+          26
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          228
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          408
+        ],
+        [
+          "2005-national-assembly:list:11",
+          30
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2652,
+        "ballots_cast": 830,
+        "valid_votes": 820,
+        "invalid_votes": 10
+      },
+      "geoOriginalId": "65000030034",
+      "risCode": "10001030034"
+    },
+    {
+      "id": "03:001:00:003:0290",
+      "mapId": "10001030035",
+      "name": "華新里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          33
+        ],
+        [
+          "2005-national-assembly:list:2",
+          4
+        ],
+        [
+          "2005-national-assembly:list:3",
+          32
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          153
+        ],
+        [
+          "2005-national-assembly:list:6",
+          19
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          300
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          608
+        ],
+        [
+          "2005-national-assembly:list:11",
+          37
+        ],
+        [
+          "2005-national-assembly:list:12",
+          5
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5677,
+        "ballots_cast": 1202,
+        "valid_votes": 1193,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030035",
+      "risCode": "10001030035"
+    },
+    {
+      "id": "03:001:00:003:0291",
+      "mapId": "10001030036",
+      "name": "東南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          21
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          24
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          169
+        ],
+        [
+          "2005-national-assembly:list:6",
+          34
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          170
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          829
+        ],
+        [
+          "2005-national-assembly:list:11",
+          70
+        ],
+        [
+          "2005-national-assembly:list:12",
+          4
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3906,
+        "ballots_cast": 1342,
+        "valid_votes": 1328,
+        "invalid_votes": 14
+      },
+      "geoOriginalId": "65000030036",
+      "risCode": "10001030036"
+    },
+    {
+      "id": "03:001:00:003:0292",
+      "mapId": "10001030037",
+      "name": "華南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          33
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          16
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          96
+        ],
+        [
+          "2005-national-assembly:list:6",
+          17
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          194
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          469
+        ],
+        [
+          "2005-national-assembly:list:11",
+          23
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3404,
+        "ballots_cast": 861,
+        "valid_votes": 852,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030037",
+      "risCode": "10001030037"
+    },
+    {
+      "id": "03:001:00:003:0293",
+      "mapId": "10001030038",
+      "name": "忠孝里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          32
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          24
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          109
+        ],
+        [
+          "2005-national-assembly:list:6",
+          25
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          283
+        ],
+        [
+          "2005-national-assembly:list:9",
+          5
+        ],
+        [
+          "2005-national-assembly:list:10",
+          560
+        ],
+        [
+          "2005-national-assembly:list:11",
+          38
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4448,
+        "ballots_cast": 1093,
+        "valid_votes": 1081,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030038",
+      "risCode": "10001030038"
+    },
+    {
+      "id": "03:001:00:003:0294",
+      "mapId": "10001030039",
+      "name": "崇南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          31
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          13
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          108
+        ],
+        [
+          "2005-national-assembly:list:6",
+          20
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          176
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          414
+        ],
+        [
+          "2005-national-assembly:list:11",
+          27
+        ],
+        [
+          "2005-national-assembly:list:12",
+          5
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3118,
+        "ballots_cast": 800,
+        "valid_votes": 794,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030039",
+      "risCode": "10001030039"
+    },
+    {
+      "id": "03:001:00:003:0295",
+      "mapId": "10001030078",
+      "name": "興南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          37
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          74
+        ],
+        [
+          "2005-national-assembly:list:6",
+          19
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          186
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          355
+        ],
+        [
+          "2005-national-assembly:list:11",
+          29
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2871,
+        "ballots_cast": 729,
+        "valid_votes": 723,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030078",
+      "risCode": "10001030078"
+    },
+    {
+      "id": "03:001:00:003:0297",
+      "mapId": "10001030079",
+      "name": "景本里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          42
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          46
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          171
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          248
+        ],
+        [
+          "2005-national-assembly:list:11",
+          14
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1979,
+        "ballots_cast": 557,
+        "valid_votes": 551,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030079",
+      "risCode": "10001030079"
+    },
+    {
+      "id": "03:001:00:003:0298",
+      "mapId": "10001030041",
+      "name": "橫路里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          5
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          1
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          4
+        ],
+        [
+          "2005-national-assembly:list:6",
+          0
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          42
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          33
+        ],
+        [
+          "2005-national-assembly:list:11",
+          0
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 342,
+        "ballots_cast": 87,
+        "valid_votes": 87,
+        "invalid_votes": 0
+      },
+      "geoOriginalId": "65000030041",
+      "risCode": "10001030041"
+    },
+    {
+      "id": "03:001:00:003:0299",
+      "mapId": "10001030042",
+      "name": "內南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          32
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          76
+        ],
+        [
+          "2005-national-assembly:list:6",
+          21
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          320
+        ],
+        [
+          "2005-national-assembly:list:9",
+          4
+        ],
+        [
+          "2005-national-assembly:list:10",
+          489
+        ],
+        [
+          "2005-national-assembly:list:11",
+          39
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4244,
+        "ballots_cast": 1022,
+        "valid_votes": 1006,
+        "invalid_votes": 16
+      },
+      "geoOriginalId": "65000030042",
+      "risCode": "10001030042"
+    },
+    {
+      "id": "03:001:00:003:0300",
+      "mapId": "10001030043",
+      "name": "壽南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          34
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          9
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          52
+        ],
+        [
+          "2005-national-assembly:list:6",
+          18
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          183
+        ],
+        [
+          "2005-national-assembly:list:9",
+          5
+        ],
+        [
+          "2005-national-assembly:list:10",
+          268
+        ],
+        [
+          "2005-national-assembly:list:11",
+          15
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2167,
+        "ballots_cast": 601,
+        "valid_votes": 589,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030043",
+      "risCode": "10001030043"
+    },
+    {
+      "id": "03:001:00:003:0301",
+      "mapId": "10001030080",
+      "name": "福南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          35
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          15
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          99
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          201
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          405
+        ],
+        [
+          "2005-national-assembly:list:11",
+          17
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3250,
+        "ballots_cast": 800,
+        "valid_votes": 791,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030080",
+      "risCode": "10001030080"
+    },
+    {
+      "id": "03:001:00:003:0302",
+      "mapId": "10001030044",
+      "name": "外南里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          27
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          74
+        ],
+        [
+          "2005-national-assembly:list:6",
+          18
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          251
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          358
+        ],
+        [
+          "2005-national-assembly:list:11",
+          26
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4695,
+        "ballots_cast": 776,
+        "valid_votes": 773,
+        "invalid_votes": 3
+      },
+      "geoOriginalId": "65000030044",
+      "risCode": "10001030044"
+    },
+    {
+      "id": "03:001:00:003:0303",
+      "mapId": "10001030081",
+      "name": "中興里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          42
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          20
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          80
+        ],
+        [
+          "2005-national-assembly:list:6",
+          22
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          316
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          434
+        ],
+        [
+          "2005-national-assembly:list:11",
+          33
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3940,
+        "ballots_cast": 957,
+        "valid_votes": 951,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030081",
+      "risCode": "10001030081"
+    },
+    {
+      "id": "03:001:00:003:0304",
+      "mapId": "10001030082",
+      "name": "吉興里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          26
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          7
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          50
+        ],
+        [
+          "2005-national-assembly:list:6",
+          6
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          148
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          211
+        ],
+        [
+          "2005-national-assembly:list:11",
+          17
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2065,
+        "ballots_cast": 472,
+        "valid_votes": 470,
+        "invalid_votes": 2
+      },
+      "geoOriginalId": "65000030082",
+      "risCode": "10001030082"
+    },
+    {
+      "id": "03:001:00:003:0305",
+      "mapId": "10001030045",
+      "name": "復興里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          59
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          8
+        ],
+        [
+          "2005-national-assembly:list:5",
+          127
+        ],
+        [
+          "2005-national-assembly:list:6",
+          24
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          362
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          648
+        ],
+        [
+          "2005-national-assembly:list:11",
+          41
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4696,
+        "ballots_cast": 1298,
+        "valid_votes": 1286,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030045",
+      "risCode": "10001030045"
+    },
+    {
+      "id": "03:001:00:003:0306",
+      "mapId": "10001030046",
+      "name": "和興里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          33
+        ],
+        [
+          "2005-national-assembly:list:2",
+          4
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          90
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          314
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          461
+        ],
+        [
+          "2005-national-assembly:list:11",
+          44
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3768,
+        "ballots_cast": 986,
+        "valid_votes": 979,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030046",
+      "risCode": "10001030046"
+    },
+    {
+      "id": "03:001:00:003:0307",
+      "mapId": "10001030047",
+      "name": "景平里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          53
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          24
+        ],
+        [
+          "2005-national-assembly:list:4",
+          6
+        ],
+        [
+          "2005-national-assembly:list:5",
+          109
+        ],
+        [
+          "2005-national-assembly:list:6",
+          25
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          335
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          511
+        ],
+        [
+          "2005-national-assembly:list:11",
+          37
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4052,
+        "ballots_cast": 1119,
+        "valid_votes": 1108,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030047",
+      "risCode": "10001030047"
+    },
+    {
+      "id": "03:001:00:003:0308",
+      "mapId": "10001030048",
+      "name": "景新里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          37
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          20
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          76
+        ],
+        [
+          "2005-national-assembly:list:6",
+          20
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          317
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          404
+        ],
+        [
+          "2005-national-assembly:list:11",
+          24
+        ],
+        [
+          "2005-national-assembly:list:12",
+          4
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3226,
+        "ballots_cast": 914,
+        "valid_votes": 907,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030048",
+      "risCode": "10001030048"
+    },
+    {
+      "id": "03:001:00:003:0309",
+      "mapId": "10001030049",
+      "name": "景福里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          49
+        ],
+        [
+          "2005-national-assembly:list:2",
+          5
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          114
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          362
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          512
+        ],
+        [
+          "2005-national-assembly:list:11",
+          35
+        ],
+        [
+          "2005-national-assembly:list:12",
+          5
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4240,
+        "ballots_cast": 1134,
+        "valid_votes": 1123,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030049",
+      "risCode": "10001030049"
+    },
+    {
+      "id": "03:001:00:003:0310",
+      "mapId": "10001030050",
+      "name": "景安里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          59
+        ],
+        [
+          "2005-national-assembly:list:2",
+          5
+        ],
+        [
+          "2005-national-assembly:list:3",
+          31
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          92
+        ],
+        [
+          "2005-national-assembly:list:6",
+          12
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          355
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          572
+        ],
+        [
+          "2005-national-assembly:list:11",
+          35
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4255,
+        "ballots_cast": 1182,
+        "valid_votes": 1170,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030050",
+      "risCode": "10001030050"
+    },
+    {
+      "id": "03:001:00:003:0311",
+      "mapId": "10001030051",
+      "name": "景文里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          44
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          60
+        ],
+        [
+          "2005-national-assembly:list:6",
+          17
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          205
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          322
+        ],
+        [
+          "2005-national-assembly:list:11",
+          22
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2680,
+        "ballots_cast": 689,
+        "valid_votes": 684,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030051",
+      "risCode": "10001030051"
+    },
+    {
+      "id": "03:001:00:003:0312",
+      "mapId": "10001030052",
+      "name": "錦和里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          37
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          19
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          74
+        ],
+        [
+          "2005-national-assembly:list:6",
+          20
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          423
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          361
+        ],
+        [
+          "2005-national-assembly:list:11",
+          28
+        ],
+        [
+          "2005-national-assembly:list:12",
+          6
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4063,
+        "ballots_cast": 979,
+        "valid_votes": 970,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030052",
+      "risCode": "10001030052"
+    },
+    {
+      "id": "03:001:00:003:0313",
+      "mapId": "10001030085",
+      "name": "錦中里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          48
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          13
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          77
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          344
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          258
+        ],
+        [
+          "2005-national-assembly:list:11",
+          18
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3114,
+        "ballots_cast": 784,
+        "valid_votes": 779,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030085",
+      "risCode": "10001030085"
+    },
+    {
+      "id": "03:001:00:003:0314",
+      "mapId": "10001030053",
+      "name": "錦昌里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          16
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          5
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          32
+        ],
+        [
+          "2005-national-assembly:list:6",
+          9
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          108
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          212
+        ],
+        [
+          "2005-national-assembly:list:11",
+          7
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1436,
+        "ballots_cast": 393,
+        "valid_votes": 391,
+        "invalid_votes": 2
+      },
+      "geoOriginalId": "65000030053",
+      "risCode": "10001030053"
+    },
+    {
+      "id": "03:001:00:003:0315",
+      "mapId": "10001030086",
+      "name": "錦盛里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          37
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          8
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          47
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          308
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          310
+        ],
+        [
+          "2005-national-assembly:list:11",
+          18
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3253,
+        "ballots_cast": 750,
+        "valid_votes": 747,
+        "invalid_votes": 3
+      },
+      "geoOriginalId": "65000030086",
+      "risCode": "10001030086"
+    },
+    {
+      "id": "03:001:00:003:0317",
+      "mapId": "10001030055",
+      "name": "積穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          60
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          19
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          105
+        ],
+        [
+          "2005-national-assembly:list:6",
+          14
+        ],
+        [
+          "2005-national-assembly:list:7",
+          4
+        ],
+        [
+          "2005-national-assembly:list:8",
+          449
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          436
+        ],
+        [
+          "2005-national-assembly:list:11",
+          19
+        ],
+        [
+          "2005-national-assembly:list:12",
+          8
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4616,
+        "ballots_cast": 1126,
+        "valid_votes": 1115,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030055",
+      "risCode": "10001030055"
+    },
+    {
+      "id": "03:001:00:003:0318",
+      "mapId": "10001030056",
+      "name": "民享里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          30
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          12
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          30
+        ],
+        [
+          "2005-national-assembly:list:6",
+          6
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          357
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          209
+        ],
+        [
+          "2005-national-assembly:list:11",
+          12
+        ],
+        [
+          "2005-national-assembly:list:12",
+          5
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2288,
+        "ballots_cast": 675,
+        "valid_votes": 669,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030056",
+      "risCode": "10001030056"
+    },
+    {
+      "id": "03:001:00:003:0319",
+      "mapId": "10001030087",
+      "name": "民有里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          25
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          47
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          252
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          268
+        ],
+        [
+          "2005-national-assembly:list:11",
+          7
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2597,
+        "ballots_cast": 634,
+        "valid_votes": 629,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030087",
+      "risCode": "10001030087"
+    },
+    {
+      "id": "03:001:00:003:0320",
+      "mapId": "10001030057",
+      "name": "員山里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          62
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          17
+        ],
+        [
+          "2005-national-assembly:list:4",
+          6
+        ],
+        [
+          "2005-national-assembly:list:5",
+          46
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          408
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          324
+        ],
+        [
+          "2005-national-assembly:list:11",
+          22
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3652,
+        "ballots_cast": 916,
+        "valid_votes": 904,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030057",
+      "risCode": "10001030057"
+    },
+    {
+      "id": "03:001:00:003:0321",
+      "mapId": "10001030088",
+      "name": "員富里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          29
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          8
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          29
+        ],
+        [
+          "2005-national-assembly:list:6",
+          4
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          237
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          151
+        ],
+        [
+          "2005-national-assembly:list:11",
+          4
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2150,
+        "ballots_cast": 471,
+        "valid_votes": 465,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030088",
+      "risCode": "10001030088"
+    },
+    {
+      "id": "03:001:00:003:0322",
+      "mapId": "10001030058",
+      "name": "嘉穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          14
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          5
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          47
+        ],
+        [
+          "2005-national-assembly:list:6",
+          7
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          228
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          199
+        ],
+        [
+          "2005-national-assembly:list:11",
+          6
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2241,
+        "ballots_cast": 517,
+        "valid_votes": 511,
+        "invalid_votes": 6
+      },
+      "geoOriginalId": "65000030058",
+      "risCode": "10001030058"
+    },
+    {
+      "id": "03:001:00:003:0323",
+      "mapId": "10001030089",
+      "name": "嘉慶里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          30
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          4
+        ],
+        [
+          "2005-national-assembly:list:5",
+          51
+        ],
+        [
+          "2005-national-assembly:list:6",
+          9
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          289
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          221
+        ],
+        [
+          "2005-national-assembly:list:11",
+          7
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3392,
+        "ballots_cast": 634,
+        "valid_votes": 627,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030089",
+      "risCode": "10001030089"
+    },
+    {
+      "id": "03:001:00:003:0324",
+      "mapId": "10001030059",
+      "name": "文元里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          71
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          7
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          74
+        ],
+        [
+          "2005-national-assembly:list:6",
+          26
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          475
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          378
+        ],
+        [
+          "2005-national-assembly:list:11",
+          25
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4698,
+        "ballots_cast": 1086,
+        "valid_votes": 1065,
+        "invalid_votes": 21
+      },
+      "geoOriginalId": "65000030059",
+      "risCode": "10001030059"
+    },
+    {
+      "id": "03:001:00:003:0325",
+      "mapId": "10001030060",
+      "name": "嘉新里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          31
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          5
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          40
+        ],
+        [
+          "2005-national-assembly:list:6",
+          4
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          328
+        ],
+        [
+          "2005-national-assembly:list:9",
+          4
+        ],
+        [
+          "2005-national-assembly:list:10",
+          218
+        ],
+        [
+          "2005-national-assembly:list:11",
+          9
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3165,
+        "ballots_cast": 648,
+        "valid_votes": 643,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030060",
+      "risCode": "10001030060"
+    },
+    {
+      "id": "03:001:00:003:0326",
+      "mapId": "10001030061",
+      "name": "民安里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          38
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          13
+        ],
+        [
+          "2005-national-assembly:list:4",
+          8
+        ],
+        [
+          "2005-national-assembly:list:5",
+          49
+        ],
+        [
+          "2005-national-assembly:list:6",
+          12
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          400
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          331
+        ],
+        [
+          "2005-national-assembly:list:11",
+          14
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4087,
+        "ballots_cast": 881,
+        "valid_votes": 871,
+        "invalid_votes": 10
+      },
+      "geoOriginalId": "65000030061",
+      "risCode": "10001030061"
+    },
+    {
+      "id": "03:001:00:003:0327",
+      "mapId": "10001030062",
+      "name": "安穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          40
+        ],
+        [
+          "2005-national-assembly:list:2",
+          2
+        ],
+        [
+          "2005-national-assembly:list:3",
+          9
+        ],
+        [
+          "2005-national-assembly:list:4",
+          4
+        ],
+        [
+          "2005-national-assembly:list:5",
+          43
+        ],
+        [
+          "2005-national-assembly:list:6",
+          16
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          348
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          197
+        ],
+        [
+          "2005-national-assembly:list:11",
+          21
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3072,
+        "ballots_cast": 692,
+        "valid_votes": 684,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030062",
+      "risCode": "10001030062"
+    },
+    {
+      "id": "03:001:00:003:0328",
+      "mapId": "10001030063",
+      "name": "瑞穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          35
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          6
+        ],
+        [
+          "2005-national-assembly:list:4",
+          0
+        ],
+        [
+          "2005-national-assembly:list:5",
+          52
+        ],
+        [
+          "2005-national-assembly:list:6",
+          6
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          166
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          238
+        ],
+        [
+          "2005-national-assembly:list:11",
+          16
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1843,
+        "ballots_cast": 523,
+        "valid_votes": 521,
+        "invalid_votes": 2
+      },
+      "geoOriginalId": "65000030063",
+      "risCode": "10001030063"
+    },
+    {
+      "id": "03:001:00:003:0329",
+      "mapId": "10001030090",
+      "name": "冠穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          34
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          61
+        ],
+        [
+          "2005-national-assembly:list:6",
+          13
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          348
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          269
+        ],
+        [
+          "2005-national-assembly:list:11",
+          17
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2995,
+        "ballots_cast": 768,
+        "valid_votes": 763,
+        "invalid_votes": 5
+      },
+      "geoOriginalId": "65000030090",
+      "risCode": "10001030090"
+    },
+    {
+      "id": "03:001:00:003:0330",
+      "mapId": "10001030064",
+      "name": "明穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          77
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          10
+        ],
+        [
+          "2005-national-assembly:list:4",
+          1
+        ],
+        [
+          "2005-national-assembly:list:5",
+          65
+        ],
+        [
+          "2005-national-assembly:list:6",
+          11
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          374
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          298
+        ],
+        [
+          "2005-national-assembly:list:11",
+          30
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3405,
+        "ballots_cast": 885,
+        "valid_votes": 874,
+        "invalid_votes": 11
+      },
+      "geoOriginalId": "65000030064",
+      "risCode": "10001030064"
+    },
+    {
+      "id": "03:001:00:003:0331",
+      "mapId": "10001030065",
+      "name": "清穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          30
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          6
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          52
+        ],
+        [
+          "2005-national-assembly:list:6",
+          6
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          305
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          260
+        ],
+        [
+          "2005-national-assembly:list:11",
+          11
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2822,
+        "ballots_cast": 684,
+        "valid_votes": 677,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030065",
+      "risCode": "10001030065"
+    },
+    {
+      "id": "03:001:00:003:0332",
+      "mapId": "10001030066",
+      "name": "自強里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          44
+        ],
+        [
+          "2005-national-assembly:list:2",
+          4
+        ],
+        [
+          "2005-national-assembly:list:3",
+          13
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          59
+        ],
+        [
+          "2005-national-assembly:list:6",
+          6
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          362
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          305
+        ],
+        [
+          "2005-national-assembly:list:11",
+          11
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4047,
+        "ballots_cast": 822,
+        "valid_votes": 813,
+        "invalid_votes": 9
+      },
+      "geoOriginalId": "65000030066",
+      "risCode": "10001030066"
+    },
+    {
+      "id": "03:001:00:003:0333",
+      "mapId": "10001030067",
+      "name": "德穗里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          40
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          18
+        ],
+        [
+          "2005-national-assembly:list:4",
+          3
+        ],
+        [
+          "2005-national-assembly:list:5",
+          66
+        ],
+        [
+          "2005-national-assembly:list:6",
+          17
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          354
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          381
+        ],
+        [
+          "2005-national-assembly:list:11",
+          25
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3726,
+        "ballots_cast": 920,
+        "valid_votes": 908,
+        "invalid_votes": 12
+      },
+      "geoOriginalId": "65000030067",
+      "risCode": "10001030067"
+    },
+    {
+      "id": "03:001:00:003:0334",
+      "mapId": "10001030068",
+      "name": "民生里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          51
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          11
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          67
+        ],
+        [
+          "2005-national-assembly:list:6",
+          12
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          416
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          330
+        ],
+        [
+          "2005-national-assembly:list:11",
+          29
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3618,
+        "ballots_cast": 930,
+        "valid_votes": 923,
+        "invalid_votes": 7
+      },
+      "geoOriginalId": "65000030068",
+      "risCode": "10001030068"
+    },
+    {
+      "id": "03:001:00:003:0335",
+      "mapId": "10001030069",
+      "name": "國光里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          32
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          7
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          52
+        ],
+        [
+          "2005-national-assembly:list:6",
+          4
+        ],
+        [
+          "2005-national-assembly:list:7",
+          0
+        ],
+        [
+          "2005-national-assembly:list:8",
+          375
+        ],
+        [
+          "2005-national-assembly:list:9",
+          2
+        ],
+        [
+          "2005-national-assembly:list:10",
+          329
+        ],
+        [
+          "2005-national-assembly:list:11",
+          25
+        ],
+        [
+          "2005-national-assembly:list:12",
+          1
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3198,
+        "ballots_cast": 837,
+        "valid_votes": 829,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030069",
+      "risCode": "10001030069"
+    },
+    {
+      "id": "03:001:00:003:0336",
+      "mapId": "10001030091",
+      "name": "國華里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          30
+        ],
+        [
+          "2005-national-assembly:list:2",
+          3
+        ],
+        [
+          "2005-national-assembly:list:3",
+          2
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          31
+        ],
+        [
+          "2005-national-assembly:list:6",
+          4
+        ],
+        [
+          "2005-national-assembly:list:7",
+          2
+        ],
+        [
+          "2005-national-assembly:list:8",
+          301
+        ],
+        [
+          "2005-national-assembly:list:9",
+          1
+        ],
+        [
+          "2005-national-assembly:list:10",
+          214
+        ],
+        [
+          "2005-national-assembly:list:11",
+          11
+        ],
+        [
+          "2005-national-assembly:list:12",
+          0
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2681,
+        "ballots_cast": 609,
+        "valid_votes": 601,
+        "invalid_votes": 8
+      },
+      "geoOriginalId": "65000030091",
+      "risCode": "10001030091"
+    },
+    {
+      "id": "03:001:00:003:0337",
+      "mapId": "10001030070",
+      "name": "壽德里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          21
+        ],
+        [
+          "2005-national-assembly:list:2",
+          1
+        ],
+        [
+          "2005-national-assembly:list:3",
+          14
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          128
+        ],
+        [
+          "2005-national-assembly:list:6",
+          32
+        ],
+        [
+          "2005-national-assembly:list:7",
+          1
+        ],
+        [
+          "2005-national-assembly:list:8",
+          227
+        ],
+        [
+          "2005-national-assembly:list:9",
+          3
+        ],
+        [
+          "2005-national-assembly:list:10",
+          774
+        ],
+        [
+          "2005-national-assembly:list:11",
+          37
+        ],
+        [
+          "2005-national-assembly:list:12",
+          2
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3630,
+        "ballots_cast": 1256,
+        "valid_votes": 1242,
+        "invalid_votes": 14
+      },
+      "geoOriginalId": "65000030070",
+      "risCode": "10001030070"
+    },
+    {
+      "id": "03:001:00:003:0338",
+      "mapId": "10001030071",
+      "name": "明德里",
+      "votes": [
+        [
+          "2005-national-assembly:list:1",
+          46
+        ],
+        [
+          "2005-national-assembly:list:2",
+          0
+        ],
+        [
+          "2005-national-assembly:list:3",
+          12
+        ],
+        [
+          "2005-national-assembly:list:4",
+          2
+        ],
+        [
+          "2005-national-assembly:list:5",
+          43
+        ],
+        [
+          "2005-national-assembly:list:6",
+          9
+        ],
+        [
+          "2005-national-assembly:list:7",
+          3
+        ],
+        [
+          "2005-national-assembly:list:8",
+          345
+        ],
+        [
+          "2005-national-assembly:list:9",
+          0
+        ],
+        [
+          "2005-national-assembly:list:10",
+          304
+        ],
+        [
+          "2005-national-assembly:list:11",
+          5
+        ],
+        [
+          "2005-national-assembly:list:12",
+          3
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3425,
+        "ballots_cast": 785,
+        "valid_votes": 772,
+        "invalid_votes": 13
+      },
+      "geoOriginalId": "65000030071",
+      "risCode": "10001030071"
+    }
+  ],
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected89ExactCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "april2005Exact89": true,
+    "june2005Exact89": true,
+    "january2005All89UniqueNamesDifferentPriorCode": true,
+    "januaryNote": "All selected names unique and present under older 10001031/32-family registry code in Jan; April/June bracket election with exact stable 10001030 code and name; no legal boundary assumption."
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all93RosterRowsEach": true,
+    "selectedSameNamesAndOldNewCodes": 89
+  },
+  "geometry": {
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-mayor-glyph8-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      3
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "cd7e0d811096aa79478f132f8380d7d9777e39d7ed2a53d06c56d472d42a55fd"
+    ],
+    "selectedGeometrySHA256": "7cc1b2c3f4a4207fac360ad58637c3ff969bde4c2133aea6ea465e3a56eda21c",
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "old89PathExactToPriorReference": 89,
+    "checkedSelectedTopology": 89,
+    "checkedBboxPairs": 390,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 89
+  },
+  "held": [
+    {
+      "name": "瓦磘里",
+      "why": "Exact historical glyph name not safe to map in this batch."
+    },
+    {
+      "name": "灰窯里",
+      "why": "Exact historical glyph name not safe to map in this batch."
+    },
+    {
+      "name": "秀景里",
+      "why": "Bounding box intersects preexisting invalid 10001060052; topology not proved."
+    },
+    {
+      "name": "景南里",
+      "why": "Bounding box intersects preexisting invalid 10001060052; topology not proved."
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 93,
+    "originalVoteCells": 1116,
+    "originalStatsFields": 372,
+    "parentStats": [
+      315019,
+      80044,
+      79261,
+      783
+    ],
+    "sumRawListVotes": [
+      3587,
+      150,
+      1223,
+      175,
+      7016,
+      1531,
+      154,
+      27632,
+      142,
+      35014,
+      2480,
+      157
+    ],
+    "addedHistoricalReferences": 89,
+    "originalValuesCheckedInNewReferences": 1068,
+    "originalStatsCheckedInNewReferences": 356,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0
+  }
+}
