@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "baselineFixedHead": "b51a5d0bcffd686f09ad03faf3abcaa042d9f516",
+  "actualProtectedNativeRun": "162357302578",
+  "scope": "Only the three confirmed previous-test expectation differences; production, original data, formal generated audits and queue objects unchanged.",
+  "nativeVerification": {
+    "method": "Native Node actual fixed-head public Git raw files, actual runtime and both public entrypoints; all six test callbacks passed",
+    "passed": 6,
+    "failed": 0,
+    "tests": [
+      "240 exact independently revised ballot shards and thirty-two historical geometry files",
+      "2012 Yilan by-election registration evidence: 44 station keys and all five candidates reconcile, not station votes",
+      "1998 Yilan provincial by-election original date and 24 township vote cells reconcile without creating duplicate contest or completing turnout",
+      "862 official D13 whole Tongde uses 1204, true zero 1205, never moves Ansheng 1211",
+      "862 exact reference addition leaves 747 prior singles and 40 original whole groups, rejects tampering",
+      "862 data and exact lazy cache are synchronized for both public entries"
+    ]
+  },
+  "changes": [
+    {
+      "path": "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+      "newBlob": "c87c78618ca543967b643488afbf459b26e2bfc2"
+    },
+    {
+      "path": "tests/history-by-election-yilan-1998-2012-evidence.test.cjs",
+      "newBlob": "dccba001a2422be05cfd1ece2b74cc2c86d0cf60"
+    },
+    {
+      "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+      "newBlob": "b0ada34944b555491b2018624ccf88b9d561741b"
+    }
+  ],
+  "singleReceipt": {
+    "number": 862,
+    "scope": "data",
+    "head": "05d58b276b44d9c6da9c2253dbefb78265dcae55",
+    "oldPin": "6584d2e47ace2fd0cc633f6f36f39c5e5d22a7f2",
+    "newPin": "b0ada34944b555491b2018624ccf88b9d561741b",
+    "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+    "remainingTaskKeys": [
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:田寮區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鳳山區",
+      "village:2026-council-mountain:64000:source:2026-mayor:64000:鼓山區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:三民區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:內門區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:六龜區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:前金區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:新興區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:茄萣區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鹽埕區",
+      "village:2026-council-plains:64000:source:2026-mayor:64000:鼓山區"
+    ],
+    "closureApproved": false,
+    "freezeApproved": false,
+    "originalProductionPins": [
+      {
+        "kind": "production",
+        "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+        "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-history/2026-11-26-council-canonical/64000.json",
+        "blob": "2a8357563340f9ff3efeb1b6b3881a250593116b"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "blob": "e21c728bbb9b29ecc7ab149a80457d0ed093dcfe"
+      },
+      {
+        "kind": "production",
+        "path": "assets/village-elections/manifest.json",
+        "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e"
+      }
+    ],
+    "old747SinglesWhole40": "unchanged; one exact 748th existing Tongde historical reference, four tamper rejects retained",
+    "otherDependencyPinsUnchanged": true
+  },
+  "yilan1998": {
+    "actualCandidates": [
+      [
+        "文祖湘",
+        83095,
+        false
+      ],
+      [
+        "陳歐珀",
+        116197,
+        false
+      ]
+    ],
+    "absenceOfIncumbentLimitedToVacatedSeat": true,
+    "officialPriorHolder": "劉守成",
+    "vacancyPrintedPages": [
+      133,
+      134
+    ],
+    "sourceSHA256": "91a4158fdcb2f0b30265b7dc52f56327ab5cf9fb42b21874ca30bab4898091ca",
+    "originalTownVoteCells": 24,
+    "validVotes": 199292,
+    "otherStatistics": [
+      null,
+      null,
+      null
+    ],
+    "tamperRejects": 5
+  },
+  "scopedCache": {
+    "exactChangedFour2009Counties": [
+      "2009-mayor-regional/10007",
+      "2009-council-regional/10007",
+      "2009-council-plains/10007",
+      "2009-township-regional/10007"
+    ],
+    "three10009Unchanged": true,
+    "marker": "-yuanlin2009-dafeng-v1",
+    "preloadAndRuntimeExact": true,
+    "bothPublicEntryVersionsIdentical": true
+  },
+  "ledgerPreservation": {
+    "total": 388,
+    "other387ReceiptsByteEqual": true,
+    "taskKeysAndFlagsPreserved": true
+  }
+}

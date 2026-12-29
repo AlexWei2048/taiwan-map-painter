@@ -75,6 +75,15 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
  const keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
  assert.deepEqual(keys.map(k=>tc[k]),[733876,609061,588319,20742]);
  for(const k of keys){assert.equal(tc[k],published[k]);tc[k]=null;}
+ // Later Hualien county roll reconciliation attaches the already-audited
+ // county statistical profile. Verify the exact original and both unchanged
+ // candidate rows before projecting these four new fields back to null.
+ const hl=restored.find(x=>x.county==='花蓮縣'),hlOld=baseline.find(x=>x.county==='花蓮縣'),hlSource=require('../sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json'),hlProfile=hlSource.profiles.find(r=>r.office==='mayor');
+ assert.equal(hlSource.source.sha256,'b0475148f665214508301b940418d8594486b03bcd980726f415ec87eb4137e2');
+ assert.deepEqual([hlProfile.date,hlProfile.table,hlProfile.printed_page,hlProfile.pdf_page,hlProfile.candidate_count,hlProfile.elected_count,hlProfile.winner_name],['1989-12-02','3-1-1',45,59,2,1,'吳國棟']);
+ assert.deepEqual(hl.candidates,hlOld.candidates);assert.deepEqual(hl.candidates.map(c=>[c.number,c.name,c.votes,c.party,c.elected]),[[1,'吳國棟',83975,null,true],[2,'陳清水',48570,null,false]]);
+ assert.deepEqual(keys.map(k=>hl[k]),[226115,137700,132545,5155]);assert.equal(hl.valid_votes+hl.invalid_votes,hl.ballots_cast);assert.equal(hl.candidates.reduce((n,c)=>n+c.votes,0),hl.valid_votes);
+ for(const k of keys){assert.equal(hl[k],hlProfile[k]);assert.equal(hlOld[k],null);hl[k]=null;}
  const taoyuan=restored.find(x=>x.county==='桃園縣').candidates.find(x=>x.name==='曾宗振');assert.equal(taoyuan.gender,'男');assert.match(taoyuan.genderEvidence.source,/taoyuan-gender-exhaustion/);taoyuan.gender=null;delete taoyuan.genderEvidence;
  for(const r of [{county:'南投縣',name:'陳啟吉',fields:{gender:'男',incumbent:false,elected:false},pdfPage:9,holder:'吳敦義'},{county:'臺南縣',name:'李宗藩',fields:{number:2,gender:'男',incumbent:false,elected:false},pdfPage:10,holder:'李雅樵'}]){
   const d=restored.find(x=>x.county===r.county),c=d.candidates.find(x=>x.name===r.name),before=baseline.find(x=>x.county===r.county).candidates.find(x=>x.name===r.name);

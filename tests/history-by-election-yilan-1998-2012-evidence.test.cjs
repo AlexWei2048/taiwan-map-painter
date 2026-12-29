@@ -27,5 +27,10 @@ test('1998 Yilan provincial by-election original date and 24 township vote cells
  a.deepEqual(c.candidates.map(x=>[x.number,x.name,x.votes,x.elected]),[[1,'文祖湘',83095,false],[2,'陳歐珀',116197,true]]);
  a.deepEqual([first.reduce((n,v)=>n+v,0),second.reduce((n,v)=>n+v,0)],report.province.candidateTotals);
  a.equal(c.statistics.valid_votes,199292);for(const k of ['registered_voters','ballots_cast','invalid_votes'])a.equal(c.statistics[k],null);
- a.ok(c.candidates.every(x=>x.incumbent===null));a.equal(d.alreadyCatalogued,true);
+ a.deepEqual(c.candidates.map(x=>[x.number,x.name,x.incumbent]),[[1,'文祖湘',false],[2,'陳歐珀',false]]);a.equal(d.alreadyCatalogued,true);
+ a.deepEqual(c.vacancyReview,{source:'https://web.cec.gov.tw/api/file/7fa7852b-c2fe-4128-8bfb-5e3f90dbb317.pdf',sha256:'91a4158fdcb2f0b30265b7dc52f56327ab5cf9fb42b21874ca30bab4898091ca',printedPages:[133,134],priorHolder:'劉守成',scope:'中选会第235次会议记载刘守成就任县长后所遗一席。两人仅按该补缺席位记非现任，不判断是否曾任其他职位。'});
+ a.deepEqual(c.resultSheetReview,{sha256:'3d54953ff0d804b62dfc34a6a94e84213b16f4ef468e354c365f94428ee99eee',date:'2026-12-29',pages:[1],candidateRows:2,townCells:24});a.deepEqual(c.sources,['https://web.cec.gov.tw/api/file/a415a2c2-9478-45fc-82e8-98035be0fe24.pdf',c.vacancyReview.source]);
+ const C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'}),v=C.provincialCouncilByElectionCoverage(z,norm);a.equal(v.records[0].sourceReview,'verified');a.equal(v.results[0].all.status,'core');a.deepEqual(C.provincialByElectionAudit(z,null,norm).tasks.map(x=>x.field).sort(),['district_scope','town_turnout','turnout']);
+ for(const tamper of [r=>r.vacancyReview.priorHolder='陳歐珀',r=>r.vacancyReview.sha256='wrong',r=>r.candidates[0].incumbent=null,r=>r.candidates[1].incumbent=true,r=>{r.townVotes[0].votes[0].votes++;r.townVotes[0].votes[1].votes--;r.townVotes[1].votes[0].votes--;r.townVotes[1].votes[1].votes++}]){const x=structuredClone(z);tamper(x.records[1]);const rejected=C.provincialCouncilByElectionCoverage(x,norm);a.equal(rejected.records[0].sourceReview,'pending');a.notEqual(rejected.results[0].all.status,'core');}
+
 });

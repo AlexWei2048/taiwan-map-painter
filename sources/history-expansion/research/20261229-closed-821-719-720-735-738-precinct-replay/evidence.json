@@ -1,0 +1,655 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "eb463a63013edd7a89c3169b88bc26a5f8c21165",
+  "reviewedAt": "2026-12-29T07:42:00Z",
+  "scope": "2026 regular council, Changhua #821 all ballots, Yilan #719 regional / #720 indigenous, Miaoli #735 regional / #738 indigenous. Prior adopted official precinct votes, regional village aggregation only where applicable.",
+  "officialWorkbook": "https://vote.cec.gov.tw/home/assets/all.zip",
+  "officialZipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "method": [
+    "Fresh official ZIP and exact three XLS member SHA; source sheet+original row+station+candidate ballot number from row3 headers, compare every formal precinct vote cell against raw numeric value and four original row2 statistics columns. All candidate arithmetic and exact source station equality required.",
+    "Compare fixed source PR head files to fixed main archive bytes; compare production candidate IDs, ballot numbers, district, station, vote values exactly against original archives. Changhua three tar SHA and archive statistics exact.",
+    "For #821 closure head differs from adopted source head but three tar packages and intake manifest and archive absorption file independently matched current main; record both heads.",
+    "Regional villages already in formal shard independently reaggregated from exact stationIds and all candidates/four stats; no inferred mapping or boundaries.",
+    "Public data, village manifest and runtime files fetched live and compared byte by byte. No new map rendering or geometry verification claimed."
+  ],
+  "files": {
+    "assets/village-elections/2026-council-regional/10002.json": {
+      "blob": "1af4d3889d4dc3cff49a463a8f7029f738c7f503",
+      "sha256": "e93f0dd778b2af93abbf4493e57af905d7a6362188bcecfa4b51461e6a7d481e",
+      "bytes": 231841,
+      "liveExact": true
+    },
+    "docs/election-data-standard.md": {
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+      "sha256": "40e1b1b6c4499573520dc42530c5f2a1b4a42a800e57c424eb9b29e075777159",
+      "bytes": 11845,
+      "liveExact": null
+    },
+    "config/election-data-requirements.json": {
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+      "sha256": "4af6692a521f469de239231cdea28098e6244106d4afaf9aa109f77a602f1cc6",
+      "bytes": 21903,
+      "liveExact": null
+    },
+    "assets/village-precincts/2026-council-regional.json": {
+      "blob": "ac382753f05456a66bb72f3042b8022c8368d5dd",
+      "sha256": "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e",
+      "bytes": 10783438,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/station-candidate-votes.csv.gz": {
+      "blob": "b421ccc31cfea3227b473c4ad30981aae762e98a",
+      "sha256": "3e6afc40f472b8020eab151e41e1e295aaa23a22e11a10a0387c6feb9d3a5b2f",
+      "bytes": 12848,
+      "liveExact": null
+    },
+    "history-villages.js": {
+      "blob": "0264725550442b62f084128ff70dc9e65521fded",
+      "sha256": "784e400cd125855e9657274ded8ce5a7d0fe488e84187f7cd01e849a5bbde4d1",
+      "bytes": 217792,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes/station-candidate-votes.csv.gz": {
+      "blob": "c3d7c040ac6abd31012c73fdf1e482cf0b3e1112",
+      "sha256": "c83a8d62931174245edd5736d73f8fa83863f6ecdeba374cf25452ff39d8b013",
+      "bytes": 47432,
+      "liveExact": null
+    },
+    "assets/village-elections/2026-council-regional/10005.json": {
+      "blob": "31a94ff249b78a75c436da3dd1b36fe4ef9fb297",
+      "sha256": "c498c8496e092f51434dda3ba3bd5c46e78fdecdc2d92680e83cf60df8703149",
+      "bytes": 296186,
+      "liveExact": true
+    },
+    "scripts/pr_review_cache.py": {
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+      "sha256": "e5681abc6ff3e929be5e3fbe405f988f5ff03755582ccc754bedc25e04d5a777",
+      "bytes": 7502,
+      "liveExact": null
+    },
+    "assets/village-precincts/2026-council-intake.json": {
+      "blob": "c2850316479f62853c54be388db521aa444692da",
+      "sha256": "4a199df2dccb5ae82d0f6bfd5876e561e60d80d3a41e6f5be313eb638875ae72",
+      "bytes": 42084,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes/source-manifest.json": {
+      "blob": "903a09318161170817488312be6d170cd5771304",
+      "sha256": "db456610986830f5da82ed5ae2301d5a3ee00be4422597c34b84dfa9c6e64e55",
+      "bytes": 110111,
+      "liveExact": null
+    },
+    "docs/release-process.md": {
+      "blob": "5c25a32088775c46af8451c880e0115337442b66",
+      "sha256": "734df24b0f1beee6c99d593a91a09507ecbdd304e6b5a53306145fc8f49e28ab",
+      "bytes": 5234,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes/source-manifest.json": {
+      "blob": "ebb602976e5e0cc01aaa9d2302ab02277af431e3",
+      "sha256": "2d08a75957664fd2e8221ae4f9c525e9491439117f79aff1fecea7e1d60f0f82",
+      "bytes": 184147,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-regional-intake.tar.gz": {
+      "blob": "028e201eaaba6c9027db2389c119657f7251cf4d",
+      "sha256": "366327c5afcb93731cbcf5b05f8b4d06fa56c4d351ec330de481cca580be57c9",
+      "bytes": 119179,
+      "liveExact": null
+    },
+    "reports/village-backfill-queue.json": {
+      "blob": "e619496ed0d6a7016082d07ff9beb0881b31b665",
+      "sha256": "ce1283f28d82140f1c7c3fa72f12679dabf7aa0f4c5b2cff279c92611ed805a1",
+      "bytes": 42871685,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes/station-candidate-votes.csv.gz": {
+      "blob": "f59525aabbf7c696b7ac348b03b550ce6012d944",
+      "sha256": "19380c97face61e9fb95e3fe8c20c3efaae59a5deb8a7ccd05ad85fd79c83a2c",
+      "bytes": 9967,
+      "liveExact": null
+    },
+    "scripts/build_village_2026_precincts.py": {
+      "blob": "ea99e323d86f353b58fe672fb65622d24efbff78",
+      "sha256": "4c81f637d648ab5ce6e149c499c05cfb23b52dda54a343b2feab0accf6e249c4",
+      "bytes": 16324,
+      "liveExact": null
+    },
+    "docs/collaboration-v2.md": {
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+      "sha256": "5daf01b6644822b2ae042737690c220a12505c0e90002d6d22ef519e22aa27fb",
+      "bytes": 8822,
+      "liveExact": null
+    },
+    "assets/village-elections/manifest.json": {
+      "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+      "sha256": "47749c4b816a5f50042d321bae7e0e2155d0bfd09e1498b88862ee9e7f6b4f7d",
+      "bytes": 1203611,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/source-manifest.json": {
+      "blob": "62545f6a14a71724358d6f31a603419265f29d6a",
+      "sha256": "0daf174f1e808517e8e9dc53f3763bf712652b68353b0408b0dfb09b49881123",
+      "bytes": 218219,
+      "liveExact": null
+    },
+    "history-loader.js": {
+      "blob": "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+      "sha256": "ceee0b8fefee365d48c106535e44bd3998460e281e87329ad535550b8ae3a990",
+      "bytes": 46113,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes/source-manifest.json": {
+      "blob": "ae7c27377c3d85664f7a10e6105c2348a6eec9a5",
+      "sha256": "0995e4976987e6b76fefd933af966a502ca97d6b862a0c153a44d48919f4d2a3",
+      "bytes": 92075,
+      "liveExact": null
+    },
+    "history-village-core.js": {
+      "blob": "acd61f3f5526eebf5df44c8d45195172c655241b",
+      "sha256": "77162091b7613dfa7fc91d419d51a6f6814f8bc88661ac597b54ba70320d7ea3",
+      "bytes": 3881959,
+      "liveExact": true
+    },
+    "docs/village-elections.md": {
+      "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+      "sha256": "1552897dc9df6f0b2dfe9f8d6a19da4184d1f66eddf3b8c6ec66a6c156f37f54",
+      "bytes": 40207,
+      "liveExact": null
+    },
+    "reports/backfill-task-library.json": {
+      "blob": "ec79248c59816d8b98f554740cdccae7f2088305",
+      "sha256": "1b055cbe13de223010ac5d852dec26d3c1e4779dbdfb84c6ef79e52c0e5bb293",
+      "bytes": 5205099,
+      "liveExact": null
+    },
+    "assets/village-precincts/2026-council-plains.json": {
+      "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f",
+      "sha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "bytes": 6929547,
+      "liveExact": true
+    },
+    "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes/station-candidate-votes.csv.gz": {
+      "blob": "97e676bfbb5d8275ca70d5bcd39a0173271de900",
+      "sha256": "ba5d5b8d95b9a3afcdd2fc1adc718007d01d001b84c7bbaf2a5a291c03d14c43",
+      "bytes": 27288,
+      "liveExact": null
+    },
+    "scripts/council-precinct-intake-audit.cjs": {
+      "blob": "025d9e06fda162b9a5c7014c7258c8d27cf169a3",
+      "sha256": "8056b52e9df3c1b7817b10a62f396e0103199103f47c38c62c98f8512c07fb62",
+      "bytes": 6418,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-mountain-intake.tar.gz": {
+      "blob": "65f16c18294ec234b37b73d16be27ebb3218d6ea",
+      "sha256": "ee0c5efefd8a47d996964c2403b61e1be7745e4ca319f89f5b14d079d864eb29",
+      "bytes": 97418,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-intake-manifest.json": {
+      "blob": "40636062b6de58a6292ea9471435fe4352261be7",
+      "sha256": "92952eb7cfbb513f9d88b47cd3ff600c3a583db4466177b3601bb391b6d46c41",
+      "bytes": 3178,
+      "liveExact": null
+    },
+    "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-plains-intake.tar.gz": {
+      "blob": "97da5ae3537e20aa381186405cbf4bc0e1190515",
+      "sha256": "820f422e07de0946d2354c640a2abb4f177127db172638eb65d506f8decddb17",
+      "bytes": 53451,
+      "liveExact": null
+    },
+    "assets/village-elections/2026-council-regional/10007.json": {
+      "blob": "b2b2f4659f4ef18e547931561a639e1830553f93",
+      "sha256": "61dcbf2b5fcc5986c79c240bbb1172b58f1f253ba382f2b8792ae18c7ff3aad9",
+      "bytes": 1834355,
+      "liveExact": true
+    },
+    "AGENTS.md": {
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+      "sha256": "08fed59d7b3c4467f40f752226c5b3883b374486423ea1c20bbf57a8a3d615d4",
+      "bytes": 6683,
+      "liveExact": null
+    },
+    "assets/village-precincts/2026-council-mountain.json": {
+      "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d",
+      "sha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "bytes": 7294230,
+      "liveExact": true
+    }
+  },
+  "byPR": [
+    {
+      "pr": 821,
+      "head": "4793dc3ee0e532d8a664dcc22901e718db3fa3bb",
+      "countyCode": "10007",
+      "county": "彰化县",
+      "ballots": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "sourcePaths": [
+        "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-regional-intake.tar.gz",
+        "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-plains-intake.tar.gz",
+        "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-mountain-intake.tar.gz",
+        "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-intake-manifest.json"
+      ],
+      "sourceMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sourceXlsSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+      "archives": {
+        "regional": {
+          "votes": "86bee36d05ef691eeded05aec1c2c120021ba2ea5b097dea46a14cedcc59308e",
+          "stats": "7e87904ad8808920c7ab2b723c4836736a93afe6523a26ae1f70afa977c716de"
+        },
+        "plains": {
+          "votes": "d69e1bcc15195aa78373e0357e6ed74b34ec6e6a99ce5a45e38b2339ccf5d0c5",
+          "stats": "308bd54f03d99f533f82dfc54410cf82d18d1d173a44ea0d8ea2c8f5df1bd980"
+        },
+        "mountain": {
+          "votes": "9a26b665f79aad6e9f2e65cbfec1cf5d478fed91e64c0547c42b99a162e6ccc5",
+          "stats": "a80b83decd88e464f54cb95bd8f41d9e7451b978e06a54b24e3c5c9810cc7390"
+        }
+      },
+      "stationRows": 3261,
+      "voteCells": 22228,
+      "zeros": 9409,
+      "officialVoteErrorCount": 0,
+      "officialVoteErrors": [],
+      "officialStatisticsErrorCount": 0,
+      "officialStatisticsErrors": [],
+      "archiveVoteErrorCount": 0,
+      "archiveVoteErrors": [],
+      "extraProductionVotes": 0,
+      "archiveStatisticsErrors": [],
+      "archiveStatisticsErrorCount": 0,
+      "arithmeticErrors": [],
+      "arithmeticErrorCount": 0,
+      "coreTaskKeys": [
+        "a7c078d123e4bc8560405334",
+        "cc9343927456b379cd2c9535",
+        "fa9d2a8c15a8d29ad15eda39"
+      ],
+      "villageTaskKeys": [
+        "village:2026-council-mountain:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-mountain:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芬園鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-mountain:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-mountain:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:鹿港鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:和美鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:線西鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:伸港鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:福興鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:秀水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:花壇鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪湖鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:大村鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔鹽鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埔心鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:永靖鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:社頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二水鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:二林鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:田尾鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:埤頭鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:芳苑鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:大城鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:竹塘鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:北斗鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:員林市",
+        "village:2026-council-plains:10007:source:2026-council:10007:彰化市",
+        "village:2026-council-plains:10007:source:2026-council:10007:溪州鄉",
+        "village:2026-council-plains:10007:source:2026-council:10007:田中鎮",
+        "village:2026-council-plains:10007:source:2026-council:10007:芬園鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:彰化市",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:花壇鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:芬園鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:鹿港鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:福興鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:秀水鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:和美鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:線西鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:伸港鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:員林市",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:大村鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:永靖鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:溪湖鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:埔鹽鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:埔心鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:田中鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:社頭鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:二水鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:北斗鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:田尾鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:埤頭鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:溪州鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:二林鎮",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:芳苑鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:大城鄉",
+        "village:2026-council-regional:10007:source:2026-mayor:10007:竹塘鄉"
+      ],
+      "regionalVillageUnitsExact": 591,
+      "regionalVillageVoteCellsExact": 5872,
+      "regionalVillageMismatches": [],
+      "closedHead": "1a984c33627e9f479696b9154da9cf87f3b12698",
+      "githubState": "closed",
+      "githubMerged": false
+    },
+    {
+      "pr": 719,
+      "head": "5a3c0f460c4f134dc51af784a9ce1377b35d552b",
+      "countyCode": "10002",
+      "county": "宜兰县",
+      "ballots": [
+        "regional"
+      ],
+      "sourcePaths": [
+        "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes/station-candidate-votes.csv.gz",
+        "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes/source-manifest.json"
+      ],
+      "sourceMember": "全國投開票所一覽表/計票/10002宜蘭縣/縣表3-2-10002(宜蘭縣)-115年宜蘭縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sourceXlsSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+      "archives": {},
+      "stationRows": 436,
+      "voteCells": 2812,
+      "zeros": 41,
+      "officialVoteErrorCount": 0,
+      "officialVoteErrors": [],
+      "officialStatisticsErrorCount": 0,
+      "officialStatisticsErrors": [],
+      "archiveVoteErrorCount": 0,
+      "archiveVoteErrors": [],
+      "extraProductionVotes": 0,
+      "archiveStatisticsErrors": [],
+      "archiveStatisticsErrorCount": 0,
+      "arithmeticErrors": [],
+      "arithmeticErrorCount": 0,
+      "coreTaskKeys": [
+        "906ad78547be97a6cefc3d1f",
+        "957e81961982ac70bf0f3915"
+      ],
+      "villageTaskKeys": [
+        "village:2026-council-regional:10002:10002010",
+        "village:2026-council-regional:10002:10002040",
+        "village:2026-council-regional:10002:10002050",
+        "village:2026-council-regional:10002:10002070",
+        "village:2026-council-regional:10002:10002060",
+        "village:2026-council-regional:10002:10002020",
+        "village:2026-council-regional:10002:10002090",
+        "village:2026-council-regional:10002:10002080",
+        "village:2026-council-regional:10002:10002100",
+        "village:2026-council-regional:10002:10002110",
+        "village:2026-council-regional:10002:10002030",
+        "village:2026-council-regional:10002:10002120"
+      ],
+      "regionalVillageUnitsExact": 237,
+      "regionalVillageVoteCellsExact": 1429,
+      "regionalVillageMismatches": [],
+      "closedHead": "5a3c0f460c4f134dc51af784a9ce1377b35d552b",
+      "githubState": "closed",
+      "githubMerged": true
+    },
+    {
+      "pr": 720,
+      "head": "60230ad5cfb3308a22ec6d0b080eef5615ad9438",
+      "countyCode": "10002",
+      "county": "宜兰县",
+      "ballots": [
+        "plains",
+        "mountain"
+      ],
+      "sourcePaths": [
+        "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes/station-candidate-votes.csv.gz",
+        "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes/source-manifest.json"
+      ],
+      "sourceMember": "全國投開票所一覽表/計票/10002宜蘭縣/縣表3-2-10002(宜蘭縣)-115年宜蘭縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sourceXlsSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+      "archives": {},
+      "stationRows": 872,
+      "voteCells": 1308,
+      "zeros": 403,
+      "officialVoteErrorCount": 0,
+      "officialVoteErrors": [],
+      "officialStatisticsErrorCount": 0,
+      "officialStatisticsErrors": [],
+      "archiveVoteErrorCount": 0,
+      "archiveVoteErrors": [],
+      "extraProductionVotes": 0,
+      "archiveStatisticsErrors": [],
+      "archiveStatisticsErrorCount": 0,
+      "arithmeticErrors": [],
+      "arithmeticErrorCount": 0,
+      "coreTaskKeys": [
+        "906ad78547be97a6cefc3d1f",
+        "957e81961982ac70bf0f3915"
+      ],
+      "villageTaskKeys": [
+        "village:2026-council-mountain:10002:10002060",
+        "village:2026-council-mountain:10002:10002110",
+        "village:2026-council-mountain:10002:10002010",
+        "village:2026-council-mountain:10002:10002050",
+        "village:2026-council-mountain:10002:10002040",
+        "village:2026-council-mountain:10002:10002080",
+        "village:2026-council-mountain:10002:10002030",
+        "village:2026-council-mountain:10002:10002100",
+        "village:2026-council-mountain:10002:10002070",
+        "village:2026-council-mountain:10002:10002090",
+        "village:2026-council-mountain:10002:10002020",
+        "village:2026-council-mountain:10002:10002120",
+        "village:2026-council-plains:10002:10002100",
+        "village:2026-council-plains:10002:10002080",
+        "village:2026-council-plains:10002:10002070",
+        "village:2026-council-plains:10002:10002060",
+        "village:2026-council-plains:10002:10002110",
+        "village:2026-council-plains:10002:10002010",
+        "village:2026-council-plains:10002:10002020",
+        "village:2026-council-plains:10002:10002030",
+        "village:2026-council-plains:10002:10002040",
+        "village:2026-council-plains:10002:10002090",
+        "village:2026-council-plains:10002:10002050",
+        "village:2026-council-plains:10002:10002120",
+        "village:2026-council-mountain:10002:remaining-print-scope",
+        "village:2026-council-plains:10002:remaining-print-scope"
+      ],
+      "regionalVillageUnitsExact": 0,
+      "regionalVillageVoteCellsExact": 0,
+      "regionalVillageMismatches": [],
+      "closedHead": "60230ad5cfb3308a22ec6d0b080eef5615ad9438",
+      "githubState": "closed",
+      "githubMerged": true
+    },
+    {
+      "pr": 735,
+      "head": "51b19cb2725eb0c2d939163c3d917a4c51e1de37",
+      "countyCode": "10005",
+      "county": "苗栗县",
+      "ballots": [
+        "regional"
+      ],
+      "sourcePaths": [
+        "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes/station-candidate-votes.csv.gz",
+        "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes/source-manifest.json"
+      ],
+      "sourceMember": "全國投開票所一覽表/計票/10005苗栗縣/縣表3-2-10005(苗栗縣)-115年苗栗縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sourceXlsSha256": "4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858",
+      "archives": {},
+      "stationRows": 508,
+      "voteCells": 5250,
+      "zeros": 32,
+      "officialVoteErrorCount": 0,
+      "officialVoteErrors": [],
+      "officialStatisticsErrorCount": 0,
+      "officialStatisticsErrors": [],
+      "archiveVoteErrorCount": 0,
+      "archiveVoteErrors": [],
+      "extraProductionVotes": 0,
+      "archiveStatisticsErrors": [],
+      "archiveStatisticsErrorCount": 0,
+      "arithmeticErrors": [],
+      "arithmeticErrorCount": 0,
+      "coreTaskKeys": [
+        "e335bc12111d058d9611c53e",
+        "e98972204c9b148f2a55c378"
+      ],
+      "villageTaskKeys": [
+        "village:2026-council-regional:10005:10005010",
+        "village:2026-council-regional:10005:10005090",
+        "village:2026-council-regional:10005:10005120",
+        "village:2026-council-regional:10005:10005100",
+        "village:2026-council-regional:10005:10005130",
+        "village:2026-council-regional:10005:10005140",
+        "village:2026-council-regional:10005:10005020",
+        "village:2026-council-regional:10005:10005030",
+        "village:2026-council-regional:10005:10005040",
+        "village:2026-council-regional:10005:10005060",
+        "village:2026-council-regional:10005:10005150",
+        "village:2026-council-regional:10005:10005050",
+        "village:2026-council-regional:10005:10005110",
+        "village:2026-council-regional:10005:10005160",
+        "village:2026-council-regional:10005:10005070",
+        "village:2026-council-regional:10005:10005080",
+        "village:2026-council-regional:10005:10005170",
+        "village:2026-council-regional:10005:10005180"
+      ],
+      "regionalVillageUnitsExact": 277,
+      "regionalVillageVoteCellsExact": 2668,
+      "regionalVillageMismatches": [],
+      "closedHead": "51b19cb2725eb0c2d939163c3d917a4c51e1de37",
+      "githubState": "closed",
+      "githubMerged": true
+    },
+    {
+      "pr": 738,
+      "head": "f19bc6131b42312519685c7cd5a57b59a89ee68e",
+      "countyCode": "10005",
+      "county": "苗栗县",
+      "ballots": [
+        "plains",
+        "mountain"
+      ],
+      "sourcePaths": [
+        "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/station-candidate-votes.csv.gz",
+        "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/source-manifest.json"
+      ],
+      "sourceMember": "全國投開票所一覽表/計票/10005苗栗縣/縣表3-2-10005(苗栗縣)-115年苗栗縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sourceXlsSha256": "4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858",
+      "archives": {},
+      "stationRows": 1016,
+      "voteCells": 2032,
+      "zeros": 1120,
+      "officialVoteErrorCount": 0,
+      "officialVoteErrors": [],
+      "officialStatisticsErrorCount": 0,
+      "officialStatisticsErrors": [],
+      "archiveVoteErrorCount": 0,
+      "archiveVoteErrors": [],
+      "extraProductionVotes": 0,
+      "archiveStatisticsErrors": [],
+      "archiveStatisticsErrorCount": 0,
+      "arithmeticErrors": [],
+      "arithmeticErrorCount": 0,
+      "coreTaskKeys": [
+        "e335bc12111d058d9611c53e",
+        "e98972204c9b148f2a55c378"
+      ],
+      "villageTaskKeys": [
+        "village:2026-council-mountain:10005:10005160",
+        "village:2026-council-mountain:10005:10005130",
+        "village:2026-council-mountain:10005:10005090",
+        "village:2026-council-mountain:10005:10005070",
+        "village:2026-council-mountain:10005:10005110",
+        "village:2026-council-mountain:10005:10005080",
+        "village:2026-council-mountain:10005:10005060",
+        "village:2026-council-mountain:10005:10005180",
+        "village:2026-council-mountain:10005:10005170",
+        "village:2026-council-mountain:10005:10005040",
+        "village:2026-council-mountain:10005:10005020",
+        "village:2026-council-mountain:10005:10005010",
+        "village:2026-council-mountain:10005:10005140",
+        "village:2026-council-mountain:10005:10005030",
+        "village:2026-council-mountain:10005:10005150",
+        "village:2026-council-mountain:10005:10005100",
+        "village:2026-council-mountain:10005:10005050",
+        "village:2026-council-mountain:10005:10005120",
+        "village:2026-council-plains:10005:10005160",
+        "village:2026-council-plains:10005:10005130",
+        "village:2026-council-plains:10005:10005090",
+        "village:2026-council-plains:10005:10005070",
+        "village:2026-council-plains:10005:10005110",
+        "village:2026-council-plains:10005:10005080",
+        "village:2026-council-plains:10005:10005060",
+        "village:2026-council-plains:10005:10005180",
+        "village:2026-council-plains:10005:10005170",
+        "village:2026-council-plains:10005:10005040",
+        "village:2026-council-plains:10005:10005020",
+        "village:2026-council-plains:10005:10005010",
+        "village:2026-council-plains:10005:10005140",
+        "village:2026-council-plains:10005:10005030",
+        "village:2026-council-plains:10005:10005150",
+        "village:2026-council-plains:10005:10005100",
+        "village:2026-council-plains:10005:10005050",
+        "village:2026-council-plains:10005:10005120"
+      ],
+      "regionalVillageUnitsExact": 0,
+      "regionalVillageVoteCellsExact": 0,
+      "regionalVillageMismatches": [],
+      "closedHead": "f19bc6131b42312519685c7cd5a57b59a89ee68e",
+      "githubState": "closed",
+      "githubMerged": true
+    }
+  ],
+  "closed821HeadProof": {
+    "changhua-regional-intake.tar.gz": {
+      "same": true,
+      "headSha256": "366327c5afcb93731cbcf5b05f8b4d06fa56c4d351ec330de481cca580be57c9",
+      "mainBlob": "028e201eaaba6c9027db2389c119657f7251cf4d"
+    },
+    "changhua-plains-intake.tar.gz": {
+      "same": true,
+      "headSha256": "820f422e07de0946d2354c640a2abb4f177127db172638eb65d506f8decddb17",
+      "mainBlob": "97da5ae3537e20aa381186405cbf4bc0e1190515"
+    },
+    "changhua-mountain-intake.tar.gz": {
+      "same": true,
+      "headSha256": "ee0c5efefd8a47d996964c2403b61e1be7745e4ca319f89f5b14d079d864eb29",
+      "mainBlob": "65f16c18294ec234b37b73d16be27ebb3218d6ea"
+    },
+    "changhua-intake-manifest.json": {
+      "same": true,
+      "headSha256": "92952eb7cfbb513f9d88b47cd3ff600c3a583db4466177b3601bb391b6d46c41",
+      "mainBlob": "40636062b6de58a6292ea9471435fe4352261be7"
+    },
+    "ARCHIVE-AND-ABSORPTION.json": {
+      "same": true,
+      "headSha256": "bdae3e68e06ac1b4b2e454d7c5451af1e66bdba5f6285f79fbecbaf36b3d4186",
+      "mainBlob": "7c5381892cdb279c1bef5842fe1bd1422a47cef9"
+    }
+  },
+  "limitations": [
+    "The four regional/indigenous split PRs source candidate vote CSV only; all four official statistics are corroborating context, not newly attributed independent historical PR accomplishments.",
+    "Core and village residual keys are current official queue IDs; overlapping county-wide core keys counted once overall.",
+    "No separate source verification, exact election-day boundaries, Indigenous village assignments or cross-year comparability certified; no closure or freeze, no new votes/maps/statistics/queue reduction."
+  ]
+}

@@ -14,7 +14,7 @@ test('1989 provincial archived seats distinguish county and cross-county ballots
  assert.deepEqual(m.special.map(g=>[g.seats,g.confirmed,g.confirmedParty]),[[1,1,1],[1,1,0],[2,1,0]]);
  assert.equal(rows.filter(r=>r.gender!==null).length,99);assert.equal(rows.filter(r=>r.registrationRecommendationVerified).length,16);assert.equal(rows.filter(r=>r.votesVerified).length,28);
  const invariant=r=>[r.county,r.district,r.ballot,r.number,r.name,r.votes,r.party,r.listedParty,r.recommendationAsPrinted,r.registrationRecommendationVerified,r.votesVerified,r.reportedElected,r.statistics];
- assert.deepEqual(rows.map(invariant),before.map(invariant));assert.equal(rows.filter(r=>r.elected===false).length,6);assert.equal(rows.filter(r=>r.elected===null).length,75);
+ assert.deepEqual(rows.map(invariant),before.map(invariant));assert.equal(rows.filter(r=>r.elected===false).length,8);assert.equal(rows.filter(r=>r.elected===null).length,73);
  const reviewed=rows.filter(r=>r.initialElectedEvidence);assert.equal(reviewed.length,76);
  for(const r of reviewed){const original=notice.rows.find(x=>x.accepted&&x.number===r.number&&x.name===r.name&&x.ballot===r.ballot&&x.votes===r.votes);assert.ok(original);assert.equal(r.gender,original.gender);assert.equal(r.elected,true)}
  assert.deepEqual(rows.filter(r=>r.ballot!=='regional'&&r.elected===true).map(r=>[r.name,r.votes]),[['楊仁福',21513],['陳建年',15307],['林春德',19821]]);

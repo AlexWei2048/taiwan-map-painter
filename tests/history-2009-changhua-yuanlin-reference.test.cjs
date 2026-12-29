@@ -1,10 +1,11 @@
 'use strict';
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs');
+const {prior2009Yuanlin}=require('./helpers/yl2009-dafeng-proof.cjs');
 const V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),proof=require('../reports/research-handoffs/20261224-changhua2009-yuanlin-reference/proof.json');
 test('Yuanlin four original ballot scopes retain 541 references and add exactly 40 each',()=>{
  let n=0,positive=0,votes=0,stats=0;
  for(const f of Object.values(proof.files)){
-  const s={...require('../'+f.path),centralGlyph2009Reference:undefined},p=V.shardGeometrySelection(g,s);
+  const s={...prior2009Yuanlin(require('../'+f.path),g),centralGlyph2009Reference:undefined},p=V.shardGeometrySelection(g,s);
   a.equal(p.files.length,2);a.equal(p.exactElectionDayBoundary,false);
   const features=p.files.flatMap(x=>require('../'+x)),m=V.shardReferenceMatches(s,features);
   a.equal(m.size,581);
@@ -23,7 +24,7 @@ test('Yuanlin four original ballot scopes retain 541 references and add exactly 
 
 test('Yuanlin immutable base and newer disjoint central glyph scope both remain independently fail-closed',()=>{
  for(const f of Object.values(proof.files)){
-  const s=structuredClone(require('../'+f.path)),old={...s};delete old.centralGlyph2009Reference;
+  const s=structuredClone(prior2009Yuanlin(require('../'+f.path),g)),old={...s};delete old.centralGlyph2009Reference;
   a.equal(Object.keys(s.centralGlyph2009Reference.unitCodes).length,7);
   a.deepEqual(R.reconcile(s),R.reconcile(old));a.deepEqual(R.reconcile(s).issues,[]);
   const uid=Object.keys(f.mapRows)[0],gid=Object.keys(s.centralGlyph2009Reference.unitCodes)[0];
