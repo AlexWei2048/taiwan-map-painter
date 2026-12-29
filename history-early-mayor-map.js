@@ -8,6 +8,14 @@ const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县
 const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东县','新竹市']);
 function nominationVerified(county,p){
  const ev=p?.nominationEvidence;
+ if(ev?.source==="sources/history-expansion/mayor-1989-three-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7){
+  const row=[["云林县",119,4,"廖泉裕",207327,"男","國提","中國國民黨"],["嘉義县",120,3,"陳適庸",107880,"男","國提","中國國民黨"],["基隆市",121,3,"林水木",88338,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('雲','云'));
+  return !!row&&ev.officialWinnerLocator===(row[0]==='基隆市'?'017_085_0000835774':'411')&&ev.page===row[1]&&p.number===row[2]&&p.name===row[3]&&p.votes===row[4]&&p.gender===row[5]&&ev.code===row[6]&&p.party===row[7]&&p.elected===true;
+ }
+ if(ev?.source==="sources/history-expansion/mayor-1989-five-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7&&ev.officialWinnerPage===411){
+  const row=[["桃园县",118,4,"劉邦友",307003,"男","國提","中國國民黨"],["新竹县",118,1,"范振宗",98569,"男","民提","民主進步黨"],["台中县",119,2,"廖了以",351163,"男","國提","中國國民黨"],["彰化县",119,2,"周清玉",296531,"女","民提","民主進步黨"],["南投县",119,2,"林源朗",135743,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('園','园'));
+  return !!row&&ev.page===row[1]&&p.number===row[2]&&p.name===row[3]&&p.votes===row[4]&&p.gender===row[5]&&ev.code===row[6]&&p.party===row[7]&&p.elected===true;
+ }
  if(ev?.source==='sources/history-expansion/mayor-1989-miaoli-tainan-nominations.json'&&ev.definitionPage===123){
   const ml=county==='苗栗县',i=p.number-1;
   const row=(ml?[['張榮顯',14253,'','無黨籍'],['張秋華',147760,'國提','中國國民黨'],['陳秀龍',87633,'','無黨籍']]:

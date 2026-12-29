@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "base": "818f0540f56e55afc7e702961519b50b5fd242b4",
+  "status": "historical_reference_only",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "limitation": "2011年参考边界晚于2008年原始开票，不代表当届法定界；不改原票或行政归属。RIS罕字原始字节保留并非可靠CP950译名。",
+  "geometry": {
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+    "sourceSHA256": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+    "oldFile": "assets/village-history/2011-01-01/10007-2008-stable-roster-reference.json",
+    "oldSHA256": "62df78272468c912bbbf4f82f8a5e0dcaa3d212149924e6a99e4d43d7d98c757",
+    "priorExtraFile": "assets/village-history/2011-01-01/10007-2008-central-glyph-reference.json",
+    "priorExtraSHA256": "b2b17a9f9aae6c3a85558f4da5b4f9d19ba91b425f5029ed9da75f2ea206c7ea",
+    "extraFile": "assets/village-history/2011-01-01/10007-2008-yuanlin-dafeng-reference.json",
+    "extraSHA256": "e10c6e5b4634b9a85504c62b279f28494730f51a77a3ac4725210bc9d9048907",
+    "priorShapes": 588,
+    "priorGeometryEqual": 588,
+    "topologyValidCount": 589,
+    "maxIntersectionArea": 0,
+    "rawProperties": {
+      "id": "10007100030",
+      "name": "大峯里",
+      "town": "10007100",
+      "county": "10007"
+    }
+  },
+  "officialRISArchive": [
+    {
+      "date": "2007-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "inner": "vill9612b",
+      "innerSHA256": "cf223e5389b9d8c722175c9e2d1691d03281208f480fb7b6e080dc98edb2b881",
+      "rawCode": "10007100030",
+      "rawHex": "31303030373130303033302ca46a94a2a8bda140"
+    },
+    {
+      "date": "2008-03",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "inner": "vill9703b",
+      "innerSHA256": "7aa2898652adc5b38a4fd25f08ec4d502deea5cbf3919487250317bdf2ba8b39",
+      "rawCode": "10007100030",
+      "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+    },
+    {
+      "date": "2008-06",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "inner": "vill9706b",
+      "innerSHA256": "22c54f3737ff566d9c23a7d498410ae31502215680bc5a5a99bfd5b96d5d42c5",
+      "rawCode": "10007100030",
+      "rawHex": "31303030373130303033302ca46a94a2a8bda140"
+    },
+    {
+      "date": "2008-12",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "inner": "vill9712b",
+      "innerSHA256": "aca213fecc8dee38f990377496ebc2ab4f7503b9db696ec290011c25006f1c1c",
+      "rawCode": "10007100030",
+      "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+    }
+  ],
+  "shards": {
+    "president-regional": {
+      "shard": "assets/village-elections/2008-president-regional/10007.json",
+      "electionDate": "2008-03-22",
+      "oldShardSHA256": "8e671eb5e65a5cc824c65390f6afa15a21b3b30553c2084610d393767a8205fc",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "d52f4da2e3c4fa258f58be30bdbde0bb74e4c6cc24a908ffc110ee3bc881f8bd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/L/03_007_00_000_0000.json",
+          "sha256": "f9b664d2538aebe102f959ac437903838d12ebba177a837fbed74135434e7b2c",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/P0/00/54deeba50d3cc135f45018059c0cb062/D/03_007_00_000_0000.json",
+          "sha256": "02c682fcc5b949a583b2efdf2042be5d73298d9fa08cfa4d774eb17509c7e4b4",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "03:007:00:021:0476": "10007100030"
+      },
+      "rows": {
+        "03:007:00:021:0476": {
+          "mapId": "10007100030",
+          "originalReportingKey": "03:007:00:021:0476",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "00:000:01:1",
+              188
+            ],
+            [
+              "00:000:01:2",
+              343
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 743,
+            "ballots_cast": 539,
+            "valid_votes": 531,
+            "invalid_votes": 8
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589,
+      "rawOldShardSHA256": "8e671eb5e65a5cc824c65390f6afa15a21b3b30553c2084610d393767a8205fc"
+    },
+    "legislative-regional": {
+      "shard": "assets/village-elections/2008-legislative-regional/10007.json",
+      "electionDate": "2008-01-12",
+      "oldShardSHA256": "98c846bed95129732841d292ad0ef6a3498c8c0681dd70ccaa4f08d20566b140",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "0ff3b865f8b707bab71ae91c8defb3a38485eb0059f3b3f5e465bb48ae171afc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/L/03_007_00_000_0000.json",
+          "sha256": "f04669e7d3a94b9bb397399a6ba6aad40db0ffab74169a7d3ce90dc3d0674c60",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/92981c3de397c3821d2d3688ca494021/D/03_007_00_000_0000.json",
+          "sha256": "c96c97d95924472778f2d2ebf942e4f2f80a3dacd59f3bce2b54b8a6572c4bbd",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "03:007:04:021:0476": "10007100030"
+      },
+      "rows": {
+        "03:007:04:021:0476": {
+          "mapId": "10007100030",
+          "originalReportingKey": "03:007:04:021:0476",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "legislative:2008:regional:彰化县:彰化县第04选区:1:陈朝容",
+              75
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第04选区:2:谢章捷",
+              32
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第04选区:3:江昭仪",
+              118
+            ],
+            [
+              "legislative:2008:regional:彰化县:彰化县第04选区:4:萧景田",
+              180
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 741,
+            "ballots_cast": 417,
+            "valid_votes": 405,
+            "invalid_votes": 12
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589,
+      "rawOldShardSHA256": "48456da925f04135ba0ebb3c52f1dc311cc4789f0e0a41767f2c729139db38ef"
+    },
+    "legislative-party": {
+      "shard": "assets/village-elections/2008-legislative-party/10007.json",
+      "electionDate": "2008-01-12",
+      "oldShardSHA256": "391db9fb11c033fbd2580d17de39b0727723ead376d12b535250711917e98674",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "ce5353a426602b51f401ed0a3eb046730ac1cef795f4710de1fa61163a59e0fc",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/L/03_007_00_000_0000.json",
+          "sha256": "8c552781095ec63c0d121aa0746edd22ab68244754faa3f63345b132219a9df6",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L4/a4a2d8b6a7d8aa63d053f7feded7f8c1/D/03_007_00_000_0000.json",
+          "sha256": "9d9a6d7209b4fcb88550c710734f393c667c12d0fc259f95625f4a958836a4ce",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "03:007:00:021:0476": "10007100030"
+      },
+      "rows": {
+        "03:007:00:021:0476": {
+          "mapId": "10007100030",
+          "originalReportingKey": "03:007:00:021:0476",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "00:000:01:1",
+              5
+            ],
+            [
+              "00:000:01:2",
+              0
+            ],
+            [
+              "00:000:01:3",
+              12
+            ],
+            [
+              "00:000:01:4",
+              9
+            ],
+            [
+              "00:000:01:5",
+              115
+            ],
+            [
+              "00:000:01:6",
+              5
+            ],
+            [
+              "00:000:01:7",
+              0
+            ],
+            [
+              "00:000:01:8",
+              3
+            ],
+            [
+              "00:000:01:9",
+              7
+            ],
+            [
+              "00:000:01:10",
+              246
+            ],
+            [
+              "00:000:01:11",
+              2
+            ],
+            [
+              "00:000:01:12",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 745,
+            "ballots_cast": 417,
+            "valid_votes": 404,
+            "invalid_votes": 13
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589,
+      "rawOldShardSHA256": "c2faa67ecbd8d037d1c431ecc52b183f978e1dd0cd5e0b3331d2b87ce2d62898"
+    },
+    "legislative-plains": {
+      "shard": "assets/village-elections/2008-legislative-plains/10007.json",
+      "electionDate": "2008-01-12",
+      "oldShardSHA256": "47a8e03c0294563383200bfef64168b018e1de5d2ce6296004729f7ecc3bd0fd",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "33c59424fa404e602da67c810f151719ec6309fbd260be13407868306c37d2ba",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/L/03_007_00_000_0000.json",
+          "sha256": "2ec8cf8dc31ee980ea4919161b2729b2234b66c82332232eb5b0b64c614a8493",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L2/745f9233b09b11d9f990dc48dc0cb6dd/D/03_007_00_000_0000.json",
+          "sha256": "bab20b0280ba58d1bd93206ce06211c4485af3c20faa81df57dd79bb83b5cb6d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "03:007:00:021:0476": "10007100030"
+      },
+      "rows": {
+        "03:007:00:021:0476": {
+          "mapId": "10007100030",
+          "originalReportingKey": "03:007:00:021:0476",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:1:林正二",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:2:廖国栋",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:3:宋进财",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:4:陈秀惠",
+              0
+            ],
+            [
+              "legislative:2008:plains:全部地区（含金门、马祖）:2008年平地原住民立委选举:5:杨仁福",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589,
+      "rawOldShardSHA256": "b917b91c756947bb190f9e1a156bd6a32bf2659b922f64fe04bbdb17b9c1c1e2"
+    },
+    "legislative-mountain": {
+      "shard": "assets/village-elections/2008-legislative-mountain/10007.json",
+      "electionDate": "2008-01-12",
+      "oldShardSHA256": "b25286a3c57060b95767a1a66e960d82273dde000303b04f2f9ea0c0a8e3524c",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "0cbc751a7b8dda7abba16648c3c09adf9c6ec8af51de98ad2da181565a64a923",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/L/03_007_00_000_0000.json",
+          "sha256": "9179c2127f4d94934c32fbc7d95c09f61391270d6d29136ae0e65ae7a3f6e114",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L3/d2632687c24852fe81c34f77caa1b78b/D/03_007_00_000_0000.json",
+          "sha256": "967a30fe3bb044d5105d972b7df3a926919d3ee7869a8a4088f02bd8121b9a9d",
+          "access": "record",
+          "delivery": "official_direct_village_and_town_scope"
+        }
+      ],
+      "unitCodes": {
+        "03:007:00:021:0476": "10007100030"
+      },
+      "rows": {
+        "03:007:00:021:0476": {
+          "mapId": "10007100030",
+          "originalReportingKey": "03:007:00:021:0476",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:1:薛宜蓁",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:2:孔文吉",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:3:简东明",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:4:侯金助",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:5:高金素梅",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:6:林春德",
+              0
+            ],
+            [
+              "legislative:2008:mountain:全部地区（含金门、马祖）:2008年山地原住民立委选举:7:宋仁和",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589,
+      "rawOldShardSHA256": "40b153a0909f0b0b9095e69ae435f928a8fe2c2112dfdeeb128b6571aea83bcd"
+    }
+  }
+}
