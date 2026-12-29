@@ -1327,6 +1327,70 @@ function appendPenghu1990Gender(out,p,norm=defaultNorm){
   v.verificationReports=[...new Set([...(v.verificationReports||[]),penghu1990GenderPath])];
  }
  e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1990澎湖吕春茶性别异文裁定',headers:['号次','姓名','登记转载','同期选后简介','正式公报复核','裁定'],rows:[[12,'吕春茶','男','女','女','女']],links:[['登记转载',src.registration_reprint.url],['同期选后简介',src.contemporary_elected_profile.url],['2005正式公报',src.later_official_bulletin.url],['县志',src.county_chronicle.url]]}];
+ return appendPenghu1990CouncilIncumbents(out,e,norm);
+}
+
+// The 11th term covered four districts. Match the office countywide, then
+// check each 1990 ballot in its own six-district scheme. Never infer a negative.
+function appendPenghu1990CouncilIncumbents(out,e,norm){
+ const index={url:'https://www.phcouncil.gov.tw/history.php',sha256:'3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9'};
+ const previous={
+  url:'https://www.phcouncil.gov.tw/show/history.php?no=N06050011',
+  sha256:'605832b677b8c33953db7cbce1066d08d2d27a21bea807f36b1320dae9b2974c',
+  term:11,start:'1986-03-01',end:'1990-02-28',
+  members:'鄭永發 許南豐 張再扶 劉陳昭玲 許麗音 許素葉 蔡豐盛 顏重慶 陳評論 許嘉生 藍俊昇 林興傑 陳記順 黃建築 洪榮郎 呂正黨 歐中慨 俞喜龍 張啟明'.split(' ')
+ };
+ const next={
+  url:'https://www.phcouncil.gov.tw/show/history.php?no=N06050012',
+  sha256:'a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a',
+  term:12,start:'1990-03-01',
+  members:'黃建築 劉陳昭玲 張再扶 林敬欽 蘇崑雄 許南豐 洪榮郎 呂春茶 藍俊昇 許麗音 陳海山 陳進兩 李毓璋 黃宗妙 方榮一 許永春 歐中慨 許龍富 陳友志'.split(' ')
+ };
+ const returns1986={url:'https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198602/pb19860202_02.jpg',sha256:'1af3f770256a9267361320c0bce5213456f54bb8bb53bce8ff7cda6ace803bd9'};
+ const date='1990-01-20',period=e.penghu1990Period,rows=period.districts.flatMap(d=>d.candidates);
+ const fail=()=>{throw Error('1990澎湖县议员投票日任职名册对账失败')};
+ if(out.office!=='council'||out.year!==1990||e.county!==countyKey(norm('澎湖縣'),1990)||
+    !(previous.start<=date&&date<=previous.end&&date<next.start)||rows.length!==29||
+    [previous,next].some(t=>t.members.length!==19||new Set(t.members).size!==19)||
+    rows.some(c=>c.incumbent_at_election!==null||c.incumbent_at_election_evidence!=null)||
+    rows.filter(c=>c.period_result_elected_mark).map(c=>c.candidate_name).sort().join('|')!==[...next.members].sort().join('|'))fail();
+ // Only the Qimei ballot below uses a different printed glyph. Preserve both spellings.
+ const matches=[
+  [1,1,'藍俊昇',1838],[1,3,'黃建築',2413],[1,5,'洪榮郎',2089],[1,6,'許南豐',2161],
+  [1,9,'張再扶',2840],[1,10,'許麗音',1820],[1,14,'陳評論',1696],
+  [2,2,'劉陳昭玲',1899],[4,2,'歐中慨',1323],[6,1,'張啓明',817,'張啟明']
+ ];
+ const updates=new Map();
+ if(period.sources['90-16']?.sha256!=='f40fbbb3e35919c3becfc71aa2d006b258c409b69595a636aa4cc2831eb403d2'||
+    period.sources['91-9']?.sha256!=='826ccedea2cec201160f5b84249d6120bcabfab526170b5d0590183ccd39035c'||
+    period.sources['91-10']?.url!=='https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900218_10.jpg&imgFolder=rb19900218_91'||
+    period.sources['91-10']?.sha256!=='5f54b7ea317ab95e4bc278785fcde4520cc4c08fb0e72360783e032b461cd660')fail();
+ for(const [district,number,name,votes,member=name] of matches){
+  const d=period.districts[district-1],c=d?.candidates.find(x=>x.ballot_number===number);
+  if(!c||c.district_number!==district||c.town!==d.town||c.candidate_name!==name||c.votes!==votes||
+     !previous.members.includes(member)||rows.filter(x=>x.candidate_name===name).length!==1||
+     c.registration_source!=='90-16'||c.vote_source!=='91-9'||(member!==name&&d.town!=='七美鄉'))fail();
+  updates.set(c,{url:previous.url,sha256:previous.sha256,term:previous.term,member,date});
+ }
+ if(updates.size!==10||rows.some(c=>previous.members.includes(c.candidate_name)&&!updates.has(c)))fail();
+ const label='澎湖投票日现任身份',gaps=e.earlyAuditGaps.filter(g=>g.field==='incumbent_at_election');
+ if(gaps.length!==1)fail();
+ for(const v of [e,out.all]){
+  const metrics=v.metrics.filter(m=>m.label===label);
+  if(metrics.length!==1||metrics[0].total!==29||metrics[0].complete!==0)fail();
+  v.metrics=v.metrics.map(m=>m.label===label?{...m,complete:updates.size}:m);
+  v.coverageNotes=v.coverageNotes.map(s=>s.replace('8名议员明确正式推荐已核；其余21名及现任仍待查。','正式推荐已核8人，余21人待核。县议会第十一届任职名册确认10名现任，另19人待核。'));
+ }
+ gaps[0].note='现任已核 10/29，另19人待核。';
+ period.councilTenure={index,previous,next,returns1986,date};
+ period.districts=period.districts.map(d=>({...d,candidates:d.candidates.map(c=>updates.has(c)?
+  {...c,incumbent_at_election:true,incumbent_at_election_evidence:updates.get(c)}:c)}));
+ e.centralEarlySections=[...(e.centralEarlySections||[]),{
+  title:'1990年澎湖县议员投票日现任核对（第十一届任期至1990年2月28日）',
+  headers:['本届选区','号次','票表姓名','上届议会名册原文','本次当选'],
+  rows:[...updates].map(([c,x])=>[norm(c.town),c.ballot_number,norm(c.candidate_name),x.member,c.period_result_elected_mark?'是':'否']),
+  links:[['议会任期',index.url],['第十一届名册',previous.url],['第十二届名册',next.url],['1986年第四选区',returns1986.url],['1990年登记表',period.sources['90-16'].url],['1990年得票表',period.sources['91-9'].url],['1990年七美乡票表',period.sources['91-10'].url]]
+ }];
  return out;
 }
 
