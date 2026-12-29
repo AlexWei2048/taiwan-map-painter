@@ -3,7 +3,15 @@
 'use strict';
 const $=id=>document.getElementById(id),host=$('observationContent'),C=root.HistoryObservationCore;if(!host||!C)return;
 const overviewButton=document.createElement('button');overviewButton.type='button';overviewButton.dataset.observation='overview';overviewButton.setAttribute('aria-pressed','false');overviewButton.textContent='选举概况';$('analysisViews')?.prepend(overviewButton);
-const panel=$('historyTrendsPanel'),buttons=[...document.querySelectorAll('[data-observation]')],ns='http://www.w3.org/2000/svg',n=v=>simplify(String(v??'')).trim(),cn=v=>String(v??'').trim().split('乾').map(n).join('乾');
+const nav=$('analysisViews');
+ if(nav){
+  const groups=[['统计分析',[overviewButton,$('historyViewTrends'),$('observationAnalysisGroup')]],['地图对比',[$('historyCompareOpen'),document.querySelector('[data-observation="evolution"]')]],['选举档案',[nav.querySelector('[data-observation="candidate"]'),$('observationRegionOpen'),$('observationPartyOpen')]]];
+  for(const [label,items] of groups){
+   const section=document.createElement('div');section.className='spectrum-group';section.setAttribute('role','group');section.setAttribute('aria-label',label);
+   section.append(...items.filter(Boolean));nav.append(section);
+  }
+ }
+ const panel=$('historyTrendsPanel'),buttons=[...document.querySelectorAll('[data-observation]')],ns='http://www.w3.org/2000/svg',n=v=>simplify(String(v??'')).trim(),cn=v=>String(v??'').trim().split('乾').map(n).join('乾');
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);if(cls)e.className=cls;return e},svg=(tag,attrs={},text)=>{const e=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=String(text);return e};
 const color=p=>predictionParty(p).color,pct=x=>Number.isFinite(x)?x.toFixed(2)+'%':'—',num=x=>Number.isFinite(x)?x.toLocaleString('zh-CN'):'—',label=(y,o)=>root.HistoryLocal.yearLabel(y,o);
 const years=o=>root.HistoryElectionCatalog.mapYears(o,root.HISTORY_2026_RESULTS_AVAILABLE===true);
@@ -18,7 +26,7 @@ function control(parent,title,options,value,change){const l=el('label',undefined
 function inputControl(parent,title,value,placeholder,change){const l=el('label',undefined,'observation-filter'),i=el('input');i.type=title==='候选人姓名'?'search':'text';i.value=value;i.placeholder=placeholder;i.oninput=()=>change(i.value);l.append(el('span',title),i);parent.append(l);return i}
 function archiveAction(county,context={}){return button('查看地区档案',()=>root.HistoryDiscovery?.openRegion(county,context))}
 function markTab(){document.body.dataset.observationTab=tab;syncTabs();
- const label=document.querySelector('label[for="historyYear"]');if(label)label.textContent=tab==='trends'?'范围参照年份':'选举年份';
+ const label=document.querySelector('label[for="historyYear"]');if(label)label.textContent=tab==='trends'?'行政区划参照年份':'选举年份';
  let help=$('historyReferenceYearHelp');if(!help){help=el('p','用于地区与选区选项；实际比较年份请在“比较届次”中勾选。','data-help');help.id='historyReferenceYearHelp';$('historyYear').after(help)}help.hidden=tab!=='trends';
  const reset=$('historyResetFilters');if(reset){const text=tab==='trends'?'重置地区与指标':'重置地区';reset.textContent=text;reset.title='保留选举类别与年份，'+text}
 }
@@ -29,8 +37,8 @@ function syncTabs(){const active=tab;for(const b of [$('historyViewTrends'),...b
  for(const b of buttons)b.disabled=governor&&!['candidate','overview'].includes(b.dataset.observation);
  const analysis=['seats','margin','categories'].includes(tab),trend=['trends','evolution'].includes(tab),group=$('observationAnalysisGroup'),sub=$('observationSubViews');
  if(group){const selected=['seats','margin','categories'].includes(active);group.classList.toggle('active',selected);group.setAttribute('aria-pressed',String(selected))}
- if(active==='evolution'){$('historyViewTrends')?.classList.add('active');$('historyViewTrends')?.setAttribute('aria-pressed','true')}
- if(sub){sub.hidden=!(analysis||trend);for(const b of sub.querySelectorAll('[data-observation]'))b.hidden=b.dataset.observation==='evolution'?!trend:!analysis}
+ 
+ if(sub){sub.hidden=!analysis;for(const b of sub.querySelectorAll('[data-observation]'))b.hidden=b.dataset.observation==='evolution'?!trend:!analysis}
 }
 const inlineViews={archive:'regionArchiveDialog',partyArchive:'partyArchiveDialog',compare:'historyCompareDialog'};
 let visibleInline='';
@@ -813,6 +821,11 @@ async function detailOverview(c,side){
    const route={mode:'history',office:o,year:y,county:a.county,electorate:a.ballot,view:'map'};
    const actions=el('div',undefined,'observation-toolbar');
    actions.append(button('查看当届图鉴',()=>root.SiteWorkspaceCategories.openHistory(route,()=>true,'history')),button('按县市加入地图对比',()=>{root.HistoryComparePage.addScope(route);choose('compare')}));
+   if(o==='mayor'){
+    const winners=selected.filter(r=>r.elected===true),counts=new Map();
+    for(const row of winners){const party=row.listedParty?'政党待核':row.party||'政党待核';counts.set(party,(counts.get(party)||0)+1)}
+    if(winners.length)host.append(el('p','已收录当选人 '+winners.length+' 席 · '+[...counts].map(([party,n])=>party+' '+n+' 席').join(' · '),'data-help'));
+   }
    host.append(actions);
    searchableResults(['年份','当届县市','选区或乡镇市区','号次','姓名','党别','得票数','当选','资料说明'],selected.map(r=>[r.year,r.county,r.district,r.number,r.name,r.party||'待核',r.votes,r.elected===true?'是':r.elected===false?'否':'待核',r.sourceStatus||'—']),[cycle,office,a.ballot,a.county,a.town,'早期选举'].filter(Boolean).join('-').replaceAll('/','_'),6,[1,2,4,5]);
    return;

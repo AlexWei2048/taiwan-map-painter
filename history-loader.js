@@ -263,6 +263,7 @@
  versions['history-coverage.js']+='-yunlin2026-complete-original-source-v1';
  versions['history-coverage.js']+='-pingtung2026-complete-original-source-v1';
  versions['history-village-core.js']+='-chiayi2009-county-glyph4-v1';versions['history-villages.js']+='-chiayi2009-county-glyph4-v1';
+ for(const file of ['history-villages.js','history-early-workspace.js','history-trends-ui.js','history-workspace.js','history-observation-ui.js','history-observation-core.js','history-2022.js'])versions[file]='20261229-atlas-'+versions[file];
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

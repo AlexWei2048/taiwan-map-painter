@@ -439,6 +439,15 @@ function restore(r){state={...state,town:r.villageTown||'',unit:r.villageUnit||'
 function ensure(){if(host)return;host=el('section',undefined,'village-workspace');host.id='villageWorkspace';host.setAttribute('aria-label','村里选举地图与统计');$('mapWithKey').before(host)}
 function render(c){ensure();const next=JSON.stringify([c.office,c.year,c.county,c.ballot]);context=c;if(!c.county)state.district='';document.body.classList.add('village-history-mode');host.hidden=false;
  if(next!==currentKey){if(currentKey){state.view='results';state.town='';state.unit='';state.district='';state.candidate='';state.party='';state.query='';state.page=0;state.ballot='';selected=null}currentKey=next;loaded=null;load()}else draw()}
+function villageOptions(villages,query,unit){
+ const normalize=s=>s.replace(/\s/g,'').replaceAll('臺','台');
+ const key=normalize(query);
+ const hits=key?villages.filter(u=>normalize(u.county+u.town+u.name).includes(key)):villages;
+ const rows=hits.slice(0,120);
+ const chosen=unit&&villages.find(u=>u.id===unit);
+ if(chosen&&!rows.includes(chosen))rows.unshift(chosen);
+ return {rows,count:hits.length};
+}
 function sidebarControls(){let range=$('villageRangeControls'),display=$('villageDisplayControls');if(!range){range=el('div');range.id='villageRangeControls';$('historyCounty').after(range);const ballot=el('div');ballot.id='villageBallotControls';$('historyNatureBox').before(ballot)}if(!display){display=el('div',undefined,'history-display-fields');display.id='villageDisplayControls';$('historyAdvancedSettings').after(display)}$('villageBallotControls').replaceChildren();if(range.childElementCount)range.savedControls=new Map([...range.querySelectorAll('#villageTownFilter,#villageFilter')].map(s=>[s.id,s]));
  range.replaceChildren();display.replaceChildren();display.hidden=!loaded||pending||!!error;return{range,display}}
 function deactivate(){comparisonCache=null;$('villageAppearance')?.remove();$('villageBallotControls')?.remove();$('villageRangeControls')?.remove();$('villageDisplayControls')?.remove();request++;clearMapObservers();allData=null;document.body.classList.remove('village-history-mode');if(host)host.hidden=true;const s=$('historyCounty');if(s?.dataset.villageScope){for(const option of s.options)option.textContent=option.textContent.replace('（村里待核）','').replace('（仅已收录范围）','');delete s.dataset.villageScope}currentKey='';loaded=null;selected=null}
@@ -606,7 +615,25 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   state.unit=v;selected=v||null;state.query='';changed();
  });
  villageSelect.querySelector('option[data-combined]')?.remove();
- syncGeographyOptions(townSelect,villageSelect,options,villages,context.county,state.town,state.unit,loaded,state.district);
+ // Keep the active option available while narrowing a large list. IDs, not names, select units.
+ const large=villages.length>120;
+ const fillVillages=(query='')=>{
+  const {rows,count}=villageOptions(villages,query,state.unit);
+  if(large||villageSelect.dataset.limited==='yes')villageSelect.scopeSource=null;
+  villageSelect.dataset.limited=large?'yes':'no';
+  syncGeographyOptions(townSelect,villageSelect,options,rows,context.county,state.town,state.unit,loaded,state.district);
+  return count;
+ };
+ fillVillages();
+ if(large){
+  const search=el('input'),hint=note('');
+  search.type='search';search.placeholder='搜索县市、乡镇市区或村里';search.setAttribute('aria-label','搜索村里选项');
+  hint.setAttribute('role','status');
+  const describe=n=>hint.textContent=n?'匹配 '+num(n)+' 个村里'+(n>120?'，显示前 120 个，请输入地名缩小范围。':'。'):'没有匹配的村里，请调整关键词。';
+  describe(villages.length);
+  search.oninput=()=>describe(fillVillages(search.value));
+  villageSelect.before(search);villageSelect.after(hint);
+ }
  if(state.unit&&units.some(u=>u.id===state.unit&&u.unitType==='combined')){
   const current=new Option('合并统计（查看中）','combined',false,true);
   current.disabled=true;current.dataset.combined='true';villageSelect.append(current);villageSelect.disabled=false;
@@ -624,10 +651,17 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  for(const [key,label] of [['results','候选人结果'],['statistics','选举概况'],['trends','跨届趋势']]){const b=button(label,()=>{state.view=key;changed();$('villageResultsSection')?.scrollIntoView({block:'start'})});b.id='villageView-'+key;b.classList.toggle('active',state.view===key);b.setAttribute('aria-pressed',String(state.view===key));tabs.append(b)}
  audit.classList.remove('button','quiet');audit.setAttribute('aria-haspopup','dialog');tabs.insertBefore(audit,tabs.lastChild);
  const back=button('↑ 返回地图',()=>{($('villageMap')||$('villageSanheReference'))?.scrollIntoView({block:'center'})});back.id='villageView-map';
- const csv=button('导出当前范围 CSV',()=>exportCSV(rs));heading.append(resultTitle,tabs,back,csv);section.append(heading);host.append(section);
+ const csv=button('导出当前范围 CSV',()=>exportCSV(rs));const excel=button('Excel',()=>download(root.HistoryObservationCore.resultWorkbook(root.HistoryCore.csv([csvHeader,...csvRows(rs)])),context.year+'-'+context.office+'-'+loaded.d.ballot+'-村里.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'));heading.append(resultTitle,tabs,back,csv,excel);section.append(heading);host.append(section);
  const info=el('details',undefined,'village-source-info'),boundary=note(boundaryNote());
+ if(document.body.classList.contains('analysis-mode')&&state.view!=='trends'){
+  const jump=button(state.unit?'查看该村里历届记录':'选择村里查看历届记录',()=>{
+   if(state.unit)$('villageView-trends')?.click();
+   else{document.body.classList.add('scope-expanded');$('compactScope')?.setAttribute('aria-expanded','true');($('villageRangeControls')?.querySelector('input[type=search]')||$('villageFilter'))?.focus()}
+  });
+  section.append(jump);
+ }
  boundary.id='villageBoundaryVersion';
- info.append(el('summary','数据与边界说明'),coverage,boundary,note('投票日期：'+[...new Set(loaded.shards.map(s=>s.electionDate))].join('、')+'。合并单元不拆票，村里领先不代表正式当选。上级小计已对账，独立核验待完成。'),scopeNotes);section.append(info);
+ section.append(coverage);info.append(el('summary','数据与边界说明'),boundary,note('投票日期：'+[...new Set(loaded.shards.map(s=>s.electionDate))].join('、')+'。合并单元不拆票，村里领先不代表正式当选。上级小计已对账，独立核验待完成。'),scopeNotes);section.append(info);
  if(d.year===2018&&d.office==='mayor'&&rs.some(r=>r.unit.countyCode==='63000'&&r.unit.tally_basis==='certified_recount')){
   const recount=note('2018 年台北市长选举：本表采用中选会公布的验票后结果，不是投票当日的初计结果。');
   recount.id='villageCertifiedRecount';info.append(recount);
@@ -752,7 +786,20 @@ function drawResults(rs,panel=null){
  tableWrap.append(t);wrap.append(tableWrap);
  const pager=el('div',undefined,'village-actions'),prev=button('上一页',()=>{if(panel)ballotPages.set(panel.ballot,statePage-1);else state.page--;draw()}),next=button('下一页',()=>{if(panel)ballotPages.set(panel.ballot,statePage+1);else state.page++;draw()});
  prev.id='villagePrevPage'+(panel?'-'+panel.ballot:'');next.id='villageNextPage'+(panel?'-'+panel.ballot:'');prev.disabled=state.page===0;next.disabled=state.page===pages-1;
- pager.append(prev,el('span',(state.page+1)+' / '+pages+' 页 · '+num(rs.length)+' 个统计单元 · '+num(total)+' 条记录'),next);wrap.append(pager);
+ pager.append(prev,el('span',(state.page+1)+' / '+pages+' 页 · '+num(rs.length)+' 个统计单元 · '+num(total)+' 条记录'),next);
+ if(pages>1){
+  const jump=el('input');jump.type='number';jump.min='1';jump.max=String(pages);jump.value=String(statePage+1);
+  jump.setAttribute('aria-label','跳转页码');jump.required=true;
+  const go=()=>{
+   if(!jump.reportValidity())return;
+   const page=jump.valueAsNumber-1;
+   if(panel)ballotPages.set(panel.ballot,page);else state.page=page;
+   draw();$(prev.id)?.closest('.village-actions')?.previousElementSibling?.scrollIntoView({block:'start'});
+  };
+  jump.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}};
+  pager.append(jump,button('跳转',go));
+ }
+ wrap.append(pager);
 }
 function drawStats(rs,s){if(!rs.length){host.append(note('当前范围暂无可汇总的原始统计单元，不视为零票。'));return}host.append(el('h3','当前范围投票统计'));table(host,['选举人数','投票人数','有效票','无效票','投票率','有效率'],[[num(s.registered_voters),num(s.ballots_cast),num(s.valid_votes),num(s.invalid_votes),pct(Number.isFinite(s.ballots_cast)&&s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null),pct(Number.isFinite(s.valid_votes)&&s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null)]]);
  if(rs.some(r=>r.unit.statisticsCoverage==='partial_original'))host.append(note('原表有部分投票统计缺失；汇总仅在全部单元该字段已知时显示。得票及有效票仍独立核验。'));
@@ -1125,5 +1172,5 @@ function comparisonNotice(){
  if(error)return '村里资料读取失败，请在卡片内重试。';
  return $('villageMap')?'':'当前范围没有可展示的村里地图，请调整票种或地区。';
 }
-root.HistoryVillages={comparisonNotice,spectrumUnits,comparisonData,getManifest,cycleDataset,shard,applyAppearance,boundaryOverlay,preparedSvg:settings=>{if(!preparedBuilder)throw Error('请先载入村里结果地图或统计图，再导出。');const {out}=preparedBuilder(settings?.note?[settings.note]:[]);return new XMLSerializer().serializeToString(out)},render,deactivate,restore,route,setRange,resolveTownScope,getState:()=>{const {unknownTownshipScope,metricExplicit,...visible}=state;return visible},getData:()=>loaded,presentationUnit};
+root.HistoryVillages={villageOptions,comparisonNotice,spectrumUnits,comparisonData,getManifest,cycleDataset,shard,applyAppearance,boundaryOverlay,preparedSvg:settings=>{if(!preparedBuilder)throw Error('请先载入村里结果地图或统计图，再导出。');const {out}=preparedBuilder(settings?.note?[settings.note]:[]);return new XMLSerializer().serializeToString(out)},render,deactivate,restore,route,setRange,resolveTownScope,getState:()=>{const {unknownTownshipScope,metricExplicit,...visible}=state;return visible},getData:()=>loaded,presentationUnit};
 })(globalThis);

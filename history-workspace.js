@@ -941,8 +941,9 @@
   for(const [view,id] of Object.entries(panels)){const node=el(id);if(node)node.hidden=state.view!==view||view==='trends'&&root.HistoryObservation&&root.HistoryObservation.tab()!=='trends'}
   for(const view of VIEWS){if(view==='trends'&&root.HistoryObservation)continue;const button=el('historyView'+view[0].toUpperCase()+view.slice(1));if(button){const selected=state.view===view;button.classList.toggle('active',selected);button.setAttribute('aria-pressed',String(selected))}}
   syncTrends();
+  if(el('historyOpenTrends'))el('historyOpenTrends').textContent='跨届趋势 →';
   if(el('historyOpenTrends'))el('historyOpenTrends').hidden=['governor','national-assembly','provincial-council'].includes(state.office);
-  if(el('historyExportCsv')){const csv=el('historyExportCsv');csv.textContent=state.view==='trends'?'导出历史趋势 CSV':'导出当前结果 CSV';csv.title=state.view==='trends'?'导出当前趋势范围':'导出当前选举范围的完整结果，不受候选人搜索、政党筛选或分页影响';csv.disabled=!currentResult&&state.view!=='trends';}
+  if(el('historyExportCsv')){const csv=el('historyExportCsv');csv.textContent=state.view==='trends'?'导出历史趋势 CSV':'导出当前结果 CSV';csv.title=state.view==='trends'?'导出当前趋势范围':'导出当前选举范围的完整结果，不受候选人搜索、政党筛选或分页影响';csv.disabled=!currentResult&&state.view!=='trends';if(el('historyExportExcel'))el('historyExportExcel').disabled=csv.disabled;}
   renderTurnoutCards();const coverage=el('historyCoverage');
   if(coverage&&!currentResult)coverage.textContent=Number(indexed?.snapshot?.year)===state.year&&indexed.snapshot.elections?.some(e=>e.office===state.office)?'当前范围暂无可核实选举资料。':'正在载入当前选举资料…';
   if(coverage&&currentResult){coverage.textContent=state.office==='provincial-council'?'区域省议员：县市为法定选区，少数民族结果另列。台北县原表支持现有县级票数；政大汇总仍差180票。':state.office==='national-assembly'?(state.year===1996?'区域代表：228席；少数民族6席、旧制名单100席另列。':'名单票：12组名单，300席仅全部地区分配。'):state.office==='legislative'?'当前票种：'+(root.HistoryLegislative?.ballots(state.year).find(x=>x.value===state.electorate)?.label||'立法机构民代')+' · '+currentResult.contests.length+'个统计区域 · '+currentResult.candidacies.length+'条结果。':'当前范围：'+currentResult.contests.length+'个选举区 · '+currentResult.candidacies.length+'条候选人记录。';
@@ -978,9 +979,9 @@
   const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,contestId}),summary=result.summaries[0];if(!summary)return;
   root.History2022View?.openContest?.(contestId,summary);
  }
- function exportCsv(){
-  if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.exportCsv();
-  if(state.view==='trends')return root.HistoryTrendsUI?.exportCsv();
+ function exportCsv(format){
+  if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.exportCsv(format);
+  if(state.view==='trends')return root.HistoryTrendsUI?.exportCsv(format);
   if(!currentResult)return;
   const s=csvScopeSelection(state,{scope:overviewScope,county:overviewCounty,area:overviewArea},{focus:el('historyFocus')?.value,townFocus:el('historyTownFocus')?.value});
   const snapshot=indexed?.snapshot||{},town=s.level==='town';
@@ -995,7 +996,7 @@
   if(typeof content!=='string'||!content)return;
   const areaLabel=s.area&&(indexed?.contestsById?.get(s.area)?.district_name||s.area.replace(/^town:/,'').replace(/\|/g,'-'));
   const stem=exportStem({...s,publicationStatus:snapshot.year===s.year?snapshot.publicationStatus:undefined})+(s.office==='mayor'&&town?'-乡镇市区':'')+(areaLabel?'-'+areaLabel.replace(/[\\/:*?"<>|]/g,'_'):'');
-  const blob=new Blob([content],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),link=doc.createElement('a');link.href=url;link.download=stem+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  const excel=format==='xlsx',blob=new Blob([excel?root.HistoryObservationCore.resultWorkbook(content):content],{type:excel?'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),link=doc.createElement('a');link.href=url;link.download=stem+(excel?'.xlsx':'.csv');link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
  }
  for(const id of ['historyYear','historyOffice','historyElectorate','historyScale','historyMetric'])el(id)?.addEventListener('change',render);
  el('historyCounty')?.addEventListener('change',render);
@@ -1007,7 +1008,7 @@
  function setSnapshot(snapshot){try{indexed=root.HistoryCore.index(snapshot);resetWorkspaceMemo();render();return true}catch(error){if(el('historyLoadStatus')){el('historyLoadStatus').hidden=false;el('historyLoadStatus').textContent='历史数据版本不兼容，请切换年份或刷新网页。'};return false}}
  root.addEventListener('historysnapshotready',event=>setSnapshot(event.detail.snapshot));
  const existing=root.History2022View?.snapshot?.();if(existing)setSnapshot(existing);
- const heading=el('historyResultSection')?.querySelector('.history-result-heading');if(heading&&!el('historyExportCsv')){const button=doc.createElement('button');button.type='button';button.id='historyExportCsv';button.className='button quiet';button.textContent='导出当前结果 CSV';button.onclick=exportCsv;heading.append(button)}
+ const heading=el('historyResultSection')?.querySelector('.history-result-heading');if(heading&&!el('historyExportCsv')){const button=doc.createElement('button');button.type='button';button.id='historyExportCsv';button.className='button quiet';button.textContent='导出当前结果 CSV';button.onclick=exportCsv;const excel=button.cloneNode(false);excel.id='historyExportExcel';excel.textContent='Excel';excel.onclick=()=>exportCsv('xlsx');heading.append(button,excel)}
  root.HistoryWorkspace={...api,renderSharedOverviewCharts,activate,deactivate,restoreRouteView,selection:()=>root.HistoryEarlyWorkspace?.active()?root.HistoryEarlyWorkspace.route():({...state}),render,openContest,
   openContestOverview,openFeatureOverview,contestForFeature,selectedOverviewContest:()=>overviewContestId,
   selectedOverviewScope:()=>({scope:overviewScope,county:overviewCounty,area:overviewArea}),
