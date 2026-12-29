@@ -159,7 +159,10 @@ function deferTrendTooltip(){clearTimeout(trendTooltipTimer);if(!trendTooltipPin
 function positionTrendTooltip(){
  if(!trendTooltipPoint?.isConnected){hideTrendTooltip();return}
  const anchor=trendTooltipPoint.getBoundingClientRect(),box=trendTooltip.getBoundingClientRect(),margin=12;
- if(anchor.bottom<0||anchor.top>innerHeight){hideTrendTooltip();return}
+ // An explicitly pinned card is user-owned until closed, Escape, or its
+ // point is replaced. Updating the readout can shift the selected point
+ // beyond the viewport; clamp the card itself instead of discarding it.
+ if(!trendTooltipPinned&&(anchor.bottom<0||anchor.top>innerHeight)){hideTrendTooltip();return}
  const left=anchor.right+14+box.width<=innerWidth-margin?anchor.right+14:anchor.left-box.width-14;
  trendTooltip.style.left=Math.max(margin,Math.min(left,innerWidth-box.width-margin))+'px';
  const minTop=Math.max(margin,Math.min(Math.max(76,trendTooltipPoint.closest('svg')?.getBoundingClientRect().top||margin),innerHeight-box.height-margin));
