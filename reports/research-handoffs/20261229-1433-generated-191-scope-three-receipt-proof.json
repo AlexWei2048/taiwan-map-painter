@@ -1,0 +1,4166 @@
+{
+  "schemaVersion": 1,
+  "status": "generated_candidate_only_pending_protected_release_and_actual_online_verification",
+  "releasePR": 1433,
+  "baselineMain": "eb463a63013edd7a89c3169b88bc26a5f8c21165",
+  "generatedHead": "123fd5b90f77b12064542384dee78a4d5bad4f18",
+  "generatedTree": "25266bc5d9fe3b661fae43f9e1632622e04420bd",
+  "generatorRun": 52471493542,
+  "gitCommitVerified": "Actual public Git smart protocol downloaded single filtered commit object; recomputed SHA1 matches generatedHead; original commit tree read directly. Public raw files independently hashed as Git blobs for 38 changed/new dependencies; compare complete95 paths.",
+  "core": {
+    "before": 5397,
+    "after": 5396,
+    "removed": [
+      "6b7d30c47656893b5be6ee11"
+    ],
+    "added": [],
+    "changed": []
+  },
+  "village": {
+    "before": 449860,
+    "after": 449855,
+    "removed": [
+      [
+        "village:2008-legislative-mountain:10007:1000710A",
+        "03:007:00:021:0476",
+        "大峰里",
+        "reference_geometry_match",
+        1
+      ],
+      [
+        "village:2008-legislative-party:10007:1000710A",
+        "03:007:00:021:0476",
+        "大峰里",
+        "reference_geometry_match",
+        1
+      ],
+      [
+        "village:2008-legislative-plains:10007:1000710A",
+        "03:007:00:021:0476",
+        "大峰里",
+        "reference_geometry_match",
+        1
+      ],
+      [
+        "village:2008-legislative-regional:10007:1000710A",
+        "03:007:04:021:0476",
+        "大峰里",
+        "reference_geometry_match",
+        1
+      ],
+      [
+        "village:2008-president-regional:10007:1000710A",
+        "03:007:00:021:0476",
+        "大峰里",
+        "reference_geometry_match",
+        1
+      ]
+    ],
+    "added": [],
+    "taskCountBefore": 26641,
+    "taskCountAfter": 26641,
+    "otherFieldsExact": true,
+    "discoveryExact": true,
+    "discoveryCount": 171,
+    "allRemovedReferenceGeometryOnly": true,
+    "legalBoundaryDelta": 0,
+    "officialCodeDelta": 0,
+    "rawCandidateVoteDelta": 0,
+    "rawStatisticDelta": 0
+  },
+  "otherQueues": {
+    "reports/village-by-election-queue.json": {
+      "exact": true,
+      "before": 175,
+      "after": 175
+    },
+    "reports/by-election-backfill-queue.json": {
+      "exact": true,
+      "before": 101,
+      "after": 101
+    }
+  },
+  "nomination1989": {
+    "oldRecords": 69,
+    "newRecords": 69,
+    "oldWinners": 21,
+    "newWinners": 21,
+    "oldVerified": 6,
+    "newVerified": 14,
+    "changes": [
+      {
+        "name": "劉邦友",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "范振宗",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "廖了以",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "周清玉",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "林源朗",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "廖泉裕",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "陳適庸",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      },
+      {
+        "name": "林水木",
+        "keys": [
+          "listedParty"
+        ],
+        "wasListed": true,
+        "nowListed": false
+      }
+    ],
+    "note": "County winner map partyVerified count uses six→fourteen; exactly eight candidate listedParty evidence flags changed; no party value, nomination candidate, election result, vote, identity or other record field changed. Eight fixed original evidence rows; broader candidate-party gaps retained."
+  },
+  "hualien2026": {
+    "coreTask": "6b7d30c47656893b5be6ee11",
+    "actualChangedEvidenceEntry": [
+      2026,
+      "township",
+      "花莲县"
+    ],
+    "strictCandidateChecks": 35,
+    "strictDistrictProfileChecks": 13,
+    "replayedStationRows": 344,
+    "voteCells": 1074,
+    "trueZeros": 1,
+    "negativeControls": 13,
+    "evidenceDimensions": {
+      "roster": true,
+      "source": true,
+      "geography": false,
+      "boundary": false
+    },
+    "noRawVoteOrStatChanges": true
+  },
+  "yuanlin2008": {
+    "actualBallotScopes": 5,
+    "previousReferenceMatchesEach": 588,
+    "currentReferenceMatchesEach": 589,
+    "allPriorMapsExact": true,
+    "referenceId": "10007100030",
+    "reportingTownCode": "1000710A",
+    "sourceTownCode": "10007100",
+    "alteredVotesNegativeMatches": 588,
+    "legalBoundaryDelta": 0,
+    "previousCacheScopedAssertions": 70
+  },
+  "receiptCompatibility": {
+    "priorReceipts": 380,
+    "priorValid": 217,
+    "priorStale": 163,
+    "oldStalePreservedVerbatim": 163,
+    "oldWhollyUnchanged": 26,
+    "oldAffected": 191,
+    "oldPinsRechecked": 474,
+    "oldRuntimePinsRechecked": 268,
+    "oldAuditPinsRechecked": 192,
+    "oldProductionPinsRechecked": 14,
+    "newNarrowReceipts": 3,
+    "newPinsRechecked": 9,
+    "newFormalAdoption": 0,
+    "newClosures": 0,
+    "newFreezes": 0,
+    "scopeReview": "Exact old runtime gates retained; only Hualien township source guard expanded, eight 1989 nomination flags explicit source proof, and independent 2008 Yuanlin map gate added. Previous county map/source archives all unmodified. The 14 registry production pins only add one descriptor; original properties unchanged. Older #214 prior Nantou statistics adoption is preserved: nomination flag changes do not alter any numeric records. Existing evidence/rule pins unchanged. Scoped version and old aggregate replay tests preserve old gates; no generic relaxation.",
+    "oldChanged": [
+      {
+        "key": "87:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "347:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "564:research_archive",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "620:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "346:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "350:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "168:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "518:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "522:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "530:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "563:research_archive",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "568:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "73:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "74:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "75:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "77:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "79:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "81:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "82:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "181:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "285:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "287:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "288:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "290:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "106:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "185:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "279:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "217:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "218:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "219:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "220:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "222:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "223:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "224:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "226:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "227:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "228:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "229:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "230:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "233:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "234:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "235:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "51:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "53:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "54:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "84:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "104:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "107:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "110:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "148:research_archive",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "203:research_archive",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "274:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "275:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "277:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "278:research_archive",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "280:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "281:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "282:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "283:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "284:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "291:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "292:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "134:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "136:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "138:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "140:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "141:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "143:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "145:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "146:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "150:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "151:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "152:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "240:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "241:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "244:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "245:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "246:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "268:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "270:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "271:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "272:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "273:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "153:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "197:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "253:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "255:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "257:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "236:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "238:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "357:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "340:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "341:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "342:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "415:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "416:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "358:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "361:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "363:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "89:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "90:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "91:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "155:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "156:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "158:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "92:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "93:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "94:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "95:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "49:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "56:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "61:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "62:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "97:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "100:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "101:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "102:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "58:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "64:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "66:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "68:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "69:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "71:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "109:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "122:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "129:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "149:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "772:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "823:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "807:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "160:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "212:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "213:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "214:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-early-mayor-map.js",
+            "3d99a2ad2f6ef310c6806cbf4a9ecfe7db445a5c",
+            "fc6ba1aec8d86a7b0def9d560cc26a63360c4feb"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "215:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "205:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "207:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "208:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "209:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "210:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "162:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "261:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "262:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "265:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "266:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "200:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "295:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "163:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "202:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "198:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "259:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "260:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ]
+        ]
+      },
+      {
+        "key": "186:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "tests/history-1989-penghu-map-replay-cache.test.cjs",
+            "6746667e07415e78bf27d818604d676ed8d5f5bb",
+            "75c2b8b8fd80a5cd9bbc6a66ee85c3e8d4ee91cd"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ]
+        ]
+      },
+      {
+        "key": "180:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "191:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "299:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "300:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "302:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "119:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "537:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "549:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "584:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "440:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "495:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "862:data",
+        "pins": [
+          [
+            "runtime",
+            "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+            "21174e8ae5bd6368bde68593b3fcd293e876ca2b",
+            "afa298bdb3202116a588749874924ce350687671"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "187:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "tests/history-1989-penghu-map-replay-cache.test.cjs",
+            "6746667e07415e78bf27d818604d676ed8d5f5bb",
+            "75c2b8b8fd80a5cd9bbc6a66ee85c3e8d4ee91cd"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ]
+        ]
+      },
+      {
+        "key": "193:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ]
+        ]
+      },
+      {
+        "key": "194:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ]
+        ]
+      },
+      {
+        "key": "195:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ]
+        ]
+      },
+      {
+        "key": "607:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "608:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "609:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "610:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "611:data",
+        "pins": [
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ]
+        ]
+      },
+      {
+        "key": "96:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "99:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "114:data",
+        "pins": [
+          [
+            "runtime",
+            "history-coverage.js",
+            "98216b9f879f41274bebb79195912a99f86371e4",
+            "ba5a0741a12ada15778b569361e53a6b64277f6e"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ]
+        ]
+      },
+      {
+        "key": "670:data",
+        "pins": [
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "671:data",
+        "pins": [
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "672:data",
+        "pins": [
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "698:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "699:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "700:data",
+        "pins": [
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "703:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "705:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "706:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "707:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "708:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "762:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "776:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      },
+      {
+        "key": "783:data",
+        "pins": [
+          [
+            "audit",
+            "reports/backfill-task-library.json",
+            "ec79248c59816d8b98f554740cdccae7f2088305",
+            "036c0432cf94472d8533fddf524024291edb2958"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "acd61f3f5526eebf5df44c8d45195172c655241b",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-villages.js",
+            "0264725550442b62f084128ff70dc9e65521fded",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "118c9e9d67036ce5d6161340bd6f35eea86f5fda",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ],
+          [
+            "runtime",
+            "index.html",
+            "f8685011534dfad2f08c66df0b3008e7837fce8e",
+            "f3c98a0bd121381a6cd4070e941cdc17631b82a0"
+          ],
+          [
+            "runtime",
+            "map-v60.html",
+            "1d9e2679967cda093a15ea384c5669b957555576",
+            "86df123b9a745f71696524cfe9d499c3ed8d0d2d"
+          ],
+          [
+            "production",
+            "assets/village-geography.json",
+            "6c8d043720a232b0ee8de039741077be2857498a",
+            "08737fb652c0c76cd535729e712f0cb3f4d2fe90"
+          ],
+          [
+            "audit",
+            "reports/village-backfill-queue.json",
+            "e619496ed0d6a7016082d07ff9beb0881b31b665",
+            "a2ecd635e0b570f3fe32ee8bdbc6abc78a4f3d69"
+          ]
+        ]
+      }
+    ],
+    "newChanged": [
+      {
+        "key": "895:data",
+        "pins": [
+          [
+            "runtime",
+            "history-villages.js",
+            "db7978093d2ed788ca76b3a0f2f67bac55826fc9",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "ba88f866be6a6e0b2ab3803c8b6274c3eac06e4b",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "897:data",
+        "pins": [
+          [
+            "runtime",
+            "history-villages.js",
+            "db7978093d2ed788ca76b3a0f2f67bac55826fc9",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "ba88f866be6a6e0b2ab3803c8b6274c3eac06e4b",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      },
+      {
+        "key": "898:data",
+        "pins": [
+          [
+            "runtime",
+            "history-villages.js",
+            "db7978093d2ed788ca76b3a0f2f67bac55826fc9",
+            "59d07c571665637aea51a2c2a2a3cded83e95ae9"
+          ],
+          [
+            "runtime",
+            "history-village-core.js",
+            "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+            "c6a17f050e9e37b3141aa52aa7710de5a6bbe4f0"
+          ],
+          [
+            "runtime",
+            "history-loader.js",
+            "ba88f866be6a6e0b2ab3803c8b6274c3eac06e4b",
+            "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+          ]
+        ]
+      }
+    ],
+    "remaining": {
+      "uniqueBefore": 2309,
+      "activeBefore": 2283,
+      "activeAfter": 2282,
+      "priorNonQueueHoldLabels": [
+        "by:provincial-council:1996-05-12:plains-south:candidate_results",
+        "by:provincial-council:1996-05-12:plains-south:ballot_number",
+        "by:provincial-council:1996-05-12:plains-south:party",
+        "by:provincial-council:1996-05-12:plains-south:district_scope",
+        "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+        "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+        "by:provincial-council:1996-05-12:plains-south:county_returns",
+        "by:provincial-council:1996-05-12:plains-south:town_returns",
+        "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+        "by:provincial-council:1996-05-12:plains-south:turnout",
+        "by:provincial-council:1996-05-12:plains-south:source_verification",
+        "1989马公41所原表待辨，县志与报刊数差仍未裁定；无当届原始县选委会总结报告及可靠村里范围",
+        "湖西陈癸淼逐所合计与印刷乡级小计差1，保留未定位异常；不转化报刊逐所票，1992年政大村里候选独立入库后再核结案",
+        "两同期刊载西文里22所258/285异文及湖西陈癸淼1票差仍保留，不能拆分；当届完整六乡村里候选另行正式发布",
+        "1993-10-02|臺中縣|第三選舉區:tickets pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:town pending (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:town pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:sourceReview pending (archive scope)",
+        "1999-03-27|臺南市|第一選舉區:incumbent 0/4 and exact geometry unresolved (archive scope)",
+        "1993-10-02|臺中縣|第三選舉區:complete_roster_and_ballots",
+        "1993-10-02|臺中縣|第三選舉區:four_statistics",
+        "1993-10-02|臺中縣|第三選舉區:town_votes_and_identity",
+        "1998-04-25|新竹市|新竹市選舉區:gender_li",
+        "1998-04-25|新竹市|新竹市選舉區:incumbency",
+        "1998-04-25|新竹市|新竹市選舉區:nomination_number_town_source"
+      ],
+      "actualResolvedUnique": [
+        "6b7d30c47656893b5be6ee11"
+      ],
+      "affectedOld": [
+        {
+          "scope": "361:data",
+          "before": 32,
+          "removed": [
+            "6b7d30c47656893b5be6ee11"
+          ],
+          "after": 31
+        }
+      ],
+      "new": [
+        {
+          "scope": "895:data",
+          "remaining": 39,
+          "allResidualsActive": true
+        },
+        {
+          "scope": "897:data",
+          "remaining": 39,
+          "allResidualsActive": true
+        },
+        {
+          "scope": "898:data",
+          "remaining": 113,
+          "allResidualsActive": true
+        }
+      ]
+    },
+    "newNarrowAdoptionOriginalEvidence": {
+      "proofPath": "reports/research-handoffs/20261229-closed-895-897-898-precinct-adoption-proof.json",
+      "baselineMain": "818f0540f56e55afc7e702961519b50b5fd242b4",
+      "previousActualPublicFileExact": 11,
+      "totals": {
+        "priorFormalPrecinctVoteCells": 92650,
+        "priorFormalPrecinctRows": 14496,
+        "priorFormalPrecinctStatistics": 57984,
+        "priorFormalRegionalVillageUnits": 1635,
+        "priorFormalRegionalVillageVotes": 17513,
+        "priorFormalRegionalVillageStatistics": 6540,
+        "coreKeysRetained": 6,
+        "villageKeysRetained": 185,
+        "newFormalVotes": 0,
+        "newFormalStatistics": 0,
+        "newMapCoverage": 0,
+        "taskDelta": 0,
+        "newFormalAdoption": 0
+      },
+      "status": "narrow prior published adoption verified; no map/legal boundary or independent source completion; no PR close/freeze"
+    },
+    "note": "Original historical receipts and all taskKeys, heads, closure/freeze flags preserved. Only Hualien source key removed from old #361's residual list after actual audit. No source or legal geography falsely promoted. Three new narrow receipts represent previously published actual usage, not newly imported votes. Pending actual protected publication and online verification."
+  }
+}
