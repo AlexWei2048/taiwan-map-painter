@@ -3,6 +3,21 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
+// Mobile presents the election/scope controls behind a real disclosure.
+async function selectScope(page,selector,value){
+ const control=page.locator(selector);
+ await control.waitFor({state:'attached'});
+ if(page.viewportSize()?.width<=760){
+  const toggle=page.locator('#compactScope');
+  await toggle.waitFor({state:'visible'});
+  if(await toggle.getAttribute('aria-expanded')==='false'){
+   assert.equal(await control.isVisible(),false,'collapsed scope hides its election control');
+   await toggle.click();
+   assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+  }
+ }
+ await control.selectOption(value);
+}
 test('The public archive can browse, map, export and restore by-elections without mixing regular elections',{timeout:120000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1440,height:950}}),errors=[];
@@ -11,27 +26,27 @@ test('The public archive can browse, map, export and restore by-elections withou
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  assert.equal(await page.locator('#historyNature').inputValue(),'regular');
- await page.locator('#historyNature').selectOption('by-election');
+ await selectScope(page,'#historyNature','by-election');
  await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();
- await page.locator('#byElectionYear').selectOption('2020');
+ await selectScope(page,'#byElectionYear','2020');
  const mayor=await page.locator('#byElectionContest option').last().getAttribute('value');
- await page.locator('#byElectionContest').selectOption(mayor);
+ await selectScope(page,'#byElectionContest',mayor);
  await page.locator('#byElectionResult').filter({hasText:'陈其迈'}).waitFor();
  assert.match(await page.locator('#byElectionResult').textContent(),/671,804/);
  await page.locator('#byElectionResult img[alt="当选"][src="assets/elected-mark.png"]').waitFor();
  assert.match(await page.locator('#byElectionResult').textContent(),/有效率/);
  assert.equal(await page.locator('#byElectionLevel').inputValue(),'district','selected contest opens at district level');
  assert.equal(await page.locator('#byElectionTown').count(),0,'town filter is only shown after switching map level');
- await page.locator('#byElectionLevel').selectOption('town');
- await page.locator('#byElectionTown').selectOption('鹽埕區');
+ await selectScope(page,'#byElectionLevel','town');
+ await selectScope(page,'#byElectionTown','鹽埕區');
  assert.match(await page.locator('#byElectionResult').textContent(),/7,113/);
  await page.locator('#byElectionResult img[alt="原选区当选"]').waitFor();
  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
  const svg=await Promise.all([page.waitForEvent('download'),(async()=>{await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg').click();await page.locator('#closeExportPreview').click()})()]);
  assert.match(await readFile(await svg[0].path(),'utf8'),/高雄市.*补选|补选.*高雄市/);
- await page.locator('#historyOffice').selectOption('legislative');
+ await selectScope(page,'#historyOffice','legislative');
  await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
- await page.locator('#byElectionYear').selectOption('2023');
+ await selectScope(page,'#byElectionYear','2023');
  assert.equal(await page.locator('#byElectionContest option').count(),3);
  const nantou=await page.locator('#byElectionContest option').filter({hasText:'南投县'}).getAttribute('value');
  // Reproduce a fast bookmark or reload before the generic route debounce finishes.
@@ -53,14 +68,14 @@ test('The public archive can browse, map, export and restore by-elections withou
  await page.locator('#categoryAnalysis').click();
  await page.locator('#analysisResultSection').waitFor();
  assert.equal(await page.locator('#byElectionPane').isVisible(),false);
- assert.equal(await page.locator('#historyNatureBox').isVisible(),true);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.locator('#historyNature').isDisabled(),true);
  assert.equal(await page.locator('#historyNature').inputValue(),'regular');
  await page.locator('#categoryHistory').click();
  await page.locator('#byElectionPane').waitFor();
- await page.locator('#historyOffice').selectOption('president');
+ await selectScope(page,'#historyOffice','president');
  await page.waitForFunction(()=>window.History2022View?.office()==='president'&&window.History2022View?.snapshot()?.year===2024);
- assert.equal(await page.locator('#historyNatureBox').isVisible(),true);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.locator('#historyNature').isDisabled(),true);
  assert.equal(await page.locator('#historyNature').inputValue(),'regular');
  assert.equal(await page.locator('#byElectionPane').isVisible(),false);
@@ -75,7 +90,9 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  await page.goto(base+'#/history/'+pending.office+'/'+year+'?nature=by-election');
  await page.locator('#byElectionTitle').waitFor();
  assert.match(await page.locator('#byElectionPane').textContent(),/未收录不等于未举行/);
- await page.locator('#byElectionContest').selectOption(pending.id);
+ assert.equal(await page.locator('#compactScope').getAttribute('aria-expanded'),'false');
+ assert.equal(await page.locator('#byElectionContest').isVisible(),false);
+ await selectScope(page,'#byElectionContest',pending.id);
  assert.match(await page.locator('#byElectionResult').textContent(),/已确认场次，候选人票表待补/);
  await page.locator('#byElectionCoverageOpen').click();
  // A county/year can contain both complete and catalog-only events; its aggregate is partial.
@@ -90,7 +107,7 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  await page.locator('#coverageCountyFilter').clear();
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  await page.locator('#historyCoverageDialog').getByRole('button',{name:'关闭',exact:true}).click();
- await page.locator('#historyNature').selectOption('regular');
+ await selectScope(page,'#historyNature','regular');
  await page.locator('#historyCoverageOpen').click();
  assert.equal(await page.locator('#historyCoverageNature').inputValue(),'regular');
 });
@@ -100,7 +117,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
  for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
   const page=await browser.newPage({viewport});t.after(()=>page.close());
   await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(contest));
-  await page.locator('#byElectionLevel').selectOption('town');
+  await selectScope(page,'#byElectionLevel','town');
   const map=page.locator('[aria-label="补选地图"]');
   await map.locator('path[data-by-region="杉林區"]').waitFor();
   assert.ok(await map.locator('text[data-label]').count()>5,'county overview retains town names');
@@ -109,7 +126,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   assert.notEqual(await map.getAttribute('viewBox'),fit);
   await page.getByRole('button',{name:'适合画布',exact:true}).filter({visible:true}).click();
   assert.equal(await map.getAttribute('viewBox'),fit);
-  await page.locator('#byElectionTown').selectOption('杉林區');
+  await selectScope(page,'#byElectionTown','杉林區');
   await map.locator('path[data-by-region="杉林區"]').waitFor();
   assert.equal(await map.locator('path[data-by-region]').count(),1,'like regular elections, focused town has its own map extent');
   assert.equal(await map.locator('[data-label]').allTextContents().then(v=>v.join('')), '杉林区');
@@ -122,7 +139,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   assert.deepEqual(await page.evaluate(()=>[state.countyBorderColor,state.borderColor]),other);
   await page.locator('#byElectionPane').getByRole('button',{name:'← 返回上一级地图',exact:true}).click();
   await map.locator('path[data-by-region="旗山區"]').waitFor();
-  await page.locator('#byElectionTown').selectOption('杉林區');
+  await selectScope(page,'#byElectionTown','杉林區');
   await map.locator('path[data-by-region="杉林區"]').waitFor();
   const labelSize=await map.locator('text[data-label]').evaluate(label=>parseFloat(getComputedStyle(label).fontSize)*label.getScreenCTM().a);
   assert.ok(labelSize>=11,'labels are readable in rendered CSS pixels');
@@ -152,7 +169,7 @@ test('County-wide 1998 by-election maps use their outline and distinguish derive
  assert.ok((await region.getAttribute('d')).startsWith('M'),'county-wide contest uses an actual outline, not a dot');
  await region.press('Enter');
  await page.locator('#historyResultDialog').waitFor();
- assert.match(await page.locator('#historyDialogRows').textContent(),/55,167/);assert.equal(await page.locator('#byElectionContest').inputValue(),'');await page.locator('#closeHistoryResult').click();const keelung=await page.locator('#byElectionContest option').filter({hasText:'基隆市'}).getAttribute('value');await page.locator('#byElectionContest').selectOption(keelung);
+ assert.match(await page.locator('#historyDialogRows').textContent(),/55,167/);assert.equal(await page.locator('#byElectionContest').inputValue(),'');await page.locator('#closeHistoryResult').click();const keelung=await page.locator('#byElectionContest option').filter({hasText:'基隆市'}).getAttribute('value');await selectScope(page,'#byElectionContest',keelung);
  const result=page.locator('#byElectionResult');
  assert.match(await result.textContent(),/55,167/);
  assert.match(await result.textContent(),/有效票按当届完整候选人票数加总/);
@@ -187,8 +204,8 @@ test('New official town returns open with the right regional vote table',{timeou
  const page=await browser.newPage({viewport:{width:390,height:844}});
  const id='by:legislative:2023-03-04:南投县:2';
  await page.goto(base+'#/history/legislative/2023?nature=by-election&byContest='+encodeURIComponent(id));
- await page.locator('#byElectionLevel').selectOption('town');
- await page.locator('#byElectionTown').selectOption('名間鄉');
+ await selectScope(page,'#byElectionLevel','town');
+ await selectScope(page,'#byElectionTown','名間鄉');
  const table=page.locator('#byElectionResult');
  await table.filter({hasText:'名间乡'}).waitFor();
  assert.match(await table.textContent(),/31,284/);
@@ -206,8 +223,8 @@ test('Taitung historical council returns show scoped turnout and original source
   const day=year===2012?'11-24':'01-16';
   const id='by:council:'+year+'-'+day+':台东县:'+district;
   await page.goto(base+'#/history/council/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  await page.locator('#byElectionLevel').selectOption('town');
-  await page.locator('#byElectionTown').selectOption(town);
+  await selectScope(page,'#byElectionLevel','town');
+  await selectScope(page,'#byElectionTown',town);
   const table=page.locator('#byElectionResult');
   await table.locator('a[href$="'+pdf+'"]').first().waitFor();
   assert.match(await table.textContent(),/海端乡.*山地少数民族/s);
@@ -282,16 +299,16 @@ test('Official catalog events display verified county and town returns',{timeout
  const exported=await readFile(await csv.path(),'utf8');
  assert.match(exported,/已核对/);
  assert.match(exported,/"178426","68110","67575","535"/);
- await page.locator('#byElectionLevel').selectOption('town');
- await page.locator('#byElectionTown').selectOption('東河鄉');
+ await selectScope(page,'#byElectionLevel','town');
+ await selectScope(page,'#byElectionTown','東河鄉');
  await result.filter({hasText:'东河乡'}).locator('.by-election-stats').waitFor();
  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),['8,342','3,014','2,979','35']);
  assert.ok(await result.locator('table tbody tr').count()>0);
 });
 
- test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await page.locator('#byElectionMetric').selectOption('share');await page.locator('#byElectionParty').selectOption({label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),9);assert.match(await page.locator('#byElectionPane .history-overview-card').last().textContent(),/当选率.*33\.33%/);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});
+ test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await selectScope(page,'#byElectionLevel','town');await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await selectScope(page,'#byElectionMetric','share');await selectScope(page,'#byElectionParty',{label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),9);assert.match(await page.locator('#byElectionPane .history-overview-card').last().textContent(),/当选率.*33\.33%/);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});
 
-test('By-election map uses shared result dialog, hover tooltip and ordinary wheel zoom',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionLevel').selectOption('town');const map=page.locator('[aria-label="补选地图"]'),town=map.locator('[data-by-region="杉林區"]');await town.waitFor();const before=await map.getAttribute('viewBox');await town.hover();assert.equal(await page.locator('#byElectionPane .tooltip').isVisible(),true);await page.keyboard.down('Control');await page.mouse.wheel(0,-120);await page.keyboard.up('Control');assert.notEqual(await map.getAttribute('viewBox'),before);await page.locator('#byElectionPane').getByRole('button',{name:'适合画布',exact:true}).click();await town.click();await page.locator('#historyResultDialog').waitFor();assert.equal(await page.locator('#byElectionTown').inputValue(),'');assert.match(await page.locator('#historyDialogTitle').textContent(),/杉林区.*补选/);assert.ok(await page.locator('#historyDialogRows tr').count()>0);await page.locator('#historyDialogOverview').click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),6);assert.equal(await page.locator('#byElectionPane .history-overview-card[data-group="people"]').count(),0,'A township report is not a legal constituency');});
+test('By-election map uses shared result dialog, hover tooltip and ordinary wheel zoom',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await selectScope(page,'#byElectionLevel','town');const map=page.locator('[aria-label="补选地图"]'),town=map.locator('[data-by-region="杉林區"]');await town.waitFor();const before=await map.getAttribute('viewBox');await town.hover();assert.equal(await page.locator('#byElectionPane .tooltip').isVisible(),true);await page.keyboard.down('Control');await page.mouse.wheel(0,-120);await page.keyboard.up('Control');assert.notEqual(await map.getAttribute('viewBox'),before);await page.locator('#byElectionPane').getByRole('button',{name:'适合画布',exact:true}).click();await town.click();await page.locator('#historyResultDialog').waitFor();assert.equal(await page.locator('#byElectionTown').inputValue(),'');assert.match(await page.locator('#historyDialogTitle').textContent(),/杉林区.*补选/);assert.ok(await page.locator('#historyDialogRows tr').count()>0);await page.locator('#historyDialogOverview').click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),6);assert.equal(await page.locator('#byElectionPane .history-overview-card[data-group="people"]').count(),0,'A township report is not a legal constituency');});
 
 test('Unlisted by-election is not applicable and candidate party filtering follows regular history',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionResultParty').selectOption({label:'民主进步党'});assert.equal(await page.locator('#byElectionResult tbody tr').count(),1);await page.locator('#byElectionCoverageOpen').click();const cell=page.locator('#historyCoverageMatrix button[aria-label="台北市 2020 不适用"]');await cell.click();assert.match(await page.locator('#historyCoverageDetail').textContent(),/无该县市该年份|历史目录尚未穷尽|不适用/);});
 
@@ -409,7 +426,7 @@ test('Official Taoyuan and Keelung town returns open from the result view',{time
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();
  for(const [year,id,town,display,stats] of [[1997,'by:mayor:1997-03-15:桃園县:all','桃園市','桃园市',['179,139','100,815','99,432','1,383']],[2007,'by:mayor:2007-05-12:基隆市:all','中正區','中正区',['44,556','19,872','19,697','175']]]){
   await page.goto(base+'#/history/mayor/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
-  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption(town);
+  await selectScope(page,'#byElectionLevel','town');await selectScope(page,'#byElectionTown',town);
   const result=page.locator('#byElectionResult').filter({hasText:display});await result.locator('.by-election-stats').waitFor();
   assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),stats);assert.ok(await result.locator('tbody tr').count()>0);
  }
@@ -485,7 +502,7 @@ test('By-election bookmarks retain unrecorded years and counties rather than dis
  assert.equal(await page.locator('#byElectionCounty').inputValue(),'台北市');
  assert.match(await page.locator('#byElectionPane').textContent(),/补选场次未在所选年份/);
  assert.equal(await page.locator('#byElectionMapWithKey').count(),0);
- await page.locator('#byElectionCounty').selectOption('');
+ await selectScope(page,'#byElectionCounty','');
  assert.equal(await page.locator('#byElectionCounty').inputValue(),'');
  await page.locator('#byElectionMapWithKey').waitFor();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
@@ -501,9 +518,9 @@ test('Single-seat by-election legend uses the elected mark and split ballots doc
  assert.doesNotMatch(await legend.textContent(),/1席/);
  assert.match(await legend.textContent(),/70\.03%/);
  assert.match(await legend.locator('[data-by-elected-mark]').locator('..').textContent(),/陈其迈/);
- await page.locator('#historyOffice').selectOption('council');
- await page.locator('#byElectionYear').selectOption('2024');
- await page.locator('#byElectionElectorate').selectOption('all');
+ await selectScope(page,'#historyOffice','council');
+ await selectScope(page,'#byElectionYear','2024');
+ await selectScope(page,'#byElectionElectorate','all');
  await page.waitForFunction(()=>document.querySelectorAll('#byElectionDataRail .map-rail-legend [data-by-legend]').length>=2);
  assert.equal(await page.locator('.by-election-panel-map .regular-history-legend:visible').count(),0);
  assert.match(await rail.textContent(),/区域/);
@@ -535,8 +552,8 @@ test('2023 Taipei district 3 displays official village tabulations with labeled 
  await block.locator('[data-by-village-label]').first().waitFor();
  assert.ok(await block.locator('[data-by-village-label]').count()>0,'readable printed village place names');
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
- await page.locator('#byElectionLevel').selectOption('town');
- await page.locator('#byElectionTown').selectOption('松山區');
+ await selectScope(page,'#byElectionLevel','town');
+ await selectScope(page,'#byElectionTown','松山區');
  await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(19).waitFor();
  assert.equal(await block.locator('tbody tr').count(),20);
@@ -565,8 +582,8 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   assert.equal(await block.getByRole('link',{name:'内政部统计地理资讯平台'}).getAttribute('href'),'https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482');
   await sourceInfo.locator(':scope > summary').click();
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
-  await page.locator('#byElectionLevel').selectOption('town');
-  await page.locator('#byElectionTown').selectOption(town);
+  await selectScope(page,'#byElectionLevel','town');
+  await selectScope(page,'#byElectionTown',town);
   await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
@@ -605,8 +622,8 @@ test('All five audited 2019 Form 8 contests show villages and matching reference
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   assert((await block.textContent()).includes(label)||'東門里'===label&&(await block.textContent()).includes('东门里'));
   if(kinmen){
-   await page.locator('#byElectionLevel').selectOption('town');
-   await page.locator('#byElectionTown').selectOption('烏坵鄉');
+   await selectScope(page,'#byElectionLevel','town');
+   await selectScope(page,'#byElectionTown','烏坵鄉');
    await block.locator(':scope > summary').click();
    await block.locator('[data-reference-village]').last().waitFor();
    assert.equal(await block.locator('[data-reference-village]').count(),2);
@@ -635,8 +652,8 @@ test('2011 official database village results retain historical labels and town s
   assert.equal(await block.locator('[data-reference-village]').count(),count);
   assert.match(await block.textContent(),/非投票日法定界线/);
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
-  await page.locator('#byElectionLevel').selectOption('town');
-  await page.locator('#byElectionTown').selectOption(town);
+  await selectScope(page,'#byElectionLevel','town');
+  await selectScope(page,'#byElectionTown',town);
   await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
@@ -663,8 +680,8 @@ test('Four archival Form 8 cases render exact tables and township filters',{time
   await block.locator('tbody tr').nth(n-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),n);
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
-  await page.locator('#byElectionLevel').selectOption('town');
-  await page.locator('#byElectionTown').selectOption(town);
+  await selectScope(page,'#byElectionLevel','town');
+  await selectScope(page,'#byElectionTown',town);
   await block.locator(':scope > summary').click();
   await block.locator('tbody tr').nth(nt-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),nt);
@@ -704,13 +721,13 @@ test('Partial official village results never claim complete village or map cover
  await page.goto(base+'#/free/county');
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
- await page.locator('#historyNature').selectOption('by-election');
+ await selectScope(page,'#historyNature','by-election');
  await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();
- await page.locator('#historyOffice').selectOption('legislative');
+ await selectScope(page,'#historyOffice','legislative');
  await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
  for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171],['2015','by:legislative:2015-02-07:苗栗县:2',140],['2015','by:legislative:2015-02-07:屏东县:3',148],['2010','by:legislative:2010-02-27:新竹县:all',184]]){
-  await page.locator('#byElectionYear').selectOption(year);
-  await page.locator('#byElectionContest').selectOption(id);
+  await selectScope(page,'#byElectionYear',year);
+  await selectScope(page,'#byElectionContest',id);
   const panel=page.locator('#byElectionPrintedVillageReturns');
   await panel.locator(':scope > summary').click();
   const single=panel.getByRole('region',{name:'村里得票与投票统计'});
@@ -819,8 +836,8 @@ test('January 2010 shows scope-locked reference geometry for partial Taoyuan and
    const geom=block.locator('[data-reference-village]');await geom.nth(63).waitFor();
    assert.equal(await geom.count(),64);
    assert.match(await block.textContent(),/非投票日法定界线/);
-   await page.locator('#byElectionLevel').selectOption('town');
-   await page.locator('#byElectionTown').selectOption('大里市');
+   await selectScope(page,'#byElectionLevel','town');
+   await selectScope(page,'#byElectionTown','大里市');
    await block.locator(':scope > summary').click();
    await geom.nth(24).waitFor();
    assert.equal(await geom.count(),25);
@@ -942,13 +959,13 @@ test('Official 2009 Miaoli village calls show 130 results, 130 reference shapes,
  assert.equal(await block.locator('[data-reference-pane="zhunan-historical"] [data-reference-village]').count(),23);
  await shapes.first().focus();await page.keyboard.press('Enter');
  assert.match(await block.locator('[data-by-village-detail]').textContent(),/选举人数.*有效票/);
- await page.locator('#byElectionLevel').selectOption('town');
- await page.locator('#byElectionTown').selectOption('竹南鎮');
+ await selectScope(page,'#byElectionLevel','town');
+ await selectScope(page,'#byElectionTown','竹南鎮');
  if(!await block.evaluate(n=>n.open))await block.locator(':scope > summary').click();
  await block.locator('tbody tr').nth(22).waitFor();assert.equal(await block.locator('tbody tr').count(),23);
  assert.match(await block.textContent(),/2010 年分里前/);
  await shapes.nth(22).waitFor(); assert.equal(await shapes.count(),23);
- await page.locator('#byElectionTown').selectOption('通霄鎮');
+ await selectScope(page,'#byElectionTown','通霄鎮');
  if(!await block.evaluate(n=>n.open))await block.locator(':scope > summary').click();
  await shapes.nth(23).waitFor();assert.equal(await shapes.count(),24);
  assert.equal(await block.locator('tbody tr').count(),24);
@@ -960,7 +977,7 @@ test('Official Miaoli 2015 Zhuolan renders only its nine verifiable village shap
  const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  const id='by:legislative:2015-02-07:苗栗县:2';
  await page.goto(base+'#/history/legislative/2015?level=district&nature=by-election&byContest='+encodeURIComponent(id));
- await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('卓蘭鎮');
+ await selectScope(page,'#byElectionLevel','town');await selectScope(page,'#byElectionTown','卓蘭鎮');
  const b=page.locator('#byElectionPrintedVillageReturns');
  if(!await b.evaluate(n=>n.open))await b.locator(':scope > summary').click();
  const s=b.locator('[data-reference-village]');await s.nth(8).waitFor();assert.equal(await s.count(),9);
@@ -980,9 +997,9 @@ test('Official Pingtung 2015 shows 148 independent villages and six whole report
  await open();await s.nth(147).waitFor();assert.equal(await s.count(),148);
  assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不作单村里着色/);
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);const groups=b.locator('[data-reference-group]');await groups.nth(5).waitFor();assert.equal(await groups.count(),6);
- await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('來義鄉');await open();
+ await selectScope(page,'#byElectionLevel','town');await selectScope(page,'#byElectionTown','來義鄉');await open();
  await g.locator('tbody tr').first().waitFor();await b.getByText(/来义乡缺完整的独立村里票表/).waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);await groups.nth(1).waitFor();assert.equal(await groups.count(),2);
- await page.locator('#byElectionTown').selectOption('新園鄉');await open();
+ await selectScope(page,'#byElectionTown','新園鄉');await open();
  await s.nth(14).waitFor();assert.equal(await s.count(),15);
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);
  assert.match(await b.textContent(),/瓦磘村/);assert.deepEqual(errors,[]);
