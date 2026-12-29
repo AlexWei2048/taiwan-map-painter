@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "d8a857b489bb670bdefaf1522de1d55f00ec2602",
+  "revision": "208b07d75b33bbb9a349c764cf96e24b2b47b02e",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5365,
+  "taskCount": 5363,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3631,
-    "P4": 744
+    "P3": 3628,
+    "P4": 745
   },
   "byYear": {
-    "1989": 618,
+    "1989": 616,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -47,19 +47,19 @@
     "council": 1701,
     "township": 816,
     "national-assembly": 457,
-    "mayor": 650,
+    "mayor": 648,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
-    "conflict": 46,
+    "conflict": 47,
     "missing": 1032,
-    "unverified": 4047,
+    "unverified": 4044,
     "partial": 240
   },
   "conflictBreakdown": {
     "core": 34,
-    "ancillary": 12
+    "ancillary": 13
   },
   "records": [
     {
@@ -32160,30 +32160,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a69ee58debd1fe5bdc0c1428",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a8a0e15a7fb86b320620058d",
       "year": 1989,
       "office": "mayor",
@@ -32242,54 +32218,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "aee12facf9d6f29cb9f85d55",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "afc3f13cb010ce73506b914e",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -118774,6 +118702,31 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
+      "taskId": "794f8539ca964ddf4563bdb8",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "1989-mayor:nantou-gender-total",
+      "name": "南投县候选人性别合计",
+      "field": "gender",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json"
+      ],
+      "notes": [
+        "1989年南投县长选举的候选人性别有冲突。县统计要览表3-8第22行列2男1女，何金铭表1第119页逐人列3男。保留原值，待查当届登记名册。三人合计269,317票，与县表有效票一致。"
+      ],
+      "conflictScope": "ancillary",
+      "priority": "P4",
+      "research": null,
+      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
+    },
+    {
       "taskId": "048fd97804d06bfa7626c8a0",
       "year": 1989,
       "office": "provincial-council",
@@ -119725,10 +119678,38 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "现任已核 0/29；剩余未核。"
+        "现任已核 10/29，另19人待核。"
       ],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "unresolved",
+        "researchPRs": [],
+        "reviewHead": "1b74b42c50c57153591fe0967ce35e74fe66a606",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "locator": "第11届1986-03-01至1990-02-28及第12届起始日期",
+            "access": "已读原页"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050011",
+            "sha256": "605832b677b8c33953db7cbce1066d08d2d27a21bea807f36b1320dae9b2974c",
+            "locator": "第11届议会19人实际任职名册",
+            "access": "已读原页"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "locator": "第12届议会19人复核",
+            "access": "已读原页"
+          }
+        ],
+        "decision": "投票日1990-01-20仍在第11届任内。按县议员职务逐一核对，不沿用旧选区编号。第11届名册張啟明和当届七美第1号張啓明保留原字，见建国日报1986-02-02第2版及路与桥91期第9、10页。三主源本轮未重新取得独立任职字段。",
+        "acceptance": "10名候选人由空值核为现任，包括落选的陈评论和张启明。其余19人保留空值，不按缺名反推非现任，不结案。",
+        "evidenceReport": "history-coverage.js"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
