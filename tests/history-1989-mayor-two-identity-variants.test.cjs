@@ -51,6 +51,15 @@ test('1989 two variants: full original 69-candidate snapshot, 5 missing fields a
   }
  }
  assert.equal(nominationCount,8);
+ // Site OpenCC output and the legacy minimal normalizer must certify the same
+ // exact Chiayi COUNTY candidate; a city/name/vote/evidence variant must not pass.
+ const cy=cs.find(d=>d.county==='嘉義縣').candidates.find(x=>x.name==='陳適庸');
+ assert.equal(norm('嘉義縣'),'嘉义县');
+ assert.equal(M.records([{county:'嘉義縣',candidates:[cy]}],norm)[0].listedParty,false);
+ assert.equal(M.records([{county:'嘉義縣',candidates:[cy]}])[0].listedParty,false);
+ assert.equal(M.records([{county:'嘉義市',candidates:[cy]}],norm)[0].listedParty,true);
+ for(const change of [{name:'陳適用'},{votes:cy.votes+1},{number:2},{nominationEvidence:{...cy.nominationEvidence,page:121}}])assert.equal(M.records([{county:'嘉義縣',candidates:[{...cy,...change}]}],norm)[0].listedParty,true);
+
  // Later county profile integration must reproduce exactly the independently
  // archived Taichung totals, then restore the pre-integration snapshot.
  const ml=restored.find(x=>x.county==='苗栗縣');
@@ -82,4 +91,10 @@ test('1989 two variants reject missing independent evidence, altered vote and na
  for(const mutate of [p=>p.rows[0].identitySources=[],p=>p.rows[1].tenureSources=[],p=>p.rows[0].votes++,p=>p.rows[1].printedName='错误',p=>p.rows[0].incumbent=true,p=>p.date='1989-12-01',p=>p.source.sha256='wrong']){
   await assert.rejects(H.loadEarlyLocalCoverage('mayor',1989,norm,async p=>{const r=await read(p);if(p.split('?')[0]!==source)return r;const x=await r.json();mutate(x);return {ok:true,json:async()=>x};}),/1989县市长两项姓名异文独立核验不符/);
  }
+});
+
+test('1989 exact nomination map new cache revision matches preload and runtime',async()=>{
+ const L=require('../history-loader.js'),pre=[],seen=[],doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}};
+ L.domScriptPreloader(doc)(['history-early-mayor-map.js']);await L.domScriptLoader(doc)('history-early-mayor-map.js');
+ assert.deepEqual(pre,seen);assert.equal(seen.length,1);assert.match(seen[0],/^history-early-mayor-map[.]js[?]v=.+-mayor1989-eight-nominations-v1$/);
 });

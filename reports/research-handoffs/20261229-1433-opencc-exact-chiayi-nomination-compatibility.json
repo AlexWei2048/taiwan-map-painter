@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "releasePR": 1433,
+  "status": "candidate_display_normalization_fix_no_data_change",
+  "baseGeneratedReceiptHead": "6e60bac61c62aeb8d4a6fad8c1a23e0cf32f4ea2",
+  "priorTestFixHead": "7540392387ed477decc6e11da6401c0bd213a540",
+  "productionPath": "history-early-mayor-map.js",
+  "priorRuntimeBlob": "fc6ba1aec8d86a7b0def9d560cc26a63360c4feb",
+  "newRuntimeBlob": "95efaf1130449afe00bc4d7706c385e16bb7db1b",
+  "change": "Only exact three-winner nomination guard canonicalizes 嘉義县 to 嘉义县 via the exact character 義→义; source/candidate/page/vote/party/sex/elected/officialWinnerLocator checks unchanged. Audited OpenCC normalizes 嘉義縣 to 嘉义县. Existing default minimal normalizer remains accepted on this exact county only, 嘉義市/嘉义市 not accepted.",
+  "actualOpenCCSourceScopeResults": [
+    {
+      "county": "桃園縣",
+      "norm": "桃园县",
+      "name": "劉邦友",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "新竹縣",
+      "norm": "新竹县",
+      "name": "范振宗",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "臺中縣",
+      "norm": "台中县",
+      "name": "廖了以",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "彰化縣",
+      "norm": "彰化县",
+      "name": "周清玉",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "南投縣",
+      "norm": "南投县",
+      "name": "林源朗",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "雲林縣",
+      "norm": "云林县",
+      "name": "廖泉裕",
+      "before": false,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "嘉義縣",
+      "norm": "嘉义县",
+      "name": "陳適庸",
+      "before": true,
+      "after": false,
+      "legacy": false
+    },
+    {
+      "county": "基隆市",
+      "norm": "基隆市",
+      "name": "林水木",
+      "before": false,
+      "after": false,
+      "legacy": false
+    }
+  ],
+  "positiveScopeCount": 8,
+  "negativeScopeCount": 32,
+  "oldUnchangedOtherThanChiayiDisplay": true,
+  "formalDataDelta": 0,
+  "generatedCoreGapCount": 5396,
+  "generatedVillageFieldGapCount": 449855,
+  "reportGenerationNotes": "Formal audit scripts rely on history-coverage.js, not history-early-mayor-map.js. Core source/nomination evidence and all formal rows unchanged from generated candidate; this fixes display-only exact county orthography. Previously generated report and queue bytes untouched.",
+  "compatibility": {
+    "number": 214,
+    "scope": "data",
+    "priorEvidenceScope": "Formerly adopted #216 four 1989 Nantou mayor county statistics; 50 other preexisting groups 200 values independently checked. Original 1995 date variant retained, no vote/date overwrite. Source-verification tasks held.",
+    "priorRemaining": 59,
+    "currentRemaining": 59,
+    "allOtherDependencyPinsUnchanged": true,
+    "receiptFlagsUnchanged": true,
+    "taskKeysUnchanged": true,
+    "reason": "Prior receipt is for preexisting 1989 Nantou mayor county statistics and other previously checked numeric groups. The sole runtime change touches exact Chiayi candidate display provenance; actual OpenCC before/after all eight exact records confirmed, no stats or map change."
+  },
+  "cache": "Current sole unmerged release already introduces new mayor1989-eight-nominations-v1 asset cache marker versus official eb463a; corrected bytes publish on first deployment, cache assertions remain pinned."
+}

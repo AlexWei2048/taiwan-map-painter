@@ -9,7 +9,7 @@ const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东
 function nominationVerified(county,p){
  const ev=p?.nominationEvidence;
  if(ev?.source==="sources/history-expansion/mayor-1989-three-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7){
-  const row=[["云林县",119,4,"廖泉裕",207327,"男","國提","中國國民黨"],["嘉義县",120,3,"陳適庸",107880,"男","國提","中國國民黨"],["基隆市",121,3,"林水木",88338,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('雲','云'));
+  const row=[["云林县",119,4,"廖泉裕",207327,"男","國提","中國國民黨"],["嘉义县",120,3,"陳適庸",107880,"男","國提","中國國民黨"],["基隆市",121,3,"林水木",88338,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('雲','云').replaceAll('義','义'));
   return !!row&&ev.officialWinnerLocator===(row[0]==='基隆市'?'017_085_0000835774':'411')&&ev.page===row[1]&&p.number===row[2]&&p.name===row[3]&&p.votes===row[4]&&p.gender===row[5]&&ev.code===row[6]&&p.party===row[7]&&p.elected===true;
  }
  if(ev?.source==="sources/history-expansion/mayor-1989-five-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7&&ev.officialWinnerPage===411){
