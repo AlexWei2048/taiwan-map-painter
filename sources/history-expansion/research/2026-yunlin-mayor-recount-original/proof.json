@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "mayor",
+  "county": "云林县",
+  "taskId": "2fad1fcd77d030571e6c144f",
+  "pollingDate": "2026-11-28",
+  "scope": "county original identity, opening votes and county statistics plus final CEC county candidate recount only",
+  "sources": {
+    "roster": {
+      "url": "https://web.cec.gov.tw/api/file/8b12f32d-a6da-408b-900b-22252c44cddf.pdf",
+      "sha256": "f74fb6b0b84494ea06e43f481f4107c6c370346e297c52f0a6f3c27d221345a6",
+      "bytes": 626532,
+      "document": "雲選一字第1153150236號",
+      "physicalPage": 1,
+      "visualReview": "11/17 seal signature and four candidate numbers/names directly viewed"
+    },
+    "opening": {
+      "url": "https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf",
+      "sha256": "2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f",
+      "bytes": 5374112,
+      "table": "縣表3-1",
+      "pages": [
+        1,
+        24
+      ],
+      "candidateCells": 2552,
+      "zeroCandidateCells": 35,
+      "stations": 638,
+      "comparedFields": 7656
+    },
+    "winner": {
+      "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+      "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+      "bytes": 1140445,
+      "document": "中選務字第1153150417號",
+      "physicalPage": 2
+    },
+    "court": {
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1666130-0394a-1.html",
+      "sha256": "013fe3861c598560f0e02a833757c324b9dadf76cf528c6ce256cf47ccac4fe8",
+      "bytes": 47618,
+      "locator": "第五日 564/638, records not published before final determination",
+      "letter": "雲院仕民勇115年度選聲1字第1159014627號"
+    },
+    "gazette": {
+      "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032236%2Fch02%2Ftype3%2Fgov15%2Fnum2%2FEg.htm&metaid=170247",
+      "access": "direct live browser original administrative gazette HTML; direct PDF HTTP403, not claimed downloaded",
+      "document": "中選務字第1153150546號",
+      "date": "2026-12-18",
+      "committee": 631,
+      "locator": "公告事項一",
+      "winner": "劉建國",
+      "openingVotes": 178357,
+      "finalVotes": 178338,
+      "judicialLetter": "雲院仕民勇115年度選聲1字第1159014627號"
+    },
+    "recertification": {
+      "url": "https://web.cec.gov.tw/central/article/66717",
+      "date": "2026-12-18",
+      "access": "official indexed article details; browser article body incomplete; corrected winner independently read live official gazette",
+      "locator": "一、雲林縣縣長選舉（一）（二）",
+      "judicialLetter": "雲院仕民勇115年度選聲1字第1159014627號",
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "votes": [
+        3110,
+        178188,
+        178338,
+        2814
+      ],
+      "winnerBallot": 3,
+      "recountCompleted": "2026-12-12"
+    },
+    "precinctReplay": {
+      "url": "sources/history-expansion/research/2026-yunlin-mayor-precincts/precincts.csv",
+      "sha256": "f1d74cf00d2378c4cd53c5df81ef4c165bbc1fd76e8e13277787358b03c77307",
+      "bytes": 45321
+    }
+  },
+  "openingRows": [
+    {
+      "candidacyId": "mayor:10009:003",
+      "contestId": "mayor:10009",
+      "ballot": 1,
+      "name": "吳炳輝",
+      "gender": "男",
+      "party": "无党籍",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "votes": 3103,
+      "rate": "0.86%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 18,
+      "originalTCRow": 1
+    },
+    {
+      "candidacyId": "mayor:10009:001",
+      "contestId": "mayor:10009",
+      "ballot": 2,
+      "name": "張嘉郡",
+      "gender": "女",
+      "party": "中国国民党",
+      "originalParty": "中國國民黨",
+      "votes": 178184,
+      "rate": "49.16%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 19,
+      "originalTCRow": 2
+    },
+    {
+      "candidacyId": "mayor:10009:002",
+      "contestId": "mayor:10009",
+      "ballot": 3,
+      "name": "劉建國",
+      "gender": "男",
+      "party": "民主进步党",
+      "originalParty": "民主進步黨",
+      "votes": 178357,
+      "rate": "49.21%",
+      "elected": true,
+      "incumbent": false,
+      "workbookRow": 20,
+      "originalTCRow": 3
+    },
+    {
+      "candidacyId": "mayor:10009:004",
+      "contestId": "mayor:10009",
+      "ballot": 4,
+      "name": "林佳瑜",
+      "gender": "男",
+      "party": "无党籍",
+      "originalParty": "無黨籍及未經政黨推薦",
+      "votes": 2829,
+      "rate": "0.78%",
+      "elected": false,
+      "incumbent": false,
+      "workbookRow": 21,
+      "originalTCRow": 4
+    }
+  ],
+  "openingStats": {
+    "registered_voters": 551747,
+    "ballots_cast": 371358,
+    "valid_votes": 362473,
+    "invalid_votes": 8885
+  },
+  "openingTC": {
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10009000000000000.html",
+    "sha256": "cff9395afb27ce0390de51889c55a46ef0bf69159de55acbaf87a1d1a9bd5a83",
+    "filename": "TC-10009.html"
+  },
+  "openingSC": {
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10009000000000000.html",
+    "sha256": "e8fcfd90c43254226e80a93dbfe02a811be359fe5df6a4b39953e201987948a1",
+    "filename": "SC-10009.html"
+  },
+  "recount": {
+    "granularity": "county",
+    "initialLabel": "初次开票",
+    "recountLabel": "重计后中选会审定",
+    "rows": [
+      {
+        "candidateId": "mayor:10009:003",
+        "name": "吳炳輝",
+        "ballotNumber": 1,
+        "initialVotes": 3103,
+        "readjudicatedVotes": 3110,
+        "elected": false
+      },
+      {
+        "candidateId": "mayor:10009:001",
+        "name": "張嘉郡",
+        "ballotNumber": 2,
+        "initialVotes": 178184,
+        "readjudicatedVotes": 178188,
+        "elected": false
+      },
+      {
+        "candidateId": "mayor:10009:002",
+        "name": "劉建國",
+        "ballotNumber": 3,
+        "initialVotes": 178357,
+        "readjudicatedVotes": 178338,
+        "elected": true
+      },
+      {
+        "candidateId": "mayor:10009:004",
+        "name": "林佳瑜",
+        "ballotNumber": 4,
+        "initialVotes": 2829,
+        "readjudicatedVotes": 2814,
+        "elected": false
+      }
+    ],
+    "jurisdictionTurnout": null,
+    "lowerLevelReturns": null,
+    "label": "云林县县长选举"
+  },
+  "sourceVerified": true,
+  "geoVerified": false,
+  "boundaryVerified": false,
+  "recountBallotsCast": null,
+  "recountLowerLevelReturns": null,
+  "recountInvalidVotes": null
+}
