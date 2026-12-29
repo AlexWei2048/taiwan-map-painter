@@ -453,7 +453,7 @@
         "https://web.cec.gov.tw/api/file/23c222f8-9658-4cc0-977e-f9951fb77e15.pdf",
         "https://web.cec.gov.tw/ilec/article/23643"
       ],
-      "sourceAccess": "Official PDF pages 1–3 text; page 1 image checked; page 2–3 image requests failed.",
+      "sourceAccess": "Official PDF downloaded. All candidate rows, election flags and town vote cells checked against the result sheet.",
       "verification": "official-candidate-and-town-vote-text; exact-reconciliation",
       "audit": {
         "candidateCount": 6,
@@ -470,6 +470,17 @@
           "incumbent",
           "town turnout statistics"
         ]
+      },
+      "resultSheetReview": {
+        "sha256": "b043a85edcfd3a104dc9d50c6c5fe10f4fc257caf70cb3840eb99853a069ad5b",
+        "date": "2026-12-29",
+        "pages": [
+          1,
+          2,
+          3
+        ],
+        "candidateRows": 6,
+        "townCells": 72
       }
     },
     {
@@ -494,7 +505,7 @@
           "votes": 83095,
           "elected": false,
           "gender": "男",
-          "incumbent": null
+          "incumbent": false
         },
         {
           "number": 2,
@@ -503,7 +514,7 @@
           "votes": 116197,
           "elected": true,
           "gender": "男",
-          "incumbent": null
+          "incumbent": false
         }
       ],
       "towns": [
@@ -694,7 +705,7 @@
         "https://web.cec.gov.tw/api/file/a415a2c2-9478-45fc-82e8-98035be0fe24.pdf",
         "https://web.cec.gov.tw/api/file/7fa7852b-c2fe-4128-8bfb-5e3f90dbb317.pdf"
       ],
-      "sourceAccess": "Official PDF indexed complete text; screenshot unavailable.",
+      "sourceAccess": "Official PDF downloaded. All candidate rows, election flags and town vote cells checked against the result sheet.",
       "verification": "official-candidate-and-town-vote-text; exact-reconciliation",
       "audit": {
         "candidateCount": 2,
@@ -708,9 +719,27 @@
           "registered_voters",
           "ballots_cast",
           "invalid_votes",
-          "incumbent",
           "town turnout statistics"
         ]
+      },
+      "resultSheetReview": {
+        "sha256": "3d54953ff0d804b62dfc34a6a94e84213b16f4ef468e354c365f94428ee99eee",
+        "date": "2026-12-29",
+        "pages": [
+          1
+        ],
+        "candidateRows": 2,
+        "townCells": 24
+      },
+      "vacancyReview": {
+        "source": "https://web.cec.gov.tw/api/file/7fa7852b-c2fe-4128-8bfb-5e3f90dbb317.pdf",
+        "sha256": "91a4158fdcb2f0b30265b7dc52f56327ab5cf9fb42b21874ca30bab4898091ca",
+        "printedPages": [
+          133,
+          134
+        ],
+        "priorHolder": "劉守成",
+        "scope": "中选会第235次会议记载刘守成就任县长后所遗一席。两人仅按该补缺席位记非现任，不判断是否曾任其他职位。"
       }
     }
   ],

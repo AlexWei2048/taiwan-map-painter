@@ -342,6 +342,9 @@ function adjudicateProvincialMayor1989Winners(snapshot,a){
  return {...snapshot,contests:snapshot.contests.map(c=>updated.get(c)||c),conflicts};
 }
 function applyProvincialMayor1989WinnerCoverage(result,proof,normalize){
+ const yi=result.counties.find(c=>c.county===countyKey(normalize('宜蘭縣'),1989));
+ if(yi?.mayorYilanTownArchive&&proof.winners[1].name==='游錫堃'&&proof.winners[1].votes===119037)
+  yi.verificationReports=[...new Set([...yi.verificationReports,provincialMayor1989WinnerPath])];
  const covered=proof.winners.slice(2);
  for(const r of covered){
   const row=result.counties.find(c=>c.county===countyKey(normalize(r.county),1989));
@@ -1915,6 +1918,33 @@ function council1990Coverage(yilan,taipei,normalize=defaultNorm,kaohsiung=null,t
   coverageNotes:[k?(taipeiResults?'收录宜兰县、原台北县和原高雄县候选人票表，原台北县原有分乡镇概况单列；不视为全域齐全，原高雄县两人当选证据有冲突。':'收录宜兰县、原高雄县候选人票表与原台北县投票概况，不视为全域齐全；原高雄县两人当选证据有冲突。'):'收录宜兰县候选人票表与原台北县投票概况；两类证据分别核验，不视为全域结果齐全。','原台北县分乡镇概况不是分乡镇候选人票；其他县市和地图仍待核。' ]}},penghu,'council',normalize),keelung,normalize,keelungWinners),tainan,normalize,tainanTermRoster),taitung,'council',normalize),changhua,'council',normalize),miaoli,'council',normalize),hsinchuCity,normalize),chiayiCity,normalize),hualien,normalize),nantou,yunlin,'council',normalize);
 }
 const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
+// Result sheets independently extracted from the county election commission PDFs.
+// Compare individual cells even when offsetting errors preserve all candidate totals.
+const yilanOriginalSheets={"mayor":{"pdf":"https://web.cec.gov.tw/api/file/77cca0a0-89b7-40a8-8503-96b0474260f9.pdf","sha256":"72fa67319a01552c9ba32584641bc9b60cb79c38729f9dcfd8a2d7d36afbc832","candidates":[[1,"游耀長","男","無",3629,false],[2,"李讚成","男","中國國民黨",95839,false],[3,"游錫堃","男","民主進步黨",119037,true]],"towns":[["宜蘭市",591,22509,19173],["羅東鎮",307,12791,18766],["蘇澳鎮",408,8935,15048],["頭城鎮",563,10054,5457],["礁溪鄉",417,9333,8338],["壯圍鄉",305,5226,6268],["員山鄉",299,6725,8049],["冬山鄉",300,6589,17703],["五結鄉",215,5463,12839],["三星鄉",166,4630,6670],["大同鄉",29,1723,426],["南澳鄉",29,1861,300]]},"regional":{"pdf":"https://web.cec.gov.tw/api/file/23c222f8-9658-4cc0-977e-f9951fb77e15.pdf","sha256":"b043a85edcfd3a104dc9d50c6c5fe10f4fc257caf70cb3840eb99853a069ad5b","candidates":[[1,"盧逸峰","男","中國國民黨",56368,true],[2,"劉守成","男","民主進步黨",67010,true],[3,"謝報","男","無",2988,false],[4,"張文鵠","男","無",1352,false],[5,"林建榮","男","中國國民黨",36641,false],[6,"林明正","男","中國國民黨",49782,false]],"towns":[["宜蘭市",8989,12444,331,178,16136,4041],["羅東鎮",5743,10435,400,101,2578,12413],["蘇澳鎮",6488,8345,403,132,2873,5939],["頭城鎮",11265,2428,163,104,764,1348],["礁溪鄉",6557,5044,234,239,3311,2635],["壯圍鄉",4503,3193,151,85,1328,2488],["員山鄉",2836,4446,226,129,5447,1911],["冬山鄉",3650,9456,548,194,1793,8775],["五結鄉",3085,6592,301,107,1588,6746],["三星鄉",2921,4335,201,77,560,3290],["大同鄉",186,179,14,1,94,111],["南澳鄉",145,113,16,5,169,85]]},"replacement":{"pdf":"https://web.cec.gov.tw/api/file/a415a2c2-9478-45fc-82e8-98035be0fe24.pdf","sha256":"3d54953ff0d804b62dfc34a6a94e84213b16f4ef468e354c365f94428ee99eee","candidates":[[1,"文祖湘","男","中國國民黨",83095,false],[2,"陳歐珀","男","民主進步黨",116197,true]],"towns":[["宜蘭市",17591,21259],["羅東鎮",9809,14922],["蘇澳鎮",9612,12496],["頭城鎮",8631,6904],["礁溪鄉",8419,10200],["壯圍鄉",6214,7816],["員山鄉",4779,10290],["冬山鄉",8443,13759],["五結鄉",5676,10438],["三星鄉",3409,7495],["大同鄉",243,385],["南澳鄉",269,233]]}};
+function yilanSheetMatches(key,r){
+ const ref=yilanOriginalSheets[key],mayor=key==='mayor';
+ if(!r||r.county!=='宜蘭縣'||r.date!==(key==='replacement'?'1998-01-24':'1989-12-02')||
+    r.nature!==(key==='replacement'?'by-election':'regular')||
+    (mayor?r.source?.url:r.sources?.[0])!==ref.pdf)return false;
+ if(!mayor&&(r.resultSheetReview?.sha256!==ref.sha256||r.townVotes.some(t=>t.votes.some((v,i)=>v.number!==i+1))))return false;
+ if(key==='replacement'&&(r.vacancyReview?.priorHolder!=='劉守成'||r.vacancyReview.source!==r.sources[1]||
+    r.sources[1]!=='https://web.cec.gov.tw/api/file/7fa7852b-c2fe-4128-8bfb-5e3f90dbb317.pdf'||
+    r.vacancyReview.sha256!=='91a4158fdcb2f0b30265b7dc52f56327ab5cf9fb42b21874ca30bab4898091ca'||r.candidates.some(c=>c.incumbent!==false)))return false;
+ const rows=r.candidates.map(c=>[c.number,c.name,c.gender,mayor?c.printed_nomination:c.party,c.votes,c.elected]);
+ const towns=mayor?r.towns.map(t=>[t.name,...t.votes]):r.townVotes.map(t=>[t.town,...t.votes.map(v=>v.votes)]);
+ return JSON.stringify(rows)===JSON.stringify(ref.candidates)&&JSON.stringify(towns)===JSON.stringify(ref.towns);
+}
+function yilanRegularCore(e,key){
+ if(!e||e.status!=='partial_verified'||e.contests!==1||e.partialArchives||
+    e.dataStatus==='conflict'||e.verificationStatus==='conflict'||e.sourceState==='conflict'||
+    e.earlyAuditGaps?.some(g=>g.status==='conflict')||e.metrics.some(m=>m.group==='core'&&m.complete!==m.total))return;
+ const sheet=yilanOriginalSheets[key],n=sheet.candidates.length,roster=e.metrics.find(m=>m.label==='已存候选人');
+ if(e.towns!==12||e.townRows!==12*n||e.candidates!==n||roster?.complete!==n||(roster.total!=null&&roster.total!==n))return;
+ roster.total=n;e.rosterVerified=e.rosterCountVerified=true;e.status='core';
+ e.evidenceDimensions={...e.evidenceDimensions,roster:true};
+ e.coverageNotes=e.coverageNotes.filter(x=>!x.startsWith('二手表逐选区内部对账通过')&&!x.startsWith('宜兰县长原件独立确认'));
+ e.coverageNotes.push('宜兰县选委会清册逐人核对号次、姓名、性别、推荐、得票、当选及12乡镇市'+12*n+'笔得票，另核当选公告。'+(key==='mayor'?'现任身份已核。县级四项投票统计和乡镇统计仍未齐，罗东镇已核选举人数和实投人数。':'仅限区域选区，现任、投票统计来源及历史边界另核。'));
+}
 function validateYilanProvincialArchive(snapshot){
  if(snapshot.office!=='provincial-council'||snapshot.cutoff!=='1987-07-15'||!Array.isArray(snapshot.records)||snapshot.records.length!==2)throw Error('宜兰省议员档案格式错误');
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),dates=new Set(),expected={'1989-12-02':['regular',6,2],'1998-01-24':['by-election',2,1]};
@@ -1973,6 +2003,8 @@ function appendProvincial1989InitialNotice(out,raw,k,o,taipei,t,h,normalize=defa
   if(!gender||rs.length!==e.candidates)throw Error('1989省议员首次当选公告完整度范围错误');
   gender.complete=rs.filter(r=>r.gender!=null).length;
   e.metrics.push({group:'identity',label:'正式当选标记独立核实',complete:rs.filter(r=>r.elected===true).length,total:seats});
+  if(e!==out.all&&e.county===countyKey(normalize('宜蘭縣'),1989)&&rs.filter(x=>x.elected===true).length===2&&
+     yilanSheetMatches('regional',o.records.find(x=>x.nature==='regular')))yilanRegularCore(e,'regional');
   e.coverageNotes.push('初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。');
  }
  return out;
@@ -1993,7 +2025,7 @@ function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,norma
  return taipeiBulletin?applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize):out;
 }
 function provincialCouncilByElectionCoverage(snapshot,normalize=defaultNorm,supplement=null){
- const records=validateYilanProvincialArchive(snapshot).filter(r=>r.nature==='by-election').map(r=>({...r,id:[r.date,r.county,r.district].join('|'),office:'provincial-council',year:Number(r.date.slice(0,4)),tickets:'verified',town:'verified',sourceReview:'pending',archiveOnly:true}));
+ const records=validateYilanProvincialArchive(snapshot).filter(r=>r.nature==='by-election').map(r=>({...r,id:[r.date,r.county,r.district].join('|'),office:'provincial-council',year:Number(r.date.slice(0,4)),tickets:'verified',town:'verified',sourceReview:yilanSheetMatches('replacement',r)?'verified':'pending',archiveOnly:true}));
  if(supplement){
   const r=supplement.records?.[0],src=r?.sources,cs=r?.candidates,fail=()=>{throw Error('1996省议员补选官方会议证据范围不符')};
   if(supplement.office!=='provincial-council'||supplement.cutoff!=='1987-07-15'||supplement.nature!=='by-election'||supplement.records?.length!==1||r.id!=='by:provincial-council:1996-05-12:plains-south'||r.date!=='1996-05-12'||r.term!==10||r.county!==null||r.districtCode!=='plains-south'||r.ballotType!=='plains'||r.seats!==1||r.statistics?.registered_voters!==44337||r.statistics.ballots_cast!==16507||r.statistics.valid_votes!==null||r.statistics.invalid_votes!==null||r.statistics.turnout_printed_percent!==37.23||Math.round(10000*r.statistics.ballots_cast/r.statistics.registered_voters)/100!==37.23||r.towns?.length||r.countyStatistics?.length||r.countiesNotifiedInDecision?.length!==9||cs?.length!==2||cs[0].name!=='林正二'||cs[0].elected!==true||cs[1].name!=='鄭玉昌'||cs[1].elected!==false||cs.some(x=>['number','party','incumbent','votes','vote_share'].some(k=>x[k]!==null)||x.gender!=='男'||!x.genderEvidence?.source?.startsWith('https://bulletin.cec.gov.tw/')||!/^[a-f0-9]{64}$/.test(x.genderEvidence?.sha256)||x.genderEvidence?.page!==1)||Object.keys(src||{}).length!==2||Object.values(src).some(s=>!s.url.startsWith('https://web.cec.gov.tw/api/file/')||!/^[a-f0-9]{64}$/.test(s.sha256)))fail();
@@ -2001,7 +2033,7 @@ function provincialCouncilByElectionCoverage(snapshot,normalize=defaultNorm,supp
  }
  const metric=(group,label,complete,total)=>({group,label,complete,total}),sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0);
  function entry(rows,county){const cs=rows.flatMap(r=>r.candidates),towns=rows.flatMap(r=>r.townVotes),partial=rows.some(r=>r.tickets==='pending');
-  return {county,byElection:true,assemblyArchive:true,provincialArchive:true,byRecords:rows,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',contests:rows.length,candidates:cs.length,townRows:towns.reduce((n,t)=>n+t.votes.length,0),towns:towns.length,metrics:[metric('coverage','已发现补选场次',rows.length,null),metric('core','官方候选人票表',rows.filter(r=>r.tickets==='verified').length,rows.length),metric('core','法定当选标记',cs.filter(c=>c.elected).length,sum(rows,r=>r.seats)),metric('identity','候选人姓名',cs.filter(c=>c.name).length,cs.length),metric('identity','候选人号次及推荐政党',cs.filter(c=>c.number!=null&&c.party!=null).length,cs.length),metric('identity','候选人性别',cs.filter(c=>c.gender!=null).length,cs.length),metric('identity','当届现任身份',cs.filter(c=>c.incumbent!=null).length,cs.length),metric('statistics','完整投票统计',rows.filter(r=>Object.keys(fields).every(f=>valid(r.statistics[f]))).length,rows.length),metric('statistics','已收录四项统计字段',sum(rows,r=>Object.keys(fields).filter(f=>valid(r.statistics[f])).length),4*rows.length),metric('geography','乡镇候选人得票',towns.length,partial?null:towns.length)],coverageNotes:[partial?'1996-05-12平地少数民族南区补选，中选会会议确认两候选人、一名当选、选举人数44,337及实投16,507。通函九县市不等于正式法定范围；不分配地方席次。两人性别已据其他届正式公报核对；当届正式票表、有效无效票、号次、推荐、现任、妇保规则和分乡统计待核。':'宜兰县1998年1月24日补选官方清册候选人票及12乡镇票逐项闭合；截图尚未取得，现任及投票人数、选举人数、无效票和乡镇投票统计待补。','仅已发现场次，不代表省议员补选目录完整；1998宜兰乡镇得票可绘制档案地图，1996跨县市法定范围待核。'],verificationReports:[partial?provincial1996ByElectionPath:yilanProvincialPath]};
+  return {county,byElection:true,assemblyArchive:true,provincialArchive:true,byRecords:rows,status:!partial&&rows.length===1&&rows[0].sourceReview==='verified'?'core':'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',contests:rows.length,candidates:cs.length,townRows:towns.reduce((n,t)=>n+t.votes.length,0),towns:towns.length,metrics:[metric('coverage','已发现补选场次',rows.length,null),metric('core','官方候选人票表',rows.filter(r=>r.tickets==='verified').length,rows.length),metric('core','法定当选标记',cs.filter(c=>c.elected).length,sum(rows,r=>r.seats)),metric('identity','候选人姓名',cs.filter(c=>c.name).length,cs.length),metric('identity','候选人号次及推荐政党',cs.filter(c=>c.number!=null&&c.party!=null).length,cs.length),metric('identity','候选人性别',cs.filter(c=>c.gender!=null).length,cs.length),metric('identity','当届现任身份',cs.filter(c=>c.incumbent!=null).length,cs.length),metric('statistics','完整投票统计',rows.filter(r=>Object.keys(fields).every(f=>valid(r.statistics[f]))).length,rows.length),metric('statistics','已收录四项统计字段',sum(rows,r=>Object.keys(fields).filter(f=>valid(r.statistics[f])).length),4*rows.length),metric('geography','乡镇候选人得票',towns.length,partial?null:towns.length)],coverageNotes:[...(!partial&&rows[0]?.sourceReview==='verified'?['官方清册2人、12乡镇市24笔得票逐项一致。中选会第235次会议印133至134页确认刘守成出缺，两人均非该补缺席位现任。']:[]),partial?'1996-05-12平地少数民族南区补选，中选会会议确认两候选人、一名当选、选举人数44,337及实投16,507。通函九县市不等于正式法定范围；不分配地方席次。两人性别已据其他届正式公报核对；当届正式票表、有效无效票、号次、推荐、现任、妇保规则和分乡统计待核。':'宜兰县1998年1月24日补选，投票人数、选举人数、无效票和乡镇投票统计待补。','仅已发现场次，不代表省议员补选目录完整；1998宜兰乡镇得票可绘制档案地图，1996跨县市法定范围待核。'],verificationReports:[partial?provincial1996ByElectionPath:yilanProvincialPath]};
  }
  const years=[...new Set(records.map(r=>r.year))].sort((a,b)=>a-b);
  return {records,years,results:years.map(year=>{const rs=records.filter(r=>r.year===year),local=rs.filter(r=>r.county!==null);return {byElection:true,all:entry(rs,'全部地区'),counties:[...new Set(local.map(r=>countyKey(normalize(r.county),year)))].map(county=>entry(local.filter(r=>countyKey(normalize(r.county),year)===county),county))}})};
@@ -2011,7 +2043,7 @@ function provincialByElectionAudit(snapshot,supplement,norm=defaultNorm){
  for(const r of a.records){const source=r.year===1996?provincial1996ByElectionPath:yilanProvincialPath,add=(field,note)=>tasks.push({id:r.id+':'+field,contestId:r.id,year:r.year,office:r.office,field,status:'unverified',source,note});
   if(r.year===1996){for(const [field,note] of [['candidate_results','正式候选票及得票率'],['ballot_number','两人号次'],['party','正式推荐'],['district_scope','南区法定范围公告'],['reserved_seats','当届补选适用妇保制度'],['official_elected_notice','正式当选公告原件'],['county_returns','县市地方票及四项统计'],['town_returns','乡镇地方票及四项统计']])add(field,note);}
   else{add('town_turnout','12乡镇四项统计待核');add('district_scope','当届法定范围及历史边界待核');}
-  add('incumbent_at_election','投票日现任身份待核');add('turnout','未收录的投票统计字段待核');add('source_verification','独立原件核验及来源复核');
+  if(r.candidates.some(c=>c.incumbent==null)||r.sourceReview!=='verified')add('incumbent_at_election','投票日现任身份待核');add('turnout','未收录的投票统计字段待核');if(r.sourceReview!=='verified')add('source_verification','独立原件核验及来源复核');
  }
  return {schemaVersion:1,office:'provincial-council',catalogExpected:null,known:a.records.length,fullCandidateReturns:a.records.filter(r=>r.tickets==='verified').length,records:a.records.map(r=>({id:r.id,date:r.date,county:r.county,district:r.district,candidateNames:r.candidates.length,knownGenders:r.candidates.filter(c=>c.gender!=null).length,knownStatistics:Object.keys(fields).filter(f=>valid(r.statistics[f])),candidateReturns:r.tickets,townReturns:r.town})),tasks};
 }
@@ -6043,6 +6075,11 @@ function appendMayor1989RemainingTenureReview(out,proof,norm=defaultNorm){
   e.verificationReports=[...new Set([...e.verificationReports,mayor1989RemainingTenurePath])];
   e.coverageNotes.push('1989投票日同一法定职位实际在任者为'+norm(g.tenure.holder)+'；新增'+g.rows.length+'项候选人非现任身份逐键复核。');
  }
+ const yi=out.counties.find(e=>e.earlyMayor1989?.[0]?.county==='宜蘭縣');
+ if(yi&&yilanSheetMatches('mayor',yi.mayorYilanTownArchive)&&yi.earlyMayor1989[0].candidates.every((c,i)=>{
+   const [num,name,gender,party,votes,won]=yilanOriginalSheets.mayor.candidates[i];
+   return c.number===num&&c.name===name&&c.gender===gender&&c.party===(party==='無'?'無黨籍':party)&&c.votes===votes&&c.elected===won&&c.incumbent===false;
+ })&&yi.verificationReports.includes(provincialMayor1989WinnerPath))yilanRegularCore(yi,'mayor');
  const actualHolds=contests.flatMap(c=>c.candidates.filter(x=>x.incumbent===null).map(x=>[c.county,x.name,x.number,x.votes]));
  if(seen.size!==26||allMetric.complete!==65||contests.flatMap(c=>c.candidates).filter(x=>typeof x.incumbent==='boolean').length!==65||JSON.stringify(actualHolds)!==JSON.stringify(holds))bad();
  out.all.verificationReports=[...new Set([...out.all.verificationReports,mayor1989RemainingTenurePath])];out.all.coverageNotes.push('新增8地26项非现任身份，4项姓名异文/号次仍留空，未重复计既有真或假值。');
