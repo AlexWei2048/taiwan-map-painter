@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "scope": "Two candidate narrow historical actual adoption receipts #431/#660; #599 held pending original pages, no valid increment. #435 existing scope only source-link correction, not duplicate receipt.",
+  "preparedParent": "0aa78c11c380e840044ffedf80258f3d18e46d46",
+  "proofPath": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+  "sourceLinkRepairs": 2,
+  "physicalMirroredOccurrences": 4,
+  "receiptCandidates": [
+    {
+      "number": 431,
+      "head": "d9868ea8b284a52d4c596f3b456e1434f40fcd92",
+      "taskKeys": [
+        "by:township:2007-11-10:高雄县:鳥松鄉#tickets"
+      ],
+      "remaining": [
+        "by:township:2007-11-10:高雄县:鳥松鄉#tickets"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-niaosong-by-election-fields.md",
+          "blob": "29e3449de4704aef1833f226ae1ebb51c0778244"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-niaosong-by-election-fields/evidence.json",
+          "blob": "1fccbbcc13b40d11f4891a470a9c326c734ec72f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-niaosong-by-election-fields/verify.py",
+          "blob": "4538b39b7c2f77945103c0b707037a510869459d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+          "willReanchorActualCorrected": true
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "538353c67e70e63df861da610cd8e65530e77cd0",
+          "willReanchorActualCorrected": true
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "e6b69546cc2c31841b76e14b96b181cdfb0b13a5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "0aa78c11c380e840044ffedf80258f3d18e46d46",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+        "scope": "2007 birdsong third candidate sex prior formal value, corrected source URI pending publication; no other field."
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 660,
+      "head": "d21055580ab68512c5d044c03308f14c8c3d1b65",
+      "taskKeys": [
+        "by:township:1993-03-13:台北县:新店市#tickets"
+      ],
+      "remaining": [
+        "by:township:1993-03-13:台北县:新店市#tickets"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-xindian-1993-cna-return.md",
+          "blob": "08764e5873dc3457ee2136984f1a7a1f9bc9a2fd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/INCUMBENCY-INTAKE-HANDOFF.md",
+          "blob": "694f70d1d67c75eb7b64e1fb04dcbc0da7468ca4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/SOURCE-REPLAY.md",
+          "blob": "e65a2576decf2e2ee64b251f9fdc179b6c3a18f3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/check-incumbency-release-drift.cjs",
+          "blob": "762cf9b468f7f2168e286ae5cf9dd37e62a69e3f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/evidence.json",
+          "blob": "c483674569d2af1c3389ef23a8162effcb1dd670"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/incumbency-contract-receipt.json",
+          "blob": "dfe24e9dd6c67b5e88edb6017239156c77d024bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/partial-incumbency-review.json",
+          "blob": "4f6a676881f0c7ed7ace35c5018636aa2787fce3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/preview-incumbency-contract.cjs",
+          "blob": "fba77cad76490554734009ebddc170e2fe6eed7f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/release-952-incumbency-receipt.json",
+          "blob": "8144a7fa8006bc1dd1f13cb89d889706c6e6fd00"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/replay-source.py",
+          "blob": "4910243e344f0387a9afeb423667b8470dd9b2ed"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/review-clips/clipping-provenance.json",
+          "blob": "84d6229d09b9c5a82ff3fbed0f67f38d58e3eb58"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/review-clips/reported-turnout.png",
+          "blob": "e7f2c93c3f03ab973a97362d6169a0baf8e51c35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/review-clips/reported-votes.png",
+          "blob": "93e742128430d7511777908abbe74fa49889242f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/source-replay-receipt.json",
+          "blob": "a0d03de5d132b9afa5856ec79145393659aa2528"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/verify-partial-incumbency.py",
+          "blob": "5d18da3b6a984c98edfd611de933ccc029e7bbe9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-xindian-by-election-cna-results/verify.py",
+          "blob": "15d754298ea2be3841a0b666f3166273d98acafa"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "c39f013e157056821910bc0e3b89c9ec5204eb59",
+          "willReanchorActualCorrected": true
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "538353c67e70e63df861da610cd8e65530e77cd0",
+          "willReanchorActualCorrected": true
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "4438f33ecac01f0c9c47c5bd41146564bd5ffa30"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "e6b69546cc2c31841b76e14b96b181cdfb0b13a5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "0aa78c11c380e840044ffedf80258f3d18e46d46",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed431-660-adoption-and-431-435-source-link-proof.json",
+        "scope": "1993 Xindian five reported votes, two printed stats and three later non-incumbency flags already published, secondary report not original formal return."
+      },
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "pendingScope": {
+    "number": 599,
+    "actualExisting83": true,
+    "validReceiptNotAdded": true,
+    "reason": "Current official eight images unavailable without verification challenge; no claim source revalidated."
+  },
+  "existingReceipt435RepairOnly": true,
+  "netNew": 0,
+  "taskDelta": 0
+}

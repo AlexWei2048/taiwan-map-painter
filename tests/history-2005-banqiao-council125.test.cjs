@@ -1,8 +1,9 @@
 'use strict';
+const {priorRuifangCouncil}=require('./helpers/ruifang-council2005-proof.cjs');
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),G=require('../assets/village-geography.json');
 const read=p=>require('../'+p),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',p))).digest('hex'),P=read('reports/research-handoffs/20261229-2005-banqiao-council125/proof.json');
 test('2005 Banqiao exact 125 original regional council returns become real historical references, no vote/boundary changes',()=>{
- const s=read(P.sourceFile),old={...s};delete old.banqiao2005DisplayReference;
+ const latest=read(P.sourceFile),s=priorRuifangCouncil(latest),old={...s};a.deepEqual(R.reconcile(latest),R.reconcile(s));delete old.banqiao2005DisplayReference;
  const sha=b=>crypto.createHash('sha256').update(b).digest('hex');a.equal(sha(JSON.stringify(old)+'\n'),P.oldShardSHA256);a.deepEqual(s.units,old.units);a.deepEqual(V.validate(s),[]);a.deepEqual(R.reconcile(s).issues,[]);a.deepEqual(R.reconcile(s),R.reconcile(old));
  const po=V.shardGeometrySelection(G,old),pn=V.shardGeometrySelection(G,s),f=po.files.flatMap(read);a.deepEqual(pn,po);a.equal(pn.exactElectionDayBoundary,false);a.deepEqual(po.files,P.geometry.geometryFiles);for(let i=0;i<po.files.length;i++)a.equal(hash(po.files[i]),P.geometry.geometrySHA256s[i]);
  const mo=V.shardReferenceMatches(old,f),mn=V.shardReferenceMatches(s,f),go=V.shardCombinedReferences(old,f),gn=V.shardCombinedReferences(s,f),lo=V.displayLocations(old,po,f,mo,go,G),ln=V.displayLocations(s,pn,f,mn,gn,G);
