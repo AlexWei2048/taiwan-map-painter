@@ -188,6 +188,16 @@ function restoreWestNorthDecemberSourceBytes(file,raw,expected){
  const at=raw.lastIndexOf(Buffer.from(',"westNorthLegislativeMayorReference":'));if(at<0)throw Error('2004 exact December historical supplement missing');
  const original=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);if(hash(original)!==expected)throw Error('2004 exact December original bytes not restored');return original;
 }
+// The earlier presidential reference proof pins the unannotated December Chiayi source.
+// Authenticate both complete byte versions and its independently verified map proof;
+// restore only this exact trailing descriptor, never generic JSON removal.
+function restoreChiayi0405DecemberSourceBytes(file,raw,expected){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
+ if(file!=='assets/village-elections/2004-legislative-regional/10010.json'||expected!=='e213f5d68c4df0e4885b63bed12c4a200e5ca19ff4b2c525db4b2aaa7b1e1278'||hash(raw)!=='be284d4a35ec946aebbd5c8f8d1f8bb65c7a3fc953e0fa3975e1cbadb633726c')return raw;
+ if(!checkedCY0405Proof(JSON.parse(raw)))throw Error('2004 exact Chiayi December reference proof mismatch');
+ const at=raw.lastIndexOf(Buffer.from(',"chiayi0405CountyGlyphReference":'));if(at<0)throw Error('2004 exact Chiayi December supplement missing');
+ const original=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);if(hash(original)!==expected)throw Error('2004 exact Chiayi December original bytes not restored');return original;
+}
 function reconcilePresident2004Initial(s){
  const proof=read('reports/research-handoffs/20261223-president2004-initial-village-and-judicial-preflight/proof-expanded.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))));
  const q=proof.counties[s.countyCode],mp=proof.mapProof.county[s.countyCode],H=read('assets/history-president-2004.json',p=>JSON.parse(fs.readFileSync(p)));
@@ -240,7 +250,7 @@ function reconcilePresident2004Initial(s){
  }
  if(broad){
   const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex');
-  let raw=fs.readFileSync(path.resolve(__dirname,'..',broad.decFile));if(broad.decFile==='assets/village-elections/2004-legislative-regional/10013.json'&&broad.decSHA256==='5158bb15cd2300007da71f1138282298c9c3b9870d675a9efadc938bbf3a8022'&&hash(raw)==='7584e6f6ab3c0f7c04df1076ff2cf2d0a0bc6efafe9fd2b8ee385ef3b1a06abe'){const at=raw.lastIndexOf(Buffer.from(',"pingtungEarlyWayaoReference":'));if(at<0)throw Error('2004 exact Pingtung supplement missing');raw=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);}raw=restoreWestNorthDecemberSourceBytes(broad.decFile,raw,broad.decSHA256);if(hash(raw)!==broad.decSHA256)throw Error('2004 broad RIS exact December source digest');
+  let raw=fs.readFileSync(path.resolve(__dirname,'..',broad.decFile));if(broad.decFile==='assets/village-elections/2004-legislative-regional/10013.json'&&broad.decSHA256==='5158bb15cd2300007da71f1138282298c9c3b9870d675a9efadc938bbf3a8022'&&hash(raw)==='7584e6f6ab3c0f7c04df1076ff2cf2d0a0bc6efafe9fd2b8ee385ef3b1a06abe'){const at=raw.lastIndexOf(Buffer.from(',"pingtungEarlyWayaoReference":'));if(at<0)throw Error('2004 exact Pingtung supplement missing');raw=Buffer.concat([raw.subarray(0,at),Buffer.from('}\n')]);}raw=restoreWestNorthDecemberSourceBytes(broad.decFile,raw,broad.decSHA256);raw=restoreChiayi0405DecemberSourceBytes(broad.decFile,raw,broad.decSHA256);if(hash(raw)!==broad.decSHA256)throw Error('2004 broad RIS exact December source digest');
   const uids=new Map(s.units.map(u=>[u.id,u]));
   ok(broadSpec.exactElectionDayBoundary===false&&broadSpec.sourceElection===s.electionDate&&broadSpec.tallyBasis===s.tallyBasis&&broadSpec.sourcePins.length===13&&Object.keys(broadSpec.towns).length===55&&Object.values(broadSpec.counties).reduce((n,x)=>n+Object.keys(x.added).length,0)===672&&broad.mapsBefore===Object.keys(mp.refs).length+Object.keys(extra).length&&broad.mapsAfter===Object.keys(map).length&&Object.keys(broadRefs).every(k=>!Object.hasOwn(mp.refs,k)&&!Object.hasOwn(extra,k)),s.county,'broad_ris_reference_scope');
   for(const [id,a] of Object.entries(broad.added)){
@@ -2151,4 +2161,4 @@ function reconcile(s){
  }
  return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes};
+module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes,restoreChiayi0405DecemberSourceBytes};

@@ -10,3 +10,16 @@ test('2004/05 Chiayi four ballots exact official rows, four maps each and no alt
  a.deepEqual(V.validate(s),[]);a.deepEqual(R.reconcile({...s,file:z.shard}),R.reconcile({...old,file:z.shard}));const id=Object.keys(z.rows)[0],bad=structuredClone(s);bad.units.find(u=>u.id===id).votes[0][1]++;a.deepEqual(V.shardGeometrySelection(g,bad),po);a.deepEqual([...V.shardReferenceMatches(bad,fn)],[...mo]);a.equal(R.reconcile(bad).issues[0].field,'chiayi0405_county_glyph_reference');a.equal(R.reconcile({...s,file:'wrong.json'}).issues[0].field,'chiayi0405_county_glyph_reference');const badshape=structuredClone(fn);badshape.at(-1).d+='Z';a.deepEqual([...V.shardReferenceMatches(s,badshape)],[...mo]);
  }a.equal(votes,96);a.equal(stats,64);a.equal(zero,0);a.equal(maps,16);
 });
+
+test('2004 president broad RIS source replays exact unmodified legislative bytes, no generic field stripping',()=>{
+ const file=P.shards['2004-legislative-regional'].shard,raw=byte(file);
+ const prior='e213f5d68c4df0e4885b63bed12c4a200e5ca19ff4b2c525db4b2aaa7b1e1278';
+ const broad=byte('reports/research-handoffs/20261224-president2004-broad-ris-reference/proof.json');
+ a.equal(hash(broad),'ad1a1c2f7b94e2125b3ca86d314c156b3891db417a8905ee48a0d681dd006013');a.equal(JSON.parse(broad).counties['10010'].decSHA256,prior);
+ a.equal(hash(raw),'be284d4a35ec946aebbd5c8f8d1f8bb65c7a3fc953e0fa3975e1cbadb633726c');
+ const restored=R.restoreChiayi0405DecemberSourceBytes(file,raw,prior);a.equal(hash(restored),prior);
+ const old=JSON.parse(raw);delete old.chiayi0405CountyGlyphReference;a.deepEqual(restored,Buffer.from(JSON.stringify(old)+'\n'));a.deepEqual(R.restoreChiayi0405DecemberSourceBytes(file,restored,prior),restored);
+ for(const [wrongFile,wrongBytes,wrongDigest] of [[file,Buffer.from(raw.toString().replace('"exactElectionDayBoundary":false','"exactElectionDayBoundary":true')),prior],[file,Buffer.from(raw.toString().replace('"registered_voters":694','"registered_voters":695')),prior],[file,raw,'f'.repeat(64)],['assets/village-elections/2004-legislative-regional/10011.json',raw,prior]]){const x=R.restoreChiayi0405DecemberSourceBytes(wrongFile,wrongBytes,wrongDigest);a.deepEqual(x,wrongBytes);a.notEqual(hash(x),prior);}
+ const originalPresident={...read('assets/village-elections/2004-president-regional/10010.json'),file:'assets/village-elections/2004-president-regional/10010.json'};
+ a.equal(R.reconcile(originalPresident).issues.filter(x=>x.state==='conflict').length,0);
+});
