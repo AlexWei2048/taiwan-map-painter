@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "base": "eb463a63013edd7a89c3169b88bc26a5f8c21165",
+  "status": "historical_reference_only",
+  "electionDate": "2009-12-05",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "limitation": "2011年参考边界晚于2009年原始开票，不代表当届法定界；不改原票或行政归属。RIS罕字原始字节保留并非CP950可靠译名。",
+  "geometry": {
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+    "sourceSHA256": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+    "oldFile": "assets/village-history/2011-01-01/10007-2009-mayor-reference.json",
+    "oldSHA256": "bb1054e9ade850ec244950cdcd8b4f6809ac4bd3a798d9d0daed50e8acfc9a5f",
+    "priorExtraFile": "assets/village-history/2011-01-01/10007-2009-yuanlin-reference.json",
+    "priorExtraSHA256": "cf2b7d488469f63d32da3a9997531dd74e3fed62801fe3c01ef9b08082d88c6f",
+    "extraFile": "assets/village-history/2011-01-01/10007-2009-yuanlin-dafeng-reference.json",
+    "extraSHA256": "0deea05ec6a28eb76bd574a738fa07d78cb0309e3b8a69cb7a59da69f290c808",
+    "priorShapes": 588,
+    "priorGeometryEqual": 588,
+    "topologyValidCount": 589,
+    "maxIntersectionArea": 0,
+    "rawProperties": {
+      "id": "10007100030",
+      "name": "大峯里",
+      "town": "10007100",
+      "county": "10007"
+    },
+    "priorGlyphFile": "assets/village-history/2011-01-01/10007-2009-verified-glyph-reference.json",
+    "priorGlyphSHA256": "34b41e807e21a5c841327035cad478387264c18e3ec464f4c0e16490ba0427b2"
+  },
+  "officialRISArchive": {
+    "path": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "members": [
+      {
+        "member": "101-12.zip",
+        "memberSHA256": "eb1e4992f4cec6058657317d73d8b9e3b58cdb58c5d75d3f8ccebba8e5e0db44",
+        "inner": "vill10112b",
+        "innerSHA256": "0e6205243db07e14635b63c51644b6df3d751d9ee2e33ca625dda61adf159e5d",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302c31303030373130302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "98-06.zip",
+        "memberSHA256": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+        "inner": "vill9806b",
+        "innerSHA256": "d5cef29ae60aafb3cd63011f4e7bcc7b1f7af6146882037245c4b88ac8748410",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "98-12.zip",
+        "memberSHA256": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+        "inner": "vill9812b",
+        "innerSHA256": "c837224b24e35ec2a731450417e12e49247cd7ec152c5e98b1de0c6b7921b5a7",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "99-03.zip",
+        "memberSHA256": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+        "inner": "vill9903b",
+        "innerSHA256": "34763b4a30aa0fa9e7db1d1389aac4c66ec2969835c69b9bc5d419b039f301b5",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "99-06.zip",
+        "memberSHA256": "a1daba08b3184467c79fa53bf8cd8fc4990e0557776723add19c41383e694de9",
+        "inner": "vill9906b",
+        "innerSHA256": "7a4bf8c7c7e901bb2b4885c603f9fb1971e29610dd664c2ed7e5416ae5662871",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "99-07.zip",
+        "memberSHA256": "15af20482b8d624d4a73ce155eefcad15ab29c0b81d994d133fe9eef0e74972a",
+        "inner": "vill9907b",
+        "innerSHA256": "7a4bf8c7c7e901bb2b4885c603f9fb1971e29610dd664c2ed7e5416ae5662871",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "99-10.zip",
+        "memberSHA256": "3105dec6a59bc22b48eb85cfe732c413e141ef0701b4325c163220b1b59b798e",
+        "inner": "vill9910b",
+        "innerSHA256": "9f1528bd49c460c2e6dc1d72e3cc4fdcf99c8208cca6c65ad4d7528e85ed23ea",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      },
+      {
+        "member": "99-11.zip",
+        "memberSHA256": "8830cbe98893cf60ea72ff45655f1f37c43b30b25cf0682545c348b8339d8d36",
+        "inner": "vill9911b",
+        "innerSHA256": "b490a85e646c9bea30d3582c8908e7f867ab73cdb2037b280455b534b8e37d5a",
+        "rawCode": "10007100030",
+        "rawHex": "31303030373130303033302ca46a94a2a8bda1402c"
+      }
+    ]
+  },
+  "shards": {
+    "mayor-regional": {
+      "shard": "assets/village-elections/2009-mayor-regional/10007.json",
+      "electionDate": "2009-12-05",
+      "rawOldShardSHA256": "56da857e37c8b93bea47a080ee0bfea802e2d757ec8cc791d141c82badc1d27b",
+      "oldShardSHA256": "56da857e37c8b93bea47a080ee0bfea802e2d757ec8cc791d141c82badc1d27b",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_007_00_000_0000.json",
+          "sha256": "fa6d434ca704cb07380ab9d4ba7af6c8aa5e73756eeb287c30c43ba06c87f040",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/ca9356e2d1cdde43ef4f7115f4898bf5/L/10_007_00_000_0000.json",
+          "sha256": "4f6e2badf64799ee98067be18bd37e3f492e5e675f0070909eb5ede9c991c12e",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2009-10_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv?v=20261222132123",
+          "sha256": "d83b30e912751902808822f97c55f7230e66567abf9afea001da00dd9e0c15fa",
+          "access": "record",
+          "delivery": "same_source_family_crosscheck",
+          "sameSourceFamilyAsCEC": true
+        }
+      ],
+      "unitCodes": {
+        "10:007:00:10A:0260": "10007100030"
+      },
+      "rows": {
+        "10:007:00:10A:0260": {
+          "mapId": "10007100030",
+          "originalReportingKey": "10007:10A:0260",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "2009-mayor:彰化县:regional:彰化县:1",
+              172
+            ],
+            [
+              "2009-mayor:彰化县:regional:彰化县:2",
+              292
+            ],
+            [
+              "2009-mayor:彰化县:regional:彰化县:3",
+              14
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 741,
+            "ballots_cast": 497,
+            "valid_votes": 478,
+            "invalid_votes": 19
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589
+    },
+    "council-regional": {
+      "shard": "assets/village-elections/2009-council-regional/10007.json",
+      "electionDate": "2009-12-05",
+      "rawOldShardSHA256": "1cddacd605c0dbcb9d0bcf4317427f4785dcb2f0b929fa8b9ef2c36eb373a616",
+      "oldShardSHA256": "1cddacd605c0dbcb9d0bcf4317427f4785dcb2f0b929fa8b9ef2c36eb373a616",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_007_00_000_0000.json",
+          "sha256": "592c44d32b5f659d08d73a81e613ef0248279ae941b7098c8d4d8c6d0ba3eba6",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/L/10_007_00_000_0000.json",
+          "sha256": "ee35d38138db81bdc61eae44800f941ea308497177dc7327e1ee0c6d21398d12",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/6ca2d0e461edce590d76d0270575165c/D/10_007_00_000_0000.json",
+          "sha256": "f0b8ef8146675026b4c5daaa755c9773bf621185c9839bc221ba0ae01840630a",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "unitCodes": {
+        "10:007:04:10A:0260": "10007100030"
+      },
+      "rows": {
+        "10:007:04:10A:0260": {
+          "mapId": "10007100030",
+          "originalReportingKey": "10007:04:10A:0260",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "2009-council:彰化县:regional:第4选举区:1",
+              33
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:2",
+              14
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:3",
+              49
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:4",
+              8
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:5",
+              57
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:6",
+              22
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:7",
+              12
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:8",
+              12
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:9",
+              5
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:10",
+              79
+            ],
+            [
+              "2009-council:彰化县:regional:第4选举区:11",
+              197
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 740,
+            "ballots_cast": 497,
+            "valid_votes": 488,
+            "invalid_votes": 9
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589
+    },
+    "township-regional": {
+      "shard": "assets/village-elections/2009-township-regional/10007.json",
+      "electionDate": "2009-12-05",
+      "rawOldShardSHA256": "dea3f7b9c40baaad85ddd576eebaaa3f397c4128fe8d7db13a74120fa41cd579",
+      "oldShardSHA256": "dea3f7b9c40baaad85ddd576eebaaa3f397c4128fe8d7db13a74120fa41cd579",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_007_00_000_0000.json",
+          "sha256": "46b7a6450c42ebb5a998e40c070c729c35bdbe53be8daf61c8b4b2e0a6b69906",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_007_00_000_0000.json",
+          "sha256": "71b16737a56d49eed7c5483f0c73dfa511011ae3c24d92d47fe871e38401598a",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://www.taiwanvotes.tw/data/csv/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7_2009-10_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv?v=20261222132123",
+          "sha256": "ef6333c25dd63d44501d59b53dabf0958bd9eb006a784e8603e36e8432027338",
+          "access": "record",
+          "delivery": "same_source_family_crosscheck",
+          "sameSourceFamilyAsCEC": true
+        }
+      ],
+      "unitCodes": {
+        "10:007:00:10A:0260": "10007100030"
+      },
+      "rows": {
+        "10:007:00:10A:0260": {
+          "mapId": "10007100030",
+          "originalReportingKey": "10007:10A:0260",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "2009-township:彰化县:regional:员林镇:1",
+              433
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 740,
+            "ballots_cast": 497,
+            "valid_votes": 433,
+            "invalid_votes": 64
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589
+    },
+    "council-plains": {
+      "shard": "assets/village-elections/2009-council-plains/10007.json",
+      "electionDate": "2009-12-05",
+      "rawOldShardSHA256": "ff57f58b435766958167bdc4719b84ba205cc7617e3a35b11f20a5923cffb43e",
+      "oldShardSHA256": "ff57f58b435766958167bdc4719b84ba205cc7617e3a35b11f20a5923cffb43e",
+      "officialSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_007_00_000_0000.json",
+          "sha256": "428edf2a0d5c6b6b2dbf04e58087d28a4a416deedbd37d4d57576c723cbaeb38",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/L/10_007_00_000_0000.json",
+          "sha256": "6662ac83e4331ac1e2c41c33f1fafda80767d3977726fcd27319b6605370b42e",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/aeee6c746ad3d5c9a58aa6f6289dec5d/D/10_007_00_000_0000.json",
+          "sha256": "41c23f481ef5b8af93d44cb53b2944ed5c1fc3254fde737b059cc0d05c343b33",
+          "access": "record",
+          "delivery": "official_direct_town_code_scope"
+        }
+      ],
+      "unitCodes": {
+        "10:007:09:10A:0260": "10007100030"
+      },
+      "rows": {
+        "10:007:09:10A:0260": {
+          "mapId": "10007100030",
+          "originalReportingKey": "10007:09:10A:0260",
+          "officialName": "大峯里",
+          "votes": [
+            [
+              "2009-council:彰化县:plains:第9选举区:1",
+              0
+            ],
+            [
+              "2009-council:彰化县:plains:第9选举区:2",
+              0
+            ]
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          }
+        }
+      },
+      "priorMatches": 588,
+      "newMatches": 589
+    }
+  }
+}

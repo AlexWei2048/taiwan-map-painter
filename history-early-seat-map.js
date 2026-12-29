@@ -113,7 +113,15 @@ function provincialEvidence(raw,k,y,t,b,h){
  if(h.groups?.length!==3)throw Error('新竹市省议员档案范围错误');
  for(const g of h.groups){if(!['legal_regional_contest','county_reporting_only'].includes(g.geographic_role)||g.roster?.length!==g.votes?.length)throw Error('新竹市票种范围错误');
   for(const x of g.roster){const r=find(g.legal_district,x),v=g.votes.find(p=>p.number===x.number&&p.name===x.name);if(!v||v.gender!==x.gender||!safe(v.votes)||v.votes>r.votes)throw Error('新竹市逐人证据不符');gender(r,x.gender);
-   if(g.geographic_role==='legal_regional_contest'){if(v.votes!==r.votes||v.printedElected!==r.reportedElected)throw Error('新竹市区域票表不符');r.votesVerified=true;note(r,'市志转录原实录，区域票数及表列当选一致；原件终核待补')}else {if(v.printedElected!==null)throw Error('新竹市地方票不得确认全区当选');note(r,'市志地方票核实性别；不推断全区当选')}
+   if(g.geographic_role==='legal_regional_contest'){if(v.votes!==r.votes||v.printedElected!==r.reportedElected)throw Error('新竹市区域票表不符');r.votesVerified=true;
+    // The two explicit 否 entries in table 3-4 are independent of the winner notice.
+    const expected=[['張蔡美',85391,true],['吳漢奇',3364,false],['魏秀珍',45941,false]][x.number-1];
+    if(g.legal_district!=='新竹市'||g.ballot!=='regional'||g.votes.length!==3||
+       h.sources?.chronicle_870?.sha256!=='1121d5bf0a5f38af51a27fec51d9037be1fb8438fe84a56ed18bfadc9e4810f6'||
+       v.sourceKey!=='chronicle_870'||v.printedPage!==870||!expected||
+       v.name!==expected[0]||v.votes!==expected[1]||v.printedElected!==expected[2])throw Error('新竹市志表3-4票表或当选栏不符');
+    if(v.printedElected===false)r.elected=false;
+    r.sourceStatus='《续修新竹市志》第870页表3-4逐人核对得票与当选栏，正式推荐另核'}else {if(v.printedElected!==null)throw Error('新竹市地方票不得确认全区当选');note(r,'市志地方票核实性别；不推断全区当选')}
    r.chronicleRecommendationAsPrinted=x.results_recommendation_as_printed??null;
   }
  }

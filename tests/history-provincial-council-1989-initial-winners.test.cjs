@@ -7,7 +7,7 @@ test('1989 provincial initial winners exact notice replay preserves all raw vote
  assert.equal(old.length,157);assert.equal(next.length,157);
  assert.equal(old.filter(x=>x.gender!=null).length,44);assert.equal(next.filter(x=>x.gender!=null).length,99);
  assert.equal(old.filter(x=>x.elected===true).length,7);assert.equal(next.filter(x=>x.elected===true).length,76);
- assert.equal(old.filter(x=>x.elected===false).length,6);assert.equal(next.filter(x=>x.elected===false).length,6);
+ assert.equal(old.filter(x=>x.elected===false).length,8);assert.equal(next.filter(x=>x.elected===false).length,8);
  next.forEach((r,i)=>{assert.deepEqual(stable(r),stable(old[i]));if(r.elected!==true)assert.deepEqual(r,old[i]);});
  const blocked=next.find(x=>x.name==='曾華德'||x.name==='曾华德');assert.ok(blocked);assert.notEqual(blocked.elected,true);assert.equal(blocked.votes,20575);
  const held=raw.localResearch.initialWinnerNotice.rows.filter(x=>!x.accepted);assert.equal(held.length,1);assert.equal(held[0].votes,20567);
