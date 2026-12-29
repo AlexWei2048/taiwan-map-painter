@@ -65,6 +65,15 @@ try{
     await page.locator('#categoryHistory').click();
     await waitHistory(page,2026);
    });
+   // The compact mobile filter opens on demand; keep this user interaction
+   // outside the historical loading measurements, and verify the collapsed default.
+   if(viewport.width===390){
+    const scope=page.locator('#compactScope'),county=page.locator('#historyCounty');
+    if(!await scope.isVisible()||await scope.getAttribute('aria-expanded')!=='false'||await county.isVisible())throw Error('mobile historical scope must start collapsed');
+    await scope.click();
+    await county.waitFor({state:'visible'});
+    if(await scope.getAttribute('aria-expanded')!=='true')throw Error('mobile historical scope did not expand');
+   }
    await page.locator('#historyCounty').selectOption('高雄市');
    metrics.ms.cold2018=await measured(page,async()=>{
     await page.locator('#historyYear').selectOption('2018');await waitHistory(page,2018);
