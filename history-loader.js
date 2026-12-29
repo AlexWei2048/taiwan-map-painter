@@ -271,6 +271,9 @@
  versions['history-village-core.js']+='-chiayi2008-county-glyph4-v1';versions['history-villages.js']+='-chiayi2008-county-glyph4-v1';
  versions['history-village-core.js']+='-chiayi0405-county-glyph4-v1';versions['history-villages.js']+='-chiayi0405-county-glyph4-v1';
  versions['history-village-core.js']+='-yuanlin-dafeng-v1';versions['history-villages.js']+='-yuanlin-dafeng-v1';
+ versions['history-coverage.js']+='-mayor1989-eight-nominations-v1';versions['history-early-mayor-map.js']+='-mayor1989-eight-nominations-v1';
+ versions['history-coverage.js']+='-hualien2026-township-original-source-v1';
+ versions['history-village-core.js']+='-yuanlin2008-dafeng-v1';versions['history-villages.js']+='-yuanlin2008-dafeng-v1';
  for(const file of ['history-villages.js','history-early-workspace.js','history-trends-ui.js','history-workspace.js','history-observation-ui.js','history-observation-core.js','history-2022.js'])versions[file]='20261229-atlas-'+versions[file];
  versions['history-trends-ui.js']+='-tooltip-pin1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "office": "mayor",
+  "year": 1989,
+  "nature": "regular",
+  "date": "1989-12-02",
+  "checked": "2026-12-29",
+  "study": {
+    "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+    "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+    "author": "何金銘",
+    "title": "候選人勝選因素分析模型初探：第十一屆縣市長選舉的個案研究",
+    "definitionPage": 123,
+    "definition": "印117–123：表1提名一列的空格由作者明确界定为自行参选。仅逐行使用该表列定义，不适用于公报、市志或其他空栏，也不采用研究模型的二分法。"
+  },
+  "press": {
+    "type": "contemporary-press-CNA-scan",
+    "published": "1989-12-04",
+    "dispatch": "1989-12-03",
+    "paper": "建國日報",
+    "page": 7,
+    "location": "〈本屆縣市長當選人簡介〉（中央社台北三日電，县长及市长部分），三人逐项明确推荐政党；同版结果报道列得票。",
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891204_07.jpg",
+    "sha256": "fff4c427ead0c8ad10917b7d7db5dc9a6c98d8310eda9e6f0a17d3f9188b1011"
+  },
+  "officialWinnerSource": {
+    "path": "sources/history-expansion/mayor-1989-provincial-winners-p411.json",
+    "url": "https://web.cec.gov.tw/api/file/6eec22c6-99c4-482b-94b5-7ee51e52cd41.pdf",
+    "catalog": "https://web.cec.gov.tw/tpcec/article/16539",
+    "announcement_date": "1989-12-09",
+    "printed_page": 411,
+    "pdf_page": 1,
+    "sha256": "992d741ed229789225bd34a0a953533d88f28658e05b1317810725e03432fca8",
+    "partial_edition": true
+  },
+  "keelungWinnerSource": {
+    "path": "sources/history-expansion/mayor-1989-final-three-winner-evidence.json",
+    "kind": "municipal-chronicle-election-result",
+    "publisher": "基隆市政府／國家圖書館臺灣記憶",
+    "title": "重修基隆市志・卷首大事記",
+    "url": "https://tm.ncl.edu.tw/article?u=017_085_0000835774",
+    "locator": "1989-12-02，大事記條目017_085_0000835774；市長候選人當選及得票",
+    "snapshot_sha256": "9f2b2e7fe8cd23c954defd77ab8ec56d9d258d09f600af4fbf23a1d20198ad71"
+  },
+  "columns": [
+    "county",
+    "printed_page",
+    "number",
+    "name",
+    "votes",
+    "gender",
+    "nomination_code",
+    "recommended_party"
+  ],
+  "rows": [
+    [
+      "雲林縣",
+      119,
+      4,
+      "廖泉裕",
+      207327,
+      "男",
+      "國提",
+      "中國國民黨"
+    ],
+    [
+      "嘉義縣",
+      120,
+      3,
+      "陳適庸",
+      107880,
+      "男",
+      "國提",
+      "中國國民黨"
+    ],
+    [
+      "基隆市",
+      121,
+      3,
+      "林水木",
+      88338,
+      "男",
+      "國提",
+      "中國國民黨"
+    ]
+  ],
+  "scope": "仅三个当选人的推荐验证。云林、嘉义县核对省选委会原印411；基隆核对市府所编重修基隆市志1989年12月2日条目所列当选人与88,338票。三人均有同届中央社明确中国国民党推荐，且研究表1印119、120、121页明确國提，印123解释此代码。既有录值保持，不计新增票数、党字段、候选人或任务；不扩大至其他候选人。台东、原台中市、原台南市、嘉义市已有推荐身份佐证但缺独立正式逐人票数原件，本批不变；花莲报准与推荐语义冲突继续保留。"
+}
