@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "6eaa28482fe68f60487c412af88aa020a35f931e",
+  "revision": "2bd8ca2815fd92ab06f82c19a7f40f62aa1ca51d",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5385,
+  "taskCount": 5383,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3651,
+    "P3": 3649,
     "P4": 744
   },
   "byYear": {
-    "1989": 620,
+    "1989": 618,
     "1990": 250,
     "1991": 259,
     "1992": 115,
@@ -47,14 +47,14 @@
     "council": 1709,
     "township": 818,
     "national-assembly": 457,
-    "mayor": 654,
+    "mayor": 652,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4067,
+    "unverified": 4065,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -31134,30 +31134,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "087b415cc964f3764cb0e755",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0ec23ac2b497c905be1ef907",
       "year": 1989,
       "office": "mayor",
@@ -31714,30 +31690,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "691247e0c563f43602c4f193",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
