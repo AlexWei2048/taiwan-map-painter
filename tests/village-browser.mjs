@@ -1,5 +1,6 @@
 import {test,before,after} from 'node:test';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {mkdir,readFile} from 'node:fs/promises';
 import {chromium} from 'playwright';
 let browser;const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
@@ -1518,9 +1519,29 @@ test('2005 four office newly displayable reference maps render original vote pop
  for(const [office,year,ballot] of [['mayor',2006,'regional'],['council',2006,'regional'],['township',2005,'regional'],['national-assembly',2005,'party']]){
   const file=Object.keys(proof.files).find(p=>p.includes('2005-'+office+'-')&&p.endsWith('/10001.json')),x=proof.files[file],d=JSON.parse(await readFile(file,'utf8')),u=d.units.find(u=>x.newlyDisplayableIds.includes(u.id)&&u.statistics.valid_votes>0);assert.ok(u);
   const target='#/history/'+office+'/'+year+'/'+encodeURIComponent(d.county)+'?level=village&villageBallot='+ballot,p=await page(t,target);
-  const gained=office==='township'?4:office==='mayor'||office==='national-assembly'||office==='council'?3:0;if(office==='township')assert.deepEqual(x.afterRuntime,{strict:389,displayOnly:466,total:855});if(office==='mayor')assert.deepEqual(x.afterRuntime,{strict:706,displayOnly:156,total:862});if(office==='national-assembly')assert.deepEqual(x.afterRuntime,{strict:482,displayOnly:367,total:849});await p.waitForFunction(n=>HistoryVillages.getData()?.matches?.size===n&&HistoryVillages.getData()?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005),x.afterRuntime.strict+gained);
+  const gained=office==='township'?4:office==='mayor'||office==='national-assembly'||office==='council'?3:0;if(office==='township')assert.deepEqual(x.afterRuntime,{strict:389,displayOnly:466,total:855});if(office==='mayor')assert.deepEqual(x.afterRuntime,{strict:706,displayOnly:156,total:862});if(office==='national-assembly')assert.deepEqual(x.afterRuntime,{strict:482,displayOnly:367,total:849});
+  let transferred=0,banqiao=null;
+  if(office==='council'){
+   assert.deepEqual(x.afterRuntime,{strict:706,displayOnly:156,total:862});
+   const path='reports/research-handoffs/20261229-2005-banqiao-council125/proof.json',raw=await readFile(path,'utf8'),sha=text=>createHash('sha256').update(text).digest('hex');
+   assert.equal(sha(raw),'c3e8927b10094332c5e8a2eab3e239bf1e7f9f96d25856ae17ecb43885803176');
+   banqiao=JSON.parse(raw);const prior={...d},marker=prior.banqiao2005DisplayReference;delete prior.banqiao2005DisplayReference;
+   assert.equal(sha(JSON.stringify(prior)+'\n'),'27a6676fa6c18af631a223b1cc270c9a023f933c45ce5a70d53bd226580e2876');
+   assert.equal(marker.proofFile,path);assert.equal(marker.proofSHA256,sha(raw));assert.deepEqual(marker.unitCodes,banqiao.unitCodes);
+   assert.deepEqual([banqiao.year,banqiao.office,banqiao.ballot,banqiao.countyCode,banqiao.townCode,banqiao.exactElectionDayBoundary],[2005,'council','regional','10001','10001010',false]);
+   assert.deepEqual(banqiao.oldRuntime,{matched:709,groups:0,locations:156});assert.deepEqual(banqiao.expectedRuntime,{matched:834,groups:0,locations:31});
+   assert.equal(banqiao.rows.length,125);assert.equal(new Set(banqiao.rows.map(r=>r.id)).size,125);assert.equal(Object.keys(banqiao.unitCodes).length,125);
+   for(const r of banqiao.rows){const source=d.units.find(a=>a.id===r.id);assert.ok(source);assert.equal(source.townCode,'10001010');assert.equal(source.nameOfficial,r.name);assert.equal(source.sourceCode,null);assert.equal(source.boundaryStatus,'missing');assert.equal(marker.unitCodes[r.id],r.mapId);assert.deepEqual(source.votes,r.votes);assert.deepEqual(source.statistics,r.statistics)}
+   transferred=125;
+  }
+  await p.waitForFunction(n=>HistoryVillages.getData()?.matches?.size===n&&HistoryVillages.getData()?.shards?.some(s=>s.countyCode==='10001'&&s.year===2005),x.afterRuntime.strict+gained+transferred);
   const actual=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.matches.size,d.displayOnly.size,document.querySelectorAll('#villageMap path[data-unit]').length]});
-  assert.deepEqual(actual,[x.afterRuntime.strict+gained,x.afterRuntime.displayOnly,x.afterRuntime.total+gained]);assert.equal(await p.locator('#villageMap path[data-location-only=true]').count(),x.afterRuntime.displayOnly);if(office==='township')await assertWestNorth2005TaipeiBrowser(p,d);if(office==='mayor')await assertWestNorth2005MayorTaipeiBrowser(p,d);if(office==='national-assembly')await assertWestNorth2005AssemblyTaipeiBrowser(p,d);
+  assert.deepEqual(actual,[x.afterRuntime.strict+gained+transferred,x.afterRuntime.displayOnly-transferred,x.afterRuntime.total+gained]);assert.equal(await p.locator('#villageMap path[data-location-only=true]').count(),x.afterRuntime.displayOnly-transferred);
+  if(banqiao){
+   const actualRows=await p.evaluate(rows=>{const d=HistoryVillages.getData(),paths=new Map;for(const el of document.querySelectorAll('#villageMap path[data-unit]')){const id=el.dataset.unit;if(!paths.has(id))paths.set(id,[]);paths.get(id).push(el)}return rows.map(r=>{const m=d.matches.get(r.id),el=paths.get(r.id)?.[0];return [r.id,m?.id,m?.nameOfficial,m?.sourceReportingKey,m?.exactElectionDayBoundary,m?.geoOriginalId,!d.displayOnly.has(r.id),!d.combined.has(r.id),paths.get(r.id)?.length??0,el?.dataset.locationOnly!=='true',!!el?.getAttribute('fill')&&!['none','transparent'].includes(el.getAttribute('fill'))]})},banqiao.rows);
+   assert.deepEqual(actualRows,banqiao.rows.map(r=>[r.id,r.mapId,r.name,r.id,false,r.geoOriginalId,true,true,1,true,true]));
+   for(const h of banqiao.held)assert.equal(await p.evaluate(id=>HistoryVillages.getData().matches.has(id),h.id),false);
+  }if(office==='township')await assertWestNorth2005TaipeiBrowser(p,d);if(office==='mayor')await assertWestNorth2005MayorTaipeiBrowser(p,d);if(office==='national-assembly')await assertWestNorth2005AssemblyTaipeiBrowser(p,d);
   await p.selectOption('#villageTownFilter',u.townCode);const shape=p.locator('#villageMap path[data-unit="'+u.id+'"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
   assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of u.votes)assert.ok(detail.includes(String(v[1])));await p.close();
  }
