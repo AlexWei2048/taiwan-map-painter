@@ -280,6 +280,7 @@
  versions['history-early-seat-map.js']+='-provincial-kh-hc89-v1';
  versions['history-village-core.js']+='-yuanlin2009-dafeng-v1';
  versions['history-villages.js']+='-yuanlin2009-dafeng-v1';
+ versions['history-coverage.js']+='-hc-tc-rolls89-v1';
  versions['history-coverage.js']+='-miaoli2026-township-original-source-v1';
  versions['history-coverage.js']+='-yilan1998-incumbency-note-v1-hsinchu2026-township-original-source-v1-changhua2026-township-original-source-v1-pingtung2026-township-original-source-v1';
  versions['history-village-core.js']+='-miaoli2012-toufen-three-v1-hsinchu-city2012-north-group-v1';
