@@ -67,7 +67,10 @@ body:has(#manualBrushTools[hidden]) .canvas-edit-tools #eraser,body.history-mode
 </style><style>
 #compactScope,.appearance-toggle{display:none}
 body.history-mode .appearance-toggle{display:inline-flex}
-body.history-mode .settings-panel.appearance-closed>:not(.section-label){display:none!important}
+body.history-mode:not(.village-history-mode) .settings-panel.appearance-closed #mapAdvancedAppearance{display:none!important}
+body.village-history-mode .appearance-toggle{display:none}
+.appearance-toggle{float:right}
+body.history-mode .appearance-toggle::before{content:'边界设置 · '}
 #historyNatureBox:has(#historyNature:disabled){display:none!important}
 #historyControls input[type=search],.village-actions input[type=number],#compactScope{color:#224e43;border:1px solid #b6cec3;background:white;border-radius:9px;padding:9px;max-width:100%;box-sizing:border-box}
 #historyControls input[type=search]{width:100%;margin-bottom:6px}
@@ -84,7 +87,7 @@ body.history-mode .settings-panel.appearance-closed>:not(.section-label){display
 body.analysis-mode[data-observation-tab="trends"] #historyControls.national-trends :is(#historyYear,label[for=historyYear],#historyReferenceYearHelp){display:none!important}
 #historyControls:has(#historyYear option:only-child) #historyYear{appearance:none;background-image:none;pointer-events:none}
 #historyExportCsv:disabled+#historyExportExcel{display:none}
-.history-candidate-table :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
+.history-candidate-table:not(.village-grouped-table) :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
 .history-candidate-table tr:has([data-elected=true]){font-weight:650}
 @media(max-width:760px){
  body:has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}

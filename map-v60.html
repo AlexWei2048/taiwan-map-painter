@@ -3,7 +3,10 @@
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#147d68" name="theme-color"/><meta content="岛屿调色盘是一个免费的、面向中国大陆及其他简体中文用户的台湾地区选举可视化工具，主要服务于相关研究者及爱好者，提供交互式地图填色、历届选举数据查询与可视化等功能，致力于让选举数据的获取、分析与呈现更加便捷、直观。" name="description"/><title>岛屿调色盘</title><link rel="icon" type="image/webp" sizes="160x160" href="assets/island-palette-logo.webp?v=20261103"/><link href="style.css?v=20261212-release3" rel="stylesheet"/><link rel="preload" as="fetch" href="assets/map-base.json?v=20261031-split-v25" fetchpriority="high" crossorigin="anonymous"/><style>
 #compactScope,.appearance-toggle{display:none}
 body.history-mode .appearance-toggle{display:inline-flex}
-body.history-mode .settings-panel.appearance-closed>:not(.section-label){display:none!important}
+body.history-mode:not(.village-history-mode) .settings-panel.appearance-closed #mapAdvancedAppearance{display:none!important}
+body.village-history-mode .appearance-toggle{display:none}
+.appearance-toggle{float:right}
+body.history-mode .appearance-toggle::before{content:'边界设置 · '}
 #historyNatureBox:has(#historyNature:disabled){display:none!important}
 #historyControls input[type=search],.village-actions input[type=number],#compactScope{color:#224e43;border:1px solid #b6cec3;background:white;border-radius:9px;padding:9px;max-width:100%;box-sizing:border-box}
 #historyControls input[type=search]{width:100%;margin-bottom:6px}
@@ -20,7 +23,7 @@ body.history-mode .settings-panel.appearance-closed>:not(.section-label){display
 body.analysis-mode[data-observation-tab="trends"] #historyControls.national-trends :is(#historyYear,label[for=historyYear],#historyReferenceYearHelp){display:none!important}
 #historyControls:has(#historyYear option:only-child) #historyYear{appearance:none;background-image:none;pointer-events:none}
 #historyExportCsv:disabled+#historyExportExcel{display:none}
-.history-candidate-table :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
+.history-candidate-table:not(.village-grouped-table) :is(td,th):is(.numeric,.number,.votes,.share){text-align:right}
 .history-candidate-table tr:has([data-elected=true]){font-weight:650}
 @media(max-width:760px){
  body:has(#historyControls:not([hidden])) #compactScope{display:block;width:100%;min-height:44px;text-align:left;font-weight:600}

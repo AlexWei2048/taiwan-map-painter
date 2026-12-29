@@ -4,7 +4,7 @@ import {mkdir,readFile} from 'node:fs/promises';
 import {chromium} from 'playwright';
 let browser;const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
 before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});await mkdir('artifacts/village-browser',{recursive:true})});after(async()=>browser?.close());
-async function page(t,route,viewport){const c=await browser.newContext({viewport:viewport||{width:1440,height:1000}});t.after(()=>c.close());await c.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));t.after(()=>assert.deepEqual(errors,[]));await p.goto(base+route);await p.locator('#villageResultsSection').waitFor({timeout:30000});return p}
+async function page(t,route,viewport){const c=await browser.newContext({viewport:viewport||{width:1440,height:1000}});t.after(()=>c.close());await c.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));t.after(()=>assert.deepEqual(errors,[]));await p.goto(base+route);await p.locator('#villageResultsSection').waitFor({timeout:30000});if(await p.locator('#compactScope[aria-expanded=false]').isVisible()){assert.equal(await p.locator('#historyControls').isVisible(),false);await p.locator('#compactScope').click()}return p}
 const route=(office,year,county='',ballot='regional')=>'#/history/'+office+'/'+year+(county?'/'+encodeURIComponent(county):'')+'?level=village'+(['council','legislative'].includes(office)&&ballot?'&villageBallot='+ballot:'');
 test('Village map presentation keeps methodology out of the workspace and export by default',{timeout:120000},async t=>{
  for(const [url,viewport] of [[route('council',2026,'高雄市','all'),{width:1440,height:900}],[route('president',2004,'台北县'),{width:390,height:844}]]){
@@ -54,7 +54,7 @@ test('Village sidebar filters and centered candidate results use one active tab'
  await p.selectOption('#villageTownFilter','63000010');
  await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
  assert.equal(await p.locator('#villageBasis').count(),0);
- await p.setViewportSize({width:390,height:844});await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+ await p.setViewportSize({width:390,height:844});await p.locator('#compactScope').click();await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
  await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);assert.equal(await p.locator('#historyAdvancedSettings summary').count(),0);
 });
 test('Village offshore combined units remain unsplit, and missing ballots never show a fabricated map',{timeout:90000},async t=>{
@@ -85,7 +85,7 @@ test('Village 2022 mayor rerun keeps December polling date, explicit station sou
  const p=await page(t,route('mayor',2022,'嘉义市'));
  assert.match(await p.locator('#villageCoverage').textContent(),/84 个单村里/);
  const unit=await p.locator('#villageFilter option').nth(1).getAttribute('value');
- await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length===22);await p.selectOption('#villageFilter',unit);
+ await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length===22);await p.getByRole('searchbox',{name:'搜索村里选项'}).fill('嘉义市');await p.selectOption('#villageFilter',unit);
  await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail').innerText(),/2022-12-18/);assert.match(await p.locator('#villageDetail').innerText(),/原件未列，待核/);assert.match(await p.locator('#villageDetail a').getAttribute('href'),/prof.csv$/);
  const download=p.waitForEvent('download');await p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click();const d=await download;await d.saveAs('artifacts/village-browser/chiayi-rerun.csv');const text=await readFile('artifacts/village-browser/chiayi-rerun.csv','utf8');assert.match(text,/选举日期/);assert.match(text,/2022-12-18/);assert.doesNotMatch(text,/2022-11-26/);
  await p.screenshot({path:'artifacts/village-browser/chiayi-rerun.png',fullPage:true});
@@ -545,6 +545,7 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
  assert.deepEqual(await p.locator('#historyCounty option:checked,#villageRangeControls option:checked').allTextContents(),['所有县市','所有乡镇市区','所有村里']);
  assert.equal(await p.locator('#historyTownFocusBox').isVisible(),false);
  const u=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.county==='台北市'&&u.town==='信义区'));
+ await p.getByRole('searchbox',{name:'搜索村里选项'}).fill('台北市信义区');
  await p.selectOption('#villageFilter',u.id);
  await p.locator('#villageFilter').waitFor();
  assert.deepEqual(await values(),[u.county,u.townCode,u.id]);
@@ -672,7 +673,7 @@ test('Village 2026 administrative warning follows the split township only', {tim
  const p=await page(t,route('mayor',2026,'宜兰县'));
  for(const town of ['员山乡','三星乡']){
   const id=await p.evaluate(town=>HistoryVillages.getData().units.find(u=>u.name==='员山村'&&u.town===town).id,town);
-  await p.selectOption('#villageFilter',id);
+  await p.getByRole('searchbox',{name:'搜索村里选项'}).fill(town+'员山村');await p.selectOption('#villageFilter',id);
   await p.locator('#villageDetail table').first().waitFor();
   assert.equal((await p.locator('#villageDetail').innerText()).includes('2026-03-01 区划调整'),town==='员山乡');
   await p.selectOption('#villageFilter','');

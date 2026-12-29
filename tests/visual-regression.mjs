@@ -63,6 +63,7 @@ async function capture(base,scenario,suffix){
   }else if(scenario.kind==='early'){
    await page.locator('#categoryHistory').click();
    await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.routeReady(window.History2022View.routeSelection())&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
+   if(await page.locator('#compactScope[aria-expanded=false]').isVisible())await page.locator('#compactScope').click();
    await page.locator('#historyOffice').selectOption(scenario.office);
    await page.waitForFunction(y=>[...document.querySelector('#historyYear').options].some(o=>Number(o.value)===y),scenario.year,{timeout:60000});
    await page.locator('#historyYear').selectOption(String(scenario.year));
@@ -71,12 +72,14 @@ async function capture(base,scenario,suffix){
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
    await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.routeReady(window.History2022View.routeSelection())&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
+   if(await page.locator('#compactScope[aria-expanded=false]').isVisible())await page.locator('#compactScope').click();
    await page.locator('#historyOffice').selectOption(scenario.office||'legislative');
    await page.locator('#historyYear').selectOption(String(scenario.year));
    await page.waitForFunction(({year,office})=>typeof History2022View!=='undefined'&&
     History2022View.office()===(office||'legislative')&&History2022View.snapshot()?.year===year,
     scenario,{timeout:60000});
    if(scenario.county)await page.locator('#historyCounty').selectOption(scenario.county);
+   if(await page.locator('#compactScope[aria-expanded=true]').isVisible())await page.locator('#compactScope').click();
   }
   if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);
   if(scenario.kind!=='early')await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>0

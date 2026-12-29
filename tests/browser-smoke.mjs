@@ -26,6 +26,7 @@ async function pageFor(t,viewport,legacyPrediction=true){
 async function openHistory2022Fixture(page){
  const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'mayor',year:2022,county:'',level:'county',metric:'party',view:'map'}));
  assert.equal(ok,true);
+ if(await page.locator('#compactScope[aria-expanded=false]').isVisible())await page.locator('#compactScope').click();
 }
 async function openHistoryMapSettings(page){
  const fields=page.locator('#historyAdvancedSettings');
@@ -3415,6 +3416,18 @@ test('All archived mayor and council national maps distinguish verified seat plu
 });
 
 
+test('Historical atlas opens the actual early mayor cycle in spectrum without a modern denominator',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await openHistory2022Fixture(page);
+ await page.locator('#historyYear').selectOption('1989');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.ready({office:'mayor',year:1989}));
+ await page.locator('#historyOpenTrends').click();
+ await page.locator('#observationContent h3').filter({hasText:'1989年 · 县市长'}).waitFor({timeout:60000});
+ await page.locator('#observationContent').getByText(/已收录当选人 21 席/).waitFor();
+ await page.locator('#historyViewTrends').click();
+ await page.locator('#trendArchives button').filter({hasText:'1989'}).waitFor();
+ assert.equal(await page.locator('#trendYears input[value="1989"]').count(),0);
+});
 test('Historical trends follow sidebar election, year, scope and metric with matching metric and party-share charts',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);
@@ -3422,7 +3435,8 @@ test('Historical trends follow sidebar election, year, scope and metric with mat
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  await page.locator('#trendCharts svg').first().waitFor({timeout:60000});
  assert.equal(await page.locator('#historyTrendsPanel').isVisible(),true);
- assert.equal(await page.locator('#trendCharts .trend-card svg').count(),2);
+ assert.equal(await page.locator('#trendCharts .trend-card svg').count(),3);
+ assert.equal(await page.locator('#trendCharts .trend-card svg[aria-label*="政党得票数趋势"]').count(),1);
  assert.equal(await page.locator('#trendOffice,#trendCounty,#trendMetric,#trendBallot').count(),0);
  await page.locator('#historyCounty').selectOption('台北市');
  await page.locator('#trendSelectNone').click();
@@ -3432,12 +3446,13 @@ test('Historical trends follow sidebar election, year, scope and metric with mat
  assert.match(await page.locator('#trendScope').textContent(),/台北市/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  await page.locator('#trendCharts .trend-card svg[data-trend-line-chart][aria-label*="得票率"]').first().waitFor();
- assert.equal(await page.locator('#trendCharts .trend-card svg').count(),2);
+ assert.equal(await page.locator('#trendCharts .trend-card svg').count(),3);
+ assert.equal(await page.locator('#trendCharts .trend-card svg[aria-label*="政党得票数趋势"]').count(),1);
  assert.doesNotMatch(await page.locator('#trendCharts').textContent(),/投票率与有效率|候选人与当选人结构/);
  const graph=page.locator('#trendCharts .trend-card svg').first();
  assert.ok(await graph.locator('circle[role="button"]').count()>0);
  const csvDownload=page.waitForEvent('download');await page.locator('#trendCsv').click();assert.match((await csvDownload).suggestedFilename(),/历史趋势.*csv/);
- const svgDownload=page.waitForEvent('download');await page.locator('#trendCharts .trend-card').first().getByRole('button',{name:'SVG',exact:true}).click();assert.match((await svgDownload).suggestedFilename(),/\.svg$/);
+ const svgDownload=page.waitForEvent('download');await page.locator('#trendCharts .trend-card').first().locator('.chart-download summary').click();await page.locator('#trendCharts .trend-card').first().getByRole('button',{name:'SVG',exact:true}).click();assert.match((await svgDownload).suggestedFilename(),/\.svg$/);
  await page.locator('#historyYear').selectOption('2018');
  await page.waitForFunction(()=>History2022View.snapshot()?.year===2018&&document.querySelector('#trendStatus').textContent.includes('2 届'));
  assert.match(await page.locator('#trendCharts svg[data-trend-line-chart]').first().textContent(),/2022/);
@@ -3521,6 +3536,7 @@ test('Legislative seat trends default to all years and show complete integer par
  const [summaryFile]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'合并导出 SVG',exact:true}).click()]);
  const summarySource=await readFile(await summaryFile.path(),'utf8');
  assert.match(summarySource,/data-seat-ballot="total"/);assert.doesNotMatch(summarySource,/data-seat-ballot="regional"/);
+ await last.locator('.chart-download summary').click();
  const [singleFile]=await Promise.all([page.waitForEvent('download'),last.getByRole('button',{name:'SVG',exact:true}).click()]);
  const singleSource=await readFile(await singleFile.path(),'utf8');
  assert.match(singleSource,/data-seat-ballot="total"/);assert.doesNotMatch(singleSource,/data-seat-ballot="regional"/);
@@ -4216,7 +4232,7 @@ test('All vote-count lines share checkbox legends, integer headroom, zoom, pan, 
  await rateLegend.hover();
  assert.ok((await rate.locator('[data-trend-series]').evaluateAll((ns,name)=>ns.filter(n=>n.dataset.trendSeries!==name).map(n=>n.getAttribute('opacity')),party)).every(v=>v==='.18'));
  await rateLegend.click();assert.equal(await rateLegend.getAttribute('aria-checked'),'false');
- const download=page.waitForEvent('download');await rate.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
+ const download=page.waitForEvent('download');await rate.locator('..').locator('.chart-download summary').click();await rate.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
  const file=await download,source=await readFile(await file.path(),'utf8');
  assert.match(source,/data-trend-checkbox-box/);assert.match(source,/aria-checked="false"/);assert.match(source,/display="none"/);assert.doesNotMatch(source,/opacity="\.18"|stroke-width="2.4"/);
  const rateSeries=rate.locator('[data-trend-series]').filter({has:page.locator('circle')}).last();
@@ -4256,7 +4272,7 @@ test('Observation topic selection is exclusive across inline archive pages and h
  await page.locator('#historyViewTrends').click();assert.deepEqual(await active(),['historyViewTrends']);
 });
 
-test('Historical party archive separates verified votes, seats and absent records',async t=>{const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);await page.locator('#observationPartyOpen').click();assert.equal(await page.locator('#observationPartyOpen').getAttribute('aria-pressed'),'true');await page.locator('#partyArchiveName').fill('中国国民党');await page.locator('#partyArchiveCounty').selectOption('台北市');await page.locator('#partyArchiveForm button[type=submit]').click();await page.locator('#partyArchiveResults table').waitFor({timeout:90000});assert.match(await page.locator('#partyArchiveResults').textContent(),/2022/);await page.locator('#partyArchiveResults svg[data-trend-line-chart]').first().waitFor({timeout:90000});assert.ok(await page.locator('#partyArchiveResults circle[data-trend-value]').count()>0);const dl=page.waitForEvent('download');await page.locator('#partyArchiveResults .trend-card').first().getByRole('button',{name:'SVG',exact:true}).click();const file=await dl;assert.match(file.suggestedFilename(),/\.svg$/);const contents=await (await import('node:fs/promises')).readFile(await file.path(),'utf8');assert.match(contents,/数据来源：台湾地区选举事务主管机构和地方政府公开资料/);assert.match(contents,/制图：岛屿调色盘/);await page.locator('#historyViewTrends').click();await page.waitForFunction(()=>document.querySelector('#observationPartyOpen').getAttribute('aria-pressed')==='false');assert.equal(await page.locator('#observationPartyOpen').getAttribute('aria-pressed'),'false')});
+test('Historical party archive separates verified votes, seats and absent records',async t=>{const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);await page.locator('#observationPartyOpen').click();assert.equal(await page.locator('#observationPartyOpen').getAttribute('aria-pressed'),'true');await page.locator('#partyArchiveName').fill('中国国民党');await page.locator('#partyArchiveCounty').selectOption('台北市');await page.locator('#partyArchiveForm button[type=submit]').click();await page.locator('#partyArchiveResults table').waitFor({timeout:90000});assert.match(await page.locator('#partyArchiveResults').textContent(),/2022/);await page.locator('#partyArchiveResults svg[data-trend-line-chart]').first().waitFor({timeout:90000});assert.ok(await page.locator('#partyArchiveResults circle[data-trend-value]').count()>0);const dl=page.waitForEvent('download');await page.locator('#partyArchiveResults .trend-card').first().locator('.chart-download summary').click();await page.locator('#partyArchiveResults .trend-card').first().getByRole('button',{name:'SVG',exact:true}).click();const file=await dl;assert.match(file.suggestedFilename(),/\.svg$/);const contents=await (await import('node:fs/promises')).readFile(await file.path(),'utf8');assert.match(contents,/数据来源：台湾地区选举事务主管机构和地方政府公开资料/);assert.match(contents,/制图：岛屿调色盘/);await page.locator('#historyViewTrends').click();await page.waitForFunction(()=>document.querySelector('#observationPartyOpen').getAttribute('aria-pressed')==='false');assert.equal(await page.locator('#observationPartyOpen').getAttribute('aria-pressed'),'false')});
 
 test('Mobile history archive retains query selections and keeps inline pages inside the viewport',async t=>{const page=await pageFor(t,{width:390,height:844});await page.locator('#categoryAnalysis').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);await page.locator('#observationPartyOpen').click();await page.locator('#partyArchiveName').fill('中国国民党');await page.locator('#partyArchiveCounty').selectOption('台北市');await page.locator('#partyArchiveOffice').selectOption('council');await page.locator('#historyViewTrends').click();await page.locator('#observationPartyOpen').click();assert.equal(await page.locator('#partyArchiveName').inputValue(),'中国国民党');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'台北市');assert.equal(await page.locator('#partyArchiveOffice').inputValue(),'council');const box=await page.locator('#partyArchiveDialog').boundingBox();assert.ok(box.x>=0&&box.x+box.width<=391);await page.locator('#partyArchiveForm button[type=submit]').click();await page.locator('#partyArchiveResults table').waitFor({timeout:90000});await page.locator('#partyArchiveName').fill('民主进步党');assert.equal(await page.locator('#partyArchiveResults table').count(),0);assert.match(await page.locator('#partyArchiveStatus').textContent(),/查询条件已更新/);});
 
@@ -4750,7 +4766,7 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'governor',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),true);assert.equal(await page.locator('#historyNature').isDisabled(),true);assert.equal(await page.locator('#historyNature').inputValue(),'regular');
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);assert.equal(await page.locator('#historyNature').isDisabled(),true);assert.equal(await page.locator('#historyNature').inputValue(),'regular');
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().contests.length),1);
  assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长.* · 台湾省 · /);
@@ -5363,7 +5379,7 @@ test('Local party legends retain historical winners, use familiar aliases and le
  await seats.screenshot({path:'artifacts/browser-regression/local-taipei-seats.png'});
  await votes.screenshot({path:'artifacts/browser-regression/local-taipei-votes.png'});
  const toggle=votes.getByRole('checkbox',{name:'显示 社会民主党 曲线',exact:true});await toggle.click();assert.equal(await toggle.getAttribute('aria-checked'),'false');await toggle.click();
- const download=page.waitForEvent('download');await votes.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
+ const download=page.waitForEvent('download');await votes.locator('..').locator('.chart-download summary').click();await votes.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
  const exported=await readFile(await (await download).path(),'utf8');assert.match(exported,/社会民主党/);assert.match(exported,/台湾团结联盟/);
  await page.evaluate(()=>HistoryTrendsUI.restoreRouteYears('2022'));
  await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.includes('1 届适用'));
@@ -5373,6 +5389,7 @@ test('Local party legends retain historical winners, use familiar aliases and le
  await page.setViewportSize({width:390,height:844});await assertGaps(votes);
  await page.locator('#trendSelectAll').click();
  await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.includes('届适用')&&document.querySelectorAll('#trendCharts svg[aria-label*="政党当选席次趋势"] [data-trend-total]').length>1);
+ if(await page.locator('#compactScope[aria-expanded=false]').isVisible())await page.locator('#compactScope').click();
  await page.locator('#historyCounty').selectOption('高雄市');
  await page.waitForFunction(()=>document.querySelectorAll('#trendCharts .trend-scope-card').length>=6);
  for(const graph of await page.locator('#trendCharts .trend-scope-card svg[aria-label*="趋势"]').all())await assertGaps(graph);
@@ -5402,7 +5419,7 @@ test('Vote-share legends include parties reaching five percent without elected s
  assert.ok(Number(await newParty.locator('circle').getAttribute('data-trend-value'))>1);
  const table=page.locator('#trendCharts .history-table-wrap').filter({hasText:'候选人票得票率逐届明细'});
  assert.match(await table.locator('thead').textContent(),/新党/);
- const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
+ const download=page.waitForEvent('download');await chart.locator('..').locator('.chart-download summary').click();await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
  assert.match(await readFile(await (await download).path(),'utf8'),/新党/);
 });
 
@@ -5429,7 +5446,7 @@ test('Candidate hover cards use formal ballot affiliation and preserve independe
  const mobile=await tip.boundingBox();assert.ok(mobile.x>=11&&mobile.x+mobile.width<=379&&mobile.y>=11&&mobile.y+mobile.height<=833);
  await page.screenshot({path:'artifacts/browser-regression/candidate-card-mobile.png'});
  await tip.getByRole('button',{name:'关闭候选人明细'}).click();
- const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();const svg=await readFile(await (await download).path(),'utf8');assert.doesNotMatch(svg,/historyTrendTooltip|trend-tooltip-candidate/);
+ const download=page.waitForEvent('download');await chart.locator('..').locator('.chart-download summary').click();await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();const svg=await readFile(await (await download).path(),'utf8');assert.doesNotMatch(svg,/historyTrendTooltip|trend-tooltip-candidate/);
  assert.ok(await chart.locator('[data-trend-series="无党籍"]').count());
 });
 
@@ -6154,6 +6171,7 @@ test('Archive geographic maps share a compact frame and prefer full township nam
    return {width:z.x-a.x,height:z.y-a.y,frameWidth:r.width,frameHeight:r.height,geometry:svg.getAttribute('viewBox'),names:labels.filter(n=>!n.hasAttribute('data-number-key')).length,ids:new Set([...labels.map(n=>n.dataset.label),...indexed]).size,official:layer.querySelectorAll('path[data-region]').length,legend:document.querySelectorAll('#legend').length,legendDocked:!!document.querySelector('#mapRailLegend>#legend'),overflow:document.documentElement.scrollWidth>innerWidth+1};
   });
   const county=await measure();assert.ok(county.legendDocked&&county.legend===1&&!county.overflow);
+  if(await p.locator('#compactScope[aria-expanded=false]').isVisible())await p.locator('#compactScope').click();
   await p.locator('#historyScale').selectOption('town');
   await p.waitForFunction(()=>window.History2022View?.routeSelection().level==='town'&&document.querySelectorAll('#regions path[data-region]').length===38);
   const town=await measure();assert.ok(Math.abs(county.height-town.height)<2&&Math.abs(county.width-town.width)<2,'Same geographic outline should retain its fitted size');

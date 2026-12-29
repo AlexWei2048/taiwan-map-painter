@@ -61,35 +61,16 @@
  toggle.id='compactScope';toggle.type='button';toggle.setAttribute('aria-controls','historyControls');
  filters.before(toggle);
  $c('historyAdvancedSettings')?.after($c('historyResetFilters'));
- const about=$c('siteAbout');
- if(about){
+ const intro=$c('siteAbout')?.querySelector('.site-about-description');
+ if(intro){
   const disclosure=document.createElement('details'),summary=document.createElement('summary');
-  summary.textContent='关于本站';disclosure.className='spectrum-fold';
-  about.before(disclosure);disclosure.append(summary,about);
-  $c('aboutSiteTitle').hidden=true;
+  summary.textContent='网站介绍';intro.before(disclosure);disclosure.append(summary,intro);
  }
- function compact(open){
-  document.body.classList.toggle('scope-expanded',open);
-  toggle.setAttribute('aria-expanded',String(open));
-  const national=group==='analysis'&&window.HistoryObservation?.tab()==='trends'&&!$c('historyCounty')?.value&&$c('historyScale')?.value==='county';
-  filters.classList.toggle('national-trends',national);
-  const values=['historyYear','historyOffice','historyCounty','historyScale'].map(id=>$c(id)?.selectedOptions[0]?.textContent);
-  if(national)values.shift();
-  toggle.textContent=(open?'收起筛选':'筛选')+' · '+values.filter(Boolean).join(' · ');
- }
- compact(false);
- toggle.onclick=()=>compact(!document.body.classList.contains('scope-expanded'));
- filters.addEventListener('change',()=>requestAnimationFrame(()=>compact(document.body.classList.contains('scope-expanded'))));
- const refreshScope=()=>compact(document.body.classList.contains('scope-expanded'));
- for(const id of ['historyYear','historyOffice','historyCounty','historyScale'])new MutationObserver(refreshScope).observe($c(id),{childList:true});
- window.addEventListener('site-route-change',refreshScope);
- $c('mobileSettingsJump')?.addEventListener('click',()=>{if(group!=='future')compact(true)});
- for(const id of ['mobileMapJump','mobileResultsJump'])$c(id)?.addEventListener('click',()=>compact(false),true);
  const appearance=document.querySelector('.settings-panel .section-label');
  if(appearance){
   const button=document.createElement('button');button.type='button';button.className='button quiet appearance-toggle';
   const set=open=>{appearance.parentElement.classList.toggle('appearance-closed',!open);button.textContent=open?'收起':'展开';button.setAttribute('aria-expanded',String(open))};
-  set(false);button.onclick=()=>set(button.getAttribute('aria-expanded')!=='true');appearance.append(button);
+  set(false);button.onclick=()=>set(button.getAttribute('aria-expanded')!=='true');appearance.after(button);
  }
  window.addEventListener('site-route-commit',refreshScope);
  function selectFuture(){navigation++;transitioning=0;select('future')}

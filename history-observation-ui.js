@@ -823,7 +823,7 @@ async function detailOverview(c,side){
    actions.append(button('查看当届图鉴',()=>root.SiteWorkspaceCategories.openHistory(route,()=>true,'history')),button('按县市加入地图对比',()=>{root.HistoryComparePage.addScope(route);choose('compare')}));
    if(o==='mayor'){
     const winners=selected.filter(r=>r.elected===true),counts=new Map();
-    for(const row of winners){const party=row.party||'政党待核';counts.set(party,(counts.get(party)||0)+1)}
+    for(const row of winners){const party=row.listedParty?'政党待核':row.party||'政党待核';counts.set(party,(counts.get(party)||0)+1)}
     if(winners.length)host.append(el('p','已收录当选人 '+winners.length+' 席 · '+[...counts].map(([party,n])=>party+' '+n+' 席').join(' · '),'data-help'));
    }
    host.append(actions);
