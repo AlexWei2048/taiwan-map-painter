@@ -9,7 +9,8 @@ test('1994 Dongshi one named partial winner has derived votes only, original pri
 });
 test('Dongshi partial asset uses independent current version but cumulative council/mayor trend input remains old',()=>{
  const code=fs.readFileSync('history-local.js','utf8');
- a.ok(code.includes("yunlin1994-township-v1-dongshi-single-candidate-v1':(year"));
+ a.ok(code.includes("yunlin1994-township-v1-dongshi-single-candidate-v1-penghu1994-registration-gender-v1':(year"));
  a.ok(JSON.parse(L.trendSummarySourceVersion()).includes('assets/history-local-1994.json?v=20261126-municipal-roster-v73'));
  a.ok(!L.trendSummarySourceVersion().includes('dongshi-single-candidate-v1'));
+ a.ok(!L.trendSummarySourceVersion().includes('penghu1994-registration-gender-v1'));
 });

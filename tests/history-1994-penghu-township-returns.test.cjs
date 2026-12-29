@@ -11,6 +11,28 @@ const electorates=require('../'+electoratePath);
 const qimei=require('../'+qimeiPath);
 const laterYearbookPath='sources/history-expansion/research/1994-penghu-township-yearbook/evidence.json';
 const laterYearbook=require('../'+laterYearbookPath);
+const originPath='sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json';
+const origin=require('../'+originPath);
+const adoption=require('../reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json');
+function previousGenderEvidence(row,district){
+ const proof=adoption.sourceProofs.find(p=>p.id===row.candidacy_id);
+ if(!proof){
+  assert.notEqual(row.gender_source?.source_report,originPath);
+  return row.gender_source;
+ }
+ const record=origin.rows.find(r=>r.id===row.candidacy_id);
+ assert.ok(record?.originChangeSuggested);
+ assert.deepEqual([record.name,record.printedGender,record.adoptedVotesAnchor,record.currentSourceReport],[row.candidate_name_official,row.gender,row.votes,proof.oldEvidence.source_report]);
+ assert.deepEqual([proof.town,proof.officialName,proof.ballot,proof.votes,proof.gender],[district.town,row.candidate_name_official,+row.ballot_number,row.votes,row.gender]);
+ assert.equal(row.gender_source.source_report,originPath);
+ assert.equal(row.gender_source.source_url,origin.source.url);
+ assert.equal(row.gender_source.source_sha256,origin.source.sha256);
+ assert.equal(row.gender_source.method,'contemporaneous_registration_report_crosschecked_with_existing_candidate_identity');
+ assert.deepEqual(row.gender_source,proof.newEvidence);
+ assert.deepEqual(district.candidate_gender_evidence[record.name],proof.newEvidence);
+ assert.deepEqual(row.gender_source.prior_gender_evidence,proof.oldEvidence);
+ return row.gender_source.prior_gender_evidence;
+}
 test('1994 Penghu six contemporary candidate returns preserve original unknowns and verified later turnout',()=>{
  const source=archive.counties.find(c=>c.county==='澎湖縣');
  const contests=asset.contests.filter(c=>c.election_id==='1994-township'&&c.county_name==='澎湖县');
@@ -45,15 +67,16 @@ test('1994 Penghu six contemporary candidate returns preserve original unknowns 
   assert.ok(rows.every(r=>r.party_name_official===null&&r.party_name==='政党资料缺失'));
   assert.ok(rows.every(r=>typeof r.incumbent_at_election==='boolean'));
   for(const r of rows.filter(r=>!r.elected_official)){
+   const prior=previousGenderEvidence(r,district);
    const expected=genderProof.additions.find(x=>x.candidate_id===r.candidacy_id);
    const qimeiMatch=r.candidacy_id===qimei.candidate_id;
    assert.equal(r.gender,'男');
    if(qimeiMatch){
-    assert.equal(r.gender_source.source_report,qimeiPath);
-    assert.equal(r.gender_source.method,'documented_sex_and_election_identity_crosscheck');
+    assert.equal(prior.source_report,qimeiPath);
+    assert.equal(prior.method,'documented_sex_and_election_identity_crosscheck');
     assert.equal(r.votes,280);
    }
-   if(expected){assert.equal(r.gender_source.source_report,'sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json');assert.equal(r.gender_source.name,r.candidate_name_official);assert.equal(r.gender_source.method,'cross_election_explicit_gender_identity_linkage');}
+   if(expected){assert.equal(prior.source_report,'sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json');assert.equal(prior.name,r.candidate_name_official);assert.equal(prior.method,'cross_election_explicit_gender_identity_linkage');}
    const sourceRow=source.districts.find(x=>x.town===d.town).candidates.find(x=>x[1]===r.candidate_name_official);
    assert.equal(sourceRow[3],r.gender);
    const mirror=asset.rows.find(x=>x.type==='township'&&x.county==='澎湖县'&&x.town===c.district_name&&x.number===r.ballot_number);
@@ -73,3 +96,27 @@ test('1994 Penghu six contemporary candidate returns preserve original unknowns 
 });
 
 test('1994 Penghu all 14 candidate genders and incumbency populated',()=>{const rs=asset.candidacies.filter(x=>x.candidacy_id.startsWith('1994-township:澎湖县:'));assert.equal(rs.length,14);assert.ok(rs.every(x=>x.gender==='男'&&typeof x.incumbent_at_election==='boolean'));assert.equal(rs.find(x=>x.candidate_name_official==='許有竹').incumbent_at_election,true);});
+
+
+test('1994 Penghu source upgrades apply only to seven exact registration identities, retain every earlier evidence and reject wrong evidence',()=>{
+ const rows=asset.candidacies.filter(x=>x.candidacy_id.startsWith('1994-township:澎湖县:'));
+ const source=archive.counties.find(c=>c.county==='澎湖縣');
+ const ids=origin.rows.filter(r=>r.originChangeSuggested).map(r=>r.id).sort();
+ assert.equal(ids.length,7);
+ assert.equal(new Set(ids).size,7);
+ assert.deepEqual(adoption.sourceProofs.map(p=>p.id).sort(),ids);
+ assert.deepEqual(rows.filter(r=>r.gender_source?.source_report===originPath).map(r=>r.candidacy_id).sort(),ids);
+ assert.equal(adoption.newFormalValues,0);
+ for(const p of adoption.sourceProofs){
+  const row=rows.find(r=>r.candidacy_id===p.id), district=source.districts.find(d=>d.town===p.town);
+  assert.ok(row);assert.ok(district);
+  assert.deepEqual(previousGenderEvidence(row,district),p.oldEvidence);
+  const tampered=[{...row,candidate_name_official:'错误候选人'},{...row,votes:row.votes+1},{...row,ballot_number:+row.ballot_number+1},{...row,gender:'女'},{...row,gender_source:{...row.gender_source,source_report:p.oldEvidence.source_report}},{...row,gender_source:{...row.gender_source,source_sha256:'0'.repeat(64)}},{...row,gender_source:{...row.gender_source,prior_gender_evidence:{...p.oldEvidence,method:'wrong'}}}];
+  for(const wrong of tampered)assert.throws(()=>previousGenderEvidence(wrong,district));
+  assert.throws(()=>previousGenderEvidence(row,{...district,candidate_gender_evidence:{...district.candidate_gender_evidence,[p.officialName]:p.oldEvidence}}));
+ }
+ for(const row of rows.filter(r=>!ids.includes(r.candidacy_id))){
+  assert.notEqual(row.gender_source?.source_report,originPath);
+ }
+ assert.equal(rows.find(r=>r.candidate_name_official==='鄭英治').gender_source.source_report,'sources/history-expansion/research/1994-penghu-township-registration/evidence.json');
+});
