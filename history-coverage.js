@@ -6438,9 +6438,47 @@ function appendWinnerNomination1989Three(out,p,norm){
  }
  out.all.coverageNotes.push('云林县、嘉义县和基隆市当选人的推荐政党已逐项核实。');
  out.all.verificationReports=[...new Set([...out.all.verificationReports,winnerNomination1989ThreePath])];
- return reviewPage120Rolls(out,p,norm);
+ return reviewAdditionalNominations1989(reviewPage120Rolls(out,p,norm),p,norm);
 }
 // Printed table 1, p.120. Only this study explicitly defines its blank nomination cells (p.123).
+// Table 1 (printed pages 118–122) uses an explicit nomination key on page 123.
+// Omit name disputes, the Chiayi registration conflict and Hualien's 國准.
+function reviewAdditionalNominations1989(out,p,norm){
+ const parties={'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨','工提':'工黨'};
+ const press=new Map([['林柏榕','國提'],['張文英',''],['施治明','國提']]);
+ const groups=[
+  ['桃園縣',118,[[1,'楊良茂',21836,''],[3,'張貴木',237026,'民提']]],
+  ['新竹縣',118,[[2,'傅忠雄',94411,'國提']]],
+  ['臺中縣',119,[[1,'楊嘉猷',237156,'民提']]],
+  ['彰化縣',119,[[1,'施松輝',285842,'國提'],[3,'白忠信',19710,'']]],
+  ['南投縣',119,[[1,'陳啟吉',131444,''],[3,'楊國平',2130,'']]],
+  ['雲林縣',119,[[2,'張清泉',22905,''],[3,'廖大林',89634,'民提']]],
+  ['基隆市',121,[[1,'王拓',66152,'民提'],[2,'金國凱',2454,'']]],
+  ['臺中市',121,[[1,'許榮淑',131924,'民提'],[2,'林柏榕',207959,'國提']]],
+  ['嘉義市',122,[[2,'李宣鋒',634,''],[3,'張文英',57627,''],[4,'呂秀惠',41571,'國提'],[5,'龍宜群',156,''],[6,'周哲宇',369,''],[7,'黃福卿',955,'']]],
+  ['臺南市',122,[[1,'陳森茂',83748,'工提'],[2,'蘇裕夫',25218,''],[3,'施治明',171630,'國提'],[4,'陳進興',21775,'民提']]]
+ ];
+ for(const [county,page,rows] of groups){
+  const entries=out.counties.filter(e=>e.earlyMayor1989?.[0]?.county===county);
+  if(entries.length!==1)continue;
+  const e=entries[0],d=e.earlyMayor1989[0],details=[];
+  if(!out.all.earlyMayor1989.includes(d)||!e.verificationReports.includes(mayor1989StudyPath))continue;
+  for(const [number,name,votes,code] of rows){
+   const matches=d.candidates.filter(x=>x.number===number),x=matches[0],winner=press.has(name);
+   if(matches.length!==1||x.name!==name||x.votes!==votes||x.elected!==winner||!x.secondaryVoteAgreement||
+      x.party!==parties[code]||x.nominationEvidence||(!winner&&x.publishedStudyFields?.elected?.printedPage!==page)||
+      (winner&&press.get(name)!==code))continue;
+   x.nominationEvidence={source:mayor1989StudyPath,studyUrl:p.study.url,studySha256:p.study.sha256,page,definitionPage:123,code,
+    table1Key:[county,number,name,votes,x.party,winner],...(winner?{pressPage:7,pressUrl:p.press.url,pressSha256:p.press.sha256}:{})};
+   details.push([number,norm(name),votes,norm(x.party),code?norm(code):'自行参选']);
+  }
+  if(!details.length)continue;
+  const links=[['何金铭表1第'+page+'页',p.study.url+'#page='+(page-110)],['提名栏定义',p.study.url+'#page=13']];
+  if(details.some(row=>d.candidates.some(x=>x.number===row[0]&&x.elected)))links.push(['中央社当选人简介',p.press.url]);
+  e.centralEarlySections=[...(e.centralEarlySections||[]),{title:'1989年参选身份核对',headers:['号次','姓名','得票','参选身份','研究表提名栏释义'],rows:details,links}];
+ }
+ return out;
+}
 function reviewPage120Rolls(out,p,norm){
  const parties={'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨'};
  for(const [county,rows,press] of [
