@@ -276,7 +276,7 @@
  versions['history-village-core.js']+='-yuanlin2008-dafeng-v1';versions['history-villages.js']+='-yuanlin2008-dafeng-v1';
  for(const file of ['history-villages.js','history-early-workspace.js','history-trends-ui.js','history-workspace.js','history-observation-ui.js','history-observation-core.js','history-2022.js'])versions[file]='20261229-atlas-'+versions[file];
  versions['history-trends-ui.js']+='-tooltip-pin1';
- versions['history-coverage.js']+='-yilan-original-1989-98-v1-provincial-kh-hc89-v1-hl89-turnout90-v1-nantou2026-township-original-source-v1-chiayi2026-township-original-source-v1';
+ versions['history-coverage.js']+='-yilan-original-1989-98-v1-provincial-kh-hc89-v1-hc-tc-rolls89-v1-nantou2026-township-original-source-v1-chiayi2026-township-original-source-v1';
  versions['history-early-seat-map.js']+='-provincial-kh-hc89-v1';
  versions['history-village-core.js']+='-yuanlin2009-dafeng-v1';
  versions['history-villages.js']+='-yuanlin2009-dafeng-v1';
