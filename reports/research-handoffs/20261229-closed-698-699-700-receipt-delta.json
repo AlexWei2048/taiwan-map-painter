@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "b41efebb236b7465000be183bba790e170bae20e",
+  "receipts": [
+    {
+      "number": 698,
+      "head": "125c267c15e4b27c3d2636f906eeb1d94f9dfffd",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-698-yunlin-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "2fad1fcd77d030571e6c144f",
+        "d1b539379997a2d0d1b384d6",
+        "f86d5500e8508c3d1edb9907",
+        "village:2026-mayor-regional:10009:10009130",
+        "village:2026-mayor-regional:10009:10009160",
+        "village:2026-mayor-regional:10009:10009140",
+        "village:2026-mayor-regional:10009:10009150",
+        "village:2026-mayor-regional:10009:10009050",
+        "village:2026-mayor-regional:10009:10009030",
+        "village:2026-mayor-regional:10009:10009180",
+        "village:2026-mayor-regional:10009:10009170",
+        "village:2026-mayor-regional:10009:10009190",
+        "village:2026-mayor-regional:10009:10009200",
+        "village:2026-mayor-regional:10009:10009060",
+        "village:2026-mayor-regional:10009:10009120",
+        "village:2026-mayor-regional:10009:10009110",
+        "village:2026-mayor-regional:10009:10009040",
+        "village:2026-mayor-regional:10009:10009090",
+        "village:2026-mayor-regional:10009:10009100",
+        "village:2026-mayor-regional:10009:10009010",
+        "village:2026-mayor-regional:10009:10009080",
+        "village:2026-mayor-regional:10009:10009020",
+        "village:2026-mayor-regional:10009:10009070"
+      ],
+      "remaining": [
+        "2fad1fcd77d030571e6c144f",
+        "d1b539379997a2d0d1b384d6",
+        "f86d5500e8508c3d1edb9907",
+        "village:2026-mayor-regional:10009:10009130",
+        "village:2026-mayor-regional:10009:10009160",
+        "village:2026-mayor-regional:10009:10009140",
+        "village:2026-mayor-regional:10009:10009150",
+        "village:2026-mayor-regional:10009:10009050",
+        "village:2026-mayor-regional:10009:10009030",
+        "village:2026-mayor-regional:10009:10009180",
+        "village:2026-mayor-regional:10009:10009170",
+        "village:2026-mayor-regional:10009:10009190",
+        "village:2026-mayor-regional:10009:10009200",
+        "village:2026-mayor-regional:10009:10009060",
+        "village:2026-mayor-regional:10009:10009120",
+        "village:2026-mayor-regional:10009:10009110",
+        "village:2026-mayor-regional:10009:10009040",
+        "village:2026-mayor-regional:10009:10009090",
+        "village:2026-mayor-regional:10009:10009100",
+        "village:2026-mayor-regional:10009:10009010",
+        "village:2026-mayor-regional:10009:10009080",
+        "village:2026-mayor-regional:10009:10009020",
+        "village:2026-mayor-regional:10009:10009070"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10009.json",
+          "blob": "8ab2f771874e386625d174100e24708434a58032",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-yunlin-mayor-precincts.md",
+          "blob": "8c258212c7991d45f9bd6e3bc261fbe959bb7379",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-mayor-precincts/ledger-entry.json",
+          "blob": "425b0b750116f3b94cfb2bd788105a45a6656d4e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-mayor-precincts/precincts.csv",
+          "blob": "fa01223254ddfa965a4c77c44e70b80337daa35f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-mayor-precincts/verify.py",
+          "blob": "466cee40855d68ba8d54653fda63be9e90b0c293",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-mayor-precincts/village-derived.csv",
+          "blob": "674e6f9d481ebe37ca182ad2fdd32fe0c8b5d35d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-698-699-700-yunlin-adoption/evidence.json",
+          "blob": "1f87095e42ac664ab4cb7e97be07035862002fa6",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json",
+          "blob": "31e8c39ed387281aa47c89054089957a3cbb4129",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualMatchedOriginalUnits": 392,
+        "actualVoteCells": 1568,
+        "actualStatisticFields": 1568,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 23,
+        "proofPath": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式采用旧数据，不计新票、新地图或任务减少；全部原余键保留。",
+        "独立来源、当届法定边界、行政代码及跨年同一性仍待核。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 699,
+      "head": "90be1f3bc581ec9d5b2aa04114b56c8ba112b8ef",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-699-yunlin-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "19a5d7034144d4f557db6bec",
+        "2b9f442d4df9016242afc988",
+        "37dde5676fa00388b6494cbb",
+        "village:2026-township-regional:10009:10009130",
+        "village:2026-township-regional:10009:10009160",
+        "village:2026-township-regional:10009:10009140",
+        "village:2026-township-regional:10009:10009150",
+        "village:2026-township-regional:10009:10009050",
+        "village:2026-township-regional:10009:10009030",
+        "village:2026-township-regional:10009:10009180",
+        "village:2026-township-regional:10009:10009170",
+        "village:2026-township-regional:10009:10009190",
+        "village:2026-township-regional:10009:10009200",
+        "village:2026-township-regional:10009:10009060",
+        "village:2026-township-regional:10009:10009120",
+        "village:2026-township-regional:10009:10009110",
+        "village:2026-township-regional:10009:10009040",
+        "village:2026-township-regional:10009:10009090",
+        "village:2026-township-regional:10009:10009100",
+        "village:2026-township-regional:10009:10009010",
+        "village:2026-township-regional:10009:10009080",
+        "village:2026-township-regional:10009:10009020",
+        "village:2026-township-regional:10009:10009070"
+      ],
+      "remaining": [
+        "19a5d7034144d4f557db6bec",
+        "2b9f442d4df9016242afc988",
+        "37dde5676fa00388b6494cbb",
+        "village:2026-township-regional:10009:10009130",
+        "village:2026-township-regional:10009:10009160",
+        "village:2026-township-regional:10009:10009140",
+        "village:2026-township-regional:10009:10009150",
+        "village:2026-township-regional:10009:10009050",
+        "village:2026-township-regional:10009:10009030",
+        "village:2026-township-regional:10009:10009180",
+        "village:2026-township-regional:10009:10009170",
+        "village:2026-township-regional:10009:10009190",
+        "village:2026-township-regional:10009:10009200",
+        "village:2026-township-regional:10009:10009060",
+        "village:2026-township-regional:10009:10009120",
+        "village:2026-township-regional:10009:10009110",
+        "village:2026-township-regional:10009:10009040",
+        "village:2026-township-regional:10009:10009090",
+        "village:2026-township-regional:10009:10009100",
+        "village:2026-township-regional:10009:10009010",
+        "village:2026-township-regional:10009:10009080",
+        "village:2026-township-regional:10009:10009020",
+        "village:2026-township-regional:10009:10009070"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/10009.json",
+          "blob": "89e7f4cfe39404aece3547dd811fdcd0914877b5",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-yunlin-township-precincts.md",
+          "blob": "b3c6944edc8972be1119429bd9392ddb05ba082a",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-township-precincts/candidate-key.json",
+          "blob": "39edaf4f162795316aa82c2fafe615095c79313f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-township-precincts/ledger-entry.json",
+          "blob": "50653307d5a9727a56cb5c61992156a7ed1e6c57",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-township-precincts/precincts.csv",
+          "blob": "ee67a84a61c25ffc9ba89221a225f31c2a9d8edf",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-township-precincts/verify.py",
+          "blob": "3de9850c0b11708f9e8f7c7dba8076dd4669f615",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-township-precincts/village-derived.csv",
+          "blob": "7c5e8f3461038756c3f7670429ea67e1f37d2691",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-698-699-700-yunlin-adoption/evidence.json",
+          "blob": "1f87095e42ac664ab4cb7e97be07035862002fa6",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json",
+          "blob": "31e8c39ed387281aa47c89054089957a3cbb4129",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualMatchedOriginalUnits": 392,
+        "actualVoteCells": 973,
+        "actualStatisticFields": 1568,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 23,
+        "proofPath": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式采用旧数据，不计新票、新地图或任务减少；全部原余键保留。",
+        "独立来源、当届法定边界、行政代码及跨年同一性仍待核。",
+        "335同所不同票种选举人数差保留。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 700,
+      "head": "44ccd08e55cbdeb7d2d822fbae3058804d0fc12c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261229-closed-700-yunlin-actual-published-adoption",
+      "reviewedAtMain": "b41efebb236b7465000be183bba790e170bae20e",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "0b06f997b83a7a6c2d7705ca",
+        "0e153e1250cfdf1907c27cb5",
+        "village:2026-council-mountain:10009:10009110",
+        "village:2026-council-mountain:10009:10009170",
+        "village:2026-council-mountain:10009:10009060",
+        "village:2026-council-mountain:10009:10009190",
+        "village:2026-council-mountain:10009:10009070",
+        "village:2026-council-mountain:10009:10009180",
+        "village:2026-council-mountain:10009:10009050",
+        "village:2026-council-mountain:10009:10009080",
+        "village:2026-council-mountain:10009:10009120",
+        "village:2026-council-mountain:10009:10009010",
+        "village:2026-council-mountain:10009:10009020",
+        "village:2026-council-mountain:10009:10009100",
+        "village:2026-council-mountain:10009:10009200",
+        "village:2026-council-mountain:10009:10009160",
+        "village:2026-council-mountain:10009:10009090",
+        "village:2026-council-mountain:10009:10009030",
+        "village:2026-council-mountain:10009:10009150",
+        "village:2026-council-mountain:10009:10009040",
+        "village:2026-council-mountain:10009:10009130",
+        "village:2026-council-plains:10009:10009110",
+        "village:2026-council-plains:10009:10009170",
+        "village:2026-council-plains:10009:10009060",
+        "village:2026-council-plains:10009:10009190",
+        "village:2026-council-plains:10009:10009070",
+        "village:2026-council-plains:10009:10009180",
+        "village:2026-council-plains:10009:10009050",
+        "village:2026-council-plains:10009:10009080",
+        "village:2026-council-plains:10009:10009120",
+        "village:2026-council-plains:10009:10009010",
+        "village:2026-council-plains:10009:10009020",
+        "village:2026-council-plains:10009:10009140",
+        "village:2026-council-plains:10009:10009100",
+        "village:2026-council-plains:10009:10009200",
+        "village:2026-council-plains:10009:10009160",
+        "village:2026-council-plains:10009:10009090",
+        "village:2026-council-plains:10009:10009030",
+        "village:2026-council-plains:10009:10009150",
+        "village:2026-council-plains:10009:10009040",
+        "village:2026-council-plains:10009:10009130",
+        "village:2026-council-regional:10009:10009090",
+        "village:2026-council-regional:10009:10009100",
+        "village:2026-council-regional:10009:10009010",
+        "village:2026-council-regional:10009:10009080",
+        "village:2026-council-regional:10009:10009020",
+        "village:2026-council-regional:10009:10009070",
+        "village:2026-council-regional:10009:10009150",
+        "village:2026-council-regional:10009:10009050",
+        "village:2026-council-regional:10009:10009030",
+        "village:2026-council-regional:10009:10009170",
+        "village:2026-council-regional:10009:10009120",
+        "village:2026-council-regional:10009:10009110",
+        "village:2026-council-regional:10009:10009040",
+        "village:2026-council-regional:10009:10009130",
+        "village:2026-council-regional:10009:10009160",
+        "village:2026-council-regional:10009:10009140",
+        "village:2026-council-regional:10009:10009180",
+        "village:2026-council-regional:10009:10009190",
+        "village:2026-council-regional:10009:10009200",
+        "village:2026-council-regional:10009:10009060",
+        "village:2026-council-mountain:10009:remaining-print-scope",
+        "village:2026-council-plains:10009:remaining-print-scope"
+      ],
+      "remaining": [
+        "0b06f997b83a7a6c2d7705ca",
+        "0e153e1250cfdf1907c27cb5",
+        "village:2026-council-mountain:10009:10009110",
+        "village:2026-council-mountain:10009:10009170",
+        "village:2026-council-mountain:10009:10009060",
+        "village:2026-council-mountain:10009:10009190",
+        "village:2026-council-mountain:10009:10009070",
+        "village:2026-council-mountain:10009:10009180",
+        "village:2026-council-mountain:10009:10009050",
+        "village:2026-council-mountain:10009:10009080",
+        "village:2026-council-mountain:10009:10009120",
+        "village:2026-council-mountain:10009:10009010",
+        "village:2026-council-mountain:10009:10009020",
+        "village:2026-council-mountain:10009:10009100",
+        "village:2026-council-mountain:10009:10009200",
+        "village:2026-council-mountain:10009:10009160",
+        "village:2026-council-mountain:10009:10009090",
+        "village:2026-council-mountain:10009:10009030",
+        "village:2026-council-mountain:10009:10009150",
+        "village:2026-council-mountain:10009:10009040",
+        "village:2026-council-mountain:10009:10009130",
+        "village:2026-council-plains:10009:10009110",
+        "village:2026-council-plains:10009:10009170",
+        "village:2026-council-plains:10009:10009060",
+        "village:2026-council-plains:10009:10009190",
+        "village:2026-council-plains:10009:10009070",
+        "village:2026-council-plains:10009:10009180",
+        "village:2026-council-plains:10009:10009050",
+        "village:2026-council-plains:10009:10009080",
+        "village:2026-council-plains:10009:10009120",
+        "village:2026-council-plains:10009:10009010",
+        "village:2026-council-plains:10009:10009020",
+        "village:2026-council-plains:10009:10009140",
+        "village:2026-council-plains:10009:10009100",
+        "village:2026-council-plains:10009:10009200",
+        "village:2026-council-plains:10009:10009160",
+        "village:2026-council-plains:10009:10009090",
+        "village:2026-council-plains:10009:10009030",
+        "village:2026-council-plains:10009:10009150",
+        "village:2026-council-plains:10009:10009040",
+        "village:2026-council-plains:10009:10009130",
+        "village:2026-council-regional:10009:10009090",
+        "village:2026-council-regional:10009:10009100",
+        "village:2026-council-regional:10009:10009010",
+        "village:2026-council-regional:10009:10009080",
+        "village:2026-council-regional:10009:10009020",
+        "village:2026-council-regional:10009:10009070",
+        "village:2026-council-regional:10009:10009150",
+        "village:2026-council-regional:10009:10009050",
+        "village:2026-council-regional:10009:10009030",
+        "village:2026-council-regional:10009:10009170",
+        "village:2026-council-regional:10009:10009120",
+        "village:2026-council-regional:10009:10009110",
+        "village:2026-council-regional:10009:10009040",
+        "village:2026-council-regional:10009:10009130",
+        "village:2026-council-regional:10009:10009160",
+        "village:2026-council-regional:10009:10009140",
+        "village:2026-council-regional:10009:10009180",
+        "village:2026-council-regional:10009:10009190",
+        "village:2026-council-regional:10009:10009200",
+        "village:2026-council-regional:10009:10009060",
+        "village:2026-council-mountain:10009:remaining-print-scope",
+        "village:2026-council-plains:10009:remaining-print-scope"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10009.json",
+          "blob": "6cd9c686444570834467b1fae1cd738cddf069c7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10009.json",
+          "blob": "39a9503b3021ea079dcac31a8c049d18d2a0d925",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10009.json",
+          "blob": "354da24d115891fae27bedd9d87c4881ee76f160",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-history/2026-11-26-council-canonical/10009.json",
+          "blob": "8b89be8ffa67fb44138581da91efe95a614506f5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261212-2026-yunlin-council-precincts.md",
+          "blob": "32f9afbac704f077d80737da5f30b463603ca676",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/candidate-key.json",
+          "blob": "2999b15a33be32cc5a3d62f395cad59f4604ca2d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d1-precincts.csv",
+          "blob": "e5954016f2a87ac264e718dce0ac8adab44f5c9d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d1-village-derived.csv",
+          "blob": "38addb582a1b536d0c3a9760878ada586cdabc13",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d2-precincts.csv",
+          "blob": "957a555a416179039dd764caa8b1b9580a37ead0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d2-village-derived.csv",
+          "blob": "c86dc5858829e5e22a2683a9314fbfb4236868ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d3-precincts.csv",
+          "blob": "cc16010ac8a931bea2bdec5702cfd3e6e69f810f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d3-village-derived.csv",
+          "blob": "f63812811eb3599085780044b908ef5424c5f1c8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d4-precincts.csv",
+          "blob": "bfe71055e4c2f02b6181dcd538de24c238e23e5c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d4-village-derived.csv",
+          "blob": "f59057c9afe2dc3ba47e0b79fc5c62731e50dedf",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d5-precincts.csv",
+          "blob": "f5c882484268ef18e1968f57f6071b411fc4be94",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d5-village-derived.csv",
+          "blob": "6401d652b249788294a868a342881e27057f6e76",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d6-precincts.csv",
+          "blob": "0217396a242a9aa3bd011a9078bbac1abe827131",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d6-village-derived.csv",
+          "blob": "d46a873575d12c5db01570b3b9c42c4399567f6f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d7-precincts.csv",
+          "blob": "89ed948b7b376004107e40663a5b4416cf138dd4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d7-village-derived.csv",
+          "blob": "a861145934ace676707b67a393add81c15802a05",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d8-precincts.csv",
+          "blob": "826d61e8878c08aeee207b832c26055e58d28b67",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/d8-village-derived.csv",
+          "blob": "1b4890dcdce9afa7fdee29f764bf98d5edd9421f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/ledger-entry.json",
+          "blob": "9b9350cd87fd59865dd44590af21f36f36399963",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/scope-flags.json",
+          "blob": "addc0de39d53eb407d8357a3dc80f28e6724ad00",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/town-subtotals.json",
+          "blob": "e56d35b117a733515a75f470edb74cb4f4538ce4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-yunlin-council-precincts/verify.py",
+          "blob": "8bb3e5721128898100a0f9a227eb393dab8b13e2",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-closed-698-699-700-yunlin-adoption/evidence.json",
+          "blob": "1f87095e42ac664ab4cb7e97be07035862002fa6",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json",
+          "blob": "31e8c39ed387281aa47c89054089957a3cbb4129",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "b41efebb236b7465000be183bba790e170bae20e",
+        "actualLiveVerifyRun": 52438380364,
+        "actualMatchedOriginalUnits": 535,
+        "actualVoteCells": 4722,
+        "actualStatisticFields": 2140,
+        "actualSourceFreshHashExact": true,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 63,
+        "proofPath": "reports/research-handoffs/20261229-closed-698-699-700-yunlin-adoption-proof.json"
+      },
+      "exclusions": [
+        "已正式采用旧数据，不计新票、新地图或任务减少；全部原余键保留。",
+        "独立来源、当届法定边界、行政代码及跨年同一性仍待核。",
+        "D7/D8仅证明80/63原整组逐值用到正式普通shard，341/351原其余范围不推入、不拆分，不断言在其他报告数据中缺失。"
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0,
+  "closureApproved": false
+}

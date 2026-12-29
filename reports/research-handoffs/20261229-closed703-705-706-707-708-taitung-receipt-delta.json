@@ -1,0 +1,1465 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+  "preparedParent": "c9e0ac687186b4ccde86b3a1c747c71545d36960",
+  "scope": "Five closed research PRs existing actual adoption, zero new formal values; append only after next generator compatibility.",
+  "receipts": [
+    {
+      "number": 703,
+      "head": "e73d40aa57c0a7544d70f56d91d91b5e53a887ee",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-703-taitung-station-actual-adoption",
+      "reviewedAtMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "5714da455625b072d1a239c4",
+        "dc7f692a3a25ed7fbdc20841",
+        "village:2026-mayor-regional:10014:10014010",
+        "village:2026-mayor-regional:10014:10014020",
+        "village:2026-mayor-regional:10014:10014030",
+        "village:2026-mayor-regional:10014:10014040",
+        "village:2026-mayor-regional:10014:10014050",
+        "village:2026-mayor-regional:10014:10014060",
+        "village:2026-mayor-regional:10014:10014070",
+        "village:2026-mayor-regional:10014:10014080",
+        "village:2026-mayor-regional:10014:10014090",
+        "village:2026-mayor-regional:10014:10014100",
+        "village:2026-mayor-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014120",
+        "village:2026-mayor-regional:10014:10014130",
+        "village:2026-mayor-regional:10014:10014140",
+        "village:2026-mayor-regional:10014:10014150",
+        "village:2026-mayor-regional:10014:10014160"
+      ],
+      "remaining": [
+        "5714da455625b072d1a239c4",
+        "dc7f692a3a25ed7fbdc20841",
+        "village:2026-mayor-regional:10014:10014010",
+        "village:2026-mayor-regional:10014:10014020",
+        "village:2026-mayor-regional:10014:10014030",
+        "village:2026-mayor-regional:10014:10014040",
+        "village:2026-mayor-regional:10014:10014050",
+        "village:2026-mayor-regional:10014:10014060",
+        "village:2026-mayor-regional:10014:10014070",
+        "village:2026-mayor-regional:10014:10014080",
+        "village:2026-mayor-regional:10014:10014090",
+        "village:2026-mayor-regional:10014:10014100",
+        "village:2026-mayor-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014120",
+        "village:2026-mayor-regional:10014:10014130",
+        "village:2026-mayor-regional:10014:10014140",
+        "village:2026-mayor-regional:10014:10014150",
+        "village:2026-mayor-regional:10014:10014160"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-closed703-705-706-707-708-taitung-adoption/evidence.json",
+          "blob": "b82bbc3ff71242677683224829112341fba36941"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+          "blob": "f091ef11da81ad81bf5a0deca47084efe5b93df0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/cec-original-pages.tar.gz",
+          "blob": "a61b17287912a188388a340deefc44923cfcc299"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/ledger-entry.json",
+          "blob": "fd4caf3a7314d496d71ccd9ba1ed629c39cb9751"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/source-manifest.json",
+          "blob": "758a8cb96b962023da4e0476d4c847715ae296e6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/station-candidate-returns.csv",
+          "blob": "9bb485cbf87adc11bb2f853cfa7bb863fde39c8c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/verify.py",
+          "blob": "712b41486d8eec67f3363d852bd59931fe8ae1d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/cec-original-pages.tar.gz",
+          "blob": "66ad158ab863fef3c9d4ca6d0c5d35a2791f00ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/ledger-entry.json",
+          "blob": "c02c8a8ed8363f37266a8b5873b63a0227930334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/source-manifest.json",
+          "blob": "75ecf5551592db7295eec99cc7e1bd26f420d41e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/station-voting-statistics.csv",
+          "blob": "2e19cd2230161fb7d63e1da4a74b087dea0879d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/town-ballot-subtotals.json",
+          "blob": "90f49382fbe650199203aa8bb0d2cbfaa9359a87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/verify.py",
+          "blob": "918e0a0f4d9bdcdfc9d301995a4179d98076f96c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-mayor-regional/10014.json",
+          "blob": "c55a10cc50af9ebcf786d721156531223063b0ce"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        }
+      ],
+      "review": {
+        "scope": "县长236所944原票格独立原HTML复放，正式139单位556汇总票格及556统计（统计证据另#708），原村界/官方码未核",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+        "actualLiveVerifyRun": 52351924771,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 18,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+        "latestScopeCompatibilityHead": "c9e0ac687186b4ccde86b3a1c747c71545d36960"
+      },
+      "exclusions": [
+        "逐站原件与汇总数据实际匹配不等于投开票所法律辖界完整；参考地图不主张当届法界。保留官方码、当届名录、跨年映射、来源/法界及站映射真实任务。",
+        "五原研究成果只核实已正式公开使用字段；不重复计已有票/统计/地图，不重新关闭已关闭PR，不冻结。共享任务键不重复计。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 705,
+      "head": "29baec40547cd8ff1a083c60acc12f365e0d263c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-705-taitung-station-actual-adoption",
+      "reviewedAtMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "4a038094ea0f36473e889e85",
+        "64097fc755a68305f0b0a168",
+        "f5a476cb9613944a07a6fd7f",
+        "village:2026-township-regional:10014:10014010",
+        "village:2026-township-regional:10014:10014020",
+        "village:2026-township-regional:10014:10014030",
+        "village:2026-township-regional:10014:10014040",
+        "village:2026-township-regional:10014:10014050",
+        "village:2026-township-regional:10014:10014060",
+        "village:2026-township-regional:10014:10014070",
+        "village:2026-township-regional:10014:10014080",
+        "village:2026-township-regional:10014:10014090",
+        "village:2026-township-regional:10014:10014100",
+        "village:2026-township-regional:10014:10014110",
+        "village:2026-township-regional:10014:10014120",
+        "village:2026-township-regional:10014:10014130",
+        "village:2026-township-regional:10014:10014140",
+        "village:2026-township-regional:10014:10014150",
+        "village:2026-township-regional:10014:10014160"
+      ],
+      "remaining": [
+        "4a038094ea0f36473e889e85",
+        "64097fc755a68305f0b0a168",
+        "f5a476cb9613944a07a6fd7f",
+        "village:2026-township-regional:10014:10014010",
+        "village:2026-township-regional:10014:10014020",
+        "village:2026-township-regional:10014:10014030",
+        "village:2026-township-regional:10014:10014040",
+        "village:2026-township-regional:10014:10014050",
+        "village:2026-township-regional:10014:10014060",
+        "village:2026-township-regional:10014:10014070",
+        "village:2026-township-regional:10014:10014080",
+        "village:2026-township-regional:10014:10014090",
+        "village:2026-township-regional:10014:10014100",
+        "village:2026-township-regional:10014:10014110",
+        "village:2026-township-regional:10014:10014120",
+        "village:2026-township-regional:10014:10014130",
+        "village:2026-township-regional:10014:10014140",
+        "village:2026-township-regional:10014:10014150",
+        "village:2026-township-regional:10014:10014160"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-closed703-705-706-707-708-taitung-adoption/evidence.json",
+          "blob": "b82bbc3ff71242677683224829112341fba36941"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+          "blob": "f091ef11da81ad81bf5a0deca47084efe5b93df0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/cec-original-pages.tar.gz",
+          "blob": "25bc88069c940c83b35852bc3e842d1e9785d086"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/ledger-entry.json",
+          "blob": "71d53e9a2499a73d581d088509848f6974b4ddfe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/source-manifest.json",
+          "blob": "e427e4679b27dfb309a64f78539c775624f324f8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/station-candidate-returns.csv",
+          "blob": "a4acc81cb3432086583f938317b81b2ab7f65efe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/verify.py",
+          "blob": "ca88947a5bed21584594e30c43cb863047795b8b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/cec-original-pages.tar.gz",
+          "blob": "66ad158ab863fef3c9d4ca6d0c5d35a2791f00ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/ledger-entry.json",
+          "blob": "c02c8a8ed8363f37266a8b5873b63a0227930334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/source-manifest.json",
+          "blob": "75ecf5551592db7295eec99cc7e1bd26f420d41e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/station-voting-statistics.csv",
+          "blob": "2e19cd2230161fb7d63e1da4a74b087dea0879d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/town-ballot-subtotals.json",
+          "blob": "90f49382fbe650199203aa8bb0d2cbfaa9359a87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/verify.py",
+          "blob": "918e0a0f4d9bdcdfc9d301995a4179d98076f96c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-township-regional/10014.json",
+          "blob": "01433d55d9779fab001c0027e03d86127ef48ca5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        }
+      ],
+      "review": {
+        "scope": "16场乡镇长236所483原票格独立原HTML复放，正式139单位293汇总票格及556统计（#708），原源核验及法界未完成",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+        "actualLiveVerifyRun": 52351924771,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 19,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+        "latestScopeCompatibilityHead": "c9e0ac687186b4ccde86b3a1c747c71545d36960"
+      },
+      "exclusions": [
+        "逐站原件与汇总数据实际匹配不等于投开票所法律辖界完整；参考地图不主张当届法界。保留官方码、当届名录、跨年映射、来源/法界及站映射真实任务。",
+        "五原研究成果只核实已正式公开使用字段；不重复计已有票/统计/地图，不重新关闭已关闭PR，不冻结。共享任务键不重复计。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 706,
+      "head": "fa1e18b8b305a95674ecace704953040474eb6e0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-706-taitung-station-actual-adoption",
+      "reviewedAtMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "village:2026-council-regional:10014:10014010",
+        "village:2026-council-regional:10014:10014160",
+        "village:2026-council-regional:10014:10014040",
+        "village:2026-council-regional:10014:10014130",
+        "village:2026-council-regional:10014:10014020",
+        "village:2026-council-regional:10014:10014070",
+        "village:2026-council-regional:10014:10014080",
+        "village:2026-council-regional:10014:10014030",
+        "village:2026-council-regional:10014:10014050",
+        "village:2026-council-regional:10014:10014060",
+        "village:2026-council-regional:10014:10014120",
+        "village:2026-council-regional:10014:10014090",
+        "village:2026-council-regional:10014:10014100",
+        "village:2026-council-regional:10014:10014140",
+        "village:2026-council-regional:10014:10014150",
+        "village:2026-council-regional:10014:10014110"
+      ],
+      "remaining": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "village:2026-council-regional:10014:10014010",
+        "village:2026-council-regional:10014:10014160",
+        "village:2026-council-regional:10014:10014040",
+        "village:2026-council-regional:10014:10014130",
+        "village:2026-council-regional:10014:10014020",
+        "village:2026-council-regional:10014:10014070",
+        "village:2026-council-regional:10014:10014080",
+        "village:2026-council-regional:10014:10014030",
+        "village:2026-council-regional:10014:10014050",
+        "village:2026-council-regional:10014:10014060",
+        "village:2026-council-regional:10014:10014120",
+        "village:2026-council-regional:10014:10014090",
+        "village:2026-council-regional:10014:10014100",
+        "village:2026-council-regional:10014:10014140",
+        "village:2026-council-regional:10014:10014150",
+        "village:2026-council-regional:10014:10014110"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-closed703-705-706-707-708-taitung-adoption/evidence.json",
+          "blob": "b82bbc3ff71242677683224829112341fba36941"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+          "blob": "f091ef11da81ad81bf5a0deca47084efe5b93df0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/cec-original-pages.tar.gz",
+          "blob": "2f6575ef88f314602357edb4aa244537e084c053"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/ledger-entry.json",
+          "blob": "f7f3ed86ff0dc0adeefd8412840da4ed308b307a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/source-manifest.json",
+          "blob": "0a56693d0f3cfb45a23883c112df38169e2e1f63"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/station-candidate-returns.csv",
+          "blob": "d6256a82c237830eda0b51b63dd49b6600ba17a8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/verify.py",
+          "blob": "8a569130119eb9a18656ab1f9269bec323ab0c4d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/cec-original-pages.tar.gz",
+          "blob": "66ad158ab863fef3c9d4ca6d0c5d35a2791f00ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/ledger-entry.json",
+          "blob": "c02c8a8ed8363f37266a8b5873b63a0227930334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/source-manifest.json",
+          "blob": "75ecf5551592db7295eec99cc7e1bd26f420d41e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/station-voting-statistics.csv",
+          "blob": "2e19cd2230161fb7d63e1da4a74b087dea0879d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/town-ballot-subtotals.json",
+          "blob": "90f49382fbe650199203aa8bb0d2cbfaa9359a87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/verify.py",
+          "blob": "918e0a0f4d9bdcdfc9d301995a4179d98076f96c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-regional/10014.json",
+          "blob": "32ce1f2c1e2728d89521202198ad81801ebd16f5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        }
+      ],
+      "review": {
+        "scope": "区域议员6区236所1936原票格独立原HTML复放，正式139单位929汇总票格及556统计（#708），原法界待核",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+        "actualLiveVerifyRun": 52351924771,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 18,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+        "latestScopeCompatibilityHead": "c9e0ac687186b4ccde86b3a1c747c71545d36960"
+      },
+      "exclusions": [
+        "逐站原件与汇总数据实际匹配不等于投开票所法律辖界完整；参考地图不主张当届法界。保留官方码、当届名录、跨年映射、来源/法界及站映射真实任务。",
+        "五原研究成果只核实已正式公开使用字段；不重复计已有票/统计/地图，不重新关闭已关闭PR，不冻结。共享任务键不重复计。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 707,
+      "head": "b3b2f0f71c3838830911ef4caf67917a8220312a",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-707-taitung-station-actual-adoption",
+      "reviewedAtMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "village:2026-council-mountain:10014:10014040",
+        "village:2026-council-mountain:10014:10014130",
+        "village:2026-council-mountain:10014:10014020",
+        "village:2026-council-mountain:10014:10014070",
+        "village:2026-council-mountain:10014:10014080",
+        "village:2026-council-mountain:10014:10014060",
+        "village:2026-council-mountain:10014:10014120",
+        "village:2026-council-mountain:10014:10014030",
+        "village:2026-council-mountain:10014:10014050",
+        "village:2026-council-mountain:10014:10014090",
+        "village:2026-council-mountain:10014:10014110",
+        "village:2026-council-mountain:10014:10014010",
+        "village:2026-council-mountain:10014:10014140",
+        "village:2026-council-mountain:10014:10014100",
+        "village:2026-council-mountain:10014:10014150",
+        "village:2026-council-mountain:10014:10014160",
+        "village:2026-council-plains:10014:10014010",
+        "village:2026-council-plains:10014:10014040",
+        "village:2026-council-plains:10014:10014160",
+        "village:2026-council-plains:10014:10014100",
+        "village:2026-council-plains:10014:10014090",
+        "village:2026-council-plains:10014:10014150",
+        "village:2026-council-plains:10014:10014140",
+        "village:2026-council-plains:10014:10014130",
+        "village:2026-council-plains:10014:10014060",
+        "village:2026-council-plains:10014:10014120",
+        "village:2026-council-plains:10014:10014030",
+        "village:2026-council-plains:10014:10014050",
+        "village:2026-council-plains:10014:10014020",
+        "village:2026-council-plains:10014:10014070",
+        "village:2026-council-plains:10014:10014110",
+        "village:2026-council-plains:10014:10014080"
+      ],
+      "remaining": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "village:2026-council-mountain:10014:10014040",
+        "village:2026-council-mountain:10014:10014130",
+        "village:2026-council-mountain:10014:10014020",
+        "village:2026-council-mountain:10014:10014070",
+        "village:2026-council-mountain:10014:10014080",
+        "village:2026-council-mountain:10014:10014060",
+        "village:2026-council-mountain:10014:10014120",
+        "village:2026-council-mountain:10014:10014030",
+        "village:2026-council-mountain:10014:10014050",
+        "village:2026-council-mountain:10014:10014090",
+        "village:2026-council-mountain:10014:10014110",
+        "village:2026-council-mountain:10014:10014010",
+        "village:2026-council-mountain:10014:10014140",
+        "village:2026-council-mountain:10014:10014100",
+        "village:2026-council-mountain:10014:10014150",
+        "village:2026-council-mountain:10014:10014160",
+        "village:2026-council-plains:10014:10014010",
+        "village:2026-council-plains:10014:10014040",
+        "village:2026-council-plains:10014:10014160",
+        "village:2026-council-plains:10014:10014100",
+        "village:2026-council-plains:10014:10014090",
+        "village:2026-council-plains:10014:10014150",
+        "village:2026-council-plains:10014:10014140",
+        "village:2026-council-plains:10014:10014130",
+        "village:2026-council-plains:10014:10014060",
+        "village:2026-council-plains:10014:10014120",
+        "village:2026-council-plains:10014:10014030",
+        "village:2026-council-plains:10014:10014050",
+        "village:2026-council-plains:10014:10014020",
+        "village:2026-council-plains:10014:10014070",
+        "village:2026-council-plains:10014:10014110",
+        "village:2026-council-plains:10014:10014080"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-closed703-705-706-707-708-taitung-adoption/evidence.json",
+          "blob": "b82bbc3ff71242677683224829112341fba36941"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+          "blob": "f091ef11da81ad81bf5a0deca47084efe5b93df0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/cec-original-pages.tar.gz",
+          "blob": "57a69e320147aa497273a4dc981b9c46be372a71"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/ledger-entry.json",
+          "blob": "6d40f48b04fb7a20eb2574a2d51a4e855a89c261"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/source-manifest.json",
+          "blob": "eb1957aab260eb2b4dc62f3750e0956530276ce6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/station-candidate-returns.csv",
+          "blob": "d024b1eb7674915e2fc50ff319413a74554393b1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/verify.py",
+          "blob": "76487a4708b962ff016cbc3aceea22449edd47fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/cec-original-pages.tar.gz",
+          "blob": "66ad158ab863fef3c9d4ca6d0c5d35a2791f00ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/ledger-entry.json",
+          "blob": "c02c8a8ed8363f37266a8b5873b63a0227930334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/source-manifest.json",
+          "blob": "75ecf5551592db7295eec99cc7e1bd26f420d41e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/station-voting-statistics.csv",
+          "blob": "2e19cd2230161fb7d63e1da4a74b087dea0879d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/town-ballot-subtotals.json",
+          "blob": "90f49382fbe650199203aa8bb0d2cbfaa9359a87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/verify.py",
+          "blob": "918e0a0f4d9bdcdfc9d301995a4179d98076f96c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10014.json",
+          "blob": "0f946ae9e7b9060eab7b3692316c63c7695ad0b2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10014.json",
+          "blob": "0b059c062b969197713a9368ca439a799c164cef"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+          "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+          "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        }
+      ],
+      "review": {
+        "scope": "平地、山地10区两票种236所×2，1478原票格独立原HTML复放；后续原报表139+139单位457+342票格、1112统计逐站控制对账，对应正式既有展示，非声明当届法定村界",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+        "actualLiveVerifyRun": 52351924771,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 34,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+        "latestScopeCompatibilityHead": "c9e0ac687186b4ccde86b3a1c747c71545d36960"
+      },
+      "exclusions": [
+        "逐站原件与汇总数据实际匹配不等于投开票所法律辖界完整；参考地图不主张当届法界。保留官方码、当届名录、跨年映射、来源/法界及站映射真实任务。",
+        "五原研究成果只核实已正式公开使用字段；不重复计已有票/统计/地图，不重新关闭已关闭PR，不冻结。共享任务键不重复计。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 708,
+      "head": "8864a8c589cd6b8b320a72dda2de9c39f7270408",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-708-taitung-station-actual-adoption",
+      "reviewedAtMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "5714da455625b072d1a239c4",
+        "dc7f692a3a25ed7fbdc20841",
+        "4a038094ea0f36473e889e85",
+        "64097fc755a68305f0b0a168",
+        "f5a476cb9613944a07a6fd7f",
+        "village:2026-council-mountain:10014:10014040",
+        "village:2026-council-mountain:10014:10014130",
+        "village:2026-council-mountain:10014:10014020",
+        "village:2026-council-mountain:10014:10014070",
+        "village:2026-council-mountain:10014:10014080",
+        "village:2026-council-mountain:10014:10014060",
+        "village:2026-council-mountain:10014:10014120",
+        "village:2026-council-mountain:10014:10014030",
+        "village:2026-council-mountain:10014:10014050",
+        "village:2026-council-mountain:10014:10014090",
+        "village:2026-council-mountain:10014:10014110",
+        "village:2026-council-mountain:10014:10014010",
+        "village:2026-council-mountain:10014:10014140",
+        "village:2026-council-mountain:10014:10014100",
+        "village:2026-council-mountain:10014:10014150",
+        "village:2026-council-mountain:10014:10014160",
+        "village:2026-council-plains:10014:10014010",
+        "village:2026-council-plains:10014:10014040",
+        "village:2026-council-plains:10014:10014160",
+        "village:2026-council-plains:10014:10014100",
+        "village:2026-council-plains:10014:10014090",
+        "village:2026-council-plains:10014:10014150",
+        "village:2026-council-plains:10014:10014140",
+        "village:2026-council-plains:10014:10014130",
+        "village:2026-council-plains:10014:10014060",
+        "village:2026-council-plains:10014:10014120",
+        "village:2026-council-plains:10014:10014030",
+        "village:2026-council-plains:10014:10014050",
+        "village:2026-council-plains:10014:10014020",
+        "village:2026-council-plains:10014:10014070",
+        "village:2026-council-plains:10014:10014110",
+        "village:2026-council-plains:10014:10014080",
+        "village:2026-council-regional:10014:10014010",
+        "village:2026-council-regional:10014:10014160",
+        "village:2026-council-regional:10014:10014040",
+        "village:2026-council-regional:10014:10014130",
+        "village:2026-council-regional:10014:10014020",
+        "village:2026-council-regional:10014:10014070",
+        "village:2026-council-regional:10014:10014080",
+        "village:2026-council-regional:10014:10014030",
+        "village:2026-council-regional:10014:10014050",
+        "village:2026-council-regional:10014:10014060",
+        "village:2026-council-regional:10014:10014120",
+        "village:2026-council-regional:10014:10014090",
+        "village:2026-council-regional:10014:10014100",
+        "village:2026-council-regional:10014:10014140",
+        "village:2026-council-regional:10014:10014150",
+        "village:2026-council-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014010",
+        "village:2026-mayor-regional:10014:10014020",
+        "village:2026-mayor-regional:10014:10014030",
+        "village:2026-mayor-regional:10014:10014040",
+        "village:2026-mayor-regional:10014:10014050",
+        "village:2026-mayor-regional:10014:10014060",
+        "village:2026-mayor-regional:10014:10014070",
+        "village:2026-mayor-regional:10014:10014080",
+        "village:2026-mayor-regional:10014:10014090",
+        "village:2026-mayor-regional:10014:10014100",
+        "village:2026-mayor-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014120",
+        "village:2026-mayor-regional:10014:10014130",
+        "village:2026-mayor-regional:10014:10014140",
+        "village:2026-mayor-regional:10014:10014150",
+        "village:2026-mayor-regional:10014:10014160",
+        "village:2026-township-regional:10014:10014010",
+        "village:2026-township-regional:10014:10014020",
+        "village:2026-township-regional:10014:10014030",
+        "village:2026-township-regional:10014:10014040",
+        "village:2026-township-regional:10014:10014050",
+        "village:2026-township-regional:10014:10014060",
+        "village:2026-township-regional:10014:10014070",
+        "village:2026-township-regional:10014:10014080",
+        "village:2026-township-regional:10014:10014090",
+        "village:2026-township-regional:10014:10014100",
+        "village:2026-township-regional:10014:10014110",
+        "village:2026-township-regional:10014:10014120",
+        "village:2026-township-regional:10014:10014130",
+        "village:2026-township-regional:10014:10014140",
+        "village:2026-township-regional:10014:10014150",
+        "village:2026-township-regional:10014:10014160"
+      ],
+      "remaining": [
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917",
+        "5714da455625b072d1a239c4",
+        "dc7f692a3a25ed7fbdc20841",
+        "4a038094ea0f36473e889e85",
+        "64097fc755a68305f0b0a168",
+        "f5a476cb9613944a07a6fd7f",
+        "village:2026-council-mountain:10014:10014040",
+        "village:2026-council-mountain:10014:10014130",
+        "village:2026-council-mountain:10014:10014020",
+        "village:2026-council-mountain:10014:10014070",
+        "village:2026-council-mountain:10014:10014080",
+        "village:2026-council-mountain:10014:10014060",
+        "village:2026-council-mountain:10014:10014120",
+        "village:2026-council-mountain:10014:10014030",
+        "village:2026-council-mountain:10014:10014050",
+        "village:2026-council-mountain:10014:10014090",
+        "village:2026-council-mountain:10014:10014110",
+        "village:2026-council-mountain:10014:10014010",
+        "village:2026-council-mountain:10014:10014140",
+        "village:2026-council-mountain:10014:10014100",
+        "village:2026-council-mountain:10014:10014150",
+        "village:2026-council-mountain:10014:10014160",
+        "village:2026-council-plains:10014:10014010",
+        "village:2026-council-plains:10014:10014040",
+        "village:2026-council-plains:10014:10014160",
+        "village:2026-council-plains:10014:10014100",
+        "village:2026-council-plains:10014:10014090",
+        "village:2026-council-plains:10014:10014150",
+        "village:2026-council-plains:10014:10014140",
+        "village:2026-council-plains:10014:10014130",
+        "village:2026-council-plains:10014:10014060",
+        "village:2026-council-plains:10014:10014120",
+        "village:2026-council-plains:10014:10014030",
+        "village:2026-council-plains:10014:10014050",
+        "village:2026-council-plains:10014:10014020",
+        "village:2026-council-plains:10014:10014070",
+        "village:2026-council-plains:10014:10014110",
+        "village:2026-council-plains:10014:10014080",
+        "village:2026-council-regional:10014:10014010",
+        "village:2026-council-regional:10014:10014160",
+        "village:2026-council-regional:10014:10014040",
+        "village:2026-council-regional:10014:10014130",
+        "village:2026-council-regional:10014:10014020",
+        "village:2026-council-regional:10014:10014070",
+        "village:2026-council-regional:10014:10014080",
+        "village:2026-council-regional:10014:10014030",
+        "village:2026-council-regional:10014:10014050",
+        "village:2026-council-regional:10014:10014060",
+        "village:2026-council-regional:10014:10014120",
+        "village:2026-council-regional:10014:10014090",
+        "village:2026-council-regional:10014:10014100",
+        "village:2026-council-regional:10014:10014140",
+        "village:2026-council-regional:10014:10014150",
+        "village:2026-council-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014010",
+        "village:2026-mayor-regional:10014:10014020",
+        "village:2026-mayor-regional:10014:10014030",
+        "village:2026-mayor-regional:10014:10014040",
+        "village:2026-mayor-regional:10014:10014050",
+        "village:2026-mayor-regional:10014:10014060",
+        "village:2026-mayor-regional:10014:10014070",
+        "village:2026-mayor-regional:10014:10014080",
+        "village:2026-mayor-regional:10014:10014090",
+        "village:2026-mayor-regional:10014:10014100",
+        "village:2026-mayor-regional:10014:10014110",
+        "village:2026-mayor-regional:10014:10014120",
+        "village:2026-mayor-regional:10014:10014130",
+        "village:2026-mayor-regional:10014:10014140",
+        "village:2026-mayor-regional:10014:10014150",
+        "village:2026-mayor-regional:10014:10014160",
+        "village:2026-township-regional:10014:10014010",
+        "village:2026-township-regional:10014:10014020",
+        "village:2026-township-regional:10014:10014030",
+        "village:2026-township-regional:10014:10014040",
+        "village:2026-township-regional:10014:10014050",
+        "village:2026-township-regional:10014:10014060",
+        "village:2026-township-regional:10014:10014070",
+        "village:2026-township-regional:10014:10014080",
+        "village:2026-township-regional:10014:10014090",
+        "village:2026-township-regional:10014:10014100",
+        "village:2026-township-regional:10014:10014110",
+        "village:2026-township-regional:10014:10014120",
+        "village:2026-township-regional:10014:10014130",
+        "village:2026-township-regional:10014:10014140",
+        "village:2026-township-regional:10014:10014150",
+        "village:2026-township-regional:10014:10014160"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "05f0972cfd060e0a33ec734f3a30ef9be7b55ae6",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "b16c1a24d8279e0da989c8d10634eb5ddbe8d312",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "9a77d8781ff726f1612343f73eb6867fb44404ad",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "0dac400ee4c0c733d5eb4b5cc8d1150caf5e5472",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-core.js",
+          "blob": "18febda1071ddfc1c618cb754fee35c2b81cf2fb",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c2585353914c5965b6441543c69b3c23d0cf87b",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "db241f7aa15c81fdf145822f604c5238880acb4e",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "5f88ec609b092ef5565530327276dfdbb9d208ff",
+          "kind": "production"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "46ad8c6ee863dadc960db441c8e3d199d2c2da89",
+          "kind": "audit"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261229-closed703-705-706-707-708-taitung-adoption/evidence.json",
+          "blob": "b82bbc3ff71242677683224829112341fba36941"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+          "blob": "f091ef11da81ad81bf5a0deca47084efe5b93df0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/cec-original-pages.tar.gz",
+          "blob": "a61b17287912a188388a340deefc44923cfcc299"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/ledger-entry.json",
+          "blob": "fd4caf3a7314d496d71ccd9ba1ed629c39cb9751"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/source-manifest.json",
+          "blob": "758a8cb96b962023da4e0476d4c847715ae296e6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/station-candidate-returns.csv",
+          "blob": "9bb485cbf87adc11bb2f853cfa7bb863fde39c8c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-mayor-station-returns/verify.py",
+          "blob": "712b41486d8eec67f3363d852bd59931fe8ae1d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/cec-original-pages.tar.gz",
+          "blob": "25bc88069c940c83b35852bc3e842d1e9785d086"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/ledger-entry.json",
+          "blob": "71d53e9a2499a73d581d088509848f6974b4ddfe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/source-manifest.json",
+          "blob": "e427e4679b27dfb309a64f78539c775624f324f8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/station-candidate-returns.csv",
+          "blob": "a4acc81cb3432086583f938317b81b2ab7f65efe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-township-station-returns/verify.py",
+          "blob": "ca88947a5bed21584594e30c43cb863047795b8b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/cec-original-pages.tar.gz",
+          "blob": "2f6575ef88f314602357edb4aa244537e084c053"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/ledger-entry.json",
+          "blob": "f7f3ed86ff0dc0adeefd8412840da4ed308b307a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/source-manifest.json",
+          "blob": "0a56693d0f3cfb45a23883c112df38169e2e1f63"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/station-candidate-returns.csv",
+          "blob": "d6256a82c237830eda0b51b63dd49b6600ba17a8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-regional-council-station-returns/verify.py",
+          "blob": "8a569130119eb9a18656ab1f9269bec323ab0c4d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/cec-original-pages.tar.gz",
+          "blob": "57a69e320147aa497273a4dc981b9c46be372a71"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/ledger-entry.json",
+          "blob": "6d40f48b04fb7a20eb2574a2d51a4e855a89c261"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/source-manifest.json",
+          "blob": "eb1957aab260eb2b4dc62f3750e0956530276ce6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/station-candidate-returns.csv",
+          "blob": "d024b1eb7674915e2fc50ff319413a74554393b1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns/verify.py",
+          "blob": "76487a4708b962ff016cbc3aceea22449edd47fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/cec-original-pages.tar.gz",
+          "blob": "66ad158ab863fef3c9d4ca6d0c5d35a2791f00ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/ledger-entry.json",
+          "blob": "c02c8a8ed8363f37266a8b5873b63a0227930334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/source-manifest.json",
+          "blob": "75ecf5551592db7295eec99cc7e1bd26f420d41e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/station-voting-statistics.csv",
+          "blob": "2e19cd2230161fb7d63e1da4a74b087dea0879d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/town-ballot-subtotals.json",
+          "blob": "90f49382fbe650199203aa8bb0d2cbfaa9359a87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-station-turnout-statistics/verify.py",
+          "blob": "918e0a0f4d9bdcdfc9d301995a4179d98076f96c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-mayor-regional/10014.json",
+          "blob": "c55a10cc50af9ebcf786d721156531223063b0ce"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-township-regional/10014.json",
+          "blob": "01433d55d9779fab001c0027e03d86127ef48ca5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-regional/10014.json",
+          "blob": "32ce1f2c1e2728d89521202198ad81801ebd16f5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10014.json",
+          "blob": "0f946ae9e7b9060eab7b3692316c63c7695ad0b2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10014.json",
+          "blob": "0b059c062b969197713a9368ca439a799c164cef"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+          "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+          "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096"
+        },
+        {
+          "kind": "production",
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+          "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb"
+        }
+      ],
+      "review": {
+        "scope": "五票种1180站次4720四统计原HTML逐格回放，正式5×139单位2780统计逐站分组对账全一致，既有数据不重复计",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "80533f40ca3e2db02d005e46af17f3be16e188ed",
+        "actualLiveVerifyRun": 52351924771,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 87,
+        "latestScopeCompatibilityProof": "reports/research-handoffs/20261229-closed703-705-706-707-708-taitung-adoption-proof.json",
+        "latestScopeCompatibilityHead": "c9e0ac687186b4ccde86b3a1c747c71545d36960"
+      },
+      "exclusions": [
+        "逐站原件与汇总数据实际匹配不等于投开票所法律辖界完整；参考地图不主张当届法界。保留官方码、当届名录、跨年映射、来源/法界及站映射真实任务。",
+        "五原研究成果只核实已正式公开使用字段；不重复计已有票/统计/地图，不重新关闭已关闭PR，不冻结。共享任务键不重复计。"
+      ],
+      "releasePending": true
+    }
+  ]
+}
