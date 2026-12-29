@@ -142,13 +142,33 @@ function overviewCombineMetrics(parts){
 // Minimal standards-based XLSX writer, offline and without third-party CDN.
 // Inline strings are never formulas; nulls remain empty, and rates are numeric.
 const overviewSheetNames=Object.freeze(['选举概况','地区明细','候选人结果','政党统计']);
-function overviewWorkbook(sheets){
+// Reuse the exact CSV scope, including quoting, line breaks and leading zeros.
+function resultWorkbook(csv){
+ const rows=[];let row=[],cell='',quoted=false;
+ const source=csv.replace(/^\uFEFF/,'');
+ for(let i=0;i<source.length;i++){
+  const ch=source[i];
+  if(ch==='"'){
+   if(quoted&&source[i+1]==='"'){cell+='"';i++}else quoted=!quoted;
+  }else if(!quoted&&(ch===','||ch==='\n'||ch==='\r')){
+   row.push(cell);cell='';
+   if(ch!==','){rows.push(row);row=[];if(ch==='\r'&&source[i+1]==='\n')i++}
+  }else cell+=ch;
+ }
+ if(quoted)throw Error('导出内容引号不完整');
+ if(cell||row.length)rows.push([...row,cell]);
+ const head=rows.shift();
+ if(!head||rows.some(r=>r.length>head.length))throw Error('表格列数不一致');
+ for(const r of rows)r.forEach((v,i)=>{if(/^(得票数|有效票|无效票|选举人数|投票人数|数值)$/.test(head[i])&&/^(0|[1-9]\d*)(\.\d+)?$/.test(v))r[i]=Number(v)});
+ return overviewWorkbook({'选举数据':{head,rows}},['选举数据']);
+}
+function overviewWorkbook(sheets,names=overviewSheetNames){
  const encoder=new TextEncoder(),xml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
  const main='http://schemas.openxmlformats.org/spreadsheetml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships',pkg='http://schemas.openxmlformats.org/package/2006/relationships';
  const escape=v=>String(v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
  const col=i=>{let s='';for(i++;i>0;i=Math.floor((i-1)/26))s=String.fromCharCode(65+(i-1)%26)+s;return s};
  const fileList=[],add=(path,body)=>fileList.push([encoder.encode(path),encoder.encode(xml+body)]);
- const data=overviewSheetNames.map(name=>{const d=sheets[name];return {name,head:d?.head?.length?d.head:['资料状态'],rows:d?.rows||[]}});
+ const data=names.map(name=>{const d=sheets[name];return {name,head:d?.head?.length?d.head:['资料状态'],rows:d?.rows||[]}});
  const worksheet=({head,rows})=>{
   if(rows.length>=1048576||head.length>16384)throw Error('数据超出 Excel 工作表容量，请缩小统计范围。');
   const rate=i=>/率[（(]%[）)]/.test(head[i]),range='A1:'+col(head.length-1)+(rows.length+1);
@@ -183,6 +203,6 @@ function overviewWorkbook(sheets){
  const out=new Uint8Array(offset+size+22);let at=0;for(const part of [...chunks,...central,end]){out.set(part,at);at+=part.length}return out;
 }
 
-const api={overviewRepresentativeOffice,overviewBallotLabel,overviewBallotColor,overviewElectionRate,overviewPartyTrendGroups,overviewScopeLabel,overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+const api={overviewRepresentativeOffice,overviewBallotLabel,overviewBallotColor,overviewElectionRate,overviewPartyTrendGroups,overviewScopeLabel,overviewWorkbook,resultWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);

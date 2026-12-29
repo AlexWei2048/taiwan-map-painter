@@ -779,7 +779,7 @@
   const mixed=allLegislative();
   const rawEntries=combinedSeats?.complete?combinedSeats.rows:allLegislative()&&county?[...new Set(result.rows.map(r=>r.party))].map(party=>({party,name:'',count:0,share:legendShare(result,{party,name:''})})):legendEntries(result).map(e=>({...e,share:legendShare(result,e)}));
   const entries=(!mixed&&rawEntries.length&&rawEntries.every(e=>e.name)?namedLegendEntries(result,rawEntries):seatMode?HistoryCore.seatLegendOrder(rawEntries):rawEntries.sort((a,b)=>b.count-a.count)).map(entry=>{
-   if(seatMode&&!entry.name){
+   if((seatMode||kind==='mayor'&&!presidentialMode&&!legislativeMode&&!mayorTownView()&&!voteMetric()&&!county)&&!entry.name){
     const available=width-geometry.labelX-18,label=legendLabel(entry),share=entry.share==='得票率暂无资料'?'—':entry.share;
     // Keep the full party name together whenever it fits the available row.
     // If the seat and rate columns leave too little room, place both values below.
