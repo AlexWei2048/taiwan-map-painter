@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "db971ce6c07f021ced296759883c0cc051631903",
+  "revision": "6f9b197d5625694862ca460522bef2c93e06f39c",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5389,
+  "taskCount": 5386,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3655,
+    "P3": 3652,
     "P4": 744
   },
   "byYear": {
@@ -39,13 +39,13 @@
     "2020": 90,
     "2022": 183,
     "2024": 90,
-    "2026": 134
+    "2026": 131
   },
   "byOffice": {
     "legislative": 1127,
     "provincial-council": 291,
     "council": 1709,
-    "township": 822,
+    "township": 819,
     "national-assembly": 457,
     "mayor": 654,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 46,
     "missing": 1032,
-    "unverified": 4071,
+    "unverified": 4068,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -117928,30 +117928,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "df6d2b05521b95756c93ed5c",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e4e5e32cf1e55c691444296c",
       "year": 2026,
       "office": "township",
@@ -118072,30 +118048,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "fab608388c1a75d9db6f0b1d",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "fb58bb2772bd301fb4fe120d",
       "year": 2026,
       "office": "township",
@@ -118106,30 +118058,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fe0a48853678c10f79c2961f",
-      "year": 2026,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

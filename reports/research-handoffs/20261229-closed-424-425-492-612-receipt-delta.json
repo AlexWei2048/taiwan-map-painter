@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "46a726992954531ebf211419b1157299ad68cfc2",
+  "receipts": [
+    {
+      "number": 424,
+      "head": "f087cd8cd4919cfea068ed684a1b85b83240bfa5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-424-penghu1994-exact-adoption",
+      "reviewedAtMain": "46a726992954531ebf211419b1157299ad68cfc2",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "9e306e6089533e08664cbe6cb830ff728920263b"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "5385c398eeb7ab87551b999d9d92d2b1a148c948"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-township-contemporary-returns/evidence.json",
+          "kind": "evidence",
+          "blob": "a8e923341e875687cc072bd058d54b8ed52f6549"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-township-contemporary-returns/candidates.csv",
+          "kind": "evidence",
+          "blob": "7aaad66036a05ca1c53557191c878086f72d2300"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-penghu1994-registration-gender-adoption/evidence.json",
+          "kind": "evidence",
+          "blob": "bf5669be044e28064a8032881f069e20a8f77274"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+          "kind": "audit",
+          "blob": "d784d8685a6a308cb054e20e834413ed0d86f786"
+        },
+        {
+          "path": "scripts/build_history_local.py",
+          "kind": "runtime",
+          "blob": "d0f01f0152ac3ab78e7de4837036c1ea2b968406"
+        },
+        {
+          "path": "tests/history-1994-penghu-registration-gender-provenance.test.cjs",
+          "kind": "runtime",
+          "blob": "ef062adfb49970f3d1797c26b235dc3ce535ea73"
+        }
+      ],
+      "review": {
+        "scope": "14原乡市长候选票及当选、六乡原有效小计及县合计（64068选举人数、44187有效）；报载县无效1983/推算实投46170未进入乡统计",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "46a726992954531ebf211419b1157299ad68cfc2",
+        "actualLiveVerifyRun": 52479163542,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 18,
+        "proofPath": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+        "sourceLinksCandidateIncrement": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "历史现有范围复核，不计新票、统计、地图或身份字段，不据此关闭或冻结。同期报纸不冒充正式原选举公报；党籍不代替正式推荐，登记描述不等于投票日任免。",
+        "县级报载实投/无效独立范围保留，不写无法逐乡闭合的正式汇总。七新增来源待正式部署实际核验，原字段和旧来源全部保留。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 425,
+      "head": "6005392c4e57cbbbd1899988d4e80a1c6bc0863e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-425-penghu1994-exact-adoption",
+      "reviewedAtMain": "46a726992954531ebf211419b1157299ad68cfc2",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "15b32bfab4f2393ccbc2d325",
+        "4cf5c494f6361c3487e4527a",
+        "c5b7463265efeb4454bed8ef",
+        "49b5abb8066659aca590a206",
+        "50fdba2b8bcc2e5150fbed5f",
+        "55823a87f48f5eb7ea3ba8d8",
+        "627d5891e06da2f592b52252",
+        "826cabac7c4ffc566f538d99",
+        "84973de1a403c168ed0d332a",
+        "b106697d7cbe6c2423830598",
+        "b6af5b035d44c1f4285736b2",
+        "c8791a40bd1c17e922f48c7e",
+        "fb524c7fa6f01f38572d47ff"
+      ],
+      "remaining": [
+        "15b32bfab4f2393ccbc2d325",
+        "4cf5c494f6361c3487e4527a",
+        "c5b7463265efeb4454bed8ef",
+        "49b5abb8066659aca590a206",
+        "50fdba2b8bcc2e5150fbed5f",
+        "55823a87f48f5eb7ea3ba8d8",
+        "627d5891e06da2f592b52252",
+        "826cabac7c4ffc566f538d99",
+        "84973de1a403c168ed0d332a",
+        "b106697d7cbe6c2423830598",
+        "b6af5b035d44c1f4285736b2",
+        "c8791a40bd1c17e922f48c7e",
+        "fb524c7fa6f01f38572d47ff"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "kind": "production",
+          "blob": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json",
+          "kind": "evidence",
+          "blob": "807071c76a891b6b7fecd44a2dba20da283ac2fb"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-penghu1994-registration-gender-adoption/evidence.json",
+          "kind": "evidence",
+          "blob": "bf5669be044e28064a8032881f069e20a8f77274"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+          "kind": "audit",
+          "blob": "d784d8685a6a308cb054e20e834413ed0d86f786"
+        }
+      ],
+      "review": {
+        "scope": "42原议员候选票、19原标记（11连任8新任），一双/雙姓名原形并存",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "46a726992954531ebf211419b1157299ad68cfc2",
+        "actualLiveVerifyRun": 52479163542,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 13,
+        "proofPath": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+        "sourceLinksCandidateIncrement": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "历史现有范围复核，不计新票、统计、地图或身份字段，不据此关闭或冻结。同期报纸不冒充正式原选举公报；党籍不代替正式推荐，登记描述不等于投票日任免。",
+        "县级报载实投/无效独立范围保留，不写无法逐乡闭合的正式汇总。七新增来源待正式部署实际核验，原字段和旧来源全部保留。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 492,
+      "head": "250562e2164b3de566ce833bacc2c7a98d05818d",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-492-penghu1994-exact-adoption",
+      "reviewedAtMain": "46a726992954531ebf211419b1157299ad68cfc2",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ],
+      "remaining": [
+        "0026b7bda4aae685d934b927",
+        "13622ea4cec0a1fe1bec2576",
+        "1af1844eb0e11b9f2e690fdc",
+        "1ecf1bce6ac2c4c2319aa6d3",
+        "1edbb938791c2e304d39eeda",
+        "7328207c1c6e0ffe5e53893a",
+        "7570deedc56baf8cae43942c",
+        "87748e0b3a434beaba5c87c0",
+        "891624417ea6791198ee75c4",
+        "94c44b727f8c5600500e9200",
+        "a416db8e3863812205cc82b5",
+        "b06f028db7de667491937e58",
+        "bf7d8d7cff47dc0ff239ffd9",
+        "c0f697fa0c6c580b22e15159",
+        "e4f214976018b58fe216d2c7",
+        "f800a7a2451dff61509f56cb",
+        "f8e86336e4c79d17f71592dc",
+        "fa31fce86e31227382c10343"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-1994-township.json",
+          "kind": "production",
+          "blob": "9e306e6089533e08664cbe6cb830ff728920263b"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "kind": "production",
+          "blob": "5385c398eeb7ab87551b999d9d92d2b1a148c948"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json",
+          "kind": "evidence",
+          "blob": "db83f2737e34caaa35570d34382f280f1b0c77b1"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/fields.csv",
+          "kind": "evidence",
+          "blob": "b06b1ceebfc4c20a21435b648fc39dba3d78bc7d"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+          "kind": "evidence",
+          "blob": "50bde98831cd49248aa04da7c97b282d3b218ed9"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-penghu1994-registration-gender-adoption/evidence.json",
+          "kind": "evidence",
+          "blob": "bf5669be044e28064a8032881f069e20a8f77274"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+          "kind": "audit",
+          "blob": "d784d8685a6a308cb054e20e834413ed0d86f786"
+        },
+        {
+          "path": "scripts/build_history_local.py",
+          "kind": "runtime",
+          "blob": "d0f01f0152ac3ab78e7de4837036c1ea2b968406"
+        },
+        {
+          "path": "tests/history-1994-penghu-registration-gender-provenance.test.cjs",
+          "kind": "runtime",
+          "blob": "ef062adfb49970f3d1797c26b235dc3ce535ea73"
+        }
+      ],
+      "review": {
+        "scope": "6旧已采用性别，另7条同期登记来源补充待部署（其中第7原字段由其他研究已核）",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "46a726992954531ebf211419b1157299ad68cfc2",
+        "actualLiveVerifyRun": 52479163542,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 18,
+        "proofPath": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+        "sourceLinksCandidateIncrement": 7,
+        "releasePending": true
+      },
+      "exclusions": [
+        "历史现有范围复核，不计新票、统计、地图或身份字段，不据此关闭或冻结。同期报纸不冒充正式原选举公报；党籍不代替正式推荐，登记描述不等于投票日任免。",
+        "县级报载实投/无效独立范围保留，不写无法逐乡闭合的正式汇总。七新增来源待正式部署实际核验，原字段和旧来源全部保留。"
+      ],
+      "releasePending": true
+    },
+    {
+      "number": 612,
+      "head": "8ea3866bc58d27b114bc59c194d3fdf3374fbce8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261229-closed-612-penghu1994-exact-adoption",
+      "reviewedAtMain": "46a726992954531ebf211419b1157299ad68cfc2",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "15b32bfab4f2393ccbc2d325",
+        "4cf5c494f6361c3487e4527a",
+        "c5b7463265efeb4454bed8ef",
+        "49b5abb8066659aca590a206",
+        "50fdba2b8bcc2e5150fbed5f",
+        "55823a87f48f5eb7ea3ba8d8",
+        "627d5891e06da2f592b52252",
+        "826cabac7c4ffc566f538d99",
+        "84973de1a403c168ed0d332a",
+        "b106697d7cbe6c2423830598",
+        "b6af5b035d44c1f4285736b2",
+        "c8791a40bd1c17e922f48c7e",
+        "fb524c7fa6f01f38572d47ff"
+      ],
+      "remaining": [
+        "15b32bfab4f2393ccbc2d325",
+        "4cf5c494f6361c3487e4527a",
+        "c5b7463265efeb4454bed8ef",
+        "49b5abb8066659aca590a206",
+        "50fdba2b8bcc2e5150fbed5f",
+        "55823a87f48f5eb7ea3ba8d8",
+        "627d5891e06da2f592b52252",
+        "826cabac7c4ffc566f538d99",
+        "84973de1a403c168ed0d332a",
+        "b106697d7cbe6c2423830598",
+        "b6af5b035d44c1f4285736b2",
+        "c8791a40bd1c17e922f48c7e",
+        "fb524c7fa6f01f38572d47ff"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "kind": "production",
+          "blob": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7"
+        },
+        {
+          "path": "history-local.js",
+          "kind": "runtime",
+          "blob": "8a9052f5a53d16bf3ef1a4d21c7c278c8ad3d31e"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "de67265a09a46edb0b5fb85fc85ce0b2190ca303"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+          "kind": "evidence",
+          "blob": "d1d631f3b77d08a7f4967988718ed250ef8e6b4b"
+        },
+        {
+          "path": "sources/history-expansion/research/20261229-penghu1994-registration-gender-adoption/evidence.json",
+          "kind": "evidence",
+          "blob": "bf5669be044e28064a8032881f069e20a8f77274"
+        },
+        {
+          "path": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+          "kind": "audit",
+          "blob": "d784d8685a6a308cb054e20e834413ed0d86f786"
+        }
+      ],
+      "review": {
+        "scope": "9个投票前同期新人/唯一在任报导对应正式既有非现任标记",
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "46a726992954531ebf211419b1157299ad68cfc2",
+        "actualLiveVerifyRun": 52479163542,
+        "netNew": 0,
+        "newFormalAdoption": 0,
+        "taskDelta": 0,
+        "retainedTaskKeys": 13,
+        "proofPath": "reports/research-handoffs/20261229-closed-424-425-492-612-penghu1994-adoption-proof.json",
+        "sourceLinksCandidateIncrement": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "历史现有范围复核，不计新票、统计、地图或身份字段，不据此关闭或冻结。同期报纸不冒充正式原选举公报；党籍不代替正式推荐，登记描述不等于投票日任免。",
+        "县级报载实投/无效独立范围保留，不写无法逐乡闭合的正式汇总。七新增来源待正式部署实际核验，原字段和旧来源全部保留。"
+      ],
+      "releasePending": true
+    }
+  ]
+}
