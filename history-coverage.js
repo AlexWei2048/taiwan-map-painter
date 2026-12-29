@@ -1992,6 +1992,43 @@ function applyKaohsiungProvincial1989(snapshot,out,archive,normalize){
  }
  return out;
 }
+// Only regional contests with a complete independent roll and a matching gazette.
+// The county shares of cross-county minority votes never enter these sums.
+function checkRegional1989Roll(e,rs,district,notice,k,h){
+ const south=district==='高雄縣',city=district==='新竹市';
+ if(!south&&!city)return;
+ if(e.status!=='partial_verified'||e.contests!==1||e.partialArchives||
+    [e.dataStatus,e.sourceState,e.verificationStatus].includes('conflict')||
+    e.earlyAuditGaps?.some(g=>g.status==='conflict')||e.metrics.some(m=>m.group==='core'&&m.complete!==m.total))return;
+ const expected=south?[
+  ['林仙保',69686,true],['林源山',63851,true],['余玲雅',151934,true],['吳大清',63293,true],
+  ['鍾德珍',62920,true],['陳景星',60777,false],['趙良燕',53742,false]
+ ]:[['張蔡美',85391,true],['吳漢奇',3364,false],['魏秀珍',45941,false]];
+ const ref=south?k.regional.verifiedCandidates:h.groups.find(g=>g.ballot==='regional')?.votes;
+ const stats=south?[683017,542339,526203,16136]:[198671,139193,134696,4497];
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ const roster=e.metrics.find(m=>m.label==='已存候选人'),n=expected.length;
+ const winners=notice.rows.filter(x=>x.ballot==='regional'&&x.district===district&&x.accepted);
+ if(roster?.complete!==n||(roster.total!=null&&roster.total!==n)||rs.length!==n||ref?.length!==n||
+    !e.verificationReports.includes(south?kaohsiungProvincial1989Path:provincial1989HsinchuPath)||
+    (south?k.sources.original.sha256!=='2b1ab36f7bb87ad0f482fc456ee6d3d46ba721caf7b213d66b1c330554aded7f':
+      h.sources.chronicle_869.sha256!=='0e3feb269263fa08bdc90d47a719b1f05936fde0fe7ca17b456856d5070f5c5e')||
+    notice.source?.independentRefetch?.pageRenderSha256?.[2]!=='e618de670eba4744363392aeb47366e21553793abff313fd1c432e0a1085caaf'||
+    winners.length!==(south?5:1)||rs.reduce((s,r)=>s+r.votes,0)!==stats[2]||stats[2]+stats[3]!==stats[1]||stats[1]>stats[0])return;
+ for(const [i,[name,votes,won]] of expected.entries()){
+  const num=i+1,r=rs.find(x=>x.number===num),v=ref.find(x=>x.number===num);
+  if(!r||!v||v.name!==name||v.votes!==votes||(south?v.elected:v.printedElected)!==won||
+     r.votes!==votes||r.elected!==won||r.reportedElected!==won||r.gender!==v.gender||
+     fields.some((f,j)=>r.statistics?.[f]!==stats[j])||
+     (won&&!winners.some(x=>x.name===name&&x.number===num&&x.votes===votes&&x.pdfPage===3&&x.printedPage===8)))return;
+ }
+ roster.total=n;e.rosterVerified=e.rosterCountVerified=true;e.status='core';
+ e.evidenceDimensions={...e.evidenceDimensions,roster:true};
+ e.metrics.push({group:'core',label:'区域名册、逐人得票及当选栏对账',complete:n,total:n});
+ e.coverageNotes=e.coverageNotes.filter(x=>!x.startsWith('二手表逐选区内部对账通过'));
+ e.coverageNotes.push((south?'原高雄县选委会结果清册印311页，7人526,203票，5人当选。':'《续修新竹市志》印869至870页表3-3、3-4，3人134,696票，1人当选。')+
+   '当选人另与1989年12月9日中选会公告印8页逐名核对。仅限区域票，分乡镇票、现任身份及推荐证据另核。');
+}
 function appendProvincial1989InitialNotice(out,raw,k,o,taipei,t,h,normalize=defaultNorm){
  if(!raw?.localResearch?.initialWinnerNotice)return out;
  const E=typeof module!=='undefined'&&module.exports?require('./history-early-seat-map.js'):root.HistoryEarlySeatMap;
@@ -2005,6 +2042,7 @@ function appendProvincial1989InitialNotice(out,raw,k,o,taipei,t,h,normalize=defa
   e.metrics.push({group:'identity',label:'正式当选标记独立核实',complete:rs.filter(r=>r.elected===true).length,total:seats});
   if(e!==out.all&&e.county===countyKey(normalize('宜蘭縣'),1989)&&rs.filter(x=>x.elected===true).length===2&&
      yilanSheetMatches('regional',o.records.find(x=>x.nature==='regular')))yilanRegularCore(e,'regional');
+  if(e!==out.all)checkRegional1989Roll(e,rs,district,raw.localResearch.initialWinnerNotice,k,h);
   e.coverageNotes.push('初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。');
  }
  return out;

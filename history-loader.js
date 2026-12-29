@@ -267,6 +267,7 @@
  versions['history-coverage.js']+='-yilan2026-township-original-source-v1';
  versions['history-coverage.js']+='-taitung2026-township-original-source-v1';
  versions['history-coverage.js']+='-yilan-original-1989-98-v1';
+ for(const file of ['history-coverage.js','history-early-seat-map.js'])versions[file]+='-provincial-kh-hc89-v1';
  versions['history-village-core.js']+='-chiayi2009-county-glyph4-v1';versions['history-villages.js']+='-chiayi2009-county-glyph4-v1';
  versions['history-village-core.js']+='-chiayi2012-county-glyph4-v1';versions['history-villages.js']+='-chiayi2012-county-glyph4-v1';
  versions['history-village-core.js']+='-chiayi2008-county-glyph4-v1';versions['history-villages.js']+='-chiayi2008-county-glyph4-v1';
