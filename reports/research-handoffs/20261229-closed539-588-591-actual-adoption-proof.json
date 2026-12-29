@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "scope": "Three new narrow historical receipts, nine preexisting source metadata scopes (not fresh data), actual original source replays; distinct database/context fields",
+  "preparedParent": "797bed5ab33a335f0ab537409f1a21ae051c045c",
+  "actualPublishedMain": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+  "actualPublicMatched10": {
+    "assets/history-by-elections.json": "c4668fb66b0fb2f112219c2e08422047b9027076",
+    "history-by-election-core.js": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+    "history-by-election-ui.js": "aefa42414885910efdadca5fceb248dee623e381",
+    "history-loader.js": "5975e5156223c46c2012c763fb3595eaa020c533",
+    "index.html": "26d9d58c807c9321a6654fcb083a1142580d9260",
+    "reports/by-election-backfill-queue.json": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+    "reports/village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json": "6d99c51996ea788be1d2eba82ffd11d466cc010b",
+    "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json": "51c5e3386ca7f33310a1e79dc0588fb7f9f5c5e9",
+    "sources/history-expansion/research/shoufeng-2012-precinct-returns-2020-notice.json": "a51d6d28c40efbcb692a7c4e1c6a1d12f1069528"
+  },
+  "originalPRFiles": [
+    [
+      539,
+      "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json",
+      "6d99c51996ea788be1d2eba82ffd11d466cc010b",
+      "6d99c51996ea788be1d2eba82ffd11d466cc010b",
+      false
+    ],
+    [
+      539,
+      "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/handoff.md",
+      "2ee50a43153b5e6a20388200f40ca0eb6659f128",
+      "2ee50a43153b5e6a20388200f40ca0eb6659f128",
+      false
+    ],
+    [
+      539,
+      "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/verify.cjs",
+      "42a78942ba9505baa5f0dd06b9759b741277bcbb",
+      "42a78942ba9505baa5f0dd06b9759b741277bcbb",
+      false
+    ],
+    [
+      588,
+      "reports/research-handoffs/2011-10-08-pingtung-council-d15-original-notices.md",
+      "b8837c270da7e95c4578f02d10b6ff5061e3d51a",
+      "b8837c270da7e95c4578f02d10b6ff5061e3d51a",
+      false
+    ],
+    [
+      588,
+      "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json",
+      "51c5e3386ca7f33310a1e79dc0588fb7f9f5c5e9",
+      "51c5e3386ca7f33310a1e79dc0588fb7f9f5c5e9",
+      false
+    ],
+    [
+      588,
+      "sources/history-expansion/research/verify-2011-10-08-pingtung-council-d15-original-notices.py",
+      "586ac92a1cba87ef03cbcd0ccf79e1f21f653948",
+      "586ac92a1cba87ef03cbcd0ccf79e1f21f653948",
+      false
+    ],
+    [
+      591,
+      "reports/research-handoffs/shoufeng-2012-precinct-returns-2020-notice.md",
+      "3a3a2046740336781b488cf35d61feed2469ee53",
+      "3a3a2046740336781b488cf35d61feed2469ee53",
+      false
+    ],
+    [
+      591,
+      "sources/history-expansion/research/shoufeng-2012-precinct-returns-2020-notice.json",
+      "a51d6d28c40efbcb692a7c4e1c6a1d12f1069528",
+      "a51d6d28c40efbcb692a7c4e1c6a1d12f1069528",
+      false
+    ],
+    [
+      591,
+      "sources/history-expansion/research/verify-shoufeng-2012-precinct-returns-2020-notice.py",
+      "72162c9c4ea2f403b0853754fe9103ffbcef4043",
+      "72162c9c4ea2f403b0853754fe9103ffbcef4043",
+      false
+    ]
+  ],
+  "sourceReplay": {
+    "539": [
+      [
+        "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf",
+        766910,
+        "fca851c009d47793e0bb58f0cfd5a72b693c990d8c75ee8296b1e89155c4f41e",
+        "page1 exact minutes 第362次: 2011-10-14 中選務字第1003150345號实际公告"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf",
+        32360,
+        "2e0885d439336ecffde5254292f19ab15d46539a30262f85d0d3c958fd2a72f2",
+        "page1 independently visually read 105.4.16 屏選一字第10531502141號 歸曉惠 女 無1419"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf",
+        34279,
+        "beed55bd96f31b42dfca2aa866cd2db057ffe7436f18dff51f6fae9a700419a1",
+        "page1 independently visually read 105.6.3 屏選一字第10531502761號 林秀琴 女 無7136"
+      ],
+      [
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf",
+        75704,
+        "13eddc8d12e8a362540e7c58d4b88a4be77708835faf5bb62b42993d78bf5227",
+        "page1 exact text 2016-06-28 vs Gazette issue2016-07-01; 1053150132; 車牧勒薩以．拉勒格安 Cemelesai Ljaljegan 男 無1533"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf",
+        208882,
+        "9f4e739d2054ce252022d9af572408d3ba6f1919fda5ed61ef824398248234e3",
+        "page1 signed and sealed image visually read 108.10.30 中選務字第1083150478號 田韻馨 女 無3308"
+      ]
+    ],
+    "588": [
+      [
+        "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf",
+        31060841,
+        "1d83612bf7f6a7ac4c9aabe5026f7ca32cc8f108c9fdbca0c6f8619431b2018d",
+        "582-page government record. Exact textual pages512 printed502: ten stations; page515 printed505 actual original winner notice 許天賜 男 無1658 date2011-10-14 doc1003150345; page564 printed554 董貴妹970 no & 許天賜1658 yes, both raw recommendation blank. Independent program confirmed exact ten station names/assignments and two result rows; no station or township returns, not village map."
+      ]
+    ],
+    "591": [
+      [
+        "https://web.cec.gov.tw/api/file/4a7f2c43-64a0-41a8-bcbe-64eb5627457f.pdf",
+        167946,
+        "d93b2ec0ee12800c8fa51b36df5e797efe960e5e79e75875832c639e63bfdd8a",
+        "page1 full printed table, 21 actual station rows, each nine raw fields exactly matched (189 field values), source totals 5109 votes/14990 registered/5229 ballots/5109 valid/120 invalid; one invalid true zero; issuedNotCast all21 zero, control only."
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/5c06ac7c-e486-4d1d-b2bb-b815d2bf48c8.pdf",
+        221887,
+        "0906f3f692a2c82a15bc506980cf3aef6ffc059179ea92a9395016c89bf8ffa1",
+        "page1 current original #353 explicit 2020-04-21 actual publication, document absent"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/67e50f78-14fb-438e-b306-d8d49318a95e.pdf",
+        332712,
+        "01bbcf9420c731d445b0b8adbbba952fce870765151e7b48c22a6d10391c2b61",
+        "page1 official result image visually read 劉耀宗4148、徐雪玉3569，both formal 無; 15224/7822/7717/105 exact. No signed announcement publication document obtained."
+      ]
+    ]
+  },
+  "actualRuntimeNativeNodePublic": {
+    "validate": [],
+    "rowsAndNativeLinks": [
+      {
+        "id": "by:council:2011-10-08:屏东县:15",
+        "actualLink": {
+          "label": "当选公告发布记录（会议纪要）",
+          "source": "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf#page=1"
+        },
+        "rows": [
+          [
+            2,
+            "許天賜",
+            "男",
+            "無黨籍",
+            1658,
+            true,
+            false
+          ],
+          [
+            1,
+            "董貴妹",
+            "女",
+            "無黨籍",
+            970,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 4424,
+          "ballotsCast": 2648,
+          "validVotes": 2628,
+          "invalidVotes": 20,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 59.85533453887884,
+          "candidateCount": 2,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:township:2016-04-09:屏东县:三地門鄉",
+        "actualLink": {
+          "label": "当选公告",
+          "source": "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf#page=1"
+        },
+        "rows": [
+          [
+            3,
+            "歸曉惠",
+            "女",
+            "無黨籍",
+            1419,
+            true,
+            false
+          ],
+          [
+            2,
+            "車牧勒薩以‧拉勒格安 Cemelesai Ljaljegan",
+            "男",
+            "無黨籍",
+            1239,
+            false,
+            false
+          ],
+          [
+            4,
+            "潘勝富",
+            "男",
+            "無黨籍",
+            831,
+            false,
+            false
+          ],
+          [
+            1,
+            "包水生 Pacekelj Cigaw",
+            "男",
+            "無黨籍",
+            291,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 6048,
+          "ballotsCast": 3804,
+          "validVotes": 3780,
+          "invalidVotes": 24,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 62.89682539682539,
+          "candidateCount": 4,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:township:2016-05-28:屏东县:里港鄉",
+        "actualLink": {
+          "label": "当选公告",
+          "source": "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf#page=1"
+        },
+        "rows": [
+          [
+            1,
+            "林秀琴",
+            "女",
+            "無黨籍",
+            7136,
+            true,
+            false
+          ],
+          [
+            2,
+            "許國華",
+            "男",
+            "民主進步黨",
+            6032,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 21658,
+          "ballotsCast": 13337,
+          "validVotes": 13168,
+          "invalidVotes": 169,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 61.580016622033426,
+          "candidateCount": 2,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:council:2016-06-25:屏东县:9",
+        "actualLink": {
+          "label": "当选公告",
+          "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf#page=1"
+        },
+        "rows": [
+          [
+            1,
+            "車牧勒薩以‧拉勒格安 Cemelesai Ljaljegan",
+            "男",
+            "無黨籍",
+            1533,
+            true,
+            false
+          ],
+          [
+            2,
+            "張利惠",
+            "女",
+            "無黨籍",
+            1261,
+            false,
+            false
+          ],
+          [
+            3,
+            "陳忠雄",
+            "男",
+            "無黨籍",
+            647,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 5932,
+          "ballotsCast": 3454,
+          "validVotes": 3441,
+          "invalidVotes": 13,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 58.22656776803776,
+          "candidateCount": 3,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:council:2019-10-26:花莲县:8",
+        "actualLink": {
+          "label": "当选公告",
+          "source": "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf#page=1"
+        },
+        "rows": [
+          [
+            2,
+            "田韻馨",
+            "女",
+            "無黨籍",
+            3308,
+            true,
+            false
+          ],
+          [
+            1,
+            "胡孝民",
+            "男",
+            "中國國民黨",
+            2730,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 15693,
+          "ballotsCast": 6098,
+          "validVotes": 6038,
+          "invalidVotes": 60,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 38.858089594086536,
+          "candidateCount": 2,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:township:2012-08-11:花莲县:壽豐鄉",
+        "actualLink": null,
+        "rows": [
+          [
+            1,
+            "張懷文",
+            "女",
+            "無黨籍",
+            5109,
+            true,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 14990,
+          "ballotsCast": 5229,
+          "validVotes": 5109,
+          "invalidVotes": 120,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 34.88325550366911,
+          "candidateCount": 1,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      },
+      {
+        "id": "by:township:2020-04-18:花莲县:壽豐鄉",
+        "actualLink": {
+          "label": "当选公告发布记录（会议纪要）",
+          "source": "https://web.cec.gov.tw/api/file/5c06ac7c-e486-4d1d-b2bb-b815d2bf48c8.pdf#page=1"
+        },
+        "rows": [
+          [
+            1,
+            "劉耀宗",
+            "男",
+            "無黨籍",
+            4148,
+            true,
+            false
+          ],
+          [
+            2,
+            "徐雪玉",
+            "女",
+            "無黨籍",
+            3569,
+            false,
+            false
+          ]
+        ],
+        "turnout": {
+          "registeredVoters": 15224,
+          "ballotsCast": 7822,
+          "validVotes": 7717,
+          "invalidVotes": 105,
+          "partial": {},
+          "accumulated": false,
+          "hidePeopleMetrics": false,
+          "peopleComparison": true,
+          "turnout": 51.379400945874934,
+          "candidateCount": 2,
+          "electedCount": 1
+        },
+        "mirrorCandidates": true,
+        "mirrorNotice": true,
+        "mirrorPrecinctEvidence": true,
+        "mirrorPrecinctScope": true
+      }
+    ],
+    "description": "Native actual Node public core with actual URL class; all six applicable links correct. Existing public UI reads winnerAnnouncementLink and candidateRows; no claim separate metadata displayed."
+  },
+  "rawIntermediateReplay": {
+    "shoufeng2012": {
+      "stations": 21,
+      "exactRawFieldValues": 189,
+      "fields": [
+        "candidateVotes",
+        "valid",
+        "invalid",
+        "ballots",
+        "issuedNotCast",
+        "issued",
+        "unused",
+        "electorate",
+        "turnoutPercent"
+      ],
+      "total": {
+        "candidateVotes": 5109,
+        "valid": 5109,
+        "invalid": 120,
+        "ballots": 5229,
+        "issuedNotCast": 0,
+        "issued": 5229,
+        "unused": 9761,
+        "electorate": 14990
+      },
+      "invalidTrueZeros": 1
+    },
+    "pingtung2011": {
+      "stations": 10,
+      "towns": 4,
+      "officialRows": [
+        [
+          "董貴妹",
+          970,
+          false
+        ],
+        [
+          "許天賜",
+          1658,
+          true
+        ]
+      ],
+      "noLowerLevelReturns": true
+    }
+  },
+  "scopeDetails": {
+    "539": {
+      "scope": "Five prior formal notice objects actually rendered by public core winnerAnnouncementLink; independently re-read exact five original PDFs. 2011 actual publication proof still minutes label, four direct notices same vote values, no 2016 media1495 inference.",
+      "actualFields": [
+        [
+          "by:council:2011-10-08:屏东县:15",
+          "winnerAnnouncement",
+          {
+            "label": "当选公告发布记录（会议纪要）",
+            "source": "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf#page=1"
+          }
+        ],
+        [
+          "by:township:2016-04-09:屏东县:三地門鄉",
+          "winnerAnnouncement",
+          {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf#page=1"
+          }
+        ],
+        [
+          "by:township:2016-05-28:屏东县:里港鄉",
+          "winnerAnnouncement",
+          {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf#page=1"
+          }
+        ],
+        [
+          "by:council:2016-06-25:屏东县:9",
+          "winnerAnnouncement",
+          {
+            "label": "当选公告",
+            "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf#page=1"
+          }
+        ],
+        [
+          "by:council:2019-10-26:花莲县:8",
+          "winnerAnnouncement",
+          {
+            "label": "当选公告",
+            "source": "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf#page=1"
+          }
+        ]
+      ],
+      "exclusions": [
+        "2011 source direct notice not same evidence as #588; do not duplicate notice sources or counts. 2016 Pingtung D9 alternate media1495 remains unresolved scope, no分乡票数分摊.",
+        "All exact 3 town and 5 village queues remain; no geometry certification or field changes."
+      ]
+    },
+    "588": {
+      "scope": "Original #588 official winner annex and polling-station geography metadata are actually stored in formal asset and canonical mirror; existing district result two vote values actual core display, original full record independently read. Formal visible announcement link is still #539 minutes; #588 attached original evidence not claimed separately rendered.",
+      "actualFields": [
+        [
+          "by:council:2011-10-08:屏东县:15",
+          "winnerAnnouncement.originalNoticeEvidence",
+          "official record page515"
+        ],
+        [
+          "by:council:2011-10-08:屏东县:15",
+          "precinctScopeEvidence",
+          "official station assignment page512"
+        ]
+      ],
+      "exclusions": [
+        "No new formal votes, existing970/1658 exact, no station/town returns or historical legal geometry. Raw result roll recommendation blank versus winning notice 無 preserved.",
+        "Existing visible #539 winner link remains unchanged; not a new visible source link. Town and village tasks retained."
+      ]
+    },
+    "591": {
+      "scope": "2012 station total evidence already attached to formal production/mirror; existing township statistics and vote displayed, actual original21 rows independently replayed. 2020 publication confirmation actual public winner link. No claim station table rendered, no village allocation, no newly added votes.",
+      "actualFields": [
+        [
+          "by:township:2012-08-11:花莲县:壽豐鄉",
+          "precinctReturnEvidence",
+          "original totals corroboration"
+        ],
+        [
+          "by:township:2020-04-18:花莲县:壽豐鄉",
+          "winnerAnnouncement",
+          "2020 actual publication minutes link"
+        ]
+      ],
+      "exclusions": [
+        "2012 21 original station rows held as intermediate evidence; no village map or estimate. 2020 announcement document and signed original still missing, preserve null.",
+        "Both village tasks still active, no new fields/tickets or closure."
+      ]
+    }
+  },
+  "originalTaskKeys": {
+    "539": [
+      "by:council:2011-10-08:屏东县:15#town",
+      "by:council:2016-06-25:屏东县:9#town",
+      "by:council:2019-10-26:花莲县:8#town"
+    ],
+    "588": [
+      "by:council:2011-10-08:屏东县:15#town"
+    ],
+    "591": [
+      "village:by:township:2020-04-18:花莲县:壽豐鄉",
+      "village:by:township:2012-08-11:花莲县:壽豐鄉"
+    ]
+  },
+  "allActualRemaining": {
+    "539": [
+      "by:council:2019-10-26:花莲县:8#town",
+      "by:council:2016-06-25:屏东县:9#town",
+      "by:council:2011-10-08:屏东县:15#town",
+      "village:by:council:2019-10-26:花莲县:8",
+      "village:by:council:2016-06-25:屏东县:9",
+      "village:by:township:2016-05-28:屏东县:里港鄉",
+      "village:by:township:2016-04-09:屏东县:三地門鄉",
+      "village:by:council:2011-10-08:屏东县:15"
+    ],
+    "588": [
+      "by:council:2011-10-08:屏东县:15#town",
+      "village:by:council:2011-10-08:屏东县:15"
+    ],
+    "591": [
+      "village:by:township:2020-04-18:花莲县:壽豐鄉",
+      "village:by:township:2012-08-11:花莲县:壽豐鄉"
+    ]
+  },
+  "distinctActiveRemaining": [
+    "by:council:2019-10-26:花莲县:8#town",
+    "by:council:2016-06-25:屏东县:9#town",
+    "by:council:2011-10-08:屏东县:15#town",
+    "village:by:council:2019-10-26:花莲县:8",
+    "village:by:council:2016-06-25:屏东县:9",
+    "village:by:township:2016-05-28:屏东县:里港鄉",
+    "village:by:township:2016-04-09:屏东县:三地門鄉",
+    "village:by:council:2011-10-08:屏东县:15",
+    "village:by:township:2020-04-18:花莲县:壽豐鄉",
+    "village:by:township:2012-08-11:花莲县:壽豐鄉"
+  ],
+  "newFormalDataFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
