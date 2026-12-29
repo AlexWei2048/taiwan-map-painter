@@ -1,7 +1,12 @@
 (()=>{'use strict';
-const $=id=>document.getElementById(id),cfg=window.GUESTBOOK_CONFIG||{},dlg=$('guestbookDialog'),adminDlg=$('guestbookAdminDialog');
+const cfg=window.GUESTBOOK_CONFIG||{};
 let url='';try{const u=new URL(cfg.url);if(u.protocol==='https:'&&u.pathname==='/'&&!u.search&&!u.hash&&!u.username&&!u.password)url=u.origin}catch{}
-const online=cfg.enabled===true&&!!url;if(!online&&!new URLSearchParams(location.search).has('guestbook-preview'))return;
+const online=cfg.enabled===true&&!!url;
+// Disabled public guestbook must not initialize storage, dialogs or network calls.
+// Keep an explicit loopback-only UI preview for development; request() still rejects all offline RPCs.
+const loopbackPreview=(location.protocol==='http:'||location.protocol==='https:')&&['localhost','127.0.0.1','[::1]'].includes(location.hostname)&&new URLSearchParams(location.search).has('guestbook-preview');
+if(!online&&!loopbackPreview)return;
+const $=id=>document.getElementById(id),dlg=$('guestbookDialog'),adminDlg=$('guestbookAdminDialog');
 $('guestbookOpen').hidden=false;
 const form=$('guestbookForm'),note=$('guestbookNotice'),status=$('guestbookStatus'),list=$('guestbookList'),submit=$('guestbookSubmit');
 const labels={suggestion:'使用建议',correction:'资料纠错',feature:'新增功能',bug:'故障反馈',other:'其他'},states={pending:'待审核',approved:'已审核',rejected:'未公开'},progress={new:'待处理',accepted:'已采纳',working:'处理中',done:'已完成',declined:'暂不采纳'};
