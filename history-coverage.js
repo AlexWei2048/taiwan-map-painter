@@ -3696,6 +3696,17 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     // personal name. Match the same documented display exception without
     // accepting a different raw identity; do not change party or place text.
     const sourceCandidate=c=>{
+     // Both original 2022 South source evidence arrays deliberately store
+     // the raw OpenCC name fingerprint, while the public app preserves the
+     // personal glyph 乾. Authenticate only the two exact CEC/NCCU/official
+     // registration identities before returning their recorded fingerprint.
+     if(year===2022&&office==='township'&&kind==='candidate_records'){
+      const witness=county==='云林县'&&c.candidacy_id==='cand-a44204b3d544dae7fb17'?{contest:'2022-township:regional:10009190',ballot:1,official:'呂老乾',stored:'吕老干',display:'吕老乾',priorSource:'https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P:8::8>:8A888888iii(('}:county==='屏东县'&&c.candidacy_id==='cand-ef15e6e233354ab70ad5'?{contest:'2022-township:regional:10013120',ballot:3,official:'林碧乾',stored:'林碧干',display:'林碧乾',priorSource:'https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P:8::8>:9;888888iii(('}:null;
+      if(witness&&(e.report===south2022TownshipSourcePath||(!e.report&&e.source===witness.priorSource))){
+       const names=root.CandidateNameNormalization||(typeof module!=='undefined'&&module.exports?require('./candidate-name-normalization.js'):null);
+       return c.contest_id===witness.contest&&Number(c.ballot_number)===witness.ballot&&c.candidate_name_official===witness.official&&c.candidate_name===witness.stored&&names?.convert(c.candidate_name_official,norm)===witness.display&&names?.correct(sourceText(c.candidate_name))===witness.display?witness.stored:null;
+      }
+     }
      if(year===2024&&office==='legislative'&&c.candidacy_id==='legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾'){
       const names=root.CandidateNameNormalization||(typeof module!=='undefined'&&module.exports?require('./candidate-name-normalization.js'):null);
       return c.candidate_name==='魏耀乾'&&names?.correct(sourceText(c.candidate_name))==='魏耀乾'?'魏耀乾':null;
