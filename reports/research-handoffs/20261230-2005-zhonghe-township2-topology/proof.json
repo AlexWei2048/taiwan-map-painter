@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "41c427c307db670ac82fa3b42825a1457196c53e",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "中和市",
+  "townCode": "10001030",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "2dac9d72e96a5ec071701a669977e6e596beaf541b5b249044d34679f8e78cb3",
+  "registry": {
+    "threeOriginalArchivesAll93Identical": true,
+    "selected2ExactNameAndCode": true,
+    "laterEach93RowsAnd2SameTraditionalNames": true,
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "codeTransition": "99-11 and 101-12 exact new codes, earlier old codes exact for both selected units."
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "9e63a8b927a29eae37760d45761e0f98e57fd5169a5150abc36ed7d4fa5b89f9",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "selected2Polygons": 2,
+    "old2PathExactToPriorReference": 2,
+    "old2NameExactToPriorReference": 2,
+    "checkedSelectedTopology": 2,
+    "checkedBboxPairs": 22,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 2,
+    "sourceTopologyRawAndProjected": {
+      "neighbors": 20,
+      "exactProjectionPaths": 20,
+      "targetSelected": 2,
+      "pairCount": 22,
+      "maxRawIntersectionArea": 0,
+      "maxProjectedIntersectionArea": 0,
+      "invalidPairs": [],
+      "pairs": [
+        [
+          "10001030027",
+          "10001030030",
+          0,
+          0
+        ],
+        [
+          "10001030028",
+          "10001030030",
+          0,
+          0
+        ],
+        [
+          "10001030029",
+          "10001030030",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001030032",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001030072",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001030076",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001040034",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001060009",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001060015",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001060052",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001060062",
+          0,
+          0
+        ],
+        [
+          "10001030030",
+          "10001060066",
+          0,
+          0
+        ],
+        [
+          "10001030032",
+          "10001030040",
+          0,
+          0
+        ],
+        [
+          "10001030036",
+          "10001030040",
+          0,
+          0
+        ],
+        [
+          "10001030039",
+          "10001030040",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001030077",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001030078",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001030079",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001060015",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001060052",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001060066",
+          0,
+          0
+        ],
+        [
+          "10001030040",
+          "10001060067",
+          0,
+          0
+        ]
+      ],
+      "priorInvalidRawType": "Polygon",
+      "priorInvalidRawArcs": [
+        [
+          -1106,
+          1867,
+          -1702,
+          -1863,
+          -1867,
+          1868,
+          1869,
+          -1743
+        ],
+        [
+          1870
+        ]
+      ],
+      "priorInvalidGeoId": "65000060052",
+      "priorInvalidProjectedGeoid": "10001060052",
+      "priorInvalidRawValid": true,
+      "priorInvalidProjectedValid": true,
+      "projectionSource": "reports/research-handoffs/20261222-2012-national/render-reference.py"
+    },
+    "ringOwnership": "Original TopoJSON explicit Polygon, first exterior and second interior hole. No geometry modification, repair, altered tolerance, or legal election-day boundary claim."
+  },
+  "unitCodes": {
+    "01:001:00:002:0163": "10001030030",
+    "01:001:00:002:0177": "10001030040"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:002:0163",
+      "name": "秀景里",
+      "mapId": "10001030030",
+      "geoOriginalId": "65000030030",
+      "votes": [
+        [
+          "2005-township:台北县:regional:中和市:1",
+          1392
+        ],
+        [
+          "2005-township:台北县:regional:中和市:2",
+          1185
+        ],
+        [
+          "2005-township:台北县:regional:中和市:3",
+          762
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5296,
+        "ballots_cast": 3470,
+        "valid_votes": 3339,
+        "invalid_votes": 131
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001030030"
+    },
+    {
+      "id": "01:001:00:002:0177",
+      "name": "景南里",
+      "mapId": "10001030040",
+      "geoOriginalId": "65000030040",
+      "votes": [
+        [
+          "2005-township:台北县:regional:中和市:1",
+          521
+        ],
+        [
+          "2005-township:台北县:regional:中和市:2",
+          905
+        ],
+        [
+          "2005-township:台北县:regional:中和市:3",
+          346
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2745,
+        "ballots_cast": 1825,
+        "valid_votes": 1772,
+        "invalid_votes": 53
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001030040"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:002:0140",
+      "name": "瓦窯里",
+      "why": "Exact historical glyph continuity/geometry remains unproved."
+    },
+    {
+      "id": "01:001:00:002:0197",
+      "name": "灰窯里",
+      "why": "Exact historical glyph continuity/geometry remains unproved."
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 93,
+    "originalVoteCells": 279,
+    "originalStatsFields": 372,
+    "parentStats": [
+      313034,
+      209813,
+      204000,
+      5813
+    ],
+    "sumRawCandidateVotes": [
+      88031,
+      65610,
+      50359
+    ],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "proposedHistoricalReferences": 2,
+    "originalValuesCheckedInNewReferences": 6,
+    "originalStatsCheckedInNewReferences": 8,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      857,
+      0,
+      2
+    ],
+    "expectedRuntimeAfter": [
+      859,
+      0,
+      0
+    ],
+    "nativeFinalGuardTestNotYetRun": true,
+    "prior89ReferencesUnchanged": true,
+    "priorMapProof": "reports/research-handoffs/20261230-2005-zhonghe-township89/proof.json",
+    "priorHoldResolution": "Two previously topology-held units now resolved by source-native ring ownership, no geometry repair."
+  },
+  "oldRuntime": {
+    "matched": 857,
+    "groups": 0,
+    "locations": 2
+  },
+  "expectedRuntime": {
+    "matched": 859,
+    "groups": 0,
+    "locations": 0
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected2ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact2": true,
+    "december2005Exact2": true,
+    "march2006Exact2": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all93RosterRowsEach": true,
+    "selectedSameNamesAndOldNewCodes": 2
+  }
+}
