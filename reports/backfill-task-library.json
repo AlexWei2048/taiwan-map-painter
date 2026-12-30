@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "7b878d4b511c3e57f51fdca65bb51292b779bb51",
+  "revision": "0311f1228e6b51f966e509d299a0bbff682fefd9",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5292,
+  "taskCount": 5270,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3569,
+    "P3": 3547,
     "P4": 733
   },
   "byYear": {
@@ -35,7 +35,7 @@
     "2012": 91,
     "2014": 183,
     "2016": 91,
-    "2018": 183,
+    "2018": 161,
     "2020": 90,
     "2022": 141,
     "2024": 67,
@@ -47,14 +47,14 @@
     "council": 1686,
     "township": 799,
     "national-assembly": 457,
-    "mayor": 626,
+    "mayor": 604,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1021,
-    "unverified": 3984,
+    "unverified": 3962,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -103190,30 +103190,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "078337b1f76c184f3ba86acc",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "10f41756b44f6919fb54c9a2",
       "year": 2018,
       "office": "mayor",
@@ -103224,54 +103200,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "18e554f7d34922471e460cee",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "19fbbaf43d9d8fa0213b237f",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -103406,54 +103334,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3dccf3a1c601ac519859d2ad",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "49403ebd796c54a64f8dd0b7",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "49954fdfb144d4487be586a9",
       "year": 2018,
       "office": "mayor",
@@ -103550,30 +103430,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "563e254d634fb36a6f0f9400",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "577b8bfd6d9d4f64b20d2e1a",
       "year": 2018,
       "office": "mayor",
@@ -103622,54 +103478,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5c4858ab3fece4364ada98ff",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "606bcc6113f6dbb8fc0e876a",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "63b124f1c94a8603a8b46c84",
       "year": 2018,
       "office": "mayor",
@@ -103704,30 +103512,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "66e0bd278cefde78e0c273ee",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -103862,54 +103646,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "796fec8a36dc7ab1031c2ea4",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "7cbf27c7b21a0d058f492f14",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "83b55673ee1de4a03e38d726",
       "year": 2018,
       "office": "mayor",
@@ -103968,30 +103704,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "930bff7ef9af815c7ea9bea3",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -104174,30 +103886,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b6190cf4cca280e7580f5d5b",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b7393806b1719813e4e54ba8",
       "year": 2018,
       "office": "mayor",
@@ -104294,30 +103982,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "bb018bb013a61c0770f2ecfc",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bbca1423321345d4f289987d",
       "year": 2018,
       "office": "mayor",
@@ -104328,30 +103992,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c340170ca0fb619877e81487",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -104390,78 +104030,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c8deb0d491c6861aab87bc9a",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c903294629ffa76e6e79c82f",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ce4665786614ec8cd4816a0c",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "cef9bdbf92d7a85b62b0cdb4",
       "year": 2018,
       "office": "mayor",
@@ -104486,30 +104054,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "d4a7762954d8cc522fa6efa3",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "d655ba7e7ca7d4d981c0d2b0",
       "year": 2018,
       "office": "mayor",
@@ -104520,30 +104064,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d6dd9376726d8c95c9cb7d6e",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -104699,72 +104219,6 @@
       ],
       "priority": "P3",
       "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "faa79acc573bd45a5dd0323b",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ff968d6618ec311c7acc8fe1",
-      "year": 2018,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-06",
-        "state": "unresolved",
-        "researchPR": 214,
-        "researchPRs": [
-          214
-        ],
-        "checkedSources": [
-          {
-            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
-            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
-            "locator": "3-8.xls 第29行",
-            "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
-            "access": "蛋卷原XLS复核；整合保留原印日期"
-          }
-        ],
-        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
-        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
-      },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
@@ -132811,6 +132265,29 @@
         ],
         "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。；2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举南投县 1区 4人候选票表按独立原印号次精确匹配。",
         "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ff968d6618ec311c7acc8fe1",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 214,
+        "researchPRs": [
+          214
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+            "locator": "3-8.xls 第29行",
+            "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+            "access": "蛋卷原XLS复核；整合保留原印日期"
+          }
+        ],
+        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },
