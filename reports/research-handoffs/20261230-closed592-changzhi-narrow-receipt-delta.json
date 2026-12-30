@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "scope": "one prior publicly visible winner notice only",
+  "actualPublishedMain": "4913efe933a0c7425f6a64eb24620eb6727a1cb2",
+  "proofPath": "reports/research-handoffs/20261230-closed592-changzhi-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 592,
+      "head": "983e355fbfd4cc4c4d1efd615ac9d9a061107645",
+      "taskKeys": [
+        "village:by:township:2025-02-15:台东县:兰嶼鄉",
+        "village:by:township:2025-01-18:南投县:草屯鎮",
+        "village:by:township:2025-01-11:屏东县:新埤鄉",
+        "village:by:township:2024-07-27:屏东县:長治鄉"
+      ],
+      "remaining": [
+        "village:by:township:2025-02-15:台东县:兰嶼鄉",
+        "village:by:township:2025-01-18:南投县:草屯鎮",
+        "village:by:township:2025-01-11:屏东县:新埤鄉",
+        "village:by:township:2024-07-27:屏东县:長治鄉"
+      ],
+      "scope": "data",
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2024-2025-township-notices-and-lanyu-precincts.md",
+          "blob": "7ae1223e0d8a1b57c8a2020128f33b89646fca97",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+          "blob": "d84031e89608f72166121d7705a049dcf7ba78ea",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2024-2025-township-notices-and-lanyu-precincts.py",
+          "blob": "ce74fbd6bdad4b69a61660435594ceed2d021e97",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-eight-notices-replay.json",
+          "blob": "ae5d94f742598b9a3f0e44070b549b02540d55af",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "5e20bf631ec54807ab89ef473469c59800fbb165",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "f9d40cf5831b059382aa02bebe2818b5c1ce5e99",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed592-changzhi-actual-adoption-proof.json",
+          "kind": "audit",
+          "blob": "cd545b270c3c789b6bbedb950038b34570453746"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "4913efe933a0c7425f6a64eb24620eb6727a1cb2",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed592-changzhi-actual-adoption-proof.json",
+        "scope": "Only 2024 Changzhi official winner notice visible on actual production UI; fresh PDF exact prior visual SHA, original PR3 files exact, formal mirror exact.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2024-07-27:屏东县:長治鄉",
+            "winnerAnnouncement",
+            {
+              "date": "2024-08-01",
+              "documentNumber": "屏選一字第11331502811號",
+              "evidenceLevel": "sealed-original-notice",
+              "source": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1",
+              "sourceSha256": "405730a36baa9411c8682c1eb5e355f46bcd3d10f7bd0cb403a136ae2bd7c2cb",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "吳亮慶",
+                "gender": "男",
+                "party_recommendation": "無",
+                "votes": 4241
+              },
+              "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+              "researchPR": 592,
+              "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+              "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1",
+                "sha256": "405730a36baa9411c8682c1eb5e355f46bcd3d10f7bd0cb403a136ae2bd7c2cb",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json",
+                "notes": "重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。"
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 1
+      },
+      "exclusions": [
+        "草屯、新埤公告及兰屿原票所与计划公告这次不作来源采用验收；无新村里数据、地图、正式票数或公告增量。",
+        "保留4场每场election_date_roster、boundary真实村里缺口；兰屿排定日期不等于实际公告日期。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
