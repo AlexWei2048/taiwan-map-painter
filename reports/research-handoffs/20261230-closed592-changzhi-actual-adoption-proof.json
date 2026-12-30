@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "status": "actual previously published narrow winner notice",
+  "actualPublishedMain": "4913efe933a0c7425f6a64eb24620eb6727a1cb2",
+  "actualSiteTime": "2026-12-30 16:41 Asia/Shanghai",
+  "verifiedAt": "2026-12-30T09:07:01Z",
+  "number": 592,
+  "head": "983e355fbfd4cc4c4d1efd615ac9d9a061107645",
+  "closed": true,
+  "mergedAt": null,
+  "originalPRFilesExact": 3,
+  "officialRefetch": {
+    "http": 200,
+    "bytes": 76697,
+    "sha256": "405730a36baa9411c8682c1eb5e355f46bcd3d10f7bd0cb403a136ae2bd7c2cb",
+    "source": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1",
+    "previousIndependentVisualReviewDate": "2026-12-24",
+    "previousVisualEvidence": "reports/research-handoffs/20261224-eight-notices-replay.json",
+    "sameBytes": true,
+    "freshVisual": false
+  },
+  "actualPublicAsset": {
+    "http": 200,
+    "bytes": 1168208,
+    "gitBlob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+    "winnerNoticeMirrorEqual": true
+  },
+  "actualUi": {
+    "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2024?level=district&metric=party&view=candidates&nature=by-election&byContest=by%3Atownship%3A2024-07-27%3A%E5%B1%8F%E4%B8%9C%E5%8E%BF%3A%E9%95%B7%E6%B2%BB%E9%84%89",
+    "selected": "2024-07-27 屏东县 长治乡",
+    "visibleNotice": {
+      "label": "当选公告",
+      "href": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1"
+    },
+    "winner": {
+      "name": "吴亮庆",
+      "gender": "男",
+      "party": "无党籍",
+      "votes": 4241,
+      "share": "41.55%",
+      "elected": true
+    },
+    "candidateRows": 4,
+    "turnout": [
+      25455,
+      10285,
+      10206,
+      79
+    ]
+  },
+  "adoptedPreviously": [
+    "by:township:2024-07-27:屏东县:長治鄉",
+    "winnerAnnouncement",
+    {
+      "date": "2024-08-01",
+      "documentNumber": "屏選一字第11331502811號",
+      "evidenceLevel": "sealed-original-notice",
+      "source": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1",
+      "sourceSha256": "405730a36baa9411c8682c1eb5e355f46bcd3d10f7bd0cb403a136ae2bd7c2cb",
+      "locator": "PDF第1页",
+      "winnerAsPrinted": {
+        "name": "吳亮慶",
+        "gender": "男",
+        "party_recommendation": "無",
+        "votes": 4241
+      },
+      "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+      "researchPR": 592,
+      "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+      "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+      "independentReview": {
+        "reviewedAt": "2026-12-24",
+        "source": "https://web.cec.gov.tw/api/file/e33d89ee-0c62-4d9b-a07f-99269a198418.pdf#page=1",
+        "sha256": "405730a36baa9411c8682c1eb5e355f46bcd3d10f7bd0cb403a136ae2bd7c2cb",
+        "page": 1,
+        "visualReview": true,
+        "originalStoredBytesMatch": true,
+        "evidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json",
+        "notes": "重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。"
+      }
+    }
+  ],
+  "actualRemaining": [
+    {
+      "id": "village:by:township:2025-02-15:台东县:兰嶼鄉",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-02-15",
+      "county": "台东县",
+      "district": "兰嶼鄉",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json",
+        "units": 4,
+        "voteCells": 16,
+        "statisticsFields": 16,
+        "grain": "official_whole_village",
+        "mapRenderable": false,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ]
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-lanyu-village-intake-proof.json",
+        "scope": "official_four_whole_villages",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    },
+    {
+      "id": "village:by:township:2025-01-18:南投县:草屯鎮",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-01-18",
+      "county": "南投县",
+      "district": "草屯鎮",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2025-01-18-caotun-verified-village-results.json",
+        "units": 27,
+        "voteCells": 54,
+        "statisticsFields": 108,
+        "grain": "whole_village_complete_rollup",
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-caotun-village-scope-replay.json",
+        "scope": "contemporaneous_voter_jurisdiction",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    },
+    {
+      "id": "village:by:township:2025-01-11:屏东县:新埤鄉",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-01-11",
+      "county": "屏东县",
+      "district": "新埤鄉",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2025-01-11-xinpi-verified-village-results.json",
+        "units": 7,
+        "voteCells": 28,
+        "statisticsFields": 28,
+        "grain": "official_direct_village_rollup",
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-xinpi-village-final-replay.json",
+        "scope": "official_published_residential_scope",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    },
+    {
+      "id": "village:by:township:2024-07-27:屏东县:長治鄉",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-07-27",
+      "county": "屏东县",
+      "district": "長治鄉",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2024-07-27-changzhi-verified-village-results.json",
+        "units": 16,
+        "voteCells": 64,
+        "statisticsFields": 64,
+        "grain": "official_printed_whole_village_rollup",
+        "fields": [
+          "original_returns",
+          "statistics"
+        ],
+        "mapRenderable": false
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-changzhi-village-official-replay.json",
+        "scope": "official_printed_village_and_station_names",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    }
+  ],
+  "byElectionCoreRemaining": [],
+  "netNewFormalFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "scopeExclusions": [
+    "草屯、新埤公告及兰屿原票所与计划公告这次不作来源采用验收；无新村里数据、地图、正式票数或公告增量。",
+    "保留4场每场election_date_roster、boundary真实村里缺口；兰屿排定日期不等于实际公告日期。"
+  ]
+}

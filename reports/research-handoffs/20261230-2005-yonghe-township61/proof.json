@@ -1,0 +1,2048 @@
+{
+  "schemaVersion": 1,
+  "status": "historical_reference_only_candidate",
+  "base": "d4d811b7850a7b891fa73822f28061cf2c4fd603",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "永和市",
+  "townCode": "10001040",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "0b7f5408e13dc21cda0c50bf26125959d8c08b33abefa5fc0b74e7a960f5ae1e",
+  "registry": {
+    "threeOriginalArchivesAll62Identical": true,
+    "selected61ExactNameAndCode": true,
+    "held": "10001040045 新■里 original RIS placeholder, source 新部里 vs geometry 新廍里",
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterEach62RowsAnd61SameTraditionalNames": true,
+    "codeTransition": "99-11 and 101-12 new codes exactly match 61 geoOriginalIds; earlier old codes exact"
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "49ef2dfaebd28f2bed982ceb76b4445fa022c123cd048516099517344974a728",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "selected61Polygons": 61,
+    "bboxPairs": 172,
+    "properCrossingPairs": 0,
+    "properSelfCrossings": 0,
+    "strictInteriorVertexOverlapPairs": 0,
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "old61PathExactToPriorReference": 61,
+    "old61NameExactToPriorReference": 61,
+    "checkedSelectedTopology": 61,
+    "checkedBboxPairs": 234,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 61,
+    "independentSelectedOnlyGEOScApi": {
+      "checkedBboxPairs": 172,
+      "maxIntersectionArea": 0,
+      "validPolygons": 61,
+      "positiveOverlapPairs": [],
+      "unverifiedIntersectingPairs": []
+    },
+    "rootIndependentShapelySelectedVsAll906": {
+      "checkedBboxPairs": 234,
+      "maxIntersectionArea": 0,
+      "validSelectedPolygons": 61,
+      "positiveOverlapPairs": [],
+      "unverifiedIntersectingPairs": []
+    }
+  },
+  "unitCodes": {
+    "01:001:00:003:0220": "10001040036",
+    "01:001:00:003:0221": "10001040052",
+    "01:001:00:003:0222": "10001040037",
+    "01:001:00:003:0223": "10001040023",
+    "01:001:00:003:0224": "10001040055",
+    "01:001:00:003:0225": "10001040051",
+    "01:001:00:003:0226": "10001040001",
+    "01:001:00:003:0227": "10001040019",
+    "01:001:00:003:0228": "10001040018",
+    "01:001:00:003:0229": "10001040054",
+    "01:001:00:003:0230": "10001040053",
+    "01:001:00:003:0231": "10001040003",
+    "01:001:00:003:0232": "10001040004",
+    "01:001:00:003:0233": "10001040038",
+    "01:001:00:003:0234": "10001040039",
+    "01:001:00:003:0235": "10001040006",
+    "01:001:00:003:0236": "10001040007",
+    "01:001:00:003:0237": "10001040048",
+    "01:001:00:003:0238": "10001040047",
+    "01:001:00:003:0239": "10001040011",
+    "01:001:00:003:0240": "10001040017",
+    "01:001:00:003:0241": "10001040016",
+    "01:001:00:003:0242": "10001040020",
+    "01:001:00:003:0243": "10001040021",
+    "01:001:00:003:0244": "10001040012",
+    "01:001:00:003:0245": "10001040050",
+    "01:001:00:003:0246": "10001040060",
+    "01:001:00:003:0247": "10001040049",
+    "01:001:00:003:0248": "10001040034",
+    "01:001:00:003:0249": "10001040059",
+    "01:001:00:003:0250": "10001040035",
+    "01:001:00:003:0251": "10001040008",
+    "01:001:00:003:0252": "10001040040",
+    "01:001:00:003:0253": "10001040031",
+    "01:001:00:003:0254": "10001040030",
+    "01:001:00:003:0255": "10001040056",
+    "01:001:00:003:0256": "10001040032",
+    "01:001:00:003:0257": "10001040015",
+    "01:001:00:003:0258": "10001040061",
+    "01:001:00:003:0259": "10001040026",
+    "01:001:00:003:0260": "10001040027",
+    "01:001:00:003:0261": "10001040024",
+    "01:001:00:003:0262": "10001040025",
+    "01:001:00:003:0263": "10001040043",
+    "01:001:00:003:0264": "10001040044",
+    "01:001:00:003:0265": "10001040033",
+    "01:001:00:003:0266": "10001040014",
+    "01:001:00:003:0267": "10001040013",
+    "01:001:00:003:0268": "10001040062",
+    "01:001:00:003:0269": "10001040046",
+    "01:001:00:003:0270": "10001040042",
+    "01:001:00:003:0271": "10001040041",
+    "01:001:00:003:0272": "10001040009",
+    "01:001:00:003:0273": "10001040010",
+    "01:001:00:003:0274": "10001040002",
+    "01:001:00:003:0275": "10001040005",
+    "01:001:00:003:0276": "10001040057",
+    "01:001:00:003:0277": "10001040058",
+    "01:001:00:003:0278": "10001040022",
+    "01:001:00:003:0279": "10001040029",
+    "01:001:00:003:0280": "10001040028"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:003:0220",
+      "name": "光復里",
+      "mapId": "10001040036",
+      "geoOriginalId": "65000040036",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          268
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          70
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          649
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1490,
+        "ballots_cast": 1008,
+        "valid_votes": 987,
+        "invalid_votes": 21
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040036"
+    },
+    {
+      "id": "01:001:00:003:0221",
+      "name": "網溪里",
+      "mapId": "10001040052",
+      "geoOriginalId": "65000040052",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          171
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          71
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          463
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1065,
+        "ballots_cast": 720,
+        "valid_votes": 705,
+        "invalid_votes": 15
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040052"
+    },
+    {
+      "id": "01:001:00:003:0222",
+      "name": "復興里",
+      "mapId": "10001040037",
+      "geoOriginalId": "65000040037",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          331
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          152
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          883
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2151,
+        "ballots_cast": 1398,
+        "valid_votes": 1366,
+        "invalid_votes": 32
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040037"
+    },
+    {
+      "id": "01:001:00:003:0223",
+      "name": "竹林里",
+      "mapId": "10001040023",
+      "geoOriginalId": "65000040023",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          511
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          168
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1417
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3302,
+        "ballots_cast": 2154,
+        "valid_votes": 2096,
+        "invalid_votes": 58
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040023"
+    },
+    {
+      "id": "01:001:00:003:0224",
+      "name": "桂林里",
+      "mapId": "10001040055",
+      "geoOriginalId": "65000040055",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          432
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          170
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1416
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3192,
+        "ballots_cast": 2062,
+        "valid_votes": 2018,
+        "invalid_votes": 44
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040055"
+    },
+    {
+      "id": "01:001:00:003:0225",
+      "name": "上林里",
+      "mapId": "10001040051",
+      "geoOriginalId": "65000040051",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          423
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          188
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1470
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3145,
+        "ballots_cast": 2114,
+        "valid_votes": 2081,
+        "invalid_votes": 33
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040051"
+    },
+    {
+      "id": "01:001:00:003:0226",
+      "name": "福林里",
+      "mapId": "10001040001",
+      "geoOriginalId": "65000040001",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          508
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          117
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1358
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3054,
+        "ballots_cast": 2024,
+        "valid_votes": 1983,
+        "invalid_votes": 41
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040001"
+    },
+    {
+      "id": "01:001:00:003:0227",
+      "name": "勵行里",
+      "mapId": "10001040019",
+      "geoOriginalId": "65000040019",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          282
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          47
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          366
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1083,
+        "ballots_cast": 718,
+        "valid_votes": 695,
+        "invalid_votes": 23
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040019"
+    },
+    {
+      "id": "01:001:00:003:0228",
+      "name": "中興里",
+      "mapId": "10001040018",
+      "geoOriginalId": "65000040018",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          449
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          141
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1007
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2508,
+        "ballots_cast": 1628,
+        "valid_votes": 1597,
+        "invalid_votes": 31
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040018"
+    },
+    {
+      "id": "01:001:00:003:0229",
+      "name": "永興里",
+      "mapId": "10001040054",
+      "geoOriginalId": "65000040054",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          428
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          177
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1228
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2939,
+        "ballots_cast": 1881,
+        "valid_votes": 1833,
+        "invalid_votes": 48
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040054"
+    },
+    {
+      "id": "01:001:00:003:0230",
+      "name": "正興里",
+      "mapId": "10001040053",
+      "geoOriginalId": "65000040053",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          342
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          131
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          787
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2027,
+        "ballots_cast": 1286,
+        "valid_votes": 1260,
+        "invalid_votes": 26
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040053"
+    },
+    {
+      "id": "01:001:00:003:0231",
+      "name": "豫溪里",
+      "mapId": "10001040003",
+      "geoOriginalId": "65000040003",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          440
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          182
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1374
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4042,
+        "ballots_cast": 2042,
+        "valid_votes": 1996,
+        "invalid_votes": 46
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040003"
+    },
+    {
+      "id": "01:001:00:003:0232",
+      "name": "光明里",
+      "mapId": "10001040004",
+      "geoOriginalId": "65000040004",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          367
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          145
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1194
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2649,
+        "ballots_cast": 1739,
+        "valid_votes": 1706,
+        "invalid_votes": 33
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040004"
+    },
+    {
+      "id": "01:001:00:003:0233",
+      "name": "福和里",
+      "mapId": "10001040038",
+      "geoOriginalId": "65000040038",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          568
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          257
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1812
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4110,
+        "ballots_cast": 2709,
+        "valid_votes": 2637,
+        "invalid_votes": 72
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040038"
+    },
+    {
+      "id": "01:001:00:003:0234",
+      "name": "得和里",
+      "mapId": "10001040039",
+      "geoOriginalId": "65000040039",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          548
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          222
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1770
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3788,
+        "ballots_cast": 2607,
+        "valid_votes": 2540,
+        "invalid_votes": 67
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040039"
+    },
+    {
+      "id": "01:001:00:003:0235",
+      "name": "永貞里",
+      "mapId": "10001040006",
+      "geoOriginalId": "65000040006",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          533
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          196
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1242
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3069,
+        "ballots_cast": 2005,
+        "valid_votes": 1971,
+        "invalid_votes": 34
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040006"
+    },
+    {
+      "id": "01:001:00:003:0236",
+      "name": "永福里",
+      "mapId": "10001040007",
+      "geoOriginalId": "65000040007",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          384
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          144
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1148
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2556,
+        "ballots_cast": 1721,
+        "valid_votes": 1676,
+        "invalid_votes": 45
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040007"
+    },
+    {
+      "id": "01:001:00:003:0237",
+      "name": "河濱里",
+      "mapId": "10001040048",
+      "geoOriginalId": "65000040048",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          441
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          176
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1158
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2734,
+        "ballots_cast": 1816,
+        "valid_votes": 1775,
+        "invalid_votes": 41
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040048"
+    },
+    {
+      "id": "01:001:00:003:0238",
+      "name": "秀和里",
+      "mapId": "10001040047",
+      "geoOriginalId": "65000040047",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          708
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          255
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1658
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3989,
+        "ballots_cast": 2699,
+        "valid_votes": 2621,
+        "invalid_votes": 78
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040047"
+    },
+    {
+      "id": "01:001:00:003:0239",
+      "name": "永元里",
+      "mapId": "10001040011",
+      "geoOriginalId": "65000040011",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          707
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          267
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1714
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4130,
+        "ballots_cast": 2745,
+        "valid_votes": 2688,
+        "invalid_votes": 57
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040011"
+    },
+    {
+      "id": "01:001:00:003:0240",
+      "name": "民權里",
+      "mapId": "10001040017",
+      "geoOriginalId": "65000040017",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          567
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          231
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1668
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3873,
+        "ballots_cast": 2526,
+        "valid_votes": 2466,
+        "invalid_votes": 60
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040017"
+    },
+    {
+      "id": "01:001:00:003:0241",
+      "name": "民族里",
+      "mapId": "10001040016",
+      "geoOriginalId": "65000040016",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          501
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          243
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1736
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3790,
+        "ballots_cast": 2543,
+        "valid_votes": 2480,
+        "invalid_votes": 63
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040016"
+    },
+    {
+      "id": "01:001:00:003:0242",
+      "name": "秀朗里",
+      "mapId": "10001040020",
+      "geoOriginalId": "65000040020",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          603
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          188
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1315
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3324,
+        "ballots_cast": 2146,
+        "valid_votes": 2106,
+        "invalid_votes": 40
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040020"
+    },
+    {
+      "id": "01:001:00:003:0243",
+      "name": "秀成里",
+      "mapId": "10001040021",
+      "geoOriginalId": "65000040021",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          395
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          269
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          949
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2505,
+        "ballots_cast": 1661,
+        "valid_votes": 1613,
+        "invalid_votes": 48
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040021"
+    },
+    {
+      "id": "01:001:00:003:0244",
+      "name": "秀林里",
+      "mapId": "10001040012",
+      "geoOriginalId": "65000040012",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          591
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          152
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1233
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2977,
+        "ballots_cast": 2028,
+        "valid_votes": 1976,
+        "invalid_votes": 52
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040012"
+    },
+    {
+      "id": "01:001:00:003:0245",
+      "name": "秀得里",
+      "mapId": "10001040050",
+      "geoOriginalId": "65000040050",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          361
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          129
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1003
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2321,
+        "ballots_cast": 1527,
+        "valid_votes": 1493,
+        "invalid_votes": 34
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040050"
+    },
+    {
+      "id": "01:001:00:003:0246",
+      "name": "秀元里",
+      "mapId": "10001040060",
+      "geoOriginalId": "65000040060",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          496
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          171
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1093
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2720,
+        "ballots_cast": 1803,
+        "valid_votes": 1760,
+        "invalid_votes": 43
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040060"
+    },
+    {
+      "id": "01:001:00:003:0247",
+      "name": "民生里",
+      "mapId": "10001040049",
+      "geoOriginalId": "65000040049",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          621
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          269
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1425
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3434,
+        "ballots_cast": 2358,
+        "valid_votes": 2315,
+        "invalid_votes": 43
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040049"
+    },
+    {
+      "id": "01:001:00:003:0248",
+      "name": "民本里",
+      "mapId": "10001040034",
+      "geoOriginalId": "65000040034",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          409
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          124
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1075
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2626,
+        "ballots_cast": 1635,
+        "valid_votes": 1608,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040034"
+    },
+    {
+      "id": "01:001:00:003:0249",
+      "name": "民富里",
+      "mapId": "10001040059",
+      "geoOriginalId": "65000040059",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          436
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          162
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1060
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2533,
+        "ballots_cast": 1693,
+        "valid_votes": 1658,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040059"
+    },
+    {
+      "id": "01:001:00:003:0250",
+      "name": "民樂里",
+      "mapId": "10001040035",
+      "geoOriginalId": "65000040035",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          535
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          239
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1856
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3947,
+        "ballots_cast": 2684,
+        "valid_votes": 2630,
+        "invalid_votes": 54
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040035"
+    },
+    {
+      "id": "01:001:00:003:0251",
+      "name": "民治里",
+      "mapId": "10001040008",
+      "geoOriginalId": "65000040008",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          323
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          151
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1185
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2646,
+        "ballots_cast": 1689,
+        "valid_votes": 1659,
+        "invalid_votes": 30
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040008"
+    },
+    {
+      "id": "01:001:00:003:0252",
+      "name": "智光里",
+      "mapId": "10001040040",
+      "geoOriginalId": "65000040040",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          488
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          233
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1209
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2964,
+        "ballots_cast": 1976,
+        "valid_votes": 1930,
+        "invalid_votes": 46
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040040"
+    },
+    {
+      "id": "01:001:00:003:0253",
+      "name": "潭安里",
+      "mapId": "10001040031",
+      "geoOriginalId": "65000040031",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          583
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          214
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1894
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4123,
+        "ballots_cast": 2756,
+        "valid_votes": 2691,
+        "invalid_votes": 65
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040031"
+    },
+    {
+      "id": "01:001:00:003:0254",
+      "name": "潭墘里",
+      "mapId": "10001040030",
+      "geoOriginalId": "65000040030",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          475
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          224
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1616
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3524,
+        "ballots_cast": 2375,
+        "valid_votes": 2315,
+        "invalid_votes": 60
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040030"
+    },
+    {
+      "id": "01:001:00:003:0255",
+      "name": "店街里",
+      "mapId": "10001040056",
+      "geoOriginalId": "65000040056",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          443
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          174
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1403
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3177,
+        "ballots_cast": 2063,
+        "valid_votes": 2020,
+        "invalid_votes": 43
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040056"
+    },
+    {
+      "id": "01:001:00:003:0256",
+      "name": "大新里",
+      "mapId": "10001040032",
+      "geoOriginalId": "65000040032",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          321
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          135
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1046
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2247,
+        "ballots_cast": 1532,
+        "valid_votes": 1502,
+        "invalid_votes": 30
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040032"
+    },
+    {
+      "id": "01:001:00:003:0257",
+      "name": "永安里",
+      "mapId": "10001040015",
+      "geoOriginalId": "65000040015",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          526
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          172
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1553
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3547,
+        "ballots_cast": 2303,
+        "valid_votes": 2251,
+        "invalid_votes": 52
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040015"
+    },
+    {
+      "id": "01:001:00:003:0258",
+      "name": "永樂里",
+      "mapId": "10001040061",
+      "geoOriginalId": "65000040061",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          292
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          107
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          910
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2092,
+        "ballots_cast": 1331,
+        "valid_votes": 1309,
+        "invalid_votes": 22
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040061"
+    },
+    {
+      "id": "01:001:00:003:0259",
+      "name": "水源里",
+      "mapId": "10001040026",
+      "geoOriginalId": "65000040026",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          506
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          211
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1583
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3460,
+        "ballots_cast": 2365,
+        "valid_votes": 2300,
+        "invalid_votes": 65
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040026"
+    },
+    {
+      "id": "01:001:00:003:0260",
+      "name": "協和里",
+      "mapId": "10001040027",
+      "geoOriginalId": "65000040027",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          432
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          190
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1077
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2620,
+        "ballots_cast": 1746,
+        "valid_votes": 1699,
+        "invalid_votes": 47
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040027"
+    },
+    {
+      "id": "01:001:00:003:0261",
+      "name": "雙和里",
+      "mapId": "10001040024",
+      "geoOriginalId": "65000040024",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          481
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          236
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1448
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3310,
+        "ballots_cast": 2218,
+        "valid_votes": 2165,
+        "invalid_votes": 53
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040024"
+    },
+    {
+      "id": "01:001:00:003:0262",
+      "name": "安和里",
+      "mapId": "10001040025",
+      "geoOriginalId": "65000040025",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          449
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          163
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1444
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3143,
+        "ballots_cast": 2112,
+        "valid_votes": 2056,
+        "invalid_votes": 56
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040025"
+    },
+    {
+      "id": "01:001:00:003:0263",
+      "name": "前溪里",
+      "mapId": "10001040043",
+      "geoOriginalId": "65000040043",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          268
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          134
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          736
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1766,
+        "ballots_cast": 1163,
+        "valid_votes": 1138,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040043"
+    },
+    {
+      "id": "01:001:00:003:0264",
+      "name": "和平里",
+      "mapId": "10001040044",
+      "geoOriginalId": "65000040044",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          681
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          196
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1542
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3759,
+        "ballots_cast": 2472,
+        "valid_votes": 2419,
+        "invalid_votes": 53
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040044"
+    },
+    {
+      "id": "01:001:00:003:0265",
+      "name": "保平里",
+      "mapId": "10001040033",
+      "geoOriginalId": "65000040033",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          728
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          198
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1697
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3979,
+        "ballots_cast": 2700,
+        "valid_votes": 2623,
+        "invalid_votes": 77
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040033"
+    },
+    {
+      "id": "01:001:00:003:0266",
+      "name": "中溪里",
+      "mapId": "10001040014",
+      "geoOriginalId": "65000040014",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          776
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          234
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1803
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4177,
+        "ballots_cast": 2871,
+        "valid_votes": 2813,
+        "invalid_votes": 58
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040014"
+    },
+    {
+      "id": "01:001:00:003:0267",
+      "name": "保安里",
+      "mapId": "10001040013",
+      "geoOriginalId": "65000040013",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          873
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          248
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          2410
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5512,
+        "ballots_cast": 3621,
+        "valid_votes": 3531,
+        "invalid_votes": 90
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040013"
+    },
+    {
+      "id": "01:001:00:003:0268",
+      "name": "保順里",
+      "mapId": "10001040062",
+      "geoOriginalId": "65000040062",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          840
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          264
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          2583
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5936,
+        "ballots_cast": 3781,
+        "valid_votes": 3687,
+        "invalid_votes": 94
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040062"
+    },
+    {
+      "id": "01:001:00:003:0269",
+      "name": "下溪里",
+      "mapId": "10001040046",
+      "geoOriginalId": "65000040046",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          594
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          148
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          1404
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3319,
+        "ballots_cast": 2197,
+        "valid_votes": 2146,
+        "invalid_votes": 51
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040046"
+    },
+    {
+      "id": "01:001:00:003:0270",
+      "name": "大同里",
+      "mapId": "10001040042",
+      "geoOriginalId": "65000040042",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          81
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          77
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          469
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 916,
+        "ballots_cast": 650,
+        "valid_votes": 627,
+        "invalid_votes": 23
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040042"
+    },
+    {
+      "id": "01:001:00:003:0271",
+      "name": "新生里",
+      "mapId": "10001040041",
+      "geoOriginalId": "65000040041",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          90
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          63
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          338
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 761,
+        "ballots_cast": 506,
+        "valid_votes": 491,
+        "invalid_votes": 15
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040041"
+    },
+    {
+      "id": "01:001:00:003:0272",
+      "name": "永成里",
+      "mapId": "10001040009",
+      "geoOriginalId": "65000040009",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          42
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          53
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          508
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 916,
+        "ballots_cast": 612,
+        "valid_votes": 603,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040009"
+    },
+    {
+      "id": "01:001:00:003:0273",
+      "name": "忠義里",
+      "mapId": "10001040010",
+      "geoOriginalId": "65000040010",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          29
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          61
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          402
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 711,
+        "ballots_cast": 497,
+        "valid_votes": 492,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040010"
+    },
+    {
+      "id": "01:001:00:003:0274",
+      "name": "文化里",
+      "mapId": "10001040002",
+      "geoOriginalId": "65000040002",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          355
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          143
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          990
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2281,
+        "ballots_cast": 1526,
+        "valid_votes": 1488,
+        "invalid_votes": 38
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040002"
+    },
+    {
+      "id": "01:001:00:003:0275",
+      "name": "仁愛里",
+      "mapId": "10001040005",
+      "geoOriginalId": "65000040005",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          405
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          135
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          833
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2189,
+        "ballots_cast": 1395,
+        "valid_votes": 1373,
+        "invalid_votes": 22
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040005"
+    },
+    {
+      "id": "01:001:00:003:0276",
+      "name": "信義里",
+      "mapId": "10001040057",
+      "geoOriginalId": "65000040057",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          403
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          90
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          947
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2142,
+        "ballots_cast": 1474,
+        "valid_votes": 1440,
+        "invalid_votes": 34
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040057"
+    },
+    {
+      "id": "01:001:00:003:0277",
+      "name": "後溪里",
+      "mapId": "10001040058",
+      "geoOriginalId": "65000040058",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          302
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          97
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          585
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1637,
+        "ballots_cast": 1011,
+        "valid_votes": 984,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040058"
+    },
+    {
+      "id": "01:001:00:003:0278",
+      "name": "上溪里",
+      "mapId": "10001040022",
+      "geoOriginalId": "65000040022",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          305
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          65
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          736
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1753,
+        "ballots_cast": 1135,
+        "valid_votes": 1106,
+        "invalid_votes": 29
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040022"
+    },
+    {
+      "id": "01:001:00:003:0279",
+      "name": "頂溪里",
+      "mapId": "10001040029",
+      "geoOriginalId": "65000040029",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          457
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          133
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          886
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2204,
+        "ballots_cast": 1511,
+        "valid_votes": 1476,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040029"
+    },
+    {
+      "id": "01:001:00:003:0280",
+      "name": "河堤里",
+      "mapId": "10001040028",
+      "geoOriginalId": "65000040028",
+      "votes": [
+        [
+          "2005-township:台北县:regional:永和市:1",
+          383
+        ],
+        [
+          "2005-township:台北县:regional:永和市:2",
+          131
+        ],
+        [
+          "2005-township:台北县:regional:永和市:3",
+          935
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2287,
+        "ballots_cast": 1490,
+        "valid_votes": 1449,
+        "invalid_votes": 41
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001040028"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:003:0281",
+      "sourceName": "新部里",
+      "registryPrinted": "新■里",
+      "refName": "新廍里",
+      "reason": "No exact name proof; not assigned.",
+      "name": "新部里"
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 62,
+    "originalVoteCells": 186,
+    "originalStatsFields": 248,
+    "parentStats": [
+      176273,
+      116179,
+      113512,
+      2667
+    ],
+    "sumRawCandidateVotes": [
+      27626,
+      10283,
+      75603
+    ],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "proposedHistoricalReferences": 61,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "nativeRuntimeProof": "Node in-memory source guard replay PASS with exact input bytes and synthetic proofSHA placeholder; final candidate actual proof hash and native test still required",
+    "previous725Preserved": true,
+    "oldLocation61Transfer": true,
+    "badMarkerAndGeometryFailClosed": true,
+    "runtimeOldNew": [
+      725,
+      786,
+      134,
+      73
+    ],
+    "addedHistoricalReferences": 61,
+    "originalValuesCheckedInNewReferences": 183,
+    "originalStatsCheckedInNewReferences": 244,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true
+  },
+  "oldRuntime": {
+    "matched": 725,
+    "groups": 0,
+    "locations": 134
+  },
+  "expectedRuntime": {
+    "matched": 786,
+    "groups": 0,
+    "locations": 73
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected61ExactCodeAndNames": true,
+    "rootIndependentEightColumnReplay": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact61": true,
+    "december2005Exact61": true,
+    "march2006Exact61": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all62RosterRowsEach": true,
+    "selectedSameNamesAndOldNewCodes": 61
+  }
+}
