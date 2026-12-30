@@ -2,6 +2,8 @@
 const a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 // This prior replay is valid only for the authenticated 63-row Taoyuan Township annotation.
 function priorTaoyuanTownship(s){
+ if(s.taoyuan2005Township135Reference)s=require("./taoyuan-township135-2005-proof.cjs").priorTaoyuan135Township(s);
+ if(s.taoyuan2005Township64Reference)s=require("./taoyuan-township64-2005-proof.cjs").priorTaoyuan64Township(s);
  if(!s.taoyuan2005Township63Reference)return s;
  const proofFile='reports/research-handoffs/20261230-2005-taoyuan-township63/proof.json',b=fs.readFileSync(path.resolve(__dirname,'../..',proofFile)),p=JSON.parse(b),m=s.taoyuan2005Township63Reference;
  a.deepEqual([s.year,s.office,s.ballot,s.countyCode,s.electionDate],[2005,'township','regional','10003','2005-12-03']);a.equal(m.proofFile,proofFile);a.equal(hash(b),'5e62ffb3ec1b5710e568ceae8b485bceaaeb85349a7847c5cff3237f97fd6841');a.equal(m.proofSHA256,hash(b));a.equal(m.oldShardSHA256,p.oldShardSHA256);a.equal(p.oldShardSHA256,'3a9440034519693c6c587748cf911b1971b2545cd5c5f14b7026cdac65a5305e');a.deepEqual(m.unitCodes,p.unitCodes);a.equal(p.rows.length,63);a.equal(new Set(p.rows.map(r=>r.id)).size,63);a.equal(m.exactElectionDayBoundary,false);
