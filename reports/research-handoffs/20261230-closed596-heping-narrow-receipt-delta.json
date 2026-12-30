@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "scope": "one prior publicly visible winner notice only",
+  "actualPublishedMain": "283b7544594c0f88278d0d55cca92c1dbe82f205",
+  "proofPath": "reports/research-handoffs/20261230-closed596-heping-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 596,
+      "head": "5f2043370a31de2cc4fd6cb765208b31d697db2d",
+      "taskKeys": [
+        "by:township:2020-08-22:台中市:和平區#winner-announcement"
+      ],
+      "remaining": [
+        "by:township:2020-08-22:台中市:和平區#precinct-scope",
+        "village:by:township:2020-08-22:台中市:和平區"
+      ],
+      "scope": "data",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2020-08-22-taichung-heping-precinct-assignments.md",
+          "blob": "c8209bfe2b188216b9aa2e4be3ae87ed7b73c608",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+          "blob": "6fb0377d6e404036fe3a47099bc11c0336dcb09c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2020-08-22-taichung-heping-precinct-assignments.py",
+          "blob": "49fd354769c716903816c54426343544e81e02e0",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "blob": "5884f24b9cdf54caa9bcd8ad519ceb1e6607dd66",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261221-wuqiu-heping-scope-evidence.json",
+          "blob": "6b43ea9b103b47aadee5a1cfc13ed1568a505d6c",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "29a1926a6a974c7664ced7d7396392a472539e3c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c9b01e42b19125821fc47975721deb16b3cd8ed",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed596-heping-actual-adoption-proof.json",
+          "blob": "ac1542b3fe65475dfc6aba2cb4c89e3129d1b4b8",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "283b7544594c0f88278d0d55cca92c1dbe82f205",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed596-heping-actual-adoption-proof.json",
+        "scope": "Only 2020 Heping official winner notice visible on production UI; official refetch and previous visual matching bytes. Existing precinct assignment metadata excluded.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2020-08-22:台中市:和平區",
+            "winnerAnnouncement",
+            {
+              "date": "2020-08-28",
+              "documentNumber": "中市選一字第1093150348號",
+              "evidenceLevel": "original-notice",
+              "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+              "sourceSha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "吳萬福",
+                "gender": "男",
+                "partyRaw": "無",
+                "partyHeadingRaw": "推薦之政黨",
+                "votes": 2240
+              },
+              "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+              "researchPR": 596,
+              "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+              "previousEvidenceLevel": "research-transcription-pending-independent-review",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+                "sha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+                "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無。"
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 1
+      },
+      "exclusions": [
+        "Only winner notice already visible in actual website. Precinct assignment evidence exists but not an actual visible link; no claim new village votes, maps, or legal boundary.",
+        "Winner key resolved in old inactive ledger, precinct-scope key inactive pending, village task remains partial with four real fields outstanding; no closure/freeze and no task delta."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

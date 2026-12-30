@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "status": "actual previously published narrow winner notice only",
+  "actualPublishedMain": "283b7544594c0f88278d0d55cca92c1dbe82f205",
+  "number": 596,
+  "head": "5f2043370a31de2cc4fd6cb765208b31d697db2d",
+  "mergedAt": "2026-12-10T06:33:10Z",
+  "mergeCommit": "e8069ce1d0cc18287402f50f328587bdc26cf437",
+  "originalPRFilesExact": 3,
+  "officialRefetch": {
+    "http": 200,
+    "bytes": 76678,
+    "sha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+    "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+    "freshTextPage1": true,
+    "previousIndependentVisualReviewDate": "2026-12-24",
+    "previousVisualEvidence": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+    "sameBytes": true,
+    "freshVisual": false
+  },
+  "actualUi": {
+    "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2020?nature=by-election&byContest=by%3Atownship%3A2020-08-22%3A%E5%8F%B0%E4%B8%AD%E5%B8%82%3A%E5%92%8C%E5%B9%B3%E5%8D%80",
+    "selected": "2020-08-22 台中和平区",
+    "visibleNotice": {
+      "label": "当选公告",
+      "href": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf"
+    },
+    "winner": {
+      "name": "吴万福",
+      "gender": "男",
+      "party": "无党籍",
+      "votes": 2240,
+      "share": "49.93%",
+      "elected": true
+    },
+    "candidateRows": 3,
+    "turnout": [
+      9058,
+      4531,
+      4486,
+      45
+    ]
+  },
+  "formalMirrorExactlyEqual": true,
+  "actualPublicExactBlobs": {
+    "asset": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+    "gazette": "3ad7652b87df9e77390761d8c44297d50275686e",
+    "core": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+    "ui": "aefa42414885910efdadca5fceb248dee623e381"
+  },
+  "adoptedPreviously": [
+    "by:township:2020-08-22:台中市:和平區",
+    "winnerAnnouncement",
+    {
+      "date": "2020-08-28",
+      "documentNumber": "中市選一字第1093150348號",
+      "evidenceLevel": "original-notice",
+      "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+      "sourceSha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+      "locator": "PDF第1页",
+      "winnerAsPrinted": {
+        "name": "吳萬福",
+        "gender": "男",
+        "partyRaw": "無",
+        "partyHeadingRaw": "推薦之政黨",
+        "votes": 2240
+      },
+      "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+      "researchPR": 596,
+      "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+      "previousEvidenceLevel": "research-transcription-pending-independent-review",
+      "independentReview": {
+        "reviewedAt": "2026-12-24",
+        "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+        "sha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+        "page": 1,
+        "visualReview": true,
+        "originalStoredBytesMatch": true,
+        "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+        "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無。"
+      }
+    }
+  ],
+  "actualInactiveSourceAndPrecinctRows": [
+    {
+      "taskId": "by:township:2020-08-22:台中市:和平區#winner-announcement",
+      "research": {
+        "date": "2026-12-24",
+        "state": "resolved",
+        "findings": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。 2026-12-24独立复验：重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf"
+        ],
+        "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+        "researchPR": 596,
+        "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+        "independentEvidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2020-08-22:台中市:和平區#precinct-scope",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "设置公告所号与既有明细所数核对；原图待独立复阅。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/7810091b-9e8c-4f70-8eed-490f22ae357c.pdf"
+        ],
+        "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+        "researchPR": 596,
+        "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    }
+  ],
+  "actualActiveVillageRemaining": {
+    "id": "village:by:township:2020-08-22:台中市:和平區",
+    "office": "township",
+    "year": 2020,
+    "date": "2020-08-22",
+    "county": "台中市",
+    "district": "和平區",
+    "ballot": "regional",
+    "state": "partial",
+    "expectedVillages": null,
+    "verifiedActualScope": {
+      "file": "reports/research-handoffs/20261221-wuqiu-heping-scope-evidence.json",
+      "scope": "official_village_and_neighborhood_assignments_only",
+      "fields": [
+        "actual_scope",
+        "mapping"
+      ],
+      "mapRenderable": false
+    },
+    "fields": [
+      "election_date_roster",
+      "original_returns",
+      "statistics",
+      "boundary"
+    ]
+  },
+  "additionalScopeNotCredited": {
+    "setup": {
+      "source": "https://web.cec.gov.tw/api/file/93a70920-2c81-4149-b87c-d00e4802753e.pdf",
+      "http": 200,
+      "bytes": 70712,
+      "sha256": "381d5bd9cec0ca45e5cbfe99f7f125e915de1cc5bf53ac9ac60383f38dee1f90"
+    },
+    "annex": {
+      "source": "https://web.cec.gov.tw/api/file/7810091b-9e8c-4f70-8eed-490f22ae357c.pdf",
+      "http": 200,
+      "bytes": 259580,
+      "sha256": "03fd476fcfe1f6cfa397ae564c3aa4ca608851622a705502c7fb8a05bfe02a39"
+    },
+    "note": "17/17 precinct assignments and 8 villages are prior actual scope/mapping only, not actual visible source link or new raw/map results; excluded.",
+    "mapRenderable": false
+  },
+  "netNewFormalFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "scopeExclusions": [
+    "Only winner notice already visible in actual website. Precinct assignment evidence exists but not an actual visible link; no claim new village votes, maps, or legal boundary.",
+    "Winner key resolved in old inactive ledger, precinct-scope key inactive pending, village task remains partial with four real fields outstanding; no closure/freeze and no task delta."
+  ]
+}
