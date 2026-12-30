@@ -1,0 +1,4871 @@
+{
+  "schemaVersion": 1,
+  "status": "actual generated scope compatibility and one narrow already-adopted historical receipt; release pending",
+  "actualMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "generatedHead": "4f92af85ac4e011700ea3258303eb6adf6b13f92",
+  "generatedTree": "d06d592be96efa21c29e360deea4afac20a73c2d",
+  "previousLedger": "d8191c92f71a022c877994a9e6a1cb86c7c28987",
+  "priorValid": 254,
+  "priorStale": 167,
+  "priorValidScopeKeys": [
+    "87:data",
+    "347:data",
+    "564:research_archive",
+    "620:data",
+    "346:data",
+    "350:data",
+    "168:data",
+    "518:data",
+    "522:data",
+    "530:data",
+    "563:research_archive",
+    "73:data",
+    "74:data",
+    "75:data",
+    "77:data",
+    "79:data",
+    "81:data",
+    "82:data",
+    "181:data",
+    "285:data",
+    "287:data",
+    "288:data",
+    "290:data",
+    "106:data",
+    "185:data",
+    "279:data",
+    "217:data",
+    "218:data",
+    "219:data",
+    "220:data",
+    "222:data",
+    "223:data",
+    "224:data",
+    "226:data",
+    "227:data",
+    "228:data",
+    "229:data",
+    "230:data",
+    "233:data",
+    "234:data",
+    "235:data",
+    "51:data",
+    "53:data",
+    "54:data",
+    "84:data",
+    "104:data",
+    "107:data",
+    "110:data",
+    "148:research_archive",
+    "203:research_archive",
+    "274:data",
+    "275:data",
+    "277:data",
+    "278:research_archive",
+    "280:data",
+    "281:data",
+    "282:data",
+    "283:data",
+    "284:data",
+    "291:data",
+    "292:data",
+    "134:data",
+    "136:data",
+    "138:data",
+    "140:data",
+    "141:data",
+    "143:data",
+    "145:data",
+    "146:data",
+    "150:data",
+    "151:data",
+    "152:data",
+    "240:data",
+    "241:data",
+    "244:data",
+    "245:data",
+    "246:data",
+    "268:data",
+    "270:data",
+    "271:data",
+    "272:data",
+    "273:data",
+    "197:data",
+    "253:data",
+    "255:data",
+    "257:data",
+    "236:data",
+    "238:data",
+    "357:data",
+    "340:data",
+    "341:data",
+    "342:data",
+    "415:data",
+    "416:data",
+    "358:data",
+    "361:data",
+    "363:data",
+    "89:data",
+    "90:data",
+    "91:data",
+    "155:data",
+    "156:data",
+    "158:data",
+    "92:data",
+    "93:data",
+    "94:data",
+    "95:data",
+    "49:data",
+    "56:data",
+    "61:data",
+    "62:data",
+    "97:data",
+    "100:data",
+    "101:data",
+    "102:data",
+    "58:data",
+    "64:data",
+    "66:data",
+    "68:data",
+    "69:data",
+    "109:data",
+    "129:data",
+    "149:data",
+    "160:data",
+    "212:data",
+    "213:data",
+    "214:data",
+    "215:data",
+    "205:data",
+    "207:data",
+    "208:data",
+    "209:data",
+    "210:data",
+    "162:data",
+    "261:data",
+    "262:data",
+    "265:data",
+    "266:data",
+    "200:data",
+    "295:data",
+    "163:data",
+    "202:data",
+    "198:data",
+    "259:data",
+    "260:data",
+    "186:data",
+    "180:data",
+    "191:data",
+    "299:data",
+    "300:data",
+    "302:data",
+    "119:data",
+    "537:data",
+    "549:data",
+    "584:data",
+    "440:data",
+    "495:data",
+    "862:data",
+    "187:data",
+    "193:data",
+    "194:data",
+    "195:data",
+    "607:data",
+    "608:data",
+    "609:data",
+    "610:data",
+    "611:data",
+    "96:data",
+    "99:data",
+    "114:data",
+    "670:data",
+    "671:data",
+    "672:data",
+    "698:data",
+    "699:data",
+    "700:data",
+    "703:data",
+    "705:data",
+    "706:data",
+    "707:data",
+    "708:data",
+    "762:data",
+    "776:data",
+    "783:data",
+    "895:data",
+    "897:data",
+    "898:data",
+    "821:data",
+    "719:data",
+    "720:data",
+    "735:data",
+    "738:data",
+    "424:data",
+    "425:data",
+    "492:data",
+    "612:data",
+    "465:data",
+    "472:data",
+    "487:data",
+    "533:data",
+    "573:data",
+    "535:data",
+    "434:data",
+    "435:data",
+    "438:data",
+    "546:data",
+    "431:data",
+    "660:data",
+    "433:data",
+    "467:data",
+    "478:data",
+    "501:data",
+    "539:data",
+    "588:data",
+    "591:data",
+    "199:data",
+    "323:data",
+    "371:data",
+    "624:data",
+    "627:data",
+    "887:data",
+    "249:data",
+    "336:data",
+    "313:data",
+    "319:data",
+    "320:data",
+    "412:data",
+    "445:data",
+    "441:data",
+    "116:data",
+    "772:data",
+    "823:data",
+    "807:data",
+    "650:data",
+    "232:data",
+    "325:data",
+    "326:data",
+    "327:data",
+    "329:data",
+    "540:data",
+    "572:research_archive",
+    "615:research_archive",
+    "619:research_archive",
+    "600:research_archive",
+    "634:data",
+    "589:data",
+    "590:data",
+    "593:data",
+    "592:data",
+    "596:data",
+    "594:data",
+    "595:data",
+    "598:data",
+    "597:data"
+  ],
+  "oldStaleOrderedDigest": "58a952ef977d1e316c29c818818b2351daddfbb091dc6876f5bdcde8067afb3f",
+  "actualGenerator": 52757405640,
+  "actualPreflight": 52757405651,
+  "actualGeneratedChangedPaths": [
+    [
+      "reports/backfill-task-library.csv",
+      "abf352e185de0c164cbea6357b679263bab651c1"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+    ],
+    [
+      "reports/core-aggregate-completeness-20261202.json",
+      "ecfd8b430add9b8ff8c9bbc4f0d45874f416a61f"
+    ],
+    [
+      "reports/core-completeness-remaining-20261202.json",
+      "56d673f61b81fc6e94ac423aec67913aaa4a1a8b"
+    ],
+    [
+      "reports/data-backfill-priority.json",
+      "4499493ceb623b3c6bea59c9e170c7ca5c02c48f"
+    ],
+    [
+      "reports/data-completeness.json",
+      "1cf1c83d0a00dd11e5b504650c6654d178436ffa"
+    ],
+    [
+      "reports/data-completeness.matrix.json",
+      "0cd67bd9067c7f8409fbc819ce8f47f3d51dee4b"
+    ],
+    [
+      "reports/data-completeness.md",
+      "2f06f31f3c08fa2749408dc27c43d5a17e94b27a"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "4a485f41dba20c16ceb58350807abebb03fe574c"
+    ],
+    [
+      "reports/village-completeness-issues/2005-township-regional.json",
+      "69a89b6a3d6e94d7bce9b888d1cbff5e7860a0ec"
+    ],
+    [
+      "reports/village-completeness-issues/2026-council-mountain.json",
+      "c6b9a529841b4893951f3794dd71cf6d002a7708"
+    ],
+    [
+      "reports/village-completeness.json",
+      "7356b1832ffe1688a179c7a1a3269734074ae446"
+    ],
+    [
+      "reports/village-completeness.md",
+      "74c2ec685c3b902f6e107038bd6b6c971cbc1772"
+    ],
+    [
+      "reports/village-evaluation.json",
+      "080eebcfd80c31b451b31ab73742c32cf63b8f7c"
+    ]
+  ],
+  "actualCoreDelta": {
+    "old": 5309,
+    "new": 5301,
+    "removed": [
+      {
+        "key": "0a9b57f1656439b26d7f47f1",
+        "field": "source_verification",
+        "county": "澎湖县"
+      },
+      {
+        "key": "21600e6820cc6d0484044c38",
+        "field": "source_verification",
+        "county": "台东县"
+      },
+      {
+        "key": "41dcc4c4bc3aeed83a76965a",
+        "field": "source_verification",
+        "county": "南投县"
+      },
+      {
+        "key": "575e4a008b2f3ffa6501c1ca",
+        "field": "source_verification",
+        "county": "宜兰县"
+      },
+      {
+        "key": "8941e1a2557c29a261f9389d",
+        "field": "source_verification",
+        "county": "金门县"
+      },
+      {
+        "key": "a7ad309da773cdc3fb1a1c34",
+        "field": "source_verification",
+        "county": "花莲县"
+      },
+      {
+        "key": "e7e2916b613f8960caf8fa91",
+        "field": "source_verification",
+        "county": "连江县"
+      },
+      {
+        "key": "8925d70026d6f92eb8bde333",
+        "field": "source_verification",
+        "county": "全部地区"
+      }
+    ],
+    "added": [],
+    "changed": [],
+    "inactiveEqual": true,
+    "blob": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+  },
+  "actualVillageDelta": {
+    "old": 448657,
+    "new": 448603,
+    "parents": 26641,
+    "discovery": 171,
+    "removedFields": {
+      "reference_geometry_match": 60
+    },
+    "addedRawOccurrences": 6,
+    "addedUniqueFields": 3,
+    "netRaw": -54,
+    "netUnique": -57,
+    "oldBlob": "1c90dc31ebeba89514be804132a4907054835e2b",
+    "newBlob": "4a485f41dba20c16ceb58350807abebb03fe574c",
+    "actualAffectedParents": [
+      {
+        "parent": "village:2005-township-regional:10001:10001150",
+        "proof": "reports/research-handoffs/20261230-2005-wugu-township17/proof.json",
+        "proofBlob": "d2a10b904e338dd3afe16aadaf372d4ba6d41966",
+        "ids": [
+          "01:001:00:012:0673",
+          "01:001:00:012:0674",
+          "01:001:00:012:0675",
+          "01:001:00:012:0676",
+          "01:001:00:012:0677",
+          "01:001:00:012:0678",
+          "01:001:00:012:0679",
+          "01:001:00:012:0680",
+          "01:001:00:012:0681",
+          "01:001:00:012:0682",
+          "01:001:00:012:0683",
+          "01:001:00:012:0684",
+          "01:001:00:012:0685",
+          "01:001:00:012:0687",
+          "01:001:00:012:0688",
+          "01:001:00:012:0689",
+          "01:001:00:012:0691"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:012:0686",
+            "name": "陸一村",
+            "reason": "no exact old-coded maintained historical reference path; official military housing redevelopment from 2002 through 2007; preserve unassigned"
+          },
+          {
+            "id": "01:001:00:012:0690",
+            "name": "德泰村",
+            "reason": "official 2006 split to 德泰/福德, precise effective day not asserted; 2005 Dec roster prelists new village after election date"
+          }
+        ]
+      },
+      {
+        "parent": "village:2005-township-regional:10001:10001110",
+        "proof": "reports/research-handoffs/20261230-2005-xizhi-township43/proof.json",
+        "proofBlob": "eab24f6a88b6d0c845986b51f18ef6cfadb045f8",
+        "ids": [
+          "01:001:00:018:0774",
+          "01:001:00:018:0775",
+          "01:001:00:018:0776",
+          "01:001:00:018:0777",
+          "01:001:00:018:0778",
+          "01:001:00:018:0779",
+          "01:001:00:018:0780",
+          "01:001:00:018:0781",
+          "01:001:00:018:0782",
+          "01:001:00:018:0783",
+          "01:001:00:018:0784",
+          "01:001:00:018:0785",
+          "01:001:00:018:0786",
+          "01:001:00:018:0787",
+          "01:001:00:018:0788",
+          "01:001:00:018:0789",
+          "01:001:00:018:0791",
+          "01:001:00:018:0792",
+          "01:001:00:018:0793",
+          "01:001:00:018:0795",
+          "01:001:00:018:0796",
+          "01:001:00:018:0797",
+          "01:001:00:018:0798",
+          "01:001:00:018:0799",
+          "01:001:00:018:0800",
+          "01:001:00:018:0801",
+          "01:001:00:018:0802",
+          "01:001:00:018:0803",
+          "01:001:00:018:0804",
+          "01:001:00:018:0805",
+          "01:001:00:018:0806",
+          "01:001:00:018:0807",
+          "01:001:00:018:0808",
+          "01:001:00:018:0809",
+          "01:001:00:018:0810",
+          "01:001:00:018:0812",
+          "01:001:00:018:0813",
+          "01:001:00:018:0814",
+          "01:001:00:018:0815",
+          "01:001:00:018:0816",
+          "01:001:00:018:0817",
+          "01:001:00:018:0818",
+          "01:001:00:018:0819"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:018:0790",
+            "name": "橋東里",
+            "reason": "2010-03-01 parent split, explicit later source; no election-day geometry asserted"
+          },
+          {
+            "id": "01:001:00:018:0794",
+            "name": "保長里",
+            "reason": "2010-03-01 parent split, explicit later source; no election-day geometry asserted"
+          },
+          {
+            "id": "01:001:00:018:0811",
+            "name": "湖光里",
+            "reason": "2010-03-01 parent split, explicit later source; no election-day geometry asserted"
+          }
+        ]
+      }
+    ],
+    "baoshan": {
+      "base": "cd53b15e413781f6d372936101d4eb0bd6343083",
+      "candidateOnlyNotLive": true,
+      "localCommand": "node scripts/audit_village_elections.cjs",
+      "errors": [],
+      "localGeneratedFileHashes": {
+        "reports/village-evaluation.json": [
+          "d93205fdfd52b3e544f9603c3d106378c28917cda01371bece3563e52fa03342",
+          "7610eacf8be161d1c43af495846605d7895dc5736d069d303b14e199182deafa"
+        ],
+        "reports/village-backfill-queue.json": [
+          "320bd6d6e425f6def3ffbe48b87bf9a700318b7b00cd8a90527be2415518a762",
+          "09d4646821faa023316dce301ddb8244faf672ee6ab33b1fcf40657b973b9bb7"
+        ],
+        "reports/village-by-election-queue.json": [
+          "d4e7ef435d74b52703be636d891e81c1a7bf4224a645b948853bceefe2990ab7",
+          "d4e7ef435d74b52703be636d891e81c1a7bf4224a645b948853bceefe2990ab7"
+        ],
+        "reports/village-completeness.json": [
+          "cd57495552089c0f3a906832e6d3ffc941d439244264634a7f78846dab849acb",
+          "93e130c62fe0275d680273a56ed85e6fb68e6c16838e02b2c85a9b853c2b2d88"
+        ],
+        "reports/village-completeness-issues/2026-council-mountain.json": [
+          "ed1fd3a1d39d436eb4b9b5eba3cf3b2abe498cc58d31bbea1f71231e9731cd91",
+          "857cd66a5dea325636f1f15759aea9e7639236d65babd7da78ae58dd741c66ca"
+        ]
+      },
+      "summaryBeforeAfter": {
+        "parentChecks": [
+          431017,
+          431024
+        ],
+        "combinedReferences": [
+          1632,
+          1633
+        ],
+        "officialCodesMissing": [
+          320389,
+          320390
+        ],
+        "combined": [
+          2024,
+          2025
+        ]
+      },
+      "scopeBeforeAfter": {
+        "archivedAdditionalWholeGroupSource": [
+          null,
+          "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json"
+        ],
+        "archivedAdditionalWholeGroupsPromoted": [
+          null,
+          1
+        ],
+        "cells": [
+          782,
+          785
+        ],
+        "checks": [
+          4815,
+          4822
+        ],
+        "combined": [
+          4,
+          5
+        ],
+        "combinedReferences": [
+          4,
+          5
+        ],
+        "missingCodes": [
+          180,
+          181
+        ],
+        "units": [
+          180,
+          181
+        ]
+      },
+      "regularQueue": {
+        "before": 26641,
+        "after": 26641,
+        "taskIdsAdded": [],
+        "taskIdsRemoved": [],
+        "changedTaskIds": [
+          "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+          "village:2026-council-mountain:10004:10004100"
+        ],
+        "newUniqueUnitFieldGaps": [
+          [
+            "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+            "historical_geometry"
+          ],
+          [
+            "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+            "official_village_code"
+          ],
+          [
+            "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+            "unsplit_combined_source_unit"
+          ]
+        ],
+        "removedUniqueUnitFieldGaps": [],
+        "uniqueUnitFieldGapCountBefore": 303304,
+        "uniqueUnitFieldGapCountAfter": 303307,
+        "rawTaskOccurrencesAdded": 6,
+        "sameRowsAppearInTwoExistingTownKeys": true
+      },
+      "byElectionQueue": {
+        "before": 175,
+        "after": 175,
+        "changed": false
+      },
+      "formalIncrement": {
+        "rawOriginalNew": 0,
+        "newFormalCombinedUnits": 1,
+        "newFormalVotes": 3,
+        "newFormalStatistics": 4,
+        "newWholeReferenceGroups": 1,
+        "newMemberVillageMappings": 0,
+        "legalBoundary": 0
+      }
+    },
+    "actualBaoshanAffectedParents": [
+      "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+      "village:2026-council-mountain:10004:10004100"
+    ],
+    "allOther26637ParentsAnd171DiscoveryDeepEqual": true,
+    "orderedInverseProjectionExactAllFourParents": true,
+    "proofExactUnitCodeSet": true,
+    "rootIndependentActualQueueReplay": true
+  },
+  "unchangedByQueues": {
+    "byElectionBlob": "94b2d2b1f2048f150593148447ea9723fc0408a9",
+    "byVillageBlob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "wholeJsonDeepEqual": true
+  },
+  "manifestExactDelta": [
+    [
+      "datasets.0.counties.1.units",
+      180,
+      181
+    ],
+    [
+      "datasets.0.counties.1.combined",
+      4,
+      5
+    ],
+    [
+      "datasets.0.unitCount",
+      6199,
+      6200
+    ],
+    [
+      "datasets.0.candidateVoteCells",
+      25266,
+      25269
+    ],
+    [
+      "datasets.0.parentChecks",
+      12892,
+      12899
+    ]
+  ],
+  "manifestScope": "2026-council-mountain Hsinchu10004 only; all other manifest fields exactly unchanged",
+  "ancillaryRuntimeScope": "Party list presentation only two exact 2024 party/rank/canonical matches, leaves historical #620 1992 research and raw names/identity/elected/seat figures untouched; old whole-group script inverse wrapper checks new Baoshan before exact original shared scope. Old relevant native prior map/legacy108/108, nationwide/islands/rural/source/cache66/66; real isolated four office and Jinshan2/2. Current production bytes same actual dff candidate.",
+  "exactAffectedScopeCount": 228,
+  "exactAffectedPinCount": 554,
+  "exactAffectedPathCounts": {
+    "history-loader.js": 77,
+    "index.html": 51,
+    "map-v60.html": 28,
+    "history-coverage.js": 135,
+    "reports/backfill-task-library.json": 171,
+    "history-legislative-party.js": 1,
+    "history-village-core.js": 26,
+    "history-villages.js": 26,
+    "assets/village-elections/manifest.json": 16,
+    "reports/village-backfill-queue.json": 18,
+    "scripts/council-reporting-hcyl-whole-groups.cjs": 1,
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": 2,
+    "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": 1,
+    "tests/history-lienchiang1998-council-township-source.test.cjs": 1
+  },
+  "affectedScopes": [
+    {
+      "scope": "87:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "347:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "564:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "620:data",
+      "pins": [
+        {
+          "path": "history-legislative-party.js",
+          "old": "62e727573147ba0e35c2ebd408a20595a0ae263c",
+          "new": "b2f50b34782b6c9a8626fb65e8848a7b68cd9e46"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "346:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "350:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "168:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "518:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "522:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "530:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "563:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "73:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "74:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "75:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "77:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "79:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "81:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "82:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "181:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "285:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "287:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "288:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "290:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "106:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "185:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "279:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "217:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "218:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "219:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "220:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "222:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "223:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "224:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "226:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "227:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "228:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "229:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "230:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "233:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "234:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "235:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "51:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "53:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "54:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "84:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "104:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "107:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "110:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "148:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "203:research_archive",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "274:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "275:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "277:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "278:research_archive",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "280:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "281:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "282:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "283:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "284:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "291:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "292:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "134:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "136:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "138:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "140:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "141:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "143:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "145:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "146:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "150:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "151:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "152:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "240:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "241:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "244:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "245:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "246:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "268:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "270:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "271:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "272:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "273:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "197:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "253:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "255:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "257:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "236:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "238:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "357:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "340:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "341:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "342:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "415:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "416:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "358:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "361:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "363:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "89:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "90:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "91:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "155:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "156:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "158:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "92:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "93:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "94:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "95:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "49:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "56:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "61:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "62:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "97:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "100:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "101:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "102:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "58:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "64:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "66:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "68:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "69:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "109:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "129:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "149:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "772:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "823:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "807:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        },
+        {
+          "path": "scripts/council-reporting-hcyl-whole-groups.cjs",
+          "old": "baaaf44ce03dfa1a2996fdd05945ac73bab94ac9",
+          "new": "068fd3716d2aaf1892b590698a7323c52001a541"
+        }
+      ]
+    },
+    {
+      "scope": "160:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "212:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "213:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "214:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "215:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "205:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "207:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "208:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "209:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "210:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "162:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "261:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "262:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "265:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "266:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "200:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "295:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "163:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "202:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "198:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "259:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "260:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        }
+      ]
+    },
+    {
+      "scope": "186:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "acf07fe4d39c32ddc5abe1638ebfb2f6de584e09",
+          "new": "4d54eb71249fe147d8f51daa36b6025368ca9169"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "180:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "191:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "299:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "300:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "302:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "119:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "537:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "549:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "584:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "440:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "495:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "862:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "old": "d542c1933b641f97b17eab296eee7069980bb1e5",
+          "new": "62e10c350fec7f6b398e31d1fc0d6d6d5154d41c"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "187:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "acf07fe4d39c32ddc5abe1638ebfb2f6de584e09",
+          "new": "4d54eb71249fe147d8f51daa36b6025368ca9169"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "193:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "194:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "195:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "607:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "608:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "609:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "610:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "611:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        }
+      ]
+    },
+    {
+      "scope": "96:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "99:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "114:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "670:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "671:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "672:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "698:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "699:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "700:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "703:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "705:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "706:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "707:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "708:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "762:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "776:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "783:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "new": "c8ead955416da1b45a0a78b4779aa1d50ea364f2"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "new": "4a485f41dba20c16ceb58350807abebb03fe574c"
+        }
+      ]
+    },
+    {
+      "scope": "895:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        }
+      ]
+    },
+    {
+      "scope": "897:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        }
+      ]
+    },
+    {
+      "scope": "898:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        }
+      ]
+    },
+    {
+      "scope": "821:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "719:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "720:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "735:data",
+      "pins": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "old": "83fcc1ffeb60d8c37fa89d15dfbd701377a2389e",
+          "new": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "738:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "a20572f3eda44c24be65487fef260070c702535a",
+          "new": "4dceebd940d52c0b6b0c7d91ed2353433c2d65fe"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "0a2d667cd43e73d45fd374b54f48e1b2a530f751",
+          "new": "7126d147dd83cdf87ca4d715910d1db9d20c166d"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "424:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "425:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "492:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "612:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "465:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "472:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "487:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "533:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "573:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "535:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "new": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7"
+        },
+        {
+          "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+          "old": "fef28c35d9538bc635bd2a9aa332525840c6eddd",
+          "new": "a3f6fd3953caf278a9834f71238909c0cfb17989"
+        }
+      ]
+    },
+    {
+      "scope": "434:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "435:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "438:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "546:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "431:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "660:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "433:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "467:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "478:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "501:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "539:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "588:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "591:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "634:data",
+      "pins": [
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "590:data",
+      "pins": [
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "589:data",
+      "pins": [
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "593:data",
+      "pins": [
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        }
+      ]
+    },
+    {
+      "scope": "592:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "596:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "594:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "595:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "598:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    },
+    {
+      "scope": "597:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "new": "b975fbf13f5e919ad78897b181b47162a91f47f6"
+        },
+        {
+          "path": "index.html",
+          "old": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "new": "5ca02d461804352b37c8a6ed89a1b353af39f014"
+        }
+      ]
+    }
+  ],
+  "prospectivePinProof": "6bc80136e9d5f60d65aadc779d585d6fbcddf647ebb326bdba3d9bfa47daf2de",
+  "newReceipt": {
+    "number": 585,
+    "head": "c56feacda2ccb5963a6f02d2e07803d37f35309c",
+    "taskKeys": [
+      "by:council:2008-04-19:屏东县:14#official-district-aggregate-replay",
+      "by:council:2008-04-19:屏东县:14#winner-announcement"
+    ],
+    "remaining": [
+      "by:council:2008-04-19:屏东县:14#town",
+      "village:by:council:2008-04-19:屏东县:14"
+    ],
+    "proofPath": "reports/research-handoffs/20261230-closed585-pingtung-d14-actual-adoption-proof.json",
+    "proofBlob": "3ebcabd8514d06127282f62ca67957ad062fd6b6",
+    "deltaPath": "reports/research-handoffs/20261230-closed585-pingtung-d14-narrow-receipt-delta.json",
+    "deltaBlob": "8c7407e5c04c9126bdc94e78bbca6ec731018a98",
+    "netNewFormalData": 0,
+    "netNewMaps": 0,
+    "taskDelta": 0
+  },
+  "actual585FormalAndAssetValues": [
+    [
+      "candidates",
+      [
+        {
+          "number": 1,
+          "name": "李冀香",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 1162,
+          "elected": true,
+          "incumbent": false
+        }
+      ],
+      [
+        {
+          "number": 1,
+          "name": "李冀香",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 1162,
+          "elected": true,
+          "incumbent": false
+        }
+      ]
+    ],
+    [
+      "turnout",
+      {
+        "electorate": 3519,
+        "ballots": 1208,
+        "valid": 1162,
+        "invalid": 46
+      },
+      {
+        "electorate": 3519,
+        "ballots": 1208,
+        "valid": 1162,
+        "invalid": 46
+      }
+    ],
+    [
+      "result_source",
+      "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
+      "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237"
+    ],
+    [
+      "turnout_source",
+      "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236",
+      "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236"
+    ],
+    [
+      "winner_source",
+      "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+      "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+    ],
+    [
+      "winnerAnnouncement",
+      {
+        "date": "2008-04-25",
+        "documentNumber": "中選一字第0973100151號",
+        "gazetteIssueDate": "2008-04-30",
+        "evidenceLevel": "gazetted-original-notice",
+        "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+        "review": "主聊天复阅行政院公报可读正文；未重取原图。",
+        "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "researchPR": 585,
+        "winnerAsPrinted": {
+          "name": "李冀香",
+          "gender": "女",
+          "party_recommendation": "中國國民黨",
+          "votes": 1162
+        }
+      },
+      {
+        "date": "2008-04-25",
+        "documentNumber": "中選一字第0973100151號",
+        "gazetteIssueDate": "2008-04-30",
+        "evidenceLevel": "gazetted-original-notice",
+        "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+        "review": "主聊天复阅行政院公报可读正文；未重取原图。",
+        "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "researchPR": 585,
+        "winnerAsPrinted": {
+          "name": "李冀香",
+          "gender": "女",
+          "party_recommendation": "中國國民黨",
+          "votes": 1162
+        }
+      }
+    ],
+    [
+      "precinctScopeEvidence",
+      {
+        "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+        "sourceSha256": "2af35a9a89fc5879ab7a854c1ba89fdcfe98138531f488466c0c54dccb74a05c",
+        "pdfPage": 231,
+        "report": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "precinctCounts": {
+          "獅子鄉": 8,
+          "枋山鄉": 1
+        },
+        "status": "official-geography-only-no-precinct-returns",
+        "review": "原图及指纹沿用研究；主聊天原件入口无法打开；不填两乡票数或投票统计。"
+      },
+      {
+        "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+        "sourceSha256": "2af35a9a89fc5879ab7a854c1ba89fdcfe98138531f488466c0c54dccb74a05c",
+        "pdfPage": 231,
+        "report": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "precinctCounts": {
+          "獅子鄉": 8,
+          "枋山鄉": 1
+        },
+        "status": "official-geography-only-no-precinct-returns",
+        "review": "原图及指纹沿用研究；主聊天原件入口无法打开；不填两乡票数或投票统计。"
+      }
+    ]
+  ],
+  "actual585ResidualTaskRows": {
+    "core": {
+      "taskId": "by:council:2008-04-19:屏东县:14#town",
+      "nature": "by-election",
+      "contestId": "by:council:2008-04-19:屏东县:14",
+      "year": 2008,
+      "date": "2008-04-19",
+      "office": "council",
+      "county": "屏东县",
+      "district": "第14选区",
+      "field": "town",
+      "priority": 3,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
+      "research": {
+        "state": "pending",
+        "findings": "原设置公告研究确认狮子乡8所、枋山乡1所；当选公告原文复核。两乡票表及四项统计仍缺，继续保持任务开放。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+          "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+        ],
+        "acceptance": "取得正式分乡镇票表及统计。",
+        "date": "2026-12-10",
+        "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json"
+      },
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+    },
+    "village": {
+      "id": "village:by:council:2008-04-19:屏东县:14",
+      "office": "council",
+      "year": 2008,
+      "date": "2008-04-19",
+      "county": "屏东县",
+      "district": "第14选区",
+      "ballot": "mountain",
+      "state": "missing",
+      "expectedVillages": null,
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "original_returns",
+        "statistics",
+        "boundary",
+        "mapping"
+      ]
+    }
+  },
+  "actual585GeneratedDependencyPins": [
+    [
+      "AGENTS.md",
+      "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    ],
+    [
+      "docs/election-data-standard.md",
+      "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    ],
+    [
+      "config/election-data-requirements.json",
+      "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    ],
+    [
+      "docs/collaboration-v2.md",
+      "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    ],
+    [
+      "docs/release-process.md",
+      "5c25a32088775c46af8451c880e0115337442b66"
+    ],
+    [
+      "docs/village-elections.md",
+      "9cf626cb2c2094c0c24116e96e07bac89a955473"
+    ],
+    [
+      "scripts/pr_review_cache.py",
+      "bd7abec3b4459480c092edca564b7e8db839beeb"
+    ],
+    [
+      "sources/history-by-election-gazette-returns.json",
+      "e73997aa907361af62881486ecf104d689f396f6"
+    ],
+    [
+      "assets/history-by-elections.json",
+      "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+    ],
+    [
+      "history-by-election-core.js",
+      "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+    ],
+    [
+      "history-by-election-ui.js",
+      "aefa42414885910efdadca5fceb248dee623e381"
+    ],
+    [
+      "reports/by-election-backfill-queue.json",
+      "94b2d2b1f2048f150593148447ea9723fc0408a9"
+    ],
+    [
+      "reports/village-by-election-queue.json",
+      "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+    ],
+    [
+      "history-loader.js",
+      "b975fbf13f5e919ad78897b181b47162a91f47f6"
+    ],
+    [
+      "index.html",
+      "5ca02d461804352b37c8a6ed89a1b353af39f014"
+    ],
+    [
+      "reports/research-handoffs/2008-04-19-pingtung-council-d14-precincts.md",
+      "1b881d35fcee9a6477a2db9abbc71316b75f72e4"
+    ],
+    [
+      "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+      "3298eaa4b6937ff7540fa12993a4218085c0548f"
+    ],
+    [
+      "sources/history-expansion/research/verify-2008-04-19-pingtung-council-d14-precincts.py",
+      "5e3053b4eed7ada5ee82bb6c7605c00095ef6fb6"
+    ],
+    [
+      "reports/research-handoffs/20261230-closed585-pingtung-d14-actual-adoption-proof.json",
+      "3ebcabd8514d06127282f62ca67957ad062fd6b6"
+    ]
+  ],
+  "requestFactualCorrection": {
+    "path": "reports/release-preparation-request.json",
+    "blob": "743e1fae078ed3063a02b763c276ac85161b7719",
+    "old": "0ed27ab437c9d3beaf815ffed1a5075dd177dbc1"
+  },
+  "expectedNewLedgerTotal": 422,
+  "expectedValid": 255,
+  "expectedStale": 167,
+  "limitations": [
+    "Eight exact source verification task removals only; no new formal vote/statistic/roster/legal boundary, old candidate API raw unchanged. Two party-list display name additions and precise personal glyph scope preserved separately, not new candidate identities.",
+    "Wugu17+Xizhi43 newly visible historical reference geometry only, not election-day legal boundaries. All raw source vote and turnout unchanged, five held new-scope units not guessed; existing earlier locators/strict references preserved.",
+    "Baoshan one true already archived whole source unit newly formal adopted, 3 original votes and 4 stats, 7 combined parent checks, one whole reference group, no single village allocation; +3 unique true missing fields, +6 raw occurrences. Separate scope from #777 existing stale prior receipt; no stale replacement or new historical adoption credit.",
+    "#585 only existing district aggregate and winner notice visible/source original confirmed; Gazette direct URL 403, not independently retrieved; source PDF p235 confirms actual winner notice. 8+1 station scope evidence not precinct vote allocations; two true task leftovers held. No closure/freeze or new data/task/map credit.",
+    "All 167 stale receipts remain whole objects unchanged, all old valid pins replaced only demonstrably affected scope-compatible dependencies. Candidate not yet merged/deployed/live."
+  ]
+}

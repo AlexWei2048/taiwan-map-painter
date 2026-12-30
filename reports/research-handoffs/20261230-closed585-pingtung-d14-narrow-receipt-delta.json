@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior published 2008 Pingtung county council district14 district aggregate original and reproduced winner notice; no precinct allocation or legal boundary completion",
+  "actualPublishedMain": "443aed9928bf7449bb7b2925ca01e0bd8112f6a8",
+  "proofPath": "reports/research-handoffs/20261230-closed585-pingtung-d14-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 585,
+      "head": "c56feacda2ccb5963a6f02d2e07803d37f35309c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-585-pingtung-d14-narrow-adoption",
+      "reviewedAtMain": "443aed9928bf7449bb7b2925ca01e0bd8112f6a8",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:council:2008-04-19:屏东县:14#official-district-aggregate-replay",
+        "by:council:2008-04-19:屏东县:14#winner-announcement"
+      ],
+      "remaining": [
+        "by:council:2008-04-19:屏东县:14#town",
+        "village:by:council:2008-04-19:屏东县:14"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/2008-04-19-pingtung-council-d14-precincts.md",
+          "blob": "1b881d35fcee9a6477a2db9abbc71316b75f72e4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+          "blob": "3298eaa4b6937ff7540fa12993a4218085c0548f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2008-04-19-pingtung-council-d14-precincts.py",
+          "blob": "5e3053b4eed7ada5ee82bb6c7605c00095ef6fb6",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed585-pingtung-d14-actual-adoption-proof.json",
+          "blob": "3ebcabd8514d06127282f62ca67957ad062fd6b6",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "443aed9928bf7449bb7b2925ca01e0bd8112f6a8",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed585-pingtung-d14-actual-adoption-proof.json",
+        "scope": "Only existing district aggregate result/turnout and same-number reproduced winner notice; actual UI candidate/stat links, separate gazette access403. PrecinctScopeEvidence only formal provenance, no new map or station attribution.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "candidates",
+            [
+              {
+                "number": 1,
+                "name": "李冀香",
+                "gender": "女",
+                "party": "中國國民黨",
+                "votes": 1162,
+                "elected": true,
+                "incumbent": false
+              }
+            ]
+          ],
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "turnout",
+            {
+              "electorate": 3519,
+              "ballots": 1208,
+              "valid": 1162,
+              "invalid": 46
+            }
+          ],
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "result_source",
+            "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237"
+          ],
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "turnout_source",
+            "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236"
+          ],
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "winner_source",
+            "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+          ],
+          [
+            "by:council:2008-04-19:屏东县:14",
+            "winnerAnnouncement",
+            {
+              "date": "2008-04-25",
+              "documentNumber": "中選一字第0973100151號",
+              "gazetteIssueDate": "2008-04-30",
+              "evidenceLevel": "gazetted-original-notice",
+              "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+              "review": "主聊天复阅行政院公报可读正文；未重取原图。",
+              "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+              "researchPR": 585,
+              "winnerAsPrinted": {
+                "name": "李冀香",
+                "gender": "女",
+                "party_recommendation": "中國國民黨",
+                "votes": 1162
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 6,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 2,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Separate gazette direct endpoint 403: actual linked source not independently downloaded; exact same-number notice verified from county official compilation p235.",
+        "No nine precinct allocation, individual station votes, town/village aggregate or legal boundary proof. Both active task keys and six village fields remain.",
+        "No new formal vote/statistics/maps, no full closure/freeze; evidence scope keys do not close tasks."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

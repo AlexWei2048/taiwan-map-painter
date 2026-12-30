@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior published 2008 Pingtung county council district14 district aggregate original and reproduced winner notice; no precinct allocation or legal boundary completion",
+  "actualPublishedMain": "443aed9928bf7449bb7b2925ca01e0bd8112f6a8",
+  "reviewedAt": "2026-12-30T12:43:35Z",
+  "originalPR": {
+    "number": 585,
+    "head": "c56feacda2ccb5963a6f02d2e07803d37f35309c",
+    "state": "closed",
+    "changedFiles": [
+      {
+        "path": "reports/research-handoffs/2008-04-19-pingtung-council-d14-precincts.md",
+        "original": "1b881d35fcee9a6477a2db9abbc71316b75f72e4",
+        "main": "1b881d35fcee9a6477a2db9abbc71316b75f72e4",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "original": "3298eaa4b6937ff7540fa12993a4218085c0548f",
+        "main": "3298eaa4b6937ff7540fa12993a4218085c0548f",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/verify-2008-04-19-pingtung-council-d14-precincts.py",
+        "original": "5e3053b4eed7ada5ee82bb6c7605c00095ef6fb6",
+        "main": "5e3053b4eed7ada5ee82bb6c7605c00095ef6fb6",
+        "originalSame": true
+      }
+    ]
+  },
+  "contestId": "by:council:2008-04-19:屏东县:14",
+  "officialOriginal": {
+    "url": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+    "httpStatus": 200,
+    "bytes": 33648612,
+    "sha256": "2af35a9a89fc5879ab7a854c1ba89fdcfe98138531f488466c0c54dccb74a05c",
+    "originalResearchHashMatch": true,
+    "verification": "Fresh PDF layout-text read; not fresh visual page inspection",
+    "pages": {
+      "231": {
+        "printedPage": 225,
+        "document": "屏選一字第09717502131號",
+        "date": "2008-03-14",
+        "text": "狮子乡8所；枋山乡1所覆盖加禄/枋山/枫港/善余，非得票归属"
+      },
+      "235": {
+        "printedPage": 229,
+        "document": "中選一字第0973100151號",
+        "date": "2008-04-25",
+        "winner": [
+          "李冀香",
+          "女",
+          "中國國民黨",
+          1162
+        ]
+      },
+      "236": {
+        "printedPage": 230,
+        "turnout": [
+          3519,
+          1208,
+          1162,
+          46
+        ]
+      },
+      "237": {
+        "printedPage": 231,
+        "candidate": [
+          1,
+          "李冀香",
+          "女",
+          "中國國民黨",
+          1162,
+          true
+        ]
+      }
+    },
+    "gazetteSeparateFetch": {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+      "httpStatus": 403,
+      "independentBytesNotVerified": true,
+      "alternateSameNumberNotice": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=235",
+      "note": "The county election record reproduces the exact same notice number/date/winner. Do not represent separately linked gazette bytes as fetched or verified."
+    }
+  },
+  "formalMirrorComparisons": [
+    {
+      "field": "candidates",
+      "exact": true,
+      "value": [
+        {
+          "number": 1,
+          "name": "李冀香",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 1162,
+          "elected": true,
+          "incumbent": false
+        }
+      ]
+    },
+    {
+      "field": "turnout",
+      "exact": true,
+      "value": {
+        "electorate": 3519,
+        "ballots": 1208,
+        "valid": 1162,
+        "invalid": 46
+      }
+    },
+    {
+      "field": "result_source",
+      "exact": true,
+      "value": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237"
+    },
+    {
+      "field": "turnout_source",
+      "exact": true,
+      "value": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236"
+    },
+    {
+      "field": "winner_source",
+      "exact": true,
+      "value": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+    },
+    {
+      "field": "winnerAnnouncement",
+      "exact": true,
+      "value": {
+        "date": "2008-04-25",
+        "documentNumber": "中選一字第0973100151號",
+        "gazetteIssueDate": "2008-04-30",
+        "evidenceLevel": "gazetted-original-notice",
+        "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+        "review": "主聊天复阅行政院公报可读正文；未重取原图。",
+        "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "researchPR": 585,
+        "winnerAsPrinted": {
+          "name": "李冀香",
+          "gender": "女",
+          "party_recommendation": "中國國民黨",
+          "votes": 1162
+        }
+      }
+    },
+    {
+      "field": "precinctScopeEvidence",
+      "exact": true,
+      "value": {
+        "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+        "sourceSha256": "2af35a9a89fc5879ab7a854c1ba89fdcfe98138531f488466c0c54dccb74a05c",
+        "pdfPage": 231,
+        "report": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json",
+        "precinctCounts": {
+          "獅子鄉": 8,
+          "枋山鄉": 1
+        },
+        "status": "official-geography-only-no-precinct-returns",
+        "review": "原图及指纹沿用研究；主聊天原件入口无法打开；不填两乡票数或投票统计。"
+      }
+    }
+  ],
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=585#/history/council/2008/%E5%B1%8F%E4%B8%9C%E5%8E%BF?nature=by-election&level=county&view=candidates",
+    "loader": "history-loader.js?v=loader-36944f44204524aefc1aad7f74782ddfca7a3afe",
+    "observedVisible": {
+      "name": "李冀香",
+      "gender": "女",
+      "party": "中国国民党",
+      "votes": "1,162",
+      "share": "100.00%",
+      "electorate": "3,519",
+      "ballots": "1,208",
+      "valid": "1,162",
+      "invalid": "46",
+      "scope": "2008-04-19 · 屏东县 · 第14选区"
+    },
+    "links": [
+      {
+        "label": "候选人票表",
+        "href": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237"
+      },
+      {
+        "label": "投开票概况",
+        "href": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236"
+      },
+      {
+        "label": "当选公告",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+      }
+    ],
+    "note": "Fresh current UI shows an approximate existing map, not new legal boundary proof. PrecinctScopeEvidence only formal provenance metadata; actual nine station results or map allocations not shown or verified."
+  },
+  "scopeKeys": [
+    "by:council:2008-04-19:屏东县:14#official-district-aggregate-replay",
+    "by:council:2008-04-19:屏东县:14#winner-announcement"
+  ],
+  "scopeKeysAreEvidenceLabelsNotActiveQueueClosures": true,
+  "remainingKeys": [
+    "by:council:2008-04-19:屏东县:14#town",
+    "village:by:council:2008-04-19:屏东县:14"
+  ],
+  "activeVillageFields": [
+    "actual_scope",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "netNewFormalData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
