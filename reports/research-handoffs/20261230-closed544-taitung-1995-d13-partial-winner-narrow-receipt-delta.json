@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "scope": "Previously published single retrospective winner, not filed original signed winner notice",
+  "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "proofPath": "reports/research-handoffs/20261230-closed544-taitung-1995-d13-partial-winner-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 544,
+      "head": "f86459b49bf0a5538b4c7514dec26b30629f3b1e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-544-taitung-1995-d13-partial-winner-narrow-adoption",
+      "reviewedAtMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:council:1995-09-23:台东县:13#retrospective-partial-winner"
+      ],
+      "remaining": [
+        "by:council:1995-09-23:台东县:13#tickets",
+        "village:by:council:1995-09-23:台东县:13"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "e73997aa907361af62881486ecf104d689f396f6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457",
+          "kind": "production"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "94b2d2b1f2048f150593148447ea9723fc0408a9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-1995-taitung-d13-winner.md",
+          "blob": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+          "blob": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json",
+          "blob": "fa3dd1d646a38a908748a2197ad5a2a349a5138c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed544-taitung-1995-d13-partial-winner-actual-adoption-proof.json",
+          "blob": "b508c5b6fc452d0afa2d84bd6a81e0a9d1692e13",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed544-taitung-1995-d13-partial-winner-actual-adoption-proof.json",
+        "scope": "Previously published single retrospective winner, not filed original signed winner notice",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:council:1995-09-23:台东县:13",
+            "partial_candidate_returns.rows[0].elected",
+            true
+          ]
+        ],
+        "actualExistingFields": 1,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 2,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Only one retrospective named winner from county history verified in formal asset and actual UI. The old source research object remains partial/null; later replay formal adjudication supersedes only this field.",
+        "No signed winner notice/date, complete roster, ballot, gender, party, votes, seat count, turnout or geometry. 1 active tickets +1 village six field task remain; no closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

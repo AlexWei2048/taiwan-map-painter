@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior visible secondary turnout values only; official return still pending",
+  "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "proofPath": "reports/research-handoffs/20261230-closed565-yilan-1996-partial-turnout-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 565,
+      "head": "c1856d680d94f390db6594985e67b7c36b73583b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-565-yilan-1996-partial-turnout-narrow-adoption",
+      "reviewedAtMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:1996-04-21:宜兰县:宜蘭市#secondary-reported-and-derived-turnout"
+      ],
+      "remaining": [
+        "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
+        "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+        "by:township:1996-04-21:宜兰县:宜蘭市#number",
+        "by:township:1996-04-21:宜兰县:宜蘭市#party",
+        "village:by:township:1996-04-21:宜兰县:宜蘭市"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "e73997aa907361af62881486ecf104d689f396f6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457",
+          "kind": "production"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "94b2d2b1f2048f150593148447ea9723fc0408a9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/1996-yilan-city-mayor-by-election-turnout.md",
+          "blob": "aea9316067abe2a0b0ed89dc9d5728865bbb8f38",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/evidence.json",
+          "blob": "f9434357565011de68afca71b0acd3a83db0d571",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/verify.cjs",
+          "blob": "4d267915c1c6b4aa9a7c0c6e22018d21bb134d62",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed565-yilan-1996-partial-turnout-actual-adoption-proof.json",
+          "blob": "7dec410a8765205f0037a6433f6fc6c0d06415e4",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed565-yilan-1996-partial-turnout-actual-adoption-proof.json",
+        "scope": "Prior visible secondary turnout values only; official return still pending",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:1996-04-21:宜兰县:宜蘭市",
+            "partial_turnout",
+            {
+              "status": "secondary-primary-pending",
+              "electorate": 59837,
+              "ballots": 29582,
+              "valid": 29315,
+              "invalid": 267,
+              "reportedTurnoutPercent": 49.44,
+              "sources": [
+                "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+              ],
+              "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。 2026-12-09：研究PR #565重读同一报纸原扫描，实投29582及原印49.44%，无效267由实投减既存有效票精确推导。主聊天未能重新打开原扫描，核对原研究#422同档SHA-256一致、候选票、分母与比率闭合。仅暂存次级统计，正式投开票清册仍待核。",
+              "validSource": {
+                "method": "sum_complete_candidate_votes",
+                "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+                "values": [
+                  15243,
+                  14072
+                ],
+                "scope": "same election and existing count version; secondary returns, primary pending",
+                "primaryVerified": false
+              },
+              "fieldProvenance": {
+                "electorate": "cna-reported-exact",
+                "ballots": "cna-reported-exact-research-transcription",
+                "valid": "sum-complete-candidate-votes",
+                "invalid": "derived-exact-ballots-minus-valid",
+                "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+              },
+              "evidenceReport": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/evidence.json",
+              "sourceSha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+              "mainIndependentVisualReview": false
+            }
+          ]
+        ],
+        "actualExistingFields": 3,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 5,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Actual secondary reported 29,582 and49.44%, arithmetic 267; 29,315 sum not independent official statistics. Official turnout null, primary return not found.",
+        "No new candidate votes, source completeness, formal statistics, maps, closure/freeze. 4 core +1 village task six fields remain. #422 same underlying article is not counted as separate new results."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "reviewedAt": "2026-12-30T13:28:25Z",
+  "originalPR": {
+    "number": 565,
+    "head": "c1856d680d94f390db6594985e67b7c36b73583b",
+    "state": "closed",
+    "filesExact": [
+      {
+        "path": "reports/research-handoffs/1996-yilan-city-mayor-by-election-turnout.md",
+        "original": "aea9316067abe2a0b0ed89dc9d5728865bbb8f38",
+        "main": "aea9316067abe2a0b0ed89dc9d5728865bbb8f38",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/evidence.json",
+        "original": "f9434357565011de68afca71b0acd3a83db0d571",
+        "main": "f9434357565011de68afca71b0acd3a83db0d571",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/verify.cjs",
+        "original": "4d267915c1c6b4aa9a7c0c6e22018d21bb134d62",
+        "main": "4d267915c1c6b4aa9a7c0c6e22018d21bb134d62",
+        "exact": true
+      }
+    ]
+  },
+  "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+  "scopeKeys": [
+    "by:township:1996-04-21:宜兰县:宜蘭市#secondary-reported-and-derived-turnout"
+  ],
+  "scopeKeysEvidenceLabelsNotActiveQueueClosures": true,
+  "scope": "Prior visible secondary turnout values only; official return still pending",
+  "actualFormal": {
+    "partialTurnout": {
+      "status": "secondary-primary-pending",
+      "electorate": 59837,
+      "ballots": 29582,
+      "valid": 29315,
+      "invalid": 267,
+      "reportedTurnoutPercent": 49.44,
+      "sources": [
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+      ],
+      "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。 2026-12-09：研究PR #565重读同一报纸原扫描，实投29582及原印49.44%，无效267由实投减既存有效票精确推导。主聊天未能重新打开原扫描，核对原研究#422同档SHA-256一致、候选票、分母与比率闭合。仅暂存次级统计，正式投开票清册仍待核。",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+        "values": [
+          15243,
+          14072
+        ],
+        "scope": "same election and existing count version; secondary returns, primary pending",
+        "primaryVerified": false
+      },
+      "fieldProvenance": {
+        "electorate": "cna-reported-exact",
+        "ballots": "cna-reported-exact-research-transcription",
+        "valid": "sum-complete-candidate-votes",
+        "invalid": "derived-exact-ballots-minus-valid",
+        "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+      },
+      "evidenceReport": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/evidence.json",
+      "sourceSha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+      "mainIndependentVisualReview": false
+    },
+    "sourceMirrorComparison": true,
+    "officialTurnout": null,
+    "candidates": [
+      [
+        "郭時南",
+        15243,
+        null,
+        "secondary-by-election-nomination-crosschecked-primary-pending"
+      ],
+      [
+        "吳攀龍",
+        14072,
+        null,
+        "secondary-by-election-nomination-crosschecked-primary-pending"
+      ]
+    ]
+  },
+  "activeCoreRemaining": [
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
+      "field": "primary-source"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+      "field": "turnout"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#number",
+      "field": "number"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#party",
+      "field": "party"
+    }
+  ],
+  "activeVillageRemaining": [
+    {
+      "id": "village:by:township:1996-04-21:宜兰县:宜蘭市",
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "original_returns",
+        "statistics",
+        "boundary",
+        "mapping"
+      ]
+    }
+  ],
+  "netNewFormalData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "freshOriginal": {
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+    "httpStatus": 200,
+    "bytes": 2415263,
+    "sha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+    "sameOriginalStoredBytes": true,
+    "visualCroppedDirectReview": true,
+    "source": "《建國日報》1996-04-22第1版，中央社宜兰记者引述县选委会统计",
+    "readout": {
+      "electorate": 59837,
+      "ballots": 29582,
+      "reportedTurnoutPercent": 49.44,
+      "candidateVotes": [
+        15243,
+        14072
+      ]
+    },
+    "arithmeticOnly": {
+      "valid": 29315,
+      "invalid": 267,
+      "method": "15243+14072;29582-29315; not official printed independent ballot statistics"
+    },
+    "notOfficialReturn": true
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=565#/history/township/1996?level=district&metric=party&view=candidates&nature=by-election&byContest=by%3Atownship%3A1996-04-21%3A%E5%AE%9C%E5%85%B0%E5%8E%BF%3A%E5%AE%9C%E8%98%AD%E5%B8%82",
+    "loader": "cebe669e855a25391fc9409cf573f5ffd2474836",
+    "actualVisibleStats": [
+      "59,837",
+      "29,582",
+      "29,315",
+      "267",
+      "49.44%"
+    ],
+    "visibleCandidates": [
+      [
+        "郭时南",
+        15243,
+        "52.00%"
+      ],
+      [
+        "吴攀龙",
+        14072,
+        "48.00%"
+      ]
+    ],
+    "directVisibleSource": [
+      [
+        "候选人票表（次级资料，原表待核）",
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+      ],
+      [
+        "投开票概况",
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+      ],
+      [
+        "来源1",
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+      ]
+    ],
+    "note": "Visible source explanation explicitly reports #565, original official return pending; legacy prose still mentions prior missing ballots/invalid context before #565 addendum. No official-data claim."
+  }
+}

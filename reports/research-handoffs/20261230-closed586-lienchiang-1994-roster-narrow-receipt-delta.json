@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior formal, actual loaded two Lienchiang 1994 independent published roster scopes only",
+  "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "proofPath": "reports/research-handoffs/20261230-closed586-lienchiang-1994-roster-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 586,
+      "head": "ec08f10e936c1d7a008b87e08893a4e8d3d6f32a",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-586-lienchiang1994-two-roster-narrow-adoption",
+      "reviewedAtMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "cdb5541ae256af5572b5a1a7",
+        "fd4bd4faf17c790723d22985"
+      ],
+      "remaining": [
+        "0f283554959af5ba89158bd3",
+        "220dbcc17d6717eb5d16a68a",
+        "2689d4e451febf7eedd12952",
+        "281aeefa1bdd7f3b80bad70e",
+        "6b4568f7ed4f0b48f4f6c2bc",
+        "7ccc38fa6ce5f6bb6f5d2b50",
+        "a7ed49f6d1e3da8a4b31b64c",
+        "aa51c37fb5df284395e61cb2",
+        "b3c5ce8396863f24b8577484",
+        "c27a9666c8661860a6a5042d",
+        "c9505df1960b43c360a00479",
+        "cd3398817b16bc43ae5c74dd",
+        "e220eb192ca5cdee7beea7fd",
+        "f80c1980644b9b34c4acd3a1",
+        "fe8a4c3fa970abedda4d21f1",
+        "277ea5a4f31d3bcfd82f4ce5",
+        "3203b87e3e501f8cb7363d30",
+        "79497125258971d416d168b3",
+        "95c9d7c6c9da344364756ed3",
+        "af93d5e89af49fc102d2e97f",
+        "d4029a500b7c4ab96f520306",
+        "d5c5e736eee462125e0f55aa",
+        "f99d75a70791cc07ba3f62af",
+        "village-scope:council:1994:连江县",
+        "village-scope:township:1994:连江县"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-local.js",
+          "blob": "4dadd51eb48c8445eab19fea23223cf459734133",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "blob": "0a78b59949644afeb30488b3c6b6b31ddf9cdafd",
+          "kind": "production"
+        },
+        {
+          "path": "assets/history-local-1994-council.json",
+          "blob": "ee8f4b8cea6722f1156a97a8a0e9b2014b0d47c7",
+          "kind": "production"
+        },
+        {
+          "path": "reports/coverage-evidence-v2.json",
+          "blob": "c51392842c669cc166b4404f5a4eb692884adb51",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "cebe669e855a25391fc9409cf573f5ffd2474836",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264",
+          "kind": "runtime"
+        },
+        {
+          "path": "candidate-name-normalization.js",
+          "blob": "16ff781e8578ab819276afb1837a5830a4343283",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "1c90dc31ebeba89514be804132a4907054835e2b",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261210-lienchiang-1994-published-roster.md",
+          "blob": "03d6f5817ec45a455e90c204033d7376eb7be3bd",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261210-main-lienchiang-roster.md",
+          "blob": "cdb147d9056933321e4618c34db8c3c000f0238f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json",
+          "blob": "9d83910c6aadd8eb5731fface671eb141031c48f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/verify.py",
+          "blob": "ce41abe736352b89f0e9f0baa62e02ac5e46e4a3",
+          "kind": "evidence"
+        },
+        {
+          "path": "tests/history-1994-lienchiang-published-roster.test.cjs",
+          "blob": "edd493dba1905f7bab136d5260c2d575d603f9bd",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed586-lienchiang-1994-roster-actual-adoption-proof.json",
+          "blob": "9af5e285250071e8f8401e68eb692e2dcac9cab0",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed586-lienchiang-1994-roster-actual-adoption-proof.json",
+        "scope": "Previously published independent candidate roster member / ballot number only for county council15 and township chief4; 19 exact original/formal/current UI rows, source and boundaries not independently certified; #577 same scope not counted separately.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "1994-council:连江县",
+            "independent_roster",
+            [
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 1,
+                "name": "李金梅"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 2,
+                "name": "陳瑄健"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 3,
+                "name": "林貽祥"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 4,
+                "name": "陳振清"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 5,
+                "name": "曹以雄"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 6,
+                "name": "陳書建"
+              },
+              {
+                "town": "南竿鄉",
+                "district": 1,
+                "ballot": 7,
+                "name": "葉世福"
+              },
+              {
+                "town": "北竿鄉",
+                "district": 2,
+                "ballot": 1,
+                "name": "陳鵬舉"
+              },
+              {
+                "town": "北竿鄉",
+                "district": 2,
+                "ballot": 2,
+                "name": "陳貴忠"
+              },
+              {
+                "town": "北竿鄉",
+                "district": 2,
+                "ballot": 3,
+                "name": "陳兆鎮"
+              },
+              {
+                "town": "北竿鄉",
+                "district": 2,
+                "ballot": 4,
+                "name": "陳功漢"
+              },
+              {
+                "town": "莒光鄉",
+                "district": 3,
+                "ballot": 1,
+                "name": "陳寶官"
+              },
+              {
+                "town": "莒光鄉",
+                "district": 3,
+                "ballot": 2,
+                "name": "劉美官"
+              },
+              {
+                "town": "東引鄉",
+                "district": 4,
+                "ballot": 1,
+                "name": "陳鳳儀"
+              },
+              {
+                "town": "東引鄉",
+                "district": 4,
+                "ballot": 2,
+                "name": "陳杭輝"
+              }
+            ]
+          ],
+          [
+            "1994-township:连江县",
+            "independent_roster",
+            [
+              {
+                "town": "南竿鄉",
+                "ballot": 1,
+                "name": "陳書禮"
+              },
+              {
+                "town": "北竿鄉",
+                "ballot": 1,
+                "name": "王詩乾"
+              },
+              {
+                "town": "莒光鄉",
+                "ballot": 1,
+                "name": "王大捷"
+              },
+              {
+                "town": "東引鄉",
+                "ballot": 1,
+                "name": "林日福"
+              }
+            ]
+          ]
+        ],
+        "actualExistingFields": 19,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 25,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Contemporary published-roster newspaper not a signed election notice or official returns; runtime source provenance paragraph visible, no direct source anchor rendered.",
+        "No new candidate rows, votes, statistics, provenance-complete source, party, winner notice, legal boundary or map claim; 23 core keys +2 village discovery keys remain; 2 inactive roster keys not new reductions.",
+        "#577 research is same integrated scope as #586, not separately counted. No closure or freeze."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
