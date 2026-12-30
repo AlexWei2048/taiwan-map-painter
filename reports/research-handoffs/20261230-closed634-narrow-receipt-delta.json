@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "scope": "One historical prior-adoption narrow receipt; not new formal values",
+  "preparedParent": "802dc9a019ea1912c46e934beda79d8309aba2a1",
+  "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+  "proofPath": "reports/research-handoffs/20261230-closed634-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 634,
+      "head": "257854381ad7c1468061b17bc15a9dcda29744d1",
+      "taskKeys": [
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source"
+      ],
+      "remaining": [
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+        "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+        "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
+        "village:by:township:2020-05-16:苗栗县:銅鑼鄉",
+        "village:by:township:2020-03-21:苗栗县:南庄鄉"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/20261211-miaoli-signed-election-notices.md",
+          "blob": "9410bc8374e0ec3d542a99d36a894895cae75065",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/NOTICE-INTAKE-HANDOFF.md",
+          "blob": "93c02e068882117e5855b7e70177d13f93e2bdd4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+          "blob": "4abd6af49ca7db6b2aab494c740415e3a46b0291",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/notice-intake-preview.json",
+          "blob": "f626de448b675ab521f096ff574c1e747ec8fc2a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/preview-notice-only.py",
+          "blob": "d81fa0280b489cc5508e729954905c67ab683285",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/research-package.json",
+          "blob": "44b10dbf0cd6f09e0c44854082a4660cb6198c02",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/signed-notice-controls.json",
+          "blob": "2a62ba4f69cea3cdd3f1d56d5652b6eb1d2c7117",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/snapshot-conflicts.json",
+          "blob": "7753b4ba2b8f70051521d2de058eb9af10cfc6cd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/verify.py",
+          "blob": "ff1781b7d987cdea83fe328e56c9784d0e0f8160",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/n.pdf",
+          "blob": "fef9f9663e3cbb0c328050d7c2aa3c502ca0b534",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/nd.pdf",
+          "blob": "9f5255a52b416b4b2420860439a7a967300de4d0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/t.pdf",
+          "blob": "59d77addd9eed3a1254650279c146ed99b724d15",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/td.pdf",
+          "blob": "b20a02a4182434921da815fccc04bacf0efd7ac6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed634-actual-adoption-proof.json",
+        "scope": "Two official public pre-election article links in active website contests and four exact signed election/registration notice objects already in production asset and canonical mirror; four actual original PDFs re-fetched with exact hash and first-page visual. Registration documents are formal metadata not independently shown; no winner source, votes, statistics, or map certified.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2020-05-16:苗栗县:銅鑼鄉",
+            "electionNotice",
+            {
+              "date": "2020-04-06",
+              "documentNumber": "苗縣選一字第1093150078號",
+              "source": "https://web.cec.gov.tw/api/file/c690e03a-11e8-4339-afed-46ceff39f69b.pdf#page=1",
+              "sourceSha256": "71a341ab778c8d37f6e0c2a74e735e5ac06bbbffbe74c46b4351b0b818ec9df4",
+              "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+              "sourceEvidenceLevel": "signed-county-election-commission-notice",
+              "legalScopeText": "苗栗縣銅鑼鄉",
+              "seats": 1,
+              "pollDate": "2020-05-16"
+            }
+          ],
+          [
+            "by:township:2020-05-16:苗栗县:銅鑼鄉",
+            "registrationNotice",
+            {
+              "date": "2020-04-08",
+              "documentNumber": "苗縣選一字第1093150079號",
+              "source": "https://web.cec.gov.tw/api/file/36f3a4c8-05ed-4ad6-a65d-a29ab1d2e419.pdf#page=1",
+              "sourceSha256": "dff9c854e8e155c2b19edc8cccd19370e104b6fb31409cb05979d58b1c90d832",
+              "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+              "sourceEvidenceLevel": "signed-county-election-commission-notice",
+              "registrationPeriod": {
+                "start": "2020-04-12",
+                "end": "2020-04-14",
+                "days": 3
+              }
+            }
+          ],
+          [
+            "by:township:2020-03-21:苗栗县:南庄鄉",
+            "electionNotice",
+            {
+              "date": "2020-02-10",
+              "documentNumber": "苗縣選一字第1093150021號",
+              "source": "https://web.cec.gov.tw/api/file/874a2f24-0d4a-4819-bb39-29c61f48507c.pdf#page=1",
+              "sourceSha256": "c452f336e457553fc1aedb5b579583bec0a1b6f6dc8dcfe96165d968a22a2f15",
+              "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+              "sourceEvidenceLevel": "signed-county-election-commission-notice",
+              "legalScopeText": "苗栗縣南庄鄉",
+              "seats": 1,
+              "pollDate": "2020-03-21"
+            }
+          ],
+          [
+            "by:township:2020-03-21:苗栗县:南庄鄉",
+            "registrationNotice",
+            {
+              "date": "2020-02-12",
+              "documentNumber": "苗縣選一字第1093150022號",
+              "source": "https://web.cec.gov.tw/api/file/523bbc7e-bed9-428e-aed1-9957c53d4504.pdf#page=1",
+              "sourceSha256": "695636a32d569d30a9477a44cbb27c9c5a724b79c653e91a9f1369ee169e8ede",
+              "evidenceReport": "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json",
+              "sourceEvidenceLevel": "signed-county-election-commission-notice",
+              "registrationPeriod": {
+                "start": "2020-02-16",
+                "end": "2020-02-18",
+                "days": 3
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 4
+      },
+      "exclusions": [
+        "No new formal fields or votes; two existing public contest notice links already present. Registration period is legally announced procedure, not actual attendance. No election-day geometry or results source certification.",
+        "Exact two primary-source, one gender, and two village queue IDs remain active; no inference, no task delta, no closure/freeze."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
