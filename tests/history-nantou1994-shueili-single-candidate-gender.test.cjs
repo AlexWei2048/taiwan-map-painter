@@ -1,0 +1,49 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const p=path.resolve(__dirname,'..'),read=rel=>JSON.parse(fs.readFileSync(path.join(p,rel),'utf8'));
+const proof=read('sources/history-expansion/research/1994-nantou-shueili-single-candidate-gender/evidence.json');
+const gitBlob=o=>{const b=Buffer.from(JSON.stringify(o,null,2)+'\n');return crypto.createHash('sha1').update(Buffer.from('blob '+b.length+'\0')).update(b).digest('hex')};
+function mirror(records){const w=records.filter(r=>r.county==='南投縣').flatMap(r=>r.winners||[]).filter(w=>w.name==='沈吉田'&&w.town==='水里鄉');assert.equal(w.length,1);return w[0]}
+function stripMirror(w){assert.equal(w.gender,'男');assert.equal(w.votes,10624);assert.equal(w.gender_source_sha256,proof.archive.sha256);w.gender=null;for(const k of ['gender_source_url','gender_source_locator','gender_method','gender_source_sha256','gender_source_report'])delete w[k]}
+test('official candidate counts and identity uniquely establish the one gender field',()=>{
+ assert.deepEqual(proof.archive.headers.row6_F_L.slice(1,4),['計\nTotal','男\nMale','女\nFemale']);
+ assert.deepEqual(proof.archive.townHeader.values,['水里鄉','Shueili Township']);
+ assert.deepEqual(proof.archive.row.values.slice(2,12),[83,1,29,17232,1,1,'-',11792,10624,1168]);
+ assert.equal(proof.archive.row.values[13],'沈吉田');
+ assert.equal(proof.archive.members.length,2);assert.equal(proof.adjudication.value,'男');
+ assert.equal(proof.taskKey,'988952f0ce5f6ab1132415ea');
+});
+test('only the single formal gender and corresponding mirrors/evidence change',()=>{
+ const a=read('assets/history-local-1994.json'),r=read('sources/history-1994-township.json');
+ const c=a.candidacies.filter(x=>x.candidacy_id===proof.candidateId);assert.equal(c.length,1);
+ assert.deepEqual([c[0].candidate_name,c[0].gender,c[0].party_name_official,c[0].votes,c[0].elected_official],proof.candidate);
+ assert.equal(c[0].gender_source.source_sha256,proof.archive.sha256);assert.equal(c[0].gender_source.method,proof.adjudication.method);
+ c[0].gender=null;delete c[0].gender_source;
+ const rows=a.rows.filter(x=>x.type==='township'&&x.county==='南投县'&&x.town==='水里乡'&&x.name==='沈吉田');assert.equal(rows.length,1);assert.equal(rows[0].gender,'男');rows[0].gender=null;
+ stripMirror(mirror(a.partialTownshipReturns));assert.equal(gitBlob(a),proof.formalOriginal.blob);
+ const d=r.counties.find(x=>x.county==='南投縣').districts.find(x=>x.town==='水里鄉');
+ assert.deepEqual(d.candidates,[[1,'沈吉田','無黨籍','男',10624,true]]);
+ assert.equal(d.gender_evidence.source_sha256,proof.archive.sha256);d.candidates[0][3]=null;delete d.gender_evidence;
+ stripMirror(mirror(r.partial_counties));assert.equal(gitBlob(r),proof.formalOriginal.sourceBlob);
+});
+test('actual 1994 township loader reads the scoped version and formal candidate',async()=>{
+ const runtime=require('../history-local.js'),a=read('assets/history-local-1994.json'),supp=read('assets/history-local-council-supplement.json'),requests=[];
+ const shard=await runtime.load(1994,async(url,options)=>{requests.push([url,options]);return {ok:true,json:async()=>url.includes('council-supplement')?supp:a}});
+ const c=shard.candidacies.find(x=>x.candidacy_id===proof.candidateId);
+ assert.equal(c.gender,'男');assert.equal(c.votes,10624);assert.equal(c.elected_official,true);
+ assert.equal(shard.rows.find(x=>x.type==='township'&&x.county==='南投县'&&x.town==='水里乡'&&x.name==='沈吉田').gender,'男');
+ assert.ok(requests.some(([url,options])=>url.includes('history-local-1994.json')&&url.includes('nantou1994-shueili-gender-v1')&&options?.cache==='no-cache'));
+});
+
+test('only history-local cache revision receives the gender field tag and identical entrypoint chain',async()=>{
+ const L=require('../history-loader.js'),tag='-nantou1994-shueili-gender-v1',actual=[],pre=[];
+ const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
+ const names=['history-local.js','history-coverage.js','history-2022.js','history-villages.js'];L.domScriptPreloader(doc)(names);for(const k of names)await L.domScriptLoader(doc)(k);
+ assert.deepEqual(actual,pre);assert.equal(actual.filter(x=>x.includes(tag)).length,1);assert.ok(actual[0].endsWith('-penghu1994-registration-gender-v1-kinmen1998-township-source-v1'+tag));
+ for(const file of ['index.html','map-v60.html']){const html=fs.readFileSync(path.join(p,file),'utf8');assert.ok(html.includes('-western2024-legislative-source-v1'+tag+'-yonghe2005-township61-v1-shulin2005-township41-v1-ruifang2005-township30-v1"'));const bytes=fs.readFileSync(path.join(p,'history-loader.js'));const sha=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');assert.ok(html.includes('history-loader.js?v=loader-'+sha+'"'));}
+ assert.deepEqual(fs.readFileSync(path.join(p,'index.html')),fs.readFileSync(path.join(p,'map-v60.html')));
+ assert.ok(!require('../history-local.js').trendSummarySourceVersion().includes(tag));
+});
