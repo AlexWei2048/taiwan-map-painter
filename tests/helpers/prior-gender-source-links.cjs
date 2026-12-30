@@ -28,7 +28,7 @@ function priorGenderSourceLinks(manifest,canonical=mirror){
  a.deepEqual(proof.fields,targets.map(({id,name})=>({contestId:id,candidate:name,field:'genderSource',oldURI:bad,newURI:good,genderBefore:'男',genderAfter:'男'})));
  a.deepEqual([proof.oldResearchOriginalProofUnchanged,proof.inverseProjectionRecreatesCompleteTwoOriginalFiles,proof.otherFieldsAndRowsByteEquivalent,proof.formalNewDataFields,proof.taskDelta],[true,true,true,0,0]);
  a.deepEqual(reports.map(r=>[r.url,r.sha256]),[[bad,sha],[good,sha]]);
- const prior=structuredClone(manifest),source=structuredClone(canonical);
+ const {prior,source}=require('./prior-dual-council-links.cjs')(manifest,canonical);
  for(const {id,name,number,report} of targets){
    const contests=prior.contests.filter(x=>x.id===id);a.equal(contests.length,1);
    const c=contests[0],s=source[id].catalog;a.equal(c.status,'catalog-only');
