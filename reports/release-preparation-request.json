@@ -1,19 +1,21 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261229-maps118-two-county-mayor-recount-four-receipts-v1",
-  "release": "release/20261229-maps118-two-county-mayor-recount-four-receipts",
-  "base": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+  "reviewRevision": "20261229-2024-six-legislative-source-banqiao-township125-three-receipts-v1-local8990-v2",
+  "release": "release/20261229-2024-six-legislative-source-banqiao-township125-three-receipts",
+  "base": "1b82868ccdce318b17f589b9871136b90220c200",
   "acceptedCandidates": [
-    "adc97efd510ee383ddf2aafafede37dc8f697fef",
-    "75ed57b619861cded184ac7da4f9161f322efbc6",
-    "c63cf4accf4643d18c3f45956f31696912c38efb",
-    "9635bfccc066f868eb3e3804746281eeafb4cce8"
+    "f7c64b77e24ed4cf394bbd60dab48d3df1149b03",
+    "2da8ed0e4fe9f3262c39a4cf39c4c19e1b52643d",
+    "736b0e88fb7606295d48abeab9a46608731c49ac",
+    "e75bc22b6240b05d9f1da09ccc0a6dffbe1bdcb6",
+    "1b74b42c50c57153591fe0967ce35e74fe66a606"
   ],
   "remaining": [
-    "花莲2026县长 source 082c7fa616b759718ff4d045，法院重计4票[41006,62548,62786,621]、有效166961、无效2993、实投null，下层原数不分摊。",
-    "云林2026县长 source 2fad1fcd77d030571e6c144f，正式重计[3110,178188,178338,2814]，重计无效票、实投及下层保持未知。两source更改须实际生成确认。",
-    "2005台北县三重市国大名单票118历史参考地图，严格574→692、单纯定位278→160，旧中和89深等，1416原票项472统计保持，未确认法律边界不冒充。",
-    "基于#1441真实合并main同树重锚；待前序实际线上验收及看板同步后唯一正式通道生成，最终以真实审计及上线验收为准。",
-    "已结案#433/#467/#478/#501 四项历史既有正式使用范围真实复核；四个真实remaining keys保留，#433/467重复的莺歌仅计一次，林口相关独立hold保留。无新票/字段/地图或结案。"
+    "2024立法委员：三离岛（澎湖、金门、连江）四票种实际原件复验，三真实source keys cdb3c8dc4b56dba5085c3917 / 19da4b64157ffe8e4586909e / 1f504256d3f2ad011a9d5f7e；已存在正式原票、县级统计及来源核验保留，不冒充法律边界。",
+    "2024立法委员：三城市（基隆、新竹、嘉义）四票种实际原件复验，三真实source keys 355e53cd6be16e0e9c99f7ee / 90d5d927040bd56d981cb7ca / 80b4fab112de10ff2f33ea95；正式原值不变，源验收以实际生成。",
+    "2005台北县乡镇市长板桥125原始村里历史参考地图，严格511→636、纯定位348→223；公館里已经有旧严格glyph路径，旧三重118及公館里完整保留；原250票项500统计不变，选举日法律边界不推定。",
+    "基于#1442真实合并并独立上线验收main同树重锚；唯一正式发布通道，最终以实际审计、保护验收与线上核验为准。",
+    "已结案#539/#588/#591三项已正式采用历史范围复查，9既有元资料字段；#539/#588共享真实任务去重，10独立真实remaining keys保留，不新计字段/地图/关单。",
+    "1989县市长候选逐项合入 31 项参选身份证据，桃园及彰化票表统计与已审总表联动，彰化、嘉义县和台东县名册补核。南投性别汇总冲突保留。1990澎湖县议员现任身份新增10项，19人仍待核。金山浏览器回归按板桥原证核636/223，保留全部859及金山15个单元的显示核对。"
   ]
 }

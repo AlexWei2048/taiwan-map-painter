@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "66c4fe7f4d26e6220afef4a9da9963d49aac5092",
+  "revision": "208b07d75b33bbb9a349c764cf96e24b2b47b02e",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -15,8 +15,8 @@
   },
   "conflictScopeCounts": {
     "core": 10,
-    "ancillary": 1,
-    "unclassified": 2
+    "ancillary": 2,
+    "unclassified": 1
   },
   "rows": [
     {
@@ -25,10 +25,10 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "unclassified",
+      "conflictScope": "ancillary",
       "conflictBreakdown": {
         "core": 0,
-        "ancillary": 0
+        "ancillary": 1
       },
       "composedCountyRoster": false,
       "source": null,
@@ -104,23 +104,11 @@
           "status": "partial_verified"
         },
         {
-          "county": "彰化县",
-          "status": "partial_verified"
-        },
-        {
           "county": "南投县",
-          "status": "partial_verified"
+          "status": "conflict"
         },
         {
           "county": "云林县",
-          "status": "partial_verified"
-        },
-        {
-          "county": "嘉义县",
-          "status": "partial_verified"
-        },
-        {
-          "county": "台东县",
           "status": "partial_verified"
         },
         {
@@ -469,7 +457,7 @@
         {
           "group": "identity",
           "label": "澎湖投票日现任身份",
-          "complete": 0,
+          "complete": 10,
           "total": 29
         },
         {

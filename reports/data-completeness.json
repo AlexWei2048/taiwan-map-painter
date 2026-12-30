@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "66c4fe7f4d26e6220afef4a9da9963d49aac5092",
+  "revision": "208b07d75b33bbb9a349c764cf96e24b2b47b02e",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -8,17 +8,17 @@
   },
   "counts": {
     "unverified": 801,
-    "conflict": 46,
+    "conflict": 47,
     "partial": 239,
     "missing": 848,
     "not_applicable": 6
   },
   "conflictBreakdown": {
     "core": 34,
-    "ancillary": 12
+    "ancillary": 13
   },
   "fieldCounts": {
-    "gender": 147,
+    "gender": 148,
     "elected": 56,
     "independent_roster": 78,
     "county_returns": 25,
@@ -5760,6 +5760,21 @@
       "mayor",
       "",
       "county",
+      "南投县",
+      "",
+      "1989-mayor:nantou-gender-total",
+      "南投县候选人性别合计",
+      "conflict",
+      "gender",
+      "sources/history-expansion/research/nantou-yearbook-executive-legislative/evidence.json",
+      "1989年南投县长选举的候选人性别有冲突。县统计要览表3-8第22行列2男1女，何金铭表1第119页逐人列3男。保留原值，待查当届登记名册。三人合计269,317票，与县表有效票一致。",
+      "ancillary"
+    ],
+    [
+      1989,
+      "mayor",
+      "",
+      "county",
       "原台中县",
       "",
       "town_returns",
@@ -8122,7 +8137,7 @@
       "unverified",
       "incumbent_at_election",
       "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
-      "现任已核 0/29；剩余未核。",
+      "现任已核 10/29，另19人待核。",
       ""
     ],
     [

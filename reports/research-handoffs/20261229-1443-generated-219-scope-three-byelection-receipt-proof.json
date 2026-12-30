@@ -1,0 +1,4572 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact compatibility of affected prior valid scopes and three historical narrow prior-adoption receipts; no changed old residuals",
+  "baselineOfficialMain": "1b82868ccdce318b17f589b9871136b90220c200",
+  "baselineLedgerBlob": "719294618e3bf76ea39efe220b45c0e81f27dad4",
+  "generatedHead": "1f8269bd8011ad2d7efc559734d26bf7918fd444",
+  "generatedTree": "ce0ad9fa707d7a334e27c678126ce2d32861ecf0",
+  "generatedRun": 52558993778,
+  "preflightRun": 52558993670,
+  "comparisonComplete78ChangedPaths": [
+    [
+      "assets/village-elections/2005-township-regional/10001.json",
+      "38ea64a6681f194e834b4025b9190a139dc6524b"
+    ],
+    [
+      "history-coverage.js",
+      "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+    ],
+    [
+      "history-loader.js",
+      "92d657544e4e82b20150f88cc825895696c691de"
+    ],
+    [
+      "history-village-core.js",
+      "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+    ],
+    [
+      "history-villages.js",
+      "9b46c015811eb066da988d14b5d22da4af097c97"
+    ],
+    [
+      "index.html",
+      "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+    ],
+    [
+      "map-v60.html",
+      "314be338e51ae761cd9261a0e8977bfb5093f564"
+    ],
+    [
+      "reports/backfill-task-library.csv",
+      "fff91b6a5fb311f9dbd51b1ff2e21b5dcca29d60"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+    ],
+    [
+      "reports/core-aggregate-completeness-20261202.json",
+      "42487db4850a606183789a646a421316b8ffc99b"
+    ],
+    [
+      "reports/core-completeness-remaining-20261202.json",
+      "653604f436877d4bd8d13729539e961d360831c6"
+    ],
+    [
+      "reports/data-backfill-priority.json",
+      "ca20b5bcf7525d8d545e7cc736ea8b96f141883f"
+    ],
+    [
+      "reports/data-completeness.json",
+      "c234c1591ebfbaf8978d0377241aefe8fb75f8ab"
+    ],
+    [
+      "reports/data-completeness.matrix.json",
+      "d01a4f7c089c99f2af180e2b4007a683b1785373"
+    ],
+    [
+      "reports/data-completeness.md",
+      "cfbf368024616923b76fbab4f11f02701b2b3ad8"
+    ],
+    [
+      "reports/release-preparation-request.json",
+      "400298a7e84c2d29183c2b0891dc1ae7efb14a70"
+    ],
+    [
+      "reports/research-handoffs/20261229-2005-banqiao-township125/proof.json",
+      "1cd402c965be89bb486d34de0ee26f7e362809a5"
+    ],
+    [
+      "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+      "9ac5972be3bb315084498039fe0843ae2a26bba5"
+    ],
+    [
+      "reports/research-handoffs/20261229-closed539-588-591-narrow-receipt-delta.json",
+      "e0d3366b3a43482b5ec79c97075d8785bcd2212d"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "28abd6848f0743c32c5a556704f042fbe0809a0b"
+    ],
+    [
+      "reports/village-completeness-issues/2005-township-regional.json",
+      "25b42585b246bedfbc1d9b6da9d0f608281d3370"
+    ],
+    [
+      "reports/village-completeness.json",
+      "2b1ac4a44777ee39e3bc380a2825d6d156db5272"
+    ],
+    [
+      "reports/village-completeness.md",
+      "b99dfbd7d8eb668965384cbdf18d11fbaf38c5f1"
+    ],
+    [
+      "reports/village-evaluation.json",
+      "dd7fdb4d9fdd4cb15782d6a840ef34a284832f93"
+    ],
+    [
+      "scripts/village-reconciliation.cjs",
+      "f4fdb64b16d5674da5dae39b3117acb147956f1c"
+    ],
+    [
+      "sources/history-expansion/research/2024-islands-legislative-four-ballots-source/README.md",
+      "2fcc954bd79cf73371ac52fa6855bac5edc86e09"
+    ],
+    [
+      "sources/history-expansion/research/2024-islands-legislative-four-ballots-source/evidence.json",
+      "189b8c42e443be37831b4be52ce31004b0426c01"
+    ],
+    [
+      "sources/history-expansion/research/2024-three-cities-legislative-four-ballots-source/README.md",
+      "d195c218c963f9a683e663f2bc77c89e7ae3c529"
+    ],
+    [
+      "sources/history-expansion/research/2024-three-cities-legislative-four-ballots-source/evidence.json",
+      "937eb22f055643e218b63db35f457269a9fae637"
+    ],
+    [
+      "sources/history-expansion/research/2024-three-cities-legislative-four-ballots-source/extract-official.py",
+      "4297cf211c32ab94533d5841fec4fdb4eb59656c"
+    ],
+    [
+      "sources/history-expansion/research/2024-three-cities-legislative-four-ballots-source/replay.py",
+      "6c49f4160661c3946fb05efd5f25c5ab9dc80a92"
+    ],
+    [
+      "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+      "e59a89e5aa8ce9e7d5192dc7aa599189cfd6d387"
+    ],
+    [
+      "tests/early-township-villages.test.cjs",
+      "3991bf18dde2e9ef6e57fc6248d66b33df1f07d5"
+    ],
+    [
+      "tests/helpers/banqiao-township2005-proof.cjs",
+      "62c0b4a12cb67c417540cb619f6b2bd0bbb0924d"
+    ],
+    [
+      "tests/helpers/penghu-original-reference.cjs",
+      "84217cc4222e268266e8f44a552843986db00875"
+    ],
+    [
+      "tests/history-1989-penghu-map-replay-cache.test.cjs",
+      "1465a0e2f80269dceeed5dc0f4e78385bb622033"
+    ],
+    [
+      "tests/history-1994-taoyuan-dated-attendance.test.cjs",
+      "1da2c3b409d2b54b362b36521070297a34f2bba9"
+    ],
+    [
+      "tests/history-1998-kinmen-township-source.test.cjs",
+      "89c9d80839e7d48c45b8028c6cb64158f5aa5101"
+    ],
+    [
+      "tests/history-2004-2005-west-north-glyph12.test.cjs",
+      "e3d6e9b3512c655735f828f91116394e8db3e4fc"
+    ],
+    [
+      "tests/history-2005-banqiao-township125.test.cjs",
+      "10bdc2c09fd136771e1c1902f95e4e031dc5436a"
+    ],
+    [
+      "tests/history-2005-four-offices-roster-map-supplement.test.cjs",
+      "dd2fe7977a9ace7339cd121f9c3396d5488fdecf"
+    ],
+    [
+      "tests/history-2005-sanchong-township118.test.cjs",
+      "ed97e49ee9c66602e581bf082763c98c83362a7a"
+    ],
+    [
+      "tests/history-2008-metro-stable-roster-reference.test.cjs",
+      "af5def19e7761910fc560ff6971b16c03992a27a"
+    ],
+    [
+      "tests/history-2009-miaoli-penghu-cache.test.cjs",
+      "963dfc870efcb5cdd6a5441ada6796b8c41da416"
+    ],
+    [
+      "tests/history-2010-metro-glyph18.test.cjs",
+      "e16c7bf93e37d18b2d777edd3530aba866237c28"
+    ],
+    [
+      "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs",
+      "6e2a0977cbca43239ea933cbb454ff73073cf1e7"
+    ],
+    [
+      "tests/history-2024-2012-scoped-cache-revisions.test.cjs",
+      "2e92bed0427630f485450d4954c6dc988ec7442d"
+    ],
+    [
+      "tests/history-2024-islands-legislative-source.test.cjs",
+      "5b789052059f0b425f65d44e736d2b24b3f5f74c"
+    ],
+    [
+      "tests/history-2024-keelung-president-source-verification.test.cjs",
+      "c36a14f7f884ca0deb96de44d1092e4f2bf0adc4"
+    ],
+    [
+      "tests/history-2024-six-legislative-source-combined.test.cjs",
+      "f71c470005bce7df34a3db6bade91da55af00533"
+    ],
+    [
+      "tests/history-2024-three-cities-legislative-source.test.cjs",
+      "2a59807a342822008234c2485a2b3c125f42ce8d"
+    ],
+    [
+      "tests/history-assembly-1996-changhua-current-occupation.test.cjs",
+      "1c33e8d248d46c48dfe248e00ef48ffbf86bcfe6"
+    ],
+    [
+      "tests/history-assembly-1996-yunlin-cache.test.cjs",
+      "57d0ac0b54c470814753be358b22e12a6c5909f8"
+    ],
+    [
+      "tests/history-by-election-legislative-original-notices.test.cjs",
+      "539c6b4d53f4a76fe5b69e523bc673589932e14c"
+    ],
+    [
+      "tests/history-city-council-1989-incumbency.test.cjs",
+      "a811221d96ff6ad452f0d6871893c5858764ef5d"
+    ],
+    [
+      "tests/history-council-town-coverage-count.test.cjs",
+      "d60c76e933a8dd2706e2f257624281807d763736"
+    ],
+    [
+      "tests/history-dated-village-map.test.cjs",
+      "d0dccb3e29031f1c2ed8fa197ca7875e21de2f11"
+    ],
+    [
+      "tests/history-hsinchu-county2026-complete-original-source.test.cjs",
+      "98d11b04adfcf24427458a878cb99d80a69e8a41"
+    ],
+    [
+      "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+      "2d007526d061af610cfd8f7e8ba8152d66a0f356"
+    ],
+    [
+      "tests/history-kinmen2026-township-original-source.test.cjs",
+      "f7c640dee59801888250a4ba97db3990e6afdcd8"
+    ],
+    [
+      "tests/history-lienchiang1998-council-township-source.test.cjs",
+      "f43420d3edc118c8f91a052c9c80ca8dbd8a8d62"
+    ],
+    [
+      "tests/history-penghu2026-township-original-source.test.cjs",
+      "28a5bde9a778ebcf0a6553cedc0adb3be544a08e"
+    ],
+    [
+      "tests/history-pingtung2026-complete-original-source.test.cjs",
+      "808d5ae7babecc754200a85736fab754cfa018dd"
+    ],
+    [
+      "tests/history-taitung-lugu-retrospective-winners.test.cjs",
+      "608516a96b6a50c8dda6c6a71f058148877d4d8d"
+    ],
+    [
+      "tests/history-taitung2026-complete-original-source.test.cjs",
+      "26fe163411e3b2032964d8c88a9030aef62462bd"
+    ],
+    [
+      "tests/history-taitung2026-township-original-source.test.cjs",
+      "1d4adb7766bc8a9d416962d0eb41f5f0615469c6"
+    ],
+    [
+      "tests/history-taoyuan2012-stable-roster-reference.test.cjs",
+      "950425c3459894db9a3c1981ba6aeb1ff5f99f46"
+    ],
+    [
+      "tests/history-yilan1998-incumbency-note.test.cjs",
+      "2ef555ca3f97b9b7f75137fbbbf18664110e6847"
+    ],
+    [
+      "tests/history-yilan2026-township-original-source.test.cjs",
+      "577e69df7a32a657fc1f852917631554cd5b4697"
+    ],
+    [
+      "tests/history-yunlin2026-complete-original-source.test.cjs",
+      "5787d445da1b9e31288164033e9bb55a76534bde"
+    ],
+    [
+      "tests/kaohsiung-2026-mountain161-assets-version.test.cjs",
+      "4279938048d5fbd8577a326543cffc48711355c7"
+    ],
+    [
+      "tests/kaohsiung-2026-plains112-assets-version.test.cjs",
+      "c1480f3380722f5ef2bc1874e43c724d614442bb"
+    ],
+    [
+      "tests/tainan-2026-eight-assets-version.test.cjs",
+      "89df63571a175ea68cdbdb01d4a1030e422f691e"
+    ],
+    [
+      "tests/taoyuan-2014-name-display.test.cjs",
+      "26c4271271fdb5394704d0797ecef9058d5ee018"
+    ],
+    [
+      "tests/taoyuan-2026-bade-assets-version.test.cjs",
+      "42ec4c0caee6c05219329aad2786b534d015a0a1"
+    ],
+    [
+      "tests/taoyuan-2026-mountain137-assets-version.test.cjs",
+      "d2ee565ebe4e2af678fde69f19841405116271e2"
+    ],
+    [
+      "tests/village-browser.mjs",
+      "d273b9026c9019dc0e34280d25fa3e3e6d7f591d"
+    ],
+    [
+      "tests/yunlin-village-assets-version.test.cjs",
+      "7a8ab782b3882c42938f7344ee035eb041880e71"
+    ]
+  ],
+  "receiptCompatibility": {
+    "priorCount": 408,
+    "priorValid": 245,
+    "priorStale": 163,
+    "priorStaleNumbers": [
+      86,
+      88,
+      108,
+      112,
+      121,
+      124,
+      125,
+      127,
+      131,
+      147,
+      154,
+      159,
+      161,
+      164,
+      165,
+      166,
+      167,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      182,
+      184,
+      189,
+      190,
+      192,
+      286,
+      293,
+      294,
+      297,
+      298,
+      301,
+      303,
+      306,
+      308,
+      310,
+      314,
+      335,
+      337,
+      338,
+      339,
+      343,
+      344,
+      345,
+      352,
+      362,
+      365,
+      377,
+      379,
+      383,
+      389,
+      390,
+      391,
+      396,
+      400,
+      403,
+      406,
+      409,
+      410,
+      411,
+      413,
+      414,
+      418,
+      419,
+      420,
+      436,
+      453,
+      454,
+      456,
+      459,
+      461,
+      463,
+      474,
+      476,
+      483,
+      484,
+      490,
+      497,
+      515,
+      551,
+      552,
+      553,
+      557,
+      560,
+      569,
+      570,
+      571,
+      576,
+      582,
+      604,
+      605,
+      606,
+      614,
+      622,
+      632,
+      637,
+      638,
+      639,
+      641,
+      642,
+      655,
+      761,
+      777,
+      786,
+      790,
+      798,
+      803,
+      806,
+      811,
+      814,
+      815,
+      816,
+      817,
+      820,
+      822,
+      824,
+      825,
+      826,
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      838,
+      841,
+      842,
+      843,
+      844,
+      845,
+      847,
+      848,
+      850,
+      851,
+      852,
+      853,
+      854,
+      855,
+      856,
+      857,
+      858,
+      859,
+      860,
+      861,
+      864,
+      865,
+      868,
+      869,
+      871,
+      873,
+      882,
+      883,
+      889,
+      899
+    ],
+    "priorStaleByteIdentical": true,
+    "priorValidAffected": 219,
+    "priorValidUnaffected": 26,
+    "priorPinChanges": 517,
+    "priorPinByPath": {
+      "history-loader.js": 64,
+      "index.html": 38,
+      "map-v60.html": 28,
+      "history-coverage.js": 139,
+      "reports/backfill-task-library.json": 174,
+      "history-village-core.js": 26,
+      "history-villages.js": 26,
+      "reports/village-backfill-queue.json": 18,
+      "tests/history-1989-penghu-map-replay-cache.test.cjs": 2,
+      "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": 1,
+      "tests/history-lienchiang1998-council-township-source.test.cjs": 1
+    },
+    "priorPinChangesExact": [
+      {
+        "number": 87,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 347,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 564,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 620,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 346,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 350,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 168,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 518,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 522,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 530,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 563,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 568,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 73,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 74,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 75,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 77,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 79,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 81,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 82,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 181,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 285,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 287,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 288,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 290,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 106,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 185,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 279,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 217,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 218,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 219,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 220,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 222,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 223,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 224,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 226,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 227,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 228,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 229,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 230,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 233,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 234,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 235,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 51,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 53,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 54,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 84,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 104,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 107,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 110,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 148,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 203,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 274,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 275,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 277,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 278,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 280,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 281,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 282,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 283,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 284,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 291,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 292,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 134,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 136,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 138,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 140,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 141,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 143,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 145,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 146,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 150,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 151,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 152,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 240,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 241,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 244,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 245,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 246,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 268,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 270,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 271,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 272,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 273,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 153,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 197,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 253,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 255,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 257,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 236,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 238,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 357,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 340,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 341,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 342,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 415,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 416,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 358,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 361,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 363,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 89,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 90,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 91,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 155,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 156,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 158,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 92,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 93,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 94,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 95,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 49,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 56,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 61,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 62,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 97,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 100,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 101,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 102,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 58,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 64,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 66,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 68,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 69,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 71,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 109,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 122,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 129,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 149,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 772,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 823,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 807,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 160,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 212,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 213,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 214,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 215,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 205,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 207,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 208,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 209,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 210,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 162,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 261,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 262,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 265,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 266,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 200,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 295,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 163,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 202,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 198,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 259,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 260,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          }
+        ]
+      },
+      {
+        "number": 186,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+            "old": "cfe178a6628edd698377d850ff5e4d1241f540b0",
+            "new": "1465a0e2f80269dceeed5dc0f4e78385bb622033"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 180,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 191,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 299,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 300,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 302,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 119,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 537,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 549,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 584,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 440,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 495,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 862,
+        "changes": [
+          {
+            "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+            "old": "669ca6bb203ab864f5591d67653918a71544144a",
+            "new": "2d007526d061af610cfd8f7e8ba8152d66a0f356"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 187,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+            "old": "cfe178a6628edd698377d850ff5e4d1241f540b0",
+            "new": "1465a0e2f80269dceeed5dc0f4e78385bb622033"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 193,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 194,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 195,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 607,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 608,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 609,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 610,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 611,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          }
+        ]
+      },
+      {
+        "number": 96,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 99,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 114,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          }
+        ]
+      },
+      {
+        "number": 670,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 671,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 672,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 698,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 699,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 700,
+        "changes": [
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 703,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 705,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 706,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 707,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 708,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 762,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 776,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 783,
+        "changes": [
+          {
+            "path": "reports/backfill-task-library.json",
+            "old": "1d6b51d751d21a1898f91fee681be46b658e2475",
+            "new": "4a3d53c8ab99a85d39afae3b4da3ba3bba6e436b"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          },
+          {
+            "path": "map-v60.html",
+            "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+            "new": "314be338e51ae761cd9261a0e8977bfb5093f564"
+          },
+          {
+            "path": "reports/village-backfill-queue.json",
+            "old": "3b15240275c6529ef2877c408d4754b44ef9461f",
+            "new": "28abd6848f0743c32c5a556704f042fbe0809a0b"
+          }
+        ]
+      },
+      {
+        "number": 895,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 897,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 898,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 821,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 719,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 720,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 735,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 738,
+        "changes": [
+          {
+            "path": "history-villages.js",
+            "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+            "new": "9b46c015811eb066da988d14b5d22da4af097c97"
+          },
+          {
+            "path": "history-village-core.js",
+            "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+            "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 424,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 425,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 492,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 612,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 465,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 472,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 487,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 533,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 573,
+        "changes": [
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          }
+        ]
+      },
+      {
+        "number": 535,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "history-coverage.js",
+            "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+            "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc"
+          },
+          {
+            "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+            "old": "1f58fb22d6494310d115a605b38be5b68809a797",
+            "new": "f43420d3edc118c8f91a052c9c80ca8dbd8a8d62"
+          }
+        ]
+      },
+      {
+        "number": 434,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 435,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 438,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 546,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 431,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 660,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 433,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 467,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 478,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      },
+      {
+        "number": 501,
+        "changes": [
+          {
+            "path": "history-loader.js",
+            "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+            "new": "92d657544e4e82b20150f88cc825895696c691de"
+          },
+          {
+            "path": "index.html",
+            "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+            "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7"
+          }
+        ]
+      }
+    ],
+    "validAfterWithNew": 248,
+    "receiptCountAfter": 411
+  },
+  "runtimeScopeCompatibility": {
+    "allNinePinnedPreGenExactVerified": [
+      {
+        "path": "history-coverage.js",
+        "old": "55f7600bf3d512e3c59e2d54ebe8a8b6ab30f0fc",
+        "new": "4dde02278ed7f715b743da0fb27860eed36ec6dc",
+        "inverseExact": true,
+        "addedLines": 71,
+        "deletedLines": 1
+      },
+      {
+        "path": "history-loader.js",
+        "old": "083736aaff52524f2cd73ade8c611be30bad394e",
+        "new": "92d657544e4e82b20150f88cc825895696c691de",
+        "inverseExact": true,
+        "addedLines": 3,
+        "deletedLines": 3
+      },
+      {
+        "path": "history-village-core.js",
+        "old": "420679023bb7d02633e91f7ee065f57690359bb2",
+        "new": "87234490d4bb0d1556722e7f37d0afdf045e5dde",
+        "inverseExact": true,
+        "addedLines": 9,
+        "deletedLines": 0
+      },
+      {
+        "path": "history-villages.js",
+        "old": "b304b3d61bfeeaa1e625653c5a5dae5cf9b5e4cf",
+        "new": "9b46c015811eb066da988d14b5d22da4af097c97",
+        "inverseExact": true,
+        "addedLines": 1,
+        "deletedLines": 1
+      },
+      {
+        "path": "index.html",
+        "old": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+        "new": "0a7053e4e0f3e2277dce52f1217aa24fb6e6abf7",
+        "inverseExact": true,
+        "addedLines": 1,
+        "deletedLines": 1
+      },
+      {
+        "path": "map-v60.html",
+        "old": "74c4034b5000a767c9dc1413b459b548b55fb7b3",
+        "new": "314be338e51ae761cd9261a0e8977bfb5093f564",
+        "inverseExact": true,
+        "addedLines": 1,
+        "deletedLines": 1
+      },
+      {
+        "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+        "old": "cfe178a6628edd698377d850ff5e4d1241f540b0",
+        "new": "1465a0e2f80269dceeed5dc0f4e78385bb622033",
+        "inverseExact": true,
+        "addedLines": 1,
+        "deletedLines": 1
+      },
+      {
+        "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+        "old": "669ca6bb203ab864f5591d67653918a71544144a",
+        "new": "2d007526d061af610cfd8f7e8ba8152d66a0f356",
+        "inverseExact": true,
+        "addedLines": 2,
+        "deletedLines": 2
+      },
+      {
+        "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+        "old": "1f58fb22d6494310d115a605b38be5b68809a797",
+        "new": "f43420d3edc118c8f91a052c9c80ca8dbd8a8d62",
+        "inverseExact": true,
+        "addedLines": 1,
+        "deletedLines": 1
+      }
+    ],
+    "generatedPinnedBlobEqualPreGen": [
+      [
+        "history-coverage.js",
+        true
+      ],
+      [
+        "history-loader.js",
+        true
+      ],
+      [
+        "history-village-core.js",
+        true
+      ],
+      [
+        "history-villages.js",
+        true
+      ],
+      [
+        "index.html",
+        true
+      ],
+      [
+        "map-v60.html",
+        true
+      ],
+      [
+        "tests/history-1989-penghu-map-replay-cache.test.cjs",
+        true
+      ],
+      [
+        "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+        true
+      ],
+      [
+        "tests/history-lienchiang1998-council-township-source.test.cjs",
+        true
+      ]
+    ],
+    "sourceScope": "Six new 2024 legislature regional county source-gates: three islands and three single-district cities, four original vote types exact county and township station/tally cross-checks and candidate row identity; all old source-gates exact inverse. Two new fetch and exports only, no inferred rows/geometry/legal scope.",
+    "mapScope": "Banqiao 2005 township regional exact new historical descriptor, SHA pinned old shard and two geometry blocks, 125 existing location-only mapped historical references; exact old fallback, election day legal boundary still not certified.",
+    "cacheScope": "Three loader versions, two HTML entry cache suffixes and strict cache assertions only; exact old code lines recovered."
+  },
+  "actualGeneratedQueues": {
+    "core": {
+      "before": 5371,
+      "after": 5365,
+      "removed": [
+        [
+          "19da4b64157ffe8e4586909e",
+          {
+            "taskId": "19da4b64157ffe8e4586909e",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "金门县",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ],
+        [
+          "1f504256d3f2ad011a9d5f7e",
+          {
+            "taskId": "1f504256d3f2ad011a9d5f7e",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "连江县",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ],
+        [
+          "355e53cd6be16e0e9c99f7ee",
+          {
+            "taskId": "355e53cd6be16e0e9c99f7ee",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "基隆市",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ],
+        [
+          "80b4fab112de10ff2f33ea95",
+          {
+            "taskId": "80b4fab112de10ff2f33ea95",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "嘉义市",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ],
+        [
+          "90d5d927040bd56d981cb7ca",
+          {
+            "taskId": "90d5d927040bd56d981cb7ca",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "新竹市",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ],
+        [
+          "cdb3c8dc4b56dba5085c3917",
+          {
+            "taskId": "cdb3c8dc4b56dba5085c3917",
+            "year": 2024,
+            "office": "legislative",
+            "electorate": "",
+            "level": "county",
+            "county": "澎湖县",
+            "district": "",
+            "recordId": "",
+            "name": "",
+            "field": "source_verification",
+            "auditStatus": "unverified",
+            "collectionState": "not_determined",
+            "verificationState": "pending",
+            "sources": [
+              "reports/coverage-evidence-v2.json"
+            ],
+            "notes": [
+              "独立证据尚未通过；不等于原始票表缺失"
+            ],
+            "priority": "P3",
+            "research": null,
+            "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+          }
+        ]
+      ],
+      "allSurvivorsEqual": true
+    },
+    "byElectionQueueExact": true,
+    "villageByElectionQueueExact": true,
+    "byElectionTasks": 101,
+    "villageByElectionTasks": 175,
+    "village": {
+      "before": 449201,
+      "after": 449076,
+      "removedOnlyReferenceGeometry": 125,
+      "scope": "2005 township regional Banqiao10001010, old 1 reference ->126, source codes/legal held all126",
+      "parentCount": 26641,
+      "discoveryCount": 171,
+      "allOtherParentObjectsDeepEqual": true,
+      "rawAfterNewMarkerRemovedDeepEqual": true
+    },
+    "raw2024VotesAndTurnoutUnchanged": true
+  },
+  "actualOldRemainingOnly": [],
+  "newNarrowReceipts": [
+    {
+      "number": 539,
+      "head": "fcf5cdca624a7efb0f0e63830e194c88ae10b87f",
+      "taskKeys": [
+        "by:council:2011-10-08:屏东县:15#town",
+        "by:council:2016-06-25:屏东县:9#town",
+        "by:council:2019-10-26:花莲县:8#town"
+      ],
+      "remaining": [
+        "by:council:2019-10-26:花莲县:8#town",
+        "by:council:2016-06-25:屏东县:9#town",
+        "by:council:2011-10-08:屏东县:15#town",
+        "village:by:council:2019-10-26:花莲县:8",
+        "village:by:council:2016-06-25:屏东县:9",
+        "village:by:township:2016-05-28:屏东县:里港鄉",
+        "village:by:township:2016-04-09:屏东县:三地門鄉",
+        "village:by:council:2011-10-08:屏东县:15"
+      ],
+      "actualExistingFields": 5,
+      "proof": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+      "netNew": 0,
+      "taskDelta": 0
+    },
+    {
+      "number": 588,
+      "head": "98803125fc055a856e6b4302a2866a1763d47f34",
+      "taskKeys": [
+        "by:council:2011-10-08:屏东县:15#town"
+      ],
+      "remaining": [
+        "by:council:2011-10-08:屏东县:15#town",
+        "village:by:council:2011-10-08:屏东县:15"
+      ],
+      "actualExistingFields": 2,
+      "proof": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+      "netNew": 0,
+      "taskDelta": 0
+    },
+    {
+      "number": 591,
+      "head": "8318d664d00fec8d3eec0a99de8e7820c8da4b2a",
+      "taskKeys": [
+        "village:by:township:2020-04-18:花莲县:壽豐鄉",
+        "village:by:township:2012-08-11:花莲县:壽豐鄉"
+      ],
+      "remaining": [
+        "village:by:township:2020-04-18:花莲县:壽豐鄉",
+        "village:by:township:2012-08-11:花莲县:壽豐鄉"
+      ],
+      "actualExistingFields": 2,
+      "proof": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+      "netNew": 0,
+      "taskDelta": 0
+    }
+  ],
+  "actualNewDistinctRemainingKeys": [
+    "by:council:2019-10-26:花莲县:8#town",
+    "by:council:2016-06-25:屏东县:9#town",
+    "by:council:2011-10-08:屏东县:15#town",
+    "village:by:council:2019-10-26:花莲县:8",
+    "village:by:council:2016-06-25:屏东县:9",
+    "village:by:township:2016-05-28:屏东县:里港鄉",
+    "village:by:township:2016-04-09:屏东县:三地門鄉",
+    "village:by:council:2011-10-08:屏东县:15",
+    "village:by:township:2020-04-18:花莲县:壽豐鄉",
+    "village:by:township:2012-08-11:花莲县:壽豐鄉"
+  ],
+  "newHistoricalReceiptCount": 3,
+  "newFormalAdoption": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "reviewedActualGeneratedNotYetPublished": true
+}

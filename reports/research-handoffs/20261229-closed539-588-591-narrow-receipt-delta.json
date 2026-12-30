@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "scope": "Three historical prior-adoption narrow receipts; not new formal values",
+  "preparedParent": "797bed5ab33a335f0ab537409f1a21ae051c045c",
+  "actualPublishedMain": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+  "proofPath": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 539,
+      "head": "fcf5cdca624a7efb0f0e63830e194c88ae10b87f",
+      "taskKeys": [
+        "by:council:2011-10-08:屏东县:15#town",
+        "by:council:2016-06-25:屏东县:9#town",
+        "by:council:2019-10-26:花莲县:8#town"
+      ],
+      "remaining": [
+        "by:council:2019-10-26:花莲县:8#town",
+        "by:council:2016-06-25:屏东县:9#town",
+        "by:council:2011-10-08:屏东县:15#town",
+        "village:by:council:2019-10-26:花莲县:8",
+        "village:by:council:2016-06-25:屏东县:9",
+        "village:by:township:2016-05-28:屏东县:里港鄉",
+        "village:by:township:2016-04-09:屏东县:三地門鄉",
+        "village:by:council:2011-10-08:屏东县:15"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json",
+          "blob": "6d99c51996ea788be1d2eba82ffd11d466cc010b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/handoff.md",
+          "blob": "2ee50a43153b5e6a20388200f40ca0eb6659f128",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/verify.cjs",
+          "blob": "42a78942ba9505baa5f0dd06b9759b741277bcbb",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+        "scope": "Five prior formal notice objects actually rendered by public core winnerAnnouncementLink; independently re-read exact five original PDFs. 2011 actual publication proof still minutes label, four direct notices same vote values, no 2016 media1495 inference.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:council:2011-10-08:屏东县:15",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告发布记录（会议纪要）",
+              "source": "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf#page=1"
+            }
+          ],
+          [
+            "by:township:2016-04-09:屏东县:三地門鄉",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf#page=1"
+            }
+          ],
+          [
+            "by:township:2016-05-28:屏东县:里港鄉",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf#page=1"
+            }
+          ],
+          [
+            "by:council:2016-06-25:屏东县:9",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf#page=1"
+            }
+          ],
+          [
+            "by:council:2019-10-26:花莲县:8",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf#page=1"
+            }
+          ]
+        ],
+        "actualExistingFields": 5
+      },
+      "exclusions": [
+        "2011 source direct notice not same evidence as #588; do not duplicate notice sources or counts. 2016 Pingtung D9 alternate media1495 remains unresolved scope, no分乡票数分摊.",
+        "All exact 3 town and 5 village queues remain; no geometry certification or field changes."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 588,
+      "head": "98803125fc055a856e6b4302a2866a1763d47f34",
+      "taskKeys": [
+        "by:council:2011-10-08:屏东县:15#town"
+      ],
+      "remaining": [
+        "by:council:2011-10-08:屏东县:15#town",
+        "village:by:council:2011-10-08:屏东县:15"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/2011-10-08-pingtung-council-d15-original-notices.md",
+          "blob": "b8837c270da7e95c4578f02d10b6ff5061e3d51a",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json",
+          "blob": "51c5e3386ca7f33310a1e79dc0588fb7f9f5c5e9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2011-10-08-pingtung-council-d15-original-notices.py",
+          "blob": "586ac92a1cba87ef03cbcd0ccf79e1f21f653948",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+        "scope": "Original #588 official winner annex and polling-station geography metadata are actually stored in formal asset and canonical mirror; existing district result two vote values actual core display, original full record independently read. Formal visible announcement link is still #539 minutes; #588 attached original evidence not claimed separately rendered.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:council:2011-10-08:屏东县:15",
+            "winnerAnnouncement.originalNoticeEvidence",
+            "official record page515"
+          ],
+          [
+            "by:council:2011-10-08:屏东县:15",
+            "precinctScopeEvidence",
+            "official station assignment page512"
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "No new formal votes, existing970/1658 exact, no station/town returns or historical legal geometry. Raw result roll recommendation blank versus winning notice 無 preserved.",
+        "Existing visible #539 winner link remains unchanged; not a new visible source link. Town and village tasks retained."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 591,
+      "head": "8318d664d00fec8d3eec0a99de8e7820c8da4b2a",
+      "taskKeys": [
+        "village:by:township:2020-04-18:花莲县:壽豐鄉",
+        "village:by:township:2012-08-11:花莲县:壽豐鄉"
+      ],
+      "remaining": [
+        "village:by:township:2020-04-18:花莲县:壽豐鄉",
+        "village:by:township:2012-08-11:花莲县:壽豐鄉"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/shoufeng-2012-precinct-returns-2020-notice.md",
+          "blob": "3a3a2046740336781b488cf35d61feed2469ee53",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/shoufeng-2012-precinct-returns-2020-notice.json",
+          "blob": "a51d6d28c40efbcb692a7c4e1c6a1d12f1069528",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-shoufeng-2012-precinct-returns-2020-notice.py",
+          "blob": "72162c9c4ea2f403b0853754fe9103ffbcef4043",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "ad19895c1e62b34f16deacd4ab15791830ad9d3b",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261229-closed539-588-591-actual-adoption-proof.json",
+        "scope": "2012 station total evidence already attached to formal production/mirror; existing township statistics and vote displayed, actual original21 rows independently replayed. 2020 publication confirmation actual public winner link. No claim station table rendered, no village allocation, no newly added votes.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2012-08-11:花莲县:壽豐鄉",
+            "precinctReturnEvidence",
+            "original totals corroboration"
+          ],
+          [
+            "by:township:2020-04-18:花莲县:壽豐鄉",
+            "winnerAnnouncement",
+            "2020 actual publication minutes link"
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "2012 21 original station rows held as intermediate evidence; no village map or estimate. 2020 announcement document and signed original still missing, preserve null.",
+        "Both village tasks still active, no new fields/tickets or closure."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

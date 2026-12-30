@@ -5,9 +5,29 @@
 'use strict';
 const valid=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('無','无');
+const countyNorm=v=>norm(v).replaceAll('蘭','兰').replaceAll('東','东').replaceAll('義','义').replaceAll('園','园').replaceAll('蓮','莲').replaceAll('雲','云');
 const officialPartyCounties=new Set(['台北县','宜兰县','高雄县','屏东县','新竹市']);
 function nominationVerified(county,p){
  const ev=p?.nominationEvidence;
+ if(Array.isArray(ev?.table1Key)){
+  const party={'':'無黨籍','國提':'中國國民黨','民提':'民主進步黨','工提':'工黨'}[ev.code];
+  const page={'桃园县':118,'新竹县':118,'台中县':119,'彰化县':119,'南投县':119,'云林县':119,'基隆市':121,'台中市':121,'嘉义市':122,'台南市':122}[county];
+  return !!page&&ev.page===page&&ev.definitionPage===123&&party===p.party&&
+   ev.source==='reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json'&&
+   ev.studySha256==='26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f'&&
+   (!p.elected||(ev.pressPage===7&&ev.pressSha256==='fff4c427ead0c8ad10917b7d7db5dc9a6c98d8310eda9e6f0a17d3f9188b1011'))&&
+   countyNorm(ev.table1Key[0])===county&&JSON.stringify(ev.table1Key.slice(1))===JSON.stringify([p.number,p.name,p.votes,p.party,p.elected]);
+ }
+
+ if(ev?.source==='reports/research-handoffs/20261223-mayor1989-nccu-candidate-fields.json'&&ev.page===120&&ev.definitionPage===123&&
+    ev.studySha256==='26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f'){
+  const rows=county==='嘉义县'?[['何嘉榮',95721,''],['侯海熊',57421,'民提']]:
+   county==='台东县'?[['宋彥雄',22426,''],['屠耀生',2956,''],['鄭烈',55193,'國提'],['楊傳廣',8130,'民提'],['許添枝',1158,'']]:[];
+  const r=rows[p.number-1];
+  return !!r&&Number.isInteger(p.number)&&r[0]===p.name&&r[1]===p.votes&&r[2]===ev.code&&p.elected===(p.number===3)&&
+   p.party===({'':'無黨籍','民提':'民主進步黨','國提':'中國國民黨'})[r[2]];
+ }
+
  if(ev?.source==="sources/history-expansion/mayor-1989-three-winner-nominations-20261229.json"&&ev.definitionPage===123&&ev.pressPage===7){
   const row=[["云林县",119,4,"廖泉裕",207327,"男","國提","中國國民黨"],["嘉义县",120,3,"陳適庸",107880,"男","國提","中國國民黨"],["基隆市",121,3,"林水木",88338,"男","國提","中國國民黨"]].find(r=>r[0]===county.replaceAll('雲','云').replaceAll('義','义'));
   return !!row&&ev.officialWinnerLocator===(row[0]==='基隆市'?'017_085_0000835774':'411')&&ev.page===row[1]&&p.number===row[2]&&p.name===row[3]&&p.votes===row[4]&&p.gender===row[5]&&ev.code===row[6]&&p.party===row[7]&&p.elected===true;
@@ -29,7 +49,7 @@ function model(contests,normalize=norm){
  if(!Array.isArray(contests))throw Error('1989县市长档案缺失');
  const out=[],seen=new Set();
  for(const c of contests){
-  const county=normalize(c.county),people=c.candidates;
+  const county=countyNorm(normalize(c.county)),people=c.candidates;
   if(!county||seen.has(county)||!Array.isArray(people)||!people.length)throw Error('1989县市长档案地区重复或名录缺失');
   seen.add(county);
   const winners=people.filter(p=>p.elected===true),winner=winners.length===1?winners[0]:null;
@@ -81,12 +101,12 @@ function render(host,contests,normalize=norm){
   const geo=root.HistoryLocal.geometry({year:1989,rows:[],contests:[]},data,reference,normalize,root.HistoryCore.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);
   if(!section.isConnected)return;
   const fs=geo.counties.filter(f=>Array.isArray(f.box)&&f.box.length===4&&f.d);
-  const matches=fs.filter(f=>lookup.has(normalize(f.name)));if(matches.length!==rows.length)throw Error('县市几何对应未通过：'+matches.length+'/'+rows.length+'；不绘制不完整地图。');
+  const matches=fs.filter(f=>lookup.has(countyNorm(normalize(f.name))));if(matches.length!==rows.length)throw Error('县市几何对应未通过：'+matches.length+'/'+rows.length+'；不绘制不完整地图。');
   const x=Math.min(...fs.map(f=>f.box[0])),y=Math.min(...fs.map(f=>f.box[1])),x2=Math.max(...fs.map(f=>f.box[2])),y2=Math.max(...fs.map(f=>f.box[3])),pad=Math.max(x2-x,y2-y)*.04;
   graph.setAttribute('viewBox',[x-pad,y-pad,x2-x+2*pad,y2-y+2*pad].join(' '));
   const defs=svg('defs');graph.append(defs);
   for(const f of fs){
-   const key=normalize(f.name),c=lookup.get(key);let fill=c?.partyVerified?color(c.party):'#d9dfdc';
+   const key=countyNorm(normalize(f.name)),c=lookup.get(key);let fill=c?.partyVerified?color(c.party):'#d9dfdc';
    if(c?.status==='listed-party'){const id='early-mayor-hatch-'+defs.childElementCount,pattern=svg('pattern',{id,width:8,height:8,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});pattern.append(svg('rect',{width:8,height:8,fill:'#f3f3ef'}),svg('rect',{width:3,height:8,fill:color(c.party)}));defs.append(pattern);fill='url(#'+id+')'}
    const label=key+' · '+(c?[(c.winner||'当选待核'),c.party||'推荐待核',c.partyVerified?'推荐已核':c.party?'表列政党，待核':''].filter(Boolean).join(' · '):'当届未举行此类选举');
    const p=svg('path',{d:f.d,fill,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':label,...(c?{tabindex:0,role:'button'}:{})});const title=svg('title');title.textContent=label;p.append(title);
