@@ -16946,9 +16946,9 @@
     },
     "1e3ed2d9b0d2b6dab4de522d": {
       "checkedAt": "2026-12-30",
-      "state": "unresolved",
+      "state": "resolved",
       "researchPRs": [],
-      "reviewHead": "1b74b42c50c57153591fe0967ce35e74fe66a606",
+      "reviewHead": "74a7239186041f111cde90ca5be644e308a10cd6",
       "checkedSources": [
         {
           "url": "https://www.phcouncil.gov.tw/history.php",
@@ -16967,11 +16967,28 @@
           "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
           "locator": "第12届议会19人复核",
           "access": "已读原页"
+        },
+        {
+          "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+          "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+          "locator": "澎湖县志印102页表2-23，第十一届四区19席与离任备注、第十二届六区19席",
+          "access": "逐名复核原图"
+        },
+        {
+          "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf",
+          "sha256": "e4ef9e5ee96ad8c7a829766d1306723c25a2585bf9551561b1691cb292587090",
+          "locator": "印137页表1，第十二届连任7人，无逐人名单",
+          "access": "已读原图"
         }
       ],
-      "decision": "投票日1990-01-20仍在第11届任内。按县议员职务逐一核对，不沿用旧选区编号。第11届名册張啟明和当届七美第1号張啓明保留原字，见建国日报1986-02-02第2版及路与桥91期第9、10页。三主源本轮未重新取得独立任职字段。",
-      "acceptance": "10名候选人由空值核为现任，包括落选的陈评论和张启明。其余19人保留空值，不按缺名反推非现任，不结案。",
-      "evidenceReport": "history-coverage.js"
+      "decision": "议会整届名册及县志表2-23四个选区19人完全对应，1989年许嘉生病逝和许素叶辞任均不涉及本次参选人。逐一比对同期登记、选后票表及异名，19个空值与全届名册无同名或单字近名，核为非现任。未取得逐日任免清册，三主源未提供本轮独立个人字段。",
+      "acceptance": "仅结案29人投票日身份。10名现任中8人当选，2人落选。两届议会名册交集8人，与论文汇总7人不符，原因待查，不用合计反推个人。",
+      "evidenceReport": "history-coverage.js",
+      "previousReview": {
+        "decision": "投票日1990-01-20仍在第11届任内。按县议员职务逐一核对，不沿用旧选区编号。第11届名册張啟明和当届七美第1号張啓明保留原字，见建国日报1986-02-02第2版及路与桥91期第9、10页。三主源本轮未重新取得独立任职字段。",
+        "acceptance": "10名候选人由空值核为现任，包括落选的陈评论和张启明。其余19人保留空值，不按缺名反推非现任，不结案。",
+        "state": "unresolved"
+      }
     },
     "84973de1a403c168ed0d332a": {
       "checkedAt": "2026-12-30",
