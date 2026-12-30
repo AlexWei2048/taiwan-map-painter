@@ -10,7 +10,21 @@ test('22 exact county source keys, 93 candidates, 88 statistics, 44 actual OpenC
  for(const x of changed){const old=e.entries.find(v=>v.year===2018&&v.office==='mayor'&&v.county===x.county);for(const [k,v] of Object.entries(old))if(!['sourceVerified','voteVerificationReport','source','note'].includes(k))A.deepEqual(x[k],v);A.equal(x.sourceVerified,true);A.equal(x.geographyVerified,false);A.equal(x.boundaryVerified,false);A.equal(x.rosterVerified,true);}
  A.deepEqual(out.entries.find(x=>x.year===2018&&x.office==='mayor'&&x.county==='全部地区'),e.entries.find(x=>x.year===2018&&x.office==='mayor'&&x.county==='全部地区'));
  const all=C.analyze(s,'mayor',N,{evidence:out});A.equal(all.counties.length,22);for(const b of all.counties){A.equal(b.sourceState,'verified');A.deepEqual(b.evidenceDimensions,{roster:true,source:true,geography:false,boundary:false});A.deepEqual(b.verificationSummary,{passed:2,conflicts:0,unread:0,total:2});A.equal(b.verificationChecks.filter(x=>x.report===report).length,2);}
- const tasks=read('reports/backfill-task-library.json').records.filter(x=>x.year===2018&&x.office==='mayor'&&x.field==='source_verification');A.deepEqual(tasks.map(x=>x.taskId).sort(),p.scopes.map(x=>x.taskId).sort());A.deepEqual(tasks.map(x=>x.county).sort(),p.scopes.map(x=>x.auditCounty).sort());A.equal(p.scopes.flatMap(x=>x.candidates).length,93);A.equal(p.scopes.reduce((n,x)=>n+x.taiwanVotes.rows,0),30655);A.equal(p.scopes.length*4,88);
+ const queue=read('reports/backfill-task-library.json'),tasks=queue.records.filter(x=>x.year===2018&&x.office==='mayor'&&x.field==='source_verification'),proofKeys=p.scopes.map(x=>x.taskId).sort(),proofCounties=p.scopes.map(x=>x.auditCounty).sort();
+ A.deepEqual(proofKeys,["078337b1f76c184f3ba86acc","18e554f7d34922471e460cee","19fbbaf43d9d8fa0213b237f","3dccf3a1c601ac519859d2ad","49403ebd796c54a64f8dd0b7","563e254d634fb36a6f0f9400","5c4858ab3fece4364ada98ff","606bcc6113f6dbb8fc0e876a","66e0bd278cefde78e0c273ee","796fec8a36dc7ab1031c2ea4","7cbf27c7b21a0d058f492f14","930bff7ef9af815c7ea9bea3","b6190cf4cca280e7580f5d5b","bb018bb013a61c0770f2ecfc","c340170ca0fb619877e81487","c8deb0d491c6861aab87bc9a","c903294629ffa76e6e79c82f","ce4665786614ec8cd4816a0c","d4a7762954d8cc522fa6efa3","d6dd9376726d8c95c9cb7d6e","faa79acc573bd45a5dd0323b","ff968d6618ec311c7acc8fe1"]);A.equal(new Set(proofCounties).size,22);
+ // Before normal generation the exact full source backlog is still present;
+ // after generation all 22 must be gone and the independently generated
+ // matrix must prove the same scope and both original checks. No partial
+ // or substituted task set is accepted in either state.
+ if(tasks.length){A.deepEqual(tasks.map(x=>x.taskId).sort(),proofKeys);A.deepEqual(tasks.map(x=>x.county).sort(),proofCounties);}
+ else{
+  A.ok(proofKeys.every(k=>!queue.records.some(r=>r.taskId===k)));
+  const matrix=read('reports/data-completeness.matrix.json'),table=matrix.offices.mayor,idx=table.years.indexOf(2018);A.equal(matrix.revision,queue.revision);A.ok(idx>=0);
+  for(const q of p.scopes){const rows=table.rows.filter(r=>r.county===q.auditCounty);A.equal(rows.length,1);const cell=rows[0].years[idx];A.equal(cell.year,2018);A.equal(cell.sourceState,'verified');A.equal(cell.evidenceDimensions.source,true);A.equal(cell.evidenceDimensions.roster,true);
+   const checks=cell.verificationChecks.filter(c=>c.report===report);A.equal(checks.length,2);A.ok(checks.every(c=>c.passed===true&&c.year===2018&&c.office==='mayor'&&c.county===q.auditCounty));
+   const names=checks.find(c=>c.kind==='candidate_records'),stats=checks.find(c=>c.kind==='regional_profile');A.equal(names.expectedRecords,q.candidates.length);A.equal(names.actualRecords,q.candidates.length);A.deepEqual(stats.expected,q.stats);A.deepEqual(stats.actual,q.stats);A.equal(cell.verificationSummary.conflicts,0);A.equal(cell.verificationSummary.unread,0);A.ok(cell.verificationSummary.passed>=2);
+  }
+ }A.equal(p.scopes.flatMap(x=>x.candidates).length,93);A.equal(p.scopes.reduce((n,x)=>n+x.taiwanVotes.rows,0),30655);A.equal(p.scopes.length*4,88);
 });
 test('fresh exact 4 CEC and 4 NCCU raw tables, 22 TaiwanVotes original CSVs aggregate every individual vote and signed winner records',()=>{
  for(const k of ['winner','recount'])A.equal(digest(p.sources[k]).subarray(0,4).toString(),'%PDF');
