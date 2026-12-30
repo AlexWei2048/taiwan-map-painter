@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "browser audit fingerprint hotfix verified locally; formal release pending",
+  "actualDeployedMain": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+  "actualPriorCoreQueue": 5292,
+  "actualPriorVillageFieldQueue": 448522,
+  "originalSourceProof": {
+    "path": "sources/history-expansion/research/2022-two-south-township-cec-source-replay/proof.json",
+    "blob": "02e18a04381830842a0fc987d3dcadd2c1fcc2cd"
+  },
+  "twoIdentities": [
+    {
+      "county": "云林县",
+      "district": "口湖鄉",
+      "candidateId": "cand-a44204b3d544dae7fb17",
+      "contestId": "2022-township:regional:10009190",
+      "ballot": 1,
+      "official": "呂老乾",
+      "storedRaw": "吕老干",
+      "actualPublicName": "吕老乾",
+      "votes": 6471,
+      "originalId": 159156
+    },
+    {
+      "county": "屏东县",
+      "district": "萬巒鄉",
+      "candidateId": "cand-ef15e6e233354ab70ad5",
+      "contestId": "2022-township:regional:10013120",
+      "ballot": 3,
+      "official": "林碧乾",
+      "storedRaw": "林碧干",
+      "actualPublicName": "林碧乾",
+      "votes": 2964,
+      "originalId": 159232
+    }
+  ],
+  "beforeAppSourceStatus": {
+    "both": "conflict",
+    "passed": 1,
+    "conflicts": 2,
+    "unread": 0,
+    "total": 3,
+    "conflictingOnlyCandidateFingerprint": true
+  },
+  "beforeRawSourceStatus": {
+    "both": "verified",
+    "passed": 3,
+    "conflicts": 0,
+    "unread": 0,
+    "total": 3
+  },
+  "afterActualPinnedChromium": {
+    "both": "来源核验：已核验 · 名录核验：已核验",
+    "passed": 3,
+    "conflicts": 0,
+    "unread": 0,
+    "total": 3,
+    "actualCandidateSearch": [
+      [
+        "吕老乾",
+        6471
+      ],
+      [
+        "林碧乾",
+        2964
+      ]
+    ],
+    "oldRawDisplayNotShown": true
+  },
+  "nativeTests": {
+    "targeted7": 7,
+    "broad98": 98,
+    "all16PreviouslyVerifiedScopeGuardsPass": true,
+    "WulaiStillHeld": true,
+    "tamperOfficialStoredBallotScopeVotesFailClosed": true
+  },
+  "codeCandidate": "bb12f443d5bb01c71c0b9b778471360e1d193aa0",
+  "exactCoverageBlob": "aff25bfe092fca78b6aaee9839c654077aa7bd73",
+  "exactLoaderBlob": "4f5bdc529bd08c3ae46c5b3f222aa52aadad0e34",
+  "entryMirrorBlob": "12581eb69d4c87fef31a51d16a1ddc2cb432dcfb",
+  "nativeTestBlob": "738d01955dc60ca69e2b9401fba80cda8a18cdb1",
+  "browserTestBlob": "df72a43a383cb3373c87642e5f71cfa23d34a2b3",
+  "expectedTaskDelta": 0,
+  "rawDataDelta": 0,
+  "mapDelta": 0,
+  "historicalReceiptDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
