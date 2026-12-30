@@ -13,12 +13,12 @@ function run(address,cfg=runConfig()){
 }
 test('temporary disable keeps the site and existing guestbook URLs inactive before touching DOM, storage or network',()=>{
  const cfg=runConfig();assert.equal(cfg.enabled,false);assert.equal(new URL(cfg.url).protocol,'https:');assert.equal(Object.isFrozen(cfg),true);
- for(const origin of ['https://alexwei2048.github.io/taiwan-map-painter/','https://guestbook-fixture.invalid/','https://localhost.example.invalid/','https://127.0.0.1.example.invalid/','file:///tmp/index.html'])for(const q of routes){
+ for(const origin of ['https://alexwei2048.github.io/taiwan-map-painter/','https://alexwei2048.github.io/taiwan-map-painter/map-v60.html','https://guestbook-fixture.invalid/','https://localhost.example.invalid/','https://127.0.0.1.example.invalid/','file:///tmp/index.html'])for(const q of routes){
   const out=run(origin+q);assert.equal(out.error,null,origin+q);assert.deepEqual(out.calls,{dom:0,storage:0,network:0,timer:0},origin+q);
  }
  for(const q of routes){const out=run('https://alexwei2048.github.io/taiwan-map-painter/'+q,null);assert.equal(out.error,null);assert.deepEqual(out.calls,{dom:0,storage:0,network:0,timer:0});}
  assert.match(index,/<button[^>]*id="guestbookOpen"[^>]*\bhidden\b[^>]*>留言板<\/button>/);assert.match(read('guestbook.css'),/#guestbookOpen\[hidden\][^{}]*\{display:none!important\}/);
- assert.ok(index.includes('guestbook-config.js?v=20261229-temporary-hide-v1'));assert.ok(index.includes('guestbook.js?v=20261229-temporary-hide-v1'));assert.ok(index.indexOf('guestbook-config.js?v=20261229-temporary-hide-v1')<index.indexOf('guestbook.js?v=20261229-temporary-hide-v1'));assert.doesNotMatch(legacy,/guestbook(?:Open|Dialog|\.js|-config\.js)/);
+ assert.ok(index.includes('guestbook-config.js?v=20261229-temporary-hide-v1'));assert.ok(index.includes('guestbook.js?v=20261229-temporary-hide-v1'));assert.ok(index.indexOf('guestbook-config.js?v=20261229-temporary-hide-v1')<index.indexOf('guestbook.js?v=20261229-temporary-hide-v1'));assert.equal(legacy,index,'public compatibility entry uses the same disabled guestbook and app contract');
  for(const p of ['history-discovery.js','option-finder.js','site-routing.js','site-usability.js','workspace-categories.js','app.js'])assert.doesNotMatch(read(p),/guestbookOpen|guestbook-preview|留言板/);
 });
 test('loopback-only explicit preview and enabled fixture retain their existing entry; disabled RPCs remain fail-closed',()=>{

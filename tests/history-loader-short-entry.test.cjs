@@ -21,3 +21,8 @@ test('every lazy loader script resource stays below the proxy-safe bound and pre
  L.domScriptPreloader(doc)(keys);for(const k of keys)await L.domScriptLoader(doc)(k);
  assert.deepEqual(loaded,pre);for(const url of loaded){assert(url.length<6000,url.split('?')[0]+' exceeds safe request-target bound');}
 });
+
+test('public compatibility entry mirrors the complete current application document byte-for-byte',()=>{
+ const primary=fs.readFileSync(path.join(root,'index.html')),legacy=fs.readFileSync(path.join(root,'map-v60.html'));
+ assert.deepEqual(legacy,primary,'Synchronize map-v60.html to index.html; both public paths must use the same DOM and script contract without a redirect');
+});
