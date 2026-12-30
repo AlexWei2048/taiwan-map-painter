@@ -1,0 +1,1009 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "7cc7a81dbc48d5fa7326d2e6603d1e45b99a48d6",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "瑞芳鎮",
+  "townCode": "10001120",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "93b1581cc3021b61fc8280459418e30d0e25e0cecba530e7b42b023e76e4e8bb",
+  "registry": {
+    "threeOriginalArchivesAll34Identical": true,
+    "selected30ExactNameAndCode": true,
+    "held": "10001120007 CEC 爪峰里 vs RIS CP950 decode 爪�◢翩@ and official crosswalk 爪峯里; 10001120014 CEC 侯硐里 vs RIS/PDF 猴硐里; alias reference polygons not assigned",
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterEach34RowsAnd30SameTraditionalNames": true,
+    "codeTransition": "99-11 and 101-12 new codes exactly match 30 geoOriginalIds; earlier old codes exact"
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "b62749a281dfea7358b4d1615c758b904e4c3d0869da65cad0095541219673d9",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "checkedSelectedTopology": 30,
+    "checkedBboxPairs": 123,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 30,
+    "nativeGEOScApiSelectedVsAll906": {
+      "checkedBboxPairs": 123,
+      "selectedOnlyBboxPairs": 84,
+      "maxIntersectionArea": 0,
+      "validSelectedPolygons": 30,
+      "positiveOverlapPairs": [],
+      "unverifiedIntersectingPairs": []
+    },
+    "selected30Polygons": 30,
+    "old30PathExactToPriorReference": 30,
+    "old30NameExactToPriorReference": 30
+  },
+  "unitCodes": {
+    "01:001:00:021:0845": "10001120001",
+    "01:001:00:021:0846": "10001120002",
+    "01:001:00:021:0847": "10001120003",
+    "01:001:00:021:0848": "10001120006",
+    "01:001:00:021:0849": "10001120004",
+    "01:001:00:021:0850": "10001120005",
+    "01:001:00:021:0852": "10001120034",
+    "01:001:00:021:0853": "10001120009",
+    "01:001:00:021:0854": "10001120008",
+    "01:001:00:021:0855": "10001120016",
+    "01:001:00:021:0857": "10001120015",
+    "01:001:00:021:0858": "10001120017",
+    "01:001:00:021:0859": "10001120011",
+    "01:001:00:021:0860": "10001120012",
+    "01:001:00:021:0861": "10001120010",
+    "01:001:00:021:0862": "10001120013",
+    "01:001:00:021:0863": "10001120018",
+    "01:001:00:021:0864": "10001120019",
+    "01:001:00:021:0865": "10001120020",
+    "01:001:00:021:0866": "10001120021",
+    "01:001:00:021:0867": "10001120022",
+    "01:001:00:021:0868": "10001120024",
+    "01:001:00:021:0869": "10001120025",
+    "01:001:00:021:0870": "10001120023",
+    "01:001:00:021:0871": "10001120026",
+    "01:001:00:021:0874": "10001120032",
+    "01:001:00:021:0875": "10001120033",
+    "01:001:00:021:0876": "10001120029",
+    "01:001:00:021:0877": "10001120030",
+    "01:001:00:021:0878": "10001120031"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:021:0845",
+      "name": "龍潭里",
+      "mapId": "10001120001",
+      "geoOriginalId": "65000120001",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          132
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          351
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 803,
+        "ballots_cast": 518,
+        "valid_votes": 483,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120001"
+    },
+    {
+      "id": "01:001:00:021:0846",
+      "name": "龍興里",
+      "mapId": "10001120002",
+      "geoOriginalId": "65000120002",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          454
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          564
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1664,
+        "ballots_cast": 1099,
+        "valid_votes": 1018,
+        "invalid_votes": 81
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120002"
+    },
+    {
+      "id": "01:001:00:021:0847",
+      "name": "龍鎮里",
+      "mapId": "10001120003",
+      "geoOriginalId": "65000120003",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          290
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          436
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1258,
+        "ballots_cast": 781,
+        "valid_votes": 726,
+        "invalid_votes": 55
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120003"
+    },
+    {
+      "id": "01:001:00:021:0848",
+      "name": "龍安里",
+      "mapId": "10001120006",
+      "geoOriginalId": "65000120006",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          106
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          217
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 605,
+        "ballots_cast": 356,
+        "valid_votes": 323,
+        "invalid_votes": 33
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120006"
+    },
+    {
+      "id": "01:001:00:021:0849",
+      "name": "龍川里",
+      "mapId": "10001120004",
+      "geoOriginalId": "65000120004",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          294
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          524
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1538,
+        "ballots_cast": 892,
+        "valid_votes": 818,
+        "invalid_votes": 74
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120004"
+    },
+    {
+      "id": "01:001:00:021:0850",
+      "name": "龍山里",
+      "mapId": "10001120005",
+      "geoOriginalId": "65000120005",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          226
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          440
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1304,
+        "ballots_cast": 718,
+        "valid_votes": 666,
+        "invalid_votes": 52
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120005"
+    },
+    {
+      "id": "01:001:00:021:0852",
+      "name": "新峰里",
+      "mapId": "10001120034",
+      "geoOriginalId": "65000120034",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          578
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          736
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2628,
+        "ballots_cast": 1395,
+        "valid_votes": 1314,
+        "invalid_votes": 81
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120034"
+    },
+    {
+      "id": "01:001:00:021:0853",
+      "name": "東和里",
+      "mapId": "10001120009",
+      "geoOriginalId": "65000120009",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          342
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          560
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1726,
+        "ballots_cast": 955,
+        "valid_votes": 902,
+        "invalid_votes": 53
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120009"
+    },
+    {
+      "id": "01:001:00:021:0854",
+      "name": "柑坪里",
+      "mapId": "10001120008",
+      "geoOriginalId": "65000120008",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          202
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          353
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1061,
+        "ballots_cast": 602,
+        "valid_votes": 555,
+        "invalid_votes": 47
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120008"
+    },
+    {
+      "id": "01:001:00:021:0855",
+      "name": "弓橋里",
+      "mapId": "10001120016",
+      "geoOriginalId": "65000120016",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          51
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          98
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 290,
+        "ballots_cast": 153,
+        "valid_votes": 149,
+        "invalid_votes": 4
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120016"
+    },
+    {
+      "id": "01:001:00:021:0857",
+      "name": "光復里",
+      "mapId": "10001120015",
+      "geoOriginalId": "65000120015",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          99
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          104
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 340,
+        "ballots_cast": 209,
+        "valid_votes": 203,
+        "invalid_votes": 6
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120015"
+    },
+    {
+      "id": "01:001:00:021:0858",
+      "name": "碩仁里",
+      "mapId": "10001120017",
+      "geoOriginalId": "65000120017",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          27
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          43
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 112,
+        "ballots_cast": 71,
+        "valid_votes": 70,
+        "invalid_votes": 1
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120017"
+    },
+    {
+      "id": "01:001:00:021:0859",
+      "name": "吉慶里",
+      "mapId": "10001120011",
+      "geoOriginalId": "65000120011",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          215
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          591
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1600,
+        "ballots_cast": 851,
+        "valid_votes": 806,
+        "invalid_votes": 45
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120011"
+    },
+    {
+      "id": "01:001:00:021:0860",
+      "name": "吉安里",
+      "mapId": "10001120012",
+      "geoOriginalId": "65000120012",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          472
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          971
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2754,
+        "ballots_cast": 1525,
+        "valid_votes": 1443,
+        "invalid_votes": 82
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120012"
+    },
+    {
+      "id": "01:001:00:021:0861",
+      "name": "上天里",
+      "mapId": "10001120010",
+      "geoOriginalId": "65000120010",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          173
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          524
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1237,
+        "ballots_cast": 743,
+        "valid_votes": 697,
+        "invalid_votes": 46
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120010"
+    },
+    {
+      "id": "01:001:00:021:0862",
+      "name": "傑魚里",
+      "mapId": "10001120013",
+      "geoOriginalId": "65000120013",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          352
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          556
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1787,
+        "ballots_cast": 950,
+        "valid_votes": 908,
+        "invalid_votes": 42
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120013"
+    },
+    {
+      "id": "01:001:00:021:0863",
+      "name": "基山里",
+      "mapId": "10001120018",
+      "geoOriginalId": "65000120018",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          105
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          168
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 520,
+        "ballots_cast": 300,
+        "valid_votes": 273,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120018"
+    },
+    {
+      "id": "01:001:00:021:0864",
+      "name": "永慶里",
+      "mapId": "10001120019",
+      "geoOriginalId": "65000120019",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          99
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          173
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 538,
+        "ballots_cast": 291,
+        "valid_votes": 272,
+        "invalid_votes": 19
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120019"
+    },
+    {
+      "id": "01:001:00:021:0865",
+      "name": "崇文里",
+      "mapId": "10001120020",
+      "geoOriginalId": "65000120020",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          60
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          131
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 380,
+        "ballots_cast": 202,
+        "valid_votes": 191,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120020"
+    },
+    {
+      "id": "01:001:00:021:0866",
+      "name": "福住里",
+      "mapId": "10001120021",
+      "geoOriginalId": "65000120021",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          46
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          86
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 240,
+        "ballots_cast": 137,
+        "valid_votes": 132,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120021"
+    },
+    {
+      "id": "01:001:00:021:0867",
+      "name": "頌德里",
+      "mapId": "10001120022",
+      "geoOriginalId": "65000120022",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          77
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          108
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 368,
+        "ballots_cast": 196,
+        "valid_votes": 185,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120022"
+    },
+    {
+      "id": "01:001:00:021:0868",
+      "name": "瓜山里",
+      "mapId": "10001120024",
+      "geoOriginalId": "65000120024",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          65
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          72
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 258,
+        "ballots_cast": 146,
+        "valid_votes": 137,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120024"
+    },
+    {
+      "id": "01:001:00:021:0869",
+      "name": "銅山里",
+      "mapId": "10001120025",
+      "geoOriginalId": "65000120025",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          46
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          89
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 252,
+        "ballots_cast": 146,
+        "valid_votes": 135,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120025"
+    },
+    {
+      "id": "01:001:00:021:0870",
+      "name": "新山里",
+      "mapId": "10001120023",
+      "geoOriginalId": "65000120023",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          81
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          159
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 418,
+        "ballots_cast": 249,
+        "valid_votes": 240,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120023"
+    },
+    {
+      "id": "01:001:00:021:0871",
+      "name": "石山里",
+      "mapId": "10001120026",
+      "geoOriginalId": "65000120026",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          107
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          121
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 427,
+        "ballots_cast": 236,
+        "valid_votes": 228,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120026"
+    },
+    {
+      "id": "01:001:00:021:0874",
+      "name": "南雅里",
+      "mapId": "10001120032",
+      "geoOriginalId": "65000120032",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          18
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          144
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 248,
+        "ballots_cast": 167,
+        "valid_votes": 162,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120032"
+    },
+    {
+      "id": "01:001:00:021:0875",
+      "name": "鼻頭里",
+      "mapId": "10001120033",
+      "geoOriginalId": "65000120033",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          62
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          282
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 750,
+        "ballots_cast": 356,
+        "valid_votes": 344,
+        "invalid_votes": 12
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120033"
+    },
+    {
+      "id": "01:001:00:021:0876",
+      "name": "海濱里",
+      "mapId": "10001120029",
+      "geoOriginalId": "65000120029",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          191
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          339
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1002,
+        "ballots_cast": 554,
+        "valid_votes": 530,
+        "invalid_votes": 24
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120029"
+    },
+    {
+      "id": "01:001:00:021:0877",
+      "name": "瑞濱里",
+      "mapId": "10001120030",
+      "geoOriginalId": "65000120030",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          282
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          674
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1915,
+        "ballots_cast": 1005,
+        "valid_votes": 956,
+        "invalid_votes": 49
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120030"
+    },
+    {
+      "id": "01:001:00:021:0878",
+      "name": "深澳里",
+      "mapId": "10001120031",
+      "geoOriginalId": "65000120031",
+      "votes": [
+        [
+          "2005-township:台北县:regional:瑞芳镇:1",
+          139
+        ],
+        [
+          "2005-township:台北县:regional:瑞芳镇:2",
+          477
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1189,
+        "ballots_cast": 641,
+        "valid_votes": 616,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001120031"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:021:0851",
+      "name": "爪峰里",
+      "sourceName": "爪峰里",
+      "registryPrinted": "爪�◢翩@",
+      "refName": "爪峯里",
+      "reason": "CEC name differs from dated RIS decoded field and original official merger crosswalk; alias reference polygon exists, exact-name path unavailable. No code or geometry association assigned."
+    },
+    {
+      "id": "01:001:00:021:0856",
+      "name": "侯硐里",
+      "sourceName": "侯硐里",
+      "registryPrinted": "猴硐里",
+      "refName": "猴硐里",
+      "reason": "CEC name differs from dated RIS decoded field and original official merger crosswalk; alias reference polygon exists, exact-name path unavailable. No code or geometry association assigned."
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 34,
+    "originalVoteCells": 68,
+    "originalStatsFields": 136,
+    "parentStats": [
+      34080,
+      19189,
+      18076,
+      1113
+    ],
+    "sumRawCandidateVotes": [
+      6338,
+      11738
+    ],
+    "proposedHistoricalReferences": 30,
+    "checkedBboxPairs": 123,
+    "selectedOnlyBboxPairs": 84,
+    "maxIntersectionArea": 0,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "originalValuesCheckedInNewReferences": 60,
+    "originalStatsCheckedInNewReferences": 120,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      827,
+      0,
+      32
+    ],
+    "expectedRuntimeAfter": [
+      857,
+      0,
+      2
+    ],
+    "nativeFinalGuardTestNotYetRun": true,
+    "priorStrictRetained": [
+      [
+        "01:001:00:021:0872",
+        "10001120028"
+      ],
+      [
+        "01:001:00:021:0873",
+        "10001120027"
+      ]
+    ]
+  },
+  "oldRuntime": {
+    "matched": 827,
+    "groups": 0,
+    "locations": 32
+  },
+  "expectedRuntime": {
+    "matched": 857,
+    "groups": 0,
+    "locations": 2
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected30ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact30": true,
+    "december2005Exact30": true,
+    "march2006Exact30": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all34RosterRowsEach": true,
+    "selectedSameNamesAndOldNewCodes": 30
+  }
+}

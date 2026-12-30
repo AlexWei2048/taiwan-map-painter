@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "scope": "1994-01-29 南投縣 水里鄉 鄉鎮市長",
+  "taskKey": "988952f0ce5f6ab1132415ea",
+  "candidateId": "1994-township:南投县:regional:水里乡:1",
+  "candidate": [
+    "沈吉田",
+    "男",
+    "無黨籍",
+    10624,
+    true
+  ],
+  "formalOriginal": {
+    "asset": "assets/history-local-1994.json",
+    "blob": "5385c398eeb7ab87551b999d9d92d2b1a148c948",
+    "source": "sources/history-1994-township.json",
+    "sourceBlob": "9e306e6089533e08664cbe6cb830ff728920263b",
+    "gender": null
+  },
+  "archive": {
+    "url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+    "bytes": 4814575,
+    "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+    "httpStatus": 200,
+    "access": "2026-12-30 direct HTTP original",
+    "format": "RAR4; archive listing stops after malformed unrelated entry, two member headers recovered by exact byte offset with CRC-verified originals; original compressed payload unchanged.",
+    "members": [
+      {
+        "name": "96年/原始檔/3行政組織/3-11.xls",
+        "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+        "headerOffset": 3987709,
+        "headerBytes": 98,
+        "compressedBytes": 9876
+      },
+      {
+        "name": "96年/原始檔/3行政組織/行政組織彙整表.xls",
+        "sha256": "44643004baf78653647e1252566176599abff6dbbce4dd2469f6a79c489e7457",
+        "headerOffset": 4071840,
+        "headerBytes": 118,
+        "compressedBytes": 41500
+      }
+    ],
+    "extraction": "RAR4 original first 20 bytes + intact member header and payload (header CRC16 lower CRC32) + valid 7-byte RAR end header; 7-Zip 24.09 native extract, then xlrd sheet 3-11-1. Both member SHA match existing project evidence. Duplicate tables within same archive are not independent sources.",
+    "sheet": "3-11-1",
+    "title": "3-11    鄉鎮市長選舉概況（續）",
+    "townHeader": {
+      "row": 33,
+      "values": [
+        "水里鄉",
+        "Shueili Township"
+      ]
+    },
+    "headers": {
+      "row4_G_I": [
+        "候選人數（人）",
+        "",
+        ""
+      ],
+      "row5_G_I": [
+        "Num. of Condidates (Person)",
+        "",
+        ""
+      ],
+      "row6_F_L": [
+        "Eligible Voters\n(Person)",
+        "計\nTotal",
+        "男\nMale",
+        "女\nFemale",
+        "計\nTotal",
+        "有效\nValid",
+        "無效\nInvalid"
+      ]
+    },
+    "row": {
+      "number": 35,
+      "values": [
+        "第12屆",
+        "The12th Term",
+        83,
+        1,
+        29,
+        17232,
+        1,
+        1,
+        "-",
+        11792,
+        10624,
+        1168,
+        2,
+        "沈吉田",
+        "",
+        68.43,
+        100
+      ]
+    }
+  },
+  "gazette": {
+    "url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+    "bytes": 367609,
+    "sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+    "httpStatus": 200,
+    "locator": "《續修南投縣志》卷四政事志，印刷頁123 表1-99及表1-100",
+    "role": "Fresh HTTP bytes match previously accepted source; independently corroborates sole candidacy/name and vote identity."
+  },
+  "adjudication": {
+    "value": "男",
+    "method": "official_candidate_gender_count_unique_contest_identity",
+    "reason": "當屆當鄉官方統計表候選人總數1、男1，唯一當選者沈吉田；不存在多候選人集合分配問題。不是以姓名、代名詞、當選人性別或選民性別推定。",
+    "limitations": [
+      "兩件 XLS 同一官方年報表，非兩個獨立來源。",
+      "中選會、政大、TaiwanVotes未直接取得當屆性別原件，並未宣稱三源一致。",
+      "僅採候選人性別，所有原票數、統計、推薦、現任、地理範圍保存原狀。"
+    ],
+    "reviewer": "蛋卷",
+    "reviewedAt": "2026-12-30"
+  }
+}

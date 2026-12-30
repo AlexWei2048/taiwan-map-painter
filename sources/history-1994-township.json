@@ -5429,7 +5429,7 @@
               1,
               "沈吉田",
               "無黨籍",
-              null,
+              "男",
               10624,
               true
             ]
@@ -5475,6 +5475,59 @@
             "as_printed": "－",
             "interpretation": "無黨籍及未經政黨推薦",
             "method": "previously_accepted_gazette_transcription"
+          },
+          "gender_evidence": {
+            "name": "沈吉田",
+            "value": "男",
+            "source_url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+            "source_sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+            "source_locator": "南投縣政府民國96年統計年報，3-11-1 第33列水里鄉、第35列第12屆(民國83年1月29日)，G候選人總數1、H男1、I女原印-；N當選人沈吉田。兩份原XLS同表相符。",
+            "source_report": "sources/history-expansion/research/1994-nantou-shueili-single-candidate-gender/evidence.json",
+            "method": "official_candidate_gender_count_unique_contest_identity",
+            "corroboration_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "limitation": "官方彙總表唯一候選人性別數確定，不是個人登記公報掃描；不以姓名推定性別，不調整其他欄位。",
+            "ballot_number": 1,
+            "votes": 10624,
+            "sourceReview": {
+              "primary": {
+                "nccu": {
+                  "state": "unchecked"
+                },
+                "taiwanvotes": {
+                  "state": "unchecked"
+                },
+                "cec": {
+                  "state": "unchecked"
+                }
+              },
+              "external": {
+                "county_yearbook": {
+                  "state": "record",
+                  "url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+                  "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+                  "locator": "3-11-1 row35 G:I",
+                  "value": "男",
+                  "interpretation": "候選人總數1、男1；唯一當選者沈吉田。"
+                },
+                "county_gazette": {
+                  "state": "record",
+                  "url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+                  "sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+                  "locator": "印刷頁123 表1-99及1-100",
+                  "interpretation": "同屆同鄉唯一候選人姓名與票數相符。"
+                }
+              },
+              "adjudication": {
+                "value": "男",
+                "evidenceIds": [
+                  "county_yearbook",
+                  "county_gazette"
+                ],
+                "reason": "官方候選人性別數與唯一候選人之確定身份一一對應。",
+                "reviewer": "蛋卷",
+                "reviewedAt": "2026-12-30"
+              }
+            }
           }
         },
         {
@@ -8244,7 +8297,7 @@
         {
           "town": "水里鄉",
           "name": "沈吉田",
-          "gender": null,
+          "gender": "男",
           "incumbent_at_election": true,
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "沈吉田",
@@ -8274,7 +8327,12 @@
             "source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
             "source_locator": "印刷頁123，表1-99",
             "source_sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e"
-          }
+          },
+          "gender_source_url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+          "gender_source_locator": "南投縣政府民國96年統計年報，3-11-1 第33列水里鄉、第35列第12屆(民國83年1月29日)，G候選人總數1、H男1、I女原印-；N當選人沈吉田。兩份原XLS同表相符。",
+          "gender_method": "official_candidate_gender_count_unique_contest_identity",
+          "gender_source_sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+          "gender_source_report": "sources/history-expansion/research/1994-nantou-shueili-single-candidate-gender/evidence.json"
         }
       ]
     },

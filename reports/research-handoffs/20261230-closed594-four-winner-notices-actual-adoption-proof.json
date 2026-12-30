@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "status": "actual previously published four winner notices only",
+  "actualPublishedMain": "05b751d1d092287c28668bae61d03b3104c94f9f",
+  "number": 594,
+  "head": "2f0dd5d55ad9fe2fbffdc7531c2765c81eb38c2f",
+  "originalGithubState": "closed",
+  "originalMergedAt": null,
+  "originalPRFilesExact": [
+    [
+      "reports/research-handoffs/2022-2023-legislative-and-wuqiu-notices.md",
+      "a1250e6f0523e7775aea7eec5071ef1a35d46e00"
+    ],
+    [
+      "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "622f28a0f4564f308e56930fa3830090328843bb"
+    ],
+    [
+      "sources/history-expansion/research/verify-2022-2023-legislative-and-wuqiu-notices.py",
+      "9cc09e44eec4a025fa628efbb784e04442f9e107"
+    ]
+  ],
+  "actualFormalMirrorExactlyEqual": true,
+  "actualPublicExactBlobs": {
+    "asset": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+    "gazette": "3ad7652b87df9e77390761d8c44297d50275686e",
+    "core": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+    "ui": "aefa42414885910efdadca5fceb248dee623e381",
+    "loader": "29a1926a6a974c7664ced7d7396392a472539e3c",
+    "index": "8c9b01e42b19125821fc47975721deb16b3cd8ed"
+  },
+  "rows": [
+    {
+      "id": "by:township:2023-09-16:金门县:烏坵鄉",
+      "originalResearchRow": {
+        "file": "wq",
+        "contestId": "by:township:2023-09-16:金门县:烏坵鄉",
+        "date": "2023-09-18",
+        "documentNumber": "金選一字第1123150156號",
+        "name": "蔡金照",
+        "gender": "男",
+        "party_recommendation": "無",
+        "votes": 61,
+        "url": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf",
+        "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+        "gazetteDate": null,
+        "pdfPage": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2023-09-18",
+        "documentNumber": "金選一字第1123150156號",
+        "evidenceLevel": "sealed-original-notice",
+        "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+        "sourceSha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "蔡金照",
+          "gender": "男",
+          "party_recommendation": "無",
+          "votes": 61
+        },
+        "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+        "researchPR": 594,
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+          "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "第251次会议第八项案号1复核实际公告日期、字号；公告原图有印章、签名。",
+          "corroboratingSource": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+          "corroboratingSha256": "5afe54ab9dfe4a12b860a46821f997df4fb37188fd63ea7ee9eb50b29ebe57f4"
+        }
+      },
+      "actualWinner": {
+        "number": 1,
+        "name": "蔡金照",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 61,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+        "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+        "http": 200,
+        "bytes": 230687,
+        "page": 1,
+        "sameOriginalStoredBytes": true,
+        "previousVisualEvidenceDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": false,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2023?nature=by-election",
+        "selectedContestId": "by:township:2023-09-16:金门县:烏坵鄉",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1"
+        },
+        "winnerShare": "91.04%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T10:43Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:township:2023-09-16:金门县:烏坵鄉#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。 2026-12-24独立原图复核：日期、文号、姓名、性别、正式推荐及得票全部匹配。第251次会议第八项案号1复核实际公告日期、字号；公告原图有印章、签名。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+            "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 594,
+          "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:township:2023-09-16:金门县:烏坵鄉",
+        "office": "township",
+        "year": 2023,
+        "date": "2023-09-16",
+        "county": "金门县",
+        "district": "烏坵鄉",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedActualScope": {
+          "file": "reports/research-handoffs/20261221-wuqiu-heping-scope-evidence.json",
+          "scope": "official_village_and_neighborhood_assignments_only",
+          "fields": [
+            "actual_scope",
+            "mapping"
+          ],
+          "mapRenderable": false
+        },
+        "fields": [
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary"
+        ]
+      }
+    },
+    {
+      "id": "by:legislative:2023-03-04:南投县:2",
+      "originalResearchRow": {
+        "file": "nantou",
+        "contestId": "by:legislative:2023-03-04:南投县:2",
+        "date": "2023-03-10",
+        "documentNumber": "中選務字第1123150088號",
+        "name": "蔡培慧",
+        "gender": "女",
+        "party_recommendation": "民主進步黨",
+        "votes": 45218,
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.pdf",
+        "sha256": "337a65ad76b5e2b7ec806683890eea84c79ec032103c0bde57351f1dbb960bb4",
+        "gazetteDate": "2023-03-13",
+        "pdfPage": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2023-03-10",
+        "documentNumber": "中選務字第1123150088號",
+        "evidenceLevel": "official-text-checked",
+        "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.pdf#page=1",
+        "sourceSha256": "337a65ad76b5e2b7ec806683890eea84c79ec032103c0bde57351f1dbb960bb4",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "蔡培慧",
+          "gender": "女",
+          "party_recommendation": "民主進步黨",
+          "votes": 45218
+        },
+        "review": "官方公告可读正文独立核对姓名、推荐、性别、票数、日期、文号；PDF影像未独立复核。",
+        "researchPR": 594,
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "gazettePublicationDate": "2023-03-13",
+        "independentTextSource": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.htm",
+        "previousEvidenceLevel": "official-text-checked",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+          "sha256": "ba95c9b85bc52dea88db5925314cccaf5872129f5daf0b3259189d7b15356bda",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": false,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "直接重取CEC同号公告并逐项目验；原留档行政院公报PDF本轮403，保留原指纹，不将同公告两版算独立数据源。"
+        }
+      },
+      "actualWinner": {
+        "number": 1,
+        "name": "蔡培慧",
+        "gender": "女",
+        "party": "民主进步党",
+        "votes": 45218,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+        "sha256": "ba95c9b85bc52dea88db5925314cccaf5872129f5daf0b3259189d7b15356bda",
+        "http": 200,
+        "bytes": 39801,
+        "page": 1,
+        "sameOriginalStoredBytes": false,
+        "previousVisualEvidenceDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": true,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/legislative/2023?nature=by-election",
+        "selectedContestId": "by:legislative:2023-03-04:南投县:2",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1"
+        },
+        "winnerShare": "49.44%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T10:43Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:legislative:2023-03-04:南投县:2#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "官方公告可读正文独立核对姓名、推荐、性别、票数、日期、文号；PDF影像未独立复核。 2026-12-24独立原图复核：日期、文号、姓名、性别、正式推荐及得票全部匹配。直接重取CEC同号公告并逐项目验；原留档行政院公报PDF本轮403，保留原指纹，不将同公告两版算独立数据源。",
+          "sources": [
+            "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.pdf#page=1",
+            "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.htm",
+            "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 594,
+          "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:legislative:2023-03-04:南投县:2",
+        "office": "legislative",
+        "year": 2023,
+        "date": "2023-03-04",
+        "county": "南投县",
+        "district": "第2选区",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedVillageReturns": {
+          "file": "assets/historical-by-election-returns/2023-nantou-d2-village-results.json",
+          "units": 143,
+          "voteCells": 572,
+          "statisticsFields": 572,
+          "fields": [
+            "original_returns",
+            "statistics"
+          ],
+          "grain": "official_form8_village_scope",
+          "mapRenderable": false
+        },
+        "fields": [
+          "actual_scope",
+          "election_date_roster",
+          "boundary",
+          "mapping"
+        ]
+      }
+    },
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "originalResearchRow": {
+        "file": "taipei",
+        "contestId": "by:legislative:2023-01-08:台北市:3",
+        "date": "2023-01-13",
+        "documentNumber": "中選務字第1123150012號",
+        "name": "王鴻薇",
+        "gender": "女",
+        "party_recommendation": "中國國民黨",
+        "votes": 60519,
+        "url": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf",
+        "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+        "gazetteDate": null,
+        "pdfPage": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2023-01-13",
+        "documentNumber": "中選務字第1123150012號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+        "sourceSha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "王鴻薇",
+          "gender": "女",
+          "party_recommendation": "中國國民黨",
+          "votes": 60519
+        },
+        "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+        "researchPR": 594,
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+          "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+        }
+      },
+      "actualWinner": {
+        "number": 2,
+        "name": "王鸿薇",
+        "gender": "女",
+        "party": "中国国民党",
+        "votes": 60519,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+        "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+        "http": 200,
+        "bytes": 39607,
+        "page": 1,
+        "sameOriginalStoredBytes": true,
+        "previousVisualEvidenceDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": true,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/legislative/2023?nature=by-election",
+        "selectedContestId": "by:legislative:2023-01-08:台北市:3",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1"
+        },
+        "winnerShare": "52.26%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T10:43Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:legislative:2023-01-08:台北市:3#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。 2026-12-24独立原图复核：日期、文号、姓名、性别、正式推荐及得票全部匹配。重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 594,
+          "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:legislative:2023-01-08:台北市:3",
+        "office": "legislative",
+        "year": 2023,
+        "date": "2023-01-08",
+        "county": "台北市",
+        "district": "第3选区",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedVillageReturns": {
+          "file": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+          "units": 62,
+          "voteCells": 186,
+          "statisticsFields": 248,
+          "fields": [
+            "original_returns",
+            "statistics"
+          ],
+          "grain": "official_printed_village",
+          "mapRenderable": false
+        },
+        "verifiedActualScope": {
+          "file": "reports/research-handoffs/20261220-taipei-2023-actual-scope-proof.json",
+          "fields": [
+            "actual_scope"
+          ],
+          "administrativeUnits": 62,
+          "scope": "election_day_legal_coverage",
+          "mapRenderable": false
+        },
+        "verifiedElectionRoster": {
+          "file": "reports/research-handoffs/20261220-taipei-d3-verified-roster.json",
+          "fields": [
+            "election_date_roster"
+          ],
+          "administrativeUnits": 62,
+          "scope": "election_day_code_roster",
+          "mapRenderable": false
+        },
+        "fields": [
+          "boundary",
+          "mapping"
+        ]
+      }
+    },
+    {
+      "id": "by:legislative:2022-01-09:台中市:2",
+      "originalResearchRow": {
+        "file": "taichung",
+        "contestId": "by:legislative:2022-01-09:台中市:2",
+        "date": "2022-01-14",
+        "documentNumber": "中選務字第1113150006號",
+        "name": "林靜儀",
+        "gender": "女",
+        "party_recommendation": "民主進步黨",
+        "votes": 88752,
+        "url": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf",
+        "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+        "gazetteDate": null,
+        "pdfPage": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2022-01-14",
+        "documentNumber": "中選務字第1113150006號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+        "sourceSha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "林靜儀",
+          "gender": "女",
+          "party_recommendation": "民主進步黨",
+          "votes": 88752
+        },
+        "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+        "researchPR": 594,
+        "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+          "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+        }
+      },
+      "actualWinner": {
+        "number": 4,
+        "name": "林靜儀",
+        "gender": "女",
+        "party": "民主進步黨",
+        "votes": 88752,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+        "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+        "http": 200,
+        "bytes": 55210,
+        "page": 1,
+        "sameOriginalStoredBytes": true,
+        "previousVisualEvidenceDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": true,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/legislative/2022?nature=by-election",
+        "selectedContestId": "by:legislative:2022-01-09:台中市:2",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1"
+        },
+        "winnerShare": "51.83%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T10:43Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:legislative:2022-01-09:台中市:2#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。 2026-12-24独立原图复核：日期、文号、姓名、性别、正式推荐及得票全部匹配。重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 594,
+          "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:legislative:2022-01-09:台中市:2",
+        "office": "legislative",
+        "year": 2022,
+        "date": "2022-01-09",
+        "county": "台中市",
+        "district": "第2选区",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedVillageReturns": {
+          "file": "assets/historical-by-election-returns/2022-taichung-d2-village-results.json",
+          "units": 90,
+          "voteCells": 450,
+          "statisticsFields": 360,
+          "fields": [
+            "original_returns",
+            "statistics"
+          ],
+          "grain": "official_form8_village_scope",
+          "mapRenderable": false
+        },
+        "fields": [
+          "actual_scope",
+          "election_date_roster",
+          "boundary",
+          "mapping"
+        ]
+      }
+    }
+  ],
+  "scopeExclusions": [
+    "Nantou CEC source is same document number alternate official PDF; original Gazette PDF hash preserved, not byte-identical, not counted as independent source. Gazette publication date 2023-03-13 vs notice 2023-03-10.",
+    "Only four already-visible winner notices credited in narrow scope. Village original returns, boundaries, election-day rosters and mapping held as per exact queue. No new formal fields, no vote/seat/statistics/maps, no legal boundary, no closure or freeze.",
+    "Prior #650 visual report is reused as support only, existing #650 separate receipt scope Nanzhuang/Tongluo is not counted again."
+  ],
+  "netNewFormalFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

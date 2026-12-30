@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "8e38180de63c9174ef6f4dd893de961e4d604596",
+  "revision": "f3cdbf6295d619785872be74ac3cc5179a7c0293",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5320,
+  "taskCount": 5316,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3596,
-    "P4": 734
+    "P3": 3593,
+    "P4": 733
   },
   "byYear": {
     "1989": 616,
     "1990": 249,
     "1991": 259,
     "1992": 115,
-    "1994": 1638,
+    "1994": 1637,
     "1995": 78,
     "1996": 169,
     "1998": 280,
@@ -38,14 +38,14 @@
     "2018": 183,
     "2020": 90,
     "2022": 157,
-    "2024": 78,
+    "2024": 75,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1115,
+    "legislative": 1112,
     "provincial-council": 291,
     "council": 1686,
-    "township": 816,
+    "township": 815,
     "national-assembly": 457,
     "mayor": 626,
     "governor": 89,
@@ -53,8 +53,8 @@
   },
   "byAuditStatus": {
     "conflict": 47,
-    "missing": 1022,
-    "unverified": 4011,
+    "missing": 1021,
+    "unverified": 4008,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -111968,54 +111968,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1748a9e70a5fa85869af72e9",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1ea8a241e3bd605a9bc09106",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "21124e523340caad4e894e2f",
       "year": 2024,
       "office": "legislative",
@@ -112338,30 +112290,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "73e9eb8d02e11b914748cd00",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -132749,28 +132677,6 @@
       "recordId": "1994-township:台北县:regional:莺歌镇:3",
       "name": "黄正平",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "988952f0ce5f6ab1132415ea",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "水里乡",
-      "recordId": "1994-township:南投县:regional:水里乡:1",
-      "name": "沈吉田",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
