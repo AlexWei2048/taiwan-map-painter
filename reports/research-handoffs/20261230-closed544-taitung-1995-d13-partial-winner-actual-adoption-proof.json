@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "actualPublishedMain": "3fad351f0d310179153e86053e47f855cb0041fc",
+  "reviewedAt": "2026-12-30T13:28:25Z",
+  "originalPR": {
+    "number": 544,
+    "head": "f86459b49bf0a5538b4c7514dec26b30629f3b1e",
+    "state": "closed",
+    "filesExact": [
+      {
+        "path": "reports/research-handoffs/20261209-1995-taitung-d13-winner.md",
+        "original": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+        "main": "53a8fa7227d929d0f11b7e1a26dc5000694d6ceb",
+        "exact": true
+      },
+      {
+        "path": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+        "original": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+        "main": "09618a13a3f85e047a7acc1ea959e6d4273fa693",
+        "exact": true
+      }
+    ]
+  },
+  "contestId": "by:council:1995-09-23:台东县:13",
+  "scopeKeys": [
+    "by:council:1995-09-23:台东县:13#retrospective-partial-winner"
+  ],
+  "scopeKeysEvidenceLabelsNotActiveQueueClosures": true,
+  "scope": "Previously published single retrospective winner, not filed original signed winner notice",
+  "actualFormal": {
+    "partialCandidateReturns": {
+      "rosterComplete": false,
+      "expectedCandidates": null,
+      "notes": "县政府县志结果条目与中选会同届同区补选日期原件相互印证，此当选人单项已核；签章公告、完整名册与票表待查。",
+      "rows": [
+        {
+          "number": null,
+          "name": "林忠平",
+          "gender": null,
+          "party": null,
+          "votes": null,
+          "elected": true,
+          "incumbent": null,
+          "reportedElected": true,
+          "source": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+          "winnerSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+          "winnerSourceStatus": "county-history-result-official-chronology-replayed",
+          "evidenceReport": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json",
+          "winnerSourcePrior": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+          "winnerAdjudicationEvidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+        }
+      ],
+      "retrospectiveWinnerAdjudication": {
+        "method": "county-history-result-official-chronology-replayed",
+        "pollingDate": "1995-09-23",
+        "term": 13,
+        "districtNumber": 13,
+        "officialWinnerNoticeLocated": false,
+        "officialWinnerNoticeDate": null,
+        "resultSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+        "resultTextSHA256": "19a07ecbd8f2bc6b674ffde77836aa76e9607e55c3cbec943962df4b73993996",
+        "inductionSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+        "inductionTextSHA256": "7d7459dc1728a764c90c089395903fe33705a3b927db9e757ce70a85b7e5183e",
+        "chronologySource": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+        "chronologySHA256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+        "chronologyPage": 8,
+        "evidenceReport": "reports/research-handoffs/20261226-taitung-lugu-retrospective-winner-replay.json"
+      },
+      "priorNotes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。 2026-12-26：本轮独立实取县政府出版县志原条目及中选会场次大事纪，狭义裁定该候选当选；县志非当届签章当选公告，其他候选票、号次、性别、推荐、现任、统计、应补席及边界等未知不变。"
+    },
+    "formalAssetSupersededByLaterRetrospectiveReplay": true,
+    "catalogStatus": "catalog-only",
+    "candidates": null,
+    "turnout": null,
+    "geometry": null,
+    "officialWinnerNoticeLocated": false
+  },
+  "activeCoreRemaining": [
+    {
+      "taskId": "by:council:1995-09-23:台东县:13#tickets",
+      "field": "tickets"
+    }
+  ],
+  "activeVillageRemaining": [
+    {
+      "id": "village:by:council:1995-09-23:台东县:13",
+      "fields": [
+        "actual_scope",
+        "election_date_roster",
+        "original_returns",
+        "statistics",
+        "boundary",
+        "mapping"
+      ]
+    }
+  ],
+  "netNewFormalData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "freshOriginal": {
+    "result": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+      "httpStatus": 200,
+      "bytes": 43852,
+      "htmlSHA256": "a14fb6e7eef35897d2440bce9e5e2456c60c81840275acf67cdd5acf38f126b9",
+      "textSHA256": "19a07ecbd8f2bc6b674ffde77836aa76e9607e55c3cbec943962df4b73993996",
+      "readout": "第十三選區議員及臺東市南王里里長補選，選舉結果第十三選區議員林忠平 當選，南王里長李金平當選。"
+    },
+    "oath": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+      "httpStatus": 200,
+      "bytes": 43834,
+      "htmlSHA256": "a419741a8441b352704760641857aa5b9166e3a4cf601aed0979ee505e76a0e9",
+      "textSHA256": "7d7459dc1728a764c90c089395903fe33705a3b927db9e757ce70a85b7e5183e",
+      "readout": "第十三選舉區當選議員林忠平宣誓就職，由議長李忠憲主持，縣長陳建年率 縣府一級主管列席觀禮。",
+      "sameBookNotIndependent": true
+    },
+    "cec": {
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=8",
+      "httpStatus": 200,
+      "bytes": 1656557,
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "readout": "84.08.10 發布臺東縣議會第13屆議員第13選舉區補選公告；84.09.23 同選區補選投票",
+      "sameOriginalStoredBytes": true
+    },
+    "textHashesExactPriorProof": true,
+    "dynamicHtmlBytesChanged": true,
+    "notSignedWinnerNotice": true,
+    "otherVillageChiefNotProjectScope": true
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=544#/history/council/1995?level=district&metric=party&view=candidates&nature=by-election&byContest=by%3Acouncil%3A1995-09-23%3A%E5%8F%B0%E4%B8%9C%E5%8E%BF%3A13",
+    "loader": "cebe669e855a25391fc9409cf573f5ffd2474836",
+    "actualVisibleScope": "已核当选单项（完整名册及票表待补）：1人。县政府县志结果条目与官方同届同区补选日期原件相互印证",
+    "actualVisibleCandidate": [
+      "—",
+      "林忠平",
+      "—",
+      "—",
+      "—",
+      "—",
+      "—",
+      "当选"
+    ],
+    "actualElectedIconAlt": "当选",
+    "actualCompleteReturnsCount": 0,
+    "actualChronologyLink": [
+      "官方场次来源",
+      "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=8"
+    ],
+    "countyHistoryLinkRendered": false,
+    "countyHistoryActuallyUsedForFormalWinner": true
+  }
+}
