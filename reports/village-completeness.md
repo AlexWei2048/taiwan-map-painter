@@ -66,7 +66,7 @@
 | 2005-mayor-regional | 6901 | 6871 | 0 | 30 | 25125 | 5262 | 0 |
 | 1996-president-regional | 7509 | 7492 | 7 | 10 | 30036 | 3705 | 0 |
 | 2000-president-regional | 7696 | 7639 | 51 | 6 | 38480 | 3950 | 0 |
-| 2005-national-assembly-party | 7785 | 7774 | 8 | 3 | 93420 | 5754 | 0 |
+| 2005-national-assembly-party | 7785 | 7774 | 8 | 3 | 93420 | 5879 | 0 |
 | 1997-mayor-regional | 5053 | 5046 | 7 | 0 | 19289 | 2346 | 0 |
 | 2001-mayor-regional | 5113 | 5107 | 6 | 0 | 18910 | 2808 | 0 |
 | 2004-legislative-plains | 520 | 511 | 0 | 9 | 4680 | 440 | 0 |
@@ -75,7 +75,7 @@
 | 2001-legislative-regional | 7458 | 7407 | 43 | 8 | 127236 | 3897 | 0 |
 | 1995-legislative-regional | 7510 | 7487 | 7 | 16 | 122242 | 3522 | 0 |
 | 2002-township-regional | 5577 | 5570 | 7 | 0 | 16396 | 2829 | 0 |
-| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 3868 | 0 |
+| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 3957 | 0 |
 | 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2991 | 0 |
 | 2002-mayor-regional | 912 | 912 | 0 | 0 | 3213 | 731 | 0 |
 | 2006-mayor-regional | 906 | 906 | 0 | 0 | 4979 | 731 | 0 |
