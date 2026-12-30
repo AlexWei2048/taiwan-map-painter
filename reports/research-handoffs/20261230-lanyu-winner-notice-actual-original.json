@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "scope": "2025-02-15 台东县兰嶼鄉乡长补选正式当选公告新增核验；不是历史PR全结案或新增票数/地图",
+  "taskKey": "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+  "activeTaskReduction": 0,
+  "official": {
+    "publisher": "臺東縣選舉委員會",
+    "listing": "https://web.cec.gov.tw/ttec/article/list/4214?page=1&keyword=%E8%98%AD%E5%B6%BC&beginDate=&endDate=",
+    "api": "https://web.cec.gov.tw/api/ttec/article/list?id=4214&page=1&keyword=%E8%98%AD%E5%B6%BC&beginDate=&endDate=&webRoute=ttec",
+    "listingRecord": {
+      "articleType": "002",
+      "isPin": false,
+      "beginTime": "20250220082927",
+      "directType": "006",
+      "directPath": "d0be47b5-59da-48da-b093-8fabc3e018a7.pdf",
+      "directMessage": "公告臺東縣蘭嶼鄉第19屆鄉長補選當選人名單.pdf",
+      "directName": "公告臺東縣蘭嶼鄉第19屆鄉長補選當選人名單",
+      "isDirectOpenNew": false
+    },
+    "url": "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf",
+    "page": 1,
+    "bytes": 1081319,
+    "sha256": "34efbdb29255a2d93b8d83f33a3abbb0a843eb968460d96ff5757113dc8a86f3",
+    "archivedPath": "sources/history-expansion/research/2025-02-20-lanyu-winner-notice.pdf",
+    "archiveGitBlob": "22d893f4b12f13caa4c176cc01a50fcde39f343b",
+    "secondDirectHTTP": 200,
+    "officialUiDownload": true,
+    "secondDirectBytesMatch": true,
+    "visualSeal": true,
+    "visualChairSignature": "饒慶鈴",
+    "date": "2025-02-20",
+    "documentNumber": "東選一字第1143150017號",
+    "winnerAsPrinted": {
+      "name": "吳清美",
+      "gender": "女",
+      "party_recommendation": "無",
+      "votes": 623
+    }
+  },
+  "priorEvidence": {
+    "date": null,
+    "plannedPublicationDate": "2025-02-20",
+    "documentNumber": null,
+    "evidenceLevel": "planned-publication-only",
+    "source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf#page=1",
+    "sourceSha256": "c2cadc47c39a1f69d3ddc9dff3e26f7441176aad7bf3d0b6dc9542b88f2c07e9",
+    "review": "只记会议排定日期，未核实实际公告及文号。",
+    "researchPR": 592,
+    "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+  },
+  "formal": {
+    "sourcePath": "sources/history-by-election-gazette-returns.json",
+    "baseBlob": "3ad7652b87df9e77390761d8c44297d50275686e",
+    "recordKey": "by:township:2025-02-15:台东县:兰嶼鄉",
+    "changedFields": [
+      "winner_source",
+      "winnerAnnouncement"
+    ],
+    "unchangedCandidates": [
+      {
+        "number": 1,
+        "name": "周孋珠 Sinan Rapongan",
+        "gender": "女",
+        "party": "無黨籍",
+        "votes": 249,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 2,
+        "name": "黃天德",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 286,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 3,
+        "name": "吳清美",
+        "gender": "女",
+        "party": "無黨籍",
+        "votes": 623,
+        "elected": true,
+        "incumbent": false
+      },
+      {
+        "number": 4,
+        "name": "夏曼威廉斯 Syamen Womzas",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 399,
+        "elected": false,
+        "incumbent": false
+      }
+    ],
+    "unchangedTurnout": {
+      "electorate": 4283,
+      "ballots": 1587,
+      "valid": 1557,
+      "invalid": 30
+    },
+    "precinctReturnEvidenceUnchanged": true,
+    "precinctScopeEvidenceUnchanged": true,
+    "otherRecordsUnchanged": true
+  },
+  "holds": [
+    "precinct-scope independent review remains",
+    "precinct-provenance independent review remains",
+    "village task retains election_date_roster and boundary",
+    "no raw/new votes, no map, no legal boundary, no active queue reduction, no historical PR closure"
+  ]
+}

@@ -16,6 +16,6 @@ test('Nantou and three precinct scopes preserve source parity and original retur
  rows.forEach((r,i)=>{assert.equal(r.precinct,i+1);assert.equal(r.valid,r.votes1+r.votes2+r.votes3+r.votes4);assert.equal(r.ballots,r.valid+r.invalid);assert.equal(r.issued,r.ballots+r.issuedNotCast);assert.equal(r.electorate,r.issued+r.unused);});
  for(const k of ['electorate','ballots','valid','invalid'])assert.equal(rows.reduce((s,r)=>s+r[k],0),c.turnout[k]);
  for(let i=1;i<=4;i++)assert.equal(rows.reduce((s,r)=>s+r['votes'+i],0),c.candidates.find(x=>x.number===i).votes);
- assert.equal(get('by:township:2025-02-15:台东县:兰嶼鄉').winnerAnnouncement.date,null);
+ assert.equal(get('by:township:2025-02-15:台东县:兰嶼鄉').winnerAnnouncement.date,'2025-02-20');assert.equal(get('by:township:2025-02-15:台东县:兰嶼鄉').winnerAnnouncement.previousEvidence.date,null);assert.equal(l.tasks['by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement'].state,'resolved');
  assert.equal(l.tasks['by:township:2011-09-17:南投县:集集鎮#primary-source'].state,'pending');
 });

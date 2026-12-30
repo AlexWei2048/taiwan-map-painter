@@ -7124,7 +7124,7 @@
     },
     "result_source": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf",
     "turnout_source": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf",
-    "winner_source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf",
+    "winner_source": "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf#page=1",
     "candidate_source": "https://web.cec.gov.tw/api/file/1c43c1db-18a6-489a-bb29-8f65ac0db2f2.pdf",
     "source_notes": "姓名与推荐政党依补选报名表，票数按开票统计表；县选委会已审定本次补选结果。",
     "precinctReturnEvidence": {
@@ -7149,15 +7149,46 @@
       "review": "逐所候选票及四项整数对账一致；原图未独立复核，逐所明细仅归档，不计核心完整度。"
     },
     "winnerAnnouncement": {
-      "date": null,
+      "date": "2025-02-20",
       "plannedPublicationDate": "2025-02-20",
-      "documentNumber": null,
-      "evidenceLevel": "planned-publication-only",
-      "source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf#page=1",
-      "sourceSha256": "c2cadc47c39a1f69d3ddc9dff3e26f7441176aad7bf3d0b6dc9542b88f2c07e9",
-      "review": "只记会议排定日期，未核实实际公告及文号。",
+      "documentNumber": "東選一字第1143150017號",
+      "evidenceLevel": "sealed-original-notice",
+      "source": "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf#page=1",
+      "sourceSha256": "34efbdb29255a2d93b8d83f33a3abbb0a843eb968460d96ff5757113dc8a86f3",
+      "locator": "PDF第1页",
+      "winnerAsPrinted": {
+        "name": "吳清美",
+        "gender": "女",
+        "party_recommendation": "無",
+        "votes": 623
+      },
+      "review": "台东县选委会114年2月20日实际公告原件；委员会议排定日已由盖章、署名原件及发布纪录实证，正式当选人、性别、推荐原印及得票与原库完全一致。",
       "researchPR": 592,
-      "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+      "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+      "previousEvidenceLevel": "planned-publication-only",
+      "independentReview": {
+        "reviewedAt": "2026-12-30",
+        "source": "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf#page=1",
+        "sha256": "34efbdb29255a2d93b8d83f33a3abbb0a843eb968460d96ff5757113dc8a86f3",
+        "page": 1,
+        "visualReview": true,
+        "originalStoredBytesMatch": true,
+        "evidenceReport": "reports/research-handoffs/20261230-lanyu-winner-notice-actual-original.json",
+        "notes": "官网最新消息公开列表于114.02.20实际发布，下载原件和官网直链二次取件SHA256一致。原印选委会印信、主任委员署名；表列姓名、性别、推荐原印、得票逐项一致。",
+        "corroboratingSource": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf#page=1",
+        "corroboratingSha256": "c2cadc47c39a1f69d3ddc9dff3e26f7441176aad7bf3d0b6dc9542b88f2c07e9"
+      },
+      "previousEvidence": {
+        "date": null,
+        "plannedPublicationDate": "2025-02-20",
+        "documentNumber": null,
+        "evidenceLevel": "planned-publication-only",
+        "source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf#page=1",
+        "sourceSha256": "c2cadc47c39a1f69d3ddc9dff3e26f7441176aad7bf3d0b6dc9542b88f2c07e9",
+        "review": "只记会议排定日期，未核实实际公告及文号。",
+        "researchPR": 592,
+        "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+      }
     },
     "precinctScopeEvidence": {
       "source": "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2",

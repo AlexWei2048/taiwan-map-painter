@@ -1,0 +1,2162 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "07a7a0c07d4189bac4bfe231904cfc06d30a16e5",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "淡水鎮",
+  "townCode": "10001100",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "f81d1e574c8fcc57770b0380f71321d8d69a808d7864522f08afa246002b3480",
+  "registry": {
+    "threeOriginalArchivesAll33Identical": true,
+    "selected28ExactOldNameAndCode": true,
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "oldCounts": [
+      41,
+      41,
+      42,
+      42,
+      42,
+      42,
+      42,
+      42
+    ],
+    "selected28NamesAndCodesExact": true,
+    "split": "Official geography gazette Fig2-1-7 1982–2008 33 villages, political chapter confirms unchanged 33 through 2008. 2009-06-01 four parent splits; 2010-03-01 fifth parent split. All five parents and nine descendants held."
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "5ebad2e84067d33b504e853feedb21561b0cc345808b4cde2a973b917237aa79",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-township-sanxia24-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-township-tamsui28-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4,
+      24,
+      28
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "c6c29bb35b4a7a9fffa34e8ea2f4e69ae7d6b221772cdf1fbd615ddd7a6423a6",
+      "5ebad2e84067d33b504e853feedb21561b0cc345808b4cde2a973b917237aa79"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "checkedSelectedTopology": 28,
+    "checkedBboxPairs": 145,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 28,
+    "sourceTopologyRawAndProjected": {
+      "neighbors": 54,
+      "exactProjectionPaths": 54,
+      "targetSelected": 28,
+      "pairCount": 145,
+      "maxRawIntersectionArea": 0,
+      "maxProjectedIntersectionArea": 0,
+      "invalidPairs": [],
+      "pairs": [
+        [
+          "65000100001",
+          "65000100002",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000100003",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000100004",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000100005",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210005",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210008",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210009",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210010",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210012",
+          0,
+          0
+        ],
+        [
+          "65000100001",
+          "65000210013",
+          0,
+          0
+        ],
+        [
+          "65000100002",
+          "65000100003",
+          0,
+          0
+        ],
+        [
+          "65000100002",
+          "65000210008",
+          0,
+          0
+        ],
+        [
+          "65000100002",
+          "65000210009",
+          0,
+          0
+        ],
+        [
+          "65000100003",
+          "65000100004",
+          0,
+          0
+        ],
+        [
+          "65000100003",
+          "65000100005",
+          0,
+          0
+        ],
+        [
+          "65000100003",
+          "65000210008",
+          0,
+          0
+        ],
+        [
+          "65000100003",
+          "65000210009",
+          0,
+          0
+        ],
+        [
+          "65000100004",
+          "65000100005",
+          0,
+          0
+        ],
+        [
+          "65000100004",
+          "65000100006",
+          0,
+          0
+        ],
+        [
+          "65000100004",
+          "65000100007",
+          0,
+          0
+        ],
+        [
+          "65000100004",
+          "65000100008",
+          0,
+          0
+        ],
+        [
+          "65000100004",
+          "65000210008",
+          0,
+          0
+        ],
+        [
+          "65000100005",
+          "65000100007",
+          0,
+          0
+        ],
+        [
+          "65000100005",
+          "65000210008",
+          0,
+          0
+        ],
+        [
+          "65000100005",
+          "65000210010",
+          0,
+          0
+        ],
+        [
+          "65000100005",
+          "65000210012",
+          0,
+          0
+        ],
+        [
+          "65000100005",
+          "65000210013",
+          0,
+          0
+        ],
+        [
+          "65000100006",
+          "65000100007",
+          0,
+          0
+        ],
+        [
+          "65000100007",
+          "65000100009",
+          0,
+          0
+        ],
+        [
+          "65000100007",
+          "65000100014",
+          0,
+          0
+        ],
+        [
+          "65000100007",
+          "65000210013",
+          0,
+          0
+        ],
+        [
+          "65000100006",
+          "65000100008",
+          0,
+          0
+        ],
+        [
+          "65000100006",
+          "65000100009",
+          0,
+          0
+        ],
+        [
+          "65000100009",
+          "65000100013",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100013",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000100014",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000100015",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000100022",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000100038",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000100041",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000210011",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000210012",
+          0,
+          0
+        ],
+        [
+          "65000100013",
+          "65000210013",
+          0,
+          0
+        ],
+        [
+          "65000100009",
+          "65000100014",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100014",
+          0,
+          0
+        ],
+        [
+          "65000100014",
+          "65000210013",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100015",
+          0,
+          0
+        ],
+        [
+          "65000100015",
+          "65000100016",
+          0,
+          0
+        ],
+        [
+          "65000100015",
+          "65000100021",
+          0,
+          0
+        ],
+        [
+          "65000100015",
+          "65000100022",
+          0,
+          0
+        ],
+        [
+          "65000100015",
+          "65000100038",
+          0,
+          0
+        ],
+        [
+          "65000100015",
+          "65000100041",
+          0,
+          0
+        ],
+        [
+          "65000100016",
+          "65000100019",
+          0,
+          0
+        ],
+        [
+          "65000100016",
+          "65000100020",
+          0,
+          0
+        ],
+        [
+          "65000100016",
+          "65000100021",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000100018",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000100019",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000100039",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000150003",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000100018",
+          "65000100019",
+          0,
+          0
+        ],
+        [
+          "65000100019",
+          "65000100020",
+          0,
+          0
+        ],
+        [
+          "65000100019",
+          "65000100021",
+          0,
+          0
+        ],
+        [
+          "65000100019",
+          "65000100039",
+          0,
+          0
+        ],
+        [
+          "65000100019",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000100019",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100020",
+          "65000100021",
+          0,
+          0
+        ],
+        [
+          "65000100020",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100020",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100021",
+          "65000100022",
+          0,
+          0
+        ],
+        [
+          "65000100021",
+          "65000100026",
+          0,
+          0
+        ],
+        [
+          "65000100021",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100021",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100009",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100010",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100012",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100032",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100033",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100035",
+          0,
+          0
+        ],
+        [
+          "65000100008",
+          "65000100042",
+          0,
+          0
+        ],
+        [
+          "65000100009",
+          "65000100012",
+          0,
+          0
+        ],
+        [
+          "65000100009",
+          "65000100035",
+          0,
+          0
+        ],
+        [
+          "65000100010",
+          "65000100012",
+          0,
+          0
+        ],
+        [
+          "65000100011",
+          "65000100012",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100023",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100034",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100035",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100037",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100038",
+          0,
+          0
+        ],
+        [
+          "65000100012",
+          "65000100041",
+          0,
+          0
+        ],
+        [
+          "65000100011",
+          "65000100023",
+          0,
+          0
+        ],
+        [
+          "65000100022",
+          "65000100023",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100024",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100025",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100027",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100034",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100038",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100023",
+          "65000100041",
+          0,
+          0
+        ],
+        [
+          "65000100024",
+          "65000100025",
+          0,
+          0
+        ],
+        [
+          "65000100024",
+          "65000100026",
+          0,
+          0
+        ],
+        [
+          "65000100024",
+          "65000100027",
+          0,
+          0
+        ],
+        [
+          "65000100024",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100025",
+          "65000100026",
+          0,
+          0
+        ],
+        [
+          "65000100025",
+          "65000100027",
+          0,
+          0
+        ],
+        [
+          "65000100025",
+          "65000100028",
+          0,
+          0
+        ],
+        [
+          "65000100025",
+          "65000100029",
+          0,
+          0
+        ],
+        [
+          "65000100025",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100022",
+          "65000100026",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000100029",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000100030",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000100041",
+          0,
+          0
+        ],
+        [
+          "65000100026",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100011",
+          "65000100027",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100028",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100029",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100030",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100034",
+          0,
+          0
+        ],
+        [
+          "65000100027",
+          "65000100040",
+          0,
+          0
+        ],
+        [
+          "65000100028",
+          "65000100029",
+          0,
+          0
+        ],
+        [
+          "65000100028",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100029",
+          "65000100030",
+          0,
+          0
+        ],
+        [
+          "65000100029",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100029",
+          "65000100032",
+          0,
+          0
+        ],
+        [
+          "65000100029",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100030",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100030",
+          "65000100032",
+          0,
+          0
+        ],
+        [
+          "65000100030",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100010",
+          "65000100031",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000100032",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000100033",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000100034",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000100036",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000230002",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000230003",
+          0,
+          0
+        ],
+        [
+          "65000100031",
+          "65000230004",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000100033",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000100035",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000100036",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000100042",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000230003",
+          0,
+          0
+        ],
+        [
+          "65000100032",
+          "65000230004",
+          0,
+          0
+        ]
+      ],
+      "projectionSource": "reports/research-handoffs/20261222-2012-national/render-reference.py"
+    },
+    "ringOwnership": "Original TopoJSON exact polygon/ring paths rechecked; historical 2011 reference only; five split parents and nine new descendants held.",
+    "parentOldCodedReference": "assets/village-history/2011-01-01/10001-2008-stable-roster-reference.json",
+    "parentOldCodedReferenceSHA256": "be41e7c4a968dced6d30a5b992b5dd7f112a292161b13ec9359ec313e77733ed",
+    "subsetExactObjectCount": 28,
+    "selected28Polygons": 28,
+    "old28PathExactToPriorReference": 28
+  },
+  "unitCodes": {
+    "01:001:00:014:0709": "10001100001",
+    "01:001:00:014:0710": "10001100002",
+    "01:001:00:014:0711": "10001100003",
+    "01:001:00:014:0712": "10001100004",
+    "01:001:00:014:0713": "10001100005",
+    "01:001:00:014:0714": "10001100007",
+    "01:001:00:014:0715": "10001100006",
+    "01:001:00:014:0716": "10001100013",
+    "01:001:00:014:0717": "10001100014",
+    "01:001:00:014:0718": "10001100015",
+    "01:001:00:014:0719": "10001100016",
+    "01:001:00:014:0720": "10001100017",
+    "01:001:00:014:0722": "10001100019",
+    "01:001:00:014:0723": "10001100020",
+    "01:001:00:014:0724": "10001100021",
+    "01:001:00:014:0725": "10001100008",
+    "01:001:00:014:0726": "10001100009",
+    "01:001:00:014:0729": "10001100012",
+    "01:001:00:014:0731": "10001100023",
+    "01:001:00:014:0732": "10001100024",
+    "01:001:00:014:0733": "10001100025",
+    "01:001:00:014:0734": "10001100026",
+    "01:001:00:014:0735": "10001100027",
+    "01:001:00:014:0736": "10001100028",
+    "01:001:00:014:0737": "10001100029",
+    "01:001:00:014:0738": "10001100030",
+    "01:001:00:014:0739": "10001100031",
+    "01:001:00:014:0740": "10001100032"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:014:0709",
+      "name": "中和里",
+      "mapId": "10001100001",
+      "geoOriginalId": "65000100001",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          100
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          54
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          127
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          101
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 562,
+        "ballots_cast": 387,
+        "valid_votes": 382,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100001"
+    },
+    {
+      "id": "01:001:00:014:0710",
+      "name": "屯山里",
+      "mapId": "10001100002",
+      "geoOriginalId": "65000100002",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          46
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          82
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          330
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          181
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 972,
+        "ballots_cast": 646,
+        "valid_votes": 639,
+        "invalid_votes": 7
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100002"
+    },
+    {
+      "id": "01:001:00:014:0711",
+      "name": "賢孝里",
+      "mapId": "10001100003",
+      "geoOriginalId": "65000100003",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          61
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          94
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          354
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          375
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1338,
+        "ballots_cast": 893,
+        "valid_votes": 884,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100003"
+    },
+    {
+      "id": "01:001:00:014:0712",
+      "name": "興仁里",
+      "mapId": "10001100004",
+      "geoOriginalId": "65000100004",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          71
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          162
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          379
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          315
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1400,
+        "ballots_cast": 948,
+        "valid_votes": 927,
+        "invalid_votes": 21
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100004"
+    },
+    {
+      "id": "01:001:00:014:0713",
+      "name": "蕃薯里",
+      "mapId": "10001100005",
+      "geoOriginalId": "65000100005",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          30
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          90
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          196
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          206
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 812,
+        "ballots_cast": 527,
+        "valid_votes": 522,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100005"
+    },
+    {
+      "id": "01:001:00:014:0714",
+      "name": "忠山里",
+      "mapId": "10001100007",
+      "geoOriginalId": "65000100007",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          77
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          76
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          274
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          137
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 787,
+        "ballots_cast": 574,
+        "valid_votes": 564,
+        "invalid_votes": 10
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100007"
+    },
+    {
+      "id": "01:001:00:014:0715",
+      "name": "義山里",
+      "mapId": "10001100006",
+      "geoOriginalId": "65000100006",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          102
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          191
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          525
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          488
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2190,
+        "ballots_cast": 1333,
+        "valid_votes": 1306,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100006"
+    },
+    {
+      "id": "01:001:00:014:0716",
+      "name": "水源里",
+      "mapId": "10001100013",
+      "geoOriginalId": "65000100013",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          219
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          117
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          392
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          411
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1866,
+        "ballots_cast": 1179,
+        "valid_votes": 1139,
+        "invalid_votes": 40
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100013"
+    },
+    {
+      "id": "01:001:00:014:0717",
+      "name": "忠寮里",
+      "mapId": "10001100014",
+      "geoOriginalId": "65000100014",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          149
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          76
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          255
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          196
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 996,
+        "ballots_cast": 684,
+        "valid_votes": 676,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100014"
+    },
+    {
+      "id": "01:001:00:014:0718",
+      "name": "樹興里",
+      "mapId": "10001100015",
+      "geoOriginalId": "65000100015",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          84
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          56
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          222
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          142
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 793,
+        "ballots_cast": 514,
+        "valid_votes": 504,
+        "invalid_votes": 10
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100015"
+    },
+    {
+      "id": "01:001:00:014:0719",
+      "name": "坪頂里",
+      "mapId": "10001100016",
+      "geoOriginalId": "65000100016",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          121
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          97
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          193
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          217
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1091,
+        "ballots_cast": 657,
+        "valid_votes": 628,
+        "invalid_votes": 29
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100016"
+    },
+    {
+      "id": "01:001:00:014:0720",
+      "name": "福德里",
+      "mapId": "10001100017",
+      "geoOriginalId": "65000100017",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          331
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          271
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          635
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          1601
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4790,
+        "ballots_cast": 2928,
+        "valid_votes": 2838,
+        "invalid_votes": 90
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100017"
+    },
+    {
+      "id": "01:001:00:014:0722",
+      "name": "民生里",
+      "mapId": "10001100019",
+      "geoOriginalId": "65000100019",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          636
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          220
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          632
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          1057
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4290,
+        "ballots_cast": 2596,
+        "valid_votes": 2545,
+        "invalid_votes": 51
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100019"
+    },
+    {
+      "id": "01:001:00:014:0723",
+      "name": "八勢里",
+      "mapId": "10001100020",
+      "geoOriginalId": "65000100020",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          200
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          167
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          342
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          654
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2365,
+        "ballots_cast": 1390,
+        "valid_votes": 1363,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100020"
+    },
+    {
+      "id": "01:001:00:014:0724",
+      "name": "竿蓁里",
+      "mapId": "10001100021",
+      "geoOriginalId": "65000100021",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          415
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          166
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          453
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          1018
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3663,
+        "ballots_cast": 2104,
+        "valid_votes": 2052,
+        "invalid_votes": 52
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100021"
+    },
+    {
+      "id": "01:001:00:014:0725",
+      "name": "崁頂里",
+      "mapId": "10001100008",
+      "geoOriginalId": "65000100008",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          86
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          110
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          263
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          433
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1341,
+        "ballots_cast": 901,
+        "valid_votes": 892,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100008"
+    },
+    {
+      "id": "01:001:00:014:0726",
+      "name": "埤島里",
+      "mapId": "10001100009",
+      "geoOriginalId": "65000100009",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          50
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          88
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          255
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          281
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1071,
+        "ballots_cast": 687,
+        "valid_votes": 674,
+        "invalid_votes": 13
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100009"
+    },
+    {
+      "id": "01:001:00:014:0729",
+      "name": "北投里",
+      "mapId": "10001100012",
+      "geoOriginalId": "65000100012",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          86
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          152
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          377
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          471
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1703,
+        "ballots_cast": 1109,
+        "valid_votes": 1086,
+        "invalid_votes": 23
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100012"
+    },
+    {
+      "id": "01:001:00:014:0731",
+      "name": "中興里",
+      "mapId": "10001100023",
+      "geoOriginalId": "65000100023",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          190
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          396
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          689
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          1027
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3597,
+        "ballots_cast": 2332,
+        "valid_votes": 2302,
+        "invalid_votes": 30
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100023"
+    },
+    {
+      "id": "01:001:00:014:0732",
+      "name": "長庚里",
+      "mapId": "10001100024",
+      "geoOriginalId": "65000100024",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          115
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          86
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          284
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          432
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1463,
+        "ballots_cast": 942,
+        "valid_votes": 917,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100024"
+    },
+    {
+      "id": "01:001:00:014:0733",
+      "name": "清文里",
+      "mapId": "10001100025",
+      "geoOriginalId": "65000100025",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          57
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          117
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          207
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          288
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1004,
+        "ballots_cast": 684,
+        "valid_votes": 669,
+        "invalid_votes": 15
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100025"
+    },
+    {
+      "id": "01:001:00:014:0734",
+      "name": "草東里",
+      "mapId": "10001100026",
+      "geoOriginalId": "65000100026",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          67
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          124
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          166
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          217
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 784,
+        "ballots_cast": 582,
+        "valid_votes": 574,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100026"
+    },
+    {
+      "id": "01:001:00:014:0735",
+      "name": "協元里",
+      "mapId": "10001100027",
+      "geoOriginalId": "65000100027",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          100
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          137
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          265
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          366
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1356,
+        "ballots_cast": 888,
+        "valid_votes": 868,
+        "invalid_votes": 20
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100027"
+    },
+    {
+      "id": "01:001:00:014:0736",
+      "name": "永吉里",
+      "mapId": "10001100028",
+      "geoOriginalId": "65000100028",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          43
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          146
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          122
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          206
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 740,
+        "ballots_cast": 532,
+        "valid_votes": 517,
+        "invalid_votes": 15
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100028"
+    },
+    {
+      "id": "01:001:00:014:0737",
+      "name": "民安里",
+      "mapId": "10001100029",
+      "geoOriginalId": "65000100029",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          53
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          140
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          143
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          170
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 737,
+        "ballots_cast": 518,
+        "valid_votes": 506,
+        "invalid_votes": 12
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100029"
+    },
+    {
+      "id": "01:001:00:014:0738",
+      "name": "新生里",
+      "mapId": "10001100030",
+      "geoOriginalId": "65000100030",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          16
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          101
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          66
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          119
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 685,
+        "ballots_cast": 306,
+        "valid_votes": 302,
+        "invalid_votes": 4
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100030"
+    },
+    {
+      "id": "01:001:00:014:0739",
+      "name": "文化里",
+      "mapId": "10001100031",
+      "geoOriginalId": "65000100031",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          77
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          119
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          243
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          536
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1565,
+        "ballots_cast": 985,
+        "valid_votes": 975,
+        "invalid_votes": 10
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100031"
+    },
+    {
+      "id": "01:001:00:014:0740",
+      "name": "油車里",
+      "mapId": "10001100032",
+      "geoOriginalId": "65000100032",
+      "votes": [
+        [
+          "2005-township:台北县:regional:淡水镇:1",
+          113
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:2",
+          709
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:3",
+          597
+        ],
+        [
+          "2005-township:台北县:regional:淡水镇:4",
+          1136
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3913,
+        "ballots_cast": 2601,
+        "valid_votes": 2555,
+        "invalid_votes": 46
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001100032"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:014:0721",
+      "name": "竹圍里",
+      "reason": "official 2009-06-01 split; no election-day geometry"
+    },
+    {
+      "id": "01:001:00:014:0727",
+      "name": "水碓里",
+      "reason": "official 2009-06-01 split; no election-day geometry"
+    },
+    {
+      "id": "01:001:00:014:0728",
+      "name": "新興里",
+      "reason": "official 2009-06-01 split; no election-day geometry"
+    },
+    {
+      "id": "01:001:00:014:0730",
+      "name": "鄧公里",
+      "reason": "official 2009-06-01 split; no election-day geometry"
+    },
+    {
+      "id": "01:001:00:014:0741",
+      "name": "沙崙里",
+      "reason": "official 2010-03-01 split; no election-day geometry"
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 33,
+    "originalVoteCells": 132,
+    "originalStatsFields": 132,
+    "parentStats": [
+      94492,
+      59532,
+      58420,
+      1112
+    ],
+    "sumRawCandidateVotes": [
+      6831,
+      7454,
+      17146,
+      26989
+    ],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "proposedHistoricalReferences": 28,
+    "originalValuesCheckedInNewReferences": 112,
+    "originalStatsCheckedInNewReferences": 112,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      889,
+      0,
+      0
+    ],
+    "expectedRuntimeAfter": [
+      917,
+      0,
+      0
+    ],
+    "priorFullyUnmappedNotLocator": true,
+    "priorTotalOriginalUnits": 1014,
+    "priorFullyUnmapped": 125,
+    "expectedFullyUnmappedAfter": 97,
+    "newRenderedHistoricalReferencePaths": 28
+  },
+  "oldRuntime": {
+    "matched": 889,
+    "groups": 0,
+    "locations": 0
+  },
+  "expectedRuntime": {
+    "matched": 917,
+    "groups": 0,
+    "locations": 0
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected28ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact28": true,
+    "december2005Exact28": true,
+    "march2006Exact28": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "selectedSameNamesAndOldNewCodes": 28
+  },
+  "officialSplitEvidence": {
+    "geographicGazette": {
+      "url": "https://www.tamsui.ntpc.gov.tw/userfiles/3120400/files/%E5%9C%B0%E7%90%86%E5%BF%97.pdf",
+      "sha256": "b1f8b3cfa85bf39861471b9938487ff2c15c607fa6ef0479a48f8a7ca939451f",
+      "bytes": 8465110,
+      "printedPages": "123–128",
+      "figure": "2-1-7 (PDF page 7, printed 127)",
+      "mapHeading": "淡水鎮里界 (1982-2008)",
+      "mapRasterDimensions": [
+        576,
+        611
+      ],
+      "mapScale": "0–2 km; inset 0–500 m",
+      "historicalPolygonNotMachineReadable": true,
+      "notTracedOrUsedAsGeometry": true
+    },
+    "politicalGazette": {
+      "url": "https://www.tamsui.ntpc.gov.tw/userfiles/3120400/files/%E6%94%BF%E4%BA%8B%E5%BF%97.pdf",
+      "sha256": "919f4356960d50edc47779aacf22074fa5973b15cfa6e78cf9a5a867db740c94",
+      "bytes": 4405279,
+      "pdfPage55": "33-village roster unchanged until 2009"
+    },
+    "splitParents": [
+      "新興里",
+      "水碓里",
+      "鄧公里",
+      "竹圍里",
+      "沙崙里"
+    ],
+    "lineage": [
+      {
+        "effectiveDate": "2009-06-01",
+        "ministryApproved": "2009-03-20",
+        "parent": "新興里",
+        "descendants": [
+          "新興里",
+          "新民里",
+          "新春里",
+          "新義里"
+        ]
+      },
+      {
+        "effectiveDate": "2009-06-01",
+        "parent": "水碓里",
+        "descendants": [
+          "水碓里",
+          "正德里",
+          "北新里"
+        ]
+      },
+      {
+        "effectiveDate": "2009-06-01",
+        "parent": "鄧公里",
+        "descendants": [
+          "鄧公里",
+          "幸福里",
+          "學府里"
+        ]
+      },
+      {
+        "effectiveDate": "2009-06-01",
+        "parent": "竹圍里",
+        "descendants": [
+          "竹圍里",
+          "民權里"
+        ]
+      },
+      {
+        "effectiveDate": "2010-03-01",
+        "parent": "沙崙里",
+        "descendants": [
+          "沙崙里",
+          "大庄里"
+        ]
+      }
+    ],
+    "newDescendantsExcluded": [
+      "新民里",
+      "新春里",
+      "新義里",
+      "正德里",
+      "北新里",
+      "幸福里",
+      "學府里",
+      "民權里",
+      "大庄里"
+    ],
+    "fiveParentsAndNineDescendantsHeld": true,
+    "noLegalGeometryOrVoteSplitClaim": true
+  }
+}
