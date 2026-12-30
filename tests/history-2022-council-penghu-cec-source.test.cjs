@@ -17,10 +17,10 @@ test('scope fails closed on original glyph, claimant, PDF pin, official name, wi
 test('actual coverage options requests Penghu independent proof',async()=>{const calls=[];const o=await H.prepareOptions(s,'council',{evidence:e,fetcher:async url=>{calls.push(url);return url===pth?{ok:true,json:async()=>p}:{ok:false}}});A.ok(calls.includes(pth));A.equal(selected(o.evidence)[0].sourceVerified,true);});
 
 test('Penghu scope requests new coverage cache only and entrypoints retain older metadata chain',async()=>{
- const L=require(path.join(root,'history-loader.js')),tag='-council2022-penghu-cec-source-v1-east2024-legislative-source-v1',seen=[],pre=[];
+ const L=require(path.join(root,'history-loader.js')),tag='-council2022-penghu-cec-source-v1-east2024-legislative-source-v1-central2024-legislative-source-v1',seen=[],pre=[];
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}};
  const names=['history-coverage.js','history-local.js','history-2022.js','history-villages.js'];L.domScriptPreloader(doc)(names);for(const k of names)await L.domScriptLoader(doc)(k);
  A.deepEqual(seen,pre);A.equal(seen.filter(x=>x.includes(tag)).length,1);A.ok(seen[0].endsWith('-council2022-three-cec-source-v1'+tag));
- for(const p of ['index.html','map-v60.html']){const html=fs.readFileSync(path.join(root,p),'utf8');A.ok(html.includes('-council2022-three-cec-source-v1'+tag+'-yonghe2005-township61-v1"'));const bytes=fs.readFileSync(path.join(root,'history-loader.js'));const sha=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');A.ok(html.includes('history-loader.js?v=loader-'+sha+'"'));}
+ for(const p of ['index.html','map-v60.html']){const html=fs.readFileSync(path.join(root,p),'utf8');A.ok(html.includes('-council2022-three-cec-source-v1'+tag+'-yonghe2005-township61-v1-shulin2005-township41-v1"'));const bytes=fs.readFileSync(path.join(root,'history-loader.js'));const sha=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');A.ok(html.includes('history-loader.js?v=loader-'+sha+'"'));}
  A.deepEqual(fs.readFileSync(path.join(root,'index.html')),fs.readFileSync(path.join(root,'map-v60.html')));
 });
