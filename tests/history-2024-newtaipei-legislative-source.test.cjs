@@ -32,7 +32,7 @@ test('four split-town actual official parts are independent and aggregated to fo
 
 
 test('New Taipei source strictly revises coverage only while prior actual map and local revisions remain isolated',async()=>{
- const L=require(path.join(root,'history-loader.js')),tag='-newtaipei2024-split-legislative-source-v1',seen=[],pre=[],crypto=require('node:crypto');
+ const L=require(path.join(root,'history-loader.js')),tag='-newtaipei2024-split-legislative-source-v1-tainan2024-source-personal-name-audit-v1',seen=[],pre=[],crypto=require('node:crypto');
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{seen.push(n.src);n.onload()}}},names=['history-coverage.js','history-local.js','history-village-core.js','history-villages.js','history-2022.js'];
  L.domScriptPreloader(doc)(names);for(const f of names)await L.domScriptLoader(doc)(f);
  A.deepEqual(seen,pre);A.equal(seen.filter(x=>x.includes(tag)).length,1);A.ok(seen[0].endsWith('-kaohsiung2024-split-legislative-source-v1'+tag));
