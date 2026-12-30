@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "status": "actual previously published two Pingtung winner notices only",
+  "actualPublishedMain": "05b751d1d092287c28668bae61d03b3104c94f9f",
+  "number": 595,
+  "head": "0abc9f8ea227311e08566d7415e6d73f9e80a92f",
+  "originalGithubState": "closed",
+  "originalMergedAt": null,
+  "originalPRFilesExact": [
+    [
+      "reports/research-handoffs/2020-pingtung-township-kanding-precincts.md",
+      "6ef4e052afa749ac5cc89697b4a84389d927f57a"
+    ],
+    [
+      "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
+      "98ae18c26e3ced37a28e2e166a3addfaaf505f84"
+    ],
+    [
+      "sources/history-expansion/research/verify-2020-pingtung-township-kanding-precincts.py",
+      "024d714fbd663eb150a6d7f4e09bd71ee7a426ec"
+    ]
+  ],
+  "actualFormalMirrorExactlyEqual": true,
+  "actualPublicExactBlobs": {
+    "asset": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+    "gazette": "3ad7652b87df9e77390761d8c44297d50275686e",
+    "core": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+    "ui": "aefa42414885910efdadca5fceb248dee623e381",
+    "loader": "29a1926a6a974c7664ced7d7396392a472539e3c",
+    "index": "8c9b01e42b19125821fc47975721deb16b3cd8ed"
+  },
+  "rows": [
+    {
+      "id": "by:township:2020-01-18:屏东县:來義鄉",
+      "originalResearchRow": {
+        "contestId": "by:township:2020-01-18:屏东县:來義鄉",
+        "date": "2020-01-24",
+        "documentNumber": "屏選一字第10931500671號",
+        "name": "莊景星",
+        "gender": "男",
+        "party_recommendation": "無",
+        "votes": 2070,
+        "url": "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf",
+        "file": "20ae4e14-9ffc-4e9c-adba-9282b114891e",
+        "sha256": "bf4df3da28084adfbd6c8fcb0486433781f943acc6c567c1374cf1384c6cf082",
+        "page": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2020-01-24",
+        "documentNumber": "屏選一字第10931500671號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf#page=1",
+        "sourceSha256": "bf4df3da28084adfbd6c8fcb0486433781f943acc6c567c1374cf1384c6cf082",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "莊景星",
+          "gender": "男",
+          "party_recommendation": "無",
+          "votes": 2070
+        },
+        "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+        "researchPR": 595,
+        "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf#page=1",
+          "sha256": "bf4df3da28084adfbd6c8fcb0486433781f943acc6c567c1374cf1384c6cf082",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json",
+          "notes": "重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。"
+        }
+      },
+      "actualWinner": {
+        "number": 1,
+        "name": "莊景星",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 2070,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf#page=1",
+        "sha256": "bf4df3da28084adfbd6c8fcb0486433781f943acc6c567c1374cf1384c6cf082",
+        "http": 200,
+        "bytes": 57667,
+        "page": 1,
+        "sameOriginalStoredBytes": true,
+        "previousVisualDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-eight-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": true,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2020?nature=by-election",
+        "selectedContestId": "by:township:2020-01-18:屏东县:來義鄉",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf#page=1"
+        },
+        "winnerShare": "51.83%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T11:07Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:township:2020-01-18:屏东县:來義鄉#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。 2026-12-24独立原图复验：重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/20ae4e14-9ffc-4e9c-adba-9282b114891e.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 595,
+          "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:township:2020-01-18:屏东县:來義鄉",
+        "office": "township",
+        "year": 2020,
+        "date": "2020-01-18",
+        "county": "屏东县",
+        "district": "來義鄉",
+        "ballot": "regional",
+        "state": "missing",
+        "expectedVillages": null,
+        "fields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ]
+      }
+    },
+    {
+      "id": "by:township:2020-08-22:屏东县:恆春鎮",
+      "originalResearchRow": {
+        "contestId": "by:township:2020-08-22:屏东县:恆春鎮",
+        "date": "2020-08-26",
+        "documentNumber": "屏選一字第10931502411號",
+        "name": "陳文弘",
+        "gender": "男",
+        "party_recommendation": "民主進步黨",
+        "votes": 4816,
+        "url": "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf",
+        "file": "5af04c31-9503-4cb8-bbfe-b14b57d24287",
+        "sha256": "50074aec8c0a1d945cb099badb06be3b251ecb992b9ba55e78949273bdad939d",
+        "page": 1
+      },
+      "formalWinnerNotice": {
+        "date": "2020-08-26",
+        "documentNumber": "屏選一字第10931502411號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf#page=1",
+        "sourceSha256": "50074aec8c0a1d945cb099badb06be3b251ecb992b9ba55e78949273bdad939d",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "陳文弘",
+          "gender": "男",
+          "party_recommendation": "民主進步黨",
+          "votes": 4816
+        },
+        "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+        "researchPR": 595,
+        "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
+        "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf#page=1",
+          "sha256": "50074aec8c0a1d945cb099badb06be3b251ecb992b9ba55e78949273bdad939d",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json",
+          "notes": "重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。"
+        }
+      },
+      "actualWinner": {
+        "number": 2,
+        "name": "陳文弘",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 4816,
+        "elected": true,
+        "incumbent": false
+      },
+      "officialRefetch": {
+        "source": "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf#page=1",
+        "sha256": "50074aec8c0a1d945cb099badb06be3b251ecb992b9ba55e78949273bdad939d",
+        "http": 200,
+        "bytes": 57348,
+        "page": 1,
+        "sameOriginalStoredBytes": true,
+        "previousVisualDate": "2026-12-24",
+        "previousVisualEvidence": "reports/research-handoffs/20261224-eight-notices-replay.json",
+        "previousVisualBytesMatch": true,
+        "freshTextPage1": true,
+        "freshVisual": false
+      },
+      "actualUi": {
+        "route": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2020?nature=by-election",
+        "selectedContestId": "by:township:2020-08-22:屏东县:恆春鎮",
+        "visibleNotice": {
+          "label": "当选公告",
+          "href": "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf#page=1"
+        },
+        "winnerShare": "41.23%",
+        "actualBrowserVerifiedBy": "independent acceptance worker, 2026-12-30T11:07Z"
+      },
+      "inactiveResolvedWinnerTask": {
+        "taskId": "by:township:2020-08-22:屏东县:恆春鎮#winner-announcement",
+        "research": {
+          "date": "2026-12-24",
+          "state": "resolved",
+          "findings": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。 2026-12-24独立原图复验：重新下载官方原件，SHA256匹配留档；逐项目验公告日期、文号、当选姓名、性别、推荐原印及得票。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/5af04c31-9503-4cb8-bbfe-b14b57d24287.pdf#page=1"
+          ],
+          "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
+          "researchPR": 595,
+          "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
+          "independentEvidenceReport": "reports/research-handoffs/20261224-eight-notices-replay.json"
+        },
+        "state": "not_in_current_audit_needs_acceptance"
+      },
+      "remainingVillageTask": {
+        "id": "village:by:township:2020-08-22:屏东县:恆春鎮",
+        "office": "township",
+        "year": 2020,
+        "date": "2020-08-22",
+        "county": "屏东县",
+        "district": "恆春鎮",
+        "ballot": "regional",
+        "state": "partial",
+        "expectedVillages": null,
+        "verifiedVillageReturns": {
+          "file": "assets/historical-by-election-returns/2020-08-22-hengchun-village-results.json",
+          "units": 17,
+          "voteCells": 85,
+          "statisticsFields": 68,
+          "grain": "official_whole_village",
+          "mapRenderable": false,
+          "fields": [
+            "original_returns",
+            "statistics"
+          ]
+        },
+        "verifiedActualScope": {
+          "file": "reports/research-handoffs/20261221-hengchun-2020-whole-village-proof.json",
+          "scope": "official_whole_village_and_disjoint_neighborhood_ranges",
+          "fields": [
+            "actual_scope",
+            "mapping"
+          ],
+          "mapRenderable": false
+        },
+        "fields": [
+          "election_date_roster",
+          "boundary"
+        ]
+      }
+    }
+  ],
+  "additionalInactivePendingPrecinct": {
+    "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#precinct-provenance",
+    "research": {
+      "date": "2026-12-10",
+      "state": "pending",
+      "findings": "逐所研究转录复算与现库总票一致；原图待复核。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/c5a21ac6-0516-4521-aba1-592858c39f33.pdf"
+      ],
+      "acceptance": "保留证据；不重复计入乡级结果。",
+      "researchPR": 595,
+      "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json"
+    },
+    "state": "not_in_current_audit_needs_acceptance"
+  },
+  "additionalVillageRemaining": {
+    "id": "village:by:township:2020-07-11:屏东县:崁頂鄉",
+    "office": "township",
+    "year": 2020,
+    "date": "2020-07-11",
+    "county": "屏东县",
+    "district": "崁頂鄉",
+    "ballot": "regional",
+    "state": "partial",
+    "expectedVillages": null,
+    "verifiedVillageReturns": {
+      "file": "assets/historical-by-election-returns/2020-07-11-kanding-village-results.json",
+      "units": 8,
+      "voteCells": 24,
+      "statisticsFields": 32,
+      "grain": "official_whole_village",
+      "mapRenderable": false,
+      "fields": [
+        "original_returns",
+        "statistics"
+      ]
+    },
+    "verifiedActualScope": {
+      "file": "reports/research-handoffs/20261221-kanding-2020-whole-village-proof.json",
+      "scope": "official_whole_village_and_disjoint_neighborhood_ranges",
+      "fields": [
+        "actual_scope",
+        "mapping"
+      ],
+      "mapRenderable": false
+    },
+    "fields": [
+      "election_date_roster",
+      "boundary"
+    ]
+  },
+  "scopeExclusions": [
+    "Only two already-visible Laiyi/Hengchun winner notices credited. Kanding precinct provenance remains inactive pending; no adoption claim merely from original PR research or prior village returns.",
+    "Laiyi six actual village fields remain missing; Hengchun and Kanding roster and boundary remain partial. All three real village holds retained.",
+    "No new formal fields, vote/seat/statistics/maps, legal boundary, closure or freeze. #597 separate scope not counted."
+  ],
+  "netNewFormalFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
