@@ -22,5 +22,5 @@ test('2003 Kinhu contemporary notice evidence does not claim an exact date or cu
  const ui=fs.readFileSync(path.join(root,'history-by-election-ui.js'),'utf8'),loader=fs.readFileSync(path.join(root,'history-loader.js'),'utf8');
  a.ok(ui.includes('const announcement=core.winnerAnnouncementLink(c);if(announcement)source.append'));
  a.match(loader,/assets\/history-by-elections\.json\?v=[^']+kinhu2003-notice-report-v1/);
- for(const f of ['index.html','map-v60.html'])a.match(fs.readFileSync(path.join(root,f),'utf8'),/history-loader\.js\?v=[^"']+kinhu2003-notice-report-v1/);
+ for(const f of ['index.html','map-v60.html'])a.match(fs.readFileSync(path.join(root,f),'utf8'),/data-history-loader-version-chain="[^"']+kinhu2003-notice-report-v1/);
 });

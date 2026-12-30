@@ -28,6 +28,6 @@ test('选前公告源数据保持可复核，现有公开 UI 读取同一乡镇�
  const read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8'),ui=read('history-by-election-ui.js'),loader=read('history-loader.js');
  assert.ok(ui.includes("if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));"));
  assert.match(loader,/assets\/history-by-elections\.json\?v=[^']*nanzhuang2020-station-notice-v1/);
- const get=p=>read(p).match(/history-loader\.js\?v=([^"]+)"/)[1];
+ const get=p=>read(p).match(/data-history-loader-version-chain="([^"]+)"/)[1];
  assert.ok(get('index.html').includes('nanzhuang2020-station-notice-v1'));assert.equal(get('index.html'),get('map-v60.html'));
 });
