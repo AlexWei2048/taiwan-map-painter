@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "5ad1c2b16c414bb0e5219ec433440accd46f048d",
+  "revision": "c76254125699e98770a37fee3b032271f151af77",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5330,
+  "taskCount": 5327,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3606,
+    "P3": 3603,
     "P4": 734
   },
   "byYear": {
@@ -37,14 +37,14 @@
     "2016": 91,
     "2018": 183,
     "2020": 90,
-    "2022": 161,
+    "2022": 158,
     "2024": 84,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1121,
     "provincial-council": 291,
-    "council": 1690,
+    "council": 1687,
     "township": 816,
     "national-assembly": 457,
     "mayor": 626,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1022,
-    "unverified": 4021,
+    "unverified": 4018,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -108704,30 +108704,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5b128a8d6c6efc42243447c2",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5d9754cc3f8178be8c567d3d",
       "year": 2022,
       "office": "council",
@@ -108782,30 +108758,6 @@
       "electorate": "",
       "level": "county",
       "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6181929c9eedb1b0ebdc5681",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -109194,30 +109146,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ad3cb71826bdae5ddd06ad0c",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

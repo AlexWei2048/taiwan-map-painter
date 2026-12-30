@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "scope": "Three historical prior-adoption narrow receipts; not new formal values",
+  "preparedParent": "802dc9a019ea1912c46e934beda79d8309aba2a1",
+  "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+  "proofPath": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 590,
+      "head": "a682da3ffd34039abdce6ee08786f2e8ffedc9cb",
+      "taskKeys": [
+        "village:by:council:2016-01-16:台东县:12"
+      ],
+      "remaining": [
+        "village:by:council:2016-01-16:台东县:12"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/2016-01-16-taitung-council-d12-winner-notice.md",
+          "blob": "d51856db6e6c783007fb257490a88705fedcb205",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2016-01-16-taitung-council-d12-winner-notice.json",
+          "blob": "6f341d8a3e07652d4033d21e8e4dd91558b2f96d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2016-01-16-taitung-council-d12-winner-notice.py",
+          "blob": "f672d1e76e9afb8bbecc5e8459eb1f92091de60e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "scope": "Actual 1 public direct original notice link(s) and mirror/candidate rendering; exact fresh official source replay.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:council:2016-01-16:台东县:12",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/b0c5dcb3-7f07-4582-906b-de2f4a4d066c.pdf#page=1"
+            }
+          ]
+        ],
+        "actualExistingFields": 1
+      },
+      "exclusions": [
+        "No new votes or township maps; current proper winner774 and totals unchanged.",
+        "All actual village tasks retain correct keys, no task delta, closure or freeze."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 589,
+      "head": "25502cb0e2f34280689883dba08ef9ba6b125609",
+      "taskKeys": [
+        "village:by:township:2011-04-09:屏东县:枋山鄉",
+        "village:by:township:2011-01-15:屏东县:三地門鄉"
+      ],
+      "remaining": [
+        "village:by:township:2011-04-09:屏东县:枋山鄉",
+        "village:by:township:2011-01-15:屏东县:三地門鄉"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/2011-pingtung-township-winner-notice-originals.md",
+          "blob": "78acb461fdcc5010cd3838de33dc2e3dbd1265f8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-pingtung-township-winner-notice-originals.json",
+          "blob": "42b8d10da39a1f6759fcb2c0e1a252a48bf3aea3",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2011-pingtung-township-winner-notice-originals.py",
+          "blob": "081b71a485a2e1933a171846958dc5e52e32e623",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "scope": "Actual 2 public direct original notice link(s) and mirror/candidate rendering; exact fresh official source replay.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2011-01-15:屏东县:三地門鄉",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=454"
+            }
+          ],
+          [
+            "by:township:2011-04-09:屏东县:枋山鄉",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=469"
+            }
+          ]
+        ],
+        "actualExistingFields": 2
+      },
+      "exclusions": [
+        "Fangshan notice printed blank nomination, separate official roster prints 無, canonical never overwritten. No new votes or village mapping.",
+        "All actual village tasks retain correct keys, no task delta, closure or freeze."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 593,
+      "head": "5389fc8d34438832878f697982e77061eef4d4eb",
+      "taskKeys": [
+        "village:by:council:2024-06-01:新竹县:7",
+        "village:by:council:2024-06-01:台东县:16",
+        "village:by:township:2023-10-21:桃園市:復興區",
+        "village:by:township:2023-08-05:彰化县:北斗鎮",
+        "village:by:township:2023-06-18:花蓮县:富里鄉"
+      ],
+      "remaining": [
+        "village:by:council:2024-06-01:新竹县:7",
+        "village:by:council:2024-06-01:台东县:16",
+        "village:by:township:2023-10-21:桃園市:復興區",
+        "village:by:township:2023-08-05:彰化县:北斗鎮",
+        "village:by:township:2023-06-18:花蓮县:富里鄉"
+      ],
+      "scope": "actual prior adoption only, no new formal data",
+      "dependencies": [
+        {
+          "path": "reports/research-handoffs/2023-2024-five-byelection-proclamations.md",
+          "blob": "23aea81382491bcdbd660521f46859c425478973",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2023-2024-five-byelection-proclamations.json",
+          "blob": "d7e4ea823e50e295eaee37f88c2733494bdf8c23",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2023-2024-five-byelection-proclamations.py",
+          "blob": "53956ce8d79ca204e1caf1f3da051965ac172249",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "scope": "Three actual township direct notices confirmed; 2 inaccessible gazette council links excluded until direct repair is published.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2023-10-21:桃園市:復興區",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/b5249f6a-3a74-4799-ae10-bc30030e39ea.pdf#page=1"
+            }
+          ],
+          [
+            "by:township:2023-08-05:彰化县:北斗鎮",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/b3689646-a38e-475e-9164-0d21115a9fde.pdf#page=1"
+            }
+          ],
+          [
+            "by:township:2023-06-18:花蓮县:富里鄉",
+            "winnerAnnouncement",
+            {
+              "label": "当选公告",
+              "source": "https://web.cec.gov.tw/api/file/15d42528-0e68-4cb7-b155-3f821a72d6d2.pdf#page=1"
+            }
+          ]
+        ],
+        "actualExistingFields": 3
+      },
+      "exclusions": [
+        "Two remaining council official-gazette PDF links HTTP403; direct-source repair separate detached candidate not counted until actual online.",
+        "All actual village tasks retain correct keys, no task delta, closure or freeze."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

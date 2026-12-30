@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "status": "PROVISIONAL_POST_1448_CANDIDATE_FILE_COMPATIBILITY_PENDING_ACTUAL_RELEASE",
+  "candidateBase": "d4d811b7850a7b891fa73822f28061cf2c4fd603",
+  "candidateTree": "40af3af0d19934519c5021a854714a81684716de",
+  "priorActualPublishedMain": "1b82868ccdce318b17f589b9871136b90220c200",
+  "originalProof": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+  "originalDelta": "reports/research-handoffs/20261230-closed589-590-593-narrow-receipt-delta.json",
+  "priorReceiptCount": 412,
+  "newScopes": [
+    589,
+    590,
+    593
+  ],
+  "alreadyPresent": false,
+  "priorActualLinks": [
+    {
+      "id": "by:council:2016-01-16:台东县:12",
+      "actualSource": "https://web.cec.gov.tw/api/file/b0c5dcb3-7f07-4582-906b-de2f4a4d066c.pdf#page=1",
+      "expected": "https://web.cec.gov.tw/api/file/b0c5dcb3-7f07-4582-906b-de2f4a4d066c.pdf#page=1",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/b0c5dcb3-7f07-4582-906b-de2f4a4d066c.pdf#page=1",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    },
+    {
+      "id": "by:township:2011-01-15:屏东县:三地門鄉",
+      "actualSource": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=454",
+      "expected": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=454",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=454",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    },
+    {
+      "id": "by:township:2011-04-09:屏东县:枋山鄉",
+      "actualSource": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=469",
+      "expected": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=469",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=469",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    },
+    {
+      "id": "by:township:2023-10-21:桃園市:復興區",
+      "actualSource": "https://web.cec.gov.tw/api/file/b5249f6a-3a74-4799-ae10-bc30030e39ea.pdf#page=1",
+      "expected": "https://web.cec.gov.tw/api/file/b5249f6a-3a74-4799-ae10-bc30030e39ea.pdf#page=1",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/b5249f6a-3a74-4799-ae10-bc30030e39ea.pdf#page=1",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    },
+    {
+      "id": "by:township:2023-08-05:彰化县:北斗鎮",
+      "actualSource": "https://web.cec.gov.tw/api/file/b3689646-a38e-475e-9164-0d21115a9fde.pdf#page=1",
+      "expected": "https://web.cec.gov.tw/api/file/b3689646-a38e-475e-9164-0d21115a9fde.pdf#page=1",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/b3689646-a38e-475e-9164-0d21115a9fde.pdf#page=1",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    },
+    {
+      "id": "by:township:2023-06-18:花蓮县:富里鄉",
+      "actualSource": "https://web.cec.gov.tw/api/file/15d42528-0e68-4cb7-b155-3f821a72d6d2.pdf#page=1",
+      "expected": "https://web.cec.gov.tw/api/file/15d42528-0e68-4cb7-b155-3f821a72d6d2.pdf#page=1",
+      "mirrorSource": "https://web.cec.gov.tw/api/file/15d42528-0e68-4cb7-b155-3f821a72d6d2.pdf#page=1",
+      "match": true,
+      "fullWinnerNoticeEqual": true
+    }
+  ],
+  "allEightRemainingKeysActive": [
+    {
+      "id": "village:by:council:2016-01-16:台东县:12",
+      "state": "missing"
+    },
+    {
+      "id": "village:by:township:2011-04-09:屏东县:枋山鄉",
+      "state": "missing"
+    },
+    {
+      "id": "village:by:township:2011-01-15:屏东县:三地門鄉",
+      "state": "missing"
+    },
+    {
+      "id": "village:by:council:2024-06-01:新竹县:7",
+      "state": "partial"
+    },
+    {
+      "id": "village:by:council:2024-06-01:台东县:16",
+      "state": "partial"
+    },
+    {
+      "id": "village:by:township:2023-10-21:桃園市:復興區",
+      "state": "partial"
+    },
+    {
+      "id": "village:by:township:2023-08-05:彰化县:北斗鎮",
+      "state": "partial"
+    },
+    {
+      "id": "village:by:township:2023-06-18:花蓮县:富里鄉",
+      "state": "partial"
+    }
+  ],
+  "dependencyPins": {
+    "589": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+        "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+        "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+        "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66",
+        "actual": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+        "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+        "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/research-handoffs/2011-pingtung-township-winner-notice-originals.md",
+        "blob": "78acb461fdcc5010cd3838de33dc2e3dbd1265f8",
+        "kind": "evidence",
+        "actual": "78acb461fdcc5010cd3838de33dc2e3dbd1265f8"
+      },
+      {
+        "path": "sources/history-expansion/research/2011-pingtung-township-winner-notice-originals.json",
+        "blob": "42b8d10da39a1f6759fcb2c0e1a252a48bf3aea3",
+        "kind": "evidence",
+        "actual": "42b8d10da39a1f6759fcb2c0e1a252a48bf3aea3"
+      },
+      {
+        "path": "sources/history-expansion/research/verify-2011-pingtung-township-winner-notice-originals.py",
+        "blob": "081b71a485a2e1933a171846958dc5e52e32e623",
+        "kind": "evidence",
+        "actual": "081b71a485a2e1933a171846958dc5e52e32e623"
+      },
+      {
+        "path": "sources/history-by-election-gazette-returns.json",
+        "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+        "kind": "evidence",
+        "actual": "3ad7652b87df9e77390761d8c44297d50275686e"
+      },
+      {
+        "path": "assets/history-by-elections.json",
+        "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+        "kind": "production",
+        "actual": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d"
+      },
+      {
+        "path": "history-by-election-core.js",
+        "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+        "kind": "runtime",
+        "actual": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+      },
+      {
+        "path": "history-by-election-ui.js",
+        "blob": "aefa42414885910efdadca5fceb248dee623e381",
+        "kind": "runtime",
+        "actual": "aefa42414885910efdadca5fceb248dee623e381"
+      },
+      {
+        "path": "index.html",
+        "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+        "kind": "runtime",
+        "actual": "c237dfa9883191af3a1a5d2f2b90406098a8715d"
+      },
+      {
+        "path": "history-loader.js",
+        "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+        "kind": "runtime",
+        "actual": "5f0c99805bf7a833f95dc6c19a2f218818b9aec5"
+      },
+      {
+        "path": "reports/by-election-backfill-queue.json",
+        "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+        "kind": "audit",
+        "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+      },
+      {
+        "path": "reports/village-by-election-queue.json",
+        "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+        "kind": "audit",
+        "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "kind": "audit",
+        "actual": "cc876730bcfa1a1a0a6f8458c912cc3182441948"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-narrow-receipt-delta.json",
+        "kind": "audit",
+        "actual": "e45f839c816dafb19ddacf94c10d0a59aa2056cc"
+      }
+    ],
+    "590": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+        "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+        "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+        "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66",
+        "actual": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+        "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+        "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/research-handoffs/2016-01-16-taitung-council-d12-winner-notice.md",
+        "blob": "d51856db6e6c783007fb257490a88705fedcb205",
+        "kind": "evidence",
+        "actual": "d51856db6e6c783007fb257490a88705fedcb205"
+      },
+      {
+        "path": "sources/history-expansion/research/2016-01-16-taitung-council-d12-winner-notice.json",
+        "blob": "6f341d8a3e07652d4033d21e8e4dd91558b2f96d",
+        "kind": "evidence",
+        "actual": "6f341d8a3e07652d4033d21e8e4dd91558b2f96d"
+      },
+      {
+        "path": "sources/history-expansion/research/verify-2016-01-16-taitung-council-d12-winner-notice.py",
+        "blob": "f672d1e76e9afb8bbecc5e8459eb1f92091de60e",
+        "kind": "evidence",
+        "actual": "f672d1e76e9afb8bbecc5e8459eb1f92091de60e"
+      },
+      {
+        "path": "sources/history-by-election-gazette-returns.json",
+        "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+        "kind": "evidence",
+        "actual": "3ad7652b87df9e77390761d8c44297d50275686e"
+      },
+      {
+        "path": "assets/history-by-elections.json",
+        "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+        "kind": "production",
+        "actual": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d"
+      },
+      {
+        "path": "history-by-election-core.js",
+        "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+        "kind": "runtime",
+        "actual": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+      },
+      {
+        "path": "history-by-election-ui.js",
+        "blob": "aefa42414885910efdadca5fceb248dee623e381",
+        "kind": "runtime",
+        "actual": "aefa42414885910efdadca5fceb248dee623e381"
+      },
+      {
+        "path": "index.html",
+        "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+        "kind": "runtime",
+        "actual": "c237dfa9883191af3a1a5d2f2b90406098a8715d"
+      },
+      {
+        "path": "history-loader.js",
+        "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+        "kind": "runtime",
+        "actual": "5f0c99805bf7a833f95dc6c19a2f218818b9aec5"
+      },
+      {
+        "path": "reports/by-election-backfill-queue.json",
+        "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+        "kind": "audit",
+        "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+      },
+      {
+        "path": "reports/village-by-election-queue.json",
+        "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+        "kind": "audit",
+        "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "kind": "audit",
+        "actual": "cc876730bcfa1a1a0a6f8458c912cc3182441948"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-narrow-receipt-delta.json",
+        "kind": "audit",
+        "actual": "e45f839c816dafb19ddacf94c10d0a59aa2056cc"
+      }
+    ],
+    "593": [
+      {
+        "kind": "rule",
+        "path": "AGENTS.md",
+        "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+        "actual": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/election-data-standard.md",
+        "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+        "actual": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+      },
+      {
+        "kind": "rule",
+        "path": "config/election-data-requirements.json",
+        "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+        "actual": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/collaboration-v2.md",
+        "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+        "actual": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/release-process.md",
+        "blob": "5c25a32088775c46af8451c880e0115337442b66",
+        "actual": "5c25a32088775c46af8451c880e0115337442b66"
+      },
+      {
+        "kind": "rule",
+        "path": "docs/village-elections.md",
+        "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+        "actual": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+      },
+      {
+        "kind": "rule",
+        "path": "scripts/pr_review_cache.py",
+        "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+        "actual": "bd7abec3b4459480c092edca564b7e8db839beeb"
+      },
+      {
+        "path": "reports/research-handoffs/2023-2024-five-byelection-proclamations.md",
+        "blob": "23aea81382491bcdbd660521f46859c425478973",
+        "kind": "evidence",
+        "actual": "23aea81382491bcdbd660521f46859c425478973"
+      },
+      {
+        "path": "sources/history-expansion/research/2023-2024-five-byelection-proclamations.json",
+        "blob": "d7e4ea823e50e295eaee37f88c2733494bdf8c23",
+        "kind": "evidence",
+        "actual": "d7e4ea823e50e295eaee37f88c2733494bdf8c23"
+      },
+      {
+        "path": "sources/history-expansion/research/verify-2023-2024-five-byelection-proclamations.py",
+        "blob": "53956ce8d79ca204e1caf1f3da051965ac172249",
+        "kind": "evidence",
+        "actual": "53956ce8d79ca204e1caf1f3da051965ac172249"
+      },
+      {
+        "path": "sources/history-by-election-gazette-returns.json",
+        "blob": "bd1da9b97d1eec66865ec417d7854d202b2fbe31",
+        "kind": "evidence",
+        "actual": "3ad7652b87df9e77390761d8c44297d50275686e"
+      },
+      {
+        "path": "assets/history-by-elections.json",
+        "blob": "c4668fb66b0fb2f112219c2e08422047b9027076",
+        "kind": "production",
+        "actual": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d"
+      },
+      {
+        "path": "history-by-election-core.js",
+        "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+        "kind": "runtime",
+        "actual": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+      },
+      {
+        "path": "history-by-election-ui.js",
+        "blob": "aefa42414885910efdadca5fceb248dee623e381",
+        "kind": "runtime",
+        "actual": "aefa42414885910efdadca5fceb248dee623e381"
+      },
+      {
+        "path": "index.html",
+        "blob": "cef5632b036c8b03df890d910b774f15b9d6a2c2",
+        "kind": "runtime",
+        "actual": "c237dfa9883191af3a1a5d2f2b90406098a8715d"
+      },
+      {
+        "path": "history-loader.js",
+        "blob": "083736aaff52524f2cd73ade8c611be30bad394e",
+        "kind": "runtime",
+        "actual": "5f0c99805bf7a833f95dc6c19a2f218818b9aec5"
+      },
+      {
+        "path": "reports/by-election-backfill-queue.json",
+        "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+        "kind": "audit",
+        "actual": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+      },
+      {
+        "path": "reports/village-by-election-queue.json",
+        "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+        "kind": "audit",
+        "actual": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-actual-adoption-proof.json",
+        "kind": "audit",
+        "actual": "cc876730bcfa1a1a0a6f8458c912cc3182441948"
+      },
+      {
+        "path": "reports/research-handoffs/20261230-closed589-590-593-narrow-receipt-delta.json",
+        "kind": "audit",
+        "actual": "e45f839c816dafb19ddacf94c10d0a59aa2056cc"
+      }
+    ]
+  },
+  "excludedNewlyRepairedTwoLinks": [
+    "by:council:2024-06-01:新竹县:7",
+    "by:council:2024-06-01:台东县:16"
+  ],
+  "noDoubleCredit": "Two #593 2024 distinct links repaired in #1448; not counted here until actual online verification and separate explicit scope. This narrow receipt source evidence includes only original 6 prior actual displayed links. No new votes/maps/task removals or closure."
+}
