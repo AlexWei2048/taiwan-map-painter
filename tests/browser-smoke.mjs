@@ -6334,3 +6334,28 @@ test('1991 archive detail displays verified list allocations while independent q
  const rows=await table.locator('tbody tr').evaluateAll(rs=>rs.map(r=>Array.from(r.querySelectorAll('td'),x=>x.textContent.trim())));assert.equal(rows.reduce((n,r)=>n+Number(r[2]),0),160);assert.equal(rows.reduce((n,r)=>n+Number(r[3]),0),100);assert.deepEqual(rows.filter(r=>Number(r[3])>0).map(r=>Number(r[4])).sort((a,b)=>a-b),[1,1,2,6]);assert.ok(rows.filter(r=>Number(r[3])===0).every(r=>r[4]==='不适用'));
  assert.match(await d.innerText(),/表列219席，其中215席当选身份/);assert.match(await d.innerText(),/当届原始选区边界\s*0\/56/);assert.deepEqual(errors,[]);
 });
+
+test('2022 South township source audit preserves two official personal glyphs in the public browser',{timeout:150000},async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.goto(base+'#/history/township/2022?county='+encodeURIComponent('云林县')+'&view=candidates');
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&History2022View.office()==='township');
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('township');
+ const detail=page.locator('#historyCoverageDetail');
+ for(const [county,n] of [['云林县',54],['屏东县',94]]){
+  const cell=page.locator('#historyCoverageMatrix button[aria-label^="'+county+' 2022 "]');
+  await cell.waitFor({timeout:90000});await cell.click();
+  await detail.getByText('来源核验：已核验 · 名录核验：已核验',{exact:true}).waitFor({timeout:30000});
+  const checks=detail.locator('tr').filter({hasText:/完整名录与七项候选资料逐人核对|2022南部两县乡镇长原始逐候选人票表及身份三源复验|2022南部两县乡镇长四统计独立原表复验/});
+  assert.equal(await checks.count(),3);assert.equal(await checks.locator('td[data-verified="true"]').count(),3);
+  assert.match(await checks.filter({hasText:'完整名录与七项候选资料逐人核对'}).innerText(),new RegExp(n+' 条逐人记录.*'+n+' 条逐人记录.*已核实','s'));
+ }
+ await page.locator('#historyCoverageDialog').getByRole('button',{name:'关闭',exact:true}).click();
+ for(const [county,correct,wrong,votes] of [['云林县','吕老乾','吕老干','6,471'],['屏东县','林碧乾','林碧干','2,964']]){
+  await page.goto(base+'#/history/township/2022?county='+encodeURIComponent(county)+'&view=candidates');
+  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&History2022View.office()==='township');
+  if(await page.locator('#historyCandidatesPanel').isHidden())await page.locator('#historyViewCandidates').click();
+  await page.locator('#historySearch').fill(correct);
+  const out=page.locator('#historyResults');assert.match(await out.innerText(),new RegExp(correct));assert.doesNotMatch(await out.innerText(),new RegExp(wrong));assert.ok((await out.innerText()).includes(votes));
+ }
+});

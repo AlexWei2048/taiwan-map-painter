@@ -28,3 +28,34 @@ test('all thirteen independently verified 2022 township source county scopes coe
  for(const r of paths)A.ok(calls.includes(r));const expected=proofs.flatMap(q=>Object.keys(q.counties)).sort();A.equal(new Set(expected).size,13);const changed=o.evidence.entries.filter((v,i)=>JSON.stringify(v)!==JSON.stringify(e.entries[i]));A.deepEqual(changed.map(r=>r.county).sort(),expected);for(const p of paths)A.deepEqual(changed.filter(r=>r.voteVerificationReport===p).map(r=>r.county).sort(),Object.keys(by.get(p).counties).sort());
  const out=C.analyze(s,'township',N,o);for(const r of out.counties.filter(x=>expected.includes(x.county))){A.equal(r.sourceState,'verified');A.equal(r.evidenceDimensions.source,true);A.equal(r.evidenceDimensions.geography,false);A.equal(r.evidenceDimensions.boundary,false);A.equal(r.verificationSummary.conflicts,0);}
 });
+
+test('2022 South exact personal glyph evidence fingerprints agree under actual public app normalizer',async()=>{
+ const names=require('../candidate-name-normalization.js'),appNorm=v=>names.convert(v,N);
+ const witnesses=[{county:'云林县',id:'cand-a44204b3d544dae7fb17',contest:'2022-township:regional:10009190',ballot:1,official:'呂老乾',stored:'吕老干',display:'吕老乾',votes:6471},{county:'屏东县',id:'cand-ef15e6e233354ab70ad5',contest:'2022-township:regional:10013120',ballot:3,official:'林碧乾',stored:'林碧干',display:'林碧乾',votes:2964}];
+ const scoped=apply(s,e,p);
+ for(const w of witnesses){
+  const c=s.candidacies.find(x=>x.candidacy_id===w.id),q=p.counties[w.county],r=q.candidates.find(x=>x.id===w.id);
+  A.deepEqual([c.contest_id,Number(c.ballot_number),c.candidate_name_official,c.candidate_name,c.votes],[w.contest,w.ballot,w.official,w.stored,w.votes]);
+  A.deepEqual([r.name,r.cecPrintedName,r.displayName,r.votes],[w.official,w.official,w.stored,w.votes]);A.equal(q.registrationNotice.rows[r.town][w.ballot-1],w.official);
+  A.equal(appNorm(c.candidate_name),w.display);A.equal(appNorm(c.candidate_name_official),w.display);A.equal(N(c.candidate_name),w.stored);
+  for(const norm of [N,appNorm]){
+   const got=C.analyze(s,'township',norm,{evidence:scoped}).counties.find(x=>x.county===w.county);
+   A.equal(got.sourceState,'verified');A.deepEqual(got.verificationSummary,{passed:3,conflicts:0,unread:0,total:3});
+   const checks=got.verificationChecks.filter(x=>x.kind==='candidate_records');A.equal(checks.length,2);
+   for(const check of checks){A.equal(check.passed,true);const row=check.actual.find(x=>x[0]===w.id);A.deepEqual(row,check.expected.find(x=>x[0]===w.id));A.equal(row[1],w.stored);}
+   for(const change of [x=>x.candidate_name_official=w.stored,x=>x.candidate_name=w.display,x=>x.ballot_number=String(w.ballot+1),x=>x.contest_id=w.county==='云林县'?'2022-township:regional:10009010':'2022-township:regional:10013010',x=>x.votes++]){
+    const ss=structuredClone(s);change(ss.candidacies.find(x=>x.candidacy_id===w.id));
+    const all=C.analyze(ss,'township',norm,{evidence:scoped}).counties,fail=all.find(x=>x.county===w.county),other=all.find(x=>x.county===witnesses.find(z=>z.county!==w.county).county);
+    A.equal(fail.sourceState,'conflict');A.ok(fail.verificationChecks.filter(x=>x.kind==='candidate_records').every(x=>x.passed===false));A.equal(other.sourceState,'verified');
+   }
+  }
+ }
+ // Existing comparison remains strict for every other candidate identity.
+ const tampered=structuredClone(s),other=p.counties['云林县'].candidates[0];tampered.candidacies.find(x=>x.candidacy_id===other.id).candidate_name='错误';
+ A.equal(C.analyze(tampered,'township',appNorm,{evidence:scoped}).counties.find(x=>x.county==='云林县').sourceState,'conflict');
+ const dirs=['2022-three-islands-township-cec-source-replay','2022-four-rural-township-cec-source-replay','2022-four-west-township-cec-source-replay','2022-two-south-township-cec-source-replay','2022-three-metro-indigenous-chief-cec-source-replay'],proofs=new Map(dirs.map(d=>{const path='sources/history-expansion/research/'+d+'/proof.json';return [path,read(path)]}));
+ const options=await C.prepareOptions(s,'township',{evidence:e,fetcher:async u=>proofs.has(u)?{ok:true,json:async()=>proofs.get(u)}:{ok:false}}),expected=new Set([...proofs.values()].flatMap(q=>Object.keys(q.counties)));
+ A.equal(expected.size,16);
+ const all=C.analyze(s,'township',appNorm,options);for(const q of all.counties.filter(x=>expected.has(x.county))){A.equal(q.sourceState,'verified');A.equal(q.verificationSummary.conflicts,0);A.equal(q.evidenceDimensions.geography,false);A.equal(q.evidenceDimensions.boundary,false);}
+ A.notEqual(all.counties.find(x=>x.county==='新北市／台北县').sourceState,'verified');
+});
