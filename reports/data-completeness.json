@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "4ad2ee3a8d7c368cea423f52d318cae2a0af2d8e",
+  "revision": "1353cdf1b2918252412b21048cec89c1e567ce6c",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -8,13 +8,13 @@
   },
   "counts": {
     "unverified": 800,
-    "conflict": 48,
+    "conflict": 47,
     "partial": 239,
     "missing": 837,
     "not_applicable": 6
   },
   "conflictBreakdown": {
-    "core": 35,
+    "core": 34,
     "ancillary": 13
   },
   "fieldCounts": {
@@ -53,7 +53,7 @@
     "council_town_statistics": 21,
     "regional_town_printed_vote_verification": 2,
     "minority_incumbent": 1,
-    "external_evidence": 2
+    "external_evidence": 1
   },
   "coverage": [
     {
@@ -30954,21 +30954,6 @@
       "sources/history-expansion/national-assembly-2005-direct-returns.json",
       "适用的历史测绘边界待独立核查；非地域名单不绘制边界。",
       ""
-    ],
-    [
-      2024,
-      "legislative",
-      "regional",
-      "evidence",
-      "台南市",
-      "",
-      "candidate_records",
-      "2024台南市六选区区域候选人正式来源复验",
-      "conflict",
-      "external_evidence",
-      "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J%3A8%3A%3CI8888888888iii%28%28；https://vote.nccu.edu.tw/cec/vote421.asp?pass1=J%3A8%3A%3CI8888888888；https://web.cec.gov.tw/api/file/f00cb654-2a85-4b12-9d7b-cb576969c19f.pdf；https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_2024_%E8%87%BA%E5%8D%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E7%AB%8B%E5%A7%94%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8%E7%A5%A8_2024_%E8%87%BA%E5%8D%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2024_%E8%87%BA%E5%8D%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2024_%E8%87%BA%E5%8D%97%E5%B8%82.csv?v=20261222132123",
-      "外部依据 [[\"legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾\",\"魏耀乾\",\"1\",\"无党籍\",\"男\",false,false,8978],[\"legislative:2024:regional:台南市:台南市第01选区:2:林芳竹\",\"林芳竹\",\"2\",\"中华统一促进党\",\"女\",false,false,1603],[\"legislative:2024:regional:台南市:台南市第01选区:3:赖惠员\",\"赖惠员\",\"3\",\"民主进步党\",\"女\",true,true,96662],[\"legislative:2024:regional:台南市:台南市第01选区:4:周宏昌\",\"周宏昌\",\"4\",\"中国国民党\",\"男\",false,false,49045],[\"legislative:2024:regional:台南市:台南市第01选区:5:蔡承攸\",\"蔡承攸\",\"5\",\"复康联盟党\",\"男\",false,false,1305],[\"legislative:2024:regional:台南市:台南市第01选区:6:侯陆太\",\"侯陆太\",\"6\",\"无党籍\",\"男\",false,false,2822],[\"legislative:2024:regional:台南市:台南市第02选区:1:陈昆和\",\"陈昆和\",\"1\",\"无党籍\",\"男\",false,false,76614],[\"legislative:2024:regional:台南市:台南市第02选区:2:郭国文\",\"郭国文\",\"2\",\"民主进步党\",\"男\",true,true,97981],[\"legislative:2024:regional:台南市:台南市第02选区:3:詹秋娴\",\"詹秋娴\",\"3\",\"人民最大党\",\"女\",false,false,3775],[\"legislative:2024:regional:台南市:台南市第03选区:1:姚正玉\",\"姚正玉\",\"1\",\"中国国民党\",\"女\",false,false,56348],[\"legislative:2024:regional:台南市:台南市第03选区:2:陈亭妃\",\"陈亭妃\",\"2\",\"民主进步党\",\"女\",true,true,132377],[\"legislative:2024:regional:台南市:台南市第04选区:1:刘清田\",\"刘清田\",\"1\",\"司法改革党\",\"男\",false,false,10082],[\"legislative:2024:regional:台南市:台南市第04选区:2:林宜瑾\",\"林宜瑾\",\"2\",\"民主进步党\",\"女\",true,true,104688],[\"legislative:2024:regional:台南市:台南市第04选区:3:李全教\",\"李全教\",\"3\",\"无党籍\",\"男\",false,false,67357],[\"legislative:2024:regional:台南市:台南市第05选区:1:萧燐洪\",\"萧燐洪\",\"1\",\"台湾双语无法党\",\"男\",false,false,38695],[\"legislative:2024:regional:台南市:台南市第05选区:2:林俊宪\",\"林俊宪\",\"2\",\"民主进步党\",\"男\",true,true,126248],[\"legislative:2024:regional:台南市:台南市第06选区:1:王定宇\",\"王定宇\",\"1\",\"民主进步党\",\"男\",true,true,89235],[\"legislative:2024:regional:台南市:台南市第06选区:2:陈永和\",\"陈永和\",\"2\",\"无党籍\",\"男\",false,false,36985],[\"legislative:2024:regional:台南市:台南市第06选区:3:陈以信\",\"陈以信\",\"3\",\"中国国民党\",\"男\",false,false,64018]]；站内 [[\"legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾\",\"魏耀干\",\"1\",\"无党籍\",\"男\",false,false,8978],[\"legislative:2024:regional:台南市:台南市第01选区:2:林芳竹\",\"林芳竹\",\"2\",\"中华统一促进党\",\"女\",false,false,1603],[\"legislative:2024:regional:台南市:台南市第01选区:3:赖惠员\",\"赖惠员\",\"3\",\"民主进步党\",\"女\",true,true,96662],[\"legislative:2024:regional:台南市:台南市第01选区:4:周宏昌\",\"周宏昌\",\"4\",\"中国国民党\",\"男\",false,false,49045],[\"legislative:2024:regional:台南市:台南市第01选区:5:蔡承攸\",\"蔡承攸\",\"5\",\"复康联盟党\",\"男\",false,false,1305],[\"legislative:2024:regional:台南市:台南市第01选区:6:侯陆太\",\"侯陆太\",\"6\",\"无党籍\",\"男\",false,false,2822],[\"legislative:2024:regional:台南市:台南市第02选区:1:陈昆和\",\"陈昆和\",\"1\",\"无党籍\",\"男\",false,false,76614],[\"legislative:2024:regional:台南市:台南市第02选区:2:郭国文\",\"郭国文\",\"2\",\"民主进步党\",\"男\",true,true,97981],[\"legislative:2024:regional:台南市:台南市第02选区:3:詹秋娴\",\"詹秋娴\",\"3\",\"人民最大党\",\"女\",false,false,3775],[\"legislative:2024:regional:台南市:台南市第03选区:1:姚正玉\",\"姚正玉\",\"1\",\"中国国民党\",\"女\",false,false,56348],[\"legislative:2024:regional:台南市:台南市第03选区:2:陈亭妃\",\"陈亭妃\",\"2\",\"民主进步党\",\"女\",true,true,132377],[\"legislative:2024:regional:台南市:台南市第04选区:1:刘清田\",\"刘清田\",\"1\",\"司法改革党\",\"男\",false,false,10082],[\"legislative:2024:regional:台南市:台南市第04选区:2:林宜瑾\",\"林宜瑾\",\"2\",\"民主进步党\",\"女\",true,true,104688],[\"legislative:2024:regional:台南市:台南市第04选区:3:李全教\",\"李全教\",\"3\",\"无党籍\",\"男\",false,false,67357],[\"legislative:2024:regional:台南市:台南市第05选区:1:萧燐洪\",\"萧燐洪\",\"1\",\"台湾双语无法党\",\"男\",false,false,38695],[\"legislative:2024:regional:台南市:台南市第05选区:2:林俊宪\",\"林俊宪\",\"2\",\"民主进步党\",\"男\",true,true,126248],[\"legislative:2024:regional:台南市:台南市第06选区:1:王定宇\",\"王定宇\",\"1\",\"民主进步党\",\"男\",true,true,89235],[\"legislative:2024:regional:台南市:台南市第06选区:2:陈永和\",\"陈永和\",\"2\",\"无党籍\",\"男\",false,false,36985],[\"legislative:2024:regional:台南市:台南市第06选区:3:陈以信\",\"陈以信\",\"3\",\"中国国民党\",\"男\",false,false,64018]]；2024台南市区域六选区按独立号次核验，东区按第五、第六选区官方逐所与真实乡镇分区原始统计逐项合计；全市19候选及正式推荐、性别、现任、票数与签章公告和政大原概况一致，四票种原ZIP逐所、TaiwanVotes各乡票格、正式县乡投票统计逐键复验。区级直接统计原件备查，保留现有正式区级null字段；仅确认本县来源，地理与法界状态不改变。",
-      "core"
     ]
   ],
   "geographicCorrespondence": {
