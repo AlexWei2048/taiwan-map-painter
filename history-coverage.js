@@ -1331,7 +1331,7 @@ function appendPenghu1990Gender(out,p,norm=defaultNorm){
 }
 
 // The 11th term covered four districts. Match the office countywide, then
-// check each 1990 ballot in its own six-district scheme. Never infer a negative.
+// check each 1990 ballot in its own six-district scheme. Check nonmatches only against the full term and the annotated county roll.
 function appendPenghu1990CouncilIncumbents(out,e,norm){
  const index={url:'https://www.phcouncil.gov.tw/history.php',sha256:'3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9'};
  const previous={
@@ -1373,23 +1373,54 @@ function appendPenghu1990CouncilIncumbents(out,e,norm){
   updates.set(c,{url:previous.url,sha256:previous.sha256,term:previous.term,member,date});
  }
  if(updates.size!==10||rows.some(c=>previous.members.includes(c.candidate_name)&&!updates.has(c)))fail();
+ // 澎湖县志表2-23 (印102), term 11. Retain the four original districts.
+ const roll=[
+  '鄭永發 張再扶 劉陳昭玲 許麗音 許素葉 蔡豐盛 顏重慶 陳評論 許南豐 許嘉生 藍俊昇 林興傑 陳記順 黃建築 洪榮郎',
+  '呂正黨 歐中慨','俞喜龍','張啟明'
+ ].map(s=>s.split(' '));
+ const departures=[['許嘉生','1989-09','病逝'],['許素葉','1989-12','当选省议员辞职']];
+ const chronicle=e.penghu1990Council.source.find(s=>s.printed_page===102);
+ const study={url:'https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf',sha256:'e4ef9e5ee96ad8c7a829766d1306723c25a2585bf9551561b1691cb292587090',page:137,reported:7};
+ if(chronicle?.sha256!=='ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8'||
+    roll.flat().sort().join('|')!==[...previous.members].sort().join('|')||
+    departures.some(([n])=>!previous.members.includes(n)||rows.some(c=>c.candidate_name===n))||
+    period.sources['90-17']?.sha256!=='d249c91460d2df09d42b94bc5e33d2231686376719c649c17e18eac683979657'||
+    period.sources['90-18']?.sha256!=='0473b06bd58d76fbba7c954ef39ab372122e127cea57f29be7ed762d51da291e')fail();
+ const continued=[...updates].filter(([c])=>c.period_result_elected_mark).map(([,x])=>x.member);
+ if(continued.length!==8||continued.slice().sort().join('|')!==previous.members.filter(n=>next.members.includes(n)).sort().join('|'))fail();
+ const nonmembers=[
+  [1,2,'謝明璋',259],[1,4,'林敬欽',2790],[1,7,'蘇崑雄',2773],[1,8,'陳海山',1817],
+  [1,11,'張國泰',94],[1,12,'呂春茶',1860],[1,13,'林愛惠',135],[1,15,'吳順源',283],
+  [2,1,'陳進兩',2262],[2,3,'李毓璋',1651],[3,1,'黃宗妙',1833],[3,2,'方榮一',1637],
+  [3,3,'陳來成',987],[4,1,'薛必移',687],[4,3,'許永春',1403],[4,4,'莊雙喜',1033],
+  [5,1,'彭娟娟',365],[5,2,'許龍富',1139],[6,2,'陳友志',881]
+ ];
+ for(const [district,number,name,votes] of nonmembers){
+  const d=period.districts[district-1],c=d?.candidates.find(x=>x.ballot_number===number);
+  if(!c||updates.has(c)||c.district_number!==district||c.town!==d.town||c.candidate_name!==name||c.votes!==votes||
+     rows.filter(x=>x.candidate_name===name).length!==1||c.registration_source!=='90-16'||c.vote_source!=='91-9'||
+     previous.members.some(n=>[...norm(name)].filter((v,i)=>v!==norm(n)[i]).length<2))fail();
+  updates.set(c,{url:previous.url,sha256:previous.sha256,term:previous.term,member:null,date,
+   method:'complete_term_roll_and_annotated_chronicle',secondary_source:chronicle.url,secondary_source_sha256:chronicle.sha256});
+ }
  const label='澎湖投票日现任身份',gaps=e.earlyAuditGaps.filter(g=>g.field==='incumbent_at_election');
- if(gaps.length!==1)fail();
+ if(gaps.length!==1||updates.size!==29)fail();
+ const note='县议会第十一届完整名册与县志表2-23逐人一致。两名提前离任者均未参选。按全县同一职务核对，10人现任、19人非现任。两届名册交集为8人，蔡明惠表1记7人，差异原因待查。';
  for(const v of [e,out.all]){
   const metrics=v.metrics.filter(m=>m.label===label);
   if(metrics.length!==1||metrics[0].total!==29||metrics[0].complete!==0)fail();
   v.metrics=v.metrics.map(m=>m.label===label?{...m,complete:updates.size}:m);
-  v.coverageNotes=v.coverageNotes.map(s=>s.replace('8名议员明确正式推荐已核；其余21名及现任仍待查。','正式推荐已核8人，余21人待核。县议会第十一届任职名册确认10名现任，另19人待核。'));
+  v.coverageNotes=v.coverageNotes.map(s=>s.replace('8名议员明确正式推荐已核；其余21名及现任仍待查。','正式推荐已核8人，余21人待核。'+note));
  }
- gaps[0].note='现任已核 10/29，另19人待核。';
- period.councilTenure={index,previous,next,returns1986,date};
- period.districts=period.districts.map(d=>({...d,candidates:d.candidates.map(c=>updates.has(c)?
-  {...c,incumbent_at_election:true,incumbent_at_election_evidence:updates.get(c)}:c)}));
+ e.earlyAuditGaps=e.earlyAuditGaps.filter(g=>g!==gaps[0]);
+ period.councilTenure={index,previous,next,returns1986,date,roll,departures,continued,study,chronicle};
+ period.districts=period.districts.map(d=>({...d,candidates:d.candidates.map(c=>({
+  ...c,incumbent_at_election:updates.get(c).member!==null,incumbent_at_election_evidence:updates.get(c)}))}));
  e.centralEarlySections=[...(e.centralEarlySections||[]),{
   title:'1990年澎湖县议员投票日现任核对（第十一届任期至1990年2月28日）',
-  headers:['本届选区','号次','票表姓名','上届议会名册原文','本次当选'],
-  rows:[...updates].map(([c,x])=>[norm(c.town),c.ballot_number,norm(c.candidate_name),x.member,c.period_result_elected_mark?'是':'否']),
-  links:[['议会任期',index.url],['第十一届名册',previous.url],['第十二届名册',next.url],['1986年第四选区',returns1986.url],['1990年登记表',period.sources['90-16'].url],['1990年得票表',period.sources['91-9'].url],['1990年七美乡票表',period.sources['91-10'].url]]
+  headers:['本届选区','号次','票表姓名','现任','上届名册原文','本次当选'],
+  rows:rows.map(c=>[norm(c.town),c.ballot_number,norm(c.candidate_name),updates.get(c).member?'是':'否',updates.get(c).member??'—',c.period_result_elected_mark?'是':'否']),
+  links:[['议会任期',index.url],['第十一届名册',previous.url],['第十二届名册',next.url],['县志表2-23',chronicle.url],['连任合计异文（表1）',study.url+'#page=5'],['1986年第四选区',returns1986.url],['1990年登记表',period.sources['90-16'].url],['1990年得票表',period.sources['91-9'].url],['1990年七美乡票表',period.sources['91-10'].url]]
  }];
  return out;
 }
