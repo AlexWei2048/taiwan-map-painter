@@ -18,6 +18,6 @@ test('source rejects altered evidence, candidates, identities, votes and distric
  for(const mutate of [s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[0][0]).votes++,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[0][0]).incumbent_at_election=true,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[1][0]).candidate_name_official='罗清熊',s=>s.contests.find(d=>d.contest_id===proof.contestId).registered_voters++,s=>s.contests.find(d=>d.contest_id===proof.contestId).seats=2]){const q=copy(snapshot);mutate(q);assert.deepEqual((await prepare(q,proof)).evidence,baseline)}
 });
 test('entrypoint and coverage cache versions preserve prior source',()=>{
- for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/history-loader\.js\?v=[^"\n]*-taoyuan2026-fuxing-chief-source-v1[^"\n]*-newtaipei2026-wulai-chief-source-v1[^"\n]*-taichung2026-heping-chief-source-v1/);
+ for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/data-history-loader-version-chain="[^"\n]*-taoyuan2026-fuxing-chief-source-v1[^"\n]*-newtaipei2026-wulai-chief-source-v1[^"\n]*-taichung2026-heping-chief-source-v1/);
  assert.match(read('history-loader.js').toString(),/versions\['history-coverage\.js'\]\+='-taichung2026-heping-chief-source-v1';/);
 });

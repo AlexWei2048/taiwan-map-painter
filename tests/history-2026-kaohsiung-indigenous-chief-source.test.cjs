@@ -25,6 +25,6 @@ test('reject malformed proof and any changed source field or recount evidence',a
  for(const mutate of [s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[1][0]).votes++,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[2][0]).incumbent_at_election=true,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[3][0]).candidate_name_official='張昱誠',s=>s.contests.find(d=>d.contest_id===proof.contests[1].id).registered_voters++,s=>s.contests.find(d=>d.contest_id===proof.contests[2].id).seats=2,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateRows[5][0]).contest_id=proof.contests[1].id]){const q=copy(snapshot);mutate(q);assert.deepEqual((await prepare(q,proof)).evidence,baseline)}
 });
 test('cache version adds scope and preserves former markers',()=>{
- for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/history-loader\.js\?v=[^"\n]*-taichung2026-heping-chief-source-v1[^"\n]*-kh862-tongde-v1-kaohsiung2026-indigenous-chief-source-v1/);
+ for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/data-history-loader-version-chain="[^"\n]*-taichung2026-heping-chief-source-v1[^"\n]*-kh862-tongde-v1-kaohsiung2026-indigenous-chief-source-v1/);
  assert.match(read('history-loader.js').toString(),/versions\['history-coverage\.js'\]\+='-kaohsiung2026-indigenous-chief-source-v1';/);
 });

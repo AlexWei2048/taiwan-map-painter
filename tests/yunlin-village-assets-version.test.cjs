@@ -2,7 +2,7 @@
 const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),loader=require('../history-loader.js');
 const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
 test('village preload and script execution both use the same released cache keys',async()=>{
- const v=read('index.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1];
+ const v=read('index.html').match(/data-history-loader-version-chain="([^"']+)/)?.[1];
  // The page loader revision and independently cached village scripts need not share a stem.
  A.match(v??'',/^20\d{6}-[a-z0-9-]+$/);
  const files=['history-village-core.js','history-villages.js','history-coverage.js','history-early-workspace.js'];
@@ -14,7 +14,7 @@ test('village preload and script execution both use the same released cache keys
  // Runtime references and the exact Tainan election-data manifest both changed.
  const manifestVersion='20261224-verified-indigenous-v8-kh862-tongde-v1-matsu1992-group-v1-matsu1998-group-v1-hsinchu2026-six-v1-yilan2026-141-v1-tainan2026-eight-v1-taoyuan2026-bade47-v1-taoyuan2026-pingzhen43-v1-taoyuan2026-mountain137-v1-kaohsiung2026-mountain161-v1-kaohsiung2026-plains112-v1-metro2010-glyph18-v1-taoyuan2012-stable157-v1-miaoli-changhua2012-stable69-v1-taoyuan2008-stable307-v1-miaoli-changhua2008-stable90-v1-lanyu1994-township-map-v1-hsinchu2008-stable22-v1-metro2008-stable226-v1-kaohsiung2008-office164-v1-chiayi2008-old106-v1-chiayi2009-old106-v1-matsu1991-topology3-v1-fuxing2008-scope22-v1-taidong-taixi2008-glyph-v1-kaohsiung2018-unlisted150-v1-taoyuan2018-unlisted44-v1-miaoli-taidong2020-stable14-v1-penghu2018-xiyu9-v1-namasia2012-town-code-v1-nantou2020-stable18-v1';
  A.ok(read('history-villages.js').includes('manifest.json?v='+manifestVersion),'village manifest uses the newly released cache key');
- A.equal(read('map-v60.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1],v,'both entry pages use the same loader key');
+ A.equal(read('map-v60.html').match(/data-history-loader-version-chain="([^"']+)/)?.[1],v,'both entry pages use the same loader key');
  const expected=files.map((f,i)=>f+'?v='+requiredVersions[i]);
  const bootstrap=read('index.html');
  const repair=bootstrap.indexOf('<script defer src="village-geometry-repair.js?v=20261221-geometry-precision2">');

@@ -25,6 +25,6 @@ test('invalid or absent original, exact turnout and candidate mismatch never pro
  }
 });
 test('both entry html files and coverage loader carry new cache marker',()=>{
- for(const p of ['index.html','map-v60.html'])assert.match(fs.readFileSync(path.join(root,p),'utf8'),/history-loader\.js\?v=[^"]*lienchiang1998-regional-source-replay-v1/);
+ for(const p of ['index.html','map-v60.html'])assert.match(fs.readFileSync(path.join(root,p),'utf8'),/data-history-loader-version-chain="[^"]*lienchiang1998-regional-source-replay-v1/);
  assert.match(fs.readFileSync(path.join(root,'history-loader.js'),'utf8'),/versions\['history-coverage\.js'\]\s*\+='[^']*lienchiang1998-regional-source-replay-v1/);
 });

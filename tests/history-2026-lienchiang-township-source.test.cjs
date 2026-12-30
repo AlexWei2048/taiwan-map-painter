@@ -20,6 +20,6 @@ test('fail closed for incorrect proof, original candidate or stats, official ide
  for(const mutate of [s=>s.candidacies.find(c=>c.candidacy_id==='township:09007:09007040:001').incumbent_at_election=true,s=>s.candidacies.find(c=>c.candidacy_id==='township:09007:09007040:002').votes++,s=>s.contests.find(c=>c.contest_id==='township:09007:09007040').invalid_votes=8,s=>s.candidacies=s.candidacies.filter(c=>c.candidacy_id!=='township:09007:09007010:001'),s=>s.contests.find(c=>c.contest_id==='township:09007:09007030').seats=2]){const q=copy(snapshot);mutate(q);assert.deepEqual((await prepare(q,proof)).evidence,baseline)}
 });
 test('both entrypoints preserve the version marker and dynamic loader changes the coverage only',()=>{
- for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/history-loader\.js\?v=[^"\n]*-lienchiang2026-township-source-v1/);
+ for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/data-history-loader-version-chain="[^"\n]*-lienchiang2026-township-source-v1/);
  assert.match(read('history-loader.js').toString(),/versions\['history-coverage\.js'\]\+='-lienchiang2026-township-source-v1';/);
 });

@@ -18,6 +18,6 @@ test('exact proof, candidate and statistics reject malformed or changed source',
  for(const mutate of [s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateId).votes++,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateId).incumbent_at_election=false,s=>s.candidacies.find(c=>c.candidacy_id===proof.candidateId).candidate_name_official='蘇佐豐',s=>s.contests.find(d=>d.contest_id===proof.contestId).registered_voters++,s=>s.contests.find(d=>d.contest_id===proof.contestId).seats=2]){const q=copy(snapshot);mutate(q);assert.deepEqual((await prepare(q,proof)).evidence,baseline)}
 });
 test('entrypoint and coverage cache version independent',()=>{
- for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/history-loader\.js\?v=[^"\n]*-taoyuan2026-fuxing-chief-source-v1/);
+ for(const n of ['index.html','map-v60.html'])assert.match(read(n).toString(),/data-history-loader-version-chain="[^"\n]*-taoyuan2026-fuxing-chief-source-v1/);
  assert.match(read('history-loader.js').toString(),/versions\['history-coverage\.js'\]\+='-taoyuan2026-fuxing-chief-source-v1';/);
 });
