@@ -4,8 +4,8 @@ const read=p=>JSON.parse(fs.readFileSync(p)),reg=read('assets/village-geography.
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 for(const b of ['plains','mountain'])test('2026 Hsinchu '+b+' six original scopes map without losing any prior pin',()=>{
  const s=read('assets/village-elections/2026-council-'+b+'/10004.json'),plan=C.shardGeometrySelection(reg,s),single=C.shardReferenceMatches(s,g),groups=C.shardCombinedReferences(s,g),prior=P.prior[b],rows=P.geometry.rows.filter(r=>r.ballot===b);
- A.deepEqual(C.validate(s),[]);A.equal(sha(JSON.stringify(s.units)),prior.unitSHA256);A.equal(s.units.length,prior.totalUnits);A.deepEqual([plan.date,plan.exactElectionDayBoundary],['2026-11-26',false]);A.equal(sha(fs.readFileSync(plan.files[0])),P.geometry.sources.canonical);
- A.equal(single.size,b==='plains'?168:176);A.equal(groups.size,b==='plains'?6:4);
+ A.deepEqual(C.validate(s),[]);const base=b==='mountain'?require('../scripts/council-reporting-hsinchu-777-baoshan-whole-group.cjs').check(read,s,read('assets/history-2026.json')).base:s;A.equal(sha(JSON.stringify(base.units)),prior.unitSHA256);A.equal(base.units.length,prior.totalUnits);A.deepEqual([plan.date,plan.exactElectionDayBoundary],['2026-11-26',false]);A.equal(sha(fs.readFileSync(plan.files[0])),P.geometry.sources.canonical);
+ A.equal(single.size,b==='plains'?168:176);A.equal(groups.size,b==='plains'?6:5);
  for(const [id,pin]of Object.entries(prior.scopedReference)){A.deepEqual(s.scopedReference.unitCodes[id],pin);A.equal(single.get(id)?.id,pin[0]);}
  for(const [id,pin]of Object.entries(prior.wholeGroupReference)){A.deepEqual(s.wholeGroupReference2026.unitCodes[id],pin);A.deepEqual(groups.get(id)?.memberIds,pin.map(x=>x[0]));}
  const used=new Set([...single.values()].map(x=>x.id));for(const group of groups.values()){A.ok(group.wholeGroupOnly);for(const code of group.memberIds){A.ok(!used.has(code));used.add(code);}}

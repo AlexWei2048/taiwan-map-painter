@@ -14,8 +14,9 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
- for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',174,348,15,171,168,6],['mountain',180,782,10,162,176,4]]){
+ for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',174,348,15,171,168,6],['mountain',181,785,10,162,176,5]]){
   const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
+  if(ballot==='mountain'){assert.equal(h.archivedAdditionalWholeGroupsPromoted,1);assert.equal(h.archivedAdditionalWholeGroupSource,'assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json');}
   assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.combinedReferences,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',linked,archiveOnly,singles,whole,0]);
  }
  for(const [b,units,cells,matches,whole,left,archiveLinked] of [['plains',222,222,218,4,9,193],['mountain',209,418,199,10,14,194]]){

@@ -1,0 +1,13 @@
+'use strict';
+const a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+// This prior replay is valid only for the authenticated 17-row Wugu Township annotation.
+function priorWuguTownship(s){
+ if(s.xizhiTownship2005DisplayReference)s=require("./xizhi-township2005-proof.cjs").priorXizhiTownship(s);
+ if(!s.wuguTownship2005DisplayReference)return s;
+ const proofFile='reports/research-handoffs/20261230-2005-wugu-township17/proof.json',b=fs.readFileSync(path.resolve(__dirname,'../..',proofFile)),p=JSON.parse(b),m=s.wuguTownship2005DisplayReference;
+ a.deepEqual([s.year,s.office,s.ballot,s.countyCode,s.electionDate],[2005,'township','regional','10001','2005-12-03']);a.equal(m.proofFile,proofFile);a.equal(hash(b),'502d8c28e41d8e0ccebd15b18e9e9b6a17b0a27db9478e64a79da4fcd9766096');a.equal(m.proofSHA256,hash(b));a.equal(m.oldShardSHA256,p.oldShardSHA256);a.equal(p.oldShardSHA256,'be71fc12b96405fae2210dfd90a0d630e6206a4c9ede021a57ca60c4ee0fa5d8');a.deepEqual(m.unitCodes,p.unitCodes);a.equal(p.rows.length,17);a.equal(new Set(p.rows.map(r=>r.id)).size,17);a.equal(m.exactElectionDayBoundary,false);
+ const raw=q=>fs.readFileSync(path.resolve(__dirname,'../..',q)),parent=raw(p.geometry.parentOldCodedReference),canonical=raw(p.geometry.canonicalSubsetFile),prior=raw(p.geometry.priorReference);a.equal(hash(parent),p.geometry.parentOldCodedReferenceSHA256);a.equal(hash(canonical),p.geometry.geometrySHA256s[0]);a.equal(hash(prior),p.geometry.priorReferenceSHA256);a.equal(p.geometry.noDuplicateGeometryAssetAdded,true);const ids=new Set(Object.values(m.unitCodes)),f=JSON.parse(canonical).filter(x=>ids.has(x.id));a.equal(f.length,17);a.equal(hash(JSON.stringify(f)+'\n'),m.selectedGeometrySHA256);a.deepEqual(f,JSON.parse(parent).filter(x=>ids.has(x.id)));for(const x of f){a.equal(x.d,JSON.parse(prior).find(y=>y.id===x.geoOriginalId).d);a.ok(![...p.officialSplitEvidence.splitParents,...p.officialSplitEvidence.newDescendantsExcluded].includes(x.nameOfficial));}
+ for(const r of p.rows){const u=s.units.find(x=>x.id===r.id);a.ok(u);a.equal(u.townCode,'10001150');a.equal(u.nameOfficial,r.name);a.equal(m.unitCodes[r.id],r.mapId);a.deepEqual(u.votes,r.votes);a.deepEqual(u.statistics,r.statistics);a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));}
+ const old={...s};delete old.wuguTownship2005DisplayReference;a.equal(hash(JSON.stringify(old)+'\n'),p.oldShardSHA256);require('./taishan-township2005-proof.cjs').priorTaishanTownship(old);return old;
+}
+module.exports={priorWuguTownship};

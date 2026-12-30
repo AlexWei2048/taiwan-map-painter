@@ -632,6 +632,7 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=checked.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=checked.linked*4;
     r.archivedStandaloneRowsPromoted=r.ballot==='plains'?5:10;
+    if(r.ballot==='mountain'&&read(r.file).hsinchu777BaoshanGroup){r.archivedAdditionalWholeGroupsPromoted=1;r.archivedAdditionalWholeGroupSource='assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json';}
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
       fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});

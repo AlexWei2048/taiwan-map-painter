@@ -1,0 +1,1525 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "6f9fc95120f79edbb4e41359274aa576adbf7c3a",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "五股鄉",
+  "townCode": "10001150",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "be71fc12b96405fae2210dfd90a0d630e6206a4c9ede021a57ca60c4ee0fa5d8",
+  "registry": {
+    "threeOriginalArchivesCounts": [
+      19,
+      20,
+      20
+    ],
+    "december2005ZIPMemberTimestamp": "2005-12-14 16:03",
+    "september2005ZIPMemberTimestamp": "2005-09-05 14:56",
+    "march2006ZIPMemberTimestamp": "2006-03-06 14:03",
+    "december2005AdditionCodes": {
+      "10001150020": "福德村"
+    },
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "oldCounts": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "split": "December 14 archive postdates election, lists 福德 as new code; both district lineage pages date split to 2006, no effective day asserted. Held 德泰 and child 福德; 陸一 excluded due absent old-coded reference. Stable exact17 only.",
+    "selected17ExactOldNameAndCode": true,
+    "electionDateRoster19OriginalCECExact": true,
+    "september2005RowsAll19ExactToDecemberAndMarch": true,
+    "selected17NamesAndCodesExact": true
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "31617e6c15dfade1e2826ef408057ee8016a77514f8a44f1299d95ed305d0907",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-township-sanxia24-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-township-tamsui28-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4,
+      24,
+      28
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "c6c29bb35b4a7a9fffa34e8ea2f4e69ae7d6b221772cdf1fbd615ddd7a6423a6",
+      "5ebad2e84067d33b504e853feedb21561b0cc345808b4cde2a973b917237aa79"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "checkedSelectedTopology": 17,
+    "checkedBboxPairs": 115,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 17,
+    "sourceTopologyRawAndProjected": {
+      "neighbors": 52,
+      "exactProjectionPaths": 52,
+      "targetSelected": 17,
+      "pairCount": 115,
+      "maxRawIntersectionArea": 0,
+      "maxProjectedIntersectionArea": 0,
+      "invalidPairs": [],
+      "pairs": [
+        [
+          "65000020001",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000020002",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000020003",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000050005",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000050052",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000050053",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000050072",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000140026",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000140035",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000140036",
+          "65000150001",
+          0,
+          0
+        ],
+        [
+          "65000150001",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000150001",
+          "65000150013",
+          0,
+          0
+        ],
+        [
+          "65000150001",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000150001",
+          "65000160005",
+          0,
+          0
+        ],
+        [
+          "65000140001",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140002",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140017",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140023",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140024",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140029",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140031",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140036",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140037",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000140038",
+          "65000150002",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150008",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150009",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150013",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150002",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000100017",
+          "65000150003",
+          0,
+          0
+        ],
+        [
+          "65000150003",
+          "65000150004",
+          0,
+          0
+        ],
+        [
+          "65000150003",
+          "65000150014",
+          0,
+          0
+        ],
+        [
+          "65000150003",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150003",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150003",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150005",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150014",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150015",
+          "65000150016",
+          0,
+          0
+        ],
+        [
+          "65000150016",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150016",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000150005",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000150007",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000170001",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000230004",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000230006",
+          0,
+          0
+        ],
+        [
+          "65000150004",
+          "65000230008",
+          0,
+          0
+        ],
+        [
+          "65000140001",
+          "65000150005",
+          0,
+          0
+        ],
+        [
+          "65000140015",
+          "65000150005",
+          0,
+          0
+        ],
+        [
+          "65000140016",
+          "65000150005",
+          0,
+          0
+        ],
+        [
+          "65000140030",
+          "65000150005",
+          0,
+          0
+        ],
+        [
+          "65000150005",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000150005",
+          "65000150009",
+          0,
+          0
+        ],
+        [
+          "65000150005",
+          "65000150014",
+          0,
+          0
+        ],
+        [
+          "65000150005",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000140001",
+          "65000150014",
+          0,
+          0
+        ],
+        [
+          "65000140030",
+          "65000150014",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150014",
+          0,
+          0
+        ],
+        [
+          "65000150014",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000140015",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000140016",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000140017",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000140037",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000140038",
+          "65000150006",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150008",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150009",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150010",
+          0,
+          0
+        ],
+        [
+          "65000150006",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150009",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150011",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150015",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150017",
+          "65000150018",
+          0,
+          0
+        ],
+        [
+          "65000150018",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000150010",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000150015",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000170001",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000230001",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000230008",
+          0,
+          0
+        ],
+        [
+          "65000150007",
+          "65000230009",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150009",
+          0,
+          0
+        ],
+        [
+          "65000150009",
+          "65000150011",
+          0,
+          0
+        ],
+        [
+          "65000150009",
+          "65000150015",
+          0,
+          0
+        ],
+        [
+          "65000150009",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150011",
+          "65000150015",
+          0,
+          0
+        ],
+        [
+          "65000150015",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150010",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000150008",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150011",
+          "65000150017",
+          0,
+          0
+        ],
+        [
+          "65000150017",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000160001",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000160002",
+          0,
+          0
+        ],
+        [
+          "65000150010",
+          "65000170001",
+          0,
+          0
+        ],
+        [
+          "65000150012",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000150013",
+          "65000150019",
+          0,
+          0
+        ],
+        [
+          "65000150019",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150019",
+          "65000160002",
+          0,
+          0
+        ],
+        [
+          "65000150019",
+          "65000160005",
+          0,
+          0
+        ],
+        [
+          "65000150012",
+          "65000150013",
+          0,
+          0
+        ],
+        [
+          "65000150012",
+          "65000150020",
+          0,
+          0
+        ],
+        [
+          "65000150012",
+          "65000160002",
+          0,
+          0
+        ],
+        [
+          "65000150012",
+          "65000160005",
+          0,
+          0
+        ]
+      ],
+      "projectionSource": "reports/research-handoffs/20261222-2012-national/render-reference.py"
+    },
+    "ringOwnership": "Original raw and projected TopoJSON source ring geometry checked exact; 2011 historical reference only. Held split parent, child and held 陸一; no legal geometry claim.",
+    "parentOldCodedReference": "assets/village-history/2011-01-01/10001-2008-stable-roster-reference.json",
+    "parentOldCodedReferenceSHA256": "be41e7c4a968dced6d30a5b992b5dd7f112a292161b13ec9359ec313e77733ed",
+    "subsetExactObjectCount": 17,
+    "existingCanonicalSubset": true,
+    "canonicalSubsetFile": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "noDuplicateGeometryAssetAdded": true,
+    "selected17Polygons": 17,
+    "old17PathExactToPriorReference": 17
+  },
+  "unitCodes": {
+    "01:001:00:012:0673": "10001150001",
+    "01:001:00:012:0674": "10001150002",
+    "01:001:00:012:0675": "10001150003",
+    "01:001:00:012:0676": "10001150016",
+    "01:001:00:012:0677": "10001150004",
+    "01:001:00:012:0678": "10001150005",
+    "01:001:00:012:0679": "10001150014",
+    "01:001:00:012:0680": "10001150006",
+    "01:001:00:012:0681": "10001150018",
+    "01:001:00:012:0682": "10001150007",
+    "01:001:00:012:0683": "10001150009",
+    "01:001:00:012:0684": "10001150015",
+    "01:001:00:012:0685": "10001150008",
+    "01:001:00:012:0687": "10001150017",
+    "01:001:00:012:0688": "10001150010",
+    "01:001:00:012:0689": "10001150019",
+    "01:001:00:012:0691": "10001150012"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:012:0673",
+      "name": "興珍村",
+      "mapId": "10001150001",
+      "geoOriginalId": "65000150001",
+      "postMergerName": "興珍里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          1009
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          378
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1025
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3793,
+        "ballots_cast": 2493,
+        "valid_votes": 2412,
+        "invalid_votes": 81
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150001"
+    },
+    {
+      "id": "01:001:00:012:0674",
+      "name": "更寮村",
+      "mapId": "10001150002",
+      "geoOriginalId": "65000150002",
+      "postMergerName": "更寮里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          380
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          144
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          266
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1121,
+        "ballots_cast": 809,
+        "valid_votes": 790,
+        "invalid_votes": 19
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150002"
+    },
+    {
+      "id": "01:001:00:012:0675",
+      "name": "集福村",
+      "mapId": "10001150003",
+      "geoOriginalId": "65000150003",
+      "postMergerName": "集福里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          387
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          550
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          790
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2583,
+        "ballots_cast": 1762,
+        "valid_votes": 1727,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150003"
+    },
+    {
+      "id": "01:001:00:012:0676",
+      "name": "集賢村",
+      "mapId": "10001150016",
+      "geoOriginalId": "65000150016",
+      "postMergerName": "集賢里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          621
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          530
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          707
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2810,
+        "ballots_cast": 1895,
+        "valid_votes": 1858,
+        "invalid_votes": 37
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150016"
+    },
+    {
+      "id": "01:001:00:012:0677",
+      "name": "觀音村",
+      "mapId": "10001150004",
+      "geoOriginalId": "65000150004",
+      "postMergerName": "觀音里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          249
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          158
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          416
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1242,
+        "ballots_cast": 846,
+        "valid_votes": 823,
+        "invalid_votes": 23
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150004"
+    },
+    {
+      "id": "01:001:00:012:0678",
+      "name": "成州村",
+      "mapId": "10001150005",
+      "geoOriginalId": "65000150005",
+      "postMergerName": "成州里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          941
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          506
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1306
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4199,
+        "ballots_cast": 2800,
+        "valid_votes": 2753,
+        "invalid_votes": 47
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150005"
+    },
+    {
+      "id": "01:001:00:012:0679",
+      "name": "成德村",
+      "mapId": "10001150014",
+      "geoOriginalId": "65000150014",
+      "postMergerName": "成德里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          475
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          274
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          714
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2223,
+        "ballots_cast": 1493,
+        "valid_votes": 1463,
+        "invalid_votes": 30
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150014"
+    },
+    {
+      "id": "01:001:00:012:0680",
+      "name": "成功村",
+      "mapId": "10001150006",
+      "geoOriginalId": "65000150006",
+      "postMergerName": "成功里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          874
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          435
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1017
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3696,
+        "ballots_cast": 2366,
+        "valid_votes": 2326,
+        "invalid_votes": 40
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150006"
+    },
+    {
+      "id": "01:001:00:012:0681",
+      "name": "成泰村",
+      "mapId": "10001150018",
+      "geoOriginalId": "65000150018",
+      "postMergerName": "成泰里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          800
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          345
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          688
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2754,
+        "ballots_cast": 1877,
+        "valid_votes": 1833,
+        "invalid_votes": 44
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150018"
+    },
+    {
+      "id": "01:001:00:012:0682",
+      "name": "五龍村",
+      "mapId": "10001150007",
+      "geoOriginalId": "65000150007",
+      "postMergerName": "五龍里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          445
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          165
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          249
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1198,
+        "ballots_cast": 872,
+        "valid_votes": 859,
+        "invalid_votes": 13
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150007"
+    },
+    {
+      "id": "01:001:00:012:0683",
+      "name": "五福村",
+      "mapId": "10001150009",
+      "geoOriginalId": "65000150009",
+      "postMergerName": "五福里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          586
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          595
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          815
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2882,
+        "ballots_cast": 2023,
+        "valid_votes": 1996,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150009"
+    },
+    {
+      "id": "01:001:00:012:0684",
+      "name": "六福村",
+      "mapId": "10001150015",
+      "geoOriginalId": "65000150015",
+      "postMergerName": "六福里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          496
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          332
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          981
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2636,
+        "ballots_cast": 1841,
+        "valid_votes": 1809,
+        "invalid_votes": 32
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150015"
+    },
+    {
+      "id": "01:001:00:012:0685",
+      "name": "五股村",
+      "mapId": "10001150008",
+      "geoOriginalId": "65000150008",
+      "postMergerName": "五股里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          445
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          128
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          437
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1664,
+        "ballots_cast": 1022,
+        "valid_votes": 1010,
+        "invalid_votes": 12
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150008"
+    },
+    {
+      "id": "01:001:00:012:0687",
+      "name": "民義村",
+      "mapId": "10001150017",
+      "geoOriginalId": "65000150017",
+      "postMergerName": "民義里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          632
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          303
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          872
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2548,
+        "ballots_cast": 1840,
+        "valid_votes": 1807,
+        "invalid_votes": 33
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150017"
+    },
+    {
+      "id": "01:001:00:012:0688",
+      "name": "德音村",
+      "mapId": "10001150010",
+      "geoOriginalId": "65000150010",
+      "postMergerName": "德音里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          781
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          365
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1400
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3732,
+        "ballots_cast": 2607,
+        "valid_votes": 2546,
+        "invalid_votes": 61
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150010"
+    },
+    {
+      "id": "01:001:00:012:0689",
+      "name": "水碓村",
+      "mapId": "10001150019",
+      "geoOriginalId": "65000150019",
+      "postMergerName": "水碓里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          916
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          949
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1565
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5158,
+        "ballots_cast": 3502,
+        "valid_votes": 3430,
+        "invalid_votes": 72
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150019"
+    },
+    {
+      "id": "01:001:00:012:0691",
+      "name": "貿商村",
+      "mapId": "10001150012",
+      "geoOriginalId": "65000150012",
+      "postMergerName": "貿商里",
+      "votes": [
+        [
+          "2005-township:台北县:regional:五股乡:1",
+          107
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:2",
+          281
+        ],
+        [
+          "2005-township:台北县:regional:五股乡:3",
+          1175
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2117,
+        "ballots_cast": 1587,
+        "valid_votes": 1563,
+        "invalid_votes": 24
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001150012"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:012:0686",
+      "name": "陸一村",
+      "reason": "no exact old-coded maintained historical reference path; official military housing redevelopment from 2002 through 2007; preserve unassigned"
+    },
+    {
+      "id": "01:001:00:012:0690",
+      "name": "德泰村",
+      "reason": "official 2006 split to 德泰/福德, precise effective day not asserted; 2005 Dec roster prelists new village after election date"
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 19,
+    "originalVoteCells": 57,
+    "originalStatsFields": 76,
+    "parentStats": [
+      52965,
+      35974,
+      35243,
+      731
+    ],
+    "sumRawCandidateVotes": [
+      11486,
+      7475,
+      16282
+    ],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "proposedHistoricalReferences": 17,
+    "originalValuesCheckedInNewReferences": 51,
+    "originalStatsCheckedInNewReferences": 68,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      930,
+      0,
+      0
+    ],
+    "expectedRuntimeAfter": [
+      947,
+      0,
+      0
+    ],
+    "priorFullyUnmappedNotLocator": true,
+    "priorTotalOriginalUnits": 1014,
+    "priorFullyUnmapped": 84,
+    "expectedFullyUnmappedAfter": 67,
+    "newRenderedHistoricalReferencePaths": 17
+  },
+  "oldRuntime": {
+    "matched": 930,
+    "groups": 0,
+    "locations": 0
+  },
+  "expectedRuntime": {
+    "matched": 947,
+    "groups": 0,
+    "locations": 0
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected17ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact17": true,
+    "december2005Exact17": true,
+    "march2006Exact17": true,
+    "allThreeOriginalArchivesDigestRechecked": true,
+    "decemberAdditionalCodesNotElectionDayRoster": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "selectedSameNamesAndOldNewCodes": 17
+  },
+  "officialSplitEvidence": {
+    "municipalFude": {
+      "url": "https://www.wugu.ntpc.gov.tw/home.jsp?id=fa9e8e9a4951a136",
+      "claim": "official district source independently indexed: 2006 福德 split from 德泰村",
+      "retrieval": "Indexed official page reproduced description; direct raw HTTP 503 on repeated attempts; no byte hash asserted",
+      "exactDay": null
+    },
+    "municipalDetai": {
+      "url": "https://www.wugu.ntpc.gov.tw/home.jsp?id=0e5c381b9422bf7e",
+      "claim": "official district source independently indexed: 2006 德泰 split into 德泰 and 福德",
+      "retrieval": "Indexed official page reproduced description; direct raw HTTP 503 on repeated attempts; no byte hash asserted",
+      "exactDay": null
+    },
+    "cec2006SeparateRoster": {
+      "url": "https://web.cec.gov.tw/api/file/5c40b0c8-a099-4413-beae-cf0c11922198.pdf",
+      "sha256": "fc6383dc20555a3a07c6a2e0c578cf6e2d6edb2981447b792bf78b7e70e2a249",
+      "bytes": 674271,
+      "pdfPages": [
+        87,
+        88
+      ],
+      "date": "2006-06-10",
+      "claim": "Official original separately lists 德泰村 and 福德村. Boundary corroboration only; not ingesting village-chief election."
+    },
+    "municipalLuyi": {
+      "url": "https://www.wugu.ntpc.gov.tw/home.jsp?id=af6b347895e3de2c",
+      "sha256": "281ea592f66cc5544a838bd88285b6f67f90adfbdd5163c889935d495b389d10",
+      "bytes": 86282,
+      "claim": "陸一村 created 1970, 2002 redevelopment led residents to relocate temporarily; original 2005 boundary not evidenced."
+    },
+    "executiveYuanLuyi": {
+      "url": "https://www.ey.gov.tw/Page/85695CF8981C15BD/f3d3cc10-4727-44e7-9540-043e12c9d04c",
+      "sha256": "a757109e1a8955f9f7a1bc484ab2ecead93a50a5a4df88db12ca25723c46f6cf",
+      "bytes": 95188,
+      "claim": "2002 start and planned 2007 completion of 陸光一村 military housing reconstruction. Not proof of legal village boundary."
+    },
+    "officialDecemberAdditionNotice": {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/fb526541-8c8b-49d2-a224-7b7674b29b7e.txt",
+      "sha256": "ab407058e7f31fc689458999dd0b93c136d08bb018de3a11c62e2958b7470d9a",
+      "bytes": 1215,
+      "verbatimRows": [
+        "10001150020  臺北縣五股鄉福德村"
+      ],
+      "noticeDoesNotStateEffectiveDate": true
+    },
+    "splitParents": [
+      "德泰村"
+    ],
+    "newDescendantsExcluded": [
+      "福德村"
+    ],
+    "heldNonexact": [
+      "陸一村"
+    ],
+    "oneParentAndOneDescendantHeld": true,
+    "registryVsLegalEffectiveDateDifferenceHeld": true,
+    "noLegalGeometryOrVoteSplitClaim": true
+  }
+}
