@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "scope": "four prior publicly visible winner notices only",
+  "actualPublishedMain": "05b751d1d092287c28668bae61d03b3104c94f9f",
+  "proofPath": "reports/research-handoffs/20261230-closed594-four-winner-notices-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 594,
+      "head": "2f0dd5d55ad9fe2fbffdc7531c2765c81eb38c2f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-594-four-winner-notices-narrow-adoption",
+      "reviewedAtMain": "05b751d1d092287c28668bae61d03b3104c94f9f",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:2023-09-16:金门县:烏坵鄉#winner-announcement",
+        "by:legislative:2023-03-04:南投县:2#winner-announcement",
+        "by:legislative:2023-01-08:台北市:3#winner-announcement",
+        "by:legislative:2022-01-09:台中市:2#winner-announcement"
+      ],
+      "remaining": [
+        "village:by:township:2023-09-16:金门县:烏坵鄉",
+        "village:by:legislative:2023-03-04:南投县:2",
+        "village:by:legislative:2023-01-08:台北市:3",
+        "village:by:legislative:2022-01-09:台中市:2"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2022-2023-legislative-and-wuqiu-notices.md",
+          "blob": "a1250e6f0523e7775aea7eec5071ef1a35d46e00",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+          "blob": "622f28a0f4564f308e56930fa3830090328843bb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/verify-2022-2023-legislative-and-wuqiu-notices.py",
+          "blob": "9cc09e44eec4a025fa628efbb784e04442f9e107",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+          "blob": "0170a2915f6fc7d0753bcc89276e94631f9e50d1",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "29a1926a6a974c7664ced7d7396392a472539e3c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "8c9b01e42b19125821fc47975721deb16b3cd8ed",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed594-four-winner-notices-actual-adoption-proof.json",
+          "blob": "0b0af910c6a68426a205add401e3a6c9f3081db7",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "05b751d1d092287c28668bae61d03b3104c94f9f",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed594-four-winner-notices-actual-adoption-proof.json",
+        "scope": "Only four prior public winner notices actual browser verified; Nantou alternate same-number original official CEC source, no byte-identity to Gazette.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2023-09-16:金门县:烏坵鄉",
+            "winnerAnnouncement",
+            {
+              "date": "2023-09-18",
+              "documentNumber": "金選一字第1123150156號",
+              "evidenceLevel": "sealed-original-notice",
+              "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+              "sourceSha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "蔡金照",
+                "gender": "男",
+                "party_recommendation": "無",
+                "votes": 61
+              },
+              "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+              "researchPR": 594,
+              "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+              "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/5041adca-05fb-462b-9a36-40d5174eecb0.pdf#page=1",
+                "sha256": "1309faf9fe65066d3f953e3c2a0225c80c31c9acbbe17a54efe037a3844cf80e",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+                "notes": "第251次会议第八项案号1复核实际公告日期、字号；公告原图有印章、签名。",
+                "corroboratingSource": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+                "corroboratingSha256": "5afe54ab9dfe4a12b860a46821f997df4fb37188fd63ea7ee9eb50b29ebe57f4"
+              }
+            }
+          ],
+          [
+            "by:legislative:2023-03-04:南投县:2",
+            "winnerAnnouncement",
+            {
+              "date": "2023-03-10",
+              "documentNumber": "中選務字第1123150088號",
+              "evidenceLevel": "official-text-checked",
+              "source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.pdf#page=1",
+              "sourceSha256": "337a65ad76b5e2b7ec806683890eea84c79ec032103c0bde57351f1dbb960bb4",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "蔡培慧",
+                "gender": "女",
+                "party_recommendation": "民主進步黨",
+                "votes": 45218
+              },
+              "review": "官方公告可读正文独立核对姓名、推荐、性别、票数、日期、文号；PDF影像未独立复核。",
+              "researchPR": 594,
+              "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+              "gazettePublicationDate": "2023-03-13",
+              "independentTextSource": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029045/ch02/type3/gov15/num5/Eg.htm",
+              "previousEvidenceLevel": "official-text-checked",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+                "sha256": "ba95c9b85bc52dea88db5925314cccaf5872129f5daf0b3259189d7b15356bda",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": false,
+                "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+                "notes": "直接重取CEC同号公告并逐项目验；原留档行政院公报PDF本轮403，保留原指纹，不将同公告两版算独立数据源。"
+              }
+            }
+          ],
+          [
+            "by:legislative:2023-01-08:台北市:3",
+            "winnerAnnouncement",
+            {
+              "date": "2023-01-13",
+              "documentNumber": "中選務字第1123150012號",
+              "evidenceLevel": "original-notice",
+              "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+              "sourceSha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "王鴻薇",
+                "gender": "女",
+                "party_recommendation": "中國國民黨",
+                "votes": 60519
+              },
+              "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+              "researchPR": 594,
+              "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+              "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+                "sha256": "4e6a69b74cbcf0767c91018db62aaf722e623ff585e2eedb8ec9d376978b08d3",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+                "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+              }
+            }
+          ],
+          [
+            "by:legislative:2022-01-09:台中市:2",
+            "winnerAnnouncement",
+            {
+              "date": "2022-01-14",
+              "documentNumber": "中選務字第1113150006號",
+              "evidenceLevel": "original-notice",
+              "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+              "sourceSha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "林靜儀",
+                "gender": "女",
+                "party_recommendation": "民主進步黨",
+                "votes": 88752
+              },
+              "review": "蛋卷原页转录及指纹；主聊天与现库当选人、推荐、性别、票数逐项核对；原图未独立复核。",
+              "researchPR": 594,
+              "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+              "previousEvidenceLevel": "official-record-facsimile-research-transcription",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+                "sha256": "cb9f99e856a1010cdf443d8187f22e0b20655d25829446b784077740f1f6d29b",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-650-four-notices-replay.json",
+                "notes": "重取官方PDF原件，SHA256与原档相同，文字层和第一页渲染一致。"
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 4,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 4,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Nantou CEC source is same document number alternate official PDF; original Gazette PDF hash preserved, not byte-identical, not counted as independent source. Gazette publication date 2023-03-13 vs notice 2023-03-10.",
+        "Only four already-visible winner notices credited in narrow scope. Village original returns, boundaries, election-day rosters and mapping held as per exact queue. No new formal fields, no vote/seat/statistics/maps, no legal boundary, no closure or freeze.",
+        "Prior #650 visual report is reused as support only, existing #650 separate receipt scope Nanzhuang/Tongluo is not counted again."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
