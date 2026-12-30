@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "f3cdbf6295d619785872be74ac3cc5179a7c0293",
+  "revision": "f3aadd15f90972d513eab536df6fb0fd5267c02d",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5316,
+  "taskCount": 5314,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3593,
+    "P3": 3591,
     "P4": 733
   },
   "byYear": {
@@ -38,11 +38,11 @@
     "2018": 183,
     "2020": 90,
     "2022": 157,
-    "2024": 75,
+    "2024": 73,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1112,
+    "legislative": 1110,
     "provincial-council": 291,
     "council": 1686,
     "township": 815,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1021,
-    "unverified": 4008,
+    "unverified": 4006,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -112746,54 +112746,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ab2f130020692f87a8b933a5",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ab690082de043fddf0b1ae11",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
