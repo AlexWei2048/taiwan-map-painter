@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "c76254125699e98770a37fee3b032271f151af77",
+  "revision": "ce157a01316c6aeeb58fffedf08452e010c0fdd8",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5327,
+  "taskCount": 5323,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3603,
+    "P3": 3599,
     "P4": 734
   },
   "byYear": {
@@ -37,14 +37,14 @@
     "2016": 91,
     "2018": 183,
     "2020": 90,
-    "2022": 158,
-    "2024": 84,
+    "2022": 157,
+    "2024": 81,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1121,
+    "legislative": 1118,
     "provincial-council": 291,
-    "council": 1687,
+    "council": 1686,
     "township": 816,
     "national-assembly": 457,
     "mayor": 626,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1022,
-    "unverified": 4018,
+    "unverified": 4014,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -109088,30 +109088,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "982a8a82a429a8eb27d4d43a",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "9d4de0bd7bf39f5fc12506a0",
       "year": 2022,
       "office": "council",
@@ -112352,30 +112328,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "707a66395b09e081d95622b5",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "723351a7639d8d3000f43697",
       "year": 2024,
       "office": "legislative",
@@ -112550,30 +112502,6 @@
       "electorate": "",
       "level": "county",
       "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "82eb902baa3ef2d53ccdd075",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -112962,30 +112890,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "aadf0f757856e4f1b67e42db",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
