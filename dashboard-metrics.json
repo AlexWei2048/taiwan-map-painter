@@ -11,12 +11,14 @@
     "verifyLiveCompletedAt": "2026-12-30T02:22:02Z",
     "independentPublicCheck": {
       "source": "Protected Pages + MainChat PR receipts + independent public report bytes",
-      "status": "verified",
+      "status": "reports_verified_cold_entry_blocked",
       "reportFilesMatched": 6,
       "reportFilesChecked": 6,
       "verifiedAt": "2026-12-30T02:37:54.280Z",
-      "scope": "Six actual report files exact Git blobs 53469790 bytes. #1443–1445 formal receipts; #1443 +125 references only. Actual 29 valid/382 stale due changed dependencies, not underlying research loss. Private Site UI unavailable.",
-      "referenceMapAssociationsAdded": 0
+      "scope": "Six actual report files exact Git blobs 53469790 bytes. #1443–1445 formal receipts; #1443 +125 references only. Actual 29 valid/382 stale due changed dependencies, not underlying research loss. Private Site UI unavailable. IMPORTANT subsequent uncached public entry check found HTTP400 loading history-loader.js due overlong entry cache-busting URL. Six reports remain byte verified; prior protected/browser receipts do not prove cold entry now works, and actual browser rerender remains pending #1446 fix. Do not treat affected entry rendering as verified until fixed.",
+      "referenceMapAssociationsAdded": 0,
+      "coldEntryStatus": "blocked_http400_pending_fix",
+      "coldEntryObservedAt": "2026-12-30T02:42:29.574Z"
     }
   },
   "open": {
