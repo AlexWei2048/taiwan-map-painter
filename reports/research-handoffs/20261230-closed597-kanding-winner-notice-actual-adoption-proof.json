@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "status": "actual previously published narrow winner notice only",
+  "actualPublishedMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+  "number": 597,
+  "head": "3b10ca2972513c4a6c4eb014def4dc5595a342d0",
+  "mergedAt": "2026-12-10T06:33:14Z",
+  "mergeCommit": "46278ee6c5e717e7387fb90d267fd2e52e361edc",
+  "originalPRFilesExact": 3,
+  "officialRefetch": {
+    "http": 200,
+    "bytes": 97960,
+    "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+    "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+    "freshTextPage1": false,
+    "previousIndependentVisualReviewDate": "2026-12-24",
+    "previousVisualEvidence": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+    "sameBytes": true,
+    "freshVisual": false,
+    "accessibleCopy": {
+      "http": 200,
+      "bytes": 61370,
+      "sha256": "d3bed5b0ed877b88adb29a31920cbebd96a42cb15dc98acf74572809d4dbb942",
+      "source": "https://web.cec.gov.tw/api/file/fc8848dc-8c22-48cc-9fff-26e15b8a809f.pdf#page=1",
+      "freshTextPage1": true,
+      "sameNoticeNotIndependentSource": true,
+      "date": "2020-07-17",
+      "documentNumber": "屏選一字第10931502081號"
+    }
+  },
+  "actualUi": {
+    "route": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=597#/history/township/2020?level=district&metric=party&view=candidates&nature=by-election&byContest=by%3Atownship%3A2020-07-11%3A%E5%B1%8F%E4%B8%9C%E5%8E%BF%3A%E5%B4%81%E9%A0%82%E9%84%89",
+    "selected": "2020-07-11 屏东县 崁顶乡",
+    "visibleNotice": {
+      "label": "当选公告",
+      "href": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1"
+    },
+    "winner": {
+      "name": "曾辉地",
+      "gender": "男",
+      "party": "无党籍",
+      "votes": 2838,
+      "share": "47.10%",
+      "elected": true
+    },
+    "loader": "78f4e2f5f5d32b14ae6b8c254a33f45512c058a7"
+  },
+  "formalMirrorExactlyEqual": true,
+  "actualPublicExactBlobs": {
+    "asset": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+    "gazette": "3ad7652b87df9e77390761d8c44297d50275686e",
+    "core": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+    "ui": "aefa42414885910efdadca5fceb248dee623e381"
+  },
+  "adoptedPreviously": [
+    "by:township:2020-07-11:屏东县:崁頂鄉",
+    "winnerAnnouncement",
+    {
+      "date": "2020-07-17",
+      "documentNumber": "屏選一字第10931502081號",
+      "evidenceLevel": "sealed-original-notice",
+      "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+      "sourceSha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+      "locator": "PDF第1页",
+      "winnerAsPrinted": {
+        "name": "曾輝地",
+        "gender": "男",
+        "partyRaw": "無",
+        "partyHeadingRaw": "推薦之政黨",
+        "votes": 2838
+      },
+      "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+      "researchPR": 597,
+      "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+      "previousEvidenceLevel": "research-transcription-pending-independent-review",
+      "independentReview": {
+        "reviewedAt": "2026-12-24",
+        "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+        "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+        "page": 1,
+        "visualReview": true,
+        "originalStoredBytesMatch": true,
+        "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+        "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。"
+      }
+    }
+  ],
+  "actualInactiveSourceAndPrecinctRows": [
+    {
+      "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#precinct-provenance",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "逐所研究转录复算与现库总票一致；原图待复核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf"
+        ],
+        "acceptance": "保留证据；不重复计入乡级结果。",
+        "researchPR": 592,
+        "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#precinct-provenance",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "逐所研究转录复算与现库总票一致；原图待复核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c5a21ac6-0516-4521-aba1-592858c39f33.pdf"
+        ],
+        "acceptance": "保留证据；不重复计入乡级结果。",
+        "researchPR": 595,
+        "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "仅排定2025-02-20公告，实际日期和文号待核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf"
+        ],
+        "acceptance": "不以预定日作为实际公告日。",
+        "researchPR": 592,
+        "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-24",
+        "state": "resolved",
+        "findings": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。 2026-12-24独立复验：重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1"
+        ],
+        "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+        "independentEvidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#precinct-scope",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "设置公告所号与既有明细所数核对；原图待独立复阅。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c67a9841-e40c-4b06-9b7a-e82eeeb714ae.pdf#page=1"
+        ],
+        "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#precinct-scope",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "设置公告所号与既有明细所数核对；原图待独立复阅。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2"
+        ],
+        "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    }
+  ],
+  "actualActiveVillageRemaining": [
+    {
+      "id": "village:by:township:2025-02-15:台东县:兰嶼鄉",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-02-15",
+      "county": "台东县",
+      "district": "兰嶼鄉",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json",
+        "units": 4,
+        "voteCells": 16,
+        "statisticsFields": 16,
+        "grain": "official_whole_village",
+        "mapRenderable": false,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ]
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-lanyu-village-intake-proof.json",
+        "scope": "official_four_whole_villages",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    },
+    {
+      "id": "village:by:township:2020-07-11:屏东县:崁頂鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-07-11",
+      "county": "屏东县",
+      "district": "崁頂鄉",
+      "ballot": "regional",
+      "state": "partial",
+      "expectedVillages": null,
+      "verifiedVillageReturns": {
+        "file": "assets/historical-by-election-returns/2020-07-11-kanding-village-results.json",
+        "units": 8,
+        "voteCells": 24,
+        "statisticsFields": 32,
+        "grain": "official_whole_village",
+        "mapRenderable": false,
+        "fields": [
+          "original_returns",
+          "statistics"
+        ]
+      },
+      "verifiedActualScope": {
+        "file": "reports/research-handoffs/20261221-kanding-2020-whole-village-proof.json",
+        "scope": "official_whole_village_and_disjoint_neighborhood_ranges",
+        "fields": [
+          "actual_scope",
+          "mapping"
+        ],
+        "mapRenderable": false
+      },
+      "fields": [
+        "election_date_roster",
+        "boundary"
+      ]
+    }
+  ],
+  "netNewFormalFields": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false,
+  "scopeExclusions": [
+    "Only 2020 Kanding official winner notice visible in actual UI. Excludes 12 Kanding/4 Lanyu precinct mappings, 2025 Lanyu winner notice, and the other village-chief row.",
+    "No new raw votes, maps, source codes, legal boundary, task delta or full closure/freeze; Kanding/Lanyu precinct-provenance separate inactive holds preserved."
+  ]
+}

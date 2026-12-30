@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "scope": "two prior publicly visible Nantou winner notices only",
+  "actualPublishedMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+  "proofPath": "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 598,
+      "head": "60aea9580c089774ed44fbbdb040fd484248fee5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-598-nantou-two-winner-notices-narrow-adoption",
+      "reviewedAtMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:2011-01-08:南投县:草屯鎮#winner-announcement",
+        "by:township:2016-08-06:南投县:仁愛鄉#winner-announcement"
+      ],
+      "remaining": [
+        "by:township:2011-09-17:南投县:集集鎮#primary-source",
+        "by:township:2011-01-08:南投县:草屯鎮#precinct-provenance",
+        "village:by:township:2011-01-08:南投县:草屯鎮",
+        "village:by:township:2016-08-06:南投县:仁愛鄉",
+        "village:by:township:2011-09-17:南投县:集集鎮"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/20261210-nantou-pre-2020-notices.md",
+          "blob": "611fa6410f78b147354f5b78acd382a1207bfd54",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+          "blob": "dfc21327aeaac87b291fca5b31346e6e51e06a86",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/verify.py",
+          "blob": "922fa7d46a511c5f9b2cac34d2ae6fb5f7bfdb8c",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "blob": "5884f24b9cdf54caa9bcd8ad519ceb1e6607dd66",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "kind": "production"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+          "kind": "audit"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "78f4e2f5f5d32b14ae6b8c254a33f45512c058a7",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "6511772220f889d5cfaeba218bd35710d1439bfe",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-actual-adoption-proof.json",
+          "blob": "301af3e8c55be0ae9153467ad00425b068d0b1a8",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-actual-adoption-proof.json",
+        "scope": "Only two 2011 Caotun/2016 Renai official winner notices actual browser verified; original heading 黨籍 not nomination. Jiji and Caotun precinct source not credited.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2011-01-08:南投县:草屯鎮",
+            "winnerAnnouncement",
+            {
+              "date": "2011-01-15",
+              "documentNumber": "投選一字第1003150006號",
+              "evidenceLevel": "official-text-checked",
+              "source": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1",
+              "sourceSha256": "45af5b37169766b55a67431b10b323aa8b406b074410c746b02ef459625e41d0",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "洪國浩",
+                "gender": "男",
+                "partyRaw": "民主進步黨",
+                "partyHeadingRaw": "黨籍",
+                "votes": 15809
+              },
+              "review": "正式公告可读正文已独立核对；影像无法重取，原件指纹沿用研究。",
+              "researchPR": 598,
+              "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+              "independentTextSource": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1"
+            }
+          ],
+          [
+            "by:township:2016-08-06:南投县:仁愛鄉",
+            "winnerAnnouncement",
+            {
+              "date": "2016-08-10",
+              "documentNumber": "投選一字第1053150197號",
+              "evidenceLevel": "original-notice",
+              "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+              "sourceSha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "江子信",
+                "gender": "男",
+                "partyRaw": "無",
+                "partyHeadingRaw": "黨籍",
+                "votes": 3616
+              },
+              "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+              "researchPR": 598,
+              "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+              "previousEvidenceLevel": "research-transcription-pending-independent-review",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+                "sha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+                "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印字段标题為黨籍，值無，不推定为正式推荐。"
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 2,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 5,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "Only two already-visible Caotun/Renai winner notices credited. Both raw heading 黨籍, not 推薦之政黨; does not establish formal nomination.",
+        "Caotun 61 polling station source provenance remains inactive pending original visual replay. Jiji official losing full return and original notice body still unavailable, active primary-source retained.",
+        "All three six-field village tasks remain missing; no data or geo increment, no closure/freeze. #616 separate 2007 scope not counted."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
