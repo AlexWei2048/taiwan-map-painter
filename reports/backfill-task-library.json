@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "208b07d75b33bbb9a349c764cf96e24b2b47b02e",
+  "revision": "c620855ff760fdb067df3e062a99528a5effc7f4",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5363,
+  "taskCount": 5353,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
     "P3": 3628,
-    "P4": 745
+    "P4": 735
   },
   "byYear": {
     "1989": 616,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1648,
+    "1994": 1638,
     "1995": 78,
     "1996": 169,
     "1998": 280,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1121,
     "provincial-council": 291,
-    "council": 1701,
+    "council": 1691,
     "township": 816,
     "national-assembly": 457,
     "mayor": 648,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 47,
-    "missing": 1032,
+    "missing": 1022,
     "unverified": 4044,
     "partial": 240
   },
@@ -124003,28 +124003,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "49b5abb8066659aca590a206",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:18",
-      "name": "吴顺源",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "49d77c4c78f81733e453e2a4",
       "year": 1994,
       "office": "council",
@@ -124465,28 +124443,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "50fdba2b8bcc2e5150fbed5f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:19",
-      "name": "李爱华",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "513b593338cfda584c942390",
       "year": 1994,
       "office": "council",
@@ -124760,28 +124716,6 @@
       "district": "第2选举区",
       "recordId": "1994-council-counties:台南市:regional:第2选举区:13",
       "name": "李云溥",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "55823a87f48f5eb7ea3ba8d8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:10",
-      "name": "詹廷龙",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -125552,28 +125486,6 @@
       "district": "第3选举区",
       "recordId": "1994-council-counties:云林县:regional:第3选举区:3",
       "name": "陈振辉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "627d5891e06da2f592b52252",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:11",
-      "name": "高孔交",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -126907,28 +126819,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "826cabac7c4ffc566f538d99",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:5",
-      "name": "高启煌",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "827e1401a316adf78164e160",
       "year": 1994,
       "office": "council",
@@ -127027,28 +126917,6 @@
       "recordId": "1994-council-counties:基隆市:regional:第7选举区:4",
       "name": "陈隆镔",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "84973de1a403c168ed0d332a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:1",
-      "name": "许源聪",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -129569,28 +129437,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "b106697d7cbe6c2423830598",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:12",
-      "name": "吴耀湻",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "b21126bf3a4471db7294cf7f",
       "year": 1994,
       "office": "council",
@@ -129820,28 +129666,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:云林县:regional:第6选举区:7",
       "name": "吴义道",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "b6af5b035d44c1f4285736b2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:7",
-      "name": "林兴杰",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -130700,28 +130524,6 @@
       "district": "第9选举区",
       "recordId": "1994-council-counties:桃园县:regional:第9选举区:2",
       "name": "黄仁杞",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c8791a40bd1c17e922f48c7e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:20",
-      "name": "李铭三",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -133407,28 +133209,6 @@
       "recordId": "1994-council-counties:基隆市:regional:第7选举区:11",
       "name": "罗金城",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fb524c7fa6f01f38572d47ff",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:8",
-      "name": "吕清演",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -145290,6 +145070,766 @@
             "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
             "reviewer": "Chat",
             "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "84973de1a403c168ed0d332a",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "許源聰，马公市第1号，1035票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "許源聰，马公市第1号，1035票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "826cabac7c4ffc566f538d99",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "高啟煌，马公市第5号，467票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "高啟煌，马公市第5号，467票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b6af5b035d44c1f4285736b2",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林興傑，马公市第7号，440票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "林興傑，马公市第7号，440票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "fb524c7fa6f01f38572d47ff",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "呂清演，马公市第8号，1089票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "呂清演，马公市第8号，1089票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "55823a87f48f5eb7ea3ba8d8",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "詹廷龍，马公市第10号，865票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "詹廷龍，马公市第10号，865票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "627d5891e06da2f592b52252",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "高孔交，马公市第11号，452票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "高孔交，马公市第11号，452票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b106697d7cbe6c2423830598",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳耀湻，马公市第12号，575票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "吳耀湻，马公市第12号，575票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "49b5abb8066659aca590a206",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳順源，马公市第18号，475票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "吳順源，马公市第18号，475票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "50fdba2b8bcc2e5150fbed5f",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "李愛華，马公市第19号，549票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "李愛華，马公市第19号，549票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c8791a40bd1c17e922f48c7e",
+      "research": {
+        "checkedAt": "2026-12-30",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+        "checkedSources": [
+          {
+            "url": "https://www.phcouncil.gov.tw/history.php",
+            "locator": "第十二届任期1990-03-01至1994-02-28",
+            "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+            "locator": "第十二届议长、副议长及17名议员，共19席",
+            "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+            "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+            "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "李銘三，马公市第20号，650票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+        "acceptance": "同县同届候选键匹配，逐区有效票核对，保留既有32项。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-term12/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unavailable",
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "locator": "本轮索引请求503，未取到逐人任职字段"
+            },
+            "taiwanvotes": {
+              "state": "no_record",
+              "url": "https://www.taiwanvotes.tw/",
+              "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+            },
+            "cec": {
+              "state": "unchecked",
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+            }
+          },
+          "external": {
+            "roll": {
+              "state": "record",
+              "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+              "locator": "第十二届议长、副议长及17名议员，共19席",
+              "value": false,
+              "interpretation": "李銘三，马公市第20号，650票。1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "roll"
+            ],
+            "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-30"
           }
         }
       },
