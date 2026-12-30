@@ -88,11 +88,12 @@ test('Historical county mayors and councils use five shared election cycles with
    assert.equal(archive.reduce((sum,c)=>sum+c.seats,0),867);
    const sourced=council.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:')&&typeof c.incumbent_at_election==='boolean');
    const rawArchive=require('../assets/history-local-1994-council.json');
-   const sourceArchive=Local.applyLienchiang1994CouncilEvidence(Local.applyHualien1994CouncilEvidence(Local.applyHsinchu1994CouncilEvidence(Local.applyYunlin1994LiaoEvidence(Local.applyKeelung1994NonincumbentEvidence(rawArchive)))));
+   const sourceArchive=Local.applyLienchiang1994CouncilEvidence(Local.applyHualien1994CouncilEvidence(Local.applyHsinchu1994CouncilEvidence(Local.applyYunlin1994LiaoEvidence(Local.applyKeelung1994NonincumbentEvidence(Local.applyPenghu1994CouncilTerm(rawArchive))))));
    assert.equal(sourceArchive.districts.filter(d=>d.county==='新竹市').flatMap(d=>Object.values(d.incumbent_sources||{})).filter(s=>s.method==='contemporaneous_registration_occupation').length,4);
    const sourceEntries=sourceArchive.districts.flatMap(d=>d.candidates.map(c=>d.incumbent_sources?.[String(c[0])])).filter(s=>typeof s?.value==='boolean');
    assert.ok(sourceEntries.length>=546,'verified incumbency coverage must not regress');
    assert.ok(sourceEntries.filter(s=>s.value).length>=283,'verified incumbents must not regress');
+   assert.equal(sourceEntries.filter(s=>s.method==='complete_term_roll_and_contemporary_returns'&&s.value===false).length,10);
    assert.equal(sourced.length,sourceEntries.length);
    assert.equal(sourced.filter(c=>c.incumbent_at_election).length,sourceEntries.filter(s=>s.value).length);
    assert.ok(sourced.every(c=>c.incumbent_source?.source_url&&c.incumbent_source.value===c.incumbent_at_election));
