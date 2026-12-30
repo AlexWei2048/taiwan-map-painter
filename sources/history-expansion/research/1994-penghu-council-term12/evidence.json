@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "base": "2b61c0d1903ca66308949f1fa8bb0922a56c24ba",
+  "office": "council",
+  "county": "澎湖縣",
+  "date": "1994-01-29",
+  "term": 12,
+  "start": "1990-03-01",
+  "end": "1994-02-28",
+  "sources": [
+    {
+      "url": "https://www.phcouncil.gov.tw/history.php",
+      "locator": "第十二届任期1990-03-01至1994-02-28",
+      "sha256": "3d1dfdf566b067bbb4bdb4860697d2529aaabc3fb85177503e2b0b9912f2ffd9",
+      "access": "已读原件"
+    },
+    {
+      "url": "https://www.phcouncil.gov.tw/show/history.php?no=N06050012",
+      "locator": "第十二届议长、副议长及17名议员，共19席",
+      "sha256": "a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a",
+      "access": "已读原件"
+    },
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+      "locator": "澎湖县志印102页表2-23，第十二届6区名册及备注。第十一届的病故及辞职不跨届套用。",
+      "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+      "access": "已读原件"
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199001/pb19900121_02.jpg",
+      "locator": "建国日报1990-01-21第2版，第十二届19位当选人",
+      "sha256": "b11a68c23c91ebedcdaf48aa4f75c29528659d715302f2868cec2a38e5f8cdbe",
+      "access": "已读原件"
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+      "locator": "建国日报1994-01-30第3版，6区42人票数表，三角为连任、圆圈为新任。未当选者空栏不作身份凭据。",
+      "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+      "access": "已读原件"
+    },
+    {
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf",
+      "locator": "蔡明惠《选举研究》11(2)，印137页表1，仅用第十三届42人19席11人连任8人更替。第十二届连任合计与名册交集不同，未用于身份判定。",
+      "sha256": "e4ef9e5ee96ad8c7a829766d1306723c25a2585bf9551561b1691cb292587090",
+      "access": "已读原件"
+    }
+  ],
+  "primary": {
+    "nccu": {
+      "state": "unavailable",
+      "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+      "locator": "本轮索引请求503，未取到逐人任职字段"
+    },
+    "taiwanvotes": {
+      "state": "no_record",
+      "url": "https://www.taiwanvotes.tw/",
+      "locator": "本轮首页内嵌资料未见该届议员任职，范围仅限所读页面"
+    },
+    "cec": {
+      "state": "unchecked",
+      "url": "https://db.cec.gov.tw/ElecTable/",
+      "locator": "入口可打开，未取得该届个人任职字段，不作缺席依据"
+    }
+  },
+  "members": [
+    "黃建築",
+    "劉陳昭玲",
+    "張再扶",
+    "林敬欽",
+    "蘇崑雄",
+    "許南豐",
+    "洪榮郎",
+    "呂春茶",
+    "藍俊昇",
+    "許麗音",
+    "陳海山",
+    "陳進兩",
+    "李毓璋",
+    "黃宗妙",
+    "方榮一",
+    "許永春",
+    "歐中慨",
+    "許龍富",
+    "陳友志"
+  ],
+  "countyRoll": [
+    [
+      "張再扶",
+      "林敬欽",
+      "蘇崑雄",
+      "黃建築",
+      "許南豐",
+      "洪榮郎",
+      "呂春茶",
+      "藍俊昇",
+      "許麗音",
+      "陳海山"
+    ],
+    [
+      "陳進兩",
+      "劉陳昭玲",
+      "李毓璋"
+    ],
+    [
+      "黃宗妙",
+      "方榮一"
+    ],
+    [
+      "許永春",
+      "歐中慨"
+    ],
+    [
+      "許龍富"
+    ],
+    [
+      "陳友志"
+    ]
+  ],
+  "returns": "sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json",
+  "matches": [
+    [
+      1,
+      3,
+      "陳海山",
+      1922,
+      true
+    ],
+    [
+      1,
+      9,
+      "許麗音",
+      1977,
+      true
+    ],
+    [
+      1,
+      14,
+      "蘇崑雄",
+      1637,
+      true
+    ],
+    [
+      1,
+      15,
+      "洪榮郎",
+      1572,
+      true
+    ],
+    [
+      1,
+      16,
+      "張再扶",
+      1820,
+      true
+    ],
+    [
+      1,
+      17,
+      "黃建築",
+      2322,
+      true
+    ],
+    [
+      2,
+      1,
+      "劉陳昭玲",
+      1930,
+      true
+    ],
+    [
+      2,
+      4,
+      "李毓璋",
+      1568,
+      true
+    ],
+    [
+      2,
+      5,
+      "陳進兩",
+      2047,
+      true
+    ],
+    [
+      3,
+      3,
+      "方榮一",
+      1328,
+      true
+    ],
+    [
+      3,
+      5,
+      "黃宗妙",
+      9,
+      false
+    ],
+    [
+      4,
+      3,
+      "許永春",
+      1114,
+      false
+    ],
+    [
+      4,
+      4,
+      "歐中慨",
+      1570,
+      true
+    ],
+    [
+      6,
+      3,
+      "陳友志",
+      640,
+      false
+    ]
+  ],
+  "decisions": [
+    {
+      "taskId": "84973de1a403c168ed0d332a",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:1",
+      "candidate": [
+        1,
+        "許源聰",
+        1035,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "826cabac7c4ffc566f538d99",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:5",
+      "candidate": [
+        5,
+        "高啟煌",
+        467,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "b6af5b035d44c1f4285736b2",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:7",
+      "candidate": [
+        7,
+        "林興傑",
+        440,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "fb524c7fa6f01f38572d47ff",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:8",
+      "candidate": [
+        8,
+        "呂清演",
+        1089,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "55823a87f48f5eb7ea3ba8d8",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:10",
+      "candidate": [
+        10,
+        "詹廷龍",
+        865,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "627d5891e06da2f592b52252",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:11",
+      "candidate": [
+        11,
+        "高孔交",
+        452,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "b106697d7cbe6c2423830598",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:12",
+      "candidate": [
+        12,
+        "吳耀湻",
+        575,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "49b5abb8066659aca590a206",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:18",
+      "candidate": [
+        18,
+        "吳順源",
+        475,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "50fdba2b8bcc2e5150fbed5f",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:19",
+      "candidate": [
+        19,
+        "李愛華",
+        549,
+        "無黨籍",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false
+    },
+    {
+      "taskId": "c8791a40bd1c17e922f48c7e",
+      "recordId": "1994-council-counties:澎湖县:regional:第1选举区:20",
+      "candidate": [
+        20,
+        "李銘三",
+        650,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false
+    }
+  ],
+  "reason": "1994年1月29日仍属第十二届。县议会整届19席、县志分区名册和就职前当选名录逐人一致，未见该届另有递补。全县42人中14人与该届同名，其中11人连任，与同期票表逐人一致。另核第一选区10人均与整届名单无同名或单字近名，按完整任期名册交叉核定非现任。",
+  "limits": "完整任期名册交叉判定，未取得逐日出勤清册。未依据落选、原表空栏或本届党籍作推断。原有32项身份、票表原字和1990年身份保持原值。"
+}

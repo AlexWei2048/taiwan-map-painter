@@ -144,6 +144,56 @@
   }
   return archive;
  }
+ // Election day falls inside term 12. Use the entire sitting council,
+ // not just elected candidates, matched across all six districts.
+ function applyPenghu1994CouncilTerm(archive){
+  const fail=()=>{throw Error('1994澎湖县议员任期名册与票表不符')};
+  const term='黃建築 劉陳昭玲 張再扶 林敬欽 蘇崑雄 許南豐 洪榮郎 呂春茶 藍俊昇 許麗音 陳海山 陳進兩 李毓璋 黃宗妙 方榮一 許永春 歐中慨 許龍富 陳友志'.split(' ');
+  const patch=[
+   [ 1, "許源聰", 1035, "無黨籍", "男", false],
+   [ 5, "高啟煌", 467, "無黨籍", "男", false],
+   [ 7, "林興傑", 440, "民主進步黨", "男", false],
+   [ 8, "呂清演", 1089, "中國國民黨", "男", false],
+   [ 10, "詹廷龍", 865, "中國國民黨", "男", false],
+   [ 11, "高孔交", 452, "無黨籍", "男", false],
+   [ 12, "吳耀湻", 575, "無黨籍", "男", false],
+   [ 18, "吳順源", 475, "民主進步黨", "男", false],
+   [ 19, "李愛華", 549, "無黨籍", "女", false],
+   [ 20, "李銘三", 650, "無黨籍", "男", false]
+  ];
+  const districts=archive.districts.filter(d=>d.county==='澎湖縣'),first=districts.find(d=>d.number===1);
+  if(districts.length!==6||new Set(districts.map(d=>d.number)).size!==6||first?.scope!=='馬公市'||first.candidates.length!==21||new Set(term).size!==19)fail();
+  const names=new Set(),pending=new Set();
+  let elected=0,running=0,reElected=0;
+  for(const d of districts){
+   if(d.electorate!=='regional'||d.valid_votes!==[25472,6859,4931,4722,1973,1772][d.number-1]||
+      d.candidates.reduce((s,c)=>s+c[2],0)!==d.valid_votes||new Set(d.candidates.map(c=>c[0])).size!==d.candidates.length)fail();
+   for(const [number,name,,,,won] of d.candidates){
+    const prior=d.incumbent_sources?.[number],inTerm=term.includes(name);
+    if(names.has(name)||typeof won!=='boolean')fail();
+    names.add(name);
+    if(prior===undefined){if(d!==first||won||inTerm)fail();pending.add(number);}
+    else if(prior.value!==inTerm)fail();
+    if(won)elected++;
+    if(inTerm){running++;if(won)reElected++;}
+   }
+  }
+  if(names.size!==42||pending.size!==10||running!==14||elected!==19||reElected!==11)fail();
+  const next={...first.incumbent_sources};
+  for(const row of patch){
+   const [number,name,votes]=row,actual=first.candidates.find(c=>c[0]===number);
+   if(!pending.delete(number)||JSON.stringify(actual)!==JSON.stringify(row)||
+      term.some(n=>[...name].filter((c,i)=>c!==n[i]).length<2))fail();
+   next[number]={value:false,election_date:'1994-01-29',original_name:name,ballot_number:number,votes,
+    source_url:'https://www.phcouncil.gov.tw/show/history.php?no=N06050012',source_sha256:'a1f7154af993f0e4a86606fd5a346ea94a66f758dd9e8bc3cf8e065afc84e35a',
+    secondary_source:'https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg',secondary_source_sha256:'ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8',
+    source_report:'sources/history-expansion/research/1994-penghu-council-term12/evidence.json',
+    source_locator:'县议会第十二届任期至1994年2月28日，19席与县志表2-23及同期当选人一致。全县14人再参选、11人连任，按完整名册及逐人票表核定非现任。',
+    method:'complete_term_roll_and_contemporary_returns',confidence:'crosschecked_term_roster'};
+  }
+  if(pending.size)fail();
+  return {...archive,districts:archive.districts.map(d=>d===first?{...d,incumbent_sources:next}:d)};
+ }
  function loadLegacyCouncil(fetcher){
   if(!legacyCouncilRequest)legacyCouncilRequest=(async()=>{
    const response=await fetcher(legacyCouncilUrl);
@@ -167,7 +217,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(applyKeelung1994NonincumbentEvidence(archive)))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(applyKeelung1994NonincumbentEvidence(applyPenghu1994CouncilTerm(archive))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1225,7 +1275,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
