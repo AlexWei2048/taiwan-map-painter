@@ -1,0 +1,5895 @@
+{
+  "schemaVersion": 1,
+  "status": "actual generated scope compatibility and two narrow historical data receipts; release pending",
+  "actualMain": "443aed9928bf7449bb7b2925ca01e0bd8112f6a8",
+  "generatedHead": "9087159b9a443356fa3d1be3aa6945f995c9f02c",
+  "generatedTree": "13914eab784d3cd6f378ec408625bc4c0563977f",
+  "previousLedger": "78d8c804cd71c9941e31770152cce2969020cfbe",
+  "priorValid": 252,
+  "priorStale": 167,
+  "priorValidScopeKeys": [
+    "87:data",
+    "347:data",
+    "564:research_archive",
+    "620:data",
+    "346:data",
+    "350:data",
+    "168:data",
+    "518:data",
+    "522:data",
+    "530:data",
+    "563:research_archive",
+    "73:data",
+    "74:data",
+    "75:data",
+    "77:data",
+    "79:data",
+    "81:data",
+    "82:data",
+    "181:data",
+    "285:data",
+    "287:data",
+    "288:data",
+    "290:data",
+    "106:data",
+    "185:data",
+    "279:data",
+    "217:data",
+    "218:data",
+    "219:data",
+    "220:data",
+    "222:data",
+    "223:data",
+    "224:data",
+    "226:data",
+    "227:data",
+    "228:data",
+    "229:data",
+    "230:data",
+    "233:data",
+    "234:data",
+    "235:data",
+    "51:data",
+    "53:data",
+    "54:data",
+    "84:data",
+    "104:data",
+    "107:data",
+    "110:data",
+    "148:research_archive",
+    "203:research_archive",
+    "274:data",
+    "275:data",
+    "277:data",
+    "278:research_archive",
+    "280:data",
+    "281:data",
+    "282:data",
+    "283:data",
+    "284:data",
+    "291:data",
+    "292:data",
+    "134:data",
+    "136:data",
+    "138:data",
+    "140:data",
+    "141:data",
+    "143:data",
+    "145:data",
+    "146:data",
+    "150:data",
+    "151:data",
+    "152:data",
+    "240:data",
+    "241:data",
+    "244:data",
+    "245:data",
+    "246:data",
+    "268:data",
+    "270:data",
+    "271:data",
+    "272:data",
+    "273:data",
+    "197:data",
+    "253:data",
+    "255:data",
+    "257:data",
+    "236:data",
+    "238:data",
+    "357:data",
+    "340:data",
+    "341:data",
+    "342:data",
+    "415:data",
+    "416:data",
+    "358:data",
+    "361:data",
+    "363:data",
+    "89:data",
+    "90:data",
+    "91:data",
+    "155:data",
+    "156:data",
+    "158:data",
+    "92:data",
+    "93:data",
+    "94:data",
+    "95:data",
+    "49:data",
+    "56:data",
+    "61:data",
+    "62:data",
+    "97:data",
+    "100:data",
+    "101:data",
+    "102:data",
+    "58:data",
+    "64:data",
+    "66:data",
+    "68:data",
+    "69:data",
+    "109:data",
+    "129:data",
+    "149:data",
+    "160:data",
+    "212:data",
+    "213:data",
+    "214:data",
+    "215:data",
+    "205:data",
+    "207:data",
+    "208:data",
+    "209:data",
+    "210:data",
+    "162:data",
+    "261:data",
+    "262:data",
+    "265:data",
+    "266:data",
+    "200:data",
+    "295:data",
+    "163:data",
+    "202:data",
+    "198:data",
+    "259:data",
+    "260:data",
+    "186:data",
+    "180:data",
+    "191:data",
+    "299:data",
+    "300:data",
+    "302:data",
+    "119:data",
+    "537:data",
+    "549:data",
+    "584:data",
+    "440:data",
+    "495:data",
+    "862:data",
+    "187:data",
+    "193:data",
+    "194:data",
+    "195:data",
+    "607:data",
+    "608:data",
+    "609:data",
+    "610:data",
+    "611:data",
+    "96:data",
+    "99:data",
+    "114:data",
+    "670:data",
+    "671:data",
+    "672:data",
+    "698:data",
+    "699:data",
+    "700:data",
+    "703:data",
+    "705:data",
+    "706:data",
+    "707:data",
+    "708:data",
+    "762:data",
+    "776:data",
+    "783:data",
+    "895:data",
+    "897:data",
+    "898:data",
+    "821:data",
+    "719:data",
+    "720:data",
+    "735:data",
+    "738:data",
+    "424:data",
+    "425:data",
+    "492:data",
+    "612:data",
+    "465:data",
+    "472:data",
+    "487:data",
+    "533:data",
+    "573:data",
+    "535:data",
+    "434:data",
+    "435:data",
+    "438:data",
+    "546:data",
+    "431:data",
+    "660:data",
+    "433:data",
+    "467:data",
+    "478:data",
+    "501:data",
+    "539:data",
+    "588:data",
+    "591:data",
+    "199:data",
+    "323:data",
+    "371:data",
+    "624:data",
+    "627:data",
+    "887:data",
+    "249:data",
+    "336:data",
+    "313:data",
+    "319:data",
+    "320:data",
+    "412:data",
+    "445:data",
+    "441:data",
+    "116:data",
+    "772:data",
+    "823:data",
+    "807:data",
+    "650:data",
+    "232:data",
+    "325:data",
+    "326:data",
+    "327:data",
+    "329:data",
+    "540:data",
+    "572:research_archive",
+    "615:research_archive",
+    "619:research_archive",
+    "600:research_archive",
+    "634:data",
+    "589:data",
+    "590:data",
+    "593:data",
+    "592:data",
+    "596:data",
+    "594:data",
+    "595:data"
+  ],
+  "oldStaleOrderedDigest": "58a952ef977d1e316c29c818818b2351daddfbb091dc6876f5bdcde8067afb3f",
+  "actualInitialGenerator": {
+    "run": 52749416557,
+    "preflight": 52749416607,
+    "head": "eabcbffaa0067db707b89cc8bfffeef164dcecec",
+    "tree": "4c7b3d1cd7c9b13905b74582969a0ec5637315c8",
+    "correctionNeeded": "External source audit normalized 魏耀乾 incorrectly to 魏耀干. Corrected only exact original stable ID and name mapping; full rerun removed false conflict."
+  },
+  "actualGenerator": 52750608837,
+  "actualPreflight": 52750608856,
+  "actualGeneratedChangedPaths": [
+    [
+      "reports/backfill-task-library.csv",
+      "6ca3a1deacf2106bca18e7265687a961f4a3ae01"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+    ],
+    [
+      "reports/by-election-backfill-queue.json",
+      "94b2d2b1f2048f150593148447ea9723fc0408a9"
+    ],
+    [
+      "reports/core-aggregate-completeness-20261202.json",
+      "11f629eb75dce722c60e42e3080dfee651d78931"
+    ],
+    [
+      "reports/core-completeness-remaining-20261202.json",
+      "2bcb8ee4dbc6771c349e9c1d2c7ee5252fcf6e4e"
+    ],
+    [
+      "reports/core-gap-diagnostics-20261202.json",
+      "876420688c2c14ebf1b62f9b8b98e27088f1667f"
+    ],
+    [
+      "reports/data-backfill-priority.json",
+      "37a9c4f3e4742b4e9ec6fdd9893a66bcbb20b693"
+    ],
+    [
+      "reports/data-completeness.csv",
+      "8581bc0cac323f728a70af0f4c0c8bc27c2638d4"
+    ],
+    [
+      "reports/data-completeness.json",
+      "aa3838a65174035c9ae2b14eeea20e4d3307f7a4"
+    ],
+    [
+      "reports/data-completeness.matrix.json",
+      "3217bf6db1526ad9e83eb6ce6ed08dcddf9d48a1"
+    ],
+    [
+      "reports/data-completeness.md",
+      "5f905ebe5aefce7fbeec5fb418bd3ef2fb6af224"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "1c90dc31ebeba89514be804132a4907054835e2b"
+    ],
+    [
+      "reports/village-completeness-issues/2005-township-regional.json",
+      "b140dba4e578026fe9ace4f2974efb6d3b718ad0"
+    ],
+    [
+      "reports/village-completeness.json",
+      "cc5300a2b5a86a7813ddb81ec48cdd7ac4caf467"
+    ],
+    [
+      "reports/village-completeness.md",
+      "a00ff056ee11d12ab18a38b687d9bd83718fa088"
+    ],
+    [
+      "reports/village-evaluation.json",
+      "48830a3a692ff6982d97054f2f180634caaff227"
+    ]
+  ],
+  "actualCoreDelta": {
+    "old": 5314,
+    "new": 5309,
+    "removed": [
+      {
+        "key": "614e2607f82e24f3a1476976",
+        "field": "source_verification",
+        "county": "桃园市／桃园县"
+      },
+      {
+        "key": "61cd849ff977cc2189030e25",
+        "field": "source_verification",
+        "county": "台南市"
+      },
+      {
+        "key": "802907b8f32d4b745ddfc718",
+        "field": "source_verification",
+        "county": "新北市／台北县"
+      },
+      {
+        "key": "af729805f7352219fc28e265",
+        "field": "source_verification",
+        "county": "高雄市"
+      },
+      {
+        "key": "ea7fe30c90c072b5e924b2bc",
+        "field": "source_verification",
+        "county": "台中市"
+      }
+    ],
+    "added": [],
+    "changed": [
+      [
+        {
+          "taskId": "796218b7dde73d54b1826323",
+          "year": 1990,
+          "office": "township",
+          "electorate": "",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "recordId": "gender",
+          "name": "",
+          "field": "gender",
+          "auditStatus": "missing",
+          "collectionState": "gap",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+          ],
+          "notes": [
+            "34人性别待核"
+          ],
+          "priority": "P4",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        },
+        {
+          "taskId": "796218b7dde73d54b1826323",
+          "year": 1990,
+          "office": "township",
+          "electorate": "",
+          "level": "county",
+          "county": "南投县",
+          "district": "",
+          "recordId": "gender",
+          "name": "",
+          "field": "gender",
+          "auditStatus": "missing",
+          "collectionState": "gap",
+          "verificationState": "pending",
+          "sources": [
+            "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+          ],
+          "notes": [
+            "13名具名胜者性别已核；原表34人均男，21名未具名候选人逐人字段仍待核"
+          ],
+          "priority": "P4",
+          "research": null,
+          "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+        }
+      ]
+    ],
+    "inactiveEqual": true,
+    "blob": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+  },
+  "actualVillageDelta": {
+    "old": 448728,
+    "new": 448657,
+    "parents": 26641,
+    "discovery": 171,
+    "added": 0,
+    "changedOther": 0,
+    "removedFields": {
+      "reference_geometry_match": 71
+    },
+    "oldBlob": "ce399791480cbe9078f9dd14de9e45712282ec00",
+    "newBlob": "1c90dc31ebeba89514be804132a4907054835e2b",
+    "actualAffectedParents": [
+      {
+        "parent": "village:2005-township-regional:10001:10001200",
+        "path": "reports/research-handoffs/20261230-2005-pinglin-township6/proof.json",
+        "proofBlob": "3c1abecb773bea7750ea1670c7f3e91fe984ba79",
+        "ids": [
+          "01:001:00:028:1003",
+          "01:001:00:028:1004",
+          "01:001:00:028:1005",
+          "01:001:00:028:1007",
+          "01:001:00:028:1008",
+          "01:001:00:028:1009"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:028:1006",
+            "name": "石曹村",
+            "registryPrinted": "石■村",
+            "crosswalkOld": "石[石曹]村",
+            "crosswalkNew": "石[石曹]里",
+            "atlasName": "石𥕢里",
+            "reason": "Exact CEC glyph continuity unproved; matching old historical map polygon unavailable; no code or geometry association assigned."
+          }
+        ]
+      },
+      {
+        "parent": "village:2005-township-regional:10001:10001090",
+        "path": "reports/research-handoffs/20261230-2005-sanxia-township24/proof.json",
+        "proofBlob": "4c3eed4efb2214ec4d464edae5d6ca37b64ae4f6",
+        "ids": [
+          "01:001:00:007:0391",
+          "01:001:00:007:0392",
+          "01:001:00:007:0393",
+          "01:001:00:007:0394",
+          "01:001:00:007:0395",
+          "01:001:00:007:0397",
+          "01:001:00:007:0399",
+          "01:001:00:007:0400",
+          "01:001:00:007:0401",
+          "01:001:00:007:0402",
+          "01:001:00:007:0403",
+          "01:001:00:007:0404",
+          "01:001:00:007:0405",
+          "01:001:00:007:0406",
+          "01:001:00:007:0407",
+          "01:001:00:007:0408",
+          "01:001:00:007:0409",
+          "01:001:00:007:0410",
+          "01:001:00:007:0411",
+          "01:001:00:007:0412",
+          "01:001:00:007:0413",
+          "01:001:00:007:0414",
+          "01:001:00:007:0415",
+          "01:001:00:007:0416"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:007:0396",
+            "name": "永館里",
+            "reason": "CEC versus RIS glyph mismatch"
+          },
+          {
+            "id": "01:001:00:007:0398",
+            "name": "龍埔里",
+            "reason": "official 2010-05-03 split into 龍埔里/龍學里/龍恩里; no election-day geometry"
+          }
+        ]
+      },
+      {
+        "parent": "village:2005-township-regional:10001:10001100",
+        "path": "reports/research-handoffs/20261230-2005-tamsui-township28/proof.json",
+        "proofBlob": "34fccd9d2c12724fece5afe133265f3bc2156ea6",
+        "ids": [
+          "01:001:00:014:0709",
+          "01:001:00:014:0710",
+          "01:001:00:014:0711",
+          "01:001:00:014:0712",
+          "01:001:00:014:0713",
+          "01:001:00:014:0714",
+          "01:001:00:014:0715",
+          "01:001:00:014:0716",
+          "01:001:00:014:0717",
+          "01:001:00:014:0718",
+          "01:001:00:014:0719",
+          "01:001:00:014:0720",
+          "01:001:00:014:0722",
+          "01:001:00:014:0723",
+          "01:001:00:014:0724",
+          "01:001:00:014:0725",
+          "01:001:00:014:0726",
+          "01:001:00:014:0729",
+          "01:001:00:014:0731",
+          "01:001:00:014:0732",
+          "01:001:00:014:0733",
+          "01:001:00:014:0734",
+          "01:001:00:014:0735",
+          "01:001:00:014:0736",
+          "01:001:00:014:0737",
+          "01:001:00:014:0738",
+          "01:001:00:014:0739",
+          "01:001:00:014:0740"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:014:0721",
+            "name": "竹圍里",
+            "reason": "official 2009-06-01 split; no election-day geometry"
+          },
+          {
+            "id": "01:001:00:014:0727",
+            "name": "水碓里",
+            "reason": "official 2009-06-01 split; no election-day geometry"
+          },
+          {
+            "id": "01:001:00:014:0728",
+            "name": "新興里",
+            "reason": "official 2009-06-01 split; no election-day geometry"
+          },
+          {
+            "id": "01:001:00:014:0730",
+            "name": "鄧公里",
+            "reason": "official 2009-06-01 split; no election-day geometry"
+          },
+          {
+            "id": "01:001:00:014:0741",
+            "name": "沙崙里",
+            "reason": "official 2010-03-01 split; no election-day geometry"
+          }
+        ]
+      },
+      {
+        "parent": "village:2005-township-regional:10001:10001160",
+        "path": "reports/research-handoffs/20261230-2005-taishan-township13/proof.json",
+        "proofBlob": "56c4a3e9c4400dc08e1d6def6ca61c0d95793f1f",
+        "ids": [
+          "01:001:00:011:0658",
+          "01:001:00:011:0659",
+          "01:001:00:011:0660",
+          "01:001:00:011:0662",
+          "01:001:00:011:0663",
+          "01:001:00:011:0665",
+          "01:001:00:011:0666",
+          "01:001:00:011:0667",
+          "01:001:00:011:0668",
+          "01:001:00:011:0669",
+          "01:001:00:011:0670",
+          "01:001:00:011:0671",
+          "01:001:00:011:0672"
+        ],
+        "held": [
+          {
+            "id": "01:001:00:011:0661",
+            "name": "福泰村",
+            "reason": "official 2006-02 split to 福泰/福興, precise effective day not asserted"
+          },
+          {
+            "id": "01:001:00:011:0664",
+            "name": "同興村",
+            "reason": "official 2006-02-01 split to 同興/全興; no election-day geometry"
+          }
+        ]
+      }
+    ],
+    "allOtherParentFieldsExact": true,
+    "orderedInverseProjectionExact": true,
+    "proofExactUnitCodeSet": true,
+    "rootIndependentActualQueueReplay": true
+  },
+  "actualByDelta": {
+    "activeCount": 101,
+    "inactiveCount": 120,
+    "changed": [
+      [
+        {
+          "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+          "research": {
+            "date": "2026-12-10",
+            "state": "pending",
+            "findings": "仅排定2025-02-20公告，实际日期和文号待核。",
+            "sources": [
+              "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf"
+            ],
+            "acceptance": "不以预定日作为实际公告日。",
+            "researchPR": 592,
+            "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+          },
+          "state": "not_in_current_audit_needs_acceptance"
+        },
+        {
+          "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+          "research": {
+            "date": "2026-12-30",
+            "state": "resolved",
+            "findings": "仅排定2025-02-20公告，实际日期和文号待核。 2026-12-30已复核台东县选委会实际盖章公告与官方发布纪录；公告114年2月20日、東選一字第1143150017號，吳清美女、推薦之政黨原印無、623票，与正式既有当选人及票数一致。",
+            "sources": [
+              "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf",
+              "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf#page=1"
+            ],
+            "acceptance": "正式公告日期与文号由实际原件核实；保留原会议排定证据，既有核心票数、统计、分所与地图不变。",
+            "researchPR": 592,
+            "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+            "independentEvidenceReport": "reports/research-handoffs/20261230-lanyu-winner-notice-actual-original.json",
+            "previousResearch": {
+              "date": "2026-12-10",
+              "state": "pending",
+              "findings": "仅排定2025-02-20公告，实际日期和文号待核。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf"
+              ],
+              "acceptance": "不以预定日作为实际公告日。",
+              "researchPR": 592,
+              "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+            }
+          },
+          "state": "not_in_current_audit_needs_acceptance"
+        }
+      ]
+    ],
+    "villageCount": 175,
+    "allOtherKeysEqual": true
+  },
+  "byQueuePins": [
+    "94b2d2b1f2048f150593148447ea9723fc0408a9",
+    "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+  ],
+  "specificNameGuard": {
+    "coverage": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da",
+    "candidateStableIdentity": "legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾",
+    "actualOfficialName": "魏耀乾",
+    "sourceOnly": true,
+    "noOtherCandidateChange": true,
+    "previousFalseExternalEvidenceKey": "bf9571fa649f688d1180b85f",
+    "finalNoNewConflict": true,
+    "retainedNantouGenderTask": "796218b7dde73d54b1826323"
+  },
+  "exactAffectedScopeCount": 246,
+  "exactAffectedPinCount": 657,
+  "exactAffectedPathCounts": {
+    "history-loader.js": 75,
+    "index.html": 49,
+    "map-v60.html": 28,
+    "history-coverage.js": 135,
+    "reports/backfill-task-library.json": 171,
+    "assets/history-by-elections.json": 51,
+    "reports/by-election-backfill-queue.json": 47,
+    "sources/history-by-election-gazette-returns.json": 26,
+    "sources/by-election-backfill-research-ledger.json": 1,
+    "history-village-core.js": 26,
+    "history-villages.js": 26,
+    "reports/village-backfill-queue.json": 18,
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": 2,
+    "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": 1,
+    "tests/history-lienchiang1998-council-township-source.test.cjs": 1
+  },
+  "affectedScopes": [
+    {
+      "scope": "87:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "323:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "347:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "564:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "620:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "624:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "627:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "346:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "350:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "168:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "518:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "522:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "530:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "563:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "600:research_archive",
+      "pins": [
+        {
+          "path": "sources/by-election-backfill-research-ledger.json",
+          "old": "eb780b9cf88c9741f08c9141f14ae3d91a9c171a",
+          "new": "e6bc669e8831b295157e62192a1ea6d20ce035de"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "73:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "74:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "75:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "77:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "79:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "81:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "82:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "181:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "285:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "287:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "288:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "290:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "106:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "185:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "279:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "217:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "218:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "219:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "220:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "222:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "223:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "224:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "226:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "227:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "228:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "229:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "230:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "233:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "234:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "235:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "51:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "53:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "54:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "84:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "104:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "107:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "110:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "148:research_archive",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "203:research_archive",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "274:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "275:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "277:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "278:research_archive",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "280:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "281:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "282:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "283:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "284:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "291:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "292:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "134:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "136:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "138:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "140:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "141:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "143:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "145:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "146:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "150:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "151:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "152:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "240:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "241:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "244:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "245:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "246:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "268:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "270:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "271:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "272:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "273:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "197:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "253:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "255:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "257:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "236:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "238:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "249:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        }
+      ]
+    },
+    {
+      "scope": "336:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "357:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "313:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        }
+      ]
+    },
+    {
+      "scope": "319:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "320:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "340:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "341:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "342:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "415:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "416:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "412:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "445:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "441:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "358:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "361:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "363:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "89:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "90:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "91:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "155:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "156:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "158:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "92:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "93:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "94:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "95:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "49:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "56:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "61:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "62:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "97:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "100:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "101:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "102:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "58:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "64:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "66:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "68:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "69:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "109:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "116:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        }
+      ]
+    },
+    {
+      "scope": "129:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "149:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "772:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "823:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "807:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "160:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "212:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "213:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "214:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "215:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "205:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "207:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "208:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "209:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "210:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "162:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "261:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "262:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "265:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "266:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "200:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "650:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "295:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "163:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "202:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "198:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "259:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "260:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        }
+      ]
+    },
+    {
+      "scope": "186:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "ee837f34324fb47f6b7e80054f052361e85a5e15",
+          "new": "acf07fe4d39c32ddc5abe1638ebfb2f6de584e09"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "232:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "325:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "326:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "327:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "329:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "540:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "180:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "191:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "299:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "300:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "302:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "119:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "537:data",
+      "pins": [
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "549:data",
+      "pins": [
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "584:data",
+      "pins": [
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "440:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "495:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "862:data",
+      "pins": [
+        {
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "old": "5a50137f30826c4a00fb232dedfa240077114070",
+          "new": "d542c1933b641f97b17eab296eee7069980bb1e5"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "187:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "old": "ee837f34324fb47f6b7e80054f052361e85a5e15",
+          "new": "acf07fe4d39c32ddc5abe1638ebfb2f6de584e09"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "193:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "194:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "195:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "607:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "608:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "609:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "610:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "611:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        }
+      ]
+    },
+    {
+      "scope": "96:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "99:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "114:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "670:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "671:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "672:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "698:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "699:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "700:data",
+      "pins": [
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "703:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "705:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "706:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "707:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "708:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "762:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "776:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "783:data",
+      "pins": [
+        {
+          "path": "reports/backfill-task-library.json",
+          "old": "38aa8d3bb6afbbef371b782d1714f408dd3fa407",
+          "new": "64a33bc7b327b2b23a9a56dcdc8cfc969d231e15"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "map-v60.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "ce399791480cbe9078f9dd14de9e45712282ec00",
+          "new": "1c90dc31ebeba89514be804132a4907054835e2b"
+        }
+      ]
+    },
+    {
+      "scope": "895:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "897:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "898:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "821:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "719:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "720:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "735:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "738:data",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "old": "eccda46c5b23b56b1c817b84cd6c6b2fc8258756",
+          "new": "a20572f3eda44c24be65487fef260070c702535a"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "74d9b9955b24b55696acfb9ba434e2b5dc4621ea",
+          "new": "0a2d667cd43e73d45fd374b54f48e1b2a530f751"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "424:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "425:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "492:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "612:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "465:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "472:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "487:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "533:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "573:data",
+      "pins": [
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        }
+      ]
+    },
+    {
+      "scope": "535:data",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "history-coverage.js",
+          "old": "905d58dddfdc5c0825b4178cacd2a744f324788d",
+          "new": "4c6eac8c05bf66ae85c2fb3795458c5fdb86b1da"
+        },
+        {
+          "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+          "old": "18717f6bf2cba2ed16f2be82324e0b9bfaae6d74",
+          "new": "fef28c35d9538bc635bd2a9aa332525840c6eddd"
+        }
+      ]
+    },
+    {
+      "scope": "434:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "435:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "438:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "546:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "431:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "660:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "433:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "467:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "478:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "501:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "539:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "588:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "591:data",
+      "pins": [
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "634:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "590:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "589:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "593:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        }
+      ]
+    },
+    {
+      "scope": "592:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "596:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "594:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    },
+    {
+      "scope": "595:data",
+      "pins": [
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "old": "3ad7652b87df9e77390761d8c44297d50275686e",
+          "new": "e73997aa907361af62881486ecf104d689f396f6"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "old": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d",
+          "new": "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "old": "d31b961ee664cf4adcf5b3355f8d4501c8cea438",
+          "new": "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "36944f44204524aefc1aad7f74782ddfca7a3afe",
+          "new": "cebe669e855a25391fc9409cf573f5ffd2474836"
+        },
+        {
+          "path": "index.html",
+          "old": "5c7add4bb68fc824eb2a471c0e5babaa0274eafe",
+          "new": "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        }
+      ]
+    }
+  ],
+  "prospectivePinProof": "9e4ac2258cd4494df2f3e71fcff041de387353c002d5bbedd5d2606c27474bb4",
+  "newReceipts": [
+    {
+      "number": 598,
+      "head": "60aea9580c089774ed44fbbdb040fd484248fee5",
+      "taskKeys": [
+        "by:township:2011-01-08:南投县:草屯鎮#winner-announcement",
+        "by:township:2016-08-06:南投县:仁愛鄉#winner-announcement"
+      ],
+      "remaining": [
+        "by:township:2011-09-17:南投县:集集鎮#primary-source",
+        "by:township:2011-01-08:南投县:草屯鎮#precinct-provenance",
+        "village:by:township:2011-01-08:南投县:草屯鎮",
+        "village:by:township:2016-08-06:南投县:仁愛鄉",
+        "village:by:township:2011-09-17:南投县:集集鎮"
+      ],
+      "originalRemaining": [
+        "by:township:2011-09-17:南投县:集集鎮#primary-source",
+        "by:township:2011-01-08:南投县:草屯鎮#precinct-provenance",
+        "village:by:township:2011-01-08:南投县:草屯鎮",
+        "village:by:township:2016-08-06:南投县:仁愛鄉",
+        "village:by:township:2011-09-17:南投县:集集鎮"
+      ],
+      "proofPath": "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-actual-adoption-proof.json",
+      "proofBlob": "301af3e8c55be0ae9153467ad00425b068d0b1a8",
+      "deltaPath": "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-narrow-receipt-delta.json",
+      "deltaBlob": "c34357a7ef2b86aedda2a5dee9b5d82c0edf6034",
+      "actualPreviouslyAdoptedFields": 2,
+      "netNewFormalFields": 0,
+      "netTaskDelta": 0
+    },
+    {
+      "number": 597,
+      "head": "3b10ca2972513c4a6c4eb014def4dc5595a342d0",
+      "taskKeys": [
+        "by:township:2020-07-11:屏东县:崁頂鄉#winner-announcement"
+      ],
+      "remaining": [
+        "by:township:2020-07-11:屏东县:崁頂鄉#precinct-scope",
+        "by:township:2025-02-15:台东县:兰嶼鄉#precinct-scope",
+        "village:by:township:2020-07-11:屏东县:崁頂鄉",
+        "village:by:township:2025-02-15:台东县:兰嶼鄉"
+      ],
+      "originalRemaining": [
+        "by:township:2020-07-11:屏东县:崁頂鄉#precinct-scope",
+        "by:township:2025-02-15:台东县:兰嶼鄉#precinct-scope",
+        "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+        "village:by:township:2020-07-11:屏东县:崁頂鄉",
+        "village:by:township:2025-02-15:台东县:兰嶼鄉"
+      ],
+      "proofPath": "reports/research-handoffs/20261230-closed597-kanding-winner-notice-actual-adoption-proof.json",
+      "proofBlob": "ec1ba48d0d8d90b349a200fa6cb2cb6465fe62d3",
+      "deltaPath": "reports/research-handoffs/20261230-closed597-kanding-winner-notice-narrow-receipt-delta.json",
+      "deltaBlob": "8a90fb63cd26aadcacc3ea88b39ce4b248a3d1b1",
+      "actualPreviouslyAdoptedFields": 1,
+      "netNewFormalFields": 0,
+      "netTaskDelta": 0
+    }
+  ],
+  "actualHistoricalReceiptTaskRows": [
+    [
+      598,
+      {
+        "actualScope": [
+          {
+            "taskId": "by:township:2011-01-08:南投县:草屯鎮#winner-announcement",
+            "research": {
+              "date": "2026-12-10",
+              "state": "resolved",
+              "findings": "正式公告可读正文已独立核对；影像无法重取，原件指纹沿用研究。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 598,
+              "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          },
+          {
+            "taskId": "by:township:2016-08-06:南投县:仁愛鄉#winner-announcement",
+            "research": {
+              "date": "2026-12-24",
+              "state": "resolved",
+              "findings": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。 2026-12-24独立复验：重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印字段标题為黨籍，值無，不推定为正式推荐。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 598,
+              "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+              "independentEvidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          }
+        ],
+        "actualRemaining": [
+          {
+            "taskId": "by:township:2011-09-17:南投县:集集鎮#primary-source",
+            "nature": "by-election",
+            "contestId": "by:township:2011-09-17:南投县:集集鎮",
+            "year": 2011,
+            "date": "2011-09-17",
+            "office": "township",
+            "county": "南投县",
+            "district": "集集鎮",
+            "field": "primary-source",
+            "priority": 2,
+            "missingCount": null,
+            "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
+            "research": {
+              "date": "2026-12-10",
+              "state": "pending",
+              "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。；2026-12-10 #598：官网当选公告标题及第258次会议索引独立可见，正文未取得；研究记录2011-09-24及投選一字第1003150172號，不提升为已核公告，不关闭逐人原表任务。",
+              "sources": [
+                "https://web.cec.gov.tw/ntec/article/2492",
+                "https://web.cec.gov.tw/ntec/article/4086",
+                "https://web.cec.gov.tw/ntec/article/52224",
+                "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+                "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
+              ],
+              "acceptance": "正式逐人开票清册仍待取得，保留核验任务。",
+              "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+              "researchPR": 478
+            },
+            "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
+          },
+          {
+            "taskId": "by:township:2011-01-08:南投县:草屯鎮#precinct-provenance",
+            "research": {
+              "date": "2026-12-10",
+              "state": "pending",
+              "findings": "61所逐行闭合、244个候选得票格合计与官方末页及主库一致；原图仍待复核。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/49698363-46d4-4de7-91e9-80788a2d7112.pdf"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 598,
+              "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          },
+          {
+            "id": "village:by:township:2011-01-08:南投县:草屯鎮",
+            "office": "township",
+            "year": 2011,
+            "date": "2011-01-08",
+            "county": "南投县",
+            "district": "草屯鎮",
+            "ballot": "regional",
+            "state": "missing",
+            "expectedVillages": null,
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          },
+          {
+            "id": "village:by:township:2016-08-06:南投县:仁愛鄉",
+            "office": "township",
+            "year": 2016,
+            "date": "2016-08-06",
+            "county": "南投县",
+            "district": "仁愛鄉",
+            "ballot": "regional",
+            "state": "missing",
+            "expectedVillages": null,
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          },
+          {
+            "id": "village:by:township:2011-09-17:南投县:集集鎮",
+            "office": "township",
+            "year": 2011,
+            "date": "2011-09-17",
+            "county": "南投县",
+            "district": "集集鎮",
+            "ballot": "regional",
+            "state": "missing",
+            "expectedVillages": null,
+            "fields": [
+              "actual_scope",
+              "election_date_roster",
+              "original_returns",
+              "statistics",
+              "boundary",
+              "mapping"
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      597,
+      {
+        "actualScope": [
+          {
+            "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#winner-announcement",
+            "research": {
+              "date": "2026-12-24",
+              "state": "resolved",
+              "findings": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。 2026-12-24独立复验：重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 597,
+              "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+              "independentEvidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          }
+        ],
+        "actualRemaining": [
+          {
+            "taskId": "by:township:2020-07-11:屏东县:崁頂鄉#precinct-scope",
+            "research": {
+              "date": "2026-12-10",
+              "state": "pending",
+              "findings": "设置公告所号与既有明细所数核对；原图待独立复阅。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/c67a9841-e40c-4b06-9b7a-e82eeeb714ae.pdf#page=1"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 597,
+              "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          },
+          {
+            "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#precinct-scope",
+            "research": {
+              "date": "2026-12-10",
+              "state": "pending",
+              "findings": "设置公告所号与既有明细所数核对；原图待独立复阅。",
+              "sources": [
+                "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2"
+              ],
+              "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
+              "researchPR": 597,
+              "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json"
+            },
+            "state": "not_in_current_audit_needs_acceptance"
+          },
+          {
+            "id": "village:by:township:2020-07-11:屏东县:崁頂鄉",
+            "office": "township",
+            "year": 2020,
+            "date": "2020-07-11",
+            "county": "屏东县",
+            "district": "崁頂鄉",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2020-07-11-kanding-village-results.json",
+              "units": 8,
+              "voteCells": 24,
+              "statisticsFields": 32,
+              "grain": "official_whole_village",
+              "mapRenderable": false,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ]
+            },
+            "verifiedActualScope": {
+              "file": "reports/research-handoffs/20261221-kanding-2020-whole-village-proof.json",
+              "scope": "official_whole_village_and_disjoint_neighborhood_ranges",
+              "fields": [
+                "actual_scope",
+                "mapping"
+              ],
+              "mapRenderable": false
+            },
+            "fields": [
+              "election_date_roster",
+              "boundary"
+            ]
+          },
+          {
+            "id": "village:by:township:2025-02-15:台东县:兰嶼鄉",
+            "office": "township",
+            "year": 2025,
+            "date": "2025-02-15",
+            "county": "台东县",
+            "district": "兰嶼鄉",
+            "ballot": "regional",
+            "state": "partial",
+            "expectedVillages": null,
+            "verifiedVillageReturns": {
+              "file": "assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json",
+              "units": 4,
+              "voteCells": 16,
+              "statisticsFields": 16,
+              "grain": "official_whole_village",
+              "mapRenderable": false,
+              "fields": [
+                "original_returns",
+                "statistics"
+              ]
+            },
+            "verifiedActualScope": {
+              "file": "reports/research-handoffs/20261221-lanyu-village-intake-proof.json",
+              "scope": "official_four_whole_villages",
+              "fields": [
+                "actual_scope",
+                "mapping"
+              ],
+              "mapRenderable": false
+            },
+            "fields": [
+              "election_date_roster",
+              "boundary"
+            ]
+          }
+        ]
+      }
+    ]
+  ],
+  "actualHistoricalFormalAndAssetFieldsExact": [
+    [
+      "by:township:2011-01-08:南投县:草屯鎮",
+      {
+        "date": "2011-01-15",
+        "documentNumber": "投選一字第1003150006號",
+        "evidenceLevel": "official-text-checked",
+        "source": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1",
+        "sourceSha256": "45af5b37169766b55a67431b10b323aa8b406b074410c746b02ef459625e41d0",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "洪國浩",
+          "gender": "男",
+          "partyRaw": "民主進步黨",
+          "partyHeadingRaw": "黨籍",
+          "votes": 15809
+        },
+        "review": "正式公告可读正文已独立核对；影像无法重取，原件指纹沿用研究。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "independentTextSource": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1"
+      },
+      {
+        "date": "2011-01-15",
+        "documentNumber": "投選一字第1003150006號",
+        "evidenceLevel": "official-text-checked",
+        "source": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1",
+        "sourceSha256": "45af5b37169766b55a67431b10b323aa8b406b074410c746b02ef459625e41d0",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "洪國浩",
+          "gender": "男",
+          "partyRaw": "民主進步黨",
+          "partyHeadingRaw": "黨籍",
+          "votes": 15809
+        },
+        "review": "正式公告可读正文已独立核对；影像无法重取，原件指纹沿用研究。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "independentTextSource": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1"
+      }
+    ],
+    [
+      "by:township:2016-08-06:南投县:仁愛鄉",
+      {
+        "date": "2016-08-10",
+        "documentNumber": "投選一字第1053150197號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+        "sourceSha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "江子信",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "黨籍",
+          "votes": 3616
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "previousEvidenceLevel": "research-transcription-pending-independent-review",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+          "sha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印字段标题為黨籍，值無，不推定为正式推荐。"
+        }
+      },
+      {
+        "date": "2016-08-10",
+        "documentNumber": "投選一字第1053150197號",
+        "evidenceLevel": "original-notice",
+        "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+        "sourceSha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "江子信",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "黨籍",
+          "votes": 3616
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "previousEvidenceLevel": "research-transcription-pending-independent-review",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+          "sha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印字段标题為黨籍，值無，不推定为正式推荐。"
+        }
+      }
+    ],
+    [
+      "by:township:2020-07-11:屏东县:崁頂鄉",
+      {
+        "date": "2020-07-17",
+        "documentNumber": "屏選一字第10931502081號",
+        "evidenceLevel": "sealed-original-notice",
+        "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+        "sourceSha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "曾輝地",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "推薦之政黨",
+          "votes": 2838
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+        "previousEvidenceLevel": "research-transcription-pending-independent-review",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+          "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。"
+        }
+      },
+      {
+        "date": "2020-07-17",
+        "documentNumber": "屏選一字第10931502081號",
+        "evidenceLevel": "sealed-original-notice",
+        "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+        "sourceSha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "曾輝地",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "推薦之政黨",
+          "votes": 2838
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+        "previousEvidenceLevel": "research-transcription-pending-independent-review",
+        "independentReview": {
+          "reviewedAt": "2026-12-24",
+          "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+          "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+          "page": 1,
+          "visualReview": true,
+          "originalStoredBytesMatch": true,
+          "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。"
+        }
+      }
+    ]
+  ],
+  "newReceiptGeneratedDependencyPins": [
+    [
+      598,
+      [
+        [
+          "AGENTS.md",
+          "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        ],
+        [
+          "docs/election-data-standard.md",
+          "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        ],
+        [
+          "config/election-data-requirements.json",
+          "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        ],
+        [
+          "docs/collaboration-v2.md",
+          "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        ],
+        [
+          "docs/release-process.md",
+          "5c25a32088775c46af8451c880e0115337442b66"
+        ],
+        [
+          "docs/village-elections.md",
+          "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        ],
+        [
+          "scripts/pr_review_cache.py",
+          "bd7abec3b4459480c092edca564b7e8db839beeb"
+        ],
+        [
+          "reports/research-handoffs/20261210-nantou-pre-2020-notices.md",
+          "611fa6410f78b147354f5b78acd382a1207bfd54"
+        ],
+        [
+          "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+          "dfc21327aeaac87b291fca5b31346e6e51e06a86"
+        ],
+        [
+          "sources/history-expansion/research/2011-2016-nantou-by-election-notices/verify.py",
+          "922fa7d46a511c5f9b2cac34d2ae6fb5f7bfdb8c"
+        ],
+        [
+          "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "5884f24b9cdf54caa9bcd8ad519ceb1e6607dd66"
+        ],
+        [
+          "sources/history-by-election-gazette-returns.json",
+          "e73997aa907361af62881486ecf104d689f396f6"
+        ],
+        [
+          "assets/history-by-elections.json",
+          "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        ],
+        [
+          "history-by-election-core.js",
+          "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        ],
+        [
+          "history-by-election-ui.js",
+          "aefa42414885910efdadca5fceb248dee623e381"
+        ],
+        [
+          "reports/by-election-backfill-queue.json",
+          "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        ],
+        [
+          "reports/village-by-election-queue.json",
+          "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        ],
+        [
+          "history-loader.js",
+          "cebe669e855a25391fc9409cf573f5ffd2474836"
+        ],
+        [
+          "index.html",
+          "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        ],
+        [
+          "reports/research-handoffs/20261230-closed598-nantou-two-winner-notices-actual-adoption-proof.json",
+          "301af3e8c55be0ae9153467ad00425b068d0b1a8"
+        ]
+      ]
+    ],
+    [
+      597,
+      [
+        [
+          "AGENTS.md",
+          "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        ],
+        [
+          "docs/election-data-standard.md",
+          "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        ],
+        [
+          "config/election-data-requirements.json",
+          "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        ],
+        [
+          "docs/collaboration-v2.md",
+          "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        ],
+        [
+          "docs/release-process.md",
+          "5c25a32088775c46af8451c880e0115337442b66"
+        ],
+        [
+          "docs/village-elections.md",
+          "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        ],
+        [
+          "scripts/pr_review_cache.py",
+          "bd7abec3b4459480c092edca564b7e8db839beeb"
+        ],
+        [
+          "reports/research-handoffs/20261210-kanding-lanyu-scope.md",
+          "0695a2cb1328346f1a2bbd3cd6284f7880b25cae"
+        ],
+        [
+          "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+          "fe2a81fc399e09a0b75034cd75b2fcd2f15e7c36"
+        ],
+        [
+          "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.verify.mjs",
+          "33c6fa31e7ba3994c5abe70a9ad93f9eb141bfdc"
+        ],
+        [
+          "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "5884f24b9cdf54caa9bcd8ad519ceb1e6607dd66"
+        ],
+        [
+          "sources/history-by-election-gazette-returns.json",
+          "e73997aa907361af62881486ecf104d689f396f6"
+        ],
+        [
+          "assets/history-by-elections.json",
+          "c2e32e410a2be8bd56dbc6b309f1c80831cbd457"
+        ],
+        [
+          "history-by-election-core.js",
+          "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        ],
+        [
+          "history-by-election-ui.js",
+          "aefa42414885910efdadca5fceb248dee623e381"
+        ],
+        [
+          "reports/by-election-backfill-queue.json",
+          "94b2d2b1f2048f150593148447ea9723fc0408a9"
+        ],
+        [
+          "reports/village-by-election-queue.json",
+          "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        ],
+        [
+          "history-loader.js",
+          "cebe669e855a25391fc9409cf573f5ffd2474836"
+        ],
+        [
+          "index.html",
+          "31cac1c6c0c30a2e37ca0b9155b6c066e7257264"
+        ],
+        [
+          "reports/research-handoffs/20261230-closed597-kanding-winner-notice-actual-adoption-proof.json",
+          "ec1ba48d0d8d90b349a200fa6cb2cb6465fe62d3"
+        ]
+      ]
+    ]
+  ],
+  "deferred777": {
+    "number": 777,
+    "scope": "data",
+    "priorWholeReceiptPreserved": true,
+    "priorReceiptOrderedDigest": "47ffa44f9a580f5f1bac9dd46b8b9ebc86c66c9e74132a29d81710dc2b3a6283",
+    "independentProofPrepared": "bb76c04f38c932ed9d8cb56e181866c40898dfac",
+    "independentDeltaPrepared": "75671facd339e771a96969bdca693611e9673d0d",
+    "reason": "Current transition gate explicitly rejects replacement of an already-stale receipt; deferred separate explicitly reviewed maintenance. No gate relaxation and no adoption credit now."
+  },
+  "expectedNewLedgerTotal": 421,
+  "expectedValid": 254,
+  "expectedStale": 167,
+  "limitations": [
+    "Five specific source keys removed; no new raw vote/statistics/candidacy/election-day legal boundary. 1990 Nantou retains all11 core tasks; only gender task note documents 13 known winner fields/21 unknown candidate names.",
+    "71 exact previously unmapped geometry reference fields verified, 10 new-scope unresolved unit holds retained; no legal boundary claim. Existing 466 locator transfers not counted again.",
+    "Separate new Lanyu formal winner-source notice: one inactive row pending→resolved, old evidence exact, no active task reduction; #597 narrow current residual excludes only this separately resolved key while prior proof preserves historic pending original.",
+    "#598 two and #597 one official winner notice were already published; no new formal data or task/map/closure/freeze increment. Three exact prior visible fields unchanged in generated source and asset.",
+    "All prior valid scopes reanchored only actual changed dependency pins, prior 167 stale complete records unchanged. #777 independent work deferred, no credit. Candidate not yet merged/deployed/live."
+  ]
+}

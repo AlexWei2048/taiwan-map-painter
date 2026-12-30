@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "scope": "one prior publicly visible winner notice only",
+  "actualPublishedMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+  "proofPath": "reports/research-handoffs/20261230-closed597-kanding-winner-notice-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 597,
+      "head": "3b10ca2972513c4a6c4eb014def4dc5595a342d0",
+      "taskKeys": [
+        "by:township:2020-07-11:屏东县:崁頂鄉#winner-announcement"
+      ],
+      "remaining": [
+        "by:township:2020-07-11:屏东县:崁頂鄉#precinct-scope",
+        "by:township:2025-02-15:台东县:兰嶼鄉#precinct-scope",
+        "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
+        "village:by:township:2020-07-11:屏东县:崁頂鄉",
+        "village:by:township:2025-02-15:台东县:兰嶼鄉"
+      ],
+      "scope": "data",
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/20261210-kanding-lanyu-scope.md",
+          "kind": "evidence",
+          "blob": "0695a2cb1328346f1a2bbd3cd6284f7880b25cae"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+          "kind": "evidence",
+          "blob": "fe2a81fc399e09a0b75034cd75b2fcd2f15e7c36"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.verify.mjs",
+          "kind": "evidence",
+          "blob": "33c6fa31e7ba3994c5abe70a9ad93f9eb141bfdc"
+        },
+        {
+          "path": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+          "kind": "audit",
+          "blob": "5884f24b9cdf54caa9bcd8ad519ceb1e6607dd66"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "kind": "evidence",
+          "blob": "3ad7652b87df9e77390761d8c44297d50275686e"
+        },
+        {
+          "path": "assets/history-by-elections.json",
+          "kind": "production",
+          "blob": "4814b6cfd9d7e6c7b9acab5e36d33309a1466f2d"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "kind": "runtime",
+          "blob": "c035c82d5f8869769a61c49689ccef75b3d8d25b"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "kind": "runtime",
+          "blob": "aefa42414885910efdadca5fceb248dee623e381"
+        },
+        {
+          "path": "reports/by-election-backfill-queue.json",
+          "kind": "audit",
+          "blob": "d31b961ee664cf4adcf5b3355f8d4501c8cea438"
+        },
+        {
+          "path": "reports/village-by-election-queue.json",
+          "kind": "audit",
+          "blob": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "blob": "78f4e2f5f5d32b14ae6b8c254a33f45512c058a7"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "6511772220f889d5cfaeba218bd35710d1439bfe"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed597-kanding-winner-notice-actual-adoption-proof.json",
+          "blob": "ec1ba48d0d8d90b349a200fa6cb2cb6465fe62d3",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "cd53b15e413781f6d372936101d4eb0bd6343083",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed597-kanding-winner-notice-actual-adoption-proof.json",
+        "scope": "Only Kanding official winner notice; prior independent visual matching scan and current accessible same-notice text. All precinct mappings excluded.",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "by:township:2020-07-11:屏东县:崁頂鄉",
+            "winnerAnnouncement",
+            {
+              "date": "2020-07-17",
+              "documentNumber": "屏選一字第10931502081號",
+              "evidenceLevel": "sealed-original-notice",
+              "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+              "sourceSha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+              "locator": "PDF第1页",
+              "winnerAsPrinted": {
+                "name": "曾輝地",
+                "gender": "男",
+                "partyRaw": "無",
+                "partyHeadingRaw": "推薦之政黨",
+                "votes": 2838
+              },
+              "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+              "researchPR": 597,
+              "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+              "previousEvidenceLevel": "research-transcription-pending-independent-review",
+              "independentReview": {
+                "reviewedAt": "2026-12-24",
+                "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+                "sha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+                "page": 1,
+                "visualReview": true,
+                "originalStoredBytesMatch": true,
+                "evidenceReport": "reports/research-handoffs/20261224-three-additional-notices-replay.json",
+                "notes": "重新下载官方原件、与原档SHA256一致并逐项目验公告日期、文号、姓名、性别及原印党别标题、得票。原印推薦之政黨：無；同公告另有里长，不纳入项目。"
+              }
+            }
+          ]
+        ],
+        "actualExistingFields": 1
+      },
+      "exclusions": [
+        "Only 2020 Kanding official winner notice visible in actual UI. Excludes 12 Kanding/4 Lanyu precinct mappings, 2025 Lanyu winner notice, and the other village-chief row.",
+        "No new raw votes, maps, source codes, legal boundary, task delta or full closure/freeze; Kanding/Lanyu precinct-provenance separate inactive holds preserved."
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

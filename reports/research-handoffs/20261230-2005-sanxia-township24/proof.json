@@ -1,0 +1,1692 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "44d07e05e18d2093846d90c4f2eaa962c04894e3",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "三峽鎮",
+  "townCode": "10001090",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "14d9b7de46320927db1b33ce0cf166a87ba55575d26a6f828a5ea262916e2909",
+  "registry": {
+    "threeOriginalArchivesAll26Identical": true,
+    "selected24ExactOldNameAndCode": true,
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "oldCounts": [
+      26,
+      26,
+      28,
+      28,
+      28,
+      28,
+      28,
+      28
+    ],
+    "selected24NamesAndCodesExact": true,
+    "split": "Official 106 Sanxia yearbook page12: 2010-05-03 Longpu split into Longpu, Longxue and Longen. RIS archive 99-03 already has 28, while 98-12 still 26; precise effective-date discrepancy remains excluded."
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "c6c29bb35b4a7a9fffa34e8ea2f4e69ae7d6b221772cdf1fbd615ddd7a6423a6",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json",
+      "assets/village-history/2011-01-01/10001-2005-township-sanxia24-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4,
+      24
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568",
+      "c6c29bb35b4a7a9fffa34e8ea2f4e69ae7d6b221772cdf1fbd615ddd7a6423a6"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "checkedSelectedTopology": 24,
+    "checkedBboxPairs": 121,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 24,
+    "sourceTopologyRawAndProjected": {
+      "neighbors": 49,
+      "exactProjectionPaths": 49,
+      "targetSelected": 24,
+      "pairCount": 121,
+      "maxRawIntersectionArea": 0,
+      "maxProjectedIntersectionArea": 0,
+      "invalidPairs": [],
+      "pairs": [
+        [
+          "65000090001",
+          "65000090002",
+          0,
+          0
+        ],
+        [
+          "65000090001",
+          "65000090003",
+          0,
+          0
+        ],
+        [
+          "65000090001",
+          "65000090004",
+          0,
+          0
+        ],
+        [
+          "65000090001",
+          "65000090006",
+          0,
+          0
+        ],
+        [
+          "65000090001",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090001",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090003",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090006",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090007",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090009",
+          0,
+          0
+        ],
+        [
+          "65000090002",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090004",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090005",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090006",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090007",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090009",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090003",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000080012",
+          "65000090004",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090005",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090006",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090010",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090004",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000080011",
+          "65000090005",
+          0,
+          0
+        ],
+        [
+          "65000080012",
+          "65000090005",
+          0,
+          0
+        ],
+        [
+          "65000090005",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090005",
+          "65000090010",
+          0,
+          0
+        ],
+        [
+          "65000090005",
+          "65000090026",
+          0,
+          0
+        ],
+        [
+          "65000080009",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000080010",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000080011",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000080012",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090006",
+          "65000090008",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090009",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090010",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090011",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090026",
+          0,
+          0
+        ],
+        [
+          "65000090008",
+          "65000090027",
+          0,
+          0
+        ],
+        [
+          "65000090006",
+          "65000090007",
+          0,
+          0
+        ],
+        [
+          "65000090007",
+          "65000090009",
+          0,
+          0
+        ],
+        [
+          "65000090007",
+          "65000090018",
+          0,
+          0
+        ],
+        [
+          "65000090007",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090007",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090007",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090006",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090009",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090023",
+          "65000090024",
+          0,
+          0
+        ],
+        [
+          "65000090024",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090006",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090009",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090018",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090019",
+          "65000090023",
+          0,
+          0
+        ],
+        [
+          "65000090023",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090025",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090011",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090012",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090013",
+          0,
+          0
+        ],
+        [
+          "65000090010",
+          "65000090026",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090012",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090013",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090015",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090018",
+          0,
+          0
+        ],
+        [
+          "65000090011",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090012",
+          "65000090013",
+          0,
+          0
+        ],
+        [
+          "65000090012",
+          "65000090015",
+          0,
+          0
+        ],
+        [
+          "65000090013",
+          "65000090014",
+          0,
+          0
+        ],
+        [
+          "65000090013",
+          "65000090015",
+          0,
+          0
+        ],
+        [
+          "65000090013",
+          "65000090016",
+          0,
+          0
+        ],
+        [
+          "65000090013",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090014",
+          "65000090015",
+          0,
+          0
+        ],
+        [
+          "65000090015",
+          "65000090016",
+          0,
+          0
+        ],
+        [
+          "65000090015",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000090015",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000060028",
+          "65000090016",
+          0,
+          0
+        ],
+        [
+          "65000090016",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090016",
+          "65000290002",
+          0,
+          0
+        ],
+        [
+          "65000090016",
+          "65000290003",
+          0,
+          0
+        ],
+        [
+          "65000090016",
+          "65000290004",
+          0,
+          0
+        ],
+        [
+          "65000090009",
+          "65000090018",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000090018",
+          0,
+          0
+        ],
+        [
+          "65000090018",
+          "65000090019",
+          0,
+          0
+        ],
+        [
+          "65000090018",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000070022",
+          "65000090017",
+          0,
+          0
+        ],
+        [
+          "65000070024",
+          "65000090017",
+          0,
+          0
+        ],
+        [
+          "65000070026",
+          "65000090017",
+          0,
+          0
+        ],
+        [
+          "65000090009",
+          "65000090017",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000090019",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000130024",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000130025",
+          0,
+          0
+        ],
+        [
+          "65000090017",
+          "65000130026",
+          0,
+          0
+        ],
+        [
+          "65000090019",
+          "65000090020",
+          0,
+          0
+        ],
+        [
+          "65000090019",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090019",
+          "65000130026",
+          0,
+          0
+        ],
+        [
+          "65000090020",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000090020",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090020",
+          "65000130026",
+          0,
+          0
+        ],
+        [
+          "65000060019",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000060028",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000090022",
+          0,
+          0
+        ],
+        [
+          "65000060017",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000060018",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000060019",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000060021",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000060028",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000060069",
+          "65000090021",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000130015",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000130020",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000130021",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000130026",
+          0,
+          0
+        ],
+        [
+          "65000090021",
+          "65000290002",
+          0,
+          0
+        ]
+      ],
+      "projectionSource": "reports/research-handoffs/20261222-2012-national/render-reference.py"
+    },
+    "ringOwnership": "Original TopoJSON exact polygon/ring paths rechecked; historical 2011 reference only. Longpu split and Yongguan glyph are held.",
+    "parentOldCodedReference": "assets/village-history/2011-01-01/10001-2008-stable-roster-reference.json",
+    "parentOldCodedReferenceSHA256": "be41e7c4a968dced6d30a5b992b5dd7f112a292161b13ec9359ec313e77733ed",
+    "subsetExactObjectCount": 24,
+    "selected24Polygons": 24,
+    "old24PathExactToPriorReference": 24
+  },
+  "unitCodes": {
+    "01:001:00:007:0391": "10001090001",
+    "01:001:00:007:0392": "10001090002",
+    "01:001:00:007:0393": "10001090003",
+    "01:001:00:007:0394": "10001090004",
+    "01:001:00:007:0395": "10001090005",
+    "01:001:00:007:0397": "10001090008",
+    "01:001:00:007:0399": "10001090007",
+    "01:001:00:007:0400": "10001090024",
+    "01:001:00:007:0401": "10001090023",
+    "01:001:00:007:0402": "10001090025",
+    "01:001:00:007:0403": "10001090010",
+    "01:001:00:007:0404": "10001090011",
+    "01:001:00:007:0405": "10001090012",
+    "01:001:00:007:0406": "10001090013",
+    "01:001:00:007:0407": "10001090014",
+    "01:001:00:007:0408": "10001090015",
+    "01:001:00:007:0409": "10001090016",
+    "01:001:00:007:0410": "10001090026",
+    "01:001:00:007:0411": "10001090018",
+    "01:001:00:007:0412": "10001090017",
+    "01:001:00:007:0413": "10001090019",
+    "01:001:00:007:0414": "10001090020",
+    "01:001:00:007:0415": "10001090022",
+    "01:001:00:007:0416": "10001090021"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:007:0391",
+      "name": "三峽里",
+      "mapId": "10001090001",
+      "geoOriginalId": "65000090001",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          97
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          110
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          11
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 305,
+        "ballots_cast": 226,
+        "valid_votes": 218,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090001"
+    },
+    {
+      "id": "01:001:00:007:0392",
+      "name": "秀川里",
+      "mapId": "10001090002",
+      "geoOriginalId": "65000090002",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          138
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          148
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          8
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 399,
+        "ballots_cast": 302,
+        "valid_votes": 294,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090002"
+    },
+    {
+      "id": "01:001:00:007:0393",
+      "name": "八張里",
+      "mapId": "10001090003",
+      "geoOriginalId": "65000090003",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          755
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          884
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          169
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2637,
+        "ballots_cast": 1836,
+        "valid_votes": 1808,
+        "invalid_votes": 28
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090003"
+    },
+    {
+      "id": "01:001:00:007:0394",
+      "name": "中埔里",
+      "mapId": "10001090004",
+      "geoOriginalId": "65000090004",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          503
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          431
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          94
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1542,
+        "ballots_cast": 1037,
+        "valid_votes": 1028,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090004"
+    },
+    {
+      "id": "01:001:00:007:0395",
+      "name": "弘道里",
+      "mapId": "10001090005",
+      "geoOriginalId": "65000090005",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          255
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          382
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          37
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 939,
+        "ballots_cast": 685,
+        "valid_votes": 674,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090005"
+    },
+    {
+      "id": "01:001:00:007:0397",
+      "name": "鳶山里",
+      "mapId": "10001090008",
+      "geoOriginalId": "65000090008",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          1733
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          1768
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          300
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5951,
+        "ballots_cast": 3866,
+        "valid_votes": 3801,
+        "invalid_votes": 65
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090008"
+    },
+    {
+      "id": "01:001:00:007:0399",
+      "name": "礁溪里",
+      "mapId": "10001090007",
+      "geoOriginalId": "65000090007",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          1007
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          985
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          159
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3240,
+        "ballots_cast": 2189,
+        "valid_votes": 2151,
+        "invalid_votes": 38
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090007"
+    },
+    {
+      "id": "01:001:00:007:0400",
+      "name": "安溪里",
+      "mapId": "10001090024",
+      "geoOriginalId": "65000090024",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          1682
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          1525
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          309
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5273,
+        "ballots_cast": 3577,
+        "valid_votes": 3516,
+        "invalid_votes": 61
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090024"
+    },
+    {
+      "id": "01:001:00:007:0401",
+      "name": "介壽里",
+      "mapId": "10001090023",
+      "geoOriginalId": "65000090023",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          1094
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          1130
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          217
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3974,
+        "ballots_cast": 2494,
+        "valid_votes": 2441,
+        "invalid_votes": 53
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090023"
+    },
+    {
+      "id": "01:001:00:007:0402",
+      "name": "中正里",
+      "mapId": "10001090025",
+      "geoOriginalId": "65000090025",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          1032
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          1018
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          295
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3554,
+        "ballots_cast": 2382,
+        "valid_votes": 2345,
+        "invalid_votes": 37
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090025"
+    },
+    {
+      "id": "01:001:00:007:0403",
+      "name": "大埔里",
+      "mapId": "10001090010",
+      "geoOriginalId": "65000090010",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          982
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          750
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          415
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3189,
+        "ballots_cast": 2179,
+        "valid_votes": 2147,
+        "invalid_votes": 32
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090010"
+    },
+    {
+      "id": "01:001:00:007:0404",
+      "name": "嘉添里",
+      "mapId": "10001090011",
+      "geoOriginalId": "65000090011",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          916
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          581
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          123
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2489,
+        "ballots_cast": 1676,
+        "valid_votes": 1620,
+        "invalid_votes": 56
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090011"
+    },
+    {
+      "id": "01:001:00:007:0405",
+      "name": "添福里",
+      "mapId": "10001090012",
+      "geoOriginalId": "65000090012",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          325
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          304
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          79
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 963,
+        "ballots_cast": 716,
+        "valid_votes": 708,
+        "invalid_votes": 8
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090012"
+    },
+    {
+      "id": "01:001:00:007:0406",
+      "name": "金圳里",
+      "mapId": "10001090013",
+      "geoOriginalId": "65000090013",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          180
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          135
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          34
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 495,
+        "ballots_cast": 354,
+        "valid_votes": 349,
+        "invalid_votes": 5
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090013"
+    },
+    {
+      "id": "01:001:00:007:0407",
+      "name": "五寮里",
+      "mapId": "10001090014",
+      "geoOriginalId": "65000090014",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          279
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          224
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          118
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 847,
+        "ballots_cast": 630,
+        "valid_votes": 621,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090014"
+    },
+    {
+      "id": "01:001:00:007:0408",
+      "name": "插角里",
+      "mapId": "10001090015",
+      "geoOriginalId": "65000090015",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          227
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          239
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          79
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 779,
+        "ballots_cast": 551,
+        "valid_votes": 545,
+        "invalid_votes": 6
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090015"
+    },
+    {
+      "id": "01:001:00:007:0409",
+      "name": "有木里",
+      "mapId": "10001090016",
+      "geoOriginalId": "65000090016",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          182
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          241
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          75
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 774,
+        "ballots_cast": 504,
+        "valid_votes": 498,
+        "invalid_votes": 6
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090016"
+    },
+    {
+      "id": "01:001:00:007:0410",
+      "name": "二鬮里",
+      "mapId": "10001090026",
+      "geoOriginalId": "65000090026",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          799
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          578
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          157
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2416,
+        "ballots_cast": 1559,
+        "valid_votes": 1534,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090026"
+    },
+    {
+      "id": "01:001:00:007:0411",
+      "name": "溪南里",
+      "mapId": "10001090018",
+      "geoOriginalId": "65000090018",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          287
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          532
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          72
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1267,
+        "ballots_cast": 903,
+        "valid_votes": 891,
+        "invalid_votes": 12
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090018"
+    },
+    {
+      "id": "01:001:00:007:0412",
+      "name": "溪北里",
+      "mapId": "10001090017",
+      "geoOriginalId": "65000090017",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          428
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          803
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          98
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1868,
+        "ballots_cast": 1352,
+        "valid_votes": 1329,
+        "invalid_votes": 23
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090017"
+    },
+    {
+      "id": "01:001:00:007:0413",
+      "name": "溪東里",
+      "mapId": "10001090019",
+      "geoOriginalId": "65000090019",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          591
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          824
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          134
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2404,
+        "ballots_cast": 1576,
+        "valid_votes": 1549,
+        "invalid_votes": 27
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090019"
+    },
+    {
+      "id": "01:001:00:007:0414",
+      "name": "成福里",
+      "mapId": "10001090020",
+      "geoOriginalId": "65000090020",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          190
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          356
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          53
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 841,
+        "ballots_cast": 610,
+        "valid_votes": 599,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090020"
+    },
+    {
+      "id": "01:001:00:007:0415",
+      "name": "竹崙里",
+      "mapId": "10001090022",
+      "geoOriginalId": "65000090022",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          346
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          671
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          162
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1723,
+        "ballots_cast": 1195,
+        "valid_votes": 1179,
+        "invalid_votes": 16
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090022"
+    },
+    {
+      "id": "01:001:00:007:0416",
+      "name": "安坑里",
+      "mapId": "10001090021",
+      "geoOriginalId": "65000090021",
+      "votes": [
+        [
+          "2005-township:台北县:regional:三峡镇:1",
+          307
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:2",
+          464
+        ],
+        [
+          "2005-township:台北县:regional:三峡镇:3",
+          105
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1281,
+        "ballots_cast": 897,
+        "valid_votes": 876,
+        "invalid_votes": 21
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001090021"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:007:0396",
+      "name": "永館里",
+      "reason": "CEC versus RIS glyph mismatch"
+    },
+    {
+      "id": "01:001:00:007:0398",
+      "name": "龍埔里",
+      "reason": "official 2010-05-03 split into 龍埔里/龍學里/龍恩里; no election-day geometry"
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 26,
+    "originalVoteCells": 78,
+    "originalStatsFields": 104,
+    "parentStats": [
+      60472,
+      40998,
+      40286,
+      712
+    ],
+    "sumRawCandidateVotes": [
+      17728,
+      18727,
+      3831
+    ],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "proposedHistoricalReferences": 24,
+    "originalValuesCheckedInNewReferences": 72,
+    "originalStatsCheckedInNewReferences": 96,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      865,
+      0,
+      0
+    ],
+    "expectedRuntimeAfter": [
+      889,
+      0,
+      0
+    ],
+    "priorFullyUnmappedNotLocator": true,
+    "priorTotalOriginalUnits": 1014,
+    "priorFullyUnmapped": 149,
+    "expectedFullyUnmappedAfter": 125,
+    "newRenderedHistoricalReferencePaths": 24
+  },
+  "oldRuntime": {
+    "matched": 865,
+    "groups": 0,
+    "locations": 0
+  },
+  "expectedRuntime": {
+    "matched": 889,
+    "groups": 0,
+    "locations": 0
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected24ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact24": true,
+    "december2005Exact24": true,
+    "march2006Exact24": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "selectedSameNamesAndOldNewCodes": 24
+  },
+  "officialSplitEvidence": {
+    "url": "https://www.sanxia.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202012291657270.pdf&filedisplay=106%E5%B9%B4%E6%96%B0%E5%8C%97%E5%B8%82%E4%B8%89%E5%B3%BD%E5%8D%80%E6%94%BF%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc",
+    "sha256": "633ed83da1125cf35a28c94e183752bf63bd6ac42a1ad8bd9029a6a72c562b96",
+    "bytes": 4996120,
+    "page": 12,
+    "splitParent": "龍埔里",
+    "splitDescendants": [
+      "龍埔里",
+      "龍學里",
+      "龍恩里"
+    ],
+    "effectiveDate": "2010-05-03",
+    "registryEarlierListed": "99-03",
+    "discrepancyHeld": true
+  }
+}

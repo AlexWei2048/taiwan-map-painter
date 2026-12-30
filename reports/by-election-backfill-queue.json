@@ -4545,15 +4545,28 @@
     {
       "taskId": "by:township:2025-02-15:台东县:兰嶼鄉#winner-announcement",
       "research": {
-        "date": "2026-12-10",
-        "state": "pending",
-        "findings": "仅排定2025-02-20公告，实际日期和文号待核。",
+        "date": "2026-12-30",
+        "state": "resolved",
+        "findings": "仅排定2025-02-20公告，实际日期和文号待核。 2026-12-30已复核台东县选委会实际盖章公告与官方发布纪录；公告114年2月20日、東選一字第1143150017號，吳清美女、推薦之政黨原印無、623票，与正式既有当选人及票数一致。",
         "sources": [
-          "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf"
+          "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf",
+          "https://web.cec.gov.tw/api/file/d0be47b5-59da-48da-b093-8fabc3e018a7.pdf#page=1"
         ],
-        "acceptance": "不以预定日作为实际公告日。",
+        "acceptance": "正式公告日期与文号由实际原件核实；保留原会议排定证据，既有核心票数、统计、分所与地图不变。",
         "researchPR": 592,
-        "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+        "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json",
+        "independentEvidenceReport": "reports/research-handoffs/20261230-lanyu-winner-notice-actual-original.json",
+        "previousResearch": {
+          "date": "2026-12-10",
+          "state": "pending",
+          "findings": "仅排定2025-02-20公告，实际日期和文号待核。",
+          "sources": [
+            "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf"
+          ],
+          "acceptance": "不以预定日作为实际公告日。",
+          "researchPR": 592,
+          "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+        }
       },
       "state": "not_in_current_audit_needs_acceptance"
     },
