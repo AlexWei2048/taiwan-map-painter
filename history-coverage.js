@@ -3677,8 +3677,18 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     // letters and punctuation. Formatting differences are not data conflicts.
     const sourceText=v=>norm(String(v??'').normalize('NFKC')).replace(/\s+/g,'').replaceAll('．','·');
     const party=p=>{const s=sourceText(p);return s.startsWith('无党籍')||s==='无'||s===''?'无党籍':s};
+    // Original Tainan 2024 district 01 ballot 1 retains 乾 in the signed
+    // personal name. Match the same documented display exception without
+    // accepting a different raw identity; do not change party or place text.
+    const sourceCandidate=c=>{
+     if(year===2024&&office==='legislative'&&c.candidacy_id==='legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾'){
+      const names=root.CandidateNameNormalization||(typeof module!=='undefined'&&module.exports?require('./candidate-name-normalization.js'):null);
+      return c.candidate_name==='魏耀乾'&&names?.correct(sourceText(c.candidate_name))==='魏耀乾'?'魏耀乾':null;
+     }
+     return sourceText(c.candidate_name);
+    };
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]);
-    return cs.length?cs.map(c=>[c.candidacy_id,year===2026&&office==='mayor'&&e.report===countyMayor2026ProofPath&&c.candidacy_id==='mayor:63000:004'?(c.candidate_name_official==='蕭文乾'&&c.candidate_name==='萧文乾'?'萧文乾':null):year===2026&&office==='council'&&[hualien2026PublicResultsPath,hualien2026CompleteSourcePath].includes(e.report)&&c.candidacy_id==='council:10015:03:010'?hualien2026ProtectedZhengName(c):year===2026&&office==='council'&&[yilan2026PublicResultsPath,yilan2026CompleteSourcePath].includes(e.report)&&c.candidacy_id==='council:10002:06:006'?yilan2026ProtectedWangName(c):sourceText(c.candidate_name),String(Number(c.ballot_number)),party(c.party_name),c.gender,...(kind==='candidate_records'?[c.incumbent_at_election]:[]),c.elected_official,c.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
+    return cs.length?cs.map(c=>[c.candidacy_id,year===2026&&office==='mayor'&&e.report===countyMayor2026ProofPath&&c.candidacy_id==='mayor:63000:004'?(c.candidate_name_official==='蕭文乾'&&c.candidate_name==='萧文乾'?'萧文乾':null):year===2026&&office==='council'&&[hualien2026PublicResultsPath,hualien2026CompleteSourcePath].includes(e.report)&&c.candidacy_id==='council:10015:03:010'?hualien2026ProtectedZhengName(c):year===2026&&office==='council'&&[yilan2026PublicResultsPath,yilan2026CompleteSourcePath].includes(e.report)&&c.candidacy_id==='council:10002:06:006'?yilan2026ProtectedWangName(c):sourceCandidate(c),String(Number(c.ballot_number)),party(c.party_name),c.gender,...(kind==='candidate_records'?[c.incumbent_at_election]:[]),c.elected_official,c.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
    }
    if(kind==='council_town_vote_cells'){
     const rr=(snapshot.rows||[]).filter(r=>r.type==='council'&&r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);

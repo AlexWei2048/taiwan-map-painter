@@ -42,3 +42,18 @@ test('Tainan source strictly revises coverage only while prior actual map and lo
  for(const f of ['index.html','map-v60.html']){const html=fs.readFileSync(path.join(root,f),'utf8');A.ok(html.includes('-taoyuan2024-split-legislative-source-v1'+tag+'-taichung2024-legislative-source-v1-kaohsiung2024-split-legislative-source-v1-newtaipei2024-split-legislative-source-v1-lanyu2025-winner-notice-v1-nantou1994-shueili-gender-v1-yonghe2005-township61-v1-shulin2005-township41-v1-ruifang2005-township30-v1-zhonghe2005-township2-topology-v1-pinglin2005-township6-v1-sanxia2005-township24-v1-tamsui2005-township28-v1-taishan2005-township13-v1"'));const bytes=fs.readFileSync(path.join(root,'history-loader.js'));const sha=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');A.ok(html.includes('history-loader.js?v=loader-'+sha+'"'));}
  A.deepEqual(fs.readFileSync(path.join(root,'index.html')),fs.readFileSync(path.join(root,'map-v60.html')));
 });
+
+test('actual full-audit OpenCC must preserve verified personal 魏耀乾 with documented normalization and reject raw identity tampering',()=>{
+ const raw=require(path.join(root,'assets/opencc.js')).Converter({from:'t',to:'cn'}),names=require(path.join(root,'candidate-name-normalization.js'));
+ const id='legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾';
+ const c=snap.candidacies.find(x=>x.candidacy_id===id),original=Object.values(proof.counties).flatMap(x=>x.candidates).find(x=>x[0]===id);
+ A.deepEqual([c.candidate_name,c.ballot_number,c.votes],['魏耀乾','1',8978]);A.deepEqual(original.slice(1),['魏耀乾','魏耀乾','1','无党籍','無黨籍及未經政黨推薦','男',false,false,8978]);
+ A.equal(raw(c.candidate_name),'魏耀干');A.equal(names.convert(c.candidate_name,raw),'魏耀乾');A.equal(names.correct(raw(c.candidate_name)),'魏耀乾');A.equal(names.convert('乾燥·多烈-尤干',raw),'干燥·多烈-尤干');
+ const out=apply(),full=C.analyze(snap,'legislative',raw,{turnout,evidence:out}),checks=full.all.verificationChecks.filter(x=>x.report===report&&x.kind==='candidate_records');
+ A.equal(checks.length,1);A.equal(checks[0].passed,true);A.deepEqual(checks[0].actual,checks[0].expected);A.equal(checks[0].actual.length,19);
+ const wrong=structuredClone(snap);wrong.candidacies.find(x=>x.candidacy_id===id).candidate_name='魏耀干';
+ const check=C.analyze(wrong,'legislative',raw,{turnout,evidence:out}).all.verificationChecks.find(x=>x.report===report&&x.kind==='candidate_records');
+ A.equal(check.passed,false);A.equal(check.actual.find(x=>x[0]===id)[1],null);
+ const unrelated=structuredClone(snap);unrelated.candidacies.find(x=>x.candidacy_id!==id&&x.contest_id.includes(':regional:台南市:')).candidate_name='错误人名';
+ const check2=C.analyze(unrelated,'legislative',raw,{turnout,evidence:out}).all.verificationChecks.find(x=>x.report===report&&x.kind==='candidate_records');A.equal(check2.passed,false);
+});
