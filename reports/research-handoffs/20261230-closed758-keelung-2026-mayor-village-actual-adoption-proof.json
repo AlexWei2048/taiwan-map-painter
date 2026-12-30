@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #758 2026 Keelung mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR866; no newly introduced fields",
+  "main": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+  "pr": {
+    "number": 758,
+    "state": "closed",
+    "merged": false,
+    "head": "b8213e6b57074d71da31f48d4d726933b92e2c39",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-keelung-mayor-village-rollup.md",
+        "blob": "04735bbbeb050c6fecb4750178792fee10e53f78"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/crosscheck.json",
+        "blob": "bd24b26b0a273885c67bc4a7ec0ec22cc8923f01"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/ledger-entry.json",
+        "blob": "49f5779baf24a7f18a5cbddc82090ade606c0a77"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/reference-check.py",
+        "blob": "f877c1063485d91c7a540259718d488c24a5f4be"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/reference-match.json",
+        "blob": "2c29bc99883e8ab6895d9f8809c6efaa97e43855"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/verify.py",
+        "blob": "9fa3ad4c0977b6fdfac9ed38e7d6165f44094c87"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/village-returns.json.gz",
+        "blob": "7c2c3b2732f233f178ec81c4429487b69393fdfa"
+      }
+    ],
+    "previousAcceptancePR": 866
+  },
+  "previousDependencies": {
+    "stationPR": 756,
+    "stationHead": "9ce3c29de2dd5a10f2dcea126f334a0a4bd84f83",
+    "scopePR": 757,
+    "scopeHead": "9e4e4ea5099ce93cc526827ba014d6db27ae1098"
+  },
+  "actualRawReplay": {
+    "archiveHTMLPages": 296,
+    "stations": 288,
+    "candidateVoteCells": 864,
+    "statisticCells": 1152,
+    "townParentFields": 56,
+    "method": "Run original #756 verify.py against actual main assets/history-2026.json, reconstruct every station from archived HTML and exact ODS, all original manifest bytes verified. Recompute each #758 village from the whole station and official voter-code01 crosswalk; compare all formal candidate cells/statistics, each station only once.",
+    "formal": {
+      "path": "assets/village-elections/2026-mayor-regional/10017.json",
+      "blob": "d02db413362b0c143853217608f4a45bbf6cedd1",
+      "bytes": 350088,
+      "sha256": "ba6ce4832d27806334e4ab926ab2956d695cd2b3925aedd886776baa46b10a03",
+      "villages": 157,
+      "voteCells": 471,
+      "statCells": 628,
+      "countyStats": [
+        310951,
+        197069,
+        194905,
+        2164
+      ],
+      "candidateVotes": {
+        "mayor:10017:001": 99915,
+        "mayor:10017:002": 92790,
+        "mayor:10017:003": 2200
+      },
+      "allReferenceMapIds": 157
+    },
+    "freshDirect": [
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017.json",
+        "http": 200,
+        "bytes": 63122,
+        "sha256": "2d897d32cfea43cf6d6510f5004bd0a8d9ebaa87eb63daf2ce999dca4ccc2560",
+        "archivedExact": true
+      },
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000100000042.html",
+        "http": 200,
+        "bytes": 4123,
+        "sha256": "74d675699cfa0818fa827f0d28f56ec35284a8c3aa427728fbb3a3160e61703a",
+        "archivedExact": true
+      },
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10017000100000000.html",
+        "http": 200,
+        "bytes": 20241,
+        "sha256": "d76d49598a8668c063da13729dcc7dc45f828ac6c8f06cddec748b029f59e640",
+        "archivedExact": true
+      }
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=758-actual#/history/mayor/2026/%E5%9F%BA%E9%86%E5%B8%82?level=village&metric=party",
+    "actualUTC": "2026-12-30T15:03:55Z",
+    "actualSVGPaths": 157,
+    "townOverlays": 7,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "village": "中正区德义里",
+    "actualMapLeading": "童子玮196票51.31%; 投票率65.48%; 有效率98.71%",
+    "actualTable": [
+      "童子玮196",
+      "谢国梁179",
+      "魏造文7"
+    ],
+    "formalStats": [
+      591,
+      387,
+      382,
+      5
+    ],
+    "localFreshLiveBytesExact": true,
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10017.json"
+  },
+  "remaining": {
+    "coreKeys": [
+      "d6d6943ac84abc938c8b85ab",
+      "dd01bc60ad3727b6d5d2fdb4"
+    ],
+    "villageParents": [
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:中正區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:七堵區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:暖暖區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:仁愛區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:中山區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:安樂區",
+      "village:2026-mayor-regional:10017:source:2026-mayor:10017:信義區"
+    ],
+    "townCounts": [
+      26,
+      20,
+      13,
+      29,
+      24,
+      25,
+      20
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGaps": 157,
+    "unitGapField": "official_village_code",
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "official village/town code",
+      "independent source verification",
+      "cross-year comparability",
+      "station-to-neighborhood allocation",
+      "other ballot types",
+      "whole PR closure"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

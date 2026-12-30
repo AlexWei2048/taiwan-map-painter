@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "scope": "Previously published 2026 Keelung mayor 157 village aggregates and reference figures (PR758) only",
+  "actualPublishedMain": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+  "proofPath": "reports/research-handoffs/20261230-closed758-keelung-2026-mayor-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 758,
+      "head": "b8213e6b57074d71da31f48d4d726933b92e2c39",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-758-keelung2026-mayor-village-narrow-adoption",
+      "reviewedAtMain": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:mayor:2026:基隆市"
+      ],
+      "remaining": [
+        "d6d6943ac84abc938c8b85ab",
+        "dd01bc60ad3727b6d5d2fdb4",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:中正區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:中山區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:安樂區",
+        "village:2026-mayor-regional:10017:source:2026-mayor:10017:信義區"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10017.json",
+          "blob": "d02db413362b0c143853217608f4a45bbf6cedd1",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-history/2026-11-26-council-canonical/10017.json",
+          "blob": "e376db1601fc16b4e4009c7820327f3bf5c879d0",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "02375f18541a70324135d6a574270160d18c5ecc",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "406bde4212cf37c52bdb9ebd830a1089b219fa9a",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fd62f1940f4c06156cee5a56c2b10765e612a514",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "17583661ef22d4e51516ad88763af3e4c2712f3a",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "17583661ef22d4e51516ad88763af3e4c2712f3a",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "691e1212b4d94551a1777af914a19b4b612947bd",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-keelung-mayor-village-rollup.md",
+          "blob": "04735bbbeb050c6fecb4750178792fee10e53f78",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "4230bdb9ebd7f36abe2d2551408965d30a4e9c21",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-council-village-returns/station-village-crosswalk.json",
+          "blob": "1a2e9b7ea3ccd4a2af4a1ac2fd88cc4e9340c040",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/0110017.json",
+          "blob": "2146e9f609f68633603197658c9d0faccab81384",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/scope.ods",
+          "blob": "a78c4b10421a685aae792b2c8afd4823f38b44e7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/source-01.tar.gz",
+          "blob": "33c1c48bdd9b271da12eb6efeccbd700ea09c449",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/source-02.tar.gz",
+          "blob": "6144305d51898ce18b4fcb0952aa86fb79e12e64",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/source-03.tar.gz",
+          "blob": "6189194ce2517e9cc0cea56c847db596ff72e6d5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/source-manifest.json",
+          "blob": "bed5081a83b4022666213a57841ace3f9e33d266",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/station-returns.json.gz",
+          "blob": "5475d069823b1586d4e0e9d557671628859e0cc7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-precinct-returns/verify.py",
+          "blob": "23f37518d379ad63d61550fa0a431ecae3585b4a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/crosscheck.json",
+          "blob": "bd24b26b0a273885c67bc4a7ec0ec22cc8923f01",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/ledger-entry.json",
+          "blob": "49f5779baf24a7f18a5cbddc82090ade606c0a77",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/reference-check.py",
+          "blob": "f877c1063485d91c7a540259718d488c24a5f4be",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/reference-match.json",
+          "blob": "2c29bc99883e8ab6895d9f8809c6efaa97e43855",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/verify.py",
+          "blob": "9fa3ad4c0977b6fdfac9ed38e7d6165f44094c87",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-keelung-mayor-village-rollup/village-returns.json.gz",
+          "blob": "7c2c3b2732f233f178ec81c4429487b69393fdfa",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed758-keelung-2026-mayor-village-actual-adoption-proof.json",
+          "blob": "49e8fd0af3a1f11f9a4510b82b9f7793b15cb00d",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed758-keelung-2026-mayor-village-actual-adoption-proof.json",
+        "scope": "157 previously published whole-station village rolls, 471 candidate vote cells, 628 statistics, 157 reference-map paths; all original 288 station rolls and source bytes replay verified. Actual online 157 SVG map paths, actual source data 350088B exact, current legal boundaries not verified.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 157,
+          "candidateVotes": 471,
+          "statistics": 628,
+          "referenceMapPaths": 157,
+          "originalStations": 288
+        },
+        "actualExistingFields": 1099,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 9,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No new ballots, village data, map coverage or gap reduction. No legal boundary, sourceCode, independent source, cross-year comparability or precinct/neighbor splitting clearance. Seven parents retain eight named fields and157 unit-code gaps, two core geography/boundary keys remain.",
+        "#756 and #757 used as source dependencies only; no separate scope counted. No claim to ongoing formal PR release and no whole PR closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

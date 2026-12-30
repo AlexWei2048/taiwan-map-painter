@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior published 5 named male cross-source identities 1990 Lienchiang township chiefs; not contemporaneous election registration gender and no new candidate/vote/adoption increment.",
+  "actualPublishedMain": "03dd5413af1e3fa790caf2a5b5d17288cf8b8497",
+  "reviewedAt": "2026-12-30T14:04:48Z",
+  "originalPR": {
+    "number": 506,
+    "head": "25950434efdea7b6e3c68d397c92a9bdf053812f",
+    "state": "closed",
+    "changedFiles": [
+      {
+        "path": "reports/research-handoffs/1990-lienchiang-township-gender.md",
+        "original": "a05f7bf9f854a571cb0cd394149b1b05bcee0e52",
+        "main": "a05f7bf9f854a571cb0cd394149b1b05bcee0e52",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+        "original": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+        "main": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/1990-lienchiang-township-gender/verify.py",
+        "original": "c57c0ccfa074fccff6891a2e3974b9807729df51",
+        "main": "c57c0ccfa074fccff6891a2e3974b9807729df51",
+        "originalSame": true
+      }
+    ]
+  },
+  "priorScopeDedup": {
+    "receipt506Absent": true,
+    "related127": "original five votes/four winners; did not adopt gender under that receipt",
+    "related129": "incumbency only",
+    "pending558": "three electorate counts only; this PR five gender fields",
+    "priorTaskId": "09ecbc212dd2bb9fdd321cb9",
+    "activeTaskStillAbsent": true,
+    "inactiveLedgerHasExactId": false
+  },
+  "sourcesFresh": {
+    "originalEndpoints": [
+      {
+        "url": "https://www.matsu.idv.tw/topicdetail.php?f=176&t=17642",
+        "httpStatus": 200,
+        "bytes": 44497,
+        "sha256": "71edb32902cbe075afa9cea4d33e080076a1962cbe761ec54393f3d2fad7c534"
+      },
+      {
+        "url": "https://www.nankan.gov.tw/chhtml/Detail/2417?mcid=33011",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/196345",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://www.beigan.gov.tw/Chhtml/content/2199",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=157280&indexCode=Culture_Media",
+        "httpStatus": 200,
+        "bytes": 370811,
+        "sha256": "7078c6f1df781f4a0947d0c977b6c8bd3430ca475014ee64f579c88b298f6c6f"
+      },
+      {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=233986&indexCode=Culture_Object",
+        "httpStatus": 200,
+        "bytes": 368618,
+        "sha256": "b99c75c262873b326a9517e0b28657cc3f30ea4839b6587439210ab7e39b9cbe"
+      },
+      {
+        "url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=61622",
+        "error": "HTTP Error 503: Service Unavailable"
+      }
+    ],
+    "alternateCorroboration": [
+      {
+        "url": "https://matsumemory.tw/articles/24804",
+        "httpStatus": 200,
+        "bytes": 57418,
+        "sha256": "26330b06b0b542e33a0175b12204ed30a38699fae04a596f9e1b50dd9cbe9336"
+      },
+      {
+        "url": "https://www.matsu.idv.tw/topicdetail.php?f=63&p=1&t=40944",
+        "httpStatus": 200,
+        "bytes": 103345,
+        "sha256": "a00d666956bf0ece2a27c706f438deb598844356eecb42ce401952d7a9f3ef67"
+      }
+    ],
+    "perCandidate": {
+      "chenShuLi": {
+        "url": "https://www.matsu.idv.tw/topicdetail.php?f=176&t=17642",
+        "observed": "Article uses 他 for 陳書禮, 南竿鄉長. No irrelevant personal history included."
+      },
+      "wangShiQian": {
+        "original": "https://www.matsu-news.gov.tw/news/article/196345",
+        "originalDirect503": true,
+        "publicIndexedExcerpt": "曾任北竿鄉長的王詩乾先生",
+        "alternate": "https://www.matsu.idv.tw/topicdetail.php?f=63&p=1&t=40944",
+        "alternateDirectObserved": "北竿鄉長王詩乾先生"
+      },
+      "caoErSi": {
+        "original": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+        "originalDirect503": true,
+        "publicIndexedExcerpt": "第四屆鄉長選舉於民國七十九年元月二十日舉行，由曹爾思先生當選鄉長",
+        "alternate": "https://matsumemory.tw/articles/24804",
+        "alternateDirectObserved": "當年的鄉長曹爾思...他...莒光鄉長任期是1990年至1993年"
+      },
+      "chenLeTuan": {
+        "original": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+        "originalDirect503": true,
+        "alternate": "https://tcmb.culture.tw/zh-tw/detail?id=157280&indexCode=Culture_Media",
+        "alternateDirectObserved": "陳樂團先生是首位地方出身的鄉長。他回憶..."
+      },
+      "chenBaoMing": {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=233986&indexCode=Culture_Object",
+        "observed": "前鄉長陳寶銘先生, 東引體育館碑文"
+      }
+    },
+    "oldPaper": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1990_01.pdf",
+      "httpStatus": 200,
+      "bytes": 40306177,
+      "sha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+      "scope": "prior candidate vote source, not gender register; independently fetched during adjacent #558 check"
+    },
+    "sourceCaveat": "Five names revalidated by public identity designations, three original/alternate links direct and two additional alternate sources; five original government identity URLs HTTP503. Indexed exact original excerpts support two cases, not direct byte access. Dynamic HTML SHA is current snapshot, not frozen original comparison. Do not claim official original candidate sex register or newly filled fields."
+  },
+  "formalRuntime": {
+    "path": "history-coverage.js",
+    "blob": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7",
+    "function": "appendLienchiang1990Returns",
+    "guards": [
+      "genderProof exact date + original taskId + five unique same name and district + matching knownVotes and knownElected + old gender null + proposed男 + evidenceURL and locator",
+      "assign archiveTownships candidates.gender from proof map"
+    ],
+    "rows": [
+      [
+        "南竿鄉",
+        "陳書禮",
+        1328,
+        true,
+        null,
+        "男"
+      ],
+      [
+        "北竿鄉",
+        "王詩乾",
+        552,
+        true,
+        null,
+        "男"
+      ],
+      [
+        "莒光鄉",
+        "曹爾思",
+        180,
+        true,
+        null,
+        "男"
+      ],
+      [
+        "莒光鄉",
+        "陳樂團",
+        125,
+        false,
+        null,
+        "男"
+      ],
+      [
+        "東引鄉",
+        "陳寶銘",
+        286,
+        true,
+        null,
+        "男"
+      ]
+    ],
+    "unchangedVotes": 2471,
+    "unchangedWinners": 4,
+    "genderMetric": "5/5 跨资料身份核验",
+    "notOfficialRegistration": true,
+    "sourceVerified": false,
+    "rosterVerified": false
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=558-adoption#/history/township/1990/%E8%BF%9E%E6%B1%9F%E5%8E%BF?level=town&metric=party&electorate=all&view=candidates",
+    "loader": "history-loader.js?v=loader-b975fbf13f5e919ad78897b181b47162a91f47f6",
+    "actualVisibleRows": [
+      [
+        "南竿乡",
+        "陈书礼",
+        "男",
+        1328
+      ],
+      [
+        "北竿乡",
+        "王诗乾",
+        "男",
+        552
+      ],
+      [
+        "莒光乡",
+        "曹尔思",
+        "男",
+        180
+      ],
+      [
+        "莒光乡",
+        "陈乐团",
+        "男",
+        125
+      ],
+      [
+        "东引乡",
+        "陈宝铭",
+        "男",
+        286
+      ]
+    ],
+    "visibleCoverage": "五人性别按同人同职的地方原刊、乡志与碑文称谓核验，非当届登记字段；来源部分数据已核验、名录人数已核实逐人待核",
+    "visibleResearchLink": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+    "visibleSourceLegacyCaveat": "Candidate rows retain old note including 性别待核; detail explicitly distinguishes 5 cross-source verified gender vs original registration field unknown. No evidence-level upgrade."
+  },
+  "remainingKeys": [
+    "08a3d24e06238d38852a4ef1",
+    "9ef958511ae518502af526bb",
+    "ffef09cec1fd767bf45f074f",
+    "011b802a1ed91fad8e1867ec",
+    "1f303bc38f543271e264c252",
+    "4be0694f8608c1ee74395b6e",
+    "5387dda661b87b11d986373a",
+    "5cd67b62bcb5cc058d55fa28",
+    "6442f784eadc269c976d37ee",
+    "a6d25390dd8a3f95651963ce",
+    "c1a00f5b887eda744fb07e0b",
+    "eaf915845a7750cc82c41640",
+    "village-scope:township:1990:连江县"
+  ],
+  "activeVillageFields": [
+    "polling_date",
+    "applicable_ballots",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "netNewFormalData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior published 1990 Lienchiang township-chief three electorate counts only",
+  "actualPublishedMain": "03dd5413af1e3fa790caf2a5b5d17288cf8b8497",
+  "proofPath": "reports/research-handoffs/20261230-closed558-lienchiang-1990-electorate-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 558,
+      "head": "6b629e0e823dd4bc3d29985c008a92824eacbd86",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261230-closed-558-lienchiang-1990-three-town-electorate-narrow-adoption",
+      "reviewedAtMain": "03dd5413af1e3fa790caf2a5b5d17288cf8b8497",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "regular:1990-01-20:township:连江县#three-town-electorate-prior-adoption"
+      ],
+      "remaining": [
+        "08a3d24e06238d38852a4ef1",
+        "9ef958511ae518502af526bb",
+        "ffef09cec1fd767bf45f074f",
+        "011b802a1ed91fad8e1867ec",
+        "1f303bc38f543271e264c252",
+        "4be0694f8608c1ee74395b6e",
+        "5387dda661b87b11d986373a",
+        "5cd67b62bcb5cc058d55fa28",
+        "6442f784eadc269c976d37ee",
+        "a6d25390dd8a3f95651963ce",
+        "c1a00f5b887eda744fb07e0b",
+        "eaf915845a7750cc82c41640",
+        "village-scope:township:1990:连江县"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "b975fbf13f5e919ad78897b181b47162a91f47f6",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "5ca02d461804352b37c8a6ed89a1b353af39f014",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "5ca02d461804352b37c8a6ed89a1b353af39f014",
+          "kind": "runtime"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "blob": "2862f913195b4f42350ae283700e25b0fc81d249",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-lienchiang-township-gender/evidence.json",
+          "blob": "16b800516be9bd1fbb429dde3cbb0a2039bd694c",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "0cdacd1f69e3353580aa978835faf2f62fc4edad",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "4a485f41dba20c16ceb58350807abebb03fe574c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261209-lienchiang1990-electorates.md",
+          "blob": "17dd70fa40013068e10a34a58516fafcbda456cd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+          "blob": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-lienchiang-township-electorate/verify.py",
+          "blob": "b02005a692ca7343bf66d96e161b6dd90a87aa21",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261230-closed558-lienchiang-1990-electorate-actual-adoption-proof.json",
+          "blob": "19b3b450d6f9402726b6e5df25d790b116d6feab",
+          "kind": "audit"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "03dd5413af1e3fa790caf2a5b5d17288cf8b8497",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261230-closed558-lienchiang-1990-electorate-actual-adoption-proof.json",
+        "scope": "Prior published 1990 Lienchiang township-chief three electorate counts only",
+        "actualPreviouslyAdoptedFields": [
+          [
+            "南竿鄉",
+            1742
+          ],
+          [
+            "北竿鄉",
+            714
+          ],
+          [
+            "東引鄉",
+            462
+          ]
+        ],
+        "actualExistingFields": 3,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 13,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No duplicate #127 candidate/winner or #129 prior incumbency; only #558 three registered voter values.",
+        "Juguang/county electorate and other three town ballots/invalid, five ballot numbers/party/source/roster/geography/boundary remain. 2918 is a partial total; not official county electorate.",
+        "No votes/field/map/active gap increment and no full closure/freeze; 12 core plus 1 village parent with seven fields retained."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
