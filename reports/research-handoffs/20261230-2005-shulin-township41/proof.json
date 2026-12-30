@@ -1,0 +1,1277 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "ce157a01316c6aeeb58fffedf08452e010c0fdd8",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "台北县",
+  "countyCode": "10001",
+  "town": "樹林市",
+  "townCode": "10001070",
+  "exactElectionDayBoundary": false,
+  "referenceDate": "2011-01-01",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10001.json",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "01ceecca9f94fa4760eda7c59a3d870f98a32f438bc2cc2f7f303df3ff11494b",
+      "bytes": 1338532
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_001_00_000_0000.json",
+      "sha256": "d2770a886b2bdb184c36f58b59cd6f54eb2b6dcfe967a2600d682084e13117f3",
+      "bytes": 555547
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "7b23c66666841189f669c21575cc9f05d17f3fc907e26aa02adc4f00082df413",
+      "bytes": 37175
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_001_00_000_0000.json",
+      "sha256": "13debeba56cc2999ca388d1db7afdb2bfe31343cafd573e72d42c222acfe14f9",
+      "bytes": 16170
+    }
+  ],
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "bytes": 46483
+    }
+  ],
+  "oldShardSHA256": "6a0fe2ab751ccf2d0776382b8defc4959eab025715d07e665fddf2d8458992bb",
+  "registry": {
+    "threeOriginalArchivesAll42Identical": true,
+    "selected41ExactNameAndCode": true,
+    "held": "10001070007 ■寮里 original RIS placeholder, CEC 羌寮里 vs merger PDF 獇寮里; no polygon in reference",
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "laterEach42RowsAnd41SameTraditionalNames": true,
+    "codeTransition": "99-11 and 101-12 new codes exactly match 41 geoOriginalIds; earlier old codes exact"
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10001-2008-reference.json",
+    "SHA256": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+    "selectedGeometrySHA256": "2d624c1b3cb2aa1c9794c1220a5ebfc5597b1b88788199935b786f13ca322d67",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "rawAtlasSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "limitations": "Historical 2011 reference only, exact election-day legal boundaries and official village source codes not asserted.",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10001-2008-reference.json",
+      "assets/village-history/2011-01-01/10001-1996-1998-metro-glyph-reference.json"
+    ],
+    "geometryLengths": [
+      902,
+      4
+    ],
+    "geometrySHA256s": [
+      "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+      "45029ace088b4c281f36b5e86a6ec1421dc53882d012367fa856041a93819568"
+    ],
+    "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/65000.json",
+    "sourceSHA256": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+    "priorReference": "assets/village-history/2011-01-01/65000-2012-reference.json",
+    "priorReferenceSHA256": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+    "selected41Polygons": 41,
+    "old41PathExactToPriorReference": 41,
+    "old41NameExactToPriorReference": 41,
+    "checkedSelectedTopology": 41,
+    "checkedBboxPairs": 168,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "maxIntersectionArea": 0,
+    "rawAtlasPropertyExactCount": 41,
+    "nativeGEOScApiSelectedVsAll906": {
+      "checkedBboxPairs": 168,
+      "selectedOnlyBboxPairs": 121,
+      "maxIntersectionArea": 0,
+      "validSelectedPolygons": 41,
+      "positiveOverlapPairs": [],
+      "unverifiedIntersectingPairs": []
+    }
+  },
+  "unitCodes": {
+    "01:001:00:005:0329": "10001070003",
+    "01:001:00:005:0330": "10001070002",
+    "01:001:00:005:0331": "10001070001",
+    "01:001:00:005:0332": "10001070043",
+    "01:001:00:005:0334": "10001070032",
+    "01:001:00:005:0335": "10001070033",
+    "01:001:00:005:0336": "10001070006",
+    "01:001:00:005:0337": "10001070035",
+    "01:001:00:005:0338": "10001070005",
+    "01:001:00:005:0339": "10001070004",
+    "01:001:00:005:0340": "10001070029",
+    "01:001:00:005:0341": "10001070041",
+    "01:001:00:005:0342": "10001070042",
+    "01:001:00:005:0343": "10001070008",
+    "01:001:00:005:0344": "10001070031",
+    "01:001:00:005:0345": "10001070009",
+    "01:001:00:005:0346": "10001070030",
+    "01:001:00:005:0347": "10001070011",
+    "01:001:00:005:0348": "10001070038",
+    "01:001:00:005:0349": "10001070010",
+    "01:001:00:005:0350": "10001070012",
+    "01:001:00:005:0351": "10001070013",
+    "01:001:00:005:0352": "10001070028",
+    "01:001:00:005:0353": "10001070017",
+    "01:001:00:005:0354": "10001070015",
+    "01:001:00:005:0355": "10001070034",
+    "01:001:00:005:0356": "10001070016",
+    "01:001:00:005:0357": "10001070014",
+    "01:001:00:005:0358": "10001070039",
+    "01:001:00:005:0359": "10001070040",
+    "01:001:00:005:0360": "10001070020",
+    "01:001:00:005:0361": "10001070019",
+    "01:001:00:005:0362": "10001070018",
+    "01:001:00:005:0363": "10001070036",
+    "01:001:00:005:0364": "10001070037",
+    "01:001:00:005:0365": "10001070022",
+    "01:001:00:005:0366": "10001070027",
+    "01:001:00:005:0367": "10001070024",
+    "01:001:00:005:0368": "10001070025",
+    "01:001:00:005:0369": "10001070023",
+    "01:001:00:005:0370": "10001070026"
+  },
+  "rows": [
+    {
+      "id": "01:001:00:005:0329",
+      "name": "三興里",
+      "mapId": "10001070003",
+      "geoOriginalId": "65000070003",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          902
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1284
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3699,
+        "ballots_cast": 2230,
+        "valid_votes": 2186,
+        "invalid_votes": 44
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070003"
+    },
+    {
+      "id": "01:001:00:005:0330",
+      "name": "三福里",
+      "mapId": "10001070002",
+      "geoOriginalId": "65000070002",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          962
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1234
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3343,
+        "ballots_cast": 2236,
+        "valid_votes": 2196,
+        "invalid_votes": 40
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070002"
+    },
+    {
+      "id": "01:001:00:005:0331",
+      "name": "三多里",
+      "mapId": "10001070001",
+      "geoOriginalId": "65000070001",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1048
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          833
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2993,
+        "ballots_cast": 1918,
+        "valid_votes": 1881,
+        "invalid_votes": 37
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070001"
+    },
+    {
+      "id": "01:001:00:005:0332",
+      "name": "三龍里",
+      "mapId": "10001070043",
+      "geoOriginalId": "65000070042",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          602
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          477
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1533,
+        "ballots_cast": 1100,
+        "valid_votes": 1079,
+        "invalid_votes": 21
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070043"
+    },
+    {
+      "id": "01:001:00:005:0334",
+      "name": "光興里",
+      "mapId": "10001070032",
+      "geoOriginalId": "65000070031",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          859
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          935
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2840,
+        "ballots_cast": 1823,
+        "valid_votes": 1794,
+        "invalid_votes": 29
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070032"
+    },
+    {
+      "id": "01:001:00:005:0335",
+      "name": "金寮里",
+      "mapId": "10001070033",
+      "geoOriginalId": "65000070032",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1129
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          827
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3006,
+        "ballots_cast": 1984,
+        "valid_votes": 1956,
+        "invalid_votes": 28
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070033"
+    },
+    {
+      "id": "01:001:00:005:0336",
+      "name": "潭底里",
+      "mapId": "10001070006",
+      "geoOriginalId": "65000070006",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1450
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          824
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3673,
+        "ballots_cast": 2310,
+        "valid_votes": 2274,
+        "invalid_votes": 36
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070006"
+    },
+    {
+      "id": "01:001:00:005:0337",
+      "name": "文林里",
+      "mapId": "10001070035",
+      "geoOriginalId": "65000070034",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1302
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1171
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3828,
+        "ballots_cast": 2520,
+        "valid_votes": 2473,
+        "invalid_votes": 47
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070035"
+    },
+    {
+      "id": "01:001:00:005:0338",
+      "name": "保安里",
+      "mapId": "10001070005",
+      "geoOriginalId": "65000070005",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1964
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1410
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4977,
+        "ballots_cast": 3445,
+        "valid_votes": 3374,
+        "invalid_votes": 71
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070005"
+    },
+    {
+      "id": "01:001:00:005:0339",
+      "name": "圳安里",
+      "mapId": "10001070004",
+      "geoOriginalId": "65000070004",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          854
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          684
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2596,
+        "ballots_cast": 1567,
+        "valid_votes": 1538,
+        "invalid_votes": 29
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070004"
+    },
+    {
+      "id": "01:001:00:005:0340",
+      "name": "圳福里",
+      "mapId": "10001070029",
+      "geoOriginalId": "65000070028",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1151
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          867
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3137,
+        "ballots_cast": 2054,
+        "valid_votes": 2018,
+        "invalid_votes": 36
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070029"
+    },
+    {
+      "id": "01:001:00:005:0341",
+      "name": "圳民里",
+      "mapId": "10001070041",
+      "geoOriginalId": "65000070040",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          611
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          673
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2017,
+        "ballots_cast": 1316,
+        "valid_votes": 1284,
+        "invalid_votes": 32
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070041"
+    },
+    {
+      "id": "01:001:00:005:0342",
+      "name": "圳生里",
+      "mapId": "10001070042",
+      "geoOriginalId": "65000070041",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          538
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          308
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1314,
+        "ballots_cast": 856,
+        "valid_votes": 846,
+        "invalid_votes": 10
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070042"
+    },
+    {
+      "id": "01:001:00:005:0343",
+      "name": "樹德里",
+      "mapId": "10001070008",
+      "geoOriginalId": "65000070008",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1118
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          914
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3038,
+        "ballots_cast": 2067,
+        "valid_votes": 2032,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070008"
+    },
+    {
+      "id": "01:001:00:005:0344",
+      "name": "樹福里",
+      "mapId": "10001070031",
+      "geoOriginalId": "65000070030",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          822
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          585
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2013,
+        "ballots_cast": 1432,
+        "valid_votes": 1407,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070031"
+    },
+    {
+      "id": "01:001:00:005:0345",
+      "name": "樹西里",
+      "mapId": "10001070009",
+      "geoOriginalId": "65000070009",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1566
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1249
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4098,
+        "ballots_cast": 2890,
+        "valid_votes": 2815,
+        "invalid_votes": 75
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070009"
+    },
+    {
+      "id": "01:001:00:005:0346",
+      "name": "樹興里",
+      "mapId": "10001070030",
+      "geoOriginalId": "65000070029",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1007
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          834
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2892,
+        "ballots_cast": 1879,
+        "valid_votes": 1841,
+        "invalid_votes": 38
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070030"
+    },
+    {
+      "id": "01:001:00:005:0347",
+      "name": "樹人里",
+      "mapId": "10001070011",
+      "geoOriginalId": "65000070011",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          845
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          805
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2486,
+        "ballots_cast": 1696,
+        "valid_votes": 1650,
+        "invalid_votes": 46
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070011"
+    },
+    {
+      "id": "01:001:00:005:0348",
+      "name": "育英里",
+      "mapId": "10001070038",
+      "geoOriginalId": "65000070037",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          929
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          718
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2398,
+        "ballots_cast": 1682,
+        "valid_votes": 1647,
+        "invalid_votes": 35
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070038"
+    },
+    {
+      "id": "01:001:00:005:0349",
+      "name": "樹南里",
+      "mapId": "10001070010",
+      "geoOriginalId": "65000070010",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1304
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          946
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3272,
+        "ballots_cast": 2295,
+        "valid_votes": 2250,
+        "invalid_votes": 45
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070010"
+    },
+    {
+      "id": "01:001:00:005:0350",
+      "name": "坡內里",
+      "mapId": "10001070012",
+      "geoOriginalId": "65000070012",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          590
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          347
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1316,
+        "ballots_cast": 953,
+        "valid_votes": 937,
+        "invalid_votes": 16
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070012"
+    },
+    {
+      "id": "01:001:00:005:0351",
+      "name": "樹東里",
+      "mapId": "10001070013",
+      "geoOriginalId": "65000070013",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          340
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          399
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1047,
+        "ballots_cast": 757,
+        "valid_votes": 739,
+        "invalid_votes": 18
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070013"
+    },
+    {
+      "id": "01:001:00:005:0352",
+      "name": "樹北里",
+      "mapId": "10001070028",
+      "geoOriginalId": "65000070027",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          370
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          289
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 928,
+        "ballots_cast": 668,
+        "valid_votes": 659,
+        "invalid_votes": 9
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070028"
+    },
+    {
+      "id": "01:001:00:005:0353",
+      "name": "彭福里",
+      "mapId": "10001070017",
+      "geoOriginalId": "65000070017",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1395
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1071
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3807,
+        "ballots_cast": 2532,
+        "valid_votes": 2466,
+        "invalid_votes": 66
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070017"
+    },
+    {
+      "id": "01:001:00:005:0354",
+      "name": "和平里",
+      "mapId": "10001070015",
+      "geoOriginalId": "65000070015",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1327
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          906
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3213,
+        "ballots_cast": 2290,
+        "valid_votes": 2233,
+        "invalid_votes": 57
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070015"
+    },
+    {
+      "id": "01:001:00:005:0355",
+      "name": "彭興里",
+      "mapId": "10001070034",
+      "geoOriginalId": "65000070033",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1571
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1170
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4434,
+        "ballots_cast": 2803,
+        "valid_votes": 2741,
+        "invalid_votes": 62
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070034"
+    },
+    {
+      "id": "01:001:00:005:0356",
+      "name": "彭厝里",
+      "mapId": "10001070016",
+      "geoOriginalId": "65000070016",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1308
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1007
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3584,
+        "ballots_cast": 2363,
+        "valid_votes": 2315,
+        "invalid_votes": 48
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070016"
+    },
+    {
+      "id": "01:001:00:005:0357",
+      "name": "大同里",
+      "mapId": "10001070014",
+      "geoOriginalId": "65000070014",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          771
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          841
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2453,
+        "ballots_cast": 1643,
+        "valid_votes": 1612,
+        "invalid_votes": 31
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070014"
+    },
+    {
+      "id": "01:001:00:005:0358",
+      "name": "中華里",
+      "mapId": "10001070039",
+      "geoOriginalId": "65000070038",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          736
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          682
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2318,
+        "ballots_cast": 1443,
+        "valid_votes": 1418,
+        "invalid_votes": 25
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070039"
+    },
+    {
+      "id": "01:001:00:005:0359",
+      "name": "太順里",
+      "mapId": "10001070040",
+      "geoOriginalId": "65000070039",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          731
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          678
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2155,
+        "ballots_cast": 1435,
+        "valid_votes": 1409,
+        "invalid_votes": 26
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070040"
+    },
+    {
+      "id": "01:001:00:005:0360",
+      "name": "東昇里",
+      "mapId": "10001070020",
+      "geoOriginalId": "65000070020",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1305
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          785
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3085,
+        "ballots_cast": 2129,
+        "valid_votes": 2090,
+        "invalid_votes": 39
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070020"
+    },
+    {
+      "id": "01:001:00:005:0361",
+      "name": "東陽里",
+      "mapId": "10001070019",
+      "geoOriginalId": "65000070019",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1507
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          1373
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4240,
+        "ballots_cast": 2937,
+        "valid_votes": 2880,
+        "invalid_votes": 57
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070019"
+    },
+    {
+      "id": "01:001:00:005:0362",
+      "name": "東山里",
+      "mapId": "10001070018",
+      "geoOriginalId": "65000070018",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1049
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          765
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2714,
+        "ballots_cast": 1858,
+        "valid_votes": 1814,
+        "invalid_votes": 44
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070018"
+    },
+    {
+      "id": "01:001:00:005:0363",
+      "name": "山佳里",
+      "mapId": "10001070036",
+      "geoOriginalId": "65000070035",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1301
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          923
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3253,
+        "ballots_cast": 2274,
+        "valid_votes": 2224,
+        "invalid_votes": 50
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070036"
+    },
+    {
+      "id": "01:001:00:005:0364",
+      "name": "中山里",
+      "mapId": "10001070037",
+      "geoOriginalId": "65000070036",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          1413
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          846
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3347,
+        "ballots_cast": 2309,
+        "valid_votes": 2259,
+        "invalid_votes": 50
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070037"
+    },
+    {
+      "id": "01:001:00:005:0365",
+      "name": "樂山里",
+      "mapId": "10001070022",
+      "geoOriginalId": "65000070021",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          534
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          371
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1365,
+        "ballots_cast": 925,
+        "valid_votes": 905,
+        "invalid_votes": 20
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070022"
+    },
+    {
+      "id": "01:001:00:005:0366",
+      "name": "柑園里",
+      "mapId": "10001070027",
+      "geoOriginalId": "65000070026",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          577
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          351
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1324,
+        "ballots_cast": 942,
+        "valid_votes": 928,
+        "invalid_votes": 14
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070027"
+    },
+    {
+      "id": "01:001:00:005:0367",
+      "name": "西園里",
+      "mapId": "10001070024",
+      "geoOriginalId": "65000070023",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          583
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          282
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1343,
+        "ballots_cast": 876,
+        "valid_votes": 865,
+        "invalid_votes": 11
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070024"
+    },
+    {
+      "id": "01:001:00:005:0368",
+      "name": "南園里",
+      "mapId": "10001070025",
+      "geoOriginalId": "65000070024",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          319
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          114
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 647,
+        "ballots_cast": 440,
+        "valid_votes": 433,
+        "invalid_votes": 7
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070025"
+    },
+    {
+      "id": "01:001:00:005:0369",
+      "name": "東園里",
+      "mapId": "10001070023",
+      "geoOriginalId": "65000070022",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          573
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          375
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1412,
+        "ballots_cast": 962,
+        "valid_votes": 948,
+        "invalid_votes": 14
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070023"
+    },
+    {
+      "id": "01:001:00:005:0370",
+      "name": "北園里",
+      "mapId": "10001070026",
+      "geoOriginalId": "65000070025",
+      "votes": [
+        [
+          "2005-township:台北县:regional:树林市:1",
+          722
+        ],
+        [
+          "2005-township:台北县:regional:树林市:2",
+          382
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1642,
+        "ballots_cast": 1120,
+        "valid_votes": 1104,
+        "invalid_votes": 16
+      },
+      "sourceCode": null,
+      "boundaryStatus": "missing",
+      "risCode": "10001070026"
+    }
+  ],
+  "held": [
+    {
+      "id": "01:001:00:005:0333",
+      "name": "羌寮里",
+      "sourceName": "羌寮里",
+      "registryPrinted": "■寮里",
+      "refName": "獇寮里",
+      "reason": "CEC name differs from RIS placeholder and merger crosswalk; historical map polygon absent, no code assigned."
+    }
+  ],
+  "summary": {
+    "wholeTownOriginalUnits": 42,
+    "originalVoteCells": 84,
+    "originalStatsFields": 168,
+    "parentStats": [
+      112354,
+      75212,
+      73742,
+      1470
+    ],
+    "sumRawCandidateVotes": [
+      41299,
+      32443
+    ],
+    "proposedHistoricalReferences": 41,
+    "checkedBboxPairs": 168,
+    "selectedOnlyBboxPairs": 121,
+    "maxIntersectionArea": 0,
+    "positiveOverlapPairs": [],
+    "unverifiedIntersectingPairs": [],
+    "directOriginalAllRowsAndTownTotalsExact": true,
+    "newFormalVotes": 0,
+    "newFormalStats": 0,
+    "exactLegalBoundaryClaims": 0,
+    "originalValuesCheckedInNewReferences": 82,
+    "originalStatsCheckedInNewReferences": 164,
+    "fourDirectCECOriginalsRechecked": true,
+    "threePollDateRISArchivesRechecked": true,
+    "priorRuntimeActual": [
+      786,
+      0,
+      73
+    ],
+    "expectedRuntimeAfter": [
+      827,
+      0,
+      32
+    ],
+    "nativeFinalGuardTestNotYetRun": true
+  },
+  "oldRuntime": {
+    "matched": 786,
+    "groups": 0,
+    "locations": 73
+  },
+  "expectedRuntime": {
+    "matched": 827,
+    "groups": 0,
+    "locations": 32
+  },
+  "officialCrosswalk": {
+    "url": "https://www.ris.gov.tw/documents/data/8/4/7f5f218e-53f0-464c-b648-019a6f7d2018.pdf",
+    "sha256": "a611a072803155233b54fbe63a4a70be47d0ce8a1252dde1219fe680d60b13a2",
+    "bytes": 1067357,
+    "selected41ExactEightColumnsOldNewCodeAndNames": true
+  },
+  "electionDateBracketingRIS": {
+    "september2005Exact41": true,
+    "december2005Exact41": true,
+    "march2006Exact41": true,
+    "allThreeOriginalArchivesDigestRechecked": true
+  },
+  "laterRecheckedRIS": {
+    "archive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "sha256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "snapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all42RosterRowsEach": true,
+    "selectedSameNamesAndOldNewCodes": 41
+  }
+}
