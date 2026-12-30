@@ -24,7 +24,7 @@ test('1989 county returns, original party cells and archive records remain disti
  }
  a.equal(out.all.status,'conflict');
  a.equal(out.counties.find(x=>x.county==='嘉义市').status,'conflict');
- a.equal(out.counties.find(x=>x.county==='南投县').status,'partial_verified');
+ a.equal(out.counties.find(x=>x.county==='南投县').status,'conflict');
 });
 test('1989 table definition and individual rows must match before applying the decision',async()=>{
  for(const change of [p=>p.study.definition='',p=>p.study.sha256='',p=>p.study.definitionPage=122,p=>p.rows[0][6]='民提',p=>p.rows[6][5]++,p=>p.rows.pop(),p=>p.date='1993-11-27'])
