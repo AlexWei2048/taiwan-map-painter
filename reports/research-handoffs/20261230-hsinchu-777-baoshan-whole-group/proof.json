@@ -1,0 +1,983 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_not_live",
+  "base": "cd53b15e413781f6d372936101d4eb0bd6343083",
+  "researchPR": 777,
+  "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+  "year": 2026,
+  "electionDate": "2026-11-28",
+  "countyCode": "10004",
+  "ballot": "mountain",
+  "office": "council",
+  "nature": "regular",
+  "sourceFile": "assets/village-elections/2026-council-mountain/10004.json",
+  "oldShardSHA256": "0c0cf7c4af60cd9e250fdb07e1ee95c3e3b343c36cda07a01ccfad1c71de7588",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "bytes": 10201964,
+    "workbookSHA256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+    "member": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "workbookRows": [
+      133,
+      134
+    ],
+    "zeroRow": 135
+  },
+  "initialNotice": {
+    "url": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+    "sha256": "82fb7f280c961b829e25e199c0c65ce95db3faced2928a3113b4f4ebe63fcfdf",
+    "bytes": 790782,
+    "page": 41
+  },
+  "correctionNotice": {
+    "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+    "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+    "bytes": 83858,
+    "amendedStations": [
+      "0250",
+      "0251",
+      "0252",
+      "0257",
+      "0258"
+    ]
+  },
+  "officialScope": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10004/0210004.json",
+    "sha256": "db4f6c7e26778474fe00742c08a4f74b9cb520edf461e1c7c1b48c01ab2037ba",
+    "bytes": 47539,
+    "archivedByteExact": true
+  },
+  "officialDirectory": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10004_deptLi.json",
+    "sha256": "b713c2cba08183ebe9dc9a6e27a1a2a72ea5175eb91781d2380de3e6ea9fea0a",
+    "bytes": 7995,
+    "codes": [
+      "10004100003",
+      "10004100004"
+    ]
+  },
+  "taiwanVotes": {
+    "url": "https://www.taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+    "sha256": "25d9a11c40740c0dfc1956cb2b26a3ab2cd437f330c037021d59423a661f1378",
+    "bytes": 118222,
+    "archivedByteExact": true
+  },
+  "geometrySource": {
+    "url": "https://maps.nlsc.gov.tw/download/%E6%9D%91%28%E9%87%8C%29%E7%95%8C%28TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6%29.zip",
+    "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+    "bytes": 22908916,
+    "canonicalFile": "assets/village-history/2026-11-26-council-canonical/10004.json",
+    "canonicalSHA256": "3d3879a6bf43a6300c26a45478c41883fea994cd8807d50fae422579367dd1f4",
+    "featureArraySHA256": "bab13b515ee2e89a84e0e680b6f6fa0cd1466a3917226a61c0725df39e648ed6",
+    "selectedGeometrySHA256": "e4cae47dba856da29b01a4a14535d12d9794acee5a3401add040f36863a5ee66"
+  },
+  "row": {
+    "id": "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+    "county": "新竹县",
+    "countyOfficial": "新竹縣",
+    "countyCode": "10004",
+    "town": "宝山乡",
+    "townOfficial": "寶山鄉",
+    "townCode": "10004100",
+    "townCodeStatus": "same_election_cec_directory",
+    "name": "三峰村、新城村",
+    "nameOfficial": "三峰村、新城村",
+    "sourceCode": null,
+    "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+    "districtCode": "14",
+    "contestId": "council:10004:14",
+    "unitType": "combined",
+    "sourceGrain": "original_combined_village_reporting_unit",
+    "statistics": {
+      "valid_votes": 6,
+      "invalid_votes": 0,
+      "ballots_cast": 6,
+      "registered_voters": 11
+    },
+    "votes": [
+      [
+        "council:10004:14:002",
+        5
+      ],
+      [
+        "council:10004:14:003",
+        0
+      ],
+      [
+        "council:10004:14:001",
+        1
+      ]
+    ],
+    "stationIds": [
+      "0456"
+    ],
+    "stationEvidence": [
+      {
+        "id": "0456",
+        "sourceFile": "reports/research-handoffs/20261230-hsinchu-777-baoshan-whole-group/proof.json",
+        "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+        "worksheet": "第14選舉區",
+        "workbookRows": [
+          133,
+          134
+        ]
+      }
+    ],
+    "printedVillageLabels": [
+      "三峰村",
+      "新城村"
+    ],
+    "sourceReportingKey": "cec-2026-10004-mountain-14-0456",
+    "originalReportingKey": "cec-2026-10004-mountain-14-0456",
+    "verification": "source_and_parent_reconciled",
+    "boundaryStatus": "missing",
+    "comparability": "unverified",
+    "sourceId": "20261230-hsinchu-777-baoshan-whole-group",
+    "sourceRows": [
+      133,
+      134
+    ]
+  },
+  "pins": [
+    [
+      "10004100003",
+      "三峰村",
+      "三峰村"
+    ],
+    [
+      "10004100004",
+      "新城村",
+      "新城村"
+    ]
+  ],
+  "archiveTV": {
+    "path": "sources/history-expansion/research/2026-hsinchu-county-mountain-council-village-returns/d14/taiwanvotes-original-village-units.json.gz",
+    "sha256": "e12e5eab399c33bf03c3c5e6acda1ede45f6a2bb09b90272a6e9987aabbb8247",
+    "blob": "da36944541bc67d6d06f8f68a4ea67e21fff5317",
+    "bytes": 3394
+  },
+  "archiveStation": {
+    "path": "sources/history-expansion/research/2026-hsinchu-county-mountain-council-village-returns/d14/station-evidence.json.gz",
+    "sha256": "6316cc1061e8d4b37a424915e30df89e722e8d9388dad2886a56b1c1f64312df",
+    "blob": "6f071ba1736c8c0f8b62eacb444392eb3b9432cc",
+    "bytes": 10907
+  },
+  "archivedTVRow": {
+    "contestId": "council:10004:14",
+    "townCode": "100",
+    "town": "寶山鄉",
+    "originalLabel": "三峰村、新城村",
+    "villages": [
+      "三峰村",
+      "新城村"
+    ],
+    "referenceMapIds": [
+      "10004100003",
+      "10004100004"
+    ],
+    "votes": [
+      {
+        "candidateId": "council:10004:14:002",
+        "number": "1",
+        "votes": 5,
+        "raw": {
+          "選舉名稱": "2026年縣市山地原住民議員選舉",
+          "屆期": "2026",
+          "縣市": "新竹縣",
+          "鄉鎮市區": "寶山鄉",
+          "村里": "三峰村、新城村",
+          "選區": "新竹縣第14選舉區",
+          "號次": "1",
+          "候選人": "張益生",
+          "政黨": "無黨籍及未經政黨推薦",
+          "得票數": "5",
+          "當選註記": "*"
+        }
+      },
+      {
+        "candidateId": "council:10004:14:003",
+        "number": "2",
+        "votes": 0,
+        "raw": {
+          "選舉名稱": "2026年縣市山地原住民議員選舉",
+          "屆期": "2026",
+          "縣市": "新竹縣",
+          "鄉鎮市區": "寶山鄉",
+          "村里": "三峰村、新城村",
+          "選區": "新竹縣第14選舉區",
+          "號次": "2",
+          "候選人": "張雁萍",
+          "政黨": "無黨籍及未經政黨推薦",
+          "得票數": "0",
+          "當選註記": ""
+        }
+      },
+      {
+        "candidateId": "council:10004:14:001",
+        "number": "3",
+        "votes": 1,
+        "raw": {
+          "選舉名稱": "2026年縣市山地原住民議員選舉",
+          "屆期": "2026",
+          "縣市": "新竹縣",
+          "鄉鎮市區": "寶山鄉",
+          "村里": "三峰村、新城村",
+          "選區": "新竹縣第14選舉區",
+          "號次": "3",
+          "候選人": "Laling Yumin",
+          "政黨": "民主進步黨",
+          "得票數": "1",
+          "當選註記": ""
+        }
+      }
+    ],
+    "statistics": null,
+    "precinctComparison": "matches_provisional_precinct_subtotal"
+  },
+  "archivedStation0456": {
+    "townCode": "100",
+    "town": "寶山鄉",
+    "station": "0456",
+    "statistics": [
+      11,
+      6,
+      6,
+      0
+    ],
+    "rawStatistics": [
+      "0456",
+      "11",
+      "6",
+      "6",
+      "0",
+      "54.55"
+    ],
+    "candidateVotes": [
+      [
+        "◎",
+        "1",
+        "張益生",
+        "男",
+        "5",
+        "83.33",
+        "無黨籍及未經政黨推薦"
+      ],
+      [
+        "",
+        "2",
+        "張雁萍",
+        "女",
+        "0",
+        "0.00",
+        "無黨籍及未經政黨推薦"
+      ],
+      [
+        "",
+        "3",
+        "Laling Yumin",
+        "男",
+        "1",
+        "16.67",
+        "民主進步黨"
+      ]
+    ],
+    "originalNotice": {
+      "page": 41,
+      "town": "寶山鄉",
+      "generalVillage": "三峰村",
+      "generalNeighbors": "全村",
+      "nativeVillage": "三峰村新城村",
+      "nativeNeighbors": "全村",
+      "electorate": "山地",
+      "note": "平地原住民議員票移至第0457號投開票所"
+    },
+    "official0210004": [
+      {
+        "liCode": "003",
+        "liName": "三峰村",
+        "scope": "三峰村",
+        "neighbor": "三峰村"
+      },
+      {
+        "liCode": "004",
+        "liName": "新城村",
+        "scope": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>",
+        "neighbor": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>"
+      }
+    ],
+    "originalVillageLabels": [
+      "三峰村",
+      "新城村"
+    ],
+    "officialVillageLabels": [
+      "三峰村",
+      "新城村"
+    ],
+    "status": "candidate_combined_label_agreement"
+  },
+  "archivedStation0457": {
+    "townCode": "100",
+    "town": "寶山鄉",
+    "station": "0457",
+    "statistics": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "rawStatistics": [
+      "0457",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.00"
+    ],
+    "candidateVotes": null,
+    "originalNotice": {
+      "page": 41,
+      "town": "寶山鄉",
+      "generalVillage": "新城村",
+      "generalNeighbors": "全村",
+      "nativeVillage": "新城村三峰村",
+      "nativeNeighbors": "全村",
+      "electorate": "平地",
+      "note": "山地原住民議員票移至第0456號投開票所"
+    },
+    "official0210004": [
+      {
+        "liCode": "004",
+        "liName": "新城村",
+        "scope": "新城村（不含山地原住民議員）",
+        "neighbor": "新城村（不含山地原住民議員）"
+      }
+    ],
+    "originalVillageLabels": [
+      "三峰村",
+      "新城村"
+    ],
+    "officialVillageLabels": [],
+    "status": "zero_registered"
+  },
+  "freshTVRows": [
+    {
+      "選舉名稱": "2026年縣市山地原住民議員選舉",
+      "屆期": "2026",
+      "縣市": "新竹縣",
+      "鄉鎮市區": "寶山鄉",
+      "村里": "三峰村、新城村",
+      "選區": "新竹縣第14選舉區",
+      "號次": "1",
+      "候選人": "張益生",
+      "政黨": "無黨籍及未經政黨推薦",
+      "得票數": "5",
+      "當選註記": "*"
+    },
+    {
+      "選舉名稱": "2026年縣市山地原住民議員選舉",
+      "屆期": "2026",
+      "縣市": "新竹縣",
+      "鄉鎮市區": "寶山鄉",
+      "村里": "三峰村、新城村",
+      "選區": "新竹縣第14選舉區",
+      "號次": "2",
+      "候選人": "張雁萍",
+      "政黨": "無黨籍及未經政黨推薦",
+      "得票數": "0",
+      "當選註記": ""
+    },
+    {
+      "選舉名稱": "2026年縣市山地原住民議員選舉",
+      "屆期": "2026",
+      "縣市": "新竹縣",
+      "鄉鎮市區": "寶山鄉",
+      "村里": "三峰村、新城村",
+      "選區": "新竹縣第14選舉區",
+      "號次": "3",
+      "候選人": "Laling Yumin",
+      "政黨": "民主進步黨",
+      "得票數": "1",
+      "當選註記": ""
+    }
+  ],
+  "freshScopeEntries": [
+    [
+      "100",
+      "003",
+      "三峰村",
+      {
+        "ScopeLiName": "三峰村",
+        "tboxNo": "0456",
+        "tboxName": "三峰村民眾活動中心",
+        "geocode": null,
+        "addr": "新竹縣寶山鄉三峰村三峰路一段330巷10號",
+        "neighbor": "三峰村"
+      }
+    ],
+    [
+      "100",
+      "004",
+      "新城村",
+      {
+        "ScopeLiName": "新城村（不含山地原住民議員）",
+        "tboxNo": "0457",
+        "tboxName": "新城國民小學",
+        "geocode": null,
+        "addr": "新竹縣寶山鄉新城村寶新路二段475號",
+        "neighbor": "新城村（不含山地原住民議員）"
+      }
+    ],
+    [
+      "100",
+      "004",
+      "新城村",
+      {
+        "ScopeLiName": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>",
+        "tboxNo": "0456",
+        "tboxName": "三峰村民眾活動中心",
+        "geocode": null,
+        "addr": "新竹縣寶山鄉三峰村三峰路一段330巷10號",
+        "neighbor": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>"
+      }
+    ]
+  ],
+  "initialScopes": {
+    "0456": {
+      "page": 41,
+      "town": "寶山鄉",
+      "generalVillage": "三峰村",
+      "generalNeighbor": "全村",
+      "indigenousVillage": "三峰村\n新城村",
+      "indigenousNeighbor": "全村",
+      "ballot": "山地",
+      "notes": "平地原住民議員票移\n至第0457號投開票所"
+    },
+    "0457": {
+      "page": 41,
+      "town": "寶山鄉",
+      "generalVillage": "新城村",
+      "generalNeighbor": "全村",
+      "indigenousVillage": "新城村\n三峰村",
+      "indigenousNeighbor": "全村",
+      "ballot": "平地",
+      "notes": "山地原住民議員票移\n至第0456號投開票所"
+    }
+  },
+  "bookRows": {
+    "3": [
+      "",
+      "",
+      "",
+      "1\n張益生\n無",
+      "2\n張雁萍\n無",
+      "3\nLaling Yumin\n民主進步黨",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "133": [
+      "",
+      "三峰村、",
+      "456",
+      "5",
+      "0",
+      "1",
+      "6",
+      "0",
+      "6",
+      "0",
+      "6",
+      "5",
+      "11",
+      "54.55"
+    ],
+    "134": [
+      "",
+      "新城村",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "135": [
+      "",
+      "新城村",
+      "457",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0.00"
+    ]
+  },
+  "sourceStation0456": {
+    "countyCode": "10004",
+    "contestId": "council:10004:14",
+    "station": "0456",
+    "townOfficial": "寶山鄉",
+    "unitId": null,
+    "scopeStatus": "source_multi_village_unsplit",
+    "originalVillageLabel": "三峰村、新城村",
+    "originalLabels": [
+      "三峰村、",
+      "新城村"
+    ],
+    "sourceKey": "four",
+    "sourceLocator": {
+      "sheet": "第14選舉區",
+      "row": 133,
+      "continuationRows": [
+        134
+      ]
+    },
+    "statistics": {
+      "valid_votes": 6,
+      "invalid_votes": 0,
+      "ballots_cast": 6,
+      "registered_voters": 11
+    },
+    "votes": [
+      [
+        "council:10004:14:002",
+        1,
+        5,
+        "D"
+      ],
+      [
+        "council:10004:14:003",
+        2,
+        0,
+        "E"
+      ],
+      [
+        "council:10004:14:001",
+        3,
+        1,
+        "F"
+      ]
+    ]
+  },
+  "sourceStation0457": {
+    "countyCode": "10004",
+    "contestId": "council:10004:14",
+    "station": "0457",
+    "townOfficial": "寶山鄉",
+    "unitId": null,
+    "scopeStatus": "source_scope_only_no_village_assignment",
+    "originalVillageLabel": "新城村",
+    "originalLabels": [
+      "新城村"
+    ],
+    "sourceKey": "four",
+    "sourceLocator": {
+      "sheet": "第14選舉區",
+      "row": 135,
+      "continuationRows": []
+    },
+    "statistics": {
+      "valid_votes": 0,
+      "invalid_votes": 0,
+      "ballots_cast": 0,
+      "registered_voters": 0
+    },
+    "votes": [
+      [
+        "council:10004:14:002",
+        1,
+        0,
+        "D"
+      ],
+      [
+        "council:10004:14:003",
+        2,
+        0,
+        "E"
+      ],
+      [
+        "council:10004:14:001",
+        3,
+        0,
+        "F"
+      ]
+    ]
+  },
+  "originalReporting": {
+    "reportingKey": "cec-2026-10004-mountain-14-0456",
+    "electionDate": "2026-11-28",
+    "countyCode": "10004",
+    "ballot": "mountain",
+    "office": "council",
+    "nature": "regular",
+    "contestId": "council:10004:14",
+    "townOfficial": "寶山鄉",
+    "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+    "scopeType": "original_combined_village_reporting_unit",
+    "originalMembers": [
+      "三峰村",
+      "新城村"
+    ],
+    "unitId": null,
+    "mappingNotProposed": true,
+    "boundaryNotProposed": true,
+    "mayUseAsWholeVillage": false,
+    "allocateToMemberVillage": false,
+    "statisticsAfter": {
+      "valid_votes": 6,
+      "invalid_votes": 0,
+      "ballots_cast": 6,
+      "registered_voters": 11
+    },
+    "candidateVotesControlOnly": {
+      "council:10004:14:002": 5,
+      "council:10004:14:003": 0,
+      "council:10004:14:001": 1
+    },
+    "stationEvidence": [
+      {
+        "station": "0456",
+        "sheet": "第14選舉區",
+        "rows": [
+          133,
+          134
+        ],
+        "originalLabelLines": [
+          "三峰村、",
+          "新城村"
+        ],
+        "scopeEvidenceStatus": "official_printed_label_only"
+      }
+    ],
+    "researchPR": 777,
+    "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+    "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+    "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "zeroReporting": {
+    "electionDate": "2026-11-28",
+    "office": "council",
+    "nature": "regular",
+    "ballot": "mountain",
+    "contestId": "council:10004:14",
+    "countyCode": "10004",
+    "townOfficial": "寶山鄉",
+    "originalMembers": [
+      "新城村"
+    ],
+    "unitId": null,
+    "reportingKey": "15498ecbc35d9fc55a983795",
+    "scopeType": "original_single_village_reporting_unit",
+    "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+    "mappingNotProposed": true,
+    "boundaryNotProposed": true,
+    "candidateVotesControlOnly": {
+      "council:10004:14:001": 0,
+      "council:10004:14:002": 0,
+      "council:10004:14:003": 0
+    },
+    "statisticsAfter": {
+      "ballots_cast": 0,
+      "invalid_votes": 0,
+      "registered_voters": 0,
+      "valid_votes": 0
+    },
+    "priorPartialStatistics": null,
+    "fullyMappedStatisticsBefore": null,
+    "oldPartialDifferences": {},
+    "stationEvidence": [
+      {
+        "station": "0457",
+        "sheet": "第14選舉區",
+        "rows": [
+          135
+        ],
+        "originalLabelLines": [
+          "新城村"
+        ],
+        "scopeEvidenceStatus": "zero_electorate"
+      }
+    ],
+    "taskId": "village:2026-council-mountain:10004",
+    "evidenceIds": [
+      "cec-d14"
+    ],
+    "targetFields": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+    "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "priorCandidateSource": null,
+    "sourceCheck": {
+      "CEC": "XLS and archived web published by same authority",
+      "TaiwanVotes": "no same reporting key in frozen source",
+      "NCCU": "unchecked"
+    },
+    "researchPR": 822,
+    "researchHead": "19587213c18d345f0facec892ecb34bec49c5a3d"
+  },
+  "townRaw": {
+    "registered_voters": 64,
+    "ballots_cast": 24,
+    "valid_votes": 21,
+    "invalid_votes": 3,
+    "council:10004:14:001": 5,
+    "council:10004:14:002": 12,
+    "council:10004:14:003": 4
+  },
+  "townParentVotes": {
+    "council:10004:14:001": 5,
+    "council:10004:14:002": 12,
+    "council:10004:14:003": 4
+  },
+  "countyRaw": {
+    "registered_voters": 6037,
+    "ballots_cast": 3869,
+    "valid_votes": 3761,
+    "invalid_votes": 108,
+    "council:10004:14:001": 732,
+    "council:10004:14:002": 2092,
+    "council:10004:14:003": 937
+  },
+  "archivePaths": [
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+      "sha256": "ea8b008613697e4bd6f53798dd275da172ea345e548329fb2e7422f8e11b9f9c"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+      "sha256": "f5e78886e1ccc275fa2cdc30c342d7c18c6f49f427f956cafd40546d05bc062d"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json",
+      "sha256": "10d93b95b982ca8293dde48ec2c47a4acdb17861750b0585daa7df641a55706a"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain-811-original.json",
+      "sha256": "4cb47156d9ef9c496ddb80c6bb615a5bb31f80336cff4f98aa56857ae68e8ec0"
+    }
+  ],
+  "sourceRawFileSHA": "b979c2f690b0c8fa47ed870b5aa647fb4c086a65d900040c6995fd49a5545244",
+  "geometry": {
+    "referenceDate": "2026-11-26",
+    "electionDayLegalBoundary": false,
+    "rawSourceFeatures": 7986,
+    "canonicalCountyFeatures": 193,
+    "allCanonicalCountyPathsExactValid": true,
+    "rows": [
+      {
+        "code": "10004100003",
+        "name": "三峰村",
+        "rawValid": true,
+        "projectedValid": true,
+        "canonicalPathExact": true,
+        "rawNeighbors": [
+          [
+            "10004110004",
+            0
+          ],
+          [
+            "10004110003",
+            0
+          ],
+          [
+            "10004100009",
+            0
+          ],
+          [
+            "10004100004",
+            0
+          ],
+          [
+            "10004100008",
+            0
+          ],
+          [
+            "10004100010",
+            0
+          ],
+          [
+            "10004100002",
+            0
+          ],
+          [
+            "10004100001",
+            0
+          ]
+        ],
+        "renderNeighbors": [
+          [
+            "10004100001",
+            0
+          ],
+          [
+            "10004100010",
+            0
+          ],
+          [
+            "10004100004",
+            0
+          ],
+          [
+            "10004110003",
+            0
+          ],
+          [
+            "10004110004",
+            0
+          ],
+          [
+            "10004100002",
+            0
+          ],
+          [
+            "10004100008",
+            0
+          ],
+          [
+            "10004100009",
+            0
+          ]
+        ],
+        "maxRawOverlapArea": 0,
+        "maxRenderedOverlapArea": 0
+      },
+      {
+        "code": "10004100004",
+        "name": "新城村",
+        "rawValid": true,
+        "projectedValid": true,
+        "canonicalPathExact": true,
+        "rawNeighbors": [
+          [
+            "10004110004",
+            0
+          ],
+          [
+            "10005050001",
+            0
+          ],
+          [
+            "10004100006",
+            0
+          ],
+          [
+            "10004110003",
+            0
+          ],
+          [
+            "10004100003",
+            0
+          ],
+          [
+            "10004100005",
+            0
+          ],
+          [
+            "10018010030",
+            0
+          ],
+          [
+            "10018030010",
+            0
+          ],
+          [
+            "10004100010",
+            0
+          ],
+          [
+            "10004100001",
+            0
+          ]
+        ],
+        "renderNeighbors": [
+          [
+            "10004100001",
+            0
+          ],
+          [
+            "10004100010",
+            0
+          ],
+          [
+            "10004100003",
+            0
+          ],
+          [
+            "10004100005",
+            0
+          ],
+          [
+            "10004100006",
+            0
+          ],
+          [
+            "10004110003",
+            0
+          ],
+          [
+            "10004110004",
+            0
+          ]
+        ],
+        "maxRawOverlapArea": 0,
+        "maxRenderedOverlapArea": 0
+      }
+    ],
+    "rawUnionValid": true,
+    "renderedUnionValid": true,
+    "unionArea": 38.10290521268099,
+    "unionAreaDiff": 7.105427357601002e-15
+  },
+  "sourceFilesUnchanged": true,
+  "electionDayLegalBoundary": false,
+  "wholeCombinedReportingOnly": true,
+  "allocateToMemberVillage": false,
+  "zeroOutsideRemainsUnmapped": true,
+  "priorRuntime": {
+    "units": 180,
+    "singles": 176,
+    "combined": 4,
+    "locations": 0
+  },
+  "expectedRuntime": {
+    "units": 181,
+    "singles": 176,
+    "combined": 5,
+    "locations": 0
+  },
+  "formalIncrement": {
+    "wholeReportingUnits": 1,
+    "voteCells": 3,
+    "statisticsFields": 4,
+    "validVotes": 6,
+    "mapGroups": 1,
+    "memberVillages": 2,
+    "newRawSourceVoteCells": 0,
+    "newRawSourceStatisticsFields": 0,
+    "legalBoundary": 0
+  }
+}

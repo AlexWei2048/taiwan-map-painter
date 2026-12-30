@@ -2,6 +2,7 @@
 const a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 // This prior replay is valid only for the authenticated 13-row Taishan Township annotation.
 function priorTaishanTownship(s){
+ if(s.wuguTownship2005DisplayReference)s=require("./wugu-township2005-proof.cjs").priorWuguTownship(s);
  if(!s.taishanTownship2005DisplayReference)return s;
  const proofFile='reports/research-handoffs/20261230-2005-taishan-township13/proof.json',b=fs.readFileSync(path.resolve(__dirname,'../..',proofFile)),p=JSON.parse(b),m=s.taishanTownship2005DisplayReference;
  a.deepEqual([s.year,s.office,s.ballot,s.countyCode,s.electionDate],[2005,'township','regional','10001','2005-12-03']);a.equal(m.proofFile,proofFile);a.equal(hash(b),'487e2d9e3fef1c2194a55632f477736af1ca7e8a35fe8b7f6422b0138d6f1baa');a.equal(m.proofSHA256,hash(b));a.equal(m.oldShardSHA256,p.oldShardSHA256);a.equal(p.oldShardSHA256,'3e7b69c795f2b7b172af658502bee299fdecf01e8258dc54ccded6b7463e17f9');a.deepEqual(m.unitCodes,p.unitCodes);a.equal(p.rows.length,13);a.equal(new Set(p.rows.map(r=>r.id)).size,13);a.equal(m.exactElectionDayBoundary,false);

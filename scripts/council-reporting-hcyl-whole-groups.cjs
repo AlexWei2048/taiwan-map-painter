@@ -37,7 +37,7 @@ function checkOld(read,s,parent){
 }
 const fresh=require('./council-reporting-hsinchu-six-scopes.cjs');
 function check(read,s,parent){
- const {base:prior,additional}=fresh.check(read,s,parent),old=checkOld(read,prior,parent);
- return {base:old.base,groups:[...old.groups,...additional.filter(u=>u.unitType==='combined')],additional};
+ const newest=s.hsinchu777BaoshanGroup?require('./council-reporting-hsinchu-777-baoshan-whole-group.cjs').check(read,s,parent):{base:s,additional:[]};const {base:prior,additional}=fresh.check(read,newest.base,parent),old=checkOld(read,prior,parent);
+ return {base:old.base,groups:[...old.groups,...additional.filter(u=>u.unitType==='combined'),...newest.additional],additional,newest:newest.additional};
 }
 module.exports={check,archiveFile};

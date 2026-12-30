@@ -366,6 +366,18 @@
   for(let i=0;i<shares.length&&i<remaining;i++)shares[i].assigned++;
   return {assigned:new Map(shares.map(r=>[r.party,r.assigned])),detail:new Map(shares.map(r=>[r.party,{quota:r.raw,whole:r.floor,bonus:r.assigned-r.floor,rate:r.rate}])),base,unallocated:Math.max(0,remaining-shares.length)};
  }
+ // CEC final nomination notice 1123150624, p.7: preserve full printed romanized names
+ // without changing the existing canonical party/rank/name identity used by all lookups.
+ const OFFICIAL_ROSTER_DISPLAY_2024={
+  '台湾绿党|5':{canonical:'希婻·玛飞洑',displayName:'希婻·玛飞洑 Sinan·Mavivo',printedName:'希婻·瑪飛洑 Sinan·Mavivo'},
+  '民主进步党|21':{canonical:'陈慧君',displayName:'陈慧君 Mulas·Ismahasan',printedName:'陳慧君 Mulas·Ismahasan'}
+ };
+ function nomineeOfficialIdentity(year,party,n){
+  if(Number(year)!==2024)return {};
+  const v=OFFICIAL_ROSTER_DISPLAY_2024[party+'|'+n.rank];
+  if(!v||v.canonical!==n.name)return {};
+  return {displayName:v.displayName,officialNamePrinted:v.printedName,officialNameSource:SLATE_SOURCE_2024,officialNameLocator:'中选务字第1123150624号公告，页7'};
+ }
  function build(year,snapshot){
   year=Number(year);
   const old=year<2008,parts=ERA_SEATS[year]||[34,0];
@@ -387,7 +399,7 @@
    return {...item,seats,atLarge:first,overseas:second,expected:expected[item.party]??0,
     checked:Object.prototype.hasOwnProperty.call(expected,item.party)?seats===expected[item.party]:!seats,
     quota:primary.detail?.get(item.party)||null,overseasQuota:overseas?.detail?.get(item.party)||null,
-    winners:nominees(year,item.party).map(n=>({...n,publishedAge:profile1992(year,item.party,'atLarge',n.rank,n.name)?.age??null,incumbent:year===1992?(INCUMBENCY_1992.atLarge.find(r=>r.party===item.party&&r.rank===n.rank&&r.name===n.name)?.incumbent??null):(year===1998&&item.party==='民主进步党'&&n.rank===22&&n.name==='林哲夫'?true:(earlyNomineeIncumbency(year,item.party,n)??batchNomineeIncumbency(year,item.party,n))),gender:NOMINEE_GENDER[year]?.[item.party]?.[n.rank]?.name===n.name?NOMINEE_GENDER[year][item.party][n.rank].gender:null})),overseasProfiles:year===1992?Object.fromEntries(PROFILE_1992.records.filter(r=>r.party===item.party&&r.type==='overseas').map(r=>[r.name,{publishedAge:r.age,birthYear:r.birthYear??null}])):{},overseasIncumbent:year===1992?Object.fromEntries(INCUMBENCY_1992.overseas.filter(r=>r.party===item.party).map(r=>[r.name,r.incumbent])):({...EARLY_INCUMBENT_OVERSEAS_20261201[year]?.[item.party],...({1995:{'民主进步党':{'张旭成':true,'林哲夫':false}},1998:{'民主进步党':{'张旭成':true},'新党':{'钱达':true}},2001:{'民主进步党':{'张旭成':true}}}[year]?.[item.party]||{})}),overseasGender:Object.fromEntries(Object.entries(OVERSEAS_GENDER[year]?.[item.party]||{}).map(([name,r])=>[name,r.gender])),overseasWinners:(OVERSEAS_WINNERS[year]?.[item.party]||'').split(/\s+/).filter(Boolean),
+    winners:nominees(year,item.party).map(n=>({...n,...nomineeOfficialIdentity(year,item.party,n),publishedAge:profile1992(year,item.party,'atLarge',n.rank,n.name)?.age??null,incumbent:year===1992?(INCUMBENCY_1992.atLarge.find(r=>r.party===item.party&&r.rank===n.rank&&r.name===n.name)?.incumbent??null):(year===1998&&item.party==='民主进步党'&&n.rank===22&&n.name==='林哲夫'?true:(earlyNomineeIncumbency(year,item.party,n)??batchNomineeIncumbency(year,item.party,n))),gender:NOMINEE_GENDER[year]?.[item.party]?.[n.rank]?.name===n.name?NOMINEE_GENDER[year][item.party][n.rank].gender:null})),overseasProfiles:year===1992?Object.fromEntries(PROFILE_1992.records.filter(r=>r.party===item.party&&r.type==='overseas').map(r=>[r.name,{publishedAge:r.age,birthYear:r.birthYear??null}])):{},overseasIncumbent:year===1992?Object.fromEntries(INCUMBENCY_1992.overseas.filter(r=>r.party===item.party).map(r=>[r.name,r.incumbent])):({...EARLY_INCUMBENT_OVERSEAS_20261201[year]?.[item.party],...({1995:{'民主进步党':{'张旭成':true,'林哲夫':false}},1998:{'民主进步党':{'张旭成':true},'新党':{'钱达':true}},2001:{'民主进步党':{'张旭成':true}}}[year]?.[item.party]||{})}),overseasGender:Object.fromEntries(Object.entries(OVERSEAS_GENDER[year]?.[item.party]||{}).map(([name,r])=>[name,r.gender])),overseasWinners:(OVERSEAS_WINNERS[year]?.[item.party]||'').split(/\s+/).filter(Boolean),
     overseasNominees:((EARLY_ORDERED_OVERSEAS[year]||(year===2001?OVERSEAS_SLATES_2001:year===2004?OVERSEAS_SLATES_2004:{}))[item.party]||'').split(/\s+/).filter(Boolean)};
   }).sort((a,b)=>b.seats-a.seats||b.votes-a.votes||a.party.localeCompare(b.party,'zh'));
   return {year,old,parts,total,eligibleTotal:primary.base,parties:result,
@@ -513,7 +525,7 @@
      const mark=element('span','history-list-result');
      if(n.elected){const img=element('img','history-list-winner-mark');img.src='assets/elected-mark.png';img.alt='当选';img.loading='lazy';mark.append(img)}
      if(n.disqualified)mark.textContent='登记撤销';
-     row.append(element('span','history-list-rank',n.rank?String(n.rank)+'.':n.originalRank?'原'+n.originalRank+'.':'·'),element('span','history-list-person',n.name+(n.gender?'（'+n.gender+'）':'')+(n.publishedAge!=null?' · 公报年龄 '+n.publishedAge+'岁':'')+(n.incumbent===true?' · 现任':'')),mark);
+     row.append(element('span','history-list-rank',n.rank?String(n.rank)+'.':n.originalRank?'原'+n.originalRank+'.':'·'),element('span','history-list-person',(n.displayName||n.name)+(n.gender?'（'+n.gender+'）':'')+(n.publishedAge!=null?' · 公报年龄 '+n.publishedAge+'岁':'')+(n.incumbent===true?' · 现任':'')),mark);
      if(n.rank!==null&&n.rank>p.seats&&n.elected)row.title='按妇女保障规则优先当选，并非单纯前N名';
      grid.append(row);
     }

@@ -1,0 +1,123 @@
+{
+  "base": "cd53b15e413781f6d372936101d4eb0bd6343083",
+  "candidateOnlyNotLive": true,
+  "localCommand": "node scripts/audit_village_elections.cjs",
+  "errors": [],
+  "localGeneratedFileHashes": {
+    "reports/village-evaluation.json": [
+      "d93205fdfd52b3e544f9603c3d106378c28917cda01371bece3563e52fa03342",
+      "7610eacf8be161d1c43af495846605d7895dc5736d069d303b14e199182deafa"
+    ],
+    "reports/village-backfill-queue.json": [
+      "320bd6d6e425f6def3ffbe48b87bf9a700318b7b00cd8a90527be2415518a762",
+      "09d4646821faa023316dce301ddb8244faf672ee6ab33b1fcf40657b973b9bb7"
+    ],
+    "reports/village-by-election-queue.json": [
+      "d4e7ef435d74b52703be636d891e81c1a7bf4224a645b948853bceefe2990ab7",
+      "d4e7ef435d74b52703be636d891e81c1a7bf4224a645b948853bceefe2990ab7"
+    ],
+    "reports/village-completeness.json": [
+      "cd57495552089c0f3a906832e6d3ffc941d439244264634a7f78846dab849acb",
+      "93e130c62fe0275d680273a56ed85e6fb68e6c16838e02b2c85a9b853c2b2d88"
+    ],
+    "reports/village-completeness-issues/2026-council-mountain.json": [
+      "ed1fd3a1d39d436eb4b9b5eba3cf3b2abe498cc58d31bbea1f71231e9731cd91",
+      "857cd66a5dea325636f1f15759aea9e7639236d65babd7da78ae58dd741c66ca"
+    ]
+  },
+  "summaryBeforeAfter": {
+    "parentChecks": [
+      431017,
+      431024
+    ],
+    "combinedReferences": [
+      1632,
+      1633
+    ],
+    "officialCodesMissing": [
+      320389,
+      320390
+    ],
+    "combined": [
+      2024,
+      2025
+    ]
+  },
+  "scopeBeforeAfter": {
+    "archivedAdditionalWholeGroupSource": [
+      null,
+      "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json"
+    ],
+    "archivedAdditionalWholeGroupsPromoted": [
+      null,
+      1
+    ],
+    "cells": [
+      782,
+      785
+    ],
+    "checks": [
+      4815,
+      4822
+    ],
+    "combined": [
+      4,
+      5
+    ],
+    "combinedReferences": [
+      4,
+      5
+    ],
+    "missingCodes": [
+      180,
+      181
+    ],
+    "units": [
+      180,
+      181
+    ]
+  },
+  "regularQueue": {
+    "before": 26641,
+    "after": 26641,
+    "taskIdsAdded": [],
+    "taskIdsRemoved": [],
+    "changedTaskIds": [
+      "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+      "village:2026-council-mountain:10004:10004100"
+    ],
+    "newUniqueUnitFieldGaps": [
+      [
+        "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+        "historical_geometry"
+      ],
+      [
+        "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+        "official_village_code"
+      ],
+      [
+        "2026-11-28:council:10004:14:寶山鄉:三峰村、新城村",
+        "unsplit_combined_source_unit"
+      ]
+    ],
+    "removedUniqueUnitFieldGaps": [],
+    "uniqueUnitFieldGapCountBefore": 303304,
+    "uniqueUnitFieldGapCountAfter": 303307,
+    "rawTaskOccurrencesAdded": 6,
+    "sameRowsAppearInTwoExistingTownKeys": true
+  },
+  "byElectionQueue": {
+    "before": 175,
+    "after": 175,
+    "changed": false
+  },
+  "formalIncrement": {
+    "rawOriginalNew": 0,
+    "newFormalCombinedUnits": 1,
+    "newFormalVotes": 3,
+    "newFormalStatistics": 4,
+    "newWholeReferenceGroups": 1,
+    "newMemberVillageMappings": 0,
+    "legalBoundary": 0
+  }
+}

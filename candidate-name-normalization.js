@@ -97,7 +97,10 @@ const pairs=[
  [
   "莊乾槿",
   "庄乾槿"
- ]
+ ],
+ // CEC 2024 final candidate announcement No. 1123150624, p.6,
+ // plains ballot 8: the official personal glyph is 幹.
+ ["米甘幹．理佛克","米甘幹．理佛克"]
 ];
 const aliases={"吕老干":"吕老乾","林碧干":"林碧乾","郑干龙":"郑乾龙"};
 // Independently observed in the national mayor/township precomputed summary archives.

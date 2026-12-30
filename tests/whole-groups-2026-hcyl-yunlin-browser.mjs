@@ -1,9 +1,9 @@
 import {test,before,after} from 'node:test';import assert from 'node:assert/strict';import {chromium} from 'playwright';import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8920/';let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH,args:['--no-sandbox','--disable-dev-shm-usage']}));after(()=>b?.close());
-for(const [co,county,ballot,singles,groups] of [['10004','新竹县','plains',168,6],['10004','新竹县','mountain',176,4],['10002','宜兰县','plains',218,4],['10002','宜兰县','mountain',199,10],['10009','云林县','plains',162,1],['10009','云林县','mountain',139,1]])test(co+' '+ballot+' original two-village group is separately clickable and never allocated',{timeout:90000},async t=>{
+for(const [co,county,ballot,singles,groups] of [['10004','新竹县','plains',168,6],['10004','新竹县','mountain',176,5],['10002','宜兰县','plains',218,4],['10002','宜兰县','mountain',199,10],['10009','云林县','plains',162,1],['10009','云林县','mountain',139,1]])test(co+' '+ballot+' original two-village group is separately clickable and never allocated',{timeout:90000},async t=>{
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2026-council-'+ballot+'/'+co+'.json',import.meta.url))),u=s.units.find(u=>u.unitType==='combined'),p=await b.newPage({viewport:ballot==='plains'?{width:1200,height:840}:{width:430,height:840}});t.after(()=>p.close());const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(base+'#/history/council/2026/'+encodeURIComponent(county)+'?level=village&villageBallot='+ballot);
- await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
+ await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);if(await p.locator('#compactScope[aria-expanded=false]').isVisible()){assert.equal(await p.locator('#historyControls').isVisible(),false);await p.locator('#compactScope').click();}assert.equal(await p.locator('#villageTownFilter').isVisible(),true);
  const result=await p.evaluate(({id,co})=>{const d=HistoryVillages.getData(),u=d.units.find(x=>x.id===id),g=d.geometryByCounty.get(co),m=d.combined.get(id);return [d.matches.size,d.combined.size,g?.exactElectionDayBoundary,m?.memberIds,u?.statistics,u?.votes]},{id:u.id,co});
  assert.deepEqual(result,[singles,groups,false,s.wholeGroupReference2026.unitCodes[u.id].map(x=>x[0]),u.statistics,u.votes]);
  await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();assert.equal(await loc.getAttribute('data-combined-members'),'2');
@@ -14,7 +14,7 @@ const sixProof=JSON.parse(await readFile(new URL('../reports/research-handoffs/2
 for(const ballot of ['plains','mountain'])test('Hsinchu '+ballot+' new original scopes are independently clickable without member allocation',{timeout:90000},async t=>{
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2026-council-'+ballot+'/10004.json',import.meta.url))),p=await b.newPage({viewport:ballot==='plains'?{width:1200,height:840}:{width:430,height:840}});t.after(()=>p.close());
  await p.goto(base+'#/history/council/2026/'+encodeURIComponent('新竹县')+'?level=village&villageBallot='+ballot);
- await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
+ await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);if(await p.locator('#compactScope[aria-expanded=false]').isVisible()){assert.equal(await p.locator('#historyControls').isVisible(),false);await p.locator('#compactScope').click();}assert.equal(await p.locator('#villageTownFilter').isVisible(),true);
  for(const row of sixProof.geometry.rows.filter(r=>r.ballot===ballot)){
   const u=s.units.find(x=>x.id===row.unitId);assert.ok(u);
   const result=await p.evaluate(({id,combined})=>{const d=HistoryVillages.getData(),u=d.units.find(x=>x.id===id),shape=combined?d.combined.get(id):d.matches.get(id);return [u?.statistics,u?.votes,combined?shape?.memberIds:[shape?.id],d.geometryByCounty.get('10004')?.exactElectionDayBoundary]},{id:u.id,combined:u.unitType==='combined'});
@@ -47,4 +47,12 @@ test('Yilan D12/D13 all seventy-five original villages have exact geographic ref
   const u=s.units.find(x=>x.id===row.id);await p.selectOption('#villageTownFilter',u.townCode);
   const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));await p.locator('#historyResultDialog').evaluate(x=>x.close());
  }
+});
+
+test('Hsinchu #777 Baoshan 0456 whole original two-village return is clickable without allocating member votes',{timeout:90000},async t=>{
+ const q=JSON.parse(await readFile(new URL('../reports/research-handoffs/20261230-hsinchu-777-baoshan-whole-group/proof.json',import.meta.url))),u=q.row,p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/council/2026/'+encodeURIComponent('新竹县')+'?level=village&villageBallot=mountain');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(()=>HistoryVillages.getData()?.shards?.[0]?.ballot==='mountain'&&HistoryVillages.getData()?.combined?.size===5);
+ const result=await p.evaluate(({id,names})=>{const d=HistoryVillages.getData(),u=d.units.find(x=>x.id===id),g=d.combined.get(id);return [d.units.length,d.matches.size,d.combined.size,d.geometryByCounty.get('10004')?.exactElectionDayBoundary,g?.memberIds,g?.wholeGroupOnly,u?.statistics,u?.votes,d.units.some(x=>x.townOfficial==='寶山鄉'&&names.includes(x.nameOfficial)),d.displayOnly.has(id)]},{id:u.id,names:u.printedVillageLabels});
+ assert.deepEqual(result,[181,176,5,false,q.pins.map(x=>x[0]),true,u.statistics,u.votes,false,false]);
+ await p.selectOption('#villageTownFilter','10004100');const el=p.locator('#villageMap path[data-unit="'+u.id+'"]');await el.waitFor();assert.equal(await el.getAttribute('data-combined-members'),'2');await el.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.match(await p.locator('#historyResultDialog').innerText(),/合并统计|不拆票/);assert.deepEqual(errors,[]);
 });
