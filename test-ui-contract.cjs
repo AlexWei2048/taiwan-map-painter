@@ -118,7 +118,10 @@ test('Autobackup and export preserve existing behavior',()=>{
  assert.match(index,/<button[^>]*id="planBackupAll"[^>]*>下载全部方案<\/button>/);
  assert.match(read('plan-ui.js'),/planBackupAll'\)\.onclick/);
  assert.match(read('plan-ui.js'),/MapPlanStore\.capture\(planBundle\|\|MapPlanStore\.initial\(state\),projectStateForSave\(\)\)/);
- assert.match(read('map-v60.html'),/下载备份方案 JSON/);
+ for(const name of ['index.html','map-v60.html']){const html=read(name);assert.match(html,/<button[^>]*id="planBackupAll"[^>]*>下载全部方案<\/button>/);assert.match(html,/<button[^>]*id="planRawBackup"[^>]*>下载原始存储备份<\/button>/);assert.match(html,/id="exportSvg"/);}
+ assert.match(read('plan-ui.js'),/planRawBackup'\)\.onclick/);
+ assert.match(read('plan-ui.js'),/JSON\.stringify\(bundle,null,2\)[\s\S]*?岛屿调色盘-全部方案\.json/);
+ assert.match(read('plan-ui.js'),/JSON\.stringify\(raw,null,2\)[\s\S]*?岛屿调色盘-原始存储备份\.json/);
  assert.match(app,/55000000\/\(width\*height\)/);
  assert.match(app,/16[0]{3}\/Math\.max\(width,height\)/);
  assert.match(index,/id="exportSvg"/);
@@ -1093,7 +1096,7 @@ test('Both historical entry pages include the controls wired by history JavaScri
   assert.doesNotMatch(html,/画出你的选举预测|选一场选举，点选区，开始预测。|图例显示与配色|查看同范围\s*2022\s*结果/);
   assert.equal(html.split('id="siteAbout"').length-1,1,name+': site information exists');
   const about=html.indexOf('id="siteAbout"'),modes=html.indexOf('class="workspace-categories"');
-  assert.ok(modes>=0&&(name==='index.html'?about>modes:about<modes),name+': current entry layout');
+  assert.ok(modes>=0&&about>modes,name+': current entry layout');
  }
 });
 
@@ -1221,17 +1224,11 @@ test('Historical data tools are removed and footer credits use separate lines',(
  for(const name of ['index.html','map-v60.html']){
   const html=read(name);
   assert.doesNotMatch(html,/id="history(?:Browse|Load|Import|CsvExport|Files|Status)"/);
-  if(name==='index.html'){
-   assert.match(html,/<section class="site-about-card" id="siteAbout" aria-labelledby="aboutSiteTitle"><div class="about-heading"><h2 id="aboutSiteTitle">关于本站<\/h2>/);
-   assert.match(html,/<h3>数据来源<\/h3><ul><li>台湾地区选举事务主管机构及地方政府公开资料<\/li><li>政治大学选举研究中心<\/li><li>Taiwan Votes<\/li><li>其他公开数据库、地方志、历史报刊及研究文献<\/li><\/ul>/);
-   assert.ok(html.indexOf('class="about-sources"')<html.indexOf('class="about-credits"'),'Data source precedes author credits');
-   assert.match(html,/<dt>网页开发<\/dt><dd>Alex Wei<\/dd><dt>测试和推广<\/dt><dd>星夜长街<\/dd>/);
-   assert.match(html,/class="sidebar-save-note"[\s\S]*?自动保存于当前浏览器；<\/span><span>下载备份可跨设备继续。<\/span>[\s\S]*?<\/aside>/);
-  }else{
-   assert.match(html,/数据来源：台湾地区选举事务主管机构公开选举资料、政治大学历届公职人员选举资料、Taiwan Votes（张进逸先生开发制作）。/);
-   assert.ok(html.indexOf('class="footer-data-source"')<html.indexOf('class="footer-credits"'),'Data source precedes author credits');
-   assert.match(html,/class="footer-credits">网页开发：Alex Wei<br>测试和推广：星夜长街/);
-  }
+  assert.match(html,/<section class="site-about-card" id="siteAbout" aria-labelledby="aboutSiteTitle"><div class="about-heading"><h2 id="aboutSiteTitle">关于本站<\/h2>/);
+  assert.match(html,/<h3>数据来源<\/h3><ul><li>台湾地区选举事务主管机构及地方政府公开资料<\/li><li>政治大学选举研究中心<\/li><li>Taiwan Votes<\/li><li>其他公开数据库、地方志、历史报刊及研究文献<\/li><\/ul>/);
+  assert.ok(html.indexOf('class="about-sources"')<html.indexOf('class="about-credits"'),'Data source precedes author credits');
+  assert.match(html,/<dt>网页开发<\/dt><dd>Alex Wei<\/dd><dt>测试和推广<\/dt><dd>星夜长街<\/dd>/);
+  assert.match(html,/class="sidebar-save-note"[\s\S]*?自动保存于当前浏览器；<\/span><span>下载备份可跨设备继续。<\/span>[\s\S]*?<\/aside>/);
  }
 });
 
