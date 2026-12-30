@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "1353cdf1b2918252412b21048cec89c1e567ce6c",
+  "revision": "d3346e6f3a4dae18b861682b153c80aa0305b29d",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5309,
+  "taskCount": 5301,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3586,
+    "P3": 3578,
     "P4": 733
   },
   "byYear": {
@@ -37,15 +37,15 @@
     "2016": 91,
     "2018": 183,
     "2020": 90,
-    "2022": 157,
-    "2024": 68,
+    "2022": 150,
+    "2024": 67,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1105,
+    "legislative": 1104,
     "provincial-council": 291,
     "council": 1686,
-    "township": 815,
+    "township": 808,
     "national-assembly": 457,
     "mayor": 626,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1021,
-    "unverified": 4001,
+    "unverified": 3993,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -110744,30 +110744,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0a9b57f1656439b26d7f47f1",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0bf8a343995da90caaee8c01",
       "year": 2022,
       "office": "township",
@@ -110850,30 +110826,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "21600e6820cc6d0484044c38",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -111056,30 +111008,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "41dcc4c4bc3aeed83a76965a",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "435b79d8f26ba1b6dfb8a512",
       "year": 2022,
       "office": "township",
@@ -111182,30 +111110,6 @@
       "electorate": "",
       "level": "county",
       "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "575e4a008b2f3ffa6501c1ca",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -111392,30 +111296,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "8941e1a2557c29a261f9389d",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "8bf897507e8296865af9d52c",
       "year": 2022,
       "office": "township",
@@ -111546,30 +111426,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a7ad309da773cdc3fb1a1c34",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -111782,30 +111638,6 @@
       "electorate": "",
       "level": "county",
       "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e7e2916b613f8960caf8fa91",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -112418,30 +112250,6 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8925d70026d6f92eb8bde333",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "全区及不分区名录独立证据待核"
       ],
       "priority": "P3",
       "research": null,
