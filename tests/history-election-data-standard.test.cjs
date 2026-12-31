@@ -19,6 +19,17 @@ test('all six expansion cycles share the browser loader and generate actionable 
   assert.ok(scan.issues.some(x=>x.fields==='source_verification'));
   assert.ok(scan.issues.every(x=>x.year===year&&x.office===office&&x.status!=='missing'));
   if(office==='governor'||office==='national-assembly'&&year===2005)assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
+  else if(office==='provincial-council'&&[1989,1994].includes(year)){
+   // The original-notice verifier establishes all 21 regional and three minority scopes.
+   assert.equal(r.all.earlyStatutoryQuotaEvidence.length,21);
+   assert.equal(r.all.earlyStatutoryQuotaMinorityEvidence.length,3);
+   assert.ok(r.all.earlyStatutoryQuotaEvidence.every(x=>x.originalLegalVerification));
+   for(const key of ['reserved_seats_regional','reserved_seats_original_notice','reserved_seats_plains','reserved_seats_mountain']){
+    const m=r.all.metrics.find(m=>m.key===key);
+    assert.ok(m&&m.total>0);assert.equal(m.complete,m.total);
+   }
+   assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
+  }
   else assert.ok(scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
   if(office==='provincial-council'||office==='national-assembly'&&year!==2005)assert.ok(scan.issues.some(x=>x.fields==='minority_town_returns'&&x.status==='unverified'));
   if(office==='national-assembly'&&year===2005){
