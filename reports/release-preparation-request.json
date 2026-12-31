@@ -1,19 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261231-chiayi-city2022-council-mayor2014-four-source-yunlin93-nantou-hualien117",
-  "release": "release/20261231-five-core-source-yunlin-nantou-hualien-210-reference-maps",
-  "base": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "reviewRevision": "20261231-keelung1994-council-rolls",
+  "release": "release/20261231-keelung1994-council-rolls",
+  "base": "7338b2b72cc2597ed086449746df18a6c0725e4b",
   "acceptedCandidates": [
-    "f815968e7c94f1e70636f6884e528182f13075ad",
-    "e3b769991256ee79464821618d9b9569b9d1cdda",
-    "5d4246abe04314bd4b66fbc9d97a2f9155ab0041",
-    "e59d5ef9f953011cc32bf7efbd78b895f73ae558"
+    "ac60a54a8c46983cdb67f66492c35185d2434dcb"
   ],
   "remaining": [
-    "2022嘉义市议员40人、两区四项统计及23当选，三源与正式当选原件逐项核对，只预计移除source_verification 11e299deb759e362ea1dc9ae。",
-    "2014嘉义市、澎湖县、金门县、连江县县市长20候选、16统计按三源与正式当选原件核验；CEC票率截断、政大四舍五入口径并存、原票数/正式身份不变。只预计移除source_verification ec0cf13fd64d0892080e54ee、8ce011ba5956910f8f6ff7ac、0fc64ef5ddce0859dc7a9ead、47ea6b68969a4b6373937e40。",
-    "2005云林乡镇市区长93原位置参考升级严格历史参考，旧272参考与原246票格及372统计完全保持；剩余1位置参考保留。",
-    "2005南投乡镇市区长60、花莲57原位置参考升级严格历史参考，旧194及115地图原对象完全保持，原原始候选/票数/四项统计不变；旧有效位置引用未被直接当作已核法定边界。",
-    "预计仅移除5个来源核验与210个reference_geometry_match字段；不增加正式票数、候选字段、统计或当届法定界。全部其他真实未核字段、现有任务库和原数据来源保持。正式按标准生成和线上核验为准。"
+    "仅更新1994年基隆市议员40项 incumbent_at_election，原30项保持，楊永傳与楊勇傳待核。8选区71人，148355有效票及28人当选不变。",
+    "不涉及候选人姓名修订、地图边界、投票统计、补选或村里资料。预计核心队列5256至5216，按标准生成逐键核验。"
   ]
 }
