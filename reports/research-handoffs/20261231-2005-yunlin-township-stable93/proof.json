@@ -1,0 +1,3014 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-historical-reference-only",
+  "base": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "nature": "regular",
+  "office": "township",
+  "ballot": "regional",
+  "county": "云林县",
+  "countyCode": "10009",
+  "towns": [
+    "麥寮鄉",
+    "元長鄉",
+    "四湖鄉",
+    "口湖鄉",
+    "水林鄉"
+  ],
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "sourceFile": "assets/village-elections/2005-township-regional/10009.json",
+  "oldShardSHA256": "bdcac1262e04270a93772f6b5469a8aba6bffb495fe27550c89c6bfbc31f7294",
+  "rawCEC": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_009_00_000_0000.json",
+      "sha256": "fec9af86b70ff919c2e7f4879a9c106ba077a4ff89b5372648fce47e766e6da1",
+      "access": "record",
+      "delivery": "official_direct_village_town",
+      "bytes": 488761,
+      "retrievedAndHashExact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/L/01_009_00_000_0000.json",
+      "sha256": "b5d6b74211761276b4f7ef14996a4db0c542ebfdaa6be16f5c82dba7eefbdee6",
+      "access": "record",
+      "delivery": "official_direct_village_town",
+      "bytes": 211910,
+      "retrievedAndHashExact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_009_00_000_0000.json",
+      "sha256": "e89bf4fd383019af1d9b858dc4599490fbfb6408c2b6ee1c63ed1d8c9de6ec4d",
+      "access": "record",
+      "delivery": "official_direct_village_town",
+      "bytes": 11147,
+      "retrievedAndHashExact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/01d4e5b37a39e04e65f1f7ab79cc5be4/D/01_009_00_000_0000.json",
+      "sha256": "2bbebca71c3ffd23b9152b386cfeb581844b283c18c48118016bac9fa5ab00f0",
+      "access": "record",
+      "delivery": "official_direct_village_town",
+      "bytes": 24661,
+      "retrievedAndHashExact": true
+    }
+  ],
+  "rawCEC2009": [
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_009_00_000_0000.json",
+      "sha256": "536037c51c5f5166f021d0fecfa0e3933a8f242f8b08eb2fbde07354fbbf379d",
+      "access": "record",
+      "delivery": "official_public_direct_village_candidate_votes",
+      "bytes": 429479,
+      "retrievedAndHashExact": true
+    },
+    {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D2/00/7c61e665a3315cc23d1c4b7896e6b0fb/L/10_009_00_000_0000.json",
+      "sha256": "b73e38cfe97575e695c6a8d94ca4865777a0083dfa92cfe274af6cee05bfec46",
+      "access": "record",
+      "delivery": "official_public_direct_village_voting_statistics",
+      "bytes": 211190,
+      "retrievedAndHashExact": true
+    }
+  ],
+  "corroborating2009Source": "assets/village-elections/2009-township-regional/10009.json",
+  "corroborating2009ShardSHA256": "02ad5e39e985beb8fee140941fb16d61daa3d52c2d63a1e75ad6a95ad2f48746",
+  "rawRIS": [
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年9月",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_94年12月",
+      "bytes": 46655
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年3月",
+      "bytes": 46483
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/193fb02d-7098-4474-87d0-7d57e09f1f43.zip",
+      "sha256": "566557825caf1c9144d1a4cfbc2e2ff74e6fcb6d0e7aa43e7e40b3639d8ec0a3",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年6月",
+      "bytes": 46476
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/d58b446e-3fc5-4e96-91f5-c3e87636f253.zip",
+      "sha256": "c028347fcb76ea8662291e91c1b6586489fae3587bbbcbb458fbf6d1b20f0051",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_95年12月",
+      "bytes": 46704
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_96年12月",
+      "bytes": 46476
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年3月",
+      "bytes": 46710
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年6月",
+      "bytes": 46471
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "access": "record",
+      "delivery": "official_historical_RIS_village_registry_97年12月",
+      "bytes": 46748
+    }
+  ],
+  "registry": {
+    "nineOriginalSnapshots": [
+      "94年9月",
+      "94年12月",
+      "95年3月",
+      "95年6月",
+      "95年12月",
+      "96年12月",
+      "97年3月",
+      "97年6月",
+      "97年12月"
+    ],
+    "laterArchive": "sources/history-expansion/research/2009-taoyuan-roster-reference/official-ris-rosters.tar.gz",
+    "laterSHA256": "29f31e460292daacea2ca76b9e12820644aa6f69fed5c47c76237f0d52c0d215",
+    "laterSnapshots": [
+      "98-06",
+      "98-12",
+      "99-03",
+      "99-06",
+      "99-07",
+      "99-10",
+      "99-11",
+      "101-12"
+    ],
+    "all17CountyRosterCounts": 6579,
+    "eachSnapshotCountyCount": 387,
+    "exactUnitCodeNameAndTownInAll17": 93,
+    "parser": "cp950 decode; 94–99 two columns code,name; 101-12 three columns code,town-code,name. Selected names contain no decoding replacement and exact in every original. Other glyph or scope discordance held.",
+    "stillNoClaim": "No legal election-day boundary; source voting code stays null, household code used only to identify existing reference polygon"
+  },
+  "geometry": {
+    "files": [
+      "assets/village-history/2011-01-01/10009-2008-reference.json",
+      "assets/village-history/2011-01-01/10009-2004-2005-glyph-reference-2.json"
+    ],
+    "fileLengths": [
+      380,
+      2
+    ],
+    "geometrySHA256s": [
+      "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+      "611886053617bfdb48568dca907c5d860304e21a6592870c369615afaa343034"
+    ],
+    "selectedGeometrySHA256": "cabb574d57ebf1e87392b2cb52530b9133c49f59863e8128d235d19c1750d84a",
+    "selectedSameDAndTownAs2009": 93,
+    "geometryChanged": false,
+    "oldGlyphSupplementTwoUnchanged": true,
+    "method": "All selected references are pre-existing 2008 historical reference features and exactly match 2009 corroborated 2011 geometry d/town; old features and no topology altered."
+  },
+  "unitCodes": {
+    "01:009:00:013:0253": "10009130002",
+    "01:009:00:013:0254": "10009130001",
+    "01:009:00:013:0256": "10009130004",
+    "01:009:00:013:0257": "10009130007",
+    "01:009:00:013:0258": "10009130006",
+    "01:009:00:013:0259": "10009130008",
+    "01:009:00:013:0260": "10009130005",
+    "01:009:00:013:0261": "10009130009",
+    "01:009:00:013:0262": "10009130010",
+    "01:009:00:013:0263": "10009130011",
+    "01:009:00:013:0264": "10009130012",
+    "01:009:00:017:0301": "10009170001",
+    "01:009:00:017:0302": "10009170002",
+    "01:009:00:017:0303": "10009170003",
+    "01:009:00:017:0304": "10009170004",
+    "01:009:00:017:0305": "10009170005",
+    "01:009:00:017:0306": "10009170006",
+    "01:009:00:017:0307": "10009170007",
+    "01:009:00:017:0308": "10009170008",
+    "01:009:00:017:0309": "10009170009",
+    "01:009:00:017:0310": "10009170010",
+    "01:009:00:017:0311": "10009170011",
+    "01:009:00:017:0312": "10009170012",
+    "01:009:00:017:0313": "10009170013",
+    "01:009:00:017:0314": "10009170014",
+    "01:009:00:017:0315": "10009170015",
+    "01:009:00:017:0316": "10009170016",
+    "01:009:00:017:0317": "10009170017",
+    "01:009:00:017:0319": "10009170019",
+    "01:009:00:017:0320": "10009170020",
+    "01:009:00:017:0321": "10009170021",
+    "01:009:00:018:0322": "10009180001",
+    "01:009:00:018:0323": "10009180005",
+    "01:009:00:018:0324": "10009180002",
+    "01:009:00:018:0325": "10009180003",
+    "01:009:00:018:0326": "10009180004",
+    "01:009:00:018:0327": "10009180008",
+    "01:009:00:018:0328": "10009180007",
+    "01:009:00:018:0329": "10009180006",
+    "01:009:00:018:0330": "10009180012",
+    "01:009:00:018:0331": "10009180011",
+    "01:009:00:018:0332": "10009180020",
+    "01:009:00:018:0333": "10009180009",
+    "01:009:00:018:0334": "10009180010",
+    "01:009:00:018:0335": "10009180013",
+    "01:009:00:018:0336": "10009180014",
+    "01:009:00:018:0337": "10009180015",
+    "01:009:00:018:0340": "10009180017",
+    "01:009:00:018:0341": "10009180018",
+    "01:009:00:018:0342": "10009180019",
+    "01:009:00:019:0343": "10009190002",
+    "01:009:00:019:0344": "10009190001",
+    "01:009:00:019:0345": "10009190003",
+    "01:009:00:019:0346": "10009190005",
+    "01:009:00:019:0347": "10009190004",
+    "01:009:00:019:0348": "10009190006",
+    "01:009:00:019:0349": "10009190007",
+    "01:009:00:019:0350": "10009190008",
+    "01:009:00:019:0351": "10009190009",
+    "01:009:00:019:0352": "10009190010",
+    "01:009:00:019:0353": "10009190011",
+    "01:009:00:019:0354": "10009190012",
+    "01:009:00:019:0355": "10009190013",
+    "01:009:00:019:0357": "10009190015",
+    "01:009:00:019:0358": "10009190019",
+    "01:009:00:019:0359": "10009190020",
+    "01:009:00:019:0360": "10009190017",
+    "01:009:00:019:0361": "10009190018",
+    "01:009:00:019:0362": "10009190016",
+    "01:009:00:019:0363": "10009190021",
+    "01:009:00:020:0364": "10009200001",
+    "01:009:00:020:0365": "10009200002",
+    "01:009:00:020:0366": "10009200011",
+    "01:009:00:020:0367": "10009200012",
+    "01:009:00:020:0368": "10009200014",
+    "01:009:00:020:0369": "10009200015",
+    "01:009:00:020:0370": "10009200013",
+    "01:009:00:020:0371": "10009200023",
+    "01:009:00:020:0372": "10009200005",
+    "01:009:00:020:0373": "10009200006",
+    "01:009:00:020:0374": "10009200007",
+    "01:009:00:020:0375": "10009200008",
+    "01:009:00:020:0376": "10009200009",
+    "01:009:00:020:0377": "10009200010",
+    "01:009:00:020:0378": "10009200016",
+    "01:009:00:020:0379": "10009200017",
+    "01:009:00:020:0380": "10009200018",
+    "01:009:00:020:0381": "10009200019",
+    "01:009:00:020:0382": "10009200020",
+    "01:009:00:020:0384": "10009200022",
+    "01:009:00:020:0385": "10009200003",
+    "01:009:00:020:0386": "10009200004",
+    "01:009:00:020:0387": "10009200024"
+  },
+  "rows": [
+    {
+      "unitId": "01:009:00:013:0253",
+      "mapId": "10009130002",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "麥豐村",
+      "originalReportingKey": "01:009:013:0253",
+      "corroborating2009Unit": "10:009:00:130:0001",
+      "stats": {
+        "registered_voters": 3482,
+        "ballots_cast": 2677,
+        "valid_votes": 2611,
+        "invalid_votes": 66
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          1050
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          1561
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0254",
+      "mapId": "10009130001",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "麥津村",
+      "originalReportingKey": "01:009:013:0254",
+      "corroborating2009Unit": "10:009:00:130:0002",
+      "stats": {
+        "registered_voters": 2612,
+        "ballots_cast": 2055,
+        "valid_votes": 2001,
+        "invalid_votes": 54
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          920
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          1081
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0256",
+      "mapId": "10009130004",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "興華村",
+      "originalReportingKey": "01:009:013:0256",
+      "corroborating2009Unit": "10:009:00:130:0004",
+      "stats": {
+        "registered_voters": 1829,
+        "ballots_cast": 1509,
+        "valid_votes": 1486,
+        "invalid_votes": 23
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          610
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          876
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0257",
+      "mapId": "10009130007",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "海豐村",
+      "originalReportingKey": "01:009:013:0257",
+      "corroborating2009Unit": "10:009:00:130:0005",
+      "stats": {
+        "registered_voters": 1480,
+        "ballots_cast": 1208,
+        "valid_votes": 1184,
+        "invalid_votes": 24
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          468
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          716
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0258",
+      "mapId": "10009130006",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "後安村",
+      "originalReportingKey": "01:009:013:0258",
+      "corroborating2009Unit": "10:009:00:130:0006",
+      "stats": {
+        "registered_voters": 2089,
+        "ballots_cast": 1635,
+        "valid_votes": 1609,
+        "invalid_votes": 26
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          782
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          827
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0259",
+      "mapId": "10009130008",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "三盛村",
+      "originalReportingKey": "01:009:013:0259",
+      "corroborating2009Unit": "10:009:00:130:0007",
+      "stats": {
+        "registered_voters": 2319,
+        "ballots_cast": 1770,
+        "valid_votes": 1721,
+        "invalid_votes": 49
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          768
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          953
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0260",
+      "mapId": "10009130005",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "崙後村",
+      "originalReportingKey": "01:009:013:0260",
+      "corroborating2009Unit": "10:009:00:130:0008",
+      "stats": {
+        "registered_voters": 1848,
+        "ballots_cast": 1490,
+        "valid_votes": 1458,
+        "invalid_votes": 32
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          733
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          725
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0261",
+      "mapId": "10009130009",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "橋頭村",
+      "originalReportingKey": "01:009:013:0261",
+      "corroborating2009Unit": "10:009:00:130:0009",
+      "stats": {
+        "registered_voters": 2632,
+        "ballots_cast": 2016,
+        "valid_votes": 1965,
+        "invalid_votes": 51
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          1014
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          951
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0262",
+      "mapId": "10009130010",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "新吉村",
+      "originalReportingKey": "01:009:013:0262",
+      "corroborating2009Unit": "10:009:00:130:0010",
+      "stats": {
+        "registered_voters": 793,
+        "ballots_cast": 598,
+        "valid_votes": 579,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          268
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          311
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0263",
+      "mapId": "10009130011",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "施厝村",
+      "originalReportingKey": "01:009:013:0263",
+      "corroborating2009Unit": "10:009:00:130:0011",
+      "stats": {
+        "registered_voters": 2266,
+        "ballots_cast": 1766,
+        "valid_votes": 1733,
+        "invalid_votes": 33
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          902
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          831
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:013:0264",
+      "mapId": "10009130012",
+      "townCode": "10009130",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "雷厝村",
+      "originalReportingKey": "01:009:013:0264",
+      "corroborating2009Unit": "10:009:00:130:0012",
+      "stats": {
+        "registered_voters": 1467,
+        "ballots_cast": 1156,
+        "valid_votes": 1131,
+        "invalid_votes": 25
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:麦寮乡:1",
+          593
+        ],
+        [
+          "2005-township:云林县:regional:麦寮乡:2",
+          538
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0301",
+      "mapId": "10009170001",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "長南村",
+      "originalReportingKey": "01:009:017:0301",
+      "corroborating2009Unit": "10:009:00:170:0116",
+      "stats": {
+        "registered_voters": 3228,
+        "ballots_cast": 2249,
+        "valid_votes": 2186,
+        "invalid_votes": 63
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          1537
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          649
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0302",
+      "mapId": "10009170002",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "長北村",
+      "originalReportingKey": "01:009:017:0302",
+      "corroborating2009Unit": "10:009:00:170:0117",
+      "stats": {
+        "registered_voters": 1633,
+        "ballots_cast": 1068,
+        "valid_votes": 1050,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          752
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          298
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0303",
+      "mapId": "10009170003",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "子茂村",
+      "originalReportingKey": "01:009:017:0303",
+      "corroborating2009Unit": "10:009:00:170:0118",
+      "stats": {
+        "registered_voters": 1484,
+        "ballots_cast": 982,
+        "valid_votes": 958,
+        "invalid_votes": 24
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          554
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          404
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0304",
+      "mapId": "10009170004",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "後湖村",
+      "originalReportingKey": "01:009:017:0304",
+      "corroborating2009Unit": "10:009:00:170:0119",
+      "stats": {
+        "registered_voters": 810,
+        "ballots_cast": 548,
+        "valid_votes": 530,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          259
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          271
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0305",
+      "mapId": "10009170005",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "山內村",
+      "originalReportingKey": "01:009:017:0305",
+      "corroborating2009Unit": "10:009:00:170:0120",
+      "stats": {
+        "registered_voters": 1047,
+        "ballots_cast": 716,
+        "valid_votes": 702,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          377
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          325
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0306",
+      "mapId": "10009170006",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "合和村",
+      "originalReportingKey": "01:009:017:0306",
+      "corroborating2009Unit": "10:009:00:170:0121",
+      "stats": {
+        "registered_voters": 1196,
+        "ballots_cast": 796,
+        "valid_votes": 782,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          243
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          539
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0307",
+      "mapId": "10009170007",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "五塊村",
+      "originalReportingKey": "01:009:017:0307",
+      "corroborating2009Unit": "10:009:00:170:0122",
+      "stats": {
+        "registered_voters": 1041,
+        "ballots_cast": 652,
+        "valid_votes": 618,
+        "invalid_votes": 34
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          332
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          286
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0308",
+      "mapId": "10009170008",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "潭西村",
+      "originalReportingKey": "01:009:017:0308",
+      "corroborating2009Unit": "10:009:00:170:0123",
+      "stats": {
+        "registered_voters": 896,
+        "ballots_cast": 543,
+        "valid_votes": 523,
+        "invalid_votes": 20
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          294
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          229
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0309",
+      "mapId": "10009170009",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "潭東村",
+      "originalReportingKey": "01:009:017:0309",
+      "corroborating2009Unit": "10:009:00:170:0124",
+      "stats": {
+        "registered_voters": 674,
+        "ballots_cast": 410,
+        "valid_votes": 397,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          272
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          125
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0310",
+      "mapId": "10009170010",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "客厝村",
+      "originalReportingKey": "01:009:017:0310",
+      "corroborating2009Unit": "10:009:00:170:0125",
+      "stats": {
+        "registered_voters": 858,
+        "ballots_cast": 590,
+        "valid_votes": 568,
+        "invalid_votes": 22
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          288
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          280
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0311",
+      "mapId": "10009170011",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "卓運村",
+      "originalReportingKey": "01:009:017:0311",
+      "corroborating2009Unit": "10:009:00:170:0126",
+      "stats": {
+        "registered_voters": 453,
+        "ballots_cast": 278,
+        "valid_votes": 275,
+        "invalid_votes": 3
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          99
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          176
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0312",
+      "mapId": "10009170012",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "頂寮村",
+      "originalReportingKey": "01:009:017:0312",
+      "corroborating2009Unit": "10:009:00:170:0127",
+      "stats": {
+        "registered_voters": 1211,
+        "ballots_cast": 803,
+        "valid_votes": 772,
+        "invalid_votes": 31
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          375
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          397
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0313",
+      "mapId": "10009170013",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "下寮村",
+      "originalReportingKey": "01:009:017:0313",
+      "corroborating2009Unit": "10:009:00:170:0128",
+      "stats": {
+        "registered_voters": 1573,
+        "ballots_cast": 1133,
+        "valid_votes": 1094,
+        "invalid_votes": 39
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          584
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          510
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0314",
+      "mapId": "10009170014",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "龍岩村",
+      "originalReportingKey": "01:009:017:0314",
+      "corroborating2009Unit": "10:009:00:170:0129",
+      "stats": {
+        "registered_voters": 1075,
+        "ballots_cast": 719,
+        "valid_votes": 708,
+        "invalid_votes": 11
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          366
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          342
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0315",
+      "mapId": "10009170015",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "西莊村",
+      "originalReportingKey": "01:009:017:0315",
+      "corroborating2009Unit": "10:009:00:170:0130",
+      "stats": {
+        "registered_voters": 917,
+        "ballots_cast": 604,
+        "valid_votes": 578,
+        "invalid_votes": 26
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          359
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          219
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0316",
+      "mapId": "10009170016",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "鹿北村",
+      "originalReportingKey": "01:009:017:0316",
+      "corroborating2009Unit": "10:009:00:170:0131",
+      "stats": {
+        "registered_voters": 1329,
+        "ballots_cast": 871,
+        "valid_votes": 860,
+        "invalid_votes": 11
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          450
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          410
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0317",
+      "mapId": "10009170017",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "鹿南村",
+      "originalReportingKey": "01:009:017:0317",
+      "corroborating2009Unit": "10:009:00:170:0132",
+      "stats": {
+        "registered_voters": 1009,
+        "ballots_cast": 664,
+        "valid_votes": 651,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          350
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          301
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0319",
+      "mapId": "10009170019",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "內寮村",
+      "originalReportingKey": "01:009:017:0319",
+      "corroborating2009Unit": "10:009:00:170:0134",
+      "stats": {
+        "registered_voters": 655,
+        "ballots_cast": 481,
+        "valid_votes": 475,
+        "invalid_votes": 6
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          306
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          169
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0320",
+      "mapId": "10009170020",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "崙仔村",
+      "originalReportingKey": "01:009:017:0320",
+      "corroborating2009Unit": "10:009:00:170:0135",
+      "stats": {
+        "registered_voters": 917,
+        "ballots_cast": 606,
+        "valid_votes": 582,
+        "invalid_votes": 24
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          346
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          236
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:017:0321",
+      "mapId": "10009170021",
+      "townCode": "10009170",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "新吉村",
+      "originalReportingKey": "01:009:017:0321",
+      "corroborating2009Unit": "10:009:00:170:0136",
+      "stats": {
+        "registered_voters": 743,
+        "ballots_cast": 516,
+        "valid_votes": 504,
+        "invalid_votes": 12
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:元长乡:1",
+          353
+        ],
+        [
+          "2005-township:云林县:regional:元长乡:2",
+          151
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0322",
+      "mapId": "10009180001",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "四湖村",
+      "originalReportingKey": "01:009:018:0322",
+      "corroborating2009Unit": "10:009:00:180:0095",
+      "stats": {
+        "registered_voters": 1776,
+        "ballots_cast": 1172,
+        "valid_votes": 1132,
+        "invalid_votes": 40
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          539
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          593
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0323",
+      "mapId": "10009180005",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "湖西村",
+      "originalReportingKey": "01:009:018:0323",
+      "corroborating2009Unit": "10:009:00:180:0096",
+      "stats": {
+        "registered_voters": 2146,
+        "ballots_cast": 1513,
+        "valid_votes": 1419,
+        "invalid_votes": 94
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          603
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          816
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0324",
+      "mapId": "10009180002",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "新庄村",
+      "originalReportingKey": "01:009:018:0324",
+      "corroborating2009Unit": "10:009:00:180:0097",
+      "stats": {
+        "registered_voters": 707,
+        "ballots_cast": 452,
+        "valid_votes": 433,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          151
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          282
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0325",
+      "mapId": "10009180003",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "溪底村",
+      "originalReportingKey": "01:009:018:0325",
+      "corroborating2009Unit": "10:009:00:180:0098",
+      "stats": {
+        "registered_voters": 1069,
+        "ballots_cast": 692,
+        "valid_votes": 675,
+        "invalid_votes": 17
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          222
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          453
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0326",
+      "mapId": "10009180004",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "鹿場村",
+      "originalReportingKey": "01:009:018:0326",
+      "corroborating2009Unit": "10:009:00:180:0099",
+      "stats": {
+        "registered_voters": 1074,
+        "ballots_cast": 658,
+        "valid_votes": 631,
+        "invalid_votes": 27
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          246
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          385
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0327",
+      "mapId": "10009180008",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "蔡厝村",
+      "originalReportingKey": "01:009:018:0327",
+      "corroborating2009Unit": "10:009:00:180:0100",
+      "stats": {
+        "registered_voters": 979,
+        "ballots_cast": 609,
+        "valid_votes": 588,
+        "invalid_votes": 21
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          254
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          334
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0328",
+      "mapId": "10009180007",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "湖寮村",
+      "originalReportingKey": "01:009:018:0328",
+      "corroborating2009Unit": "10:009:00:180:0101",
+      "stats": {
+        "registered_voters": 868,
+        "ballots_cast": 552,
+        "valid_votes": 519,
+        "invalid_votes": 33
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          193
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          326
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0329",
+      "mapId": "10009180006",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "施湖村",
+      "originalReportingKey": "01:009:018:0329",
+      "corroborating2009Unit": "10:009:00:180:0102",
+      "stats": {
+        "registered_voters": 1214,
+        "ballots_cast": 791,
+        "valid_votes": 747,
+        "invalid_votes": 44
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          264
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          483
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0330",
+      "mapId": "10009180012",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "羊調村",
+      "originalReportingKey": "01:009:018:0330",
+      "corroborating2009Unit": "10:009:00:180:0103",
+      "stats": {
+        "registered_voters": 1124,
+        "ballots_cast": 750,
+        "valid_votes": 732,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          500
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          232
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0331",
+      "mapId": "10009180011",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "內湖村",
+      "originalReportingKey": "01:009:018:0331",
+      "corroborating2009Unit": "10:009:00:180:0104",
+      "stats": {
+        "registered_voters": 925,
+        "ballots_cast": 540,
+        "valid_votes": 526,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          234
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          292
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0332",
+      "mapId": "10009180020",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "飛東村",
+      "originalReportingKey": "01:009:018:0332",
+      "corroborating2009Unit": "10:009:00:180:0105",
+      "stats": {
+        "registered_voters": 637,
+        "ballots_cast": 382,
+        "valid_votes": 373,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          38
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          335
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0333",
+      "mapId": "10009180009",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "飛沙村",
+      "originalReportingKey": "01:009:018:0333",
+      "corroborating2009Unit": "10:009:00:180:0106",
+      "stats": {
+        "registered_voters": 964,
+        "ballots_cast": 635,
+        "valid_votes": 624,
+        "invalid_votes": 11
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          48
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          576
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0334",
+      "mapId": "10009180010",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "三姓村",
+      "originalReportingKey": "01:009:018:0334",
+      "corroborating2009Unit": "10:009:00:180:0107",
+      "stats": {
+        "registered_voters": 418,
+        "ballots_cast": 265,
+        "valid_votes": 264,
+        "invalid_votes": 1
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          37
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          227
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0335",
+      "mapId": "10009180013",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "崙北村",
+      "originalReportingKey": "01:009:018:0335",
+      "corroborating2009Unit": "10:009:00:180:0108",
+      "stats": {
+        "registered_voters": 1753,
+        "ballots_cast": 1104,
+        "valid_votes": 1059,
+        "invalid_votes": 45
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          439
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          620
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0336",
+      "mapId": "10009180014",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "崙南村",
+      "originalReportingKey": "01:009:018:0336",
+      "corroborating2009Unit": "10:009:00:180:0109",
+      "stats": {
+        "registered_voters": 891,
+        "ballots_cast": 573,
+        "valid_votes": 561,
+        "invalid_votes": 12
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          166
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          395
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0337",
+      "mapId": "10009180015",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "廣溝村",
+      "originalReportingKey": "01:009:018:0337",
+      "corroborating2009Unit": "10:009:00:180:0110",
+      "stats": {
+        "registered_voters": 807,
+        "ballots_cast": 582,
+        "valid_votes": 573,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          59
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          514
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0340",
+      "mapId": "10009180017",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "林厝村",
+      "originalReportingKey": "01:009:018:0340",
+      "corroborating2009Unit": "10:009:00:180:0113",
+      "stats": {
+        "registered_voters": 1266,
+        "ballots_cast": 729,
+        "valid_votes": 702,
+        "invalid_votes": 27
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          226
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          476
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0341",
+      "mapId": "10009180018",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "林東村",
+      "originalReportingKey": "01:009:018:0341",
+      "corroborating2009Unit": "10:009:00:180:0114",
+      "stats": {
+        "registered_voters": 1071,
+        "ballots_cast": 660,
+        "valid_votes": 647,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          158
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          489
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:018:0342",
+      "mapId": "10009180019",
+      "townCode": "10009180",
+      "townOfficial": "四湖鄉",
+      "nameOfficial": "溪尾村",
+      "originalReportingKey": "01:009:018:0342",
+      "corroborating2009Unit": "10:009:00:180:0115",
+      "stats": {
+        "registered_voters": 815,
+        "ballots_cast": 464,
+        "valid_votes": 446,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:四湖乡:1",
+          112
+        ],
+        [
+          "2005-township:云林县:regional:四湖乡:2",
+          334
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0343",
+      "mapId": "10009190002",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "口湖村",
+      "originalReportingKey": "01:009:019:0343",
+      "corroborating2009Unit": "10:009:00:190:0137",
+      "stats": {
+        "registered_voters": 1079,
+        "ballots_cast": 791,
+        "valid_votes": 778,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          226
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          216
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          5
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          326
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          5
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0344",
+      "mapId": "10009190001",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "湖東村",
+      "originalReportingKey": "01:009:019:0344",
+      "corroborating2009Unit": "10:009:00:190:0138",
+      "stats": {
+        "registered_voters": 1280,
+        "ballots_cast": 945,
+        "valid_votes": 929,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          206
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          313
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          12
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          377
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          21
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0345",
+      "mapId": "10009190003",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "頂湖村",
+      "originalReportingKey": "01:009:019:0345",
+      "corroborating2009Unit": "10:009:00:190:0139",
+      "stats": {
+        "registered_voters": 680,
+        "ballots_cast": 459,
+        "valid_votes": 449,
+        "invalid_votes": 10
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          45
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          220
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          4
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          168
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          12
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0346",
+      "mapId": "10009190005",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "埔南村",
+      "originalReportingKey": "01:009:019:0346",
+      "corroborating2009Unit": "10:009:00:190:0140",
+      "stats": {
+        "registered_voters": 679,
+        "ballots_cast": 499,
+        "valid_votes": 481,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          68
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          244
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          5
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          157
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          7
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0347",
+      "mapId": "10009190004",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "埔北村",
+      "originalReportingKey": "01:009:019:0347",
+      "corroborating2009Unit": "10:009:00:190:0141",
+      "stats": {
+        "registered_voters": 906,
+        "ballots_cast": 552,
+        "valid_votes": 541,
+        "invalid_votes": 11
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          88
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          218
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          13
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          203
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          19
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0348",
+      "mapId": "10009190006",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "謝厝村",
+      "originalReportingKey": "01:009:019:0348",
+      "corroborating2009Unit": "10:009:00:190:0142",
+      "stats": {
+        "registered_voters": 995,
+        "ballots_cast": 703,
+        "valid_votes": 693,
+        "invalid_votes": 10
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          115
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          185
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          1
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          385
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          7
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0349",
+      "mapId": "10009190007",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "蚵寮村",
+      "originalReportingKey": "01:009:019:0349",
+      "corroborating2009Unit": "10:009:00:190:0143",
+      "stats": {
+        "registered_voters": 1483,
+        "ballots_cast": 1182,
+        "valid_votes": 1174,
+        "invalid_votes": 8
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          118
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          60
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          6
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          983
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          7
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0350",
+      "mapId": "10009190008",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "下崙村",
+      "originalReportingKey": "01:009:019:0350",
+      "corroborating2009Unit": "10:009:00:190:0144",
+      "stats": {
+        "registered_voters": 2057,
+        "ballots_cast": 1340,
+        "valid_votes": 1321,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          269
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          883
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          15
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          117
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          37
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0351",
+      "mapId": "10009190009",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "崙中村",
+      "originalReportingKey": "01:009:019:0351",
+      "corroborating2009Unit": "10:009:00:190:0145",
+      "stats": {
+        "registered_voters": 1715,
+        "ballots_cast": 1081,
+        "valid_votes": 1062,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          85
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          854
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          12
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          90
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          21
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0352",
+      "mapId": "10009190010",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "崙東村",
+      "originalReportingKey": "01:009:019:0352",
+      "corroborating2009Unit": "10:009:00:190:0146",
+      "stats": {
+        "registered_voters": 1526,
+        "ballots_cast": 1071,
+        "valid_votes": 1061,
+        "invalid_votes": 10
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          73
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          846
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          39
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          95
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          8
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0353",
+      "mapId": "10009190011",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "青蚶村",
+      "originalReportingKey": "01:009:019:0353",
+      "corroborating2009Unit": "10:009:00:190:0147",
+      "stats": {
+        "registered_voters": 565,
+        "ballots_cast": 378,
+        "valid_votes": 369,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          25
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          280
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          8
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          49
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          7
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0354",
+      "mapId": "10009190012",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "港東村",
+      "originalReportingKey": "01:009:019:0354",
+      "corroborating2009Unit": "10:009:00:190:0148",
+      "stats": {
+        "registered_voters": 1531,
+        "ballots_cast": 1076,
+        "valid_votes": 1058,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          152
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          427
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          7
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          456
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          16
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0355",
+      "mapId": "10009190013",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "港西村",
+      "originalReportingKey": "01:009:019:0355",
+      "corroborating2009Unit": "10:009:00:190:0149",
+      "stats": {
+        "registered_voters": 817,
+        "ballots_cast": 566,
+        "valid_votes": 553,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          101
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          234
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          2
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          210
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          6
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0357",
+      "mapId": "10009190015",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "成龍村",
+      "originalReportingKey": "01:009:019:0357",
+      "corroborating2009Unit": "10:009:00:190:0151",
+      "stats": {
+        "registered_voters": 1020,
+        "ballots_cast": 767,
+        "valid_votes": 758,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          53
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          151
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          2
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          540
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          12
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0358",
+      "mapId": "10009190019",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "梧南村",
+      "originalReportingKey": "01:009:019:0358",
+      "corroborating2009Unit": "10:009:00:190:0152",
+      "stats": {
+        "registered_voters": 1847,
+        "ballots_cast": 1361,
+        "valid_votes": 1324,
+        "invalid_votes": 37
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          169
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          362
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          14
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          744
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          35
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0359",
+      "mapId": "10009190020",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "梧北村",
+      "originalReportingKey": "01:009:019:0359",
+      "corroborating2009Unit": "10:009:00:190:0153",
+      "stats": {
+        "registered_voters": 1284,
+        "ballots_cast": 911,
+        "valid_votes": 897,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          111
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          332
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          5
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          427
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          22
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0360",
+      "mapId": "10009190017",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "水井村",
+      "originalReportingKey": "01:009:019:0360",
+      "corroborating2009Unit": "10:009:00:190:0154",
+      "stats": {
+        "registered_voters": 1071,
+        "ballots_cast": 726,
+        "valid_votes": 712,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          137
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          296
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          15
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          243
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          21
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0361",
+      "mapId": "10009190018",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "後厝村",
+      "originalReportingKey": "01:009:019:0361",
+      "corroborating2009Unit": "10:009:00:190:0155",
+      "stats": {
+        "registered_voters": 769,
+        "ballots_cast": 551,
+        "valid_votes": 530,
+        "invalid_votes": 21
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          98
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          146
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          4
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          267
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          15
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0362",
+      "mapId": "10009190016",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "湖口村",
+      "originalReportingKey": "01:009:019:0362",
+      "corroborating2009Unit": "10:009:00:190:0156",
+      "stats": {
+        "registered_voters": 1059,
+        "ballots_cast": 742,
+        "valid_votes": 726,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          193
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          199
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          12
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          310
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          12
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:019:0363",
+      "mapId": "10009190021",
+      "townCode": "10009190",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "過港村",
+      "originalReportingKey": "01:009:019:0363",
+      "corroborating2009Unit": "10:009:00:190:0157",
+      "stats": {
+        "registered_voters": 728,
+        "ballots_cast": 516,
+        "valid_votes": 506,
+        "invalid_votes": 10
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:口湖乡:1",
+          43
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:2",
+          147
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:3",
+          4
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:4",
+          304
+        ],
+        [
+          "2005-township:云林县:regional:口湖乡:5",
+          8
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0364",
+      "mapId": "10009200001",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "水北村",
+      "originalReportingKey": "01:009:020:0364",
+      "corroborating2009Unit": "10:009:00:200:0158",
+      "stats": {
+        "registered_voters": 2253,
+        "ballots_cast": 1579,
+        "valid_votes": 1536,
+        "invalid_votes": 43
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          1052
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          484
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0365",
+      "mapId": "10009200002",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "水南村",
+      "originalReportingKey": "01:009:020:0365",
+      "corroborating2009Unit": "10:009:00:200:0159",
+      "stats": {
+        "registered_voters": 1941,
+        "ballots_cast": 1424,
+        "valid_votes": 1377,
+        "invalid_votes": 47
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          931
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          446
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0366",
+      "mapId": "10009200011",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "萬興村",
+      "originalReportingKey": "01:009:020:0366",
+      "corroborating2009Unit": "10:009:00:200:0160",
+      "stats": {
+        "registered_voters": 755,
+        "ballots_cast": 526,
+        "valid_votes": 517,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          343
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          174
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0367",
+      "mapId": "10009200012",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "尖山村",
+      "originalReportingKey": "01:009:020:0367",
+      "corroborating2009Unit": "10:009:00:200:0161",
+      "stats": {
+        "registered_voters": 718,
+        "ballots_cast": 512,
+        "valid_votes": 496,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          359
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          137
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0368",
+      "mapId": "10009200014",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "大溝村",
+      "originalReportingKey": "01:009:020:0368",
+      "corroborating2009Unit": "10:009:00:200:0162",
+      "stats": {
+        "registered_voters": 1080,
+        "ballots_cast": 768,
+        "valid_votes": 737,
+        "invalid_votes": 31
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          508
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          229
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0369",
+      "mapId": "10009200015",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "順興村",
+      "originalReportingKey": "01:009:020:0369",
+      "corroborating2009Unit": "10:009:00:200:0163",
+      "stats": {
+        "registered_voters": 927,
+        "ballots_cast": 627,
+        "valid_votes": 595,
+        "invalid_votes": 32
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          370
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          225
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0370",
+      "mapId": "10009200013",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "大山村",
+      "originalReportingKey": "01:009:020:0370",
+      "corroborating2009Unit": "10:009:00:200:0164",
+      "stats": {
+        "registered_voters": 1167,
+        "ballots_cast": 815,
+        "valid_votes": 795,
+        "invalid_votes": 20
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          543
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          252
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0371",
+      "mapId": "10009200023",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "後寮村",
+      "originalReportingKey": "01:009:020:0371",
+      "corroborating2009Unit": "10:009:00:200:0165",
+      "stats": {
+        "registered_voters": 779,
+        "ballots_cast": 525,
+        "valid_votes": 509,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          341
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          168
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0372",
+      "mapId": "10009200005",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "春埔村",
+      "originalReportingKey": "01:009:020:0372",
+      "corroborating2009Unit": "10:009:00:200:0166",
+      "stats": {
+        "registered_voters": 1055,
+        "ballots_cast": 673,
+        "valid_votes": 653,
+        "invalid_votes": 20
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          363
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          290
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0373",
+      "mapId": "10009200006",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "西井村",
+      "originalReportingKey": "01:009:020:0373",
+      "corroborating2009Unit": "10:009:00:200:0167",
+      "stats": {
+        "registered_voters": 738,
+        "ballots_cast": 480,
+        "valid_votes": 466,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          301
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          165
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0374",
+      "mapId": "10009200007",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "車港村",
+      "originalReportingKey": "01:009:020:0374",
+      "corroborating2009Unit": "10:009:00:200:0168",
+      "stats": {
+        "registered_voters": 687,
+        "ballots_cast": 461,
+        "valid_votes": 445,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          222
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          223
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0375",
+      "mapId": "10009200008",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "蘇秦村",
+      "originalReportingKey": "01:009:020:0375",
+      "corroborating2009Unit": "10:009:00:200:0169",
+      "stats": {
+        "registered_voters": 1193,
+        "ballots_cast": 782,
+        "valid_votes": 763,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          577
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          186
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0376",
+      "mapId": "10009200009",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "灣東村",
+      "originalReportingKey": "01:009:020:0376",
+      "corroborating2009Unit": "10:009:00:200:0170",
+      "stats": {
+        "registered_voters": 739,
+        "ballots_cast": 493,
+        "valid_votes": 473,
+        "invalid_votes": 20
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          133
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          340
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0377",
+      "mapId": "10009200010",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "灣西村",
+      "originalReportingKey": "01:009:020:0377",
+      "corroborating2009Unit": "10:009:00:200:0171",
+      "stats": {
+        "registered_voters": 1045,
+        "ballots_cast": 737,
+        "valid_votes": 722,
+        "invalid_votes": 15
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          186
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          536
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0378",
+      "mapId": "10009200016",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "蕃薯村",
+      "originalReportingKey": "01:009:020:0378",
+      "corroborating2009Unit": "10:009:00:200:0172",
+      "stats": {
+        "registered_voters": 1042,
+        "ballots_cast": 709,
+        "valid_votes": 691,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          449
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          242
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0379",
+      "mapId": "10009200017",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "山腳村",
+      "originalReportingKey": "01:009:020:0379",
+      "corroborating2009Unit": "10:009:00:200:0173",
+      "stats": {
+        "registered_voters": 881,
+        "ballots_cast": 615,
+        "valid_votes": 596,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          414
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          182
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0380",
+      "mapId": "10009200018",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "松北村",
+      "originalReportingKey": "01:009:020:0380",
+      "corroborating2009Unit": "10:009:00:200:0174",
+      "stats": {
+        "registered_voters": 1226,
+        "ballots_cast": 926,
+        "valid_votes": 910,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          481
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          429
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0381",
+      "mapId": "10009200019",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "松中村",
+      "originalReportingKey": "01:009:020:0381",
+      "corroborating2009Unit": "10:009:00:200:0175",
+      "stats": {
+        "registered_voters": 608,
+        "ballots_cast": 442,
+        "valid_votes": 426,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          218
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          208
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0382",
+      "mapId": "10009200020",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "松西村",
+      "originalReportingKey": "01:009:020:0382",
+      "corroborating2009Unit": "10:009:00:200:0176",
+      "stats": {
+        "registered_voters": 763,
+        "ballots_cast": 536,
+        "valid_votes": 520,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          293
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          227
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0384",
+      "mapId": "10009200022",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "塭底村",
+      "originalReportingKey": "01:009:020:0384",
+      "corroborating2009Unit": "10:009:00:200:0178",
+      "stats": {
+        "registered_voters": 818,
+        "ballots_cast": 528,
+        "valid_votes": 510,
+        "invalid_votes": 18
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          353
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          157
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0385",
+      "mapId": "10009200003",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "海埔村",
+      "originalReportingKey": "01:009:020:0385",
+      "corroborating2009Unit": "10:009:00:200:0179",
+      "stats": {
+        "registered_voters": 1053,
+        "ballots_cast": 747,
+        "valid_votes": 724,
+        "invalid_votes": 23
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          571
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          153
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0386",
+      "mapId": "10009200004",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "土厝村",
+      "originalReportingKey": "01:009:020:0386",
+      "corroborating2009Unit": "10:009:00:200:0180",
+      "stats": {
+        "registered_voters": 1256,
+        "ballots_cast": 882,
+        "valid_votes": 862,
+        "invalid_votes": 20
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          796
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          66
+        ]
+      ]
+    },
+    {
+      "unitId": "01:009:00:020:0387",
+      "mapId": "10009200024",
+      "townCode": "10009200",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "溪墘村",
+      "originalReportingKey": "01:009:020:0387",
+      "corroborating2009Unit": "10:009:00:200:0181",
+      "stats": {
+        "registered_voters": 815,
+        "ballots_cast": 572,
+        "valid_votes": 558,
+        "invalid_votes": 14
+      },
+      "votes": [
+        [
+          "2005-township:云林县:regional:水林乡:1",
+          395
+        ],
+        [
+          "2005-township:云林县:regional:水林乡:2",
+          163
+        ]
+      ]
+    }
+  ],
+  "held": [
+    {
+      "unitId": "01:009:00:001:0023",
+      "townOfficial": "斗六市",
+      "nameOfficial": "崙峰里",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:004:0112",
+      "townOfficial": "西螺鎮",
+      "nameOfficial": "公館里",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:006:0144",
+      "townOfficial": "北港鎮",
+      "nameOfficial": "公館里",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:013:0255",
+      "townOfficial": "麥寮鄉",
+      "nameOfficial": "瓦窯村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0286",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "臺西村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0287",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "海南村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0288",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "海北村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0289",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "海口村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0290",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "山寮村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0291",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "溪頂村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0292",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "牛厝村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0293",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "泉州村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0294",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "五榔村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0295",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "光華村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0296",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "五港村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0297",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "富琦村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0298",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "永豐村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0299",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "和豐村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:016:0300",
+      "townOfficial": "台西鄉",
+      "nameOfficial": "蚊港村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:017:0318",
+      "townOfficial": "元長鄉",
+      "nameOfficial": "瓦窯村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:019:0356",
+      "townOfficial": "口湖鄉",
+      "nameOfficial": "臺子村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    },
+    {
+      "unitId": "01:009:00:020:0383",
+      "townOfficial": "水林鄉",
+      "nameOfficial": "舊埔村",
+      "reason": "No exact same 2005/2009 name and town with unique matching geometry; glyph/administrative alias kept pending."
+    }
+  ],
+  "summary": {
+    "strictHistoricalReferenceAdditions": 93,
+    "selectedCandidateVoteCellsDirectExact": 246,
+    "selectedVotingStatisticsCellsDirectExact": 372,
+    "originalRawFieldsAdded": 0,
+    "newPhysicalPolygons": 0,
+    "byTownCode": {
+      "10009130": 11,
+      "10009170": 20,
+      "10009180": 19,
+      "10009190": 20,
+      "10009200": 23
+    }
+  },
+  "oldRuntime": {
+    "matched": 272,
+    "locations": 94,
+    "groups": 0
+  },
+  "expectedRuntime": {
+    "matched": 365,
+    "locations": 1,
+    "groups": 0
+  },
+  "proofLimits": "Data originally provided by CEC and already stored; only promote 93 existing location-only objects to strict historical map reference coloring, no new votes or boundaries. 22 unmatched scopes remain; one remains location-only. Do not infer missing official code."
+}
