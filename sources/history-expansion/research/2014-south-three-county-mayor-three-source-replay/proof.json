@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "office": "mayor",
+  "scope": "Three additional exact county mayor source verification only; CEC/NCCU/TaiwanVotes candidate counts and totals exact; CEC truncated 2 decimals versus NCCU half-up, original printing preserved. No raw candidate, vote, geography or boundary change.",
+  "sources": {
+    "catalogue": {
+      "file": "../2014-four-county-mayor-three-source-replay/catalogue.json",
+      "url": "https://db.cec.gov.tw/static/elections/list/ELC_C2.json",
+      "bytes": 5808,
+      "sha256": "35412d37a13c9b6155fbfa20012849d7fcf3f91b13f1dfe6bc3b1a972da6d131"
+    },
+    "tickets": {
+      "file": "../2014-four-county-mayor-three-source-replay/tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+      "bytes": 32997,
+      "sha256": "6def23862fe1915bec13230847eb5b2af95582d40b563b845650bdf82320b72b",
+      "rows": 64
+    },
+    "profiles": {
+      "file": "../2014-four-county-mayor-three-source-replay/profiles.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C2/00/4d5371ae79267a6fd9bb78199c636cfb/C/00_000_00_000_0000.json",
+      "bytes": 8999,
+      "sha256": "0b1167aee42fce1a3c8b7e11d8b98ba06492bce584a3cd708eaecbc6887b976d",
+      "rows": 16
+    },
+    "nccuCandidates": {
+      "file": "../2014-four-county-mayor-three-source-replay/nccu-cand.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=N%3A89%3CI8888888888iii%28%28",
+      "bytes": 34617,
+      "sha256": "6c581cd4dd71bc4b68f2ebf58f20a848e8e6e417dc6ffcced3dce8937293b998",
+      "rows": 64
+    },
+    "nccuProfiles": {
+      "file": "../2014-four-county-mayor-three-source-replay/nccu-prof.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=N%3A89%3CI8888888888iii%28%28",
+      "bytes": 14396,
+      "sha256": "d7ac145a5037c7429b81dc9ef69eaf130f2b17ad6a73c78b741708ca6366a334"
+    },
+    "printedStats": {
+      "file": "../2014-four-county-mayor-three-source-replay/stats.pdf",
+      "url": "https://web.cec.gov.tw/api/file/833fb566-25dc-496e-aa8e-50ff29fbb8b4.pdf",
+      "bytes": 116241,
+      "sha256": "85d1aac25de57480969a178cb24b258acc41aa74669fb3595b7166267ca526fb"
+    },
+    "signedWinner": {
+      "file": "../2014-four-county-mayor-three-source-replay/winners.pdf",
+      "url": "https://web.cec.gov.tw/api/file/c9f0c410-197e-4b41-8f1f-81909986a5a0.pdf",
+      "bytes": 1393427,
+      "sha256": "eaf776b37cc195f25918237cf62b7a4b4e6e66563e29d6a4443699233a5e4987"
+    }
+  },
+  "winnerNoticeDocument": {
+    "number": "中選務字第10331502381號",
+    "published": "2014-12-05",
+    "visuallyVerifiedPages": [
+      1,
+      2
+    ]
+  },
+  "rateDifferenceCount": 4,
+  "counties": {
+    "云林县": {
+      "taskId": "dc57f5900ba75c2003f5245f",
+      "officialCounty": "雲林縣",
+      "contestId": "2014-mayor:云林县:regional:云林县",
+      "stats": [
+        565557,
+        419030,
+        408762,
+        10268
+      ],
+      "nccuProfile": [
+        "雲林縣",
+        "706634",
+        "565557",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "--",
+        "419030",
+        "408762",
+        "10268",
+        "80.04%",
+        "74.09%",
+        "50%"
+      ],
+      "printedStatsRow": "雲林縣       706,634 565,557       2 1 1 1 1 0 419,030 408,762          10,268     16   80.04    74.09    50.00",
+      "winnerNotice": [
+        "李進勇",
+        "男",
+        "民主進步黨",
+        232900,
+        2
+      ],
+      "candidates": [
+        [
+          "2014-mayor:云林县:regional:云林县:1",
+          1,
+          167,
+          "張麗善",
+          "张丽善",
+          "中國國民黨",
+          "中国国民党",
+          "女",
+          false,
+          false,
+          175862,
+          43.02,
+          [
+            "雲林縣",
+            "張麗善",
+            "01",
+            "F",
+            "1964",
+            "中國國民黨",
+            "175862",
+            "43.02%",
+            "N",
+            "N"
+          ],
+          388,
+          175862
+        ],
+        [
+          "2014-mayor:云林县:regional:云林县:2",
+          2,
+          168,
+          "李進勇",
+          "李进勇",
+          "民主進步黨",
+          "民主进步党",
+          "男",
+          false,
+          true,
+          232900,
+          56.97,
+          [
+            "雲林縣",
+            "李進勇",
+            "02",
+            "M",
+            "1951",
+            "民主進步黨",
+            "232900",
+            "56.98%",
+            "Y",
+            "N"
+          ],
+          388,
+          232900
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "yunlin.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv?v=20261215012911",
+        "bytes": 79706,
+        "sha256": "71e4cb2598afc90a4734cc0ddb0fd60f80ea9dc769c7d1e0f150dcd30012abd5",
+        "rows": 776
+      }
+    },
+    "嘉义县": {
+      "taskId": "a230080c86049b9233d2f25c",
+      "officialCounty": "嘉義縣",
+      "contestId": "2014-mayor:嘉义县:regional:嘉义县",
+      "stats": [
+        430505,
+        319393,
+        306526,
+        12867
+      ],
+      "nccuProfile": [
+        "嘉義縣",
+        "525775",
+        "430505",
+        "3",
+        "2",
+        "1",
+        "1",
+        "--",
+        "1",
+        "319393",
+        "306526",
+        "12867",
+        "81.88%",
+        "74.19%",
+        "33.33%"
+      ],
+      "printedStatsRow": "嘉義縣       525,775 430,505       3 2 1 1 0 1 319,393 306,526          12,867     12   81.88    74.19    33.33",
+      "winnerNotice": [
+        "張花冠",
+        "女",
+        "民主進步黨",
+        193399,
+        2
+      ],
+      "candidates": [
+        [
+          "2014-mayor:嘉义县:regional:嘉义县:1",
+          1,
+          169,
+          "黃宏成台灣阿成世界偉人",
+          "黄宏成台湾阿成世界伟人",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          8639,
+          2.81,
+          [
+            "嘉義縣",
+            "黃宏成台灣阿成世界偉人",
+            "01",
+            "M",
+            "1968",
+            "無黨籍及未經政黨推薦",
+            "8639",
+            "2.82%",
+            "N",
+            "N"
+          ],
+          357,
+          8639
+        ],
+        [
+          "2014-mayor:嘉义县:regional:嘉义县:2",
+          2,
+          170,
+          "張花冠",
+          "张花冠",
+          "民主進步黨",
+          "民主进步党",
+          "女",
+          true,
+          true,
+          193399,
+          63.09,
+          [
+            "嘉義縣",
+            "張花冠",
+            "02",
+            "F",
+            "1954",
+            "民主進步黨",
+            "193399",
+            "63.09%",
+            "Y",
+            "Y"
+          ],
+          357,
+          193399
+        ],
+        [
+          "2014-mayor:嘉义县:regional:嘉义县:3",
+          3,
+          171,
+          "翁重鈞",
+          "翁重钧",
+          "中國國民黨",
+          "中国国民党",
+          "男",
+          false,
+          false,
+          104488,
+          34.08,
+          [
+            "嘉義縣",
+            "翁重鈞",
+            "03",
+            "M",
+            "1955",
+            "中國國民黨",
+            "104488",
+            "34.09%",
+            "N",
+            "N"
+          ],
+          357,
+          104488
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "chiayi-county.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E5%98%89%E7%BE%A9%E7%B8%A3.csv?v=20261215012911",
+        "bytes": 123301,
+        "sha256": "903f2161f45505836a049fb481551e1408ce01464025b2e39d79e5862bf81a0e",
+        "rows": 1071
+      }
+    },
+    "屏东县": {
+      "taskId": "fd5eba99803a8043bd005df8",
+      "officialCounty": "屏東縣",
+      "contestId": "2014-mayor:屏东县:regional:屏东县",
+      "stats": [
+        686810,
+        505009,
+        490980,
+        14029
+      ],
+      "nccuProfile": [
+        "屏東縣",
+        "849113",
+        "686810",
+        "2",
+        "2",
+        "--",
+        "1",
+        "1",
+        "--",
+        "505009",
+        "490980",
+        "14029",
+        "80.89%",
+        "73.53%",
+        "50%"
+      ],
+      "printedStatsRow": "屏東縣       849,113 686,810       2 2 0 1 1 0 505,009 490,980          14,029     36   80.89    73.53    50.00",
+      "winnerNotice": [
+        "潘孟安",
+        "男",
+        "民主進步黨",
+        308953,
+        2
+      ],
+      "candidates": [
+        [
+          "2014-mayor:屏东县:regional:屏东县:1",
+          1,
+          172,
+          "簡太郎",
+          "简太郎",
+          "中國國民黨",
+          "中国国民党",
+          "男",
+          false,
+          false,
+          182027,
+          37.07,
+          [
+            "屏東縣",
+            "簡太郎",
+            "01",
+            "M",
+            "1947",
+            "中國國民黨",
+            "182027",
+            "37.07%",
+            "N",
+            "N"
+          ],
+          464,
+          182027
+        ],
+        [
+          "2014-mayor:屏东县:regional:屏东县:2",
+          2,
+          173,
+          "潘孟安",
+          "潘孟安",
+          "民主進步黨",
+          "民主进步党",
+          "男",
+          false,
+          true,
+          308953,
+          62.92,
+          [
+            "屏東縣",
+            "潘孟安",
+            "02",
+            "M",
+            "1963",
+            "民主進步黨",
+            "308953",
+            "62.93%",
+            "Y",
+            "N"
+          ],
+          464,
+          308953
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "pingtung.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv?v=20261215012911",
+        "bytes": 95350,
+        "sha256": "8a1794682168cdd2014b76d2f1751df518c8bd827b5c9ca431dd48fb7e10cd7f",
+        "rows": 928
+      }
+    }
+  }
+}
