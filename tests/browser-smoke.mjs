@@ -6392,3 +6392,25 @@ test('2022 Nantou Renai candidate protected CEC glyph and historical source audi
   assert.equal(await checks.count(),3);assert.equal(await checks.locator('td[data-verified="true"]').count(),3);
  }
 });
+
+test('RIS 2026 village official code is visible as independently sourced, not printed vote-table code or cross-year boundary',{timeout:120000},async t=>{
+ const proofPath='sources/history-expansion/research/2026-ris-cec-official-village-code-467/evidence.json';
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2026-council-regional/10018.json',import.meta.url),'utf8'));
+ const u=s.units.find(x=>x.id==='2026-11-28:council:10018:01:東區:東門里');assert.equal(u.sourceCode,'10018010005');
+ const p=await pageFor(t,{width:1240,height:850},false);
+ await p.goto(base+'#/history/council/2026/'+encodeURIComponent('新竹市')+'?level=village&villageBallot=regional');
+ await p.waitForFunction(id=>window.HistoryVillages?.getData()?.units?.some(x=>x.id===id&&x.sourceCode==='10018010005'),u.id);
+ await p.selectOption('#villageTownFilter',u.townCode);
+ const map=p.locator('#villageMap path[data-unit="'+u.id+'"]');await map.waitFor();await map.focus();await p.keyboard.press('Enter');
+ const dialog=p.locator('#historyResultDialog[open]');await dialog.waitFor();
+ assert.match(await dialog.innerText(),/同期户政官方村里代码（台湾地区选举事务主管机构辖里核对） 10018010005/);
+ assert.ok(!(await dialog.innerText()).includes('原始统计单元编码 10018010005'));
+ assert.equal(await dialog.getByText('官方编码核验证据 ↗',{exact:true}).getAttribute('href'),proofPath);
+ assert.deepEqual(await p.evaluate(id=>HistoryVillages.getData().units.find(u=>u.id===id).votes,u.id),u.votes);
+ await p.locator('#closeHistoryResult').click();
+ const [event]=await Promise.all([p.waitForEvent('download'),p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click()]);
+ const csv=await readFile(await event.path(),'utf8');assert.ok(csv.includes('10018010005'));assert.ok(csv.includes('同期户政官方村里代码（原票表未列码，已核对台湾地区选举事务主管机构辖里）'));
+ await p.goto(base+'#/history/council/2026/'+encodeURIComponent('新竹市')+'?level=village&villageBallot=regional&villageTown='+encodeURIComponent(u.townCode)+'&villageUnit='+encodeURIComponent(u.id)+'&villageView=trends');
+ await p.getByText('按当届原始编码和名称检索（编码缺失时仅为同名线索）；这不是历史区划同一性证据。历史边界同一性未经核实，不代表可直接比较。',{exact:true}).waitFor();
+ assert.ok((await p.locator('#villageResultsSection').innerText()).includes('待核，不连接'));
+});

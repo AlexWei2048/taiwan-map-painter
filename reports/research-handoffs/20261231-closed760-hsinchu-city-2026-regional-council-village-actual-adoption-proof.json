@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #760 新竹市 2026 regional council whole-station village aggregate actual existing adoption only",
+  "main": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "pr": {
+    "number": 760,
+    "state": "closed",
+    "merged": false,
+    "head": "a65f03bed631537d6dcbffce50ef5e8c81ca8c0d",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-hsinchu-city-regional-council-villages.md",
+        "blob": "bee5abf535d8617ef88122d81f6129567d87b40a",
+        "currentMainBlob": "bee5abf535d8617ef88122d81f6129567d87b40a",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/cec-source-01.tar.gz",
+        "blob": "c0af114356ccf7f4dd4383c454b95fcf540314c6",
+        "currentMainBlob": "c0af114356ccf7f4dd4383c454b95fcf540314c6",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/cec-source-02.tar.gz",
+        "blob": "642803138973a27449f98b96990187f4ad7e88ea",
+        "currentMainBlob": "642803138973a27449f98b96990187f4ad7e88ea",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/cec-source-03.tar.gz",
+        "blob": "af0ddcfa64c1ef4721c9a5ac13c7f4e5dfc3f998",
+        "currentMainBlob": "af0ddcfa64c1ef4721c9a5ac13c7f4e5dfc3f998",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/cec-source-04.tar.gz",
+        "blob": "7566862df1569c289146462668664e2444bfbf4c",
+        "currentMainBlob": "7566862df1569c289146462668664e2444bfbf4c",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/cec-source-05.tar.gz",
+        "blob": "59ec04e2f126e4403dd892fa9e94dcd7758203fa",
+        "currentMainBlob": "59ec04e2f126e4403dd892fa9e94dcd7758203fa",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/crosscheck.json",
+        "blob": "1d2d0ad0bb0aece1285dc6ff0fa655c6b1e682b9",
+        "currentMainBlob": "1d2d0ad0bb0aece1285dc6ff0fa655c6b1e682b9",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/gazette-scope.json",
+        "blob": "074e31def33eb7768d5717c6aa78d3423ec6bf55",
+        "currentMainBlob": "074e31def33eb7768d5717c6aa78d3423ec6bf55",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/gazette.py",
+        "blob": "c0a7a209b2ac13c3c0d4924107d66912491db0ee",
+        "currentMainBlob": "c0a7a209b2ac13c3c0d4924107d66912491db0ee",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/ledger-entry.json",
+        "blob": "8cc97709090c5432c9f39b67afe2336d24b90e8f",
+        "currentMainBlob": "8cc97709090c5432c9f39b67afe2336d24b90e8f",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/queries.py",
+        "blob": "83f3d4846e2ed36ec325cce48210b1bba632adf5",
+        "currentMainBlob": "83f3d4846e2ed36ec325cce48210b1bba632adf5",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/source-manifest.json.gz",
+        "blob": "740464d6ddec53d3d7ad7850844c590301ef54d8",
+        "currentMainBlob": "740464d6ddec53d3d7ad7850844c590301ef54d8",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/station-returns.json.gz",
+        "blob": "f9dbc8d45efa3da1ca040e71626c831058550a87",
+        "currentMainBlob": "f9dbc8d45efa3da1ca040e71626c831058550a87",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/verify.py",
+        "blob": "5ae473a9cb20c86f3c42ad25f8e0251e784daacd",
+        "currentMainBlob": "5ae473a9cb20c86f3c42ad25f8e0251e784daacd",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/village-returns.json.gz",
+        "blob": "79443999e75cffd9cb67bcf2ce97848781c1b056",
+        "currentMainBlob": "79443999e75cffd9cb67bcf2ce97848781c1b056",
+        "equal": true
+      }
+    ],
+    "originalFormalAdoption": {
+      "pr": 872,
+      "mergeSha": "24ae1e1f76b490ecf5cd7ec011cbf798b49b5d9e",
+      "mergedAt": "2026-12-13T12:01:14Z",
+      "commitOnMain": "d6214ce62991921fee1b64c5f5bff05b178d41de",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/872"
+    }
+  },
+  "actualRawReplay": {
+    "n": 760,
+    "manifest": 379,
+    "archived": 374,
+    "external": [
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5fc0610a0639e42f17f64c707d1ce3da6850f061/sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/voter.json",
+        "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7",
+        "role": "pinned scope or reference from PR #759; no mayor returns reused",
+        "path": "voter.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5fc0610a0639e42f17f64c707d1ce3da6850f061/sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/10018_deptLi.json",
+        "sha256": "4a98c4c9bd3394f10305eeb23f88879e835108e661450f8e5ae589981298a3fe",
+        "role": "pinned scope or reference from PR #759; no mayor returns reused",
+        "path": "10018_deptLi.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5fc0610a0639e42f17f64c707d1ce3da6850f061/sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/0110018_deptLiNeighbor.json",
+        "sha256": "6346545cef577d686e24fd72dbc7ee01fb050c43b5d1c4a22edc57f4619117f3",
+        "role": "pinned scope or reference from PR #759; no mayor returns reused",
+        "path": "0110018_deptLiNeighbor.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5fc0610a0639e42f17f64c707d1ce3da6850f061/sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/reference-match.json",
+        "sha256": "fe8507d2f04f1b0a1a9061d364dfc26f0d1554096922235a6e4e9b3af200ebee",
+        "role": "pinned scope or reference from PR #759; no mayor returns reused",
+        "path": "reference-match.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5fc0610a0639e42f17f64c707d1ce3da6850f061/sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/0110018.json",
+        "sha256": "014c9e5e965211efa3c913a2339007f3d11b09cb2baf73c45b2ed465c6194656",
+        "role": "pinned scope or reference from PR #759; no mayor returns reused",
+        "path": "0110018.json"
+      }
+    ],
+    "stations": 359,
+    "stationVotes": 4466,
+    "stationStats": 1436,
+    "villages": 122,
+    "votes": 1413,
+    "stats": 488,
+    "formalBlob": "cdbbae38dee37290f54b80eda13dbc6fd38fdc73",
+    "formalBytes": 494194,
+    "scopeSha": "014c9e5e965211efa3c913a2339007f3d11b09cb2baf73c45b2ed465c6194656",
+    "scopeCount": 359,
+    "formalBoundary": [
+      "missing"
+    ],
+    "districtCounts": {
+      "council:10018:01": 36,
+      "council:10018:02": 17,
+      "council:10018:03": 15,
+      "council:10018:04": 30,
+      "council:10018:05": 24
+    },
+    "gazettes": [
+      {
+        "contest": "council:10018:01",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AC%AC1%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha": "e98660bdc60afc9efc268b7006d616c7433f0cd2ffe03f22d30606a528ab24a5",
+        "villages": 36,
+        "freshExact": true,
+        "printedNamesMatched": true
+      },
+      {
+        "contest": "council:10018:02",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E4%BF%AE%E6%96%B0%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AC%AC2%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha": "76b67fbc4f4bb1151baae0e423950966cbef1709558e06a3ffb52a5bca585ade",
+        "villages": 17,
+        "freshExact": true,
+        "printedNamesMatched": true
+      },
+      {
+        "contest": "council:10018:03",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha": "02a0f7b719e16d42a101a4c925f199a849e52438dbb48f6f56ad3699c6553e10",
+        "villages": 15,
+        "freshExact": true,
+        "printedNamesMatched": true
+      },
+      {
+        "contest": "council:10018:04",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha": "e7251c50ca4a112fd7fa3398b931010e04cfba3c12cc484d06f62dda0883fc85",
+        "villages": 30,
+        "freshExact": true,
+        "printedNamesMatched": true
+      },
+      {
+        "contest": "council:10018:05",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AC%AC5%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha": "0184ace9d27a6c3c2514bf35aa27dbf5ad70cc1d7dab05c8971fd3d79ebbf9bb",
+        "villages": 24,
+        "freshExact": true,
+        "printedNamesMatched": true
+      }
+    ],
+    "candidateVotes": {
+      "council:10018:01:001": 4532,
+      "council:10018:01:002": 4847,
+      "council:10018:01:003": 6188,
+      "council:10018:01:004": 2406,
+      "council:10018:01:005": 2763,
+      "council:10018:01:006": 9755,
+      "council:10018:01:007": 6575,
+      "council:10018:01:008": 3050,
+      "council:10018:01:009": 5404,
+      "council:10018:01:010": 4558,
+      "council:10018:01:011": 6925,
+      "council:10018:01:012": 4057,
+      "council:10018:01:013": 4547,
+      "council:10018:01:014": 3890,
+      "council:10018:01:015": 130,
+      "council:10018:01:016": 1524,
+      "council:10018:01:017": 5034,
+      "council:10018:01:018": 293,
+      "council:10018:01:019": 318,
+      "council:10018:02:001": 4162,
+      "council:10018:02:002": 4392,
+      "council:10018:02:003": 6630,
+      "council:10018:02:004": 4570,
+      "council:10018:02:005": 3143,
+      "council:10018:02:006": 2992,
+      "council:10018:03:001": 5940,
+      "council:10018:03:002": 7157,
+      "council:10018:03:003": 3528,
+      "council:10018:04:001": 5596,
+      "council:10018:04:002": 4439,
+      "council:10018:04:003": 7368,
+      "council:10018:04:004": 2746,
+      "council:10018:04:005": 5838,
+      "council:10018:04:006": 8337,
+      "council:10018:04:007": 5389,
+      "council:10018:04:008": 3997,
+      "council:10018:04:009": 4331,
+      "council:10018:04:010": 3115,
+      "council:10018:04:011": 5217,
+      "council:10018:04:012": 1168,
+      "council:10018:04:013": 3282,
+      "council:10018:05:001": 5873,
+      "council:10018:05:002": 4169,
+      "council:10018:05:003": 8984,
+      "council:10018:05:004": 5044,
+      "council:10018:05:005": 4793,
+      "council:10018:05:006": 4347,
+      "council:10018:05:007": 4233,
+      "council:10018:05:008": 2977
+    },
+    "totalStatistics": {
+      "registered_voters": 359088,
+      "ballots_cast": 224814,
+      "valid_votes": 220553,
+      "invalid_votes": 4261
+    },
+    "allPrFileBlobsUnchanged": 15,
+    "archivedPageHashMatches": 374,
+    "officialStationScopeFreshExact": true,
+    "allWholeStationVoteAndStatCellsExact": true,
+    "wholeVillageAggregationErrors": 0,
+    "formalPath": "assets/village-elections/2026-council-regional/10018.json",
+    "formalCurrentLiveBytesExact": true,
+    "sourceFamily": "CEC official station TD/SD pages and scope JSON; same-family, not three independent sources",
+    "scopeCaveat": "Five official district gazettes including amended district2 exact page1 prints, matching names; not geometric proof."
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/council/2026/%E6%96%B0%E7%AB%B9%E5%B8%82?villageBallot=regional&villageMetric=party&villageBasis=party&villageView=results&level=village&view=map",
+    "observedOnUTC": "2026-12-31",
+    "actualSelectedBallot": "regional",
+    "actualSVGPaths": 122,
+    "tableCandidateRecords": 1413,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "example": "新竹市 · 东区东门里 · 民主进步党 · 170 票 · 50.30%；投票率 71.43%；有效率 97.97%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-regional/10018.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "252141dca1ae848c49090b66",
+      "5bf026da14dd836f4f8ebb28"
+    ],
+    "villageParents": [
+      "village:2026-council-regional:10018:source:2026-mayor:10018:東區",
+      "village:2026-council-regional:10018:source:2026-mayor:10018:北區",
+      "village:2026-council-regional:10018:source:2026-mayor:10018:香山區"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGapCount": 122,
+    "unitGapFields": [
+      "official_village_code"
+    ],
+    "unitGapCountsByParent": {
+      "village:2026-council-regional:10018:source:2026-mayor:10018:東區": 53,
+      "village:2026-council-regional:10018:source:2026-mayor:10018:北區": 45,
+      "village:2026-council-regional:10018:source:2026-mayor:10018:香山區": 24
+    },
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "independent-three-source verification",
+      "station-mapping review closure",
+      "cross-year comparability",
+      "official village/town codes",
+      "other ballots",
+      "whole PR closure",
+      "new vote or reference map"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

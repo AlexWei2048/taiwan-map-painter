@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "scope": "Only existing 2026 Tainan regional council district 7 candidate council:67000:07:008 gender field, not complete PR or election scope",
+  "reviewedAtMain": "cc72fa1a061a5bf173bab0d48e3f0ff5132ff9f4",
+  "originalPR": 802,
+  "originalHead": "bc29966327aa8432eafb869dac477082e07ef486",
+  "researchPR": 799,
+  "researchHead": "21cfcc484fd6b060365515627b8158376d9c42b7",
+  "asOf": "2026-12-31",
+  "candidate": {
+    "id": "council:67000:07:008",
+    "electionDate": "2026-11-28",
+    "office": "council",
+    "ballot": "regional",
+    "county": "台南市",
+    "district": "台南市第7选举区",
+    "ballotNumber": 6,
+    "name": "林乃立",
+    "gender": "女",
+    "votes": 5192,
+    "party": "台湾民众党",
+    "incumbentAtElection": false,
+    "elected": false
+  },
+  "frozenOriginal": {
+    "archivePath": "sources/history-expansion/research/2026-tainan-regional-council-village-returns/reg-archive-03.tar.gz",
+    "archiveBlob": "51c40c35a90fb18cd2d3756a2f40f9eec8e43a9f",
+    "exactOnOriginalPRHeadAndMain": true,
+    "member": "raw/T1_67000070000000000.html",
+    "memberBytes": 8222,
+    "sha256": "49c66f6942d007e140c9da710058a48f2b424e1ffb4382633ef016b4a087f7ec",
+    "parsedOriginalCells": [
+      "6",
+      "林乃立",
+      "女",
+      "5,192",
+      "4.30",
+      "台灣民眾黨"
+    ],
+    "freshCurrentPDF": "Direct legacy eebulletin CEC URL HTTP 404; prior frozen evidence in adjudication records official original PDF hash3641b417ad02dbf2c0274e6c73a3fd1a31171d490ef2ee1d2246469dcec0617c p1 and project upload p97. Not re-fetched or counted as new proof this round.",
+    "NCCU": "not checked this scope",
+    "TaiwanVotes": "not independently verified for gender"
+  },
+  "actualFormal": {
+    "path": "assets/history-2026.json",
+    "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "bytes": 6125170,
+    "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+    "oneCandidacyTwoRows": [
+      "candidacy",
+      "district",
+      "town 永康区"
+    ],
+    "allExact": {
+      "gender": "女",
+      "votes": 5192,
+      "elected": false
+    },
+    "provenance": {
+      "path": "sources/election-2026/results-staging/official-candidate-gender-correction-20261213.json",
+      "count": 1,
+      "researchPR": 799
+    },
+    "priorCorrectionAlreadyApplied": true
+  },
+  "actualLive": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/council/2026?view=map",
+    "fileURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-2026.json?audit=802-20261231",
+    "exactByteIdentical": true,
+    "liveBytes": 6125170,
+    "observedUI": [
+      "岛屿图鉴",
+      "县市议员",
+      "2026",
+      "区域议员",
+      "台南市",
+      "台南市第7选举区",
+      "click actual district map path"
+    ],
+    "dialogTitle": "台南市 · 第7选区 · 2026年 县市议员选举结果",
+    "dialogOpen": true,
+    "rowVisible": true,
+    "cells": [
+      "6",
+      "林乃立",
+      "女",
+      "",
+      "台湾民众党",
+      "5,192",
+      "4.30%",
+      "",
+      "详情号次6性别女选举时现任得票率4.30%"
+    ]
+  },
+  "remaining": {
+    "coreKeys": [
+      "65d4b6a0203cc85f452a7778",
+      "86562cea203eabd24a87debe"
+    ],
+    "villageParent": "village:2026-council-regional:67000:source:2026-mayor:67000:永康區",
+    "villageParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "perUnitGapRecords": 43
+  },
+  "exclusions": [
+    "Do not equate historical PR802 wording 当选 with actual elected field: all three actual rows are false and visible elected cell blank. No new winner adjudication is claimed; candidate gender narrow scope only.",
+    "No new vote, map, candidate, gender, or task credit; source and formal result already applied.",
+    "No whole PR799/802 closure, freeze, boundary, geography, independent village-source/roster/station or source-code verification."
+  ],
+  "increments": {
+    "candidate": 0,
+    "gender": 0,
+    "votes": 0,
+    "statistics": 0,
+    "maps": 0,
+    "taskDelta": 0,
+    "historicalScopeProposed": 1
+  },
+  "closureApproved": false,
+  "freezeApproved": false
+}

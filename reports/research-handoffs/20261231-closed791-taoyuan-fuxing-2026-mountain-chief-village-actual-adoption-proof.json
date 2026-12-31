@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #791 桃园市 2026 indigenous-district-executive whole-station village aggregate adoption retained after precise D1 mountain migration; existing data only",
+  "main": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "pr": {
+    "number": 791,
+    "state": "closed",
+    "merged": false,
+    "head": "19303ed2780c264b71b325ae5839944b920ba097",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-taoyuan-fuxing-district-executive-village-returns.md",
+        "blob": "3b84b5add880278304fe09c6e7df37b893c9e023",
+        "currentMainBlob": "3b84b5add880278304fe09c6e7df37b893c9e023",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/metrics.json",
+        "blob": "03f2d0461cae33d74a1973e646c4b48f7f12cb2a",
+        "currentMainBlob": "03f2d0461cae33d74a1973e646c4b48f7f12cb2a",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+        "blob": "fed8a9c41b99506251babfca1320e4d05e4e4384",
+        "currentMainBlob": "fed8a9c41b99506251babfca1320e4d05e4e4384",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/page-index.json",
+        "blob": "3e8dbfbe0ea5e382221c5d63817efb2b552f4f55",
+        "currentMainBlob": "3e8dbfbe0ea5e382221c5d63817efb2b552f4f55",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/research-record.json",
+        "blob": "ca1adbc6a894d08d82d27f855bf8aa2b7f8fd578",
+        "currentMainBlob": "ca1adbc6a894d08d82d27f855bf8aa2b7f8fd578",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/sources.json",
+        "blob": "246994baa90e3683774f456680fd324228af29ca",
+        "currentMainBlob": "246994baa90e3683774f456680fd324228af29ca",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+        "blob": "54e9d4b611a6ca02c5f74cb428f7325ac2adca57",
+        "currentMainBlob": "54e9d4b611a6ca02c5f74cb428f7325ac2adca57",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/verify.py",
+        "blob": "84857fdfcc7cbbb293eed19cc831f5fe7a525ac0",
+        "currentMainBlob": "84857fdfcc7cbbb293eed19cc831f5fe7a525ac0",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/village-returns.json",
+        "blob": "87ad61e48f2d6040e363ee6998fc44219968d7c7",
+        "currentMainBlob": "87ad61e48f2d6040e363ee6998fc44219968d7c7",
+        "equal": true
+      }
+    ],
+    "originalFormalAdoption": {
+      "pr": 870,
+      "mergeSha": "ab69a86ba149af9d37adab445a0175b1abaab05a",
+      "mergedAt": "2026-12-13T11:39:46Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870"
+    },
+    "mountainMigration": {
+      "pr": 1271,
+      "mergeSha": "9d6de3a8f75986d08f583d36dcad2fa6ea1bd4f6",
+      "mergedAt": "2026-12-22T07:11:12Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/1271"
+    }
+  },
+  "actualRawReplay": {
+    "archivedTDandSDManifestEntries": 13,
+    "archivedTDandSDExactHashMatches": 13,
+    "allPrFileBlobsUnchanged": 9,
+    "stations": 11,
+    "stationVoteCells": 11,
+    "stationStatCells": 44,
+    "stationScopeOriginalFresh": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/68000/0168000.json",
+      "sha256": "a3725ae70422813f3443323fd7b37408fb96286414d8943f0561363a094d04a4",
+      "exactOriginalHash": true,
+      "wholeStationsMatched": 11
+    },
+    "priorScopeSnapshotFresh": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/2e35bff773f4b7a9869d21b3289903b6884fc49c/sources/history-expansion/research/2026-taoyuan-mayor-village-returns/station-statistics.json.gz",
+      "sha256": "9c079a67100fcaf1d242b9ee5a380f3a688e7a3487128d63f1cd893add9fb511",
+      "exactOriginalHash": true
+    },
+    "officialOperationsGuideFresh": {
+      "url": "https://web.cec.gov.tw/api/file/591d12b3-cf91-4c6e-8fed-2273bc6f24ad.pdf",
+      "sha256": "b6af8680b5b17b80cb6bc1f979412b115931eb973fdfe27d3b35179e355db31a",
+      "exactOriginalHash": true,
+      "page34Policy": "ordinary district chief ballot retains general-elector station; relocated council elector scope is not this ballot"
+    },
+    "wholeVillageAggregationErrors": 0,
+    "regionalPrior": {
+      "path": "assets/village-elections/2026-township-regional/68000.json",
+      "blob": "ed9683b6c8d907a5e673cbc61b2d6c44821ec132",
+      "bytes": 22405,
+      "actualStationIdsAndVoteStatsEqual": true,
+      "archivedAfterMigration": true
+    },
+    "currentMountain": {
+      "path": "assets/village-elections/2026-township-mountain/68000.json",
+      "blob": "d03970cc4651ff4ffea5d02d0095daa96cec3a83",
+      "bytes": 11489,
+      "ballot": "mountain",
+      "candidateVoteCells": 10,
+      "statistics": 40,
+      "officialCodes": 10,
+      "allExactPriorValues": true,
+      "allFreshD1DirectValuesExact": true,
+      "directOriginals": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/68_000_00_000_0000.json",
+          "sha256": "c5004488c6f90d3a5c809ce15548fa8270c263cf4d06ec5ea4cad085900a94c8",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/68_000_00_000_0000.json",
+          "sha256": "0986ed643f1387b0beaeb7b45b27c458bb37a6eadf936cff592c760db2c3573a",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        }
+      ],
+      "provenanceRetained": true,
+      "stationMetadataRetainedOnlyInPriorRegionalArchive": true,
+      "boundaryStatus": "missing"
+    },
+    "countyScopeVotes": {
+      "township:68000:68000130:001": 6571
+    },
+    "countyScopeStats": {
+      "registered_voters": 10505,
+      "ballots_cast": 7144,
+      "valid_votes": 6571,
+      "invalid_votes": 573
+    },
+    "notes": "Current formal mountain D1 uses official direct aggregate village rows and official village codes, not old regional shard station metadata. Original study station results remain in old archive. All same contest/name/candidate/count/stat values exact across original station aggregation and current mountain source; does not certify independent-three-source or exact boundaries."
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/township/2026/%E6%A1%83%E5%9B%AD%E5%B8%82?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSelectedBallot": "mountain",
+    "actualSVGPaths": 10,
+    "tableCandidateRecords": 10,
+    "mapDisclaimer": "历史参考边界 2026-11-26（山地少数民族区长历史参考） · 非投票日法定边界",
+    "example": "桃园市 · 复兴区三民里 · 苏佐玺 · 1,385 票 · 100.00%；投票率 70.97%；有效率 91.36%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-township-mountain/68000.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [],
+    "villageParents": [
+      "village:2026-township-mountain:68000:68000130"
+    ],
+    "parentFields": [
+      "cross_year_comparability",
+      "election_date_boundary",
+      "election_date_roster",
+      "historical_divisions",
+      "independent_source_review",
+      "station_mapping_review"
+    ],
+    "unitGapCount": 0,
+    "unitGapFields": [],
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "independent-three-source verification",
+      "station-mapping review closure",
+      "cross-year comparability",
+      "all other elections",
+      "whole PR closure",
+      "new official code or vote count"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

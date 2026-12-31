@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact archived source bytes for the two independently verified 2026 village identities, supplementary to existing evidence.json 49786a40a0a8bd7532cd10cec24658ac7ba6e677. Never globally substitute U+FFFA8 or infer election-day geometry.",
+  "acquiredUtc": "2026-12-31T05:12:44Z",
+  "files": [
+    {
+      "path": "cdc-village-code.json.gz",
+      "url": "https://build.fhir.org/ig/fhir-nidrs/nidrs/branches/main/CodeSystem-cdc-village-code.json",
+      "httpStatus": 200,
+      "responseDate": "2026-12-31T05:12:44Z",
+      "originalBytes": 3907891,
+      "originalSHA256": "2808e40862783128a3a362b9ae73a3b7aeacd196f93d0bf1a11c308ec7b79510",
+      "storage": "gzip-compress with mtime=0; gunzip restores exact original bytes",
+      "archiveBytes": 213040,
+      "archiveSHA256": "3a0337d50a373dee7cefeb4de3250ece9f8ce9dba372ba16afa984b2c56fec15",
+      "gitBlob": "5ca910c8a475e01789b261df01d2387a53847114",
+      "format": "FHIR CodeSystem",
+      "canonical": "https://cdc.gov.tw/nidrs/CodeSystem/cdc-village-code",
+      "version": "0.1.0",
+      "publisher": "衛福部疾病管制署",
+      "date": "2026-10-01",
+      "status": "active",
+      "rowCount": 7811,
+      "uniqueCodeCount": 7811,
+      "exactConcepts": [
+        {
+          "code": "10008040005",
+          "display": "硘磘里",
+          "county": "南投縣",
+          "town": "竹山鎮"
+        },
+        {
+          "code": "10020020018",
+          "display": "磚磘里",
+          "county": "嘉義市",
+          "town": "西　區"
+        }
+      ]
+    },
+    {
+      "path": "MapingTables.zip",
+      "url": "https://www.cns11643.gov.tw/opendata/MapingTables.zip",
+      "httpStatus": 200,
+      "responseDate": "2026-12-31T05:12:39Z",
+      "originalBytes": 809868,
+      "originalSHA256": "4502fcf7b433d679dee51127298929543ec7f4aa99be93cd219df1552bc3d2bf",
+      "storage": "unchanged original zip",
+      "archiveBytes": 809868,
+      "archiveSHA256": "4502fcf7b433d679dee51127298929543ec7f4aa99be93cd219df1552bc3d2bf",
+      "gitBlob": "ca8d1997d02e5b65eb2de4e4d1dd425e03ff608e",
+      "members": [
+        {
+          "path": "Unicode/CNS2UNICODE_Unicode 15.txt",
+          "sha256": "baf46bb1606872b59ad90e580e0d729d250a1bc3ff3c9f9d47ef8b7e89e73893",
+          "lineNumber": 18262,
+          "line": "15-5067\tFFFA8"
+        },
+        {
+          "path": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+          "sha256": "34fbe0e494a803680440c5cfd19d0ddf92da6766470e9439a4ef311cb502e595",
+          "lineNumber": 20142,
+          "line": "3-6574\t78D8"
+        }
+      ]
+    }
+  ],
+  "verify": "Check Git blob and archive SHA256, gunzip CDC and check prior SHA256 and exact metadata plus 7,811 unique code rows and exact two concepts, unzip CNS and check exact member SHA256 and line. Both re-downloaded original bytes exactly matched prior SHA256; Git blob SHAs computed locally over original stored bytes and matched tool response. CNS indicates distinct code points—not global equivalence. Identity is supported per parent county/town and date by RIS 11509/10/11, NLSC original XML, dated CDC source, and per-ballot CEC station/official votes."
+}

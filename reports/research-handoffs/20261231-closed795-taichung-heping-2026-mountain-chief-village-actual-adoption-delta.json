@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #795 台中市 2026 indigenous-district-executive whole-station village aggregate adoption retained after precise D1 mountain migration; existing data only",
+  "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "proofPath": "reports/research-handoffs/20261231-closed795-taichung-heping-2026-mountain-chief-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 795,
+      "head": "59f25962f85fcd9e742851956ed2928cbdccd75c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-795-taichung-heping2026-mountain-chief-narrow-adoption",
+      "reviewedAtMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:township:mountain:2026:台中市"
+      ],
+      "remaining": [
+        "3d47164a388708af0816a9bb",
+        "40bf59d12c223a38a3fc3e7d",
+        "village:2026-township-mountain:66000:66000290"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-mountain/66000.json",
+          "blob": "28b7e452ff084101b9956a73ec9e4d9a245bd88c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/66000.json",
+          "blob": "aa6dd9390f29671c3f2e23b701dd6f54a38ee65b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6fb424e3537c8fd70508380f08a92b6b1f7721f9",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "e76f9edb007750f57c0450764d8c0ecbc26cac46",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "2de3985c03be4edb5d30782d88963e19a11f3f68",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "bd005781e3dd2fc0c8edefe6671bdddcc6dc30f4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-taichung-heping-district-executive-village-returns.md",
+          "blob": "901fa48e3c867afa715b2c0e595585e5e9b5b75c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed795-taichung-heping-2026-mountain-chief-village-actual-adoption-proof.json",
+          "blob": "794f6ca90eea69473f20ea759b8ad482a1b75317",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "e9dbb05eb39fd8d0c906594968ca0481452a8b0d",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/metrics.json",
+          "blob": "f9286ca9f7a108ecad1d2e708cb798e888b76b01",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/page-index.json",
+          "blob": "004a6bc5ca388e565fac015e08a59822e69914af",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/research-record.json",
+          "blob": "50fb338a147cacd6066f1f83966dce6f64229577",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/returns-originals.tar.gz",
+          "blob": "ab7bd67f0ad9018ce8f50a6373cc9eec0373c34e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/sources.json",
+          "blob": "672f8ae19ca7ac945971778c273662f85c31f574",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/station-returns.json",
+          "blob": "ae9a44ec0c78181ce7443345e89b05f2f1c9f44e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/verify.py",
+          "blob": "cef80fe64f2023c86e81f0f9ed69285bf23b5e46",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/village-returns.json",
+          "blob": "5715175797ce97c560d16f19709ce43c28d726b7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taichung-mayor-village-returns/station-statistics.json.gz",
+          "blob": "18c3d69e0b4dff860aef9e1ed01b32596c41ffd0",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed795-taichung-heping-2026-mountain-chief-village-actual-adoption-proof.json",
+        "scope": "8 previously published whole-station village rolls, 40 candidate votes, 32 statistics, 8 actual mountain reference map paths; migrated #1271 to D1 mountain, exact underlying values and new official code already in current source, prior metadata archived. All 17 raw original station TC equivalents TD/SD exact. Current mountain direct CEC votes/profiles and actual UI independently verified.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 8,
+          "candidateVotes": 40,
+          "statistics": 32,
+          "referenceMapPaths": 8,
+          "originalStations": 17
+        },
+        "actualExistingFields": 72,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 3,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No newly introduced votes/statistics/maps/official codes or task reduction. 1 mountain parent tasks with six fields and 2 county core verification keys remain; official village code gaps already zero. Current actual runtime uses mountain D1, not archived regional station metadata. No independent-three-source or legal geometry claim. No closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ]
+}

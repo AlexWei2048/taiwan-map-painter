@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #795 台中市 2026 indigenous-district-executive whole-station village aggregate adoption retained after precise D1 mountain migration; existing data only",
+  "main": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "pr": {
+    "number": 795,
+    "state": "closed",
+    "merged": false,
+    "head": "59f25962f85fcd9e742851956ed2928cbdccd75c",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-taichung-heping-district-executive-village-returns.md",
+        "blob": "901fa48e3c867afa715b2c0e595585e5e9b5b75c",
+        "currentMainBlob": "901fa48e3c867afa715b2c0e595585e5e9b5b75c",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/metrics.json",
+        "blob": "f9286ca9f7a108ecad1d2e708cb798e888b76b01",
+        "currentMainBlob": "f9286ca9f7a108ecad1d2e708cb798e888b76b01",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/page-index.json",
+        "blob": "004a6bc5ca388e565fac015e08a59822e69914af",
+        "currentMainBlob": "004a6bc5ca388e565fac015e08a59822e69914af",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/research-record.json",
+        "blob": "50fb338a147cacd6066f1f83966dce6f64229577",
+        "currentMainBlob": "50fb338a147cacd6066f1f83966dce6f64229577",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/returns-originals.tar.gz",
+        "blob": "ab7bd67f0ad9018ce8f50a6373cc9eec0373c34e",
+        "currentMainBlob": "ab7bd67f0ad9018ce8f50a6373cc9eec0373c34e",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/sources.json",
+        "blob": "672f8ae19ca7ac945971778c273662f85c31f574",
+        "currentMainBlob": "672f8ae19ca7ac945971778c273662f85c31f574",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/station-returns.json",
+        "blob": "ae9a44ec0c78181ce7443345e89b05f2f1c9f44e",
+        "currentMainBlob": "ae9a44ec0c78181ce7443345e89b05f2f1c9f44e",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/verify.py",
+        "blob": "cef80fe64f2023c86e81f0f9ed69285bf23b5e46",
+        "currentMainBlob": "cef80fe64f2023c86e81f0f9ed69285bf23b5e46",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/village-returns.json",
+        "blob": "5715175797ce97c560d16f19709ce43c28d726b7",
+        "currentMainBlob": "5715175797ce97c560d16f19709ce43c28d726b7",
+        "equal": true
+      }
+    ],
+    "originalFormalAdoption": {
+      "pr": 870,
+      "mergeSha": "ab69a86ba149af9d37adab445a0175b1abaab05a",
+      "mergedAt": "2026-12-13T11:39:46Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870"
+    },
+    "mountainMigration": {
+      "pr": 1271,
+      "mergeSha": "9d6de3a8f75986d08f583d36dcad2fa6ea1bd4f6",
+      "mergedAt": "2026-12-22T07:11:12Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/1271"
+    }
+  },
+  "actualRawReplay": {
+    "archivedTDandSDManifestEntries": 19,
+    "archivedTDandSDExactHashMatches": 19,
+    "allPrFileBlobsUnchanged": 9,
+    "stations": 17,
+    "stationVoteCells": 85,
+    "stationStatCells": 68,
+    "stationScopeOriginalFresh": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/66000/0166000.json",
+      "sha256": "489af9bcb5ef5177dc520fbe2c741120347467ff6b6ce546c77964849d80defd",
+      "exactOriginalHash": true,
+      "wholeStationsMatched": 17
+    },
+    "priorScopeSnapshotFresh": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/56e1cf9359392aa193887f9d0a3585b37dd555ca/sources/history-expansion/research/2026-taichung-mayor-village-returns/station-statistics.json.gz",
+      "sha256": "391083af424f3734040788ee9a264d752ef59a0aa4d3589776d3f8d14286cccf",
+      "exactOriginalHash": true
+    },
+    "officialOperationsGuideFresh": {
+      "url": "https://web.cec.gov.tw/api/file/591d12b3-cf91-4c6e-8fed-2273bc6f24ad.pdf",
+      "sha256": "b6af8680b5b17b80cb6bc1f979412b115931eb973fdfe27d3b35179e355db31a",
+      "exactOriginalHash": true,
+      "page34Policy": "ordinary district chief ballot retains general-elector station; relocated council elector scope is not this ballot"
+    },
+    "wholeVillageAggregationErrors": 0,
+    "regionalPrior": {
+      "path": "assets/village-elections/2026-township-regional/66000.json",
+      "blob": "aa6dd9390f29671c3f2e23b701dd6f54a38ee65b",
+      "bytes": 30183,
+      "actualStationIdsAndVoteStatsEqual": true,
+      "archivedAfterMigration": true
+    },
+    "currentMountain": {
+      "path": "assets/village-elections/2026-township-mountain/66000.json",
+      "blob": "28b7e452ff084101b9956a73ec9e4d9a245bd88c",
+      "bytes": 11978,
+      "ballot": "mountain",
+      "candidateVoteCells": 40,
+      "statistics": 32,
+      "officialCodes": 8,
+      "allExactPriorValues": true,
+      "allFreshD1DirectValuesExact": true,
+      "directOriginals": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/66_000_00_000_0000.json",
+          "sha256": "fe7459a4cd3958cff2e3fa96c9a6b1ac9e9812c386e54f128cae52e97c749fda",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/66_000_00_000_0000.json",
+          "sha256": "b4d69107634f8e5f1203e34a590e1c392e3a712993703593f1834c3cc0c8bcb5",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        }
+      ],
+      "provenanceRetained": true,
+      "stationMetadataRetainedOnlyInPriorRegionalArchive": true,
+      "boundaryStatus": "missing"
+    },
+    "countyScopeVotes": {
+      "township:66000:66000290:001": 930,
+      "township:66000:66000290:002": 2931,
+      "township:66000:66000290:003": 346,
+      "township:66000:66000290:004": 2013,
+      "township:66000:66000290:006": 59
+    },
+    "countyScopeStats": {
+      "registered_voters": 8955,
+      "ballots_cast": 6463,
+      "valid_votes": 6279,
+      "invalid_votes": 184
+    },
+    "notes": "Current formal mountain D1 uses official direct aggregate village rows and official village codes, not old regional shard station metadata. Original study station results remain in old archive. All same contest/name/candidate/count/stat values exact across original station aggregation and current mountain source; does not certify independent-three-source or exact boundaries."
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/township/2026/%E5%8F%B0%E4%B8%AD%E5%B8%82?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSelectedBallot": "mountain",
+    "actualSVGPaths": 8,
+    "tableCandidateRecords": 40,
+    "mapDisclaimer": "历史参考边界 2026-11-26（山地少数民族区长历史参考） · 非投票日法定边界",
+    "example": "台中市 · 和平区南势里 · 无党籍 · 1,346 票 · 100.00%；投票率 76.41%；有效率 95.73%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-township-mountain/66000.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "3d47164a388708af0816a9bb",
+      "40bf59d12c223a38a3fc3e7d"
+    ],
+    "villageParents": [
+      "village:2026-township-mountain:66000:66000290"
+    ],
+    "parentFields": [
+      "cross_year_comparability",
+      "election_date_boundary",
+      "election_date_roster",
+      "historical_divisions",
+      "independent_source_review",
+      "station_mapping_review"
+    ],
+    "unitGapCount": 0,
+    "unitGapFields": [],
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "independent-three-source verification",
+      "station-mapping review closure",
+      "cross-year comparability",
+      "all other elections",
+      "whole PR closure",
+      "new official code or vote count"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

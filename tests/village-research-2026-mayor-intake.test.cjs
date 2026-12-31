@@ -3,6 +3,22 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const C=require('../history-village-core.js'),{reconcile}=require('../scripts/village-reconciliation.cjs');
 const root=path.resolve(__dirname,'..'),read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8')),gz=f=>JSON.parse(zlib.gunzipSync(fs.readFileSync(path.join(root,f))).toString('utf8'));
 const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+const crypto=require('node:crypto'),risProofPath='sources/history-expansion/research/2026-ris-cec-mayor-official-village-code-467/evidence.json',risProof=read(risProofPath);
+function originalUnprintedCode(shard){
+ const proof=risProof.countyScopes[shard.countyCode],old=structuredClone(shard);
+ assert.ok(proof);assert.equal(proof.rows.length,shard.units.length);
+ for(const [i,u] of shard.units.entries()){
+  const r=proof.rows.find(r=>r.id===u.id);assert.ok(r,u.id);
+  assert.equal(u.sourceCode,r.code);assert.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');
+  assert.deepEqual(u.sourceCodeEvidence,{kind:'official_ris_cec_election_period',proofFile:risProofPath,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'});
+  assert.deepEqual([u.countyOfficial,u.townOfficial,u.nameOfficial,u.cecTownId,u.cecVillageId,u.referenceMapId,u.stationIds],[r.county,r.town,r.village,r.cecTownId,r.cecVillageId,r.referenceMapId,r.stationIds]);
+  old.units[i].sourceCode=null;old.units[i].sourceCodeStatus='not_in_source_pending';delete old.units[i].sourceCodeEvidence;
+ }
+ const bytes=Buffer.from(JSON.stringify(old)+'\n'),git=crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');
+ assert.equal(git,{'10018':'9748061dd49a09309b2e695a50247a4575bb313c','10020':'888ae4e6fa61ae05567356cc00e7086c25bed7a4'}[shard.countyCode]);
+ return old;
+}
+
 const batches=[
  ['68000','2026-taoyuan-mayor-village-returns',529,1479,1058,84,false],
  ['10020','2026-chiayi-city-mayor-village-returns',84,221,420,27,true],
@@ -14,6 +30,7 @@ for(const [co,folder,count,stations,cells,checks,hasStationVotes] of batches)tes
  const station=new Map(stationRows.map(r=>[r.station,r])),source=new Map(original.map(r=>[r.town+'|'+r.village,r])),used=new Set();
  assert.equal(station.size,stations);assert.equal(stationRows.length,stations);assert.equal(source.size,count);assert.equal(shard.units.length,count);
  assert.deepEqual(C.validate(shard),[]);
+ const prior=['10018','10020'].includes(co)?originalUnprintedCode(shard):shard;
  const official=new Map();
  if(hasStationVotes)for(const d of read(dir+'01'+co+'.json').depts)for(const v of d.lis)for(const z of v.tboxs){
   assert.ok(!official.has(z.tboxNo));official.set(z.tboxNo,[d.deptCode,v.liCode,v.liName,z.ScopeLiName]);
@@ -35,7 +52,7 @@ for(const [co,folder,count,stations,cells,checks,hasStationVotes] of batches)tes
   });
   for(const k of fields)assert.equal(rows.reduce((a,r)=>a+r.statistics[k],0),u.statistics[k],u.id+' '+k);
   if(hasStationVotes)for(const [id,n] of u.votes)assert.equal(rows.reduce((a,r)=>a+r.candidateVotes[id],0),n,u.id+' '+id);
-  assert.equal(u.sourceCode,null);assert.equal(u.boundaryStatus,'missing');assert.equal(u.comparability,'unverified');
+  const priorUnit=prior.units.find(x=>x.id===u.id);assert.equal(priorUnit.sourceCode,null);assert.equal(priorUnit.sourceCodeStatus,'not_in_source_pending');if(co==='68000')assert.equal(u.sourceCodeEvidence,undefined);assert.equal(u.boundaryStatus,'missing');assert.equal(u.comparability,'unverified');
  }
  assert.equal(used.size,stations);assert.equal(shard.units.reduce((a,u)=>a+u.votes.length,0),cells);
  const result=reconcile(shard);assert.deepEqual(result.issues,[]);assert.equal(result.checks,checks);

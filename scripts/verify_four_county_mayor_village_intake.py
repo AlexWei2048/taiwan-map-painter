@@ -89,6 +89,56 @@ def scope_ods(archive,manifest):
             require(station not in out,'duplicate ODS station',station)
             out[station]=(town,a[3],a[4],sn,i)
     return out
+# An independently sourced RIS code does not retroactively become a code printed in the original
+# CEC vote table. Only these two specifically accepted mayor shards may be projected back to
+# their exact, immutable original JSON; all other counties still require sourceCode is None.
+def git_blob(b):
+    return hashlib.sha1(b'blob '+str(len(b)).encode('ascii')+b'\0'+b).hexdigest()
+def original_unprinted_mayor_codes(shard, code):
+    accepted={
+        '10007': ('sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json','f22c4a61cebfb26957def7e8469eada197c2f7b7','1abe6048813c8d09ac03fd4d6353d1fdfb07cfaf'),
+        '10008': ('sources/history-expansion/research/2026-ris-cec-mayor-official-village-code-467/evidence.json','93be2d70c4e2e79426cb2f456ddc8a348d9c9bd7','f0ceaa110662f3bd3061974bc1c4ab3410075b7a'),
+    }
+    if code not in accepted:
+        return shard
+    from copy import deepcopy
+    path,proof_blob,old_blob=accepted[code]
+    raw=(ROOT/path).read_bytes()
+    require(git_blob(raw)==proof_blob,'fixed separate RIS proof',code)
+    proof=json.loads(raw)
+    if code=='10007':
+        record=next(x for x in proof['shards'] if x['office']=='mayor')
+        require(record['path']=='assets/village-elections/2026-mayor-regional/10007.json' and not record['remainingHold'],'accepted scope',code)
+        rows=record['good']+record['resolvedAliases']
+        dept_key,li_key='cecDept','cecLi'
+    else:
+        record=proof['countyScopes'][code]
+        rows=record['rows']
+        dept_key,li_key='cecTownId','cecVillageId'
+    require(record['oldBlob']==old_blob,'fixed original shard',code)
+    by_id={r['id']:r for r in rows}
+    require(len(by_id)==len(rows)==len(shard['units']) and len({r['code'] for r in rows})==len(rows),'exact accepted unit set',code)
+    original=deepcopy(shard)
+    for actual,prior in zip(shard['units'],original['units']):
+        r=by_id.get(actual['id'])
+        require(r is not None,'unproved unit',actual['id'])
+        expected_code=r['code']
+        require(len(expected_code)==11 and expected_code.isascii() and expected_code.isdigit() and
+                expected_code==code+r[dept_key]+r[li_key] and actual['sourceCode']==expected_code and
+                actual['sourceCodeStatus']=='official_ris_election_period_corroborated' and
+                actual['sourceCodeEvidence']==dict(kind='official_ris_cec_election_period',proofFile=path,risMonths=['11509','11510','11511'],electionDate='2026-11-28'),
+                'external official code provenance',code,actual['id'])
+        require(actual['unitType']=='village' and actual['countyCode']==code and
+                (actual['countyOfficial'],actual['townOfficial'],actual['nameOfficial'],actual['cecTownId'],actual['cecVillageId'],
+                 actual['referenceMapId'],actual['stationIds'])==
+                (r['county'],r['town'],r['village'],r[dept_key],r[li_key],expected_code,r['stationIds']),
+                'exact official code identity',code,actual['id'])
+        prior['sourceCode']=None
+        prior['sourceCodeStatus']='not_in_source_pending'
+        del prior['sourceCodeEvidence']
+    restored=(json.dumps(original,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf-8')
+    require(git_blob(restored)==old_blob,'original CEC shard byte identity after removing only external code evidence',code)
+    return original
 def replay(spec, main):
     pr,code,name,official,expected_v,expected_s,expected_checks=spec
     folder=ROOT/'sources/history-expansion/research'/name
@@ -96,7 +146,7 @@ def replay(spec, main):
     archive=archive_members(folder)
     station_rows=read(folder/'station-returns.json.gz')
     village_rows=read(folder/'village-returns.json.gz')
-    shard=read(ROOT/'assets/village-elections/2026-mayor-regional'/f'{code}.json')
+    shard=original_unprinted_mayor_codes(read(ROOT/'assets/village-elections/2026-mayor-regional'/f'{code}.json'),code)
     roster={str(c['number']):c['id'] for c in shard['candidates']}
     require(len(roster)==len(shard['candidates']),'roster')
     cid='mayor:'+code

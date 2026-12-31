@@ -282,3 +282,13 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 ### 2026 宜兰县原住民议员：六组原印统计（#820）
 
 [验收清单](../assets/village-precincts/2026-council-reporting-extension-820-yilan.json)及完整[平地](../assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json)、[山地](../assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json)下载保留已上线的 255 组，另补冬山、三星、礁溪 6 个原印标签组、24 项统计。7 所的 18 张有效票只用于对账，三组跨村合报不拆。县选委会用印设置表物理第 11、15、19 页，与当届网上相同票种的逐所资料相互印证；同属选务来源，不冒充独立三源。其余 29 个原印零独立隔离；不新增村里配票、法定对应或历史边界。
+
+### 2026 同期户政村里官方代码补证（编码与原票分开）
+
+2026-11-28 新竹市区域议员122、嘉义市区域议员83、南投县乡镇市区长262个原始村里单元，按115年9月户政村里代码表、10月和11月户政官方API以及当届中选会辖里／投开票所名册逐项核对11位官方代码。原票表未印这些代码，`sourceCodeStatus=official_ris_election_period_corroborated` 明确为外部同期核证；原CEC短码、原票、投开票所与地图参考身份保留，未核实的嘉义市西区磚磘里及南投县竹山镇硘磘里继续为空。该编码核证不证明选举日法定边界或跨年同一性，不改变乡镇官方编码缺口、候选人、名册、统计票或其它审计状态。证据及原件指纹见 `sources/history-expansion/research/2026-ris-cec-official-village-code-467/evidence.json`。
+
+首次直接同字核证的467项及两项字型待核记录原样保留；后续另按国土测绘中心同父区唯一代码、官方CDC码表、当届中选会原站名册及独立票表逐项互证，仅对嘉义西区磚磘里（10020020018）和南投竹山硘磘里（10008040005）补入同期官方码。三区域票种共469个村里已补官方编码，不作全局私用区字形替换，不作法定边界认定或跨年同一性认证。独立证据见 `sources/history-expansion/research/2026-ris-cec-two-pua-village-code/regional-ballot-evidence.json`。
+
+同一原证范围另独立核对新竹市122、嘉义市84、南投县263个县市长原始村里单元，包括新增两项官方异体字村里码的逐票种证据。县市长专项原始选举证据：`sources/history-expansion/research/2026-ris-cec-mayor-official-village-code-467/evidence.json`。合计6分片938项官方代码核证，所有既有票数、统计、地图参考关系、当届法定边界及跨年同一性不变。
+
+另在彰化县2026县长、区域议员、乡镇市区长三个票种逐票种核对同一行政村里591个原始统计单元，共1773项同期官方村里代码；每票种1087个投开票所证据独立核对，原票及四项统计、原短码、地图参考关系、官方乡镇代码、当届法定边界及跨年同一性不改。独立原档与证据：`sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json`。前六分片938项与彰化新增三分片1773项共2711项，不作为新增地图、候选票或边界证明。
