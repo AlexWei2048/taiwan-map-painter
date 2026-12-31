@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "number": 787,
+  "head": "2e35bff773f4b7a9869d21b3289903b6884fc49c",
+  "reviewId": "20261231-closed787-taoyuan-2026-mayor-existing-adoption",
+  "reviewedAtMain": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20261231-closed787-taoyuan-2026-mayor-existing-adoption-proof.json",
+  "taskKeys": [
+    "village-scope:mayor:2026:桃园市"
+  ],
+  "remaining": [
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+  ],
+  "retainedTaskKeys": [
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingFormalUnits": 529,
+    "existingFormalVoteCells": 1058,
+    "existingFormalStatisticsFields": 2116,
+    "existingReferenceUnits": 529,
+    "actualOriginalRows": 1479,
+    "actualOriginalVoteCells": 0,
+    "existingOfficialWinners": 1,
+    "newFormalAdoption": 0,
+    "releasePending": true,
+    "currentOfficialVillageCodeFields": 529
+  },
+  "exclusions": [
+    "Actual existing #787 ordinary Taoyuan mayor vote and statistical adoption, no precinct-level candidate votes asserted.",
+    "The CEC primary voters/candidate reports and same-origin TaiwanVotes village results do not establish independent three-source verification. All 529 official village codes still null despite reference IDs; no code or exact historical boundary inference.",
+    "67 raw neighborhood differences remain, four non-identical general neighborhood notices retained. No new data, maps, task reduction, closure or freeze."
+  ]
+}

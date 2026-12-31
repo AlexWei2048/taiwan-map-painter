@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "number": 781,
+  "head": "a768e05c9cdd4d54a7bc40108e5e1fc3987d32c1",
+  "reviewedAtMain": "3ed8808461bbcf1107b75c035469c8ea4d54f969",
+  "actualPublishedMain": "3ed8808461bbcf1107b75c035469c8ea4d54f969",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/781",
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-changhua-regional-council-village-returns.md",
+      "head": "a4d2311c8fe075422b66c5621090382ea501de0e",
+      "main": "a4d2311c8fe075422b66c5621090382ea501de0e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-00.tar.gz",
+      "head": "1b52166c4e8133ba6bc70c75092f6bcb77b505fa",
+      "main": "1b52166c4e8133ba6bc70c75092f6bcb77b505fa"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-01.tar.gz",
+      "head": "4fcfb7ebae3141bd5f3dd02d0238e9a83892dea7",
+      "main": "4fcfb7ebae3141bd5f3dd02d0238e9a83892dea7"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-02.tar.gz",
+      "head": "2c372b4b928665715eb174d27c420aa835c3a68c",
+      "main": "2c372b4b928665715eb174d27c420aa835c3a68c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-03.tar.gz",
+      "head": "f87a049b084bced0df9f74283111f5bf3e239ea8",
+      "main": "f87a049b084bced0df9f74283111f5bf3e239ea8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-04.tar.gz",
+      "head": "97b9f67ebf83dd11ee1c84a21b4835f83e4b3f39",
+      "main": "97b9f67ebf83dd11ee1c84a21b4835f83e4b3f39"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/bundle-05.tar.gz",
+      "head": "d958f0eac10082d8db24b0f5b13817be355c88e0",
+      "main": "d958f0eac10082d8db24b0f5b13817be355c88e0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/district-reconciliation.json.gz",
+      "head": "27535f7bca14cbea5f624ca96984ac44238e8ffd",
+      "main": "27535f7bca14cbea5f624ca96984ac44238e8ffd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/html-files.txt",
+      "head": "7c377a8925a1143552bf6dc9081c45e4495b062b",
+      "main": "7c377a8925a1143552bf6dc9081c45e4495b062b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/layout.py",
+      "head": "96f2ab1d99b5bae29497de6c47e8371045427748",
+      "main": "96f2ab1d99b5bae29497de6c47e8371045427748"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/metrics.json",
+      "head": "28272b0ea5ee4849e9a9adbb4813e516676ff3c5",
+      "main": "28272b0ea5ee4849e9a9adbb4813e516676ff3c5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/page-index.json.gz",
+      "head": "8775dd2f991101509b69b6cbd5c35dd88a69940d",
+      "main": "8775dd2f991101509b69b6cbd5c35dd88a69940d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/research-record.json",
+      "head": "42a290bed93c2e2226690eb37251c2b719eea67a",
+      "main": "42a290bed93c2e2226690eb37251c2b719eea67a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/sources-ch.json",
+      "head": "df3111fbf3a8563f9ac601289fb9c5d114401dca",
+      "main": "df3111fbf3a8563f9ac601289fb9c5d114401dca"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/station-statistics.json.gz",
+      "head": "f49563ed03aaab863734b1f2ce38ef5c7bf923ae",
+      "main": "f49563ed03aaab863734b1f2ce38ef5c7bf923ae"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/taiwanvotes-csv.tar.gz",
+      "head": "daffa53ef91431ad755dda984b5b365b016ed513",
+      "main": "daffa53ef91431ad755dda984b5b365b016ed513"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/verify-village.py",
+      "head": "d22cd368adcbe492054769f6925a920217e1a8c1",
+      "main": "d22cd368adcbe492054769f6925a920217e1a8c1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-changhua-regional-council-village-returns/village-returns.json.gz",
+      "head": "f27cade1004f0a3e042f636f0d23cbc6bcbee994",
+      "main": "f27cade1004f0a3e042f636f0d23cbc6bcbee994"
+    }
+  ],
+  "allEighteenOriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "command": "python verify-village.py",
+    "historicalInputsFixedBySourcesCh": true,
+    "allFiveGeneratedOutputBytesExact": true,
+    "districts": 8,
+    "towns": 26,
+    "candidates": 76,
+    "precincts": 1087,
+    "precinctVoteCells": 0,
+    "precinctStatsCells": 4348,
+    "villages": 591,
+    "villageVoteCells": 5872,
+    "villageStatsCells": 2364,
+    "mainFieldAgreements": 521,
+    "certifiedWinners": 53,
+    "precinctDenominatorDifferencesVsMagistrate": 934,
+    "countyRegionalStatistics": [
+      1007919,
+      664898,
+      648568,
+      16330
+    ],
+    "legalNoticeFresh": {
+      "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+      "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+      "pages": [
+        8,
+        9
+      ]
+    },
+    "signedWinnerNoticeFresh": {
+      "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+      "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+      "pages": [
+        18,
+        19,
+        20
+      ]
+    },
+    "precinctStatsAndVillageVotesOfficialUpperExact": true,
+    "independentUnderlyingTaiwanVotesCountNotClaimed": true
+  },
+  "formalAndLive": {
+    "formalVillages": 591,
+    "formalVoteCells": 5872,
+    "formalStats": 2364,
+    "formalDiffs": [],
+    "stationPointerCount": 1087,
+    "stationPointerUnique": 1087,
+    "stationPointerDiffs": [],
+    "originalPrecinctStats": 4348,
+    "noPrecinctCandidateVotesClaimed": true,
+    "currentUpperRows": 321,
+    "currentUpperContests": 8,
+    "currentUpperCandidateDiffs": [],
+    "currentUpperStatDiffs": [],
+    "sourceCodeSeparateCurrentCount": 591,
+    "sample": {
+      "id": "2026-11-28:council:10007:01:彰化市:文化里",
+      "sourceCode": "10007010001",
+      "statistics": {
+        "registered_voters": 1099,
+        "ballots_cast": 683,
+        "valid_votes": 670,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "council:10007:01:007",
+          47
+        ],
+        [
+          "council:10007:01:001",
+          65
+        ],
+        [
+          "council:10007:01:013",
+          19
+        ],
+        [
+          "council:10007:01:004",
+          39
+        ],
+        [
+          "council:10007:01:006",
+          34
+        ],
+        [
+          "council:10007:01:015",
+          32
+        ],
+        [
+          "council:10007:01:002",
+          74
+        ],
+        [
+          "council:10007:01:005",
+          13
+        ],
+        [
+          "council:10007:01:003",
+          31
+        ],
+        [
+          "council:10007:01:009",
+          12
+        ],
+        [
+          "council:10007:01:011",
+          100
+        ],
+        [
+          "council:10007:01:010",
+          47
+        ],
+        [
+          "council:10007:01:012",
+          46
+        ],
+        [
+          "council:10007:01:008",
+          88
+        ],
+        [
+          "council:10007:01:014",
+          23
+        ]
+      ]
+    },
+    "actualFormalRowsAll591Exact": true,
+    "actual1087StationEvidencePointersExact": true,
+    "precinctCandidateVotesNotPartOfThisSource": true,
+    "current321UpperCandidateRowsAnd8ContestValuesSeatsExact": true,
+    "officialCodeAlreadyAddedPrior1463": 591,
+    "originalCECPrintedOfficialCodeNotClaimed": true,
+    "newOfficialCodeDeltaForHistoricalReceipt": 0,
+    "publishedFiles": [
+      "assets/village-elections/2026-council-regional/10007.json 1995107 3d3340376bdd463b849df3ea01b857db3d2852e8426214bfc1897a3f608c7960",
+      "assets/history-2026.json 6125170 ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc"
+    ],
+    "allTwoPublishedBytesExact": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2026-12-31 18:14 Beijing",
+    "mapPaths": 591,
+    "tableRows": 5872,
+    "referenceMatch": 591,
+    "county": "彰化县",
+    "office": "council",
+    "ballot": "regional",
+    "year": 2026,
+    "sample": {
+      "id": "2026-11-28:council:10007:01:彰化市:文化里",
+      "sourceCode": "10007010001",
+      "statistics": {
+        "registered_voters": 1099,
+        "ballots_cast": 683,
+        "valid_votes": 670,
+        "invalid_votes": 13
+      },
+      "votes": [
+        [
+          "council:10007:01:007",
+          47
+        ],
+        [
+          "council:10007:01:001",
+          65
+        ],
+        [
+          "council:10007:01:013",
+          19
+        ],
+        [
+          "council:10007:01:004",
+          39
+        ],
+        [
+          "council:10007:01:006",
+          34
+        ],
+        [
+          "council:10007:01:015",
+          32
+        ],
+        [
+          "council:10007:01:002",
+          74
+        ],
+        [
+          "council:10007:01:005",
+          13
+        ],
+        [
+          "council:10007:01:003",
+          31
+        ],
+        [
+          "council:10007:01:009",
+          12
+        ],
+        [
+          "council:10007:01:011",
+          100
+        ],
+        [
+          "council:10007:01:010",
+          47
+        ],
+        [
+          "council:10007:01:012",
+          46
+        ],
+        [
+          "council:10007:01:008",
+          88
+        ],
+        [
+          "council:10007:01:014",
+          23
+        ]
+      ]
+    },
+    "officialRISSeparateLink": "sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json",
+    "originalRawLinkSeparate": true,
+    "legalBoundaryAndCrossYearStillPending": true,
+    "guestbookHidden": true
+  },
+  "remaining": {
+    "core": [
+      {
+        "taskId": "cc9343927456b379cd2c9535",
+        "field": "boundary_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "彰化县",
+        "district": ""
+      },
+      {
+        "taskId": "fa9d2a8c15a8d29ad15eda39",
+        "field": "geography_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "彰化县",
+        "district": ""
+      }
+    ],
+    "parents": [
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:彰化市",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:花壇鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:芬園鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:鹿港鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:福興鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:秀水鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:和美鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:線西鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:伸港鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:員林市",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:大村鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:永靖鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:溪湖鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:埔鹽鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:埔心鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:田中鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:社頭鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:二水鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:北斗鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:田尾鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:埤頭鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:溪州鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:二林鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:芳苑鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:大城鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      },
+      {
+        "id": "village:2026-council-regional:10007:source:2026-mayor:10007:竹塘鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {}
+      }
+    ]
+  },
+  "dependencies": [
+    [
+      "assets/history-2026.json",
+      "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    ],
+    [
+      "assets/map-villages-current-3.json",
+      "0cc00af71070b24f7cf7a40d56f46e81c2c7005a"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-coverage.js",
+      "6d9bed9ff5cf7fbac9db8403cc73c17ec4bc9d9b"
+    ],
+    [
+      "history-loader.js",
+      "ab8559cd8a55c20f8470e87bb80bd9a230373707"
+    ],
+    [
+      "history-village-core.js",
+      "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44"
+    ],
+    [
+      "history-villages.js",
+      "cd084089e3f048350e146154cea29087a1650600"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "da4ae003e81dae97815856c829e09ded6c6f629b"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "03ffa174fe81ea3dbdfbc435a55664c78d16a5b3"
+    ],
+    [
+      "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-11.tar.gz",
+      "4fb9df151513977fc0c4b4743267cc9f72988586"
+    ],
+    [
+      "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-12.tar.gz",
+      "51a0f99867317e858fc3e775b2ac97d87be72d45"
+    ],
+    [
+      "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/station-returns.json.gz",
+      "b2d2f562f7fbcb746eec7f8eaac9a4594398d91b"
+    ],
+    [
+      "sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json",
+      "f22c4a61cebfb26957def7e8469eada197c2f7b7"
+    ],
+    [
+      "assets/village-elections/2026-council-regional/10007.json",
+      "01030375a61c30d7f3dd32e9d2eaec380ded575e"
+    ]
+  ],
+  "exclusions": [
+    "Only #781 regional D01–D08, not indigenous #821 or township #780 or mayor #779.",
+    "Original 1087 station statistics only, no new or adopted precinct-level candidate votes from this research. TaiwanVotes original village values checked against original official higher levels; independent count not claimed.",
+    "591 official village codes separately resolved by prior #1463 external official RIS evidence, not counted again; all historical boundary and cross-year/official town fields remain.",
+    "No new data, maps, closure, freeze, task reduction."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
