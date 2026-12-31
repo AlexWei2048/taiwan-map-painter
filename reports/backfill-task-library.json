@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "44672518c8fff74e6e4e3803840dc5dcb3c8a41c",
+  "revision": "413fb82e552817890873e4ee6e69f640887c41b2",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4969,
+  "taskCount": 4930,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
     "P3": 3471,
-    "P4": 508
+    "P4": 469
   },
   "byYear": {
     "1989": 601,
     "1990": 249,
     "1991": 259,
     "1992": 115,
-    "1994": 1388,
+    "1994": 1349,
     "1995": 78,
     "1996": 169,
     "1998": 280,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1101,
     "provincial-council": 252,
-    "council": 1459,
+    "council": 1420,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 47,
-    "missing": 796,
+    "missing": 757,
     "unverified": 3887,
     "partial": 239
   },
@@ -116693,50 +116693,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0a13243b576194a0dac81eaf",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:10",
-      "name": "张素兰",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0add5d52255c483cb487e3bf",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:云林县:regional:第6选举区:1",
-      "name": "林锦山",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "0c9e03f4bcfa88601ef305e0",
       "year": 1994,
       "office": "council",
@@ -117023,28 +116979,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "1135b2dcc854a8ead6c0ee68",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:8",
-      "name": "许有朋",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "11732e8696e41f002a76c196",
       "year": 1994,
       "office": "council",
@@ -117111,28 +117045,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "14260602d98e3147ce837158",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:15",
-      "name": "唐惠琴",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "160ea12d792b66b858ab5b52",
       "year": 1994,
       "office": "council",
@@ -117165,28 +117077,6 @@
       "recordId": "1994-council-counties:嘉义县:regional:第1选举区:8",
       "name": "赖春言",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "164ecc1203216dbac7c5e9c9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:云林县:regional:第6选举区:3",
-      "name": "洪昆龙",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -117319,28 +117209,6 @@
       "recordId": "1994-council-counties:基隆市:regional:第7选举区:7",
       "name": "邱保忠",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1b7dc503bf16185ea74bc0d2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:2",
-      "name": "江春生",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -117551,28 +117419,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "22b1c3179382f01f7ffd9cb0",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:9",
-      "name": "曾文武",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "22d26832fa8cefb11878dea5",
       "year": 1994,
       "office": "council",
@@ -117758,28 +117604,6 @@
       "district": "第3选举区",
       "recordId": "1994-council-counties:台中市:regional:第3选举区:13",
       "name": "张惠鹏",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2bd640a53328ef1c69b3ff7c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:8",
-      "name": "陈克盛",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -118000,28 +117824,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:台南县:regional:第6选举区:2",
       "name": "林文定",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "36972aa39c3923fab733ba01",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:8",
-      "name": "王秋杭",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -118418,28 +118220,6 @@
       "district": "第9选举区",
       "recordId": "1994-council-counties:台东县:plains:第9选举区:6",
       "name": "杨绣穗",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "45e3c79a733b0e0380dcf65f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:9",
-      "name": "林树山",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -118937,28 +118717,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "53b8b1e1cd42fa628bfe68af",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:云林县:regional:第6选举区:6",
-      "name": "李芳英",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "53e5a8b0e40708bd42714b62",
       "year": 1994,
       "office": "council",
@@ -118969,28 +118727,6 @@
       "recordId": "1994-council-counties:苗栗县:regional:第4选举区:9",
       "name": "刘秋芳",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "54645fa1c71241023e6ff062",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:12",
-      "name": "吴启成",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -119245,28 +118981,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5d35ec79a4609cac24f425be",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:13",
-      "name": "黄水印",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5e193f8e95974c72321c376e",
       "year": 1994,
       "office": "council",
@@ -119333,28 +119047,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5ee6512235ae4468224d822e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:10",
-      "name": "陈庆兴",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5f0af8acd398ceff1d99ead5",
       "year": 1994,
       "office": "council",
@@ -119365,28 +119057,6 @@
       "recordId": "1994-council-counties:苗栗县:regional:第5选举区:4",
       "name": "黄振东",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5fc5adc9ab7d0b7e9a1be490",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:2",
-      "name": "陈文山",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -119519,28 +119189,6 @@
       "recordId": "1994-council-counties:苗栗县:regional:第3选举区:8",
       "name": "范水妹",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "626c9352261f19c0309eb374",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:3",
-      "name": "陈振辉",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -119949,50 +119597,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "6eb1bd53eb03fa7a5cf63b56",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:云林县:regional:第4选举区:9",
-      "name": "邱鸿泳",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6efb018bfe085a1d18a32008",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:9",
-      "name": "张金坤",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "70061c9ab6f5422a7596fd26",
       "year": 1994,
       "office": "council",
@@ -120069,28 +119673,6 @@
       "recordId": "1994-council-counties:彰化县:regional:第6选举区:6",
       "name": "施丽华",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "747a4ed9a21f2c01c1922f24",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:11",
-      "name": "廖文皓",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -121005,28 +120587,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "8f4a3079102c32b2f52181d8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:13",
-      "name": "张义雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "8fc7a3e1cafd549285eb5e14",
       "year": 1994,
       "office": "council",
@@ -121291,50 +120851,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9772b757e17fdd10b7bbe3e4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:7",
-      "name": "林顺正",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "9873f2888c8a8493cade6d99",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:4",
-      "name": "林健雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "99a9f6d47fb253dd21395fc3",
       "year": 1994,
       "office": "council",
@@ -121511,28 +121027,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9f3aadad48cfb6cd1d8a0a8a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:7",
-      "name": "蔡桓生",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9f3d23a335598e5d81445c74",
       "year": 1994,
       "office": "council",
@@ -121586,28 +121080,6 @@
       "district": "第7选举区",
       "recordId": "1994-council-counties:台南县:regional:第7选举区:1",
       "name": "蔡清章",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a1a0c8fc7f47940552c3661e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:3",
-      "name": "林秀霞",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -121775,28 +121247,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "a4e7a1fcecccbdc134572247",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:14",
-      "name": "张覆龙",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "a5a8a2167b98ca68056e06ef",
       "year": 1994,
       "office": "council",
@@ -121917,28 +121367,6 @@
       "recordId": "1994-council-counties:基隆市:regional:第7选举区:8",
       "name": "江隆升",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a94ffb8d71d9f67957d1b329",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:云林县:regional:第4选举区:2",
-      "name": "吴顺丰",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -122281,28 +121709,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "b681486dab8ac3c0748505cc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:云林县:regional:第6选举区:7",
-      "name": "吴义道",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "b6c84c24671db786dea352b6",
       "year": 1994,
       "office": "council",
@@ -122334,50 +121740,6 @@
       "district": "第2选举区",
       "recordId": "1994-council-counties:屏东县:regional:第2选举区:10",
       "name": "张宽隆",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "b7589e6fadf538cfd0873013",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:11",
-      "name": "林万象",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "b76a26c74fdbfb752c8edb62",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:12",
-      "name": "吴明选",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -122501,28 +121863,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "bd295d8252fc397a2666f57f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:11",
-      "name": "周荣源",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "bde6935dc0f254faee7465d1",
       "year": 1994,
       "office": "council",
@@ -122633,28 +121973,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "c2fde5fd85e10c44a1115553",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:3",
-      "name": "许留宾",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "c2feb045d49c03937dc8e143",
       "year": 1994,
       "office": "council",
@@ -122686,28 +122004,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:桃园县:regional:第6选举区:11",
       "name": "吴振槖",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c4118f38559652c9bea1bc30",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:9",
-      "name": "张三龙",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -122831,28 +122127,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "cbf11c9a484225d36c3f5dad",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:云林县:regional:第4选举区:8",
-      "name": "陈明峰",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "cc49115be5d101cdfa9e7b12",
       "year": 1994,
       "office": "council",
@@ -122862,28 +122136,6 @@
       "district": "第6选举区",
       "recordId": "1994-council-counties:台南县:regional:第6选举区:1",
       "name": "杨登山",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "cccdc334696586b6a867c632",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:云林县:regional:第2选举区:12",
-      "name": "黄清水",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -123139,28 +122391,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d1c56d53ba357aacc1a3cd6c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:云林县:regional:第1选举区:3",
-      "name": "郑朝正",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d32a2054c5db63c69a7c0a88",
       "year": 1994,
       "office": "council",
@@ -123403,28 +122633,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "dd6c77943083481034fdf776",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:云林县:regional:第5选举区:12",
-      "name": "苏金志",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ddcf8c098839e7a76a517b29",
       "year": 1994,
       "office": "council",
@@ -123435,28 +122643,6 @@
       "recordId": "1994-council-counties:彰化县:regional:第4选举区:18",
       "name": "张俊杰",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "dea28543ca240325e5f623af",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:云林县:regional:第6选举区:10",
-      "name": "徐忠彻",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -124380,50 +123566,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:屏东县:regional:第1选举区:17",
       "name": "杨子鹏",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f75d1867ae782a08630c61cb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:云林县:regional:第4选举区:10",
-      "name": "蔡德福",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fa0fda097f9f34ca9c6ce1f1",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:云林县:regional:第3选举区:5",
-      "name": "杨高权",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -157546,6 +156688,2970 @@
               "record"
             ],
             "reason": "歐炳長，第6区第6号，1411票。第十二届市议会完整40人名录与两次届末座次均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "1b7dc503bf16185ea74bc0d2",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "江春生，第1区第2号，6005票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "江春生，第1区第2号，6005票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "江春生，第1区第2号，6005票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d1c56d53ba357aacc1a3cd6c",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "鄭朝正，第1区第3号，2950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "鄭朝正，第1区第3号，2950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "鄭朝正，第1区第3号，2950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9873f2888c8a8493cade6d99",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林健雄，第1区第4号，5954票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林健雄，第1区第4号，5954票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林健雄，第1区第4号，5954票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c4118f38559652c9bea1bc30",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "張三龍，第1区第9号，5140票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "張三龍，第1区第9号，5140票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "張三龍，第1区第9号，5140票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5ee6512235ae4468224d822e",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "陳慶興，第1区第10号，5849票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "陳慶興，第1区第10号，5849票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "陳慶興，第1区第10号，5849票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "54645fa1c71241023e6ff062",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳啓成，第1区第12号，6127票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "吳啓成，第1区第12号，6127票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "吳啓成，第1区第12号，6127票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5fc5adc9ab7d0b7e9a1be490",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "陳文山，第2区第2号，1486票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "陳文山，第2区第2号，1486票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "陳文山，第2区第2号，1486票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a1a0c8fc7f47940552c3661e",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林秀霞，第2区第3号，5628票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林秀霞，第2区第3号，5628票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林秀霞，第2区第3号，5628票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9772b757e17fdd10b7bbe3e4",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林順正，第2区第7号，1697票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林順正，第2区第7号，1697票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林順正，第2区第7号，1697票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "36972aa39c3923fab733ba01",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "王秋杭，第2区第8号，583票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "王秋杭，第2区第8号，583票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "王秋杭，第2区第8号，583票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6efb018bfe085a1d18a32008",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "張金坤，第2区第9号，6843票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "張金坤，第2区第9号，6843票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "張金坤，第2区第9号，6843票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "747a4ed9a21f2c01c1922f24",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "廖文皓，第2区第11号，6235票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "廖文皓，第2区第11号，6235票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "廖文皓，第2区第11号，6235票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "cccdc334696586b6a867c632",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "黃清水，第2区第12号，899票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "黃清水，第2区第12号，899票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "黃清水，第2区第12号，899票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "8f4a3079102c32b2f52181d8",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "張義雄，第2区第13号，3435票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "張義雄，第2区第13号，3435票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "張義雄，第2区第13号，3435票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "626c9352261f19c0309eb374",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "陳振輝，第3区第3号，6694票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "陳振輝，第3区第3号，6694票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "陳振輝，第3区第3号，6694票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "fa0fda097f9f34ca9c6ce1f1",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "楊高權，第3区第5号，4313票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "楊高權，第3区第5号，4313票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "楊高權，第3区第5号，4313票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9f3aadad48cfb6cd1d8a0a8a",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "蔡桓生，第3区第7号，394票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "蔡桓生，第3区第7号，394票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "蔡桓生，第3区第7号，394票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2bd640a53328ef1c69b3ff7c",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "陳克盛，第3区第8号，82票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "陳克盛，第3区第8号，82票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "陳克盛，第3区第8号，82票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "22b1c3179382f01f7ffd9cb0",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "曾文武，第3区第9号，72票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "曾文武，第3区第9号，72票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "曾文武，第3区第9号，72票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "bd295d8252fc397a2666f57f",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "周榮源，第3区第11号，6604票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "周榮源，第3区第11号，6604票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "周榮源，第3区第11号，6604票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b76a26c74fdbfb752c8edb62",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳明選，第3区第12号，4387票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "吳明選，第3区第12号，4387票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "吳明選，第3区第12号，4387票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5d35ec79a4609cac24f425be",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "黃水印，第3区第13号，2385票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "黃水印，第3区第13号，2385票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "黃水印，第3区第13号，2385票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a4e7a1fcecccbdc134572247",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "張覆龍，第3区第14号，4375票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "張覆龍，第3区第14号，4375票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "張覆龍，第3区第14号，4375票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "14260602d98e3147ce837158",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "唐惠琴，第3区第15号，1317票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "唐惠琴，第3区第15号，1317票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "唐惠琴，第3区第15号，1317票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a94ffb8d71d9f67957d1b329",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳順豐，第4区第2号，3950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "吳順豐，第4区第2号，3950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "吳順豐，第4区第2号，3950票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "cbf11c9a484225d36c3f5dad",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "陳明峰，第4区第8号，406票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "陳明峰，第4区第8号，406票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "陳明峰，第4区第8号，406票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6eb1bd53eb03fa7a5cf63b56",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "邱鴻泳，第4区第9号，2031票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "邱鴻泳，第4区第9号，2031票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "邱鴻泳，第4区第9号，2031票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f75d1867ae782a08630c61cb",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "蔡德福，第4区第10号，7311票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "蔡德福，第4区第10号，7311票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "蔡德福，第4区第10号，7311票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c2fde5fd85e10c44a1115553",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "許留賓，第5区第3号，2790票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "許留賓，第5区第3号，2790票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "許留賓，第5区第3号，2790票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "1135b2dcc854a8ead6c0ee68",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "許有朋，第5区第8号，348票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "許有朋，第5区第8号，348票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "許有朋，第5区第8号，348票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "45e3c79a733b0e0380dcf65f",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林樹山，第5区第9号，4781票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林樹山，第5区第9号，4781票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林樹山，第5区第9号，4781票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0a13243b576194a0dac81eaf",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "張素蘭，第5区第10号，5535票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "張素蘭，第5区第10号，5535票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "張素蘭，第5区第10号，5535票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b7589e6fadf538cfd0873013",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林萬象，第5区第11号，233票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林萬象，第5区第11号，233票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林萬象，第5区第11号，233票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "dd6c77943083481034fdf776",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "蘇金志，第5区第12号，8203票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "蘇金志，第5区第12号，8203票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "蘇金志，第5区第12号，8203票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0add5d52255c483cb487e3bf",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "林錦山，第6区第1号，679票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "林錦山，第6区第1号，679票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "林錦山，第6区第1号，679票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "164ecc1203216dbac7c5e9c9",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "洪崑龍，第6区第3号，7327票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "洪崑龍，第6区第3号，7327票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "洪崑龍，第6区第3号，7327票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "53b8b1e1cd42fa628bfe68af",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "李芳英，第6区第6号，4760票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "李芳英，第6区第6号，4760票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "李芳英，第6区第6号，4760票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b681486dab8ac3c0748505cc",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "吳義道，第6区第7号，7309票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "吳義道，第6区第7号，7309票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "吳義道，第6区第7号，7309票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-31"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "dea28543ca240325e5f623af",
+      "research": {
+        "checkedAt": "2026-12-31",
+        "state": "resolved",
+        "researchPRs": [],
+        "reviewHead": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+        "checkedSources": [
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+            "locator": "第十二届第一次临时会座位表第6页，43人",
+            "sha256": "e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+            "locator": "第十二届第八次定期会座位表第31页，41人",
+            "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0013.jpg",
+            "locator": "1993年9月10日第十七次临时会预备会议第5页",
+            "sha256": "3a6038e003be3318015397f99a466dc06529cae8245c18140c2d33843f4949af",
+            "access": "已读原件"
+          },
+          {
+            "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+            "locator": "1993年11月11日第八次定期会第十七次会议第49页",
+            "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b",
+            "access": "已读原件"
+          }
+        ],
+        "decision": "徐忠徹，第6区第10号，6449票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
+        "acceptance": "第十二届期初43人，1993年9月10日名单42人，第八次定期会座位表41人均在期初名册。与1994年77人全县交叉，33人同名均已有当届现任依据。按43人完整名册与届末座位交集及差异核对，近名排除，非单日缺席推断。未取得投票日任免簿，如有递补、更名或任期新证据须重审。第6区计票、重验和胜负保持。",
+        "evidenceReport": "sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "taiwanvotes": {
+              "url": "https://www.taiwanvotes.tw/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            },
+            "cec": {
+              "url": "https://db.cec.gov.tw/ElecTable/",
+              "state": "unchecked",
+              "locator": "未取得1994云林县逐人现任字段，未据此判否"
+            }
+          },
+          "external": {
+            "record": {
+              "state": "record",
+              "url": "https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg",
+              "locator": "第十二届第一次临时会座位表第6页，43人",
+              "value": false,
+              "interpretation": "徐忠徹，第6区第10号，6449票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "record"
+            ],
+            "reason": "徐忠徹，第6区第10号，6449票。第十二届43人名册与届末座位均未列名，排除近名后推定非现任。",
             "reviewer": "Chat",
             "reviewedAt": "2026-12-31"
           }
