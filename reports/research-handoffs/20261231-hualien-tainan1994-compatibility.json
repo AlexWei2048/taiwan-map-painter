@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "baseMain": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
-  "generatedHead": "ba9272813b2fb7efcbccc9dd30176f23c7a16ed1",
-  "generatorRun": 52951649198,
-  "preflightRun": 52951649196,
+  "generatedHead": "2536896d83304b5adcacbf3fd1e67c0449ec5039",
+  "generatorRun": 52952996308,
+  "preflightRun": 52952996339,
   "gate": {
     "base": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
-    "candidate": "ba9272813b2fb7efcbccc9dd30176f23c7a16ed1",
+    "candidate": "2536896d83304b5adcacbf3fd1e67c0449ec5039",
     "oldValid": 285,
     "newValid": 285,
     "newlyStale": [],
@@ -17,27 +17,27 @@
   "changedDependencies": {
     "history-loader.js": [
       "86e256231b9723b3135d92c7cf2594a4b39696a8",
-      "d1b893f11159c5d61da5099fb6d8b8ac16c8175e"
+      "bda0b0908610d63e94fe24163ab45e5f90d38bf0"
     ],
     "index.html": [
       "2b306e053d5a1f386beb81320c0a227692b1ed3b",
-      "c8bb2d83657f636e061c1db4104e3b04bb2f1371"
+      "6e1974dd1f8337545596d8bedbc824bafcc43fa0"
     ],
     "map-v60.html": [
       "2b306e053d5a1f386beb81320c0a227692b1ed3b",
-      "c8bb2d83657f636e061c1db4104e3b04bb2f1371"
+      "6e1974dd1f8337545596d8bedbc824bafcc43fa0"
     ],
     "reports/backfill-task-library.json": [
       "679b86fb4654bd0c5106d4bd18e76f56a6878256",
-      "eb6532c539f335fe8ee2b241acc3722826e587c2"
+      "aecc23ab3fdd6488ca8b39c3eea46528d175ca4c"
     ],
     "history-local.js": [
       "bcb4f03de654d9fa64f31917af1693bafee983d9",
-      "cffa4908adcf645c1b8465879984b2b7bc0b4a0c"
+      "0784db610a479a65fba18d0add265f81ea61c3e4"
     ],
     "sources/backfill-research-ledger.json": [
       "dcebb98228cecb72d9690900cee8591c4c89557a",
-      "e620e75ea35f5b46c4651afea7ce49c6e368146f"
+      "52e58514c19c7c8d3e42652b3d8e3f1f1b74be3f"
     ]
   },
   "affected": [
@@ -2308,8 +2308,8 @@
     }
   ],
   "checks": [
-    "1994县市议员2167条候选、3522条展示记录逐条比较，限花莲55、原台南市39条当届现任空值及证据。选区、票数、当选、推荐党、原始姓名与地图均未更改。",
-    "单独核对两组原件指纹、选前后名单、近名排除及名册与已有现任交集。页面双入口字节相同，缓存键更新。",
-    "定期任务5063至4969，精确移出94条目标taskId及recordId，无新增。其他三库完全同版。未改原有回执的范围、归档、关闭、任务键。#62 单独复放69项，移出已补55项，保留14项，不重复计增。"
+    "1994县市议员2167条候选、3522条展示记录逐条比较，限花莲55、原台南市39、云林39条当届现任空值及证据，云林另更正第2区4号鍾俊興第十三届经历误录为第十二届。选区、票数、当选、推荐党、原始姓名与地图均未更改。",
+    "单独核对三组原件指纹、选前后名单、近名排除及名册与已有现任交集。页面双入口字节相同，缓存键更新。",
+    "定期任务5063至4930，精确移出133条目标taskId及recordId，无新增。其他三库完全同版。未改原有回执的范围、归档、关闭、任务键。#62 单独复放69项，移出已补55项，保留14项，不重复计增。"
   ]
 }
