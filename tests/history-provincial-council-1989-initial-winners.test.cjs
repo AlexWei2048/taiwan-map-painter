@@ -15,7 +15,7 @@ test('1989 provincial initial winners exact notice replay preserves all raw vote
  assert.throws(()=>E.provincialEvidence(tampered,...args));
 });
 test('production coverage agrees with the exact runtime and does not double-count legacy genders',async()=>{
- const load=override=>C.loadExpansionCoverage('provincial-council',1989,x=>String(x??''),async p=>({ok:true,json:async()=>p==='sources/history-expansion/provincial-council-1989-secondary-staging.json'?override:JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))}));
+ const load=override=>C.loadExpansionCoverage('provincial-council',1989,require('../assets/opencc.js').Converter({from:'t',to:'cn'}),async p=>({ok:true,json:async()=>p==='sources/history-expansion/provincial-council-1989-secondary-staging.json'?override:JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))}));
  const old=await load(before),next=await load(raw),metric=(v,l)=>v.all.metrics.find(m=>m.label===l);
  assert.equal(metric(old,'候选人性别').complete,43);assert.equal(metric(next,'候选人性别').complete,99);
  assert.equal(metric(next,'正式当选标记独立核实').complete,76);assert.equal(metric(next,'正式当选标记独立核实').total,77);
