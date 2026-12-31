@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #763 嘉义市 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "main": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "pr": {
+    "number": 763,
+    "state": "closed",
+    "merged": false,
+    "head": "aa3f424764bd212121e396469a25fccc49179d86",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-chiayi-city-mayor-village-returns.md",
+        "blob": "e837f0a66e811ac83305a06dcbd2c3307cca39c1"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020.json",
+        "blob": "2455048711d5570c3154c402dcf3a0e4bebfc6ef"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020_deptLiNeighbor.json",
+        "blob": "31a686de6ddcddcdd8a05106845b78bff34c9d52"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/10020_deptLi.json",
+        "blob": "991c9436f5a3e038bc004deb4215ab8d01c290af"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-01.tar.gz",
+        "blob": "503637f292af30ed86e9555b3d8cd31cb393ec80"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-02.tar.gz",
+        "blob": "98d10476e76a74f5ab028bef4f9f71758ac581f6"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-03.tar.gz",
+        "blob": "36f18c86a931f6fe1499f448e00bda67267b2d21"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-04.tar.gz",
+        "blob": "870ad886d958022f7b39060207344bc2e4eda16a"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/crosscheck.json",
+        "blob": "11a7f36c46ff3c3d19b83b376b02f252517e6ff1"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/ledger-entry.json",
+        "blob": "af1ef21bb1af10f9dcccd2ee5e4f3db1a364eec0"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/reference-match.json",
+        "blob": "c240aba98b5220e196ec298ef3526e0cb7be53c5"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/reference.py",
+        "blob": "7d5b5bb1f32aac78c3c9e7528064cd82902f1baf"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/source-manifest.json.gz",
+        "blob": "7655ab405d8699760b215a6cf1ef8ad325b658e7"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/station-returns.json.gz",
+        "blob": "d6384b76e7a02320458f91a2c702bd39ab3e14a4"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/verify.py",
+        "blob": "4fe10528caae5dba40b77ad463439196609f7eca"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/village-returns.json.gz",
+        "blob": "bc1014d968a148766bed9d05c183015adfbf2a39"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/voter.json",
+        "blob": "3a407c2c98e811e8f020b007f8fd7d48807a84fe"
+      }
+    ],
+    "previousAcceptancePR": 789,
+    "previousAcceptanceMerge": "c41f398790932f647df166657b1b626b6c8c179d"
+  },
+  "actualRawReplay": {
+    "manifestEntries": 230,
+    "archiveManifestByteSha256Matches": 230,
+    "archiveManifestMismatches": 0,
+    "allPrFileBlobsUnchanged": 17,
+    "stations": 221,
+    "candidateVoteCells": 1105,
+    "statisticCells": 884,
+    "rawStationErrors": 0,
+    "wholeVillageAggregationErrors": 0,
+    "method": "Independently read all original archive members in memory, match each SHA-256 to the fixed source manifest. Parse original station vote HTML candidate ballot number→formal linked candidate ID and official station statistics rows; exact voter-code 01 scope township/village identifiers per station; independently aggregate archived station rows into every whole village and compare every candidate vote, statistic and station ID with current formal county shard. No neighboring precinct apportionment and no independent-three-source claim.",
+    "formal": {
+      "path": "assets/village-elections/2026-mayor-regional/10020.json",
+      "blob": "888ae4e6fa61ae05567356cc00e7086c25bed7a4",
+      "bytes": 184263,
+      "villages": 84,
+      "voteCells": 420,
+      "statCells": 336,
+      "countyStats": [
+        217540,
+        133582,
+        131034,
+        2548
+      ],
+      "candidateVotes": {
+        "mayor:10020:005": 440,
+        "mayor:10020:004": 2240,
+        "mayor:10020:002": 55364,
+        "mayor:10020:001": 69815,
+        "mayor:10020:003": 3175
+      },
+      "allReferenceMapIds": 84,
+      "actualBoundaryStatus": "missing"
+    },
+    "freshDirect": [
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000100000001.html",
+        "http": 200,
+        "bytes": 5132,
+        "sha256": "e08a8528a67661b01da2fcd4a2fbeb10963e514ae0d39a5881d256197d9a5314",
+        "archivedExact": true
+      },
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10020000100000000.html",
+        "http": 200,
+        "bytes": 45726,
+        "sha256": "e7caaab9913685cd7c42b0cde2275c1a9b8c680fba00eb43897fbf4a0d60ef7d",
+        "archivedExact": true
+      },
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10020/0110020.json",
+        "http": 200,
+        "bytes": 41645,
+        "sha256": "a8933512ee0999240a7255811c1c5784a5163aa0a5285c0c3c126f423177fe88",
+        "archivedExact": true
+      }
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/mayor/2026/%E5%98%89%E4%B9%89%E5%B8%82?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSVGPaths": 84,
+    "tableCandidateRecords": 420,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "actualMapExample": "嘉义市 · 东区荖藤里 · 王美惠 · 1,568 票 · 54.16%；投票率 63.30%；有效率 97.80%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10020.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "402aafe075f2b531bc4905f7",
+      "40418e7969c30dd07f4560c3"
+    ],
+    "villageParents": [
+      "village:2026-mayor-regional:10020:source:2026-mayor:10020:東區",
+      "village:2026-mayor-regional:10020:source:2026-mayor:10020:西區"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGaps": 84,
+    "unitGapField": "official_village_code",
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "official village/town code",
+      "independent source verification",
+      "cross-year comparability",
+      "station-to-neighborhood allocation",
+      "other ballot types",
+      "whole PR closure"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

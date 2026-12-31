@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #765 南投县 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "main": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "pr": {
+    "number": 765,
+    "state": "closed",
+    "merged": false,
+    "head": "cccfacba664febb4a8c77babc0bed8b893de60bf",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-nantou-magistrate-village-returns.md",
+        "blob": "f2bd75d146f9e13bc25447c382fbecd07193fcf8"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/crosscheck.json",
+        "blob": "0083e6b1a9da35e09b7d31bb9b722bb6c75cc325"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/files.sha256",
+        "blob": "f87be822d534208bb2ead73196ed29b70d7e2db8"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/ledger-entry.json",
+        "blob": "9456c7b807a4d54a9dc380b6c66a97ebcb710b87"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-01.tgz",
+        "blob": "daa84cd4e9bd1e61983c6a033592923cfc9150d1"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-02.tgz",
+        "blob": "09ae9b3aa47f64a965a58a3673b60775c0f279d6"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-03.tgz",
+        "blob": "d0d1746459b24eb90977102ee5e0cedf0cfd654d"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-04.tgz",
+        "blob": "0c740433c82092a39256815d581809fd204e781b"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-05.tgz",
+        "blob": "c9329e78798cbc0f6bb5f86068ad22f0b0c27ab9"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-06.tgz",
+        "blob": "93e8ef4762a8c96ff2003642e6278d9ad437fe5d"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/reference-match.json",
+        "blob": "2e77a0d784c852e36d86fb7456c311b1dffb0721"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/replay.sh",
+        "blob": "5438a08ee63027ac22916f2f72abd52c94e71541"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/scope-originals.tgz",
+        "blob": "59a11087283428b18143d9f336a20a02e86de805"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/source-manifest.json",
+        "blob": "735a5bb089cb758d8b5ad445d32bc4145da5abfa"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/sources.json",
+        "blob": "ff736b2989f870437d604899895f3ce46971a587"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/station-returns.json.gz",
+        "blob": "422e4b74241d20ae35026900e85767f1ae6f3b1c"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/verify.py",
+        "blob": "55aa028f3a9a7076af189c6a2c3639ff0f3555ed"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/verify_notice.py",
+        "blob": "1187c58c0a0ffa991f7f899cdba46c4b020b0f2b"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/village-returns.json.gz",
+        "blob": "06e7e9084c1a673546305ba69ac69b4fa80c9234"
+      }
+    ],
+    "previousAcceptancePR": 789,
+    "previousAcceptanceMerge": "c41f398790932f647df166657b1b626b6c8c179d"
+  },
+  "actualRawReplay": {
+    "manifestEntries": 527,
+    "archiveManifestByteSha256Matches": 527,
+    "archiveManifestMismatches": 0,
+    "allPrFileBlobsUnchanged": 19,
+    "stations": 496,
+    "candidateVoteCells": 992,
+    "statisticCells": 1984,
+    "rawStationErrors": 0,
+    "wholeVillageAggregationErrors": 0,
+    "method": "Independently read all original archive members in memory, match each SHA-256 to the fixed source manifest. Parse original station vote HTML candidate ballot number→formal linked candidate ID and official station statistics rows; exact voter-code 01 scope township/village identifiers per station; independently aggregate archived station rows into every whole village and compare every candidate vote, statistic and station ID with current formal county shard. No neighboring precinct apportionment and no independent-three-source claim.",
+    "formal": {
+      "path": "assets/village-elections/2026-mayor-regional/10008.json",
+      "blob": "f0ceaa110662f3bd3061974bc1c4ab3410075b7a",
+      "bytes": 417068,
+      "villages": 263,
+      "voteCells": 526,
+      "statCells": 1052,
+      "countyStats": [
+        400204,
+        276683,
+        271863,
+        4820
+      ],
+      "candidateVotes": {
+        "mayor:10008:001": 169905,
+        "mayor:10008:002": 101958
+      },
+      "allReferenceMapIds": 263,
+      "actualBoundaryStatus": "missing"
+    },
+    "freshDirect": [
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10008000100000245.html",
+        "http": 200,
+        "bytes": 3636,
+        "sha256": "313644c53a75417d44933e82ffe6c21cf5c2c25d83f28fa33742695fe1b8fe84",
+        "archivedExact": true
+      },
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10008000100000000.html",
+        "http": 200,
+        "bytes": 39130,
+        "sha256": "e47ac14f726e88cdb3b66f74263cf9cefd602b17a998683edda0512b4b875252",
+        "archivedExact": true
+      },
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10008/0110008.json",
+        "http": 200,
+        "bytes": 98281,
+        "sha256": "356008fe0601dd976d88e4eb3350e21e9c18420fe7c133395310d2ffe7a4c824",
+        "archivedExact": true
+      }
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/mayor/2026/%E5%8D%97%E6%8A%95%E5%8E%BF?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSVGPaths": 263,
+    "tableCandidateRecords": 526,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "actualMapExample": "南投县 · 南投市龙泉里 · 许淑华 · 283 票 · 52.02%；投票率 66.59%；有效率 98.91%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10008.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "7c52992d47dbcf87ef801e6d",
+      "ca069c51619e1b6518ef31b6"
+    ],
+    "villageParents": [
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:南投市",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:埔里鎮",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:草屯鎮",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:竹山鎮",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:集集鎮",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:名間鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:中寮鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:魚池鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:國姓鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:水里鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:信義鄉",
+      "village:2026-mayor-regional:10008:source:2026-mayor:10008:仁愛鄉"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGaps": 263,
+    "unitGapField": "official_village_code",
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "official village/town code",
+      "independent source verification",
+      "cross-year comparability",
+      "station-to-neighborhood allocation",
+      "other ballot types",
+      "whole PR closure"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}
