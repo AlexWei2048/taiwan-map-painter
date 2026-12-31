@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "1382ba1510003a6a25b74e08020016d484728c23",
+  "revision": "75201127374a2d708553063c03dd4f1efaacf5d9",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5121,
+  "taskCount": 5065,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3529,
+    "P3": 3473,
     "P4": 602
   },
   "byYear": {
-    "1989": 616,
+    "1989": 601,
     "1990": 249,
     "1991": 259,
     "1992": 115,
-    "1994": 1506,
+    "1994": 1482,
     "1995": 78,
     "1996": 169,
     "1998": 280,
@@ -33,29 +33,29 @@
     "2009": 30,
     "2010": 89,
     "2012": 91,
-    "2014": 175,
+    "2014": 161,
     "2016": 91,
     "2018": 152,
-    "2020": 90,
+    "2020": 87,
     "2022": 140,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1104,
-    "provincial-council": 291,
+    "legislative": 1101,
+    "provincial-council": 252,
     "council": 1554,
     "township": 790,
     "national-assembly": 457,
-    "mayor": 596,
+    "mayor": 582,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 47,
     "missing": 890,
-    "unverified": 3944,
-    "partial": 240
+    "unverified": 3889,
+    "partial": 239
   },
   "conflictBreakdown": {
     "core": 34,
@@ -139,7 +139,7 @@
         "sources/history-expansion/provincial-council-1989-secondary-staging.json"
       ],
       "notes": [
-        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；桃园县 · 卓庆东：38964／38960票（来源异文，待原件裁定）；山地山胞 · 曾华德：20575／20567票（来源异文，待原件裁定）；澎湖县 · 许素叶：25657／25647票（来源异文，待原件裁定）；选举人数：选区汇总 9,964,132，另一来源 9,964,303，差 -171；投票人数：选区汇总 7,561,548，另一来源 7,561,562，差 -14；有效票：选区汇总 7,301,073，另一来源 7,301,076，差 -3；无效票：选区汇总 260,475，另一来源 260,486，差 -11；宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。12乡在工作台使用2011历史参考地图，不宣称当届法定边界。；原高雄县区域7人得票与当选均与清册一致，补入性别；余玲雅原印男，同县后续原件及立法机构履历核对为女，保留异文。另新增平地南区2人、山地5人的本县局部票，不能替代法定选区票或乡镇数据，不改变统计、席次及当选。；原台北县省议员公报核实19名区域及2名北区平地少数民族候选人性别、16条既有明确推荐；少数民族北区不重复计入原台北县区域范围。未变更票数、席次、当选或分乡数据。；1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计选委会原件核验。论文原页已复阅，六乡范围可参考2011历史图。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 47 人、曾任但投票前离任线索 1 人；上届女性学术身份线索 8 人。未核当届原件，不将未匹配者标为非现任。；原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。29乡区域原表接入2011历史参考图，非当届法定边界。；桃园县1989省议员11人×12乡镇132个印刷比例；66格与已有绝对票一致，同一论文内对账并非独立官方核验。另66格仅新增比例，不反算绝对票。复兴乡未列、不填零；龐靜芬党籍与正式推荐口径不同，原值并存。；新竹市志转录当届选务实录：新增两类少数民族市级7个候选票格及8项四项统计；平地北区有效54、山地有效85，候选票与实投、无效闭合。区域3人票数及统计另行核验，10条性别与推荐栏保存原文，未推定正式推荐或现任。山地为全省法定选区，不新增地方席次；同届三行政区票表尚未取得。；1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 9／21 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；桃园县 · 卓庆东：38964／38960票（来源异文，待原件裁定）；山地山胞 · 曾华德：20575／20567票（来源异文，待原件裁定）；澎湖县 · 许素叶：25657／25647票（来源异文，待原件裁定）；选举人数：选区汇总 9,964,132，另一来源 9,964,303，差 -171；投票人数：选区汇总 7,561,548，另一来源 7,561,562，差 -14；有效票：选区汇总 7,301,073，另一来源 7,301,076，差 -3；无效票：选区汇总 260,475，另一来源 260,486，差 -11；宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。12乡在工作台使用2011历史参考地图，不宣称当届法定边界。；原高雄县区域7人得票与当选均与清册一致，补入性别；余玲雅原印男，同县后续原件及立法机构履历核对为女，保留异文。另新增平地南区2人、山地5人的本县局部票，不能替代法定选区票或乡镇数据，不改变统计、席次及当选。；原台北县省议员公报核实19名区域及2名北区平地少数民族候选人性别、16条既有明确推荐；少数民族北区不重复计入原台北县区域范围。未变更票数、席次、当选或分乡数据。；1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计选委会原件核验。论文原页已复阅，六乡范围可参考2011历史图。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 47 人、曾任但投票前离任线索 1 人；上届女性学术身份线索 8 人。未核当届原件，不将未匹配者标为非现任。；原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。29乡区域原表接入2011历史参考图，非当届法定边界。；桃园县1989省议员11人×12乡镇132个印刷比例；66格与已有绝对票一致，同一论文内对账并非独立官方核验。另66格仅新增比例，不反算绝对票。复兴乡未列、不填零；龐靜芬党籍与正式推荐口径不同，原值并存。；新竹市志转录当届选务实录：新增两类少数民族市级7个候选票格及8项四项统计；平地北区有效54、山地有效85，候选票与实投、无效闭合。区域3人票数及统计另行核验，10条性别与推荐栏保存原文，未推定正式推荐或现任。山地为全省法定选区，不新增地方席次；同届三行政区票表尚未取得。；1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；三个独立少数民族法定选区（1、1、2席）原公告备注均空白；组织规程第2条第一款妇保规定仅限县市选出之代表，第二款为独立少数民族范围。无另设法定妇保；不是原印零。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -164,7 +164,7 @@
         "sources/history-expansion/provincial-council-1989-secondary-staging.json"
       ],
       "notes": [
-        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原台北县省议员公报核实19名区域候选人性别及15条既有正式推荐。空栏与「无」分别保留；公报不核结果或县级统计。；上届任期名录及已知异动：现任线索 8 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 1 人。未核当届原件，不将未匹配者标为非现任。；原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。29乡区域原表接入2011历史参考图，非当届法定边界。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 1／1 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原台北县省议员公报核实19名区域候选人性别及15条既有正式推荐。空栏与「无」分别保留；公报不核结果或县级统计。；上届任期名录及已知异动：现任线索 8 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 1 人。未核当届原件，不将未匹配者标为非现任。；原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。29乡区域原表接入2011历史参考图，非当届法定边界。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -189,7 +189,7 @@
         "sources/history-expansion/provincial-council-1989-secondary-staging.json"
       ],
       "notes": [
-        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；桃园县 · 卓庆东：38964／38960票（来源异文，待原件裁定）；1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计选委会原件核验。论文原页已复阅，六乡范围可参考2011历史图。；上届任期名录及已知异动：现任线索 4 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 2 人。未核当届原件，不将未匹配者标为非现任。；桃园县1989省议员11人×12乡镇132个印刷比例；66格与已有绝对票一致，同一论文内对账并非独立官方核验。另66格仅新增比例，不反算绝对票。复兴乡未列、不填零；龐靜芬党籍与正式推荐口径不同，原值并存。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 1／1 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；桃园县 · 卓庆东：38964／38960票（来源异文，待原件裁定）；1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计选委会原件核验。论文原页已复阅，六乡范围可参考2011历史图。；上届任期名录及已知异动：现任线索 4 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 2 人。未核当届原件，不将未匹配者标为非现任。；桃园县1989省议员11人×12乡镇132个印刷比例；66格与已有绝对票一致，同一论文内对账并非独立官方核验。另66格仅新增比例，不反算绝对票。复兴乡未列、不填零；龐靜芬党籍与正式推荐口径不同，原值并存。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -214,7 +214,7 @@
         "sources/history-expansion/provincial-council-1989-secondary-staging.json"
       ],
       "notes": [
-        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；澎湖县 · 许素叶：25657／25647票（来源异文，待原件裁定）；上届任期名录及已知异动：现任线索 0 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 0／1 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；澎湖县 · 许素叶：25657／25647票（来源异文，待原件裁定）；上届任期名录及已知异动：现任线索 0 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -239,7 +239,7 @@
         "sources/history-expansion/provincial-council-1989-secondary-staging.json"
       ],
       "notes": [
-        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 3 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。已核初次公告原印正数 0／1 项；空白不算原印零，仍待后续公告，少数民族名额不推定，票表与冲突状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
+        "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 3 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；初次当选公告原件逐名与既有得票核对；未列人不推定落选，山地曾華德异文仍待核。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -11412,7 +11412,7 @@
         "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
       ],
       "notes": [
-        "区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。；少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。；原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。；原苗栗县1994年林久翔18乡镇候选人票与有效票共36格另与学术资料相符，不计重复补填。；1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 5 人；已据当届公报或连续任职史料裁定 7 人；其余冲突项显示待核，不反推最终身份。；连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。；原镜像保留；正式运行数据采用当届公报裁定 7 个身份字段，候选人和各层得票记录同步。；新竹市志当届表3-10及市级汇总：三行政区平地北区6、山地15，共21个候选票格（含1个原印0）；票和分别173、131。表下注引上一届，依据章标题、候选号次及区域票核对当届，保留误引。选举人数、实投、无效票未取得；票和不替代正式有效票或分区席次。；澎湖区域省议员六乡市候选票及四项统计经政大和中选会资料核对同值，县选举人数64,170。同期刊物64,218及其分乡合计64,200留档；少数民族报表另列。；21县市336乡镇3156原印候选票及1342原印统计格吻合，12未印零票及2未印无效票按既有证据或闭合证明。7项性别/现任差异为已按当届公报裁定的旧值，不恢复。少数民族12个地方链接无返回，仍待地方票及统计；平地北南分列四项原表待核。；澎湖同期刊物：县级2个候选人总票一致，分乡4格相同；8格据逐级对账支持现行值，0格票数异文待核。分乡选举人数1格原值相同、5格经对账裁定。保留现行已收录票数，不把同期刊物小计直接覆盖正式档。；21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
+        "区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。；少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。；原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。；原苗栗县1994年林久翔18乡镇候选人票与有效票共36格另与学术资料相符，不计重复补填。；1989当选名录与任内异动对照：可能现任 46 人，其中未裁定的原始非现任标记冲突 5 人；已据当届公报或连续任职史料裁定 7 人；其余冲突项显示待核，不反推最终身份。；连续任职史料和同人当届公报、既有当选名录互证；保留原现任异文，不改票数或其他候选人。；原镜像保留；正式运行数据采用当届公报裁定 7 个身份字段，候选人和各层得票记录同步。；新竹市志当届表3-10及市级汇总：三行政区平地北区6、山地15，共21个候选票格（含1个原印0）；票和分别173、131。表下注引上一届，依据章标题、候选号次及区域票核对当届，保留误引。选举人数、实投、无效票未取得；票和不替代正式有效票或分区席次。；澎湖区域省议员六乡市候选票及四项统计经政大和中选会资料核对同值，县选举人数64,170。同期刊物64,218及其分乡合计64,200留档；少数民族报表另列。；21县市336乡镇3156原印候选票及1342原印统计格吻合，12未印零票及2未印无效票按既有证据或闭合证明。7项性别/现任差异为已按当届公报裁定的旧值，不恢复。少数民族12个地方链接无返回，仍待地方票及统计；平地北南分列四项原表待核。；澎湖同期刊物：县级2个候选人总票一致，分乡4格相同；8格据逐级对账支持现行值，0格票数异文待核。分乡选举人数1格原值相同、5格经对账裁定。保留现行已收录票数，不把同期刊物小计直接覆盖正式档。；21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。；三个独立少数民族法定选区（1、1、2席）原公告备注均空白；组织规程第2条第一款妇保规定仅限县市选出之代表，第二款为独立少数民族范围。无另设法定妇保；不是原印零。；统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -11437,7 +11437,7 @@
         "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
       ],
       "notes": [
-        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；1989当选名录与任内异动对照：可能现任 6 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。；政大逐乡直接核验 638 个原印票格、116 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。；台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。；1989当选名录与任内异动对照：可能现任 6 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 0 人；其余冲突项显示待核，不反推最终身份。；政大逐乡直接核验 638 个原印票格、116 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -24227,7 +24227,7 @@
         "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
       ],
       "notes": [
-        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 2 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 292 个原印票格、131 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 2 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 292 个原印票格、131 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。"
       ],
       "conflictScope": "ancillary",
       "priority": "P2",
@@ -24252,7 +24252,7 @@
         "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
       ],
       "notes": [
-        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 1 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 80 个原印票格、32 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 2 人，其中未裁定的原始非现任标记冲突 1 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 1 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 80 个原印票格、32 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。"
       ],
       "conflictScope": "ancillary",
       "priority": "P2",
@@ -24301,7 +24301,7 @@
         "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
       ],
       "notes": [
-        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 3 人，其中未裁定的原始非现任标记冲突 2 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 1 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 310 个原印票格、124 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届法条、区域应选席次与全省名额对账推导；非逐区公告原印；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+        "本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。；区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。；1989当选名录与任内异动对照：可能现任 3 人，其中未裁定的原始非现任标记冲突 2 人；已据当届公报裁定 1 人；其余冲突项显示待核，不反推最终身份。；原镜像保留；正式运行数据采用当届公报裁定 1 个身份字段，候选人和各层得票记录同步。；政大逐乡直接核验 310 个原印票格、124 个原印统计格；未印零票及“--”按既有证据单独记录，不冒充政大原印。；独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。；当届原公告与同期组织规程第2条核对：区域21选区9个原印正数；12区备注原印空白，法定名额不适用。空白不作原印零；少数民族票种另核，票表与边界状态不改。"
       ],
       "conflictScope": "ancillary",
       "priority": "P2",
@@ -32882,30 +32882,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0afc667afd41f2e4c6e2365f",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_plains",
-      "name": "",
-      "field": "reserved_seats_plains",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "法定妇女保障名额及适用制度（plains）：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "0d2f108a59e1908d8b7e4e68",
       "year": 1989,
       "office": "provincial-council",
@@ -32928,30 +32904,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0de9847ee395deed46d17a0f",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "0effc55d2f959ff92e4d86f6",
@@ -33000,54 +32952,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "137bd921cd92d9c7215a7398",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：9 / 21；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1463e02a992df143981f2077",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_mountain",
-      "name": "",
-      "field": "reserved_seats_mountain",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "法定妇女保障名额及适用制度（mountain）：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "16aac968a654de9b766e3f37",
@@ -33314,30 +33218,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "28e9d9deb2828c92c6d1d566",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "2e01cb118b2f2164a39d5a60",
       "year": 1989,
       "office": "provincial-council",
@@ -33360,30 +33240,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "2ea696b263b88a9a97f723a8",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "2ebafa94e7341238d691ceb5",
@@ -33458,30 +33314,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "34968862a7a15c0df4a63fa1",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "378dff52e9065a34fa0aa75e",
@@ -33604,30 +33436,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "405db75e12e7033b0156b138",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "41b4c2e760e3e20ac2426653",
       "year": 1989,
       "office": "provincial-council",
@@ -33722,30 +33530,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "47122f6a40a98ca78b34eb7c",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "4b61a664c84749f058b428ff",
@@ -34828,30 +34612,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "ab3006d59951f652800b2496",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ac7d1980c653a61ed78e499e",
       "year": 1989,
       "office": "provincial-council",
@@ -34874,30 +34634,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "aee13d7f184d181c0e2d7fc2",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "afe962905137704e3f7eee37",
@@ -35070,30 +34806,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c4a8be92e1eeaa36ab38f882",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "c708794fcb700ee0d392baa1",
       "year": 1989,
       "office": "provincial-council",
@@ -35192,30 +34904,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "cc62204cc656de0eaca424f3",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ccd57527336fe98918b38e96",
       "year": 1989,
       "office": "provincial-council",
@@ -35306,30 +34994,6 @@
       ],
       "notes": [
         "明确标注推荐：5 / 7；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "d2391a5ff19a8c7473e4bf92",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
       ],
       "priority": "P3",
       "research": null,
@@ -35650,30 +35314,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fb54eab95389de3831b5f0b7",
-      "year": 1989,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/provincial-council-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "区域妇保：初次公告原印数复核：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "fd4842f24f4f906ad5a4661b",
@@ -52174,30 +51814,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1ec587622dab17c0597456a8",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "28845bce0fa69ce5138f06b6",
       "year": 1994,
       "office": "provincial-council",
@@ -52373,30 +51989,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4125bc4d53caa04087afd069",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "41b42b13d672e5b25c3c3e55",
       "year": 1994,
       "office": "provincial-council",
@@ -52471,30 +52063,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "473853f89ac6d77311659451",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "516133b2848e3698b8bbcc08",
       "year": 1994,
       "office": "provincial-council",
@@ -52517,30 +52085,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "519ce780445e46f50586079b",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "538d8a477e523925e5db3709",
@@ -52591,54 +52135,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "563a3502c8561b6fbdc074c7",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5e234f7ac69d3ddd03ad438d",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "6dfd75baa38817ef947b7a40",
       "year": 1994,
       "office": "provincial-council",
@@ -52661,30 +52157,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6fa18d193a83e337651bb81a",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "7290a05f7c6ef0871f4c5260",
@@ -52711,54 +52183,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "77f9d32b9ea79718cb8687b8",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "782158e7670a2e99f20b6ecc",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "7ab165a4fc015a60f1408e3d",
@@ -52811,54 +52235,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "7c9812b203907819b3cb8395",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "809c2106c6d929cf5fa4dbb4",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 21；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "80d92cbff21c80550d7aea10",
       "year": 1994,
       "office": "provincial-council",
@@ -52881,30 +52257,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "81469cf0db691030a6955ba7",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "81f24dd19da9a5da1dfc6e87",
@@ -52977,30 +52329,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "83acf30dabc29818fdfe4e07",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "8476963675968d184cc64e49",
@@ -53354,30 +52682,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "98c1f8e09c7a543450ce34ee",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9e4fe453c7d38716687e6434",
       "year": 1994,
       "office": "provincial-council",
@@ -53400,54 +52704,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9fbb27bf0b026703bf5d0c08",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a0d0be015936357cf61eabaf",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_plains",
-      "name": "",
-      "field": "reserved_seats_plains",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "法定妇女保障名额及适用制度（plains）：0 / 2；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "a13f92f17251600155244e6c",
@@ -53498,54 +52754,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a63819485bbd44c04c06689b",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a6c7086f8456f0908a4b0f1f",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "a7b6460d2d686826b101cb76",
       "year": 1994,
       "office": "provincial-council",
@@ -53570,30 +52778,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a897efe9f28320a285e9eff6",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "aae4ccb1a59e505f5395ceb9",
@@ -53642,30 +52826,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "aed0a99ce702d0d3846ab8da",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "afec539655854b09719b9512",
@@ -53816,30 +52976,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bcd947f750022da3b0c9beb3",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "bd9c725b4682cacc0f6341a0",
@@ -54039,30 +53175,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "caebbd35c4b0cb7b05f334b0",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "reserved_seats_mountain",
-      "name": "",
-      "field": "reserved_seats_mountain",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "法定妇女保障名额及适用制度（mountain）：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "cb0dbd000510151a7327144f",
@@ -54285,54 +53397,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f447278a156c745cc7d8b550",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f46e39c76c7dbae05579d2c2",
-      "year": 1994,
-      "office": "provincial-council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "reserved_seats_original_notice",
-      "name": "",
-      "field": "reserved_seats_original_notice",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json"
-      ],
-      "notes": [
-        "区域妇保原公告独立核验：0 / 1；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "f92eced783632cde368063a4",
@@ -96572,30 +95636,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0776a1090cd1e7b1074093e1",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1534b110459edffb7687c78e",
       "year": 2014,
       "office": "mayor",
@@ -96740,30 +95780,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "321d7a61e396f9fc4e89d076",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "33532e87873849844a917e3c",
       "year": 2014,
       "office": "mayor",
@@ -96860,30 +95876,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "583958220023c95ef8cf95ea",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5852001eab9f9407b84e66b0",
       "year": 2014,
       "office": "mayor",
@@ -96956,96 +95948,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6ec36c32a17a843e00a52487",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "705abb269ba1f963d127e3fc",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "70946483cb4d0ae873880f98",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-06",
-        "state": "unresolved",
-        "researchPR": 214,
-        "researchPRs": [
-          214
-        ],
-        "checkedSources": [
-          {
-            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
-            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
-            "locator": "3-8.xls 第28行",
-            "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
-            "access": "蛋卷原XLS复核；整合保留原印日期"
-          }
-        ],
-        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
-        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
-      },
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "70d22dddf1158e6e641951b2",
       "year": 2014,
       "office": "mayor",
@@ -97104,54 +96006,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "75a653e8c6d26d67b9b7c913",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "760be9d9eb80dbfc808f9d6f",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -97430,54 +96284,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9be97dfe9d8013c4525038d7",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a230080c86049b9233d2f25c",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ab50754fb808505bc1fcf6f3",
       "year": 2014,
       "office": "mayor",
@@ -97488,30 +96294,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ac7f0fb639a0ed398e02ade9",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -97670,30 +96452,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "cac9cc2c47bba3e150c0bc56",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "cba77e94d57f767bf5cf688e",
       "year": 2014,
       "office": "mayor",
@@ -97776,30 +96534,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dc57f5900ba75c2003f5245f",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -97944,30 +96678,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fd5eba99803a8043bd005df8",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -105398,30 +104108,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "34136763f3d5c24863505df2",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "359795e997e4394c5c87b8b4",
       "year": 2020,
       "office": "legislative",
@@ -105734,30 +104420,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5675b465a97ced904afc87a5",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "590a6eb7d70b061774f248fd",
       "year": 2020,
       "office": "legislative",
@@ -105816,30 +104478,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6a7cdceaaeece21fb2ef1ca5",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -128951,6 +127589,29 @@
         ],
         "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。；2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举南投县 1区 4人候选票表按独立原印号次精确匹配。",
         "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "70946483cb4d0ae873880f98",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 214,
+        "researchPRs": [
+          214
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+            "locator": "3-8.xls 第28行",
+            "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+            "access": "蛋卷原XLS复核；整合保留原印日期"
+          }
+        ],
+        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },

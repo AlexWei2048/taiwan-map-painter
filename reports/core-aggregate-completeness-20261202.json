@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "1382ba1510003a6a25b74e08020016d484728c23",
+  "revision": "75201127374a2d708553063c03dd4f1efaacf5d9",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2380,33 +2380,6 @@
           "auditState": "unverified"
         },
         {
-          "key": "reserved_seats_plains",
-          "label": "法定妇女保障名额及适用制度（plains）",
-          "complete": 0,
-          "total": 2,
-          "group": "statistics",
-          "auditField": "reserved_seats_plains",
-          "auditState": "unverified"
-        },
-        {
-          "key": "reserved_seats_mountain",
-          "label": "法定妇女保障名额及适用制度（mountain）",
-          "complete": 0,
-          "total": 1,
-          "group": "statistics",
-          "auditField": "reserved_seats_mountain",
-          "auditState": "unverified"
-        },
-        {
-          "key": "reserved_seats_original_notice",
-          "auditField": "reserved_seats_original_notice",
-          "auditState": "partial",
-          "group": "statistics",
-          "label": "区域妇保：初次公告原印数复核",
-          "complete": 9,
-          "total": 21
-        },
-        {
           "group": "identity",
           "label": "正式当选标记独立核实",
           "complete": 76,
@@ -2526,33 +2499,6 @@
           "label": "选区范围及乡镇候选人得票",
           "complete": 21,
           "total": 24
-        },
-        {
-          "key": "reserved_seats_plains",
-          "label": "法定妇女保障名额及适用制度（plains）",
-          "complete": 0,
-          "total": 2,
-          "group": "statistics",
-          "auditField": "reserved_seats_plains",
-          "auditState": "unverified"
-        },
-        {
-          "key": "reserved_seats_mountain",
-          "label": "法定妇女保障名额及适用制度（mountain）",
-          "complete": 0,
-          "total": 1,
-          "group": "statistics",
-          "auditField": "reserved_seats_mountain",
-          "auditState": "unverified"
-        },
-        {
-          "key": "reserved_seats_original_notice",
-          "auditField": "reserved_seats_original_notice",
-          "auditState": "unverified",
-          "group": "statistics",
-          "label": "区域妇保原公告独立核验",
-          "complete": 0,
-          "total": 21
         }
       ],
       "conflicts": [],
