@@ -31,9 +31,9 @@ test('1994 four Tainan nonincumbents flow through native cycle loader to actual 
  assert.ok(urls.some(u=>u.startsWith(rawPath+'?v=')&&u.endsWith('-tainan1994-four-biographies-v1-keelung1994-li-cifu-gender-v1')));
  assert.ok(!L.trendSummarySourceVersion().includes('-tainan1994-four-biographies-v1'));
  const county=s.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:台南县:regional:'));
- assert.equal(county.length,97);assert.deepEqual([true,false,null].map(v=>county.filter(c=>c.incumbent_at_election===v).length),[26,8,63]);
+ assert.equal(county.length,97);assert.deepEqual([true,false,null].map(v=>county.filter(c=>c.incumbent_at_election===v).length),[27,70,0]);
  for(const [d,b,n,v] of rows){const c=county.find(c=>c.candidacy_id==='1994-council-counties:台南县:regional:第'+d+'选举区:'+b);assert.ok(c);assert.equal(c.incumbent_at_election,false);assert.equal(c.candidate_name_official,n);assert.equal(c.votes,v);assert.equal(c.elected_official,true);assert.equal(c.incumbent_source.value,false);const r=s.rows.find(r=>r.type==='council'&&r.county==='台南县'&&r.district==='第'+d+'选举区'&&Number(r.number)===b);assert.ok(r);assert.equal(r.incumbent,false);assert.equal(r.votes,v);assert.equal(r.elected,true);}
- assert.equal(county.find(c=>c.candidacy_id==='1994-council-counties:台南县:regional:第7选举区:7').incumbent_at_election,null);
+ assert.equal(county.find(c=>c.candidacy_id==='1994-council-counties:台南县:regional:第7选举区:7').incumbent_at_election,false);
  const contests=s.contests.filter(c=>c.contest_id.startsWith('1994-council-counties:台南县:regional:'));assert.equal(contests.length,10);
  for(const c of contests){const candidates=county.filter(x=>x.contest_id===c.contest_id);assert.equal(candidates.reduce((n,x)=>n+x.votes,0),c.valid_votes);assert.equal(candidates.filter(x=>x.elected_official).length,c.seats);assert.equal(c.valid_votes+c.invalid_votes,c.ballots_cast);}
 });
