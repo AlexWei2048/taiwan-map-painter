@@ -1,0 +1,2351 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "eac1baa3d1c783bc99f03fb8718b902113d96abc",
+  "generatedHead": "bc2af9e926c4db1826ba22bb680d3b8cc83f9a7b",
+  "generatorRun": 52963291366,
+  "preflightRun": 52963291372,
+  "gate": {
+    "base": "eac1baa3d1c783bc99f03fb8718b902113d96abc",
+    "candidate": "bc2af9e926c4db1826ba22bb680d3b8cc83f9a7b",
+    "oldValid": 289,
+    "newValid": 289,
+    "newlyStale": [],
+    "explicitHolds": [],
+    "errors": []
+  },
+  "oldStaleUnchanged": 167,
+  "changedDependencies": {
+    "history-loader.js": [
+      "f63991e67dbe0ceb761cd47d788840553fb8bd23",
+      "49c75adfa97d827623af651adbcc6670249bf8e1"
+    ],
+    "index.html": [
+      "43b8517d3461698dc61272e3b53a31e7dde447de",
+      "d5d92803af95bdf0159f3f8a768e887cc56a98ce"
+    ],
+    "map-v60.html": [
+      "43b8517d3461698dc61272e3b53a31e7dde447de",
+      "d5d92803af95bdf0159f3f8a768e887cc56a98ce"
+    ],
+    "reports/backfill-task-library.json": [
+      "2454ecfa52da810ed9c8318c68ecb7ff12e41cb1",
+      "7983e98fb2044c3974e56a72f8afcaeb4b3c2412"
+    ],
+    "history-local.js": [
+      "0784db610a479a65fba18d0add265f81ea61c3e4",
+      "46219a6ed618d9d8ffd0b8554e249cde26eb783b"
+    ],
+    "sources/backfill-research-ledger.json": [
+      "52e58514c19c7c8d3e42652b3d8e3f1f1b74be3f",
+      "b93f73df4deb7bd971157c0491be5eaaa6ab61fe"
+    ]
+  },
+  "affected": [
+    {
+      "number": 87,
+      "scope": "data",
+      "originalReceiptSha256": "29afc8363056ba3a7c7226794e6458a6623c3bcae864f3067f5124ac310a8ebb",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 620,
+      "scope": "data",
+      "originalReceiptSha256": "ff6b5cb259f05b874c974e263229288ba2545ba9b3f9c963d93f1f981a225498",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 346,
+      "scope": "data",
+      "originalReceiptSha256": "8923093ff04065c929605ca579411eaf88db5a9edc3d758fc7d60098165de794",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 350,
+      "scope": "data",
+      "originalReceiptSha256": "fe90431ca10668641e047005d2bcde6631c35c9e1c0e936e2442e4b53e6df69b",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 168,
+      "scope": "data",
+      "originalReceiptSha256": "29fcd772ac013a168f1524a494a9daf36d53f67b38f1d9862e80234f30ac2221",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 518,
+      "scope": "data",
+      "originalReceiptSha256": "16984898cbfb376377753f8827011e574d3535ce456fe317fd720bea7f3729da",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 522,
+      "scope": "data",
+      "originalReceiptSha256": "fe4cb9010adb6de9951c0aad784099a87444ef13ca8d265ff993dd215fea3fa8",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 530,
+      "scope": "data",
+      "originalReceiptSha256": "9f3d65048477b6ef55c43a03ce9f5684d72fce533e889a2296680215cb12912e",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 73,
+      "scope": "data",
+      "originalReceiptSha256": "7eaebf0788978e723651131d836b438b99fdfb8fbe5f6bbedab84432c0fbcb2b",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 74,
+      "scope": "data",
+      "originalReceiptSha256": "efba392278c765213a93480f32930d8012d3ce692f91fa20fe212921389c5328",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 75,
+      "scope": "data",
+      "originalReceiptSha256": "a1ecca6cf2655a8898eeafd31129bb6edbe10507c934da01de374e18cd285635",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 77,
+      "scope": "data",
+      "originalReceiptSha256": "c948bd6935a51aaf3b2663c4aefb47b911c0d7569f067ce626ac241f5cf4a253",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 79,
+      "scope": "data",
+      "originalReceiptSha256": "f1e6df60e1989a9af1c11a80a850e4e9ecaf15de2a1b89d84883968a921fa9b8",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 81,
+      "scope": "data",
+      "originalReceiptSha256": "0a21a9ac2dad0a30209288f0c9cd2f4f2734318ef8fe788ce1fdab9b676990c2",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 82,
+      "scope": "data",
+      "originalReceiptSha256": "892dbc4a43c5c537f3d71a7ebe1fa7c8e86a62dec94290303cabf7836909739d",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 181,
+      "scope": "data",
+      "originalReceiptSha256": "92b3ab9780db465e08f6cfd53230f58cb4fdb7b2dc465862770ecb2df3b9c447",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 285,
+      "scope": "data",
+      "originalReceiptSha256": "ee9bb8cdd3f32f0d2e8bdba46ddc186a14ee4b3a2855917906e457b4c8d3bfc1",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 287,
+      "scope": "data",
+      "originalReceiptSha256": "9f25a7d9283460d12c342efeb0ea3220b671a8586897fdce467b4817720d7f7e",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 288,
+      "scope": "data",
+      "originalReceiptSha256": "92c08b30c5b462ecc20b6dd12638bc0964861f81041d1eb56a55b7c309a363f7",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 290,
+      "scope": "data",
+      "originalReceiptSha256": "20a53cb9cf992b51440178133eb17b090d7f54f56aefae8b6d586463b267f996",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 106,
+      "scope": "data",
+      "originalReceiptSha256": "7078d2db599418be2acf0d0ef75477d8b684fd2bb20bc070730faa041ceefbce",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 185,
+      "scope": "data",
+      "originalReceiptSha256": "02b879b49ad57d100cdfa59b1103a604a7dfad70e8eb246bed5f7484339f8432",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 279,
+      "scope": "data",
+      "originalReceiptSha256": "a75501eb7346830e810873047bc3259e1f05643d2938d162fdbf87e0aa450809",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 217,
+      "scope": "data",
+      "originalReceiptSha256": "d7556fb5d916c30d776684ff7c6984515bae5af1bd35b218b4e545fde49c7689",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 218,
+      "scope": "data",
+      "originalReceiptSha256": "aae26347d995ac2b593da6aae188db345ba324b618cc7c60035b2fd42221c178",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 219,
+      "scope": "data",
+      "originalReceiptSha256": "0374ad1837c1671019590147a7494ec2cd5734f75667d0210b2974eb5df6f68f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 220,
+      "scope": "data",
+      "originalReceiptSha256": "b1624079809caeed6302f5c9909663b8ac271b851945ba4e14577e67cff35a0a",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 222,
+      "scope": "data",
+      "originalReceiptSha256": "6ed5111abeaf5397f50d99857d4a2fe1c153e4fa7b0dc16dcb03e957a9e4b401",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 223,
+      "scope": "data",
+      "originalReceiptSha256": "f8e4fb52db8089dddff1f75570afe04390d69d899f2d5d8266e837d67a88b14c",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 224,
+      "scope": "data",
+      "originalReceiptSha256": "4726bf5d81b334acc7ca110c4854e266204391f37432f9b0d5b94ce45e8f0d91",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 226,
+      "scope": "data",
+      "originalReceiptSha256": "6231ce6791b3a0e6b637589341bde3e00494fa3aeaca2a8d0c1c98234ca4ef3f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 227,
+      "scope": "data",
+      "originalReceiptSha256": "cc876f701596efe56e0473f97912bf3cf8a96f4b7d3e6ffa555b9c536ec14dfd",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 228,
+      "scope": "data",
+      "originalReceiptSha256": "b1d259ac272bc90781d140161d11e0b69192a5ba46cd0798aa070a2ecf481b5d",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 229,
+      "scope": "data",
+      "originalReceiptSha256": "b271e842e058c0b43fcfe2129969cc4f032538375e867cdf910c21dde5b453dd",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 230,
+      "scope": "data",
+      "originalReceiptSha256": "c42caff79c78a06bb09c46cc76033789a1f24f5a7343e2994fc6d7c5c2d512eb",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 233,
+      "scope": "data",
+      "originalReceiptSha256": "248213ed5d8471140c1060b698e5cf8deca7e6637bc774a8fd4b6a4cf052c33b",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 234,
+      "scope": "data",
+      "originalReceiptSha256": "94fb89b96496770a63bfcc1d86da6613b2cd25207f46c6a3a8dda4fb8163f57f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 235,
+      "scope": "data",
+      "originalReceiptSha256": "9973389cea1cfd06c9e2972a6d7f04f13870129ac78d1e8cca8f96d3bd7a8764",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 51,
+      "scope": "data",
+      "originalReceiptSha256": "f9a185a83970340b2835924ba2187a71c0a9c6c3160e850acc4814ccd61aa5d2",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 53,
+      "scope": "data",
+      "originalReceiptSha256": "9d9db31b4c52dcd8b68785cfb487689a9fa9b1abeb0465c29b0c0577d6c2dafe",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 54,
+      "scope": "data",
+      "originalReceiptSha256": "07bb912c641571bb29bc5f0fbc74fe20488234afb4924eee5bc156ef5910c51f",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 84,
+      "scope": "data",
+      "originalReceiptSha256": "0db2ccd7c47aa59cb642bd53896c61eb871c7a4d6149032edb0b37170038d541",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 104,
+      "scope": "data",
+      "originalReceiptSha256": "3a039cffba4ca46df8d48025506b6919b240da9f971afb85fc8a056d68324c17",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 107,
+      "scope": "data",
+      "originalReceiptSha256": "b29acfb4302c313bb8cee1a118240bac33ffa3f06e244af419cc838d251f16e1",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 110,
+      "scope": "data",
+      "originalReceiptSha256": "05c51baa1d3218623885c38267fcf5f755c7af1069c6526d6a888a54bc062a94",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 148,
+      "scope": "research_archive",
+      "originalReceiptSha256": "66dd55f1fc31a3954374d31b701638a44f2275e0356eb9dfad07a69c7f1d58c6",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 203,
+      "scope": "research_archive",
+      "originalReceiptSha256": "bca8ed921f102d673e41a3379affb021d252231b4f2d033558d200f7aaf5c1a9",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 274,
+      "scope": "data",
+      "originalReceiptSha256": "a9950976e82a32391dfef446d7629462cd67c77720e8c00745470204a7132529",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 275,
+      "scope": "data",
+      "originalReceiptSha256": "af788f28f24ea97fd560c6e3a73771b46dff792342f79ce3d69ac613e507282f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 277,
+      "scope": "data",
+      "originalReceiptSha256": "62979f128aac068fd04f9c73beda300738c5516d5025fb5f4e30c4ec9d24e811",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 278,
+      "scope": "research_archive",
+      "originalReceiptSha256": "4f6b565e7f82c7bf0bf4ded76868bc4fbb82a8a45b2056d3e52bc26fe435fb0a",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 280,
+      "scope": "data",
+      "originalReceiptSha256": "c74655612c8fac19a914eab9015e25fab916d3a307e7025c50ac76644e36543d",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 281,
+      "scope": "data",
+      "originalReceiptSha256": "610f2977438a2985554fb3b09217e728f1df8b55830bb57a48664005055707a5",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 282,
+      "scope": "data",
+      "originalReceiptSha256": "e6a9a33e9dcd4c612e514f13c8a26d26ec1f9abbb771af7add81f593db34595c",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 283,
+      "scope": "data",
+      "originalReceiptSha256": "94512e4634bba4771d11441eb24b56b644032d645b65dc6a2ab4a789bf880d27",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 284,
+      "scope": "data",
+      "originalReceiptSha256": "42b5c136d9b0e96d6d0fd553628446f0054e98431f1baf625baa406f52599ecf",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 291,
+      "scope": "data",
+      "originalReceiptSha256": "f2f0b6415f751a99fd83c8e816ffed6dda1b5ed0a4e675e5fbb0c5a83c70dfb6",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 292,
+      "scope": "data",
+      "originalReceiptSha256": "9ed41590cf6422881fbcd4e6ad9a6a53b6ec9b95aaea641e8facf9322ade94ce",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 134,
+      "scope": "data",
+      "originalReceiptSha256": "6087cb21f84e0395ba2131b932126f6699f9b47c6f07a2e8d97269c83b8bcc57",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 136,
+      "scope": "data",
+      "originalReceiptSha256": "9b9fef513b5f2147a8658922418c00755677865eb115c3716e80974e6d26a276",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 138,
+      "scope": "data",
+      "originalReceiptSha256": "062940e5887cac3b2c5c656b2c3dff23c8e8bdd56b31e95a43b1972069932486",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 140,
+      "scope": "data",
+      "originalReceiptSha256": "ba100854026bfe3c6960c4355ea9c27ab44978a4a391582a006d8dd3ae2f21ba",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 141,
+      "scope": "data",
+      "originalReceiptSha256": "34643b21f7f040de224847555e6cc706e43f2dfa76de84f8498158692991b115",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 143,
+      "scope": "data",
+      "originalReceiptSha256": "4db0d9d9a58432085d01544bf602b0cd1277efe0d427e8cdaa10b2c2c15d2357",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 145,
+      "scope": "data",
+      "originalReceiptSha256": "3041261b6bcef5ccf69fe47eabf6b03d04da729a16471e7180311a7adbbee58f",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 146,
+      "scope": "data",
+      "originalReceiptSha256": "31b3658b5e8ea337c56c5b9f0be000013fa6c187198fe6794b3ba1cd129a8e7f",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 150,
+      "scope": "data",
+      "originalReceiptSha256": "9a8269779d6fa171bb1ee0dd0a3f76e7585def615a314d067a9b74b86af7b1d5",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 151,
+      "scope": "data",
+      "originalReceiptSha256": "03c17cf769a8f383bfaab7126b7d220d04af7256ce1a527f726f850416dc2385",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 152,
+      "scope": "data",
+      "originalReceiptSha256": "73f396d9b23c2e11751fea2ffdac8f90638bd8739db30a16c24f55c1178386b8",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 240,
+      "scope": "data",
+      "originalReceiptSha256": "18840a126ed589af9fe7077a744b455ddba0991beb6d096ed7dae530f3d1b1d8",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 241,
+      "scope": "data",
+      "originalReceiptSha256": "ed2b5b95ebfe460b557f7a69c2fe5fa6a87936ef9157eb87512bdaf699dffa72",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 244,
+      "scope": "data",
+      "originalReceiptSha256": "e8a36e3592bb1f7543edf2e0233a4cbfea2f0c407035de99a5b3660c2a25080d",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 245,
+      "scope": "data",
+      "originalReceiptSha256": "396aceb51a93996e1d2f5e07d3a2424292ffffdd17c3e957f7de4de81e312853",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 246,
+      "scope": "data",
+      "originalReceiptSha256": "b618eb794eb98b485449d639f3318cc842919719e5e0dd56db313b4436be9a2a",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 268,
+      "scope": "data",
+      "originalReceiptSha256": "63fa9e25eeddbf1fad660a100ab7ccd689974a51bd616644df1c6d9590eeafbf",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 270,
+      "scope": "data",
+      "originalReceiptSha256": "762027e1a5b938dd6e6c18378e36e5ba8dfe3553b3efbffb1dcaf60b8be73e88",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 271,
+      "scope": "data",
+      "originalReceiptSha256": "42fb35e991c946d5113655812c1139967cff2ed7ab1937d30a2dede6a23dcc6e",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 272,
+      "scope": "data",
+      "originalReceiptSha256": "3ac33780f259823588eba95a4d382bb24134b961396fa4c36ce1c7d9ffe23fb9",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 273,
+      "scope": "data",
+      "originalReceiptSha256": "ab46a0669cfd0073500505067bcc38495ebf7ea720729c3c9667b7a00a30f600",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 197,
+      "scope": "data",
+      "originalReceiptSha256": "8e0b0dbd84064416c7d60070bf8b07053970a52ebdb675f797a9ff16a007fa7e",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 253,
+      "scope": "data",
+      "originalReceiptSha256": "19f303e411d1c75dcd268d0a8abefc3afa4c285b5190b597de7f3164547ec051",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 255,
+      "scope": "data",
+      "originalReceiptSha256": "001f67d92cfaf6f4b028af17a19a0e0bb346f290a2b75aa74b073f511869f307",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 257,
+      "scope": "data",
+      "originalReceiptSha256": "82c71a1fa20399e6cff9742ab06203ac255d693cb054fa329fb30fe93e437252",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 236,
+      "scope": "data",
+      "originalReceiptSha256": "6bb98b7f6ec89ebb1b3a56bea69ef117492c2c0f7b40fc52aa8b5072b29c7173",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 238,
+      "scope": "data",
+      "originalReceiptSha256": "ffadbe60bf2e6ff9684e18dafe50a5b24135d358e1712eabd35e9d705004c6ba",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 357,
+      "scope": "data",
+      "originalReceiptSha256": "334135f45f1fb9037b774c4be4c600acc9fc74acb124c0724a6b2f3582a65570",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 340,
+      "scope": "data",
+      "originalReceiptSha256": "6cb21b1c2151682a3ca2bb73bc74e457129129a3b8e39c77462c22763592fd3d",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 341,
+      "scope": "data",
+      "originalReceiptSha256": "769b6e4508ba181f83758bd946dd9ee4fa04ba10f812a8cdec1c23be17a71d6e",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 342,
+      "scope": "data",
+      "originalReceiptSha256": "28fe9fb41c3c05524e0a2a76bc5aef575ec0b2a13ab72772d712ce5dc956a445",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 415,
+      "scope": "data",
+      "originalReceiptSha256": "e475eb965ba053fa2f92b4a2bf8f7a5651eeed82dbc8f243713dde01df8bde83",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 416,
+      "scope": "data",
+      "originalReceiptSha256": "0898eb5314cfed51f59417a6cd4a3d6cb3ca8335f70985a4dd24ec8299c97e44",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 358,
+      "scope": "data",
+      "originalReceiptSha256": "2995f8a255c43dbfd969028f7fd94c606956af345ffb9bc7a3f4d6fc3ba1c898",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 361,
+      "scope": "data",
+      "originalReceiptSha256": "b7d88d5566a2fed34a6fb594b6edfbb15456932a85448c90d10325581279673e",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 363,
+      "scope": "data",
+      "originalReceiptSha256": "2f6906af137082feda50e4dd2efe4ef5e83b74fe8806cc6ac75f85b54e5ce5fa",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 89,
+      "scope": "data",
+      "originalReceiptSha256": "0b5ef96ead4142ddaefb32473dc49682143f0903864c71cbc773a1d57a0e69f2",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 90,
+      "scope": "data",
+      "originalReceiptSha256": "3cffec00763d036efdef69d633661b207513bac86f0c1a5ef6328b8187e5eea6",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 91,
+      "scope": "data",
+      "originalReceiptSha256": "97751698d32ee31419f7d304a94a5756e07480f774747e0b1103704540405413",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 155,
+      "scope": "data",
+      "originalReceiptSha256": "27f46e37d1b040ac5fe14cf66dd70273d8c182a9b2a533b6cdc427faae02015f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 156,
+      "scope": "data",
+      "originalReceiptSha256": "264e39e9d33e0d260babaa1d4ceb7aea6d9df33471375fddd649fb011f400ca7",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 158,
+      "scope": "data",
+      "originalReceiptSha256": "4e4d027a3b794c4bb5bbe7df0f8cf69dc99deccd992257fb9e4c03a7c034f161",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 92,
+      "scope": "data",
+      "originalReceiptSha256": "f1f351d1ec90f983eea2e4d706c85df0b06d7625b970cd8d5c8e94bc14128877",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 93,
+      "scope": "data",
+      "originalReceiptSha256": "36a635e96a6b9690b5bee61dd174382b4ddd3e86c8904d6d77385a3872c04b25",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 94,
+      "scope": "data",
+      "originalReceiptSha256": "e23a5e17c4b351c0b039e21f0181c5cb317ac1050d510576efa65cc758b1a4d6",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 95,
+      "scope": "data",
+      "originalReceiptSha256": "688ea9139178c872ec34b54221eb3355fb21dc1b4d43ab87e4b603244ba3f1d3",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 49,
+      "scope": "data",
+      "originalReceiptSha256": "b74a225438122d5eec79f546865b8af0c574af7b9ac1cca0705faec9bfa8192c",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 56,
+      "scope": "data",
+      "originalReceiptSha256": "ada2ec8b70b9315252a46b0a231cf34117f187c6bb42b34ac72378c6fea5e9ba",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 61,
+      "scope": "data",
+      "originalReceiptSha256": "52279a61d332f0290e6ab581e56c8850f380b5195465480455ffa24985d86be7",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 62,
+      "scope": "data",
+      "originalReceiptSha256": "ade2e4bc4c647794b59d5095a3ad6f8d1f3c979175e596ac932bafa3e6b8add5",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 97,
+      "scope": "data",
+      "originalReceiptSha256": "d37847ea68cbc9da8e07ee17af095477b7d77d3701d8d8a08bdfc4479cc1350c",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 100,
+      "scope": "data",
+      "originalReceiptSha256": "6496f4337ce13e95a058c8a9665d6a5cabe2e2ee5c37ca0d1df523c7598ba63f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 101,
+      "scope": "data",
+      "originalReceiptSha256": "59188f8080316c7b59f1878c1e67eff8febe7cb74adf393e7e228560f49256fa",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 102,
+      "scope": "data",
+      "originalReceiptSha256": "2d3927e854c4b374a727fbfbad15bf3752399771ebb09ec69f37391c5b6c7a1d",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 58,
+      "scope": "data",
+      "originalReceiptSha256": "adacb98a710d30ecfca9aeb2483a7716313d7a569a6d9d794dec9d05ff17f9c8",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 64,
+      "scope": "data",
+      "originalReceiptSha256": "b52d546b550fbbb82b6588de7f7a27774b18c9f7cb9a30e0462b6af7fdb60750",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 66,
+      "scope": "data",
+      "originalReceiptSha256": "e120c1c556075419f46b298dc18f1688147c4aa260038a61e98a211f15be9880",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 68,
+      "scope": "data",
+      "originalReceiptSha256": "701694cd18d9191f5cf098094563118a2cd959c96f09bafe8df0e799c8826919",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 69,
+      "scope": "data",
+      "originalReceiptSha256": "dd4c7a430c432c03920af78720b58aa4c27b5d040c879fa58a2efa3444e0edad",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 129,
+      "scope": "data",
+      "originalReceiptSha256": "00c2d2b1c137088345c619a14f04a7653bb09ca9a5f529322d856cd316ca003d",
+      "paths": [
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 160,
+      "scope": "data",
+      "originalReceiptSha256": "a904ec4babe5c3a59986ee29a0f45cf25740f480c86d6786ff5ddbae0c1d3217",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 212,
+      "scope": "data",
+      "originalReceiptSha256": "b97410167a66e558f2eef22d3eec42e15cfe987a1b364f9c2d1bd285b980d2cc",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 213,
+      "scope": "data",
+      "originalReceiptSha256": "b903af60774e497a425c2d4dd4776bb1d3171191ffdcec3dc7bc3bb23137a949",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 214,
+      "scope": "data",
+      "originalReceiptSha256": "3f46022d65c0c01f96bc5adae0e730a87e89c3982156f90ff412a48a3378cb27",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 215,
+      "scope": "data",
+      "originalReceiptSha256": "cc545d512fb50d3c7df572df420fa0049c4bdbd46552b33524aa714ed3f689c0",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 205,
+      "scope": "data",
+      "originalReceiptSha256": "843e67eb692dd3d35314b0d1d0d9172721a9ccddd6c9778c9182452ad3eb033e",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 207,
+      "scope": "data",
+      "originalReceiptSha256": "26d66959c7402c593914c1efe6a8236b89e6dff0e61d03b0594f90125f8edfc8",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 208,
+      "scope": "data",
+      "originalReceiptSha256": "44fb8771e830c99eb960ee96ca6ccba2796825d1e2662b5f4fb97ac34f17c9f6",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 209,
+      "scope": "data",
+      "originalReceiptSha256": "59bcbd0aa52e5fdccdc3b103af5ab3a107ee10e137761a18436234a05cfe1bf0",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 210,
+      "scope": "data",
+      "originalReceiptSha256": "67bf7669ada1e8ad177c93177883a84f3e960fc0652f5039d694004aa278fd12",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 162,
+      "scope": "data",
+      "originalReceiptSha256": "600a8250b2f25e6a9256be59a49622479600e8d91004b825a01a689077bfa8b9",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 261,
+      "scope": "data",
+      "originalReceiptSha256": "84c12807d942d797ea542b98e1df3d4b6a8d76010187d953712a39182338fff0",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 262,
+      "scope": "data",
+      "originalReceiptSha256": "678dbe73cd6a6e295f820e0f9360e0d6f9cce0ba5e988092b600ba74d7476028",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 265,
+      "scope": "data",
+      "originalReceiptSha256": "8b42514eba9090197e0423113fa7a134152f4b8183f30bc08b8b60732846fb39",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 266,
+      "scope": "data",
+      "originalReceiptSha256": "563b2b4c124c8235c88ed7c2bfc9eac4c1081d7da4988ae1251ebec96cb468b5",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-local.js"
+      ]
+    },
+    {
+      "number": 200,
+      "scope": "data",
+      "originalReceiptSha256": "8f54cd984c074653c94f9e394ad365f979d78e5dd64c76e3c9f0b94f57ea1e0a",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 295,
+      "scope": "data",
+      "originalReceiptSha256": "d9d89f4461c857b837adf92062f409c0f869b226a750c00c76f426a89937dbe1",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 163,
+      "scope": "data",
+      "originalReceiptSha256": "e50310121f4a8dcb6ecee85b19c55a7b56c8677edefac74c7c7bc5a60102b9db",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 202,
+      "scope": "data",
+      "originalReceiptSha256": "40696880c15e1a91508b407cdc82b34e53d43a97914612a7c3af285614d9727b",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 198,
+      "scope": "data",
+      "originalReceiptSha256": "3120777ae352fcdaf566cc3a472bb37b6cfc08ba93cf26b4a7dc4fe69c914b01",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 259,
+      "scope": "data",
+      "originalReceiptSha256": "fc9824e24736c844d7e93441a3ea5d4789b651a6a4b839ffa58d8196b97b2d5f",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 186,
+      "scope": "data",
+      "originalReceiptSha256": "50c675e9b5994668deecfe68d205c593877a1a36d3c18628049e0ce10cd394e4",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 180,
+      "scope": "data",
+      "originalReceiptSha256": "09c966142c3a4a4cf8c71c3bd3cdc76d2244b71495e207fec98436da17011c19",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 191,
+      "scope": "data",
+      "originalReceiptSha256": "037d6ad25d943e57750a421dfc1660c898911475797c2a39979e277f47d0f1cc",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 299,
+      "scope": "data",
+      "originalReceiptSha256": "478d2a02b5604eaf6d8b5fbc0bf177078abc5481b00dd4ed3362a623ce06ba0a",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 300,
+      "scope": "data",
+      "originalReceiptSha256": "73b654ca6306ebd3e80b875859208d10bbf651820c576bd94eb470e136fb5ee4",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 302,
+      "scope": "data",
+      "originalReceiptSha256": "ad3a81ebb8d203c4d36fb6247e5bebf107a0aa217ea2d758d917a455ad665017",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 119,
+      "scope": "data",
+      "originalReceiptSha256": "4d261220abe5f8e3c58d3d91fb952b10917c5608160bc32b870afcda201ca3e5",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 537,
+      "scope": "data",
+      "originalReceiptSha256": "a058817f1dd367205a1fde3aa516e07786fa2cbcbd39acd18974ccd4fcb6d9f8",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 549,
+      "scope": "data",
+      "originalReceiptSha256": "a09f1219d1c9e65894f89fad28154295c5c689dfacb00b446d74fb302a64347b",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 584,
+      "scope": "data",
+      "originalReceiptSha256": "93be74d5d170d3ab8439c6fbfed49cf25aee649044e9dc0b425a964a2c0294dc",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 440,
+      "scope": "data",
+      "originalReceiptSha256": "e858236199ec0c13177b73409cc87c9b9a9268ccab21b712cc5a0ecb89c991d9",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 495,
+      "scope": "data",
+      "originalReceiptSha256": "5a4f1867e72e0f38d714cd94091f2cae111edd14e3148406cf837c64369fc1cf",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "history-local.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 862,
+      "scope": "data",
+      "originalReceiptSha256": "3a7020c87d957e71c89877507906c049f112dc37e38d139c9204dfeeeb9524a3",
+      "paths": [
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 187,
+      "scope": "data",
+      "originalReceiptSha256": "28831ed18d92b4cc1c0c371c397fdbe85b4bfbd9905617470685b92fbff86801",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 193,
+      "scope": "data",
+      "originalReceiptSha256": "8c781b7ce78d357830ff97aedee57ea6dc380e809b785ae24de41104505d0106",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 194,
+      "scope": "data",
+      "originalReceiptSha256": "081e324dca5c0303c4f291bbf0baccd13946e0d3868248c03502080bf8ba61f1",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 195,
+      "scope": "data",
+      "originalReceiptSha256": "ad81dae992243b092a3e9be55c8d55ba0f39d1cc86ecb3eefe9922291c3f0844",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "map-v60.html",
+        "index.html"
+      ]
+    },
+    {
+      "number": 607,
+      "scope": "data",
+      "originalReceiptSha256": "d620684b142be6369aaef91146b0311eb757eea8f58ca86ed63c6f81f904cddf",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 608,
+      "scope": "data",
+      "originalReceiptSha256": "48ac76cb9530c055d8b9333fa7561b87c88c592a46d4414c4e796d83acc5dbb8",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 609,
+      "scope": "data",
+      "originalReceiptSha256": "76d0fe13775f6def9cf31551d4605cb9a00edd565e0877285955a3ff23fb992e",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "history-local.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 610,
+      "scope": "data",
+      "originalReceiptSha256": "f813375c0e7d8c9c1d455fbe2737f3a25b7c605ff054c8d82c650050350c43b8",
+      "paths": [
+        "history-local.js",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 611,
+      "scope": "data",
+      "originalReceiptSha256": "664a7ba2ea424eb65f67dcb6257c560d056aef0c82a8e40a445ec31aed54331f",
+      "paths": [
+        "history-local.js",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 96,
+      "scope": "data",
+      "originalReceiptSha256": "73965633a156d31d4d9f8754d52fc0e345b55b37b89731ca643e1ca6b2f1e00a",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 99,
+      "scope": "data",
+      "originalReceiptSha256": "6517b890dc4f393fcec28100b51904310cc29e7c2780cf1e0445f7606a6e75fe",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 114,
+      "scope": "data",
+      "originalReceiptSha256": "daa9fc117ecf7d5136e07714ed1b29fa2ba30658fce04c3c03465ca2d780aedc",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 670,
+      "scope": "data",
+      "originalReceiptSha256": "61574862cd0a8abdfd5df25964c8c47984b4d76f6bea00abafaa0dec95b18f7c",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 671,
+      "scope": "data",
+      "originalReceiptSha256": "5a1788512e80cdf92a8c2bc083c06f524a99990c66c4c6f7d68d561d4e9ffe92",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 672,
+      "scope": "data",
+      "originalReceiptSha256": "8be120cc956a13b5c147e5b130a32732ffd231fdb747d8a94ed5581160f59679",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 698,
+      "scope": "data",
+      "originalReceiptSha256": "8f7ba4df869b0d0ea46bdca682f0d74c546b7588e7c1121421459eafc07415bd",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 699,
+      "scope": "data",
+      "originalReceiptSha256": "d14976fc9a874f99efab4460d7756fd269905b6c5eac5c960dcece405516db1d",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 700,
+      "scope": "data",
+      "originalReceiptSha256": "7484e6c1dd5756451938f89bde6ba34bfe81242461a5c805a4dcc32868486af5",
+      "paths": [
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 703,
+      "scope": "data",
+      "originalReceiptSha256": "1cc954a4d4cdd3757fee7b8dab1c40d86fb99e1ce011029373cb3c811a8d2b41",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 705,
+      "scope": "data",
+      "originalReceiptSha256": "9bc6de31174fdefec7ba975c7942d00ffb8fca64da742a88ae9dace594a84692",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 706,
+      "scope": "data",
+      "originalReceiptSha256": "a0e93cd2b5c80b530a54bb85f9c02f186f9932f8119acdd74eeaf43aa0b13249",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 707,
+      "scope": "data",
+      "originalReceiptSha256": "daec8859cce536bd860186db51374fb14eb1c77d4f84be31f8b7c6e517fa2833",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 708,
+      "scope": "data",
+      "originalReceiptSha256": "e0449dde58cc2f10cf96c95d499d66eea058edcbc765b0bb107f6ca42949664a",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 762,
+      "scope": "data",
+      "originalReceiptSha256": "714329a2ecc4c33c1967f72be6436cad7954712dac613d279a10f7cccc59eb23",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 776,
+      "scope": "data",
+      "originalReceiptSha256": "060117b505397738e565fa14443f350c55729a77f9c26e7d7a7981b5ce653a89",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 783,
+      "scope": "data",
+      "originalReceiptSha256": "9e5b7b94c94a4504b2caab82181791bfba7c6c9e1f74567063480f962d24e2c1",
+      "paths": [
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "map-v60.html"
+      ]
+    },
+    {
+      "number": 895,
+      "scope": "data",
+      "originalReceiptSha256": "ad4181ad2736c5b7357ac6cec913bcb3b59437e9d4b5fd91c38b58fb9beebc0c",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 897,
+      "scope": "data",
+      "originalReceiptSha256": "f8d5b2c788d47ee3b9e1069d86e46895c4a10b63ff65c0566cd7b86cb9d4ef90",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 898,
+      "scope": "data",
+      "originalReceiptSha256": "1aeb1654668224d02b942aaea5cbe4513b6500cb3ed16e0aa4562912ff165a1a",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 821,
+      "scope": "data",
+      "originalReceiptSha256": "afd5eb41a301fd20496ec73cb06ace75157bdabce696320ada008758ca38ee02",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 719,
+      "scope": "data",
+      "originalReceiptSha256": "293a2132cafd4612d1b90ecf02fbf04c7ce019d5c9e9b8515036c41b900501a2",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 720,
+      "scope": "data",
+      "originalReceiptSha256": "dada2cfa32aa20735aa00ee7398ac98179b0546e6ed21a639e2e2d50a6a94eb7",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 735,
+      "scope": "data",
+      "originalReceiptSha256": "950c82d5bc62bcd675b2180692e112ae3053f6c6b0b37241be2bea697f1679d1",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 738,
+      "scope": "data",
+      "originalReceiptSha256": "fcc3de3cb0d214a8f2e6b31d1223cc5b4041e8c2f08592baa6ff9735aa9bf752",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 424,
+      "scope": "data",
+      "originalReceiptSha256": "626fd8f0ae1c946a11305317d1ecdf1026f29264cbdd9acd36f750b0fce11d8a",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 425,
+      "scope": "data",
+      "originalReceiptSha256": "ecf89fad5dbe782bd64432419d1b696f5f725f811fbc0a8ec774f45255271b8d",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 492,
+      "scope": "data",
+      "originalReceiptSha256": "27562edc76034acc95b81691e4bdfbf2f084fabfe1f5b256a74e7dcf37fe5ff4",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 612,
+      "scope": "data",
+      "originalReceiptSha256": "ca4ef15b90aba905f19cb09ef54983c354bf1271aff49fe968b8c9d8adad2a7a",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 465,
+      "scope": "data",
+      "originalReceiptSha256": "a5114ea1f5e3136fbad4275fe1a9a847943588572f2494de957fb85c28872a96",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 472,
+      "scope": "data",
+      "originalReceiptSha256": "facb6f20b260112d29226ce72efa2915aeb8ae19972c32d5e3f61f76547684a0",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 487,
+      "scope": "data",
+      "originalReceiptSha256": "c9729c204b941fe190757d9b560123e89927af59604e0a87f6f78a9f53a2dfa1",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 533,
+      "scope": "data",
+      "originalReceiptSha256": "b637a40758e7b7e4c6f71abc683cd43730d0182d27bdb7bc92b7ee0326710a4f",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 573,
+      "scope": "data",
+      "originalReceiptSha256": "1b76fa08aa6d0194b781060ae0567ed0f3375f13a2220959aebc8f676edc3fd1",
+      "paths": [
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 535,
+      "scope": "data",
+      "originalReceiptSha256": "74c659ebdddfb4035e2e3184980bcab75b1ab06a436e7ea91e6266979d9364db",
+      "paths": [
+        "history-local.js",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 434,
+      "scope": "data",
+      "originalReceiptSha256": "6a10f05a40d5fa70fb31713c10fa024860c5fcf945ce77bb0d014ae1c7d00f0f",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 435,
+      "scope": "data",
+      "originalReceiptSha256": "0500a25e2003566fc2f4c8a10790aae7b8b2164713baf7767ca3e2176158b246",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 438,
+      "scope": "data",
+      "originalReceiptSha256": "4dadbbb50be960af5a6cc1011a480527e758907b32b7ec13e1ba2658e4e03aa9",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 546,
+      "scope": "data",
+      "originalReceiptSha256": "4ae6a851cf3ce4aa42009e85e6974a4a7a13f0342dd06fbb3afe5ac314e752c2",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 431,
+      "scope": "data",
+      "originalReceiptSha256": "366b47a278257dfe9fd272de57094a5a2a187fbc77c7d18dd753cb2d056279c7",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 660,
+      "scope": "data",
+      "originalReceiptSha256": "a942d1c592a24815fcd7d8ad19917fbba6fa0d8e0877d3d0b98ff3d5f129eff3",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 433,
+      "scope": "data",
+      "originalReceiptSha256": "172a5bc7a9c70a0cfb7dddee316f080ea316f0e19f00eaad8b333cd4757e5f79",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 467,
+      "scope": "data",
+      "originalReceiptSha256": "9b0da0b5abe3fc9c1cdf5d656d0af56bc6da83b5ced06ef791338c5831cd4a87",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 478,
+      "scope": "data",
+      "originalReceiptSha256": "6ede6f8a316ff6d1befdcd1efb303d0ca1026d7cf0355c6e07100d27e411afed",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 501,
+      "scope": "data",
+      "originalReceiptSha256": "117781b2d4bb52a97c6456fd00266659f76becbb088b88c861a2193ada76d042",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 539,
+      "scope": "data",
+      "originalReceiptSha256": "8c8a9c9b7bbaeb3ab97f7d466f8d23627b726351fd41323b7708d935d112a78a",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 588,
+      "scope": "data",
+      "originalReceiptSha256": "5f5c5f3f9140f10f5eeeab16497218642bb5484133f7ee2ea924afb55e857237",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 591,
+      "scope": "data",
+      "originalReceiptSha256": "3cd109c4d8bd77c06f38e0c1c221eda22b8bb5234f687e13defc700aac8c762a",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 634,
+      "scope": "data",
+      "originalReceiptSha256": "054a148007bd06d93adb20488a22e0138de4ff00144e565fd9f0e44f9babaa0c",
+      "paths": [
+        "index.html",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 590,
+      "scope": "data",
+      "originalReceiptSha256": "7c0401d0bd72fe63d45b98d945ffe80f2a5baab0401031e456862b236e402b04",
+      "paths": [
+        "index.html",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 589,
+      "scope": "data",
+      "originalReceiptSha256": "7f9f5dfa21e5ebd27eb1c769aa9ef70faff017afaf403672e0ad0b56d059e036",
+      "paths": [
+        "index.html",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 593,
+      "scope": "data",
+      "originalReceiptSha256": "23c26f8608af71c57d7a7db5332fb52dbe2229033cf5113b3281f08bdbb92c96",
+      "paths": [
+        "index.html",
+        "history-loader.js"
+      ]
+    },
+    {
+      "number": 592,
+      "scope": "data",
+      "originalReceiptSha256": "db8d11be153d7969ab8dc5bbb05cc9367676827d29ae10ee977b62ac911fb93b",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 596,
+      "scope": "data",
+      "originalReceiptSha256": "7944212015a80c17ec70378501d9034498c49cc6b8cb986ab5087230d3762431",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 594,
+      "scope": "data",
+      "originalReceiptSha256": "940678c93dde7600b308082ef31d5bb9b969f75357a0d8b4660552f5eb67976a",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 595,
+      "scope": "data",
+      "originalReceiptSha256": "87ca4fe430683748c0bd6ed710469c3629ffcdba56942c992ce926f0d9957318",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 598,
+      "scope": "data",
+      "originalReceiptSha256": "4117f68605ab55766e3c46ea5018fa2debfef21be1e41a97980e06599598cc15",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 597,
+      "scope": "data",
+      "originalReceiptSha256": "e74eaab7ea8e1d3909c12d73ad808c2af5a6b6d1bc12222be57ba3acb5e01fce",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 585,
+      "scope": "data",
+      "originalReceiptSha256": "508123512d8105d50a0caf83e7f5a62d70f3db4b1677db48deec6c3477e6186f",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 586,
+      "scope": "data",
+      "originalReceiptSha256": "9dde1b66e659dab5ee73273c2335f9dcbfe871526f73113fe3d0c519bd80d1fc",
+      "paths": [
+        "history-local.js",
+        "reports/backfill-task-library.json",
+        "history-loader.js",
+        "index.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 565,
+      "scope": "data",
+      "originalReceiptSha256": "17c6a612deb3024dfc7355f0f402e957336875666612f26e5f0000b8abeba645",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 544,
+      "scope": "data",
+      "originalReceiptSha256": "587fdba010e9620753ded39a85421e0ad78b49ebc6b25cd7420ea309813c1f4c",
+      "paths": [
+        "history-loader.js",
+        "index.html"
+      ]
+    },
+    {
+      "number": 558,
+      "scope": "data",
+      "originalReceiptSha256": "c16f70217fed303b6a8172fdb91bb2212ebf7edaa694e9ea0ba90a77e9f30d08",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 506,
+      "scope": "data",
+      "originalReceiptSha256": "9ce696e1ef3afe7ad7e8583206f13893ae57d9f3828176b73a36ed1134e63680",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 758,
+      "scope": "data",
+      "originalReceiptSha256": "24745fe3703f7f3000c35e6e5f5334520440560173284d1d1810a638eca7cc86",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 759,
+      "scope": "data",
+      "originalReceiptSha256": "b585d1ca004662e98c3c265b71b98edfb16ee9767ba6e90d146e279556cb472e",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 763,
+      "scope": "data",
+      "originalReceiptSha256": "cbd2b2e765828eb8d343542fb97f0a9c17e45248387cd023b7bbda9d45c5e2a3",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 765,
+      "scope": "data",
+      "originalReceiptSha256": "52dce6f706bb952cf173f3593c4f48032943e945d66e830f8277f8a50f31cd09",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 769,
+      "scope": "data",
+      "originalReceiptSha256": "f77bf509cfae8716840670b45e1ca1f358832a5e94851fe9a5c76be74a53ece9",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 773,
+      "scope": "data",
+      "originalReceiptSha256": "387441b51c1b35493238ac0bb3c99161f2c10b1cd20d02547d44bcc3830df73e",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 779,
+      "scope": "data",
+      "originalReceiptSha256": "320503ad5d63bb4471da682124031c1780c968a82c951b0ecf94ca97cb635ab6",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 795,
+      "scope": "data",
+      "originalReceiptSha256": "f1376da3dbb8868d355e7796cbbc02a2e1159fd1844fff9109e19caaa8bce617",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 805,
+      "scope": "data",
+      "originalReceiptSha256": "b9d95ef2e67ccbfca9332be2f5f236ecd7f6c11fad15f000c93d0a9e923d735c",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 791,
+      "scope": "data",
+      "originalReceiptSha256": "55ffbc0bc8c1293a8cf63765f97369313318622c01846fd3dd28483f732e6026",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 760,
+      "scope": "data",
+      "originalReceiptSha256": "9e7a2485936d7d188e3ece80b2e5630edeef71307930d4005205e8329b05ac30",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 764,
+      "scope": "data",
+      "originalReceiptSha256": "8e7e436f00f3d8e518b40d85d79ffc103564c1ab4b0cb11b8ab2a6186665789d",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 766,
+      "scope": "data",
+      "originalReceiptSha256": "471dc04516eaac91671c9ad4e2d097dc2b056f24ceecdaf93fd8c07bfd6ab248",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 802,
+      "scope": "data",
+      "originalReceiptSha256": "f63d77fa7dfd3caadcb05a55df60e0e2498860bd714fcbe04df6ddf551c43c51",
+      "paths": [
+        "history-loader.js",
+        "index.html",
+        "map-v60.html",
+        "history-local.js",
+        "reports/backfill-task-library.json",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 808,
+      "scope": "data",
+      "originalReceiptSha256": "54f4fde8243eb0c394bde26aba6a142a24323fa1ac285ce53eacc42cb2bbc9e7",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json",
+        "index.html",
+        "map-v60.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 767,
+      "scope": "data",
+      "originalReceiptSha256": "31230101ad1224a0e18ed7ee819e6999d9ecebbaa76e2984cec139c17d50d6e3",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json",
+        "index.html",
+        "map-v60.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 770,
+      "scope": "data",
+      "originalReceiptSha256": "b1c3fd4cf649050e35284963c2262c5f85994b2f1636625e9a2b7c31529952db",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json",
+        "index.html",
+        "map-v60.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 775,
+      "scope": "data",
+      "originalReceiptSha256": "7c7a82789881ce41f24f5b0ea35e7f52d095cae9bdeed0df90988863f5fe5bf4",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json",
+        "index.html",
+        "map-v60.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 774,
+      "scope": "data",
+      "originalReceiptSha256": "72ff8e0ccc50a8042b5ef1a6bbfb16ee207f0e0bb713784b8e57a08a33c3d4b9",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json",
+        "index.html",
+        "map-v60.html",
+        "sources/backfill-research-ledger.json"
+      ]
+    },
+    {
+      "number": 729,
+      "scope": "data",
+      "originalReceiptSha256": "62364d3e4383500109a7a90180b8d4417eddad494b5911e8bdfcbeef84e63a49",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 730,
+      "scope": "data",
+      "originalReceiptSha256": "d175fa11567dad062a101db8700bb42a15742f79ae5c332b294881cae195ba2b",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 731,
+      "scope": "data",
+      "originalReceiptSha256": "853b43f6128866cc9b2a2ce788e23965fd9f9877d97908e00d7ccc98de143116",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 732,
+      "scope": "data",
+      "originalReceiptSha256": "367c2104019d1252f71c3d767c25deb83b9fb25f9390acaac9573aaa145f6741",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 734,
+      "scope": "data",
+      "originalReceiptSha256": "91c09ff91d229ae203f00525a23e8f376a5f8bdd97d5bfa226c79adbc5230fe8",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 771,
+      "scope": "data",
+      "originalReceiptSha256": "7ba2e61c76f0636986b0fd4cb9721d261bbcd97c70c8a64f2bd6f9b8a10569a5",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 768,
+      "scope": "data",
+      "originalReceiptSha256": "b6e9dc476005c74d8cfd4bfff32299e85ebfc4723bd0f1fcdd6ce1c29fa7a1df",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 780,
+      "scope": "data",
+      "originalReceiptSha256": "40c4de7002eabd30acb9764235dae59e673602b400ad5af3d8be5229ddaea200",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 781,
+      "scope": "data",
+      "originalReceiptSha256": "5dbb78b30363d0b53c07c7be6abf7c2b879b538d6d868ff2e32f30636befcee9",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    },
+    {
+      "number": 787,
+      "scope": "data",
+      "originalReceiptSha256": "7e7e88ea5af6122228d533e2c57fd25d180ba0639d3393a259d8559b8abebcae",
+      "paths": [
+        "history-loader.js",
+        "reports/backfill-task-library.json"
+      ]
+    }
+  ],
+  "checks": [
+    "全量复放1994年议员2167条候选及3522条展示记录，63条原台南县任职空值补齐；第一选区7号另有唯一显示异文蔡登瀛，候选档原名蔡登贏保留，票数、当选、党籍和全量选区不变。",
+    "第十二届完整49席与投票前45名交叉，另核对第十三届50人和1998年政大资料。11项本地测试通过。",
+    "定期任务4924至4861仅移出对应63个任务，无新增。其余三库同版。原有效回执范围、遗留项、关闭和冻结状态不变。"
+  ]
+}
