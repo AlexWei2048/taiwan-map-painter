@@ -184,6 +184,90 @@
   if(changed!==expected)fail();
   return {...archive,districts:archive.districts.map(d=>changes.get(d)??d)};
  }
+ function apply1994TaitungTerm(archive){
+  const county='臺東縣',ds=archive.districts.filter(d=>d.county===county);
+  const prior=new Map([["尤憲榮",1],["李榮福",1],["劉櫂漳",1],["陳芳雄",1],["謝明珠",1],["張戍金",1],["邱寶蘭",1],["毛可龍",1],["涂成財",1],["張卓然",2],["饒達奇",2],["李忠憲",3],["邱一郎",3],["李仁生",4],["葉寶山",4],["張水亦",4],["徐慶元",5],["郭玉明",6],["林昌榮",6],["王福源",7],["林三妹",7],["陽金元",8],["蘇冠銘",9],["陳建明",9],["高秋德",9],["胡武仁",10],["宋坤龍",11],["章進枝",12],["林正行",13],["廖班佳",14]]),evidence={"source_url":"https://tm.ncl.edu.tw/article?u=017_037_0000408362","source_sha256":"c7fafc87f67d2132f726914e371f1b6f236262ce25cf8e760f356ffb1fc2c4ed","secondary_source":"https://tm.ncl.edu.tw/article?u=017_037_0000408400","secondary_source_sha256":"9f4237d9473826b9951cd5cdebdb48f11a31cc67e45ecbe8e178140d1342e33f","source_report":"sources/history-expansion/research/1994-taitung-term-chronicle/evidence.json","method":"prior_elected_roll_and_term_chronicle","confidence":"inferred_from_official_election_records","election_date":"1994-01-29","limitation":"仅作名册推定，未获投票日任免簿。纪事不等于人事异动全册，未检出补选不能单独判否。发现任内异动、更名或更强证据须重审。"};
+  const decisions=[
+   [1,"regional",1,"鄭進權",1380,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",2,"張英松",2210,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",3,"謝明珠",2338,"中國國民黨","女",false,true,null,"前届第1区同名当选，任期纪事未见其另任或离职证据，推定现任。2005年台东县第十六届议员选举公报第1区5号謝明珠经历栏，自述四届，未列届次，不能独立证明第十二届，仅辅助核对。"],
+   [1,"regional",4,"陳芳雄",2412,"中國國民黨","男",true,true,null,"前届第1区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [1,"regional",5,"涂成財",2658,"中國國民黨","男",true,true,null,"前届第1区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [1,"regional",6,"邱弘照",1374,"民主進步黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",7,"鄭安定",2701,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。2005年台东县第十六届议员选举公报第1区6号鄭安定经历栏，自述第十三、十四、十五届县议员及台东市民代表，仅辅助核对。"],
+   [1,"regional",8,"施向青",3370,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。2005年台东县第十六届议员选举公报第1区7号施向青经历栏，自述第十三、十四届县议员及台东市民代表，仅辅助核对。"],
+   [1,"regional",9,"邱寶蘭",2115,"中國國民黨","女",false,true,null,"前届第1区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [1,"regional",10,"陳進丁",1939,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",11,"吳新榮",484,"民主進步黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",12,"王輝賢",2934,"無黨籍","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",13,"尤憲榮",3030,"中國國民黨","男",true,true,null,"前届第1区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [1,"regional",14,"林世明",2857,"無黨籍","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",17,"王百禕",585,"新黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",18,"陳明發",2079,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [1,"regional",19,"楊樹勳",2057,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [2,"regional",1,"邱慶華",2082,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [2,"regional",2,"吳進福",1510,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [2,"regional",3,"馬賡蘭",1238,"中國國民黨","女",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [2,"regional",4,"張清忠",2556,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [2,"regional",5,"楊進源",280,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [3,"regional",2,"楊瑞華",1608,"民主進步黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [4,"regional",4,"張水亦",2455,"中國國民黨","男",false,true,null,"前届第4区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [4,"regional",6,"張茂益",2506,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。2005年台东县第十六届议员选举公报第4区1号張茂益经历栏，自述第十三、十五届县议员，关山镇第十二、十三、十四届代表、主席，仅辅助核对。"],
+   [5,"regional",1,"李錦慧",4232,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。2005年台东县第十六届议员选举公报第5区1号李錦慧经历栏，自述太麻里乡民代表及第十三、十四、十五届县议员，仅辅助核对。"],
+   [5,"regional",2,"黃茂祥",2351,"民主進步黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",1,"胡玉月",257,"中國國民黨","女",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",2,"羅福慶",998,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",3,"江登輝",948,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",4,"郭玉明",1141,"中國國民黨","男",true,true,null,"前届第6区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [6,"plains",5,"郭吟蘭",599,"中國國民黨","女",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",6,"陳安稔",1073,"無黨籍","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",7,"高清峰",36,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [6,"plains",8,"洪玫璉",697,"中國國民黨","女",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。2005年台东县第十六届议员选举公报第6区2号洪玫璉经历栏，自述台东市民代表第四至七届及第十五届县议员，仅辅助核对。"],
+   [7,"plains",1,"王福源",1598,"中國國民黨","男",true,true,null,"前届第7区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [7,"plains",2,"林三妹",1006,"中國國民黨","女",false,true,null,"前届第7区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [7,"plains",3,"謝進福",1474,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [8,"plains",1,"陽金元",450,"中國國民黨","男",false,true,null,"前届第8区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [8,"plains",2,"高源治",531,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [8,"plains",4,"楊天送",164,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [8,"plains",5,"林錦章",512,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [9,"plains",1,"嚴春雄",1274,"無黨籍","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [9,"plains",2,"陳建明",1201,"中國國民黨","男",false,true,null,"前届第9区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [9,"plains",4,"林秀妹",697,"中國國民黨","女",false,false,"林三妹","前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。近名林三妹本届另列第7区2号，独立参选。"],
+   [9,"plains",5,"高秋德",1111,"中國國民黨","男",false,true,null,"前届第9区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [9,"plains",6,"楊繡穗",1372,"中國國民黨","女",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [9,"plains",7,"吳天福",1695,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [10,"mountain",1,"余金故",193,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [10,"mountain",2,"胡武仁",1064,"中國國民黨","男",true,true,null,"前届第10区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [11,"mountain",1,"宋坤龍",1249,"中國國民黨","男",true,true,null,"前届第11区同名当选，任期纪事未见其另任或离职证据，推定现任。"],
+   [12,"mountain",1,"陳建台",690,"無黨籍","男",true,false,"陳建明","前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。近名陳建明本届另列第9区2号，独立参选。"],
+   [12,"mountain",2,"張秋明",530,"中國國民黨","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [12,"mountain",3,"胡昭青",214,"無黨籍","女",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [13,"mountain",1,"董進輝",1644,"中國國民黨","男",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [14,"mountain",1,"郭健平",683,"無黨籍","男",false,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"],
+   [14,"mountain",2,"周雅雯",533,"中國國民黨","女",true,false,null,"前届全县30名当选人中无同名，结合就职及任内异动纪事核对后推定非现任。"]
+  ];
+  const fail=()=>{throw Error('1994台东县议员任职名册核验失败')};
+  const all=ds.flatMap(d=>d.candidates),byName=new Map(all.map(v=>[v[1],v]));
+  if(ds.length!==14||new Set(ds.map(d=>d.number)).size!==14||prior.size!==30||
+     all.length!==69||byName.size!==69||all.filter(v=>v[5]).length!==30||
+     all.reduce((sum,v)=>sum+v[2],0)!==107019||
+     ds.some(d=>d.valid_votes!==d.candidates.reduce((sum,v)=>sum+v[2],0)||d.seats!==d.candidates.filter(v=>v[5]).length))fail();
+  const updated=new Map();
+  for(const [district,kind,number,name,votes,party,gender,elected,value,peer,reason] of decisions){
+   const d=ds.find(d=>d.number===district&&d.electorate===kind);
+   const v=byName.get(name);
+   if(!d||!d.candidates.includes(v)||JSON.stringify(v)!==JSON.stringify([number,name,votes,party,gender,elected])||
+      prior.has(name)!==value||(value&&prior.get(name)!==district))fail();
+   const near=[...prior.keys()].filter(n=>n.length===name.length&&[...n].filter((ch,i)=>ch!==name[i]).length===1);
+   if(near.length!==(peer?1:0)||(peer&&(near[0]!==peer||!byName.has(peer)||!decisions.some(r=>r[3]===peer&&r[8]===true))))fail();
+   if(!updated.has(d))updated.set(d,{...d,incumbent_sources:{...d.incumbent_sources}});
+   const sources=updated.get(d).incumbent_sources;
+   if(Object.hasOwn(sources,number))fail();
+   sources[number]={...evidence,original_name:name,ballot_number:number,votes,value,
+    source_locator:'《臺東縣史》1990年1月20日当选名单、3月就职纪事及任内异动复核。'+reason};
+  }
+  return {...archive,districts:archive.districts.map(d=>updated.get(d)??d)};
+ }
  function apply1994NearNameDecisions(archive){
   const evidence={"桃園縣":{"source_url":"https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-01/013z-12-01-0068.jpg","source_sha256":"94dcdf410eff639ad8ee58a0d00f9bf948e29f87b5161ccd219163b216ad4920","secondary_source":"https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-1213.jpg","secondary_source_sha256":"39841ffc211cf31fbfa290fe66ef815492eb222635d0e5e59e7afb68857d9e98","source_report":"sources/history-expansion/research/1994-council-name-reconciliation/evidence.json","method":"cross_term_ballot_identity_review","confidence":"inferred_from_official_election_records","election_date":"1994-01-29"},"臺中縣":{"source_url":"https://www.tccc.gov.tw/wb_history02.asp?cno=152&zno=160","source_sha256":"d349ef44339cf197d7a4afcd05e0f7a1aacba4b067355e4a39fed2e6a305bca2","secondary_source":"https://www.tccc.gov.tw/wb_history02.asp?cno=153&zno=160","secondary_source_sha256":"6d9241d303cca38671436a157b56ad000b0cee4f02916e9807ed8371165ab2ac","source_report":"sources/history-expansion/research/1994-council-name-reconciliation/evidence.json","method":"cross_term_ballot_identity_review","confidence":"inferred_from_official_election_records","election_date":"1994-01-29"},"臺中市":{"source_url":"https://www.tccc.gov.tw/wb_history02.asp?cno=152&zno=161","source_sha256":"d7573c1e22f0c53c69b91103a7d3a1ac993912c518c4336a979c4bb90fcd1230","secondary_source":"https://www.tccc.gov.tw/wb_history02.asp?cno=153&zno=161","secondary_source_sha256":"b6d7a9ad3e3089d194e515da1926f4be97a2327f9803056ef13db8d87ef02d9b","source_report":"sources/history-expansion/research/1994-council-name-reconciliation/evidence.json","method":"cross_term_ballot_identity_review","confidence":"inferred_from_official_election_records","election_date":"1994-01-29"},"基隆市":{"source_url":"https://kmc.digital.th.gov.tw/application.php?act=getimg&file=012c-12-08/012c-12-08-1354.jpg","source_sha256":"40498862e5399f5ad5cba050c9e282a22e95a2a180bfc3600ff3fc1ab58a67d3","secondary_source":"https://kmc.digital.th.gov.tw/application.php?act=getimg&file=012c-13-01/012c-13-01-0972.jpg","secondary_source_sha256":"b47c4b31e4f6f81d8de97359f88a10fbd03a57da1d597c02a5067d7ae0a88a08","source_report":"sources/history-expansion/research/1994-council-name-reconciliation/evidence.json","method":"cross_term_ballot_identity_review","confidence":"inferred_from_official_election_records","election_date":"1994-01-29"}};
   const rules=[
@@ -611,7 +695,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(apply1994NearNameDecisions(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCounty1994Roll(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyYunlin1994TermReview(applyPenghu1994CouncilTerm(archive)))))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(apply1994TaitungTerm(apply1994NearNameDecisions(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCounty1994Roll(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyYunlin1994TermReview(applyPenghu1994CouncilTerm(archive))))))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1670,7 +1754,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={apply1994NearNameDecisions,applyTainanCounty1994Roll,applyYunlin1994TermReview,applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={apply1994TaitungTerm,apply1994NearNameDecisions,applyTainanCounty1994Roll,applyYunlin1994TermReview,applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
