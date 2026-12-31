@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "scope": "Prior published 1990 Lienchiang township-chief three electorate counts only",
+  "actualPublishedMain": "03dd5413af1e3fa790caf2a5b5d17288cf8b8497",
+  "originalPR": {
+    "number": 558,
+    "head": "6b629e0e823dd4bc3d29985c008a92824eacbd86",
+    "changedFiles": [
+      {
+        "path": "reports/research-handoffs/20261209-lienchiang1990-electorates.md",
+        "original": "17dd70fa40013068e10a34a58516fafcbda456cd",
+        "main": "17dd70fa40013068e10a34a58516fafcbda456cd",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json",
+        "original": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+        "main": "a542605d24bd1197e7799709bcb0deb4d83742ac",
+        "originalSame": true
+      },
+      {
+        "path": "sources/history-expansion/research/1990-lienchiang-township-electorate/verify.py",
+        "original": "b02005a692ca7343bf66d96e161b6dd90a87aa21",
+        "main": "b02005a692ca7343bf66d96e161b6dd90a87aa21",
+        "originalSame": true
+      }
+    ]
+  },
+  "dedup": {
+    "receipt558Absent": true,
+    "prior127": "five candidate vote rows/four winners only",
+    "prior129": "incumbency only; electorate task deliberately open"
+  },
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1990_01.pdf#page=43",
+    "httpStatus": 200,
+    "bytes": 40306177,
+    "sha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+    "pdfPage": 43,
+    "printedPage": 2,
+    "date": "1990-01-22",
+    "publication": "馬祖日報",
+    "article": "選舉後的深思與警惕",
+    "freshVisual": true,
+    "crop": [
+      610,
+      460,
+      817,
+      935
+    ],
+    "observed": "南竿鄉選舉人數一七四二、得票一三二八；北竿鄉選舉人數七一四、得票五五二；東引鄉選舉人數四六二、得票二八六；北竿、東引、南竿同額選舉。",
+    "limits": "Contemporary newspaper, not official signed return. The separate 諮代 article is not same ballot."
+  },
+  "runtime": {
+    "path": "history-coverage.js",
+    "blob": "aa18bd9f4919730466f0ab2c365f5b0d16c824a7",
+    "function": "appendLienchiang1990Returns",
+    "guards": [
+      "same pollingDate/office/county/nature, taskId9ef958..., PDF43 and original SHA",
+      "raw Chinese digits match integers, baseline original null and unique towns, registered>=valid, candidate crosscheck and Dongyin actual ballots/invalid checked"
+    ],
+    "actualPriorFields": [
+      [
+        "南竿鄉",
+        1742
+      ],
+      [
+        "北竿鄉",
+        714
+      ],
+      [
+        "東引鄉",
+        462
+      ]
+    ],
+    "registeredOrder": [
+      1742,
+      714,
+      null,
+      462
+    ],
+    "candidateVotes": [
+      1328,
+      552,
+      180,
+      125,
+      286
+    ],
+    "totalValid": 2471,
+    "dongyin": [
+      462,
+      391,
+      286,
+      105
+    ],
+    "countyRegistered": null,
+    "actualFieldAssignment": "archiveTownships candidate.statistics.registered_voters, registeredVotersSource, 3/4 metric",
+    "partialSum": 2918,
+    "rosterVerified": false,
+    "officialSourceVerified": false
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=558-adoption#/history/township/1990/%E8%BF%9E%E6%B1%9F%E5%8E%BF?level=town&metric=party&electorate=all&view=candidates",
+    "loader": "history-loader.js?v=loader-b975fbf13f5e919ad78897b181b47162a91f47f6",
+    "visibleSummary": [
+      "2,918（部分）",
+      "3/4个已收录选区",
+      "391（部分）",
+      "2,471",
+      "105（部分）",
+      "投票率 暂无资料",
+      "5 candidates/4 winners"
+    ],
+    "visibleCoverage": [
+      "部分已核实",
+      "来源核验：部分数据已核验 · 名录核验：人数已核实，逐人待核",
+      "南竿1742、北竿714、东引462选举人数",
+      "莒光及全县选举人数、号次、正式推荐、其他三乡实投和无效票、原始选务公告仍待核"
+    ],
+    "actualLink": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json"
+  },
+  "remainingKeys": [
+    "08a3d24e06238d38852a4ef1",
+    "9ef958511ae518502af526bb",
+    "ffef09cec1fd767bf45f074f",
+    "011b802a1ed91fad8e1867ec",
+    "1f303bc38f543271e264c252",
+    "4be0694f8608c1ee74395b6e",
+    "5387dda661b87b11d986373a",
+    "5cd67b62bcb5cc058d55fa28",
+    "6442f784eadc269c976d37ee",
+    "a6d25390dd8a3f95651963ce",
+    "c1a00f5b887eda744fb07e0b",
+    "eaf915845a7750cc82c41640",
+    "village-scope:township:1990:连江县"
+  ],
+  "activeVillageFields": [
+    "polling_date",
+    "applicable_ballots",
+    "election_date_roster",
+    "original_returns",
+    "statistics",
+    "boundary",
+    "mapping"
+  ],
+  "netNewFormalData": 0,
+  "netNewMaps": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

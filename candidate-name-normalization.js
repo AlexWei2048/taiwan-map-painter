@@ -100,9 +100,11 @@ const pairs=[
  ],
  // CEC 2024 final candidate announcement No. 1123150624, p.6,
  // plains ballot 8: the official personal glyph is 幹.
- ["米甘幹．理佛克","米甘幹．理佛克"]
+ ["米甘幹．理佛克","米甘幹．理佛克"],
+ // 2022 Nantou Renai ballot 2: CEC official candidate list PDF p.56.
+ ["塔斯竹幹．武浪 Tascukan．Wran","塔斯竹幹．武浪 Tascukan．Wran"]
 ];
-const aliases={"吕老干":"吕老乾","林碧干":"林碧乾","郑干龙":"郑乾龙"};
+const aliases={"塔斯竹干．武浪 Tascukan．Wran":"塔斯竹幹．武浪 Tascukan．Wran","吕老干":"吕老乾","林碧干":"林碧乾","郑干龙":"郑乾龙"};
 // Independently observed in the national mayor/township precomputed summary archives.
 const cachedAliases={"魏耀干":"魏耀乾","王干发":"王乾发","陈明干":"陈明乾","江瑞干":"江瑞乾","李干龙":"李乾龙","吕学干":"吕学乾","陈祥干":"陈祥乾","詹益干":"詹益乾","邱家干":"邱家乾","彭宗干":"彭宗乾","曹干舜":"曹乾舜"};
 const spellings=new Map(pairs.flatMap(([original,display])=>[[original,display],[display,display]]));

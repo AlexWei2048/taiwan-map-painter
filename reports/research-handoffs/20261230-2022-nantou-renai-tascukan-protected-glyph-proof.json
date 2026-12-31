@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "scope": "2022 regular township chief Nantou Renai individual candidate name display only; future release, not current #1457",
+  "basisMain": "a4b65e42c91d9390b069e79f4649b5ebff0ed5eb",
+  "candidate": {
+    "id": "cand-1e9b017ccd0e0849f6f8",
+    "contest": "2022-township:regional:10008130",
+    "cecId": 159106,
+    "ballot": 2,
+    "officialName": "塔斯竹幹．武浪 Tascukan．Wran",
+    "legacyStoredDisplay": "塔斯竹干．武浪 Tascukan．Wran",
+    "canonicalLegacyAuditName": "塔斯竹干.武浪Tascukan.Wran",
+    "gender": "男",
+    "party": "无党籍",
+    "incumbent": false,
+    "elected": false,
+    "votes": 1227,
+    "rate": "13.70%"
+  },
+  "sources": [
+    {
+      "kind": "CEC primary result",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D2/00/664d46a37f4f38296ad0b9d0f24adab4/D/10_008_00_000_0000.json",
+      "http": 200,
+      "bytes": 16599,
+      "sha256": "10c7354d842f30ca459d105481ccccb92722fc23cbd47ed3d98df91e16a9c0b6",
+      "localPath": "sources/history-expansion/research/2022-four-rural-township-cec-source-replay/10_008-tickets.json",
+      "gitBlob": "1da347e47b7eed42e026a0d94a1a2817dec6893c",
+      "row": {
+        "cand_no": 2,
+        "ticket_num": 1227,
+        "area_name": "仁愛鄉",
+        "cand_id": 159106,
+        "cand_name": "塔斯竹幹．武浪 Tascukan．Wran",
+        "cand_sex": "1",
+        "party_name": "無黨籍及未經政黨推薦",
+        "is_current": "N"
+      }
+    },
+    {
+      "kind": "CEC official registration candidate list",
+      "url": "https://web.cec.gov.tw/api/file/0a9e01df-b812-437a-87c9-35e082ded5e0.pdf",
+      "http": 200,
+      "bytes": 21407175,
+      "sha256": "7e3d68d1fe5a5beab941429a74fd6c65f3cc501313565800ee1e430985e478c3",
+      "pdfPage": 56,
+      "printedPage": 48,
+      "visualReviewed": true,
+      "visualCrop": "page56 x115 y475 x490 y550 PDF points, 2x rendering; actual candidate glyph 幹 and Latin spelling both visually present",
+      "row": "仁愛鄉（1）江子信 （2）塔斯竹幹．武浪 Tascukan．Wran （3）潘杰 （4）錢宥均"
+    },
+    {
+      "kind": "NCCU independent result",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A8%3A%3A8%3E%3A8%40888888iii%28%28",
+      "http": 200,
+      "bytes": 17288,
+      "sha256": "79490d2f5ae1daf09237cb805bb41bcd2ce98ca978c626c510cc4351ecbe9e2c",
+      "row": [
+        "南投縣仁愛鄉",
+        "塔斯竹幹．武浪 Tascukan．Wran",
+        "02",
+        "M",
+        "1951",
+        "無黨籍及未經政黨推薦",
+        "1227",
+        "13.7%",
+        "N",
+        "N"
+      ]
+    }
+  ],
+  "formal": {
+    "path": "assets/history-2022.json",
+    "gitBlob": "0caf5534cd41e6fbe0958fea41724ca45565bcde",
+    "storedCandidateName": "塔斯竹干．武浪 Tascukan．Wran",
+    "storedOfficialName": "塔斯竹幹．武浪 Tascukan．Wran",
+    "oldSourceReplay": "sources/history-expansion/research/2022-four-rural-township-cec-source-replay/proof.json",
+    "oldFingerprint": [
+      "cand-1e9b017ccd0e0849f6f8",
+      "塔斯竹干.武浪Tascukan.Wran",
+      "2",
+      "无党籍",
+      "男",
+      false,
+      false,
+      1227
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html?probe=protected-glyph-audit#/history/township/2022/%E5%8D%97%E6%8A%95%E5%8E%BF?level=county&metric=party&view=candidates",
+    "browserObserved": "2 塔斯竹干．武浪 Tascukan．Wran 男 无党籍 1,227 13.70%",
+    "loader": "02375f18541a70324135d6a574270160d18c5ecc",
+    "issue": "visible name glyph is 干 while official graphic and official raw field are 幹"
+  },
+  "proposedFutureChange": {
+    "scope": "Exact full official name and full legacy alias only; no generic 幹/干 conversion, no raw data or source ledger mutation. Preserve fingerprint legacy compatibility only for exact candidate ID + contest + ballot + canonical legacy name + official original glyph + vote count. Any discrepancy remains a conflict.",
+    "positiveTests": [
+      "candidate full traditional/legacy alias yields exact official glyph and Latin punctuation/spaces in actual app",
+      "all recorded official raw rows, source replay proof and stored raw candidate name remain byte-identical",
+      "already verified Nantou source/roster existing check remains passing after exact guarded fingerprint correction",
+      "online visible row exact official name and unchanged 1,227 /13.70%"
+    ],
+    "negativeTests": [
+      "other candidate ID, contest, ballot, official name, vote, or alias cannot trigger fingerprint exception",
+      "generic 幹部=>干部; genuine personal 干 e.g. 多烈-尤干 unchanged",
+      "no general 幹/干 glyph rewrite; unaffected candidate records and all vote/statistics remain exact"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStatFields": 0,
+    "newMaps": 0,
+    "coreGapReduction": 0,
+    "scope": "Independent verified display correction candidate only; not yet implemented, merged, or deployed. No receipt or task closure."
+  }
+}

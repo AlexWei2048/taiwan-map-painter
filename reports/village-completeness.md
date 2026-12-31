@@ -75,7 +75,7 @@
 | 2001-legislative-regional | 7458 | 7407 | 43 | 8 | 127236 | 3897 | 0 |
 | 1995-legislative-regional | 7510 | 7487 | 7 | 16 | 122242 | 3522 | 0 |
 | 2002-township-regional | 5577 | 5570 | 7 | 0 | 16396 | 2829 | 0 |
-| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 4303 | 0 |
+| 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 4502 | 0 |
 | 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2991 | 0 |
 | 2002-mayor-regional | 912 | 912 | 0 | 0 | 3213 | 731 | 0 |
 | 2006-mayor-regional | 906 | 906 | 0 | 0 | 4979 | 731 | 0 |

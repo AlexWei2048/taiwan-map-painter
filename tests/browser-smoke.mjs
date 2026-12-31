@@ -6359,3 +6359,36 @@ test('2022 South township source audit preserves two official personal glyphs in
   const out=page.locator('#historyResults');assert.match(await out.innerText(),new RegExp(correct));assert.doesNotMatch(await out.innerText(),new RegExp(wrong));assert.ok((await out.innerText()).includes(votes));
  }
 });
+
+test('2018 mayor Lienchiang protected personal glyph retains verified public source audit',{timeout:150000},async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.goto(base+'#/history/mayor/2018?county='+encodeURIComponent('连江县')+'&view=candidates');
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2018&&History2022View.office()==='mayor');
+ if(await page.locator('#historyCandidatesPanel').isHidden())await page.locator('#historyViewCandidates').click();
+ await page.locator('#historySearch').fill('魏耀乾');
+ const results=page.locator('#historyResults');assert.match(await results.innerText(),/魏耀乾/);assert.doesNotMatch(await results.innerText(),/魏耀干/);assert.match(await results.innerText(),/336/);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('mayor');
+ const cell=page.getByRole('button',{name:'马祖 2018 核心完整',exact:true});
+ await cell.waitFor({timeout:90000});await cell.click();
+ const detail=page.locator('#historyCoverageDetail');
+ await detail.getByText('来源核验：已核验 · 名录核验：已核验',{exact:true}).waitFor({timeout:30000});
+ const checks=detail.locator('tr').filter({hasText:/2018县市长原始逐候选人三源复验|2018县市长四项县级原始统计三源复验/});
+ assert.equal(await checks.count(),2);assert.equal(await checks.locator('td[data-verified="true"]').count(),2);
+});
+
+test('2022 Nantou Renai candidate protected CEC glyph and historical source audit in both public entries',{timeout:150000},async t=>{
+ for(const entry of ['index.html','map-v60.html']){
+  const page=await pageFor(t,{width:1440,height:960},false);
+  await page.goto(base+entry+'?probe=tascukan#/history/township/2022/'+encodeURIComponent('南投县')+'?level=county&metric=party&view=candidates');
+  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&History2022View.office()==='township');
+  const search=page.getByRole('searchbox',{name:'搜索候选人、地区或政党'});await search.waitFor({timeout:60000});await search.fill('塔斯竹');
+  const row=page.getByRole('row').filter({hasText:'塔斯竹幹．武浪 Tascukan．Wran'});await row.waitFor({timeout:30000});
+  const rowText=await row.innerText();assert.match(rowText,/1,227/);assert.match(rowText,/13.70%/);assert.doesNotMatch(rowText,/塔斯竹干/);
+  await page.getByRole('button',{name:'数据完整度',exact:true}).click();
+  const county=page.getByRole('button',{name:'南投县 2022 核心完整',exact:true});await county.waitFor({timeout:60000});await county.click();
+  const detail=page.locator('#historyCoverageDetail');await detail.getByText('来源核验：已核验 · 名录核验：已核验',{exact:true}).waitFor({timeout:30000});
+  const checks=detail.locator('tr').filter({hasText:/完整名录与七项候选资料逐人核对|2022四县乡镇长原始逐候选人票表及身份三源复验|2022四县乡镇长四统计独立原表复验/});
+  assert.equal(await checks.count(),3);assert.equal(await checks.locator('td[data-verified="true"]').count(),3);
+ }
+});
