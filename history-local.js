@@ -127,6 +127,36 @@
   for(const x of p.decisions){const c=d.candidates.find(c=>c[0]===x.number),v=d.incumbent_sources?.[x.number]?.value??null;if(!c||JSON.stringify(c)!==JSON.stringify([x.number,x.name,x.votes,x.party,x.gender,x.elected])||v!==x.prior||x.value!==false||all.filter(({c})=>c[1]===x.name).length!==1||p.roster.some(r=>r.name===x.name)||!x.terms.includes(13)||x.terms.includes(12)||x.sourceExcerpt.length<5)fail();next[x.number]={value:false,source_url:p.biography.url,source_sha256:p.biography.sha256,secondary_source:p.records[2].url,secondary_source_sha256:p.records[2].sha256,source_locator:'2009年基隆市第1选区公报p1第'+x.biographyBallot+'号履历明印'+x.sourceExcerpt+'；1993/10至11月及1994/2月同一第12届完整具名出席原表印979、980、1290页均未列',method:'official_biography_and_two_complete_same_term_attendance_rosters',confidence:'crosschecked_official_biography_and_roster',election_date:'1994-01-29',original_name:x.name,ballot_number:x.number,votes:x.votes,source_report:'sources/history-expansion/research/1994-keelung-council-prior-term-absence-biographies/evidence.json'};}
   return {...archive,districts:archive.districts.map(x=>x===d?{...x,incumbent_sources:next}:x)};
  }
+ function applyKeelung1994TermRoll(archive){
+  const rows=[[1,3,"許添祿",215,"無黨籍","",false],[1,4,"張木川",266,"無黨籍","",false],[1,8,"游東龍",1106,"中國國民黨","",false],[1,9,"周明賢",260,"無黨籍","男",false],[1,10,"劉基勳",1323,"中國國民黨","",false],[1,11,"陳德南",2808,"中國國民黨","",false],[2,1,"張阿月",5848,"中國國民黨","女",true],[2,2,"柯金標",1096,"中國國民黨","男",false],[2,6,"蔡世鈴",2021,"中國國民黨","男",false],[2,7,"張金華",2713,"中國國民黨","男",false],[2,8,"蔡逸君",2019,"新黨","",false],[3,2,"蔡燦銘",1330,"中國國民黨","",false],[3,4,"鄭怡信",2556,"中國國民黨","男",false],[3,6,"劉文德",961,"民主進步黨","",false],[4,2,"吳寬曉",115,"無黨籍","男",false],[4,4,"何雲標",78,"無黨籍","",false],[4,5,"余則彬",941,"民主進步黨","",false],[4,6,"李碧霞",1132,"無黨籍","女",false],[4,9,"林文祺",2634,"中國國民黨","男",true],[4,10,"吳寶玉",1678,"民主進步黨","女",false],[4,12,"闕美玉",2140,"中國國民黨","女",false],[5,2,"李樹森",321,"無黨籍","",false],[5,5,"林家輝",3985,"中國國民黨","男",true],[5,6,"許傳財",861,"中國國民黨","",false],[6,1,"陳建雄",1715,"民主進步黨","男",false],[6,3,"張建華",1917,"中國國民黨","男",true],[6,5,"林渭川",1016,"民主進步黨","男",false],[6,9,"李賜福",719,"無黨籍","男",false],[7,1,"張漢土",2618,"中國國民黨","男",true],[7,2,"陳茂松",851,"中國國民黨","男",false],[7,3,"何忠輝",2347,"中國國民黨","男",false],[7,4,"陳隆鑌",77,"中國國民黨","",false],[7,5,"陳東財",1870,"民主進步黨","男",false],[7,7,"邱保忠",1188,"新黨","",false],[7,8,"江隆昇",355,"中國國民黨","",false],[7,9,"賴翠霞",322,"民主進步黨","",false],[7,10,"劉俊祺",2249,"無黨籍","",false],[7,11,"羅金城",891,"中國國民黨","",false],[7,12,"黃元良",1226,"中國國民黨","男",false],[8,1,"陳光輝",812,"無黨籍","",false]];
+  const winners=["謝建政","郭民通","張通榮","侯永利","陳亦文","許財利","王翔鐘","蘇仁和","余永杰","許義隆","林金水","何聖隆","李信志","曾水源","王東暉","黃簡玉霞","林文龍","陳德生","馬重五","陳爾來","杜却","陳志成","鄭林清良","李堃南","楊勇傳","任訓哲","李勝村","馬賢生"], prior=keelung1994NonincumbentProof, totals=[22545,23884,12491,26427,20011,22097,19268,1632];
+  const ds=archive.districts.filter(d=>d.county==='基隆市'),all=ds.flatMap(d=>d.candidates);
+  const fail=()=>{throw Error('1994基隆市议员跨期名册不一致')};
+  if(ds.length!==8||new Set(ds.map(d=>d.number)).size!==8||all.length!==71||all.filter(c=>c[5]).length!==28||
+     rows.length!==40||new Set(rows.map(r=>r[2])).size!==40||new Set(winners).size!==28||
+     prior.roster.some(r=>!winners.includes(r.name))||!winners.includes('陳亦文'))fail();
+  const chen=ds.find(d=>d.number===5);
+  if(chen?.incumbent_sources?.[7]?.value!==true||JSON.stringify(chen.candidates.find(c=>c[0]===7))!==JSON.stringify([7,'陳德生',3664,'民主進步黨','男',true]))fail();
+  let matched=0;
+  const districts=archive.districts.map(d=>{
+   if(d.county!=='基隆市')return d;
+   if(d.electorate!==(d.number===8?'plains':'regional')||d.valid_votes!==totals[d.number-1]||d.candidates.reduce((n,c)=>n+c[2],0)!==d.valid_votes)fail();
+   const next={...d.incumbent_sources};
+   for(const [district,...tuple] of rows){
+    if(district!==d.number)continue;
+    const [number,name,votes]=tuple;
+    if(next[number]!=null||JSON.stringify(d.candidates.find(c=>c[0]===number))!==JSON.stringify(tuple)||
+       all.filter(c=>c[1]===name).length!==1||winners.some(n=>!(name==='陳德南'&&n==='陳德生'&&district===1&&number===11)&&!(name==='林文祺'&&n==='林文龍'&&district===4&&number===9)&&n.length===name.length&&[...n].filter((v,i)=>v!==name[i]).length<=1))fail();
+    matched++;
+    next[number]={value:false,election_date:'1994-01-29',original_name:name,ballot_number:number,votes,
+     source_url:"https://kmc.digital.th.gov.tw/application.php?act=getimg&file=012c-12-08/012c-12-08-1240.jpg",source_sha256:"ddfcb40c375efcd4d305f5437f2c0c8af91c644314261c1fd0b06383f8e0be0c",secondary_source:prior.records[2].url,secondary_source_sha256:prior.records[2].sha256,
+     source_report:"sources/history-expansion/research/1994-keelung-council-three-rolls/evidence.json",source_locator:'基隆市议会第十二届议事录印1190、979–980、1290页及市志1990年1月20日当选名册',method:'complete_term_roll_and_bracketing_minutes',interpretation:"第十二届当选28人覆盖1993年9月、10–11月与1994年2月三份出席表全部27个姓名栏，另含陳亦文。核对全名及近名后，判定投票日非现任。"+({"陳德南":"第1区11号与同场第5区7号陳德生（3664票，已核为现任）为不同候选人。","林文祺":"2005年选举公报第3选区4号经历列第十二、十三届狮球里里长及第十三届市议员，另与第十二届林文龍区分。"}[name]||''),confidence:'inferred_from_official_election_records'};
+   }
+   return {...d,incumbent_sources:next};
+  });
+  if(matched!==40)fail();
+  return {...archive,districts};
+ }
  const yunlin1994LiaoProof={"schemaVersion":1,"scope":"1994-01-29 雲林縣第四選區縣議員","rawBlob":"1851e506156246e3378605ea2524cb2736165f3e","candidate":[6,"廖朝魁",7027,"中國國民黨","男",true],"prior":null,"decision":false,"official":{"url":"https://eebulletin.cec.gov.tw/103/12%E9%9B%B2%E6%9E%97%E7%B8%A3/%E7%B8%A3%E8%AD%B0%E5%93%A1/%E7%AC%AC4%E9%81%B8%E5%8D%80.pdf","bytes":847602,"sha256":"939506aef5ac3775a93758bcecf3eddad65aad47faa3708f28359f0853a3b590","page":1,"number":1,"exactCareer":"雲林縣第13、14、15屆縣議員","subsequent":"雲林縣二崙鄉第15、16屆鄉長","access":"direct HTTP200, pdftotext -layout actual original p1"},"secondary":{"url":"https://news.tnn.tw/news.html?c=2&id=91141","observed":"省府林政則主席公開表揚時指出曾擔任三屆雲林縣議會議員、兩任鄉長","access":"public search indexed full text; direct HTTP403, no current raw hash"},"crosschecks":[{"year":1998,"path":"assets/history-local-1998.json","blob":"c48d770280f510f24869cc3ca72f2f878215abdc","candidateId":"1998-council:云林县:regional:第4选举区:6","party":"中國國民黨","votes":7205,"elected":true,"incumbent":true,"nccu":"https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A8A888888iii%28%28"},{"year":2002,"path":"assets/history-local-2002.json","blob":"9c25813d230886641d87b3914c833bc3b3d6869b","candidateId":"2002-council:云林县:regional:第4选举区:2","party":"中國國民黨","votes":9270,"elected":true,"incumbent":true}],"limitations":["1994 第13屆原公報未取得；此次狹義以後屆官方候選履歷明列13、14、15三屆，獨立公開表揚同一三屆總數及後續同名同區候選得票/勝負核對。","1998/2002舊鏡像出生年與2014官方出生年月有一年異文，保留且不新增、修改出生字段；跨屆對應來自同縣同選區、獨特姓名、政黨及連續任職明證。","1994其他39人仍待核，不能由會期資料未出現或選舉結果倒推。"]};
  function applyYunlin1994LiaoEvidence(archive){
   const p=yunlin1994LiaoProof,ds=archive.districts.filter(d=>d.county==='雲林縣'),all=ds.flatMap(d=>d.candidates),d=ds.find(d=>d.number===4&&d.electorate==='regional'),c=d?.candidates.find(c=>c[0]===6),v=d?.incumbent_sources?.[6]?.value??null;
@@ -217,7 +247,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(applyKeelung1994NonincumbentEvidence(applyPenghu1994CouncilTerm(archive))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyPenghu1994CouncilTerm(archive)))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1275,7 +1305,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
