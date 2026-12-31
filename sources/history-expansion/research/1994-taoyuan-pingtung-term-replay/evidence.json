@@ -1,0 +1,2881 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1994-01-29",
+  "field": "incumbent_at_election",
+  "sources": {
+    "opening": {
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-01/013z-12-01-0068.jpg",
+      "locator": "桃園縣議會第十二屆第一次大會印64页，1990-05-05预备会议，出席56名，非列席人员",
+      "sha256": "94dcdf410eff639ad8ee58a0d00f9bf948e29f87b5161ccd219163b216ad4920",
+      "access": "已读原件"
+    },
+    "nov": {
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-0132.jpg",
+      "locator": "第十二届第八次定期大会印128页，1993-11-05出席栏",
+      "sha256": "90c890ff9f8eb7ea1b7fcaaa3523781cd9e1fadd60b20a32003644cb0576beb3",
+      "access": "已读原件"
+    },
+    "dec1": {
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-1207.jpg",
+      "locator": "第十六次临时大会1993-12-09印1197页，出席栏前段",
+      "sha256": "2ee768c2ac62c6ab9876337a165d4ec290f14f5a2929b18a39947e3e5e48b3d6",
+      "access": "已读原件"
+    },
+    "dec2": {
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-1208.jpg",
+      "locator": "同次印1198页，出席栏续，截止列席之前",
+      "sha256": "f440533ef4f79bd3ce947731a502fca6da982c187b441dad6e44dc075b4bbd64",
+      "access": "已读原件"
+    },
+    "last": {
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-1213.jpg",
+      "locator": "同届1993-12-17印1203页，出席栏，距投票43天",
+      "sha256": "39841ffc211cf31fbfa290fe66ef815492eb222635d0e5e59e7afb68857d9e98",
+      "access": "已读原件"
+    },
+    "term": {
+      "url": "https://journal.th.gov.tw/intro.php?council=tycc",
+      "locator": "议会沿革，第十二届56人1990-03-01就职，第十三届60人1994-03-01就职",
+      "sha256": "b0b9439780150be97bf90509019905a6a9f8eb3c89de002f94e98793e371971d",
+      "access": "已读原件"
+    },
+    "12": {
+      "url": "https://tao-1952.cc.govapi.tw/api/councilors?%E5%B1%86%E6%AC%A1=12",
+      "locator": "第12届全名册，二次转录，按姓名对照原件",
+      "sha256": "3378ed161ad2b9ff6086d855fa1c0d3e63545e456f9f24651690b7d62e881274",
+      "access": "已读二次名册"
+    },
+    "13": {
+      "url": "https://tao-1952.cc.govapi.tw/api/councilors?%E5%B1%86%E6%AC%A1=13",
+      "locator": "第13届全名册，二次转录，按姓名对照原件",
+      "sha256": "c6aa3f62813782361f5953d13c25770dae239a85aa9ccf9cf1cab34bd1b25d8a",
+      "access": "已读二次名册"
+    },
+    "dong": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC6%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "locator": "屏东县2005年第6区第1页4号董啟智，经历第五项列第10、11、12、13届县议员",
+      "sha256": "c925af5032e8be688bccf4d5d720e31944ee73bbd5e1d42919398e7282f6fb38",
+      "access": "已读原件"
+    },
+    "hsu": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC7%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "locator": "屏东县2005年合刊第2页第9区2号許阿桃，经历列第12、13、14届县议员",
+      "sha256": "62d55da338d15863f95493b0aea539d6dd37e89a2e595531cfcbca2fd7f0282b",
+      "access": "已读原件"
+    }
+  },
+  "openingNormalized": [
+    "吳振寰",
+    "林傳國",
+    "林正峰",
+    "黃智銘",
+    "羅煥鑪",
+    "謝彰文",
+    "楊建安",
+    "陳長明",
+    "呂榮華",
+    "林?模",
+    "林啟榮",
+    "黃金德",
+    "呂邱葉",
+    "何政雄",
+    "劉金川",
+    "王惟任",
+    "呂松齡",
+    "劉正順",
+    "黃仁杼",
+    "曾榮鑑",
+    "吳建德",
+    "黃教文",
+    "邱垂境",
+    "邱顯國",
+    "張兆路",
+    "黃婉如",
+    "呂健治",
+    "陳炎坤",
+    "陳盛勳",
+    "許林翠粉",
+    "邱德順",
+    "李秋蓉",
+    "張蘭萩",
+    "鄭金玲",
+    "林光華",
+    "陳榮貴",
+    "吳達民",
+    "張運炳",
+    "劉興村",
+    "王木喜",
+    "徐逢麒",
+    "藍勝民",
+    "林忠正",
+    "張克安",
+    "謝彩清",
+    "郭春成",
+    "徐新源",
+    "廖金海",
+    "吳餘東",
+    "陳長銓",
+    "陳寶長",
+    "傅鑫福",
+    "陳江順",
+    "吳俊標",
+    "朱樟興",
+    "鄧善松"
+  ],
+  "lateNormalized": [
+    "吳振寰",
+    "林傳國",
+    "林正峰",
+    "黃智銘",
+    "羅煥鑪",
+    "謝彰文",
+    "楊建安",
+    "陳長明",
+    "呂榮華",
+    "林?模",
+    "林啟榮",
+    "黃金德",
+    "呂邱葉",
+    "何政雄",
+    "劉金川",
+    "王惟任",
+    "呂松齡",
+    "劉正順",
+    "黃仁杼",
+    "曾榮鑑",
+    "吳建德",
+    "黃教文",
+    "邱垂境",
+    "邱顯國",
+    "張兆路",
+    "黃婉如",
+    "呂健治",
+    "陳炎坤",
+    "陳盛勳",
+    "許林翠粉",
+    "邱德順",
+    "李秋蓉",
+    "張蘭萩",
+    "鄭金玲",
+    "林光華",
+    "陳榮貴",
+    "吳達民",
+    "張運炳",
+    "劉興村",
+    "王木喜",
+    "徐逢麒",
+    "藍勝民",
+    "張克安",
+    "謝彩清",
+    "郭春成",
+    "徐新源",
+    "廖金海",
+    "吳餘東",
+    "陳長銓",
+    "陳寶長",
+    "傅鑫福",
+    "陳江順",
+    "吳俊標",
+    "鄧善松"
+  ],
+  "successor": [
+    "何政雄",
+    "傅燈箕",
+    "傅鑫福",
+    "劉茂群",
+    "卓德樹",
+    "吳俊標",
+    "吳振寰",
+    "吳餘東",
+    "呂芳義",
+    "呂芳鎮",
+    "呂誠誼",
+    "呂邱葉",
+    "張兆路",
+    "張永輝",
+    "張運炳",
+    "彭勝銘",
+    "彭基原",
+    "徐新源",
+    "曾榮鑑",
+    "曾能芳",
+    "李春融",
+    "李曉鐘",
+    "李秋蓉",
+    "李鎮楠",
+    "林傳國",
+    "林光華",
+    "林山峰",
+    "林明德",
+    "林晉祿",
+    "林正峰",
+    "林清松",
+    "林羅春",
+    "林誠榮",
+    "林長松",
+    "沈文生",
+    "洪坤地",
+    "洪奕巔",
+    "王惟任",
+    "王木喜",
+    "莊順興",
+    "葉步來",
+    "葉發海",
+    "蕭豐湧",
+    "藍勝民",
+    "許振澐",
+    "許林翠粉",
+    "謝彩清",
+    "謝彰文",
+    "邱垂境",
+    "邱德順",
+    "邱顯國",
+    "鄧文昌",
+    "陳根德",
+    "陳炎坤",
+    "陳秀嬌",
+    "黃仁杞",
+    "黃仁杼",
+    "黃婉如",
+    "黃智銘",
+    "黃金德"
+  ],
+  "limits": [
+    "名册以二次资料字形为比较键，林?模中间缺字保留，已排除全部林姓末字模，未改任何人名。曾榮鑑与末期异文不作本批裁定。",
+    "朱樟興及林忠正仍纳入排除集。三次末期会议出席名单均按54个姓名栏核对，不推断二人离任时间或缺席原因。未取得逐日任免表。",
+    "屏东公报属本人填报，按明确列出第十二届及相邻届次核定，未按履历省略推断非现任。曾勳任履历范围有差异，保留原状态。"
+  ],
+  "decisions": [
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:1",
+      "taskId": "93161f39c36241d2915deff5",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "王黃秀雲",
+        1357,
+        "中國國民黨",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:2",
+      "taskId": "86b2708b8728ccb717554b91",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "許睿致",
+        2038,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:4",
+      "taskId": "cf133c230cd98a4edeb72451",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "郭健章",
+        5118,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:5",
+      "taskId": "52efc0eef277ec16f15680f3",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "邱創勳",
+        1261,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:6",
+      "taskId": "4ad62ee5a779c96a244cb901",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "余惠南",
+        1096,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:7",
+      "taskId": "cab5fdf2054e20fecd3a4f53",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        7,
+        "林瑞明",
+        1817,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:8",
+      "taskId": "1029436180512cfca88bd1bb",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "段建台",
+        236,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:10",
+      "taskId": "7db316c1857fadd46e04760a",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        10,
+        "王榮宏",
+        242,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:11",
+      "taskId": "d6283df8517e19c389cd31a5",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        11,
+        "卓德樹",
+        7272,
+        "無黨籍",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:13",
+      "taskId": "04f051f6fe5b4dfa69a3cf02",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        13,
+        "楊添丁",
+        5271,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:14",
+      "taskId": "3fc9747012a9cf7adb0e10c3",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        14,
+        "鍾德財",
+        2211,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:20",
+      "taskId": "d0a1cc945aca2564db7f4d87",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        20,
+        "許振澐",
+        7181,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:21",
+      "taskId": "2ffedf292376d28450b62d00",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        21,
+        "江新田",
+        727,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:22",
+      "taskId": "fbf3fb2da0fb6098c2709073",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        22,
+        "蕭豐湧",
+        5829,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:24",
+      "taskId": "5ede6afc208832a7809788f4",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        24,
+        "郭雲輝",
+        2644,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:26",
+      "taskId": "9151aa0e314c21f6fe44872c",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        26,
+        "熊有成",
+        2451,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:1",
+      "taskId": "0f846750ae34588037201a19",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "黃長材",
+        3261,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:3",
+      "taskId": "b2abfc3c298da9f30493125f",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "簡煌賓",
+        449,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:5",
+      "taskId": "6bccebbf16b3097bda7bc603",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "龍應達",
+        4127,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:6",
+      "taskId": "a0273ef37cedc3bea5d13e45",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "呂傳輝",
+        1142,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:8",
+      "taskId": "e4bb3d9a2cea53d7a145e1f5",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "李春融",
+        5259,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:9",
+      "taskId": "bc924208c4773f42adcced58",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        9,
+        "牛廉",
+        3077,
+        "新黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第2选举区:10",
+      "taskId": "1e2b51fa352f6a5f803c69a5",
+      "county": "桃園縣",
+      "district": 2,
+      "electorate": "regional",
+      "candidate": [
+        10,
+        "曾能芳",
+        5321,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:1",
+      "taskId": "007674a753ca2a787ea5efba",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "黃光月",
+        4766,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:2",
+      "taskId": "989d75765b6df72ac29c44ad",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "鄭銀福",
+        3148,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:3",
+      "taskId": "80f456fad06686cbf1741787",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "唐鴻鑑",
+        628,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:6",
+      "taskId": "522869add215698b8936b349",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "陳銘綑",
+        1376,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:8",
+      "taskId": "f5d4ffa186232f3179b6a7b1",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "呂芳義",
+        7015,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:9",
+      "taskId": "459d783589f862e1d58c5e0e",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        9,
+        "張啟雄",
+        1702,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:10",
+      "taskId": "eb26a57adc975f48c808f543",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        10,
+        "蔡達謀",
+        881,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:12",
+      "taskId": "ab508e3ef32eb0e31cc011b6",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        12,
+        "朱英濠",
+        2599,
+        "新黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:14",
+      "taskId": "beefa4991564cec7a37fa167",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        14,
+        "王國棟",
+        2314,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第4选举区:1",
+      "taskId": "979cdddf6c3a38ef916e99d1",
+      "county": "桃園縣",
+      "district": 4,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "陳邱素月",
+        6522,
+        "無黨籍",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第4选举区:2",
+      "taskId": "589c18e3d527b8a16388e276",
+      "county": "桃園縣",
+      "district": 4,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "林清松",
+        8214,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第4选举区:5",
+      "taskId": "cf96e93ddb63098c698a41b3",
+      "county": "桃園縣",
+      "district": 4,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "許文來",
+        6730,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第4选举区:7",
+      "taskId": "398074826d66ef42568b83e6",
+      "county": "桃園縣",
+      "district": 4,
+      "electorate": "regional",
+      "candidate": [
+        7,
+        "林晉祿",
+        7499,
+        "民主進步黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第5选举区:2",
+      "taskId": "387a5a638a44c5cacdfdb409",
+      "county": "桃園縣",
+      "district": 5,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "呂芳鎮",
+        7364,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第5选举区:4",
+      "taskId": "f021bca9ce73487cce499a0f",
+      "county": "桃園縣",
+      "district": 5,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "周吉村",
+        5583,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:1",
+      "taskId": "3048bba28ea5ec37d21d6e06",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "陳秀嬌",
+        6631,
+        "中國國民黨",
+        "女",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:2",
+      "taskId": "5151c1916c0a7dfc5b8c1695",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "洪奕巔",
+        6424,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:3",
+      "taskId": "ac175e1d9244d1ba398b9564",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "鄧文昌",
+        7213,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:4",
+      "taskId": "618ac1a21fd97228fe421a8f",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "呂誠誼",
+        6584,
+        "民主進步黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:5",
+      "taskId": "e4b24477b23739f77d9f0eb0",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "劉邦根",
+        3630,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:7",
+      "taskId": "42148658e1a8833453b0aca9",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        7,
+        "莊永晰",
+        888,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:8",
+      "taskId": "865cf1daaedf5a2520559771",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "陳智慧",
+        306,
+        "無黨籍",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:9",
+      "taskId": "ede9fd7d4c0887ed51e77e83",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        9,
+        "林玉賢",
+        5386,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:12",
+      "taskId": "934e15e385ca700ba03c9d7e",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        12,
+        "黎萬煥",
+        4869,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:17",
+      "taskId": "b34d79f249abd496d85fd8e5",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        17,
+        "李振國",
+        1659,
+        "新黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:18",
+      "taskId": "bea606a81c170463c2d59125",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        18,
+        "徐建實",
+        1549,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:19",
+      "taskId": "15a36697a457162b780251a7",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        19,
+        "許學士",
+        4874,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:20",
+      "taskId": "6be4e37dfc444054369e53c2",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        20,
+        "童永康",
+        2293,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:22",
+      "taskId": "5b193b75e176ca9b36173660",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        22,
+        "鍾珮珍",
+        3265,
+        "無黨籍",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:23",
+      "taskId": "92e03cd71dc430eb4cd52c10",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        23,
+        "高志宏",
+        5329,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:24",
+      "taskId": "2064c0ba6a5f02ef6b3326ea",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        24,
+        "蔣中千",
+        3443,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:25",
+      "taskId": "a6fa91f6227cbd49cb407021",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        25,
+        "陳秋隆",
+        4940,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:1",
+      "taskId": "7e9096d3f075f8490ffa883d",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "沈文生",
+        6275,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:3",
+      "taskId": "3a3dc5783376e057a3919cd7",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "莊順興",
+        6961,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:4",
+      "taskId": "813d6060fe3dbccc1d3395d9",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "葉步來",
+        9010,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:5",
+      "taskId": "f0378d2c44c5d017513bf32d",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "黎煥春",
+        360,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:6",
+      "taskId": "0bdfafd95410a3a3695e0648",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "黃美麗",
+        2632,
+        "新黨",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:7",
+      "taskId": "b864e41b5e1d09aea8c40593",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        7,
+        "周北海",
+        448,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:8",
+      "taskId": "bc8906f30b79fd4bb3367af5",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "林長松",
+        5736,
+        "無黨籍",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:10",
+      "taskId": "b9c96c92e472a98ebc7dea8d",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        10,
+        "陳美玲",
+        4781,
+        "無黨籍",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:13",
+      "taskId": "eefc92a958643adefade6c32",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        13,
+        "江永豐",
+        4238,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:14",
+      "taskId": "f6023e7ea3a2a0804c45f9fe",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        14,
+        "黃雲機",
+        3125,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第7选举区:15",
+      "taskId": "cd9b1f57a1a0b28fc311057f",
+      "county": "桃園縣",
+      "district": 7,
+      "electorate": "regional",
+      "candidate": [
+        15,
+        "盧朝財",
+        758,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:1",
+      "taskId": "cc983656027ecd37a173e0bf",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "傅燈箕",
+        5285,
+        "民主進步黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:2",
+      "taskId": "9e39e7f9627890fc8b2f47b2",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "段李瑞淵",
+        3447,
+        "中國國民黨",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:3",
+      "taskId": "58a5d6339d7b9983700391fe",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "盧立強",
+        1749,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:4",
+      "taskId": "37df22f77f49599a732c34db",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "姜水浪",
+        4564,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:5",
+      "taskId": "7e97ffce61b62145aba84bdb",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "劉家聲",
+        2513,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:6",
+      "taskId": "4bd9c45819ff3fe3c8158f84",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "張火鑪",
+        3522,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:7",
+      "taskId": "937a533befe7db61c7772055",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        7,
+        "彭基原",
+        7138,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:8",
+      "taskId": "bed28845b7dd86b1a9e1d155",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        8,
+        "張馨文",
+        5013,
+        "中國國民黨",
+        "女",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第8选举区:10",
+      "taskId": "2c56824c6299c1c1c5f24ea1",
+      "county": "桃園縣",
+      "district": 8,
+      "electorate": "regional",
+      "candidate": [
+        10,
+        "林羅春",
+        5822,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第9选举区:1",
+      "taskId": "2b762d969ccc0cecdc84d773",
+      "county": "桃園縣",
+      "district": 9,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "葉發海",
+        9200,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第9选举区:4",
+      "taskId": "858c0066686e41aba3cf11c5",
+      "county": "桃園縣",
+      "district": 9,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "徐文濱",
+        5545,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第10选举区:1",
+      "taskId": "95b8c824c9d282e91c8584b1",
+      "county": "桃園縣",
+      "district": 10,
+      "electorate": "regional",
+      "candidate": [
+        1,
+        "黃世奇",
+        7378,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第10选举区:2",
+      "taskId": "00c66b0780553c14279234c8",
+      "county": "桃園縣",
+      "district": 10,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "洪坤地",
+        8780,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第10选举区:4",
+      "taskId": "902514f6edbaefb68bdadf00",
+      "county": "桃園縣",
+      "district": 10,
+      "electorate": "regional",
+      "candidate": [
+        4,
+        "彭勝銘",
+        10802,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第10选举区:5",
+      "taskId": "2e4ae54e81fb714718334e85",
+      "county": "桃園縣",
+      "district": 10,
+      "electorate": "regional",
+      "candidate": [
+        5,
+        "張永輝",
+        10098,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第10选举区:6",
+      "taskId": "5e4504ea9edd88cb2f8ac0a2",
+      "county": "桃園縣",
+      "district": 10,
+      "electorate": "regional",
+      "candidate": [
+        6,
+        "梁新武",
+        5849,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:plains:第11选举区:1",
+      "taskId": "9439ab31a1a80c647ec306bd",
+      "county": "桃園縣",
+      "district": 11,
+      "electorate": "plains",
+      "candidate": [
+        1,
+        "林明德",
+        582,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:plains:第11选举区:2",
+      "taskId": "0e8c58d7da086e87a064461d",
+      "county": "桃園縣",
+      "district": 11,
+      "electorate": "plains",
+      "candidate": [
+        2,
+        "林勇義",
+        443,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:plains:第11选举区:3",
+      "taskId": "e76e97ce899fdb02c31d31f0",
+      "county": "桃園縣",
+      "district": 11,
+      "electorate": "plains",
+      "candidate": [
+        3,
+        "吳金一",
+        526,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:plains:第11选举区:5",
+      "taskId": "30e4ccf9daa155c7cd7d5644",
+      "county": "桃園縣",
+      "district": 11,
+      "electorate": "plains",
+      "candidate": [
+        5,
+        "林致百",
+        571,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:plains:第11选举区:6",
+      "taskId": "610b7579a9ffb424bea65d3f",
+      "county": "桃園縣",
+      "district": 11,
+      "electorate": "plains",
+      "candidate": [
+        6,
+        "吳光雄",
+        276,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:2",
+      "taskId": "1eb8753a073a30aa3cf47db4",
+      "county": "桃園縣",
+      "district": 12,
+      "electorate": "mountain",
+      "candidate": [
+        2,
+        "高春生",
+        1297,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:4",
+      "taskId": "ab07ecd485175d66019293a8",
+      "county": "桃園縣",
+      "district": 12,
+      "electorate": "mountain",
+      "candidate": [
+        4,
+        "黃文吉",
+        119,
+        "中國國民黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "value": false,
+      "evidence": [
+        "opening",
+        "nov",
+        "dec1",
+        "dec2",
+        "last",
+        "term",
+        "12",
+        "13"
+      ],
+      "reason": "第十二届完整56人名册与任期初原件对照，任期末三场会议出席名单无新增姓名。候选人与整届名册无同名或单字近名，按任期名册核为非现任。"
+    },
+    {
+      "recordId": "1994-council-counties:屏东县:regional:第6选举区:3",
+      "taskId": "d8c361b21ee8add80ce3e946",
+      "county": "屏東縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        3,
+        "董啟智",
+        4152,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "value": true,
+      "evidence": [
+        "dong"
+      ],
+      "reason": "屏东县2005年第6区第1页4号董啟智，经历第五项列第10、11、12、13届县议员。1994年同选区、全县唯一同名，第十三届当选，与履历连续任期相符。"
+    },
+    {
+      "recordId": "1994-council-counties:屏东县:mountain:第9选举区:2",
+      "taskId": "31c7676038581c819bb83d55",
+      "county": "屏東縣",
+      "district": 9,
+      "electorate": "mountain",
+      "candidate": [
+        2,
+        "許阿桃",
+        1832,
+        "中國國民黨",
+        "女",
+        true
+      ],
+      "prior": null,
+      "value": true,
+      "evidence": [
+        "hsu"
+      ],
+      "reason": "屏东县2005年合刊第2页第9区2号許阿桃，经历列第12、13、14届县议员。1994年同选区、全县唯一同名，第十三届当选，与履历连续任期相符。"
+    }
+  ],
+  "held": [
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第1选举区:23",
+      "taskId": "eb96d4d7b972f1fb2a20d732",
+      "county": "桃園縣",
+      "district": 1,
+      "electorate": "regional",
+      "candidate": [
+        23,
+        "林山峰",
+        7036,
+        "無黨籍",
+        "男",
+        true
+      ],
+      "prior": null,
+      "compare": [
+        "林正峰"
+      ]
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第3选举区:13",
+      "taskId": "fa2b89d1d69258ff191b7492",
+      "county": "桃園縣",
+      "district": 3,
+      "electorate": "regional",
+      "candidate": [
+        13,
+        "邱顯寶",
+        2913,
+        "無黨籍",
+        "男",
+        false
+      ],
+      "prior": null,
+      "compare": [
+        "邱顯國"
+      ]
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第6选举区:11",
+      "taskId": "c386fe774baf27b593dd47f1",
+      "county": "桃園縣",
+      "district": 6,
+      "electorate": "regional",
+      "candidate": [
+        11,
+        "吳振槖",
+        995,
+        "民主進步黨",
+        "男",
+        false
+      ],
+      "prior": null,
+      "compare": [
+        "吳振寰"
+      ]
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:regional:第9选举区:2",
+      "taskId": "c8728386daa706a156f74aab",
+      "county": "桃園縣",
+      "district": 9,
+      "electorate": "regional",
+      "candidate": [
+        2,
+        "黃仁杞",
+        10230,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "compare": [
+        "黃仁杼"
+      ]
+    },
+    {
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:3",
+      "taskId": "8a3a5165decfd0c2739a8bbd",
+      "county": "桃園縣",
+      "district": 12,
+      "electorate": "mountain",
+      "candidate": [
+        3,
+        "林誠榮",
+        1809,
+        "中國國民黨",
+        "男",
+        true
+      ],
+      "prior": null,
+      "compare": [
+        "林啟榮"
+      ]
+    }
+  ]
+}
