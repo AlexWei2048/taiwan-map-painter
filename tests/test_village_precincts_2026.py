@@ -38,6 +38,87 @@ def miaoli_original_after_proof(data,office):
     assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==MIAOLI_ORIGINAL[office]
     return old
 
+# Yunlin has five intentionally held glyph variants.  Verify their exact old
+# null representation as well as all 387 independently corroborated units.
+YUNLIN_PROOF='sources/history-expansion/research/2026-yunlin-ris-cec-official-village-code-1161/evidence.json'
+YUNLIN_ORIGINAL={'mayor':'8ab2f771874e386625d174100e24708434a58032','council':'6cd9c686444570834467b1fae1cd738cddf069c7','township':'89e7f4cfe39404aece3547dd811fdcd0914877b5'}
+YUNLIN_HOLD={'10009130003','10009170018','10009180016','10009180021','10009200021'}
+
+def yunlin_original_after_proof(data,office):
+    proof_bytes=(ROOT/YUNLIN_PROOF).read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(proof_bytes)).encode()+b'\0'+proof_bytes).hexdigest()=='25eb864edf1dc17a0e0a27b217ed726701bee342'
+    assert data['countyCode']=='10009' and data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    proof=json.loads(proof_bytes)
+    spec,=[p for p in proof['shards'] if p['office']==office]
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/10009.json' and spec['oldBlob']==YUNLIN_ORIGINAL[office]
+    codes={r['id']:r for r in spec['good']};held={r['id']:r for r in spec['hold']}
+    assert len(codes)==387 and len(held)==5 and len(data['units'])==392 and set(codes).isdisjoint(held)
+    assert {r['code'] for r in held.values()}==YUNLIN_HOLD
+    assert {'0475','0476'}<=set(next(r for r in codes.values() if r['code']=='10009010039')['stationIds'])
+    assert proof['signed0475']['ordinaryNeighborhoodPrinted']=='1月12日' and '0475' not in proof['onlineScopeRows']
+    old=copy.deepcopy(data)
+    for u in old['units']:
+        row=codes.get(u['id']) or held[u['id']]
+        assert (u['countyOfficial'],u['townOfficial'],u['nameOfficial'],u['stationIds'])==(row['county'],row['town'],row['village'],row['stationIds'])
+        if u['id'] in held:
+            assert u['sourceCode'] is None and u['sourceCodeStatus']=='not_in_source_pending' and 'sourceCodeEvidence' not in u
+            assert row['risVillage']!=row['village']
+            continue
+        assert u['sourceCode']==row['code'] and u['sourceCodeStatus']=='official_ris_election_period_corroborated'
+        assert u['sourceCodeEvidence']=={'kind':'official_ris_cec_election_period','proofFile':YUNLIN_PROOF,'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+        u['sourceCode']=None
+        u['sourceCodeStatus']='not_in_source_pending'
+        del u['sourceCodeEvidence']
+    raw=(json.dumps(old,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==YUNLIN_ORIGINAL[office]
+    return yunlin_builder_before_supplement(old,office)
+
+def yunlin_builder_before_supplement(data,office):
+    # #885 is earlier adopted evidence, not a new result from this code batch.
+    # Authenticate the two complete existing records plus the fixed pre-885
+    # original bytes before projecting the old 12-12 comparison fixture.
+    prefix='sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/'
+    fixed={}
+    for filename,expected in [('exceptions.json','d889ebe324f67a6a8debb8199a27ad82abc31cdd'),('sources.json','dedb90643656d387212ce6ca8d03cc24f5e87da3')]:
+        b=(ROOT/(prefix+filename)).read_bytes()
+        assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==expected
+        fixed[filename]=json.loads(b)
+    proof=fixed['exceptions.json']
+    sources=fixed['sources.json']
+    assert proof['doesNotSplitVillageVotes'] is True
+    expected={}
+    for sid,doc,village,neighbors in [('0061','taixi.pdf','和豐村','21-27,32-37'),('0475','county-bulletin.pdf','文化里','1-12')]:
+        assert proof['scopedBulletinTranscription'][sid]==dict(document=doc,page=2,village=village,neighbors=neighbors)
+        e=dict(id=sid,sourcePR=885,sourceCommit='017fbcc92f68f5310fcf55287e86c6553312c041',sourceFile=prefix+'exceptions.json',sourceURL=sources[doc]['url'],pages=[2],neighborhoodsOfficial=neighbors,scope='ordinary_ballot_only',sourceReview='official_bulletin_text_rechecked',sourceEvidenceCoverage='supplemental_station_scope_not_full_station_evidence')
+        if sid=='0061':e['neighborhoodsOfficialOriginal']='21-27,32-'
+        else:e['onlineOrdinaryScopeStatus']='not_listed_in_research_snapshot'
+        expected[sid]=(village,e)
+    old=copy.deepcopy(data)
+    observed=set()
+    for u in old['units']:
+        if 'stationEvidence' not in u:continue
+        assert len(u['stationEvidence'])==1
+        e=u['stationEvidence'][0];sid=e['id']
+        assert sid in expected and sid not in observed and sid in u['stationIds']
+        village,row=expected[sid]
+        assert u['nameOfficial']==village and e==row
+        if sid=='0061':assert u['townOfficial']=='臺西鄉'
+        else:
+            assert u['townOfficial']=='斗六市'
+            actual,=[x for x in proof['douliu0475ReturnEvidence'] if x['ballot']==office]
+            assert actual['printedScope']==village and actual['currentVillageUnit']==u['id']
+        observed.add(sid)
+        del u['stationEvidence']
+    assert observed=={'0061','0475'}
+    expected_provenance=[dict(id='885:'+doc,url=sources[doc]['url'],sha256=sources[doc]['sha256'],file=prefix+'sources.json',locator='物理第2页；主Chat复阅正式公报文字层，研究原始字节指纹未独立重算',delivery='official_original',access='record') for doc in ['taixi.pdf','county-bulletin.pdf']]
+    assert len(old['provenance'])==3 and old['provenance'][1:]==expected_provenance
+    old['provenance']=old['provenance'][:1]
+    raw=(json.dumps(old,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    previous=sources['2026-'+office+'-regional.json']
+    assert previous['url']==f'https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e3c815cf37d0e1ef74c447db9e05a44b18cede09/assets/village-elections/2026-{office}-regional/10009.json'
+    assert hashlib.sha256(raw).hexdigest()==previous['sha256']
+    return old
+
 class PrecinctBatches(unittest.TestCase):
     def test_pinned_research(self):
         self.assertEqual(len(INDEX),40)
@@ -48,12 +129,14 @@ class PrecinctBatches(unittest.TestCase):
 
     def test_replay(self):
         subprocess.run([sys.executable,str(ROOT/MIAOLI_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable,str(ROOT/YUNLIN_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         for office in OFFICES:
             for code in AREAS:
                 with self.subTest(office=office,code=code):
                     raw = build(code,office)
                     data = read(OUT/f'2026-{office}-regional/{code}.json')
                     if code=='10005':data=miaoli_original_after_proof(data,office)
+                    if code=='10009':data=yunlin_original_after_proof(data,office)
                     self.assertEqual(json.loads(json.dumps(raw)),data)
                     units = data['units']
                     stations = [s for u in units for s in u['stationIds']]
