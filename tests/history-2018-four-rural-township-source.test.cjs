@@ -15,7 +15,18 @@ test('four source keys only,145 candidates54 towns216 stats, actual raw and brow
  for(const norm of [N,app]){const all=C.analyze(s,'township',norm,{evidence:out});for(const b of all.counties.filter(x=>p.counties[x.county])){A.equal(b.sourceState,'verified');A.deepEqual(b.evidenceDimensions,{roster:true,source:true,geography:false,boundary:false});A.deepEqual(b.verificationSummary,{passed:3,conflicts:0,unread:0,total:3});A.equal(b.verificationChecks.filter(x=>x.report===report&&x.passed===true).length,2);}
  for(const [county,id,official,display,fingerprint]of exactProtected){const b=all.counties.find(x=>x.county===county),q=s.candidacies.find(x=>x.candidacy_id===id);A.deepEqual([q.candidate_name_official,q.candidate_name],[official,display]);A.equal(app(display),display);A.equal(N(display),fingerprint);const checks=b.verificationChecks.filter(x=>x.kind==='candidate_records');A.equal(checks.length,2);for(const c of checks){A.equal(c.expected.find(x=>x[0]===id)[1],fingerprint);A.deepEqual(c.actual.find(x=>x[0]===id),c.expected.find(x=>x[0]===id));A.equal(c.passed,true);}}
  }
- const tasks=read('reports/backfill-task-library.json').records.filter(x=>x.year===2018&&x.office==='township'&&x.field==='source_verification'&&p.counties[x.county]);A.deepEqual(tasks.map(x=>x.taskId).sort(),Object.values(p.counties).map(x=>x.taskId).sort());A.deepEqual(Object.values(p.counties).map(x=>[x.candidates.length,x.districts.length,x.taiwanVotes.rows]),[[32,12,591],[38,13,769],[43,16,342],[32,13,470]]);
+ const queue=read('reports/backfill-task-library.json'),tasks=queue.records.filter(x=>x.year===2018&&x.office==='township'&&x.field==='source_verification'&&p.counties[x.county]),proofKeys=Object.values(p.counties).map(x=>x.taskId).sort();
+ A.deepEqual(proofKeys,["442fc0d809419fa3ba013548","5729a0019d66659018a997d4","a40dc90cddecd6bd83a6a4be","bd79fb6f36d9c625bebf3243"]);
+ // A complete pre-generation backlog or complete proven post-generation removal only.
+ if(tasks.length){A.deepEqual(tasks.map(x=>x.taskId).sort(),proofKeys);A.deepEqual(tasks.map(x=>x.county).sort(),keys);}
+ else{
+  A.ok(proofKeys.every(k=>!queue.records.some(r=>r.taskId===k)));
+  const matrix=read('reports/data-completeness.matrix.json'),table=matrix.offices.township,idx=table.years.indexOf(2018);A.equal(matrix.revision,queue.revision);A.ok(idx>=0);
+  for(const [county,q] of Object.entries(p.counties)){const rows=table.rows.filter(r=>r.county===county);A.equal(rows.length,1);const cell=rows[0].years[idx];A.equal(cell.year,2018);A.equal(cell.sourceState,'verified');A.equal(cell.evidenceDimensions.source,true);A.equal(cell.evidenceDimensions.roster,true);A.deepEqual(cell.verificationSummary,{passed:3,conflicts:0,unread:0,total:3});
+   const checks=cell.verificationChecks.filter(c=>c.report===report);A.equal(checks.length,2);A.ok(checks.every(c=>c.passed===true&&c.year===2018&&c.office==='township'&&c.county===county));
+   const names=checks.find(c=>c.kind==='candidate_records'),stats=checks.find(c=>c.kind==='township_district_profiles'),expected=q.districts.map(d=>[d.contestId,...d.stats]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);A.equal(names.expectedRecords,q.candidates.length);A.equal(names.actualRecords,q.candidates.length);A.deepEqual(stats.expected,expected);A.deepEqual(stats.actual,expected);
+  }
+ }A.deepEqual(Object.values(p.counties).map(x=>[x.candidates.length,x.districts.length,x.taiwanVotes.rows]),[[32,12,591],[38,13,769],[43,16,342],[32,13,470]]);
 });
 test('exact original CEC,NCCU,TaiwanVotes all 2172 raw votes, 54 approved winner/nomination scopes and registration spelling differences',()=>{
  for(const x of [p.nantouWinnerCover,p.nantouEarlierDraw,p.taitungEarlierDraw])A.equal(digest(x).subarray(0,4).toString(),'%PDF');
