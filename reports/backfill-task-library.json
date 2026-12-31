@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "4b460105e1e2439fe19db1bcb0c92ef63619a344",
+  "revision": "f554d858fdae7c3957cbf36ec0451279e80a7fab",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5065,
+  "taskCount": 5063,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3473,
+    "P3": 3471,
     "P4": 602
   },
   "byYear": {
@@ -33,19 +33,19 @@
     "2009": 30,
     "2010": 89,
     "2012": 91,
-    "2014": 161,
+    "2014": 160,
     "2016": 91,
     "2018": 152,
     "2020": 87,
-    "2022": 140,
+    "2022": 139,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1101,
     "provincial-council": 252,
-    "council": 1554,
-    "township": 790,
+    "council": 1553,
+    "township": 789,
     "national-assembly": 457,
     "mayor": 582,
     "governor": 89,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 890,
-    "unverified": 3889,
+    "unverified": 3887,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -95324,30 +95324,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "d44c55bb32884fd8666b15ba",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "d5b1686779f47be3578d8961",
       "year": 2014,
       "office": "council",
@@ -108390,30 +108366,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0bf8a343995da90caaee8c01",
-      "year": 2022,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
