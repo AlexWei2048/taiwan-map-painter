@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "number": 770,
+  "head": "962367df3d29f6729176e533f4faf2aecb974325",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "2026-11-28 Chiayi County 18 regional township-chief elections only, existing 358 whole-station village candidate votes/statistics and reference map rendering",
+  "githubStateAtReview": "closed",
+  "originalPR": 770,
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-chiayi-county-township-village-returns.md",
+      "head": "b08efe7aa9469e751af6e47ba8f65fc87aa22c88",
+      "main": "b08efe7aa9469e751af6e47ba8f65fc87aa22c88"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/README.md",
+      "head": "6a3ac43903f7ccf9135b481df02c8e5d77edc565",
+      "main": "6a3ac43903f7ccf9135b481df02c8e5d77edc565"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/crosscheck.json",
+      "head": "10362b612e67e5bcb5d0d6d2479099b003bdfbde",
+      "main": "10362b612e67e5bcb5d0d6d2479099b003bdfbde"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/electorate-differences.json",
+      "head": "7ac7acf084a1af4a69c558091cb5e2cbfdbdae3f",
+      "main": "7ac7acf084a1af4a69c558091cb5e2cbfdbdae3f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/ledger-entry.json",
+      "head": "25e7ac2f4c699e7291516d86ae9922221e25d71c",
+      "main": "25e7ac2f4c699e7291516d86ae9922221e25d71c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-01.tgz",
+      "head": "19982fe29bc90a9bfb7d1fa1afde032af4df1361",
+      "main": "19982fe29bc90a9bfb7d1fa1afde032af4df1361"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-02.tgz",
+      "head": "0165e32b144b3fd733574378b89fb79fe89692fd",
+      "main": "0165e32b144b3fd733574378b89fb79fe89692fd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-03.tgz",
+      "head": "aeab000f9df70c859edea3d71599979997a3777a",
+      "main": "aeab000f9df70c859edea3d71599979997a3777a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-04.tgz",
+      "head": "a7e7c71615649aa5505804a6f2e5c3c286a74740",
+      "main": "a7e7c71615649aa5505804a6f2e5c3c286a74740"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-05.tgz",
+      "head": "12a4dcc0df1057a01ff87ec0b4ca802c1c631085",
+      "main": "12a4dcc0df1057a01ff87ec0b4ca802c1c631085"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-06.tgz",
+      "head": "71bba537ea1e9003989fe11a910f6b1d78f15997",
+      "main": "71bba537ea1e9003989fe11a910f6b1d78f15997"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-07.tgz",
+      "head": "d207dd88f968b7842681dbfee8754a17de181aeb",
+      "main": "d207dd88f968b7842681dbfee8754a17de181aeb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/raw-pages-08.tgz",
+      "head": "92544b1d2b5e2fa5d3083ef3aefbbda34f5a9490",
+      "main": "92544b1d2b5e2fa5d3083ef3aefbbda34f5a9490"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/source-manifest.json",
+      "head": "d82d4dc4e3cabcdef19e9c97e1dc587dd22db127",
+      "main": "d82d4dc4e3cabcdef19e9c97e1dc587dd22db127"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/sources.json",
+      "head": "3fd2991e82353f014ab9d65c53f9e47522ba08d1",
+      "main": "3fd2991e82353f014ab9d65c53f9e47522ba08d1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/station-returns.json.gz",
+      "head": "1d685b997e65e4533687deedc6017b64357ca521",
+      "main": "1d685b997e65e4533687deedc6017b64357ca521"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/taiwanvotes-candidate.csv",
+      "head": "5cf14a82a0414b9dc09df45c39125f5bb503ee92",
+      "main": "5cf14a82a0414b9dc09df45c39125f5bb503ee92"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/verify.py",
+      "head": "1b7b51b8db9911ac3676ee88bbb2f20ea01bb880",
+      "main": "1b7b51b8db9911ac3676ee88bbb2f20ea01bb880"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/village-returns.json.gz",
+      "head": "4b494fc531a6226cedd6158e5fe67f21ea091ea8",
+      "main": "4b494fc531a6226cedd6158e5fe67f21ea091ea8"
+    }
+  ],
+  "allNineteenFilesExactOnOriginalHeadAndMain": true,
+  "sourceReplay": {
+    "rawCECPageArchives": 8,
+    "rawHTMLPages": 576,
+    "scopeArchive": "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/scope-json.tgz",
+    "scopeArchiveBlob": "6fd9e29d23152aa8f7af1ba198892a4d1c678850",
+    "scopeFileFingerprints": 3,
+    "all579OriginalMemberSHA256ExactManifest": true,
+    "physicalStationCount": 540,
+    "actualGeneralElectorScopeAssignments": 540,
+    "stationCandidateCells": 1066,
+    "stationStatisticsFields": 2160,
+    "eachStationParsedOriginalTDVotePageAndSDRowExact": true,
+    "allStationReaggregationsExact": true,
+    "allVillageFormalUnitsAndSourceRowsExact": true,
+    "TaiwanVotesFrozenCandidateCellsExact": 695,
+    "TaiwanVotesSameSourceNotIndependentThreeSource": true,
+    "zeroEstimation": true
+  },
+  "separateElectionVoterCounts": {
+    "magistrateOriginalStationFile": "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/station-returns.json.gz",
+    "magistrateOriginalStationBlob": "8ea36308f2b9fac38ceca8afd27edd0836cba16e",
+    "exactDifferencesArchivePath": "sources/history-expansion/research/2026-chiayi-county-township-village-returns/electorate-differences.json",
+    "stationCount": 204,
+    "townshipMinusMagistrateRegisteredVoters": -387,
+    "allDifferenceRowsExactlyMatched": true,
+    "separateBallotValuesPreserved": true
+  },
+  "formalAndLive": {
+    "path": "assets/village-elections/2026-township-regional/10010.json",
+    "blob": "7e433304025e0667255353851fcf0910898171d1",
+    "bytes": 593077,
+    "sha256": "59e73e30b189c385462dba3064e062112bd6ed767ee23604c5806f7da103c9de",
+    "actualLiveURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-township-regional/10010.json?audit=770",
+    "liveFileExactByteIdentical": true,
+    "existingUnitCount": 358,
+    "existingCandidateVoteFields": 695,
+    "existingStatisticsFields": 1432,
+    "existingCandidateRoster": 34,
+    "existingFormalWinnerFlags": 18,
+    "existingReferenceMapIDs": 358,
+    "notNewOfficialCode": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/2026?view=map",
+    "controls": [
+      "岛屿图鉴",
+      "乡镇市区长",
+      "2026",
+      "嘉义县",
+      "村里",
+      "区域"
+    ],
+    "countySummary": "358 个单村里 · 0 个合并统计单元 · 参考地图匹配 358/358；当届准确边界与跨年同一性待核。358 个统计单元 · 695 条记录",
+    "village": "太保市太保里",
+    "actualVillageId": "2026-11-28:township:10010:10010010:太保市:太保里",
+    "actualMapPath": "嘉义县 · 太保市太保里 · 郑淑分 · 906 票 · 55.45%；投票率 61.51%；有效率 97.55%",
+    "actualVisibleCandidateRows": [
+      "2 郑淑分 无党籍 906 55.45%",
+      "1 吕慧瑜 民主进步党 728 44.55%"
+    ],
+    "actualVisibleFourStatistics": [
+      2723,
+      1675,
+      1634,
+      41
+    ],
+    "actualDisplayedReferenceBoundaryNotLegalVerified": true,
+    "noVillageLeaderAsFormalWinnerClaim": true
+  },
+  "remaining": {
+    "core": [
+      [
+        "a199254e6bb4c5b70494ed53",
+        "geography_verification"
+      ],
+      [
+        "fb58bb2772bd301fb4fe120d",
+        "boundary_verification"
+      ]
+    ],
+    "parents": [
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:太保市",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        18
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:朴子市",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        27
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:布袋鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        23
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:大林鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        21
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:民雄鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        29
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:溪口鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        14
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:新港鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        23
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:六腳鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        25
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:東石鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        23
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:義竹鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        22
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:鹿草鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        15
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:水上鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        26
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:中埔鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        22
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:竹崎鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        24
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:梅山鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        18
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:番路鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        11
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:大埔鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        5
+      ],
+      [
+        "village:2026-township-regional:10010:source:2026-mayor:10010:阿里山鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        12
+      ]
+    ],
+    "allEighteenParentsRetained": true,
+    "officialVillageCodeUnitGapRecords": 358,
+    "originalCECPrintedOfficialCodeMissing": true,
+    "possibleUpcomingRISCodeOnlyEnhancementRequiresActualGeneratedCompatibleReplay": true
+  },
+  "dependencies": [
+    [
+      "assets/village-elections/2026-township-regional/10010.json",
+      "7e433304025e0667255353851fcf0910898171d1"
+    ],
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/map-villages-current.json",
+      "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-loader.js",
+      "139c0bc03c4bd5ff519ff360f60b00b32f5ffb01"
+    ],
+    [
+      "history-villages.js",
+      "1596d71834b4fca247b2fc3e6f945bd4fd12935f"
+    ],
+    [
+      "history-village-core.js",
+      "41b8d090a227612130aa93fa4ff7f46414223621"
+    ],
+    [
+      "history-coverage.js",
+      "55e1f54d31cebd3d63b9897fa47679f0240aca0e"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "3cd5cb58ac8941efb5a321f79af0dfdef20c50ff"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "2567bcf3bbc3e4495895bc082b44c81f8ad2f263"
+    ],
+    [
+      "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/scope-json.tgz",
+      "6fd9e29d23152aa8f7af1ba198892a4d1c678850"
+    ],
+    [
+      "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/station-returns.json.gz",
+      "8ea36308f2b9fac38ceca8afd27edd0836cba16e"
+    ]
+  ],
+  "exclusions": [
+    "Original historical PR already implemented; no new official votes/statistics/roster/winner fields/maps or task delta.",
+    "Formal 18 winner flags as observed; older research signed winner evidence kept but no fresh external signed-file retrieval or new winner adjudication claimed here.",
+    "Independent general-election precinct scope, not a substitute for magistrate voter counts; 204 station differences retained exactly, township registered electorate −387.",
+    "Original CEC printed official village code absent; candidate RIS external code proposal must be proven against actual generated task records without claiming original contained it. Not exact election-day legal boundary, independent three-source review, station mapping completion, township division or cross-year identity."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

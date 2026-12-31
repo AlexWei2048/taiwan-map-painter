@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "number": 767,
+  "head": "dcfbd021b622f3b7979321a97ac307dd0ba99888",
+  "reviewId": "20261231-closed767-nantou-regional-council-village-existing-adoption",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20261231-closed767-nantou-regional-council-village-actual-adoption-proof.json",
+  "taskKeys": [
+    "village-scope:council:regional:2026:南投县"
+  ],
+  "remaining": [
+    "bd4171b5d2468803a9541e0b",
+    "da0570bf9ed7a0f9577fbf95",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:南投市",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:名間鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:草屯鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:中寮鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:集集鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:水里鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:魚池鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:信義鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:竹山鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:埔里鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:國姓鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:仁愛鄉"
+  ],
+  "retainedTaskKeys": [
+    "bd4171b5d2468803a9541e0b",
+    "da0570bf9ed7a0f9577fbf95",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:南投市",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:名間鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:草屯鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:中寮鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:集集鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:水里鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:魚池鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:信義鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:竹山鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:埔里鎮",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:國姓鄉",
+    "village:2026-council-regional:10008:source:2026-mayor:10008:仁愛鄉"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingFormalUnits": 263,
+    "existingFormalVoteCells": 2891,
+    "existingFormalStatisticsFields": 1052,
+    "existingReferenceUnits": 263,
+    "actualOriginalRows": 496,
+    "newFormalAdoption": 0,
+    "releasePending": true
+  },
+  "exclusions": [
+    "Original historic PR already implemented, no new data or map increments, no task reduction.",
+    "Election-specific general electorate only; mountain/plains separate. Candidate and county-level signed legal/winner PDF from old evidence not freshly re-fetched or adjudicated; this receipt limited to already-adopted village votes/statistics and visible reference map scope.",
+    "Do not convert CEC concatenated reference id to original statutory village code, certify election-time legal boundary, assert independent three source, station mapping completion, or legal election-day code/roster/comparability."
+  ]
+}

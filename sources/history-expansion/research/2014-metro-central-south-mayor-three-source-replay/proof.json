@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "office": "mayor",
+  "scope": "Two additional exact direct municipal mayor (C1, not C2) source verification only; CEC/NCCU/TaiwanVotes candidate counts and totals exact; CEC truncated 2 decimals versus NCCU half-up, original printing preserved. No raw candidate, vote, geography or boundary change.",
+  "sources": {
+    "catalogue": {
+      "file": "catalogue.json",
+      "url": "https://db.cec.gov.tw/static/elections/list/ELC_C1.json",
+      "bytes": 5839,
+      "sha256": "2841312f4e1516a7e3bcd755dcfe69c68d003fe560c52bd0c73cc11ee5ed6d82"
+    },
+    "tickets": {
+      "file": "tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+      "bytes": 10288,
+      "sha256": "0a10a770e90be6ef91a33dfa8bd6e05096eb7cdd4f2f91b6ee146e2a9b1f1f88",
+      "rows": 20
+    },
+    "profiles": {
+      "file": "profiles.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+      "bytes": 3420,
+      "sha256": "0a48c585d125fe55729e4a5a29af5e2c6f3c2e812967a1f9ef4fcd901945180f",
+      "rows": 6
+    },
+    "nccuCandidates": {
+      "file": "nccu-cand.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote3_d.asp?pass1=L%3A89%3CI8888888888iii",
+      "bytes": 11859,
+      "sha256": "289bd926729f61605cf2c1f964d455397f00dd281b8c59f5630942cedba27e0c",
+      "rows": 20
+    },
+    "nccuProfiles": {
+      "file": "nccu-prof.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote421_d.asp?pass1=L%3A89%3CI8888888888iii",
+      "bytes": 5979,
+      "sha256": "e0b263e9a4b56cb1468857028af8cbd3f07cdb47cefbc4b27250c510c6db22f0",
+      "rows": 6
+    },
+    "registration": {
+      "file": "registration.pdf",
+      "url": "https://web.cec.gov.tw/api/file/14b17255-567b-4ca0-bfb9-1fab2f9dba5b.pdf",
+      "bytes": 67965,
+      "sha256": "31ecdd1193a20d48fc2ec59e9157577cd30af3ed76149e0a2fc7660ab4833d1c"
+    },
+    "printedStats": {
+      "file": "../2014-four-county-mayor-three-source-replay/stats.pdf",
+      "url": "https://web.cec.gov.tw/api/file/833fb566-25dc-496e-aa8e-50ff29fbb8b4.pdf",
+      "bytes": 116241,
+      "sha256": "85d1aac25de57480969a178cb24b258acc41aa74669fb3595b7166267ca526fb"
+    },
+    "signedWinner": {
+      "file": "../2014-four-county-mayor-three-source-replay/winners.pdf",
+      "url": "https://web.cec.gov.tw/api/file/c9f0c410-197e-4b41-8f1f-81909986a5a0.pdf",
+      "bytes": 1393427,
+      "sha256": "eaf776b37cc195f25918237cf62b7a4b4e6e66563e29d6a4443699233a5e4987"
+    }
+  },
+  "winnerNoticeDocument": {
+    "number": "中選務字第10331502381號",
+    "published": "2014-12-05",
+    "visuallyVerifiedPages": [
+      1
+    ]
+  },
+  "registrationDocument": {
+    "date": "2014-10-20",
+    "page": 1,
+    "candidateCount": 20
+  },
+  "rateDifferenceCount": 2,
+  "counties": {
+    "台中市": {
+      "taskId": "321d7a61e396f9fc4e89d076",
+      "officialCounty": "臺中市",
+      "contestId": "2014-mayor:台中市:regional:台中市",
+      "stats": [
+        2093689,
+        1506023,
+        1484815,
+        21208
+      ],
+      "nccuProfile": [
+        "臺中市",
+        "2714642",
+        "2093689",
+        "2",
+        "2",
+        "--",
+        "1",
+        "1",
+        "--",
+        "1506023",
+        "1484815",
+        "21208",
+        "77.13%",
+        "71.93%",
+        "50%"
+      ],
+      "printedStatsRow": "臺中市      2,714,642 2,093,689      2 2 0 1 1 0 1,506,023 1,484,815   21,208     28   77.13    71.93    50.00",
+      "winnerNotice": [
+        "林佳龍",
+        "男",
+        "民主進步黨",
+        847284,
+        1
+      ],
+      "registrationRows": [
+        "103/09/02  臺中市        胡志強           中國國民黨",
+        "103/09/03  臺中市        林佳龍           民主進步黨"
+      ],
+      "candidates": [
+        [
+          "2014-mayor:台中市:regional:台中市:1",
+          1,
+          71,
+          "胡志強",
+          "胡志强",
+          "中國國民黨",
+          "中国国民党",
+          "男",
+          true,
+          false,
+          637531,
+          42.93,
+          [
+            "臺中市",
+            "胡志強",
+            "01",
+            "M",
+            "1948",
+            "中國國民黨",
+            "637531",
+            "42.94%",
+            "N",
+            "Y"
+          ],
+          626,
+          637531
+        ],
+        [
+          "2014-mayor:台中市:regional:台中市:2",
+          2,
+          72,
+          "林佳龍",
+          "林佳龙",
+          "民主進步黨",
+          "民主进步党",
+          "男",
+          false,
+          true,
+          847284,
+          57.06,
+          [
+            "臺中市",
+            "林佳龍",
+            "02",
+            "M",
+            "1964",
+            "民主進步黨",
+            "847284",
+            "57.06%",
+            "Y",
+            "N"
+          ],
+          626,
+          847284
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "taichung.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E8%87%BA%E4%B8%AD%E5%B8%82.csv?v=20261215012911",
+        "bytes": 132235,
+        "sha256": "6810cb731c2759c13f0947332bf3497996ac57a613c9c50e25cf2c207d470213",
+        "rows": 1252
+      }
+    },
+    "台南市": {
+      "taskId": "9be97dfe9d8013c4525038d7",
+      "officialCounty": "臺南市",
+      "contestId": "2014-mayor:台南市:regional:台南市",
+      "stats": [
+        1512778,
+        996688,
+        976093,
+        20595
+      ],
+      "nccuProfile": [
+        "臺南市",
+        "1883562",
+        "1512778",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "--",
+        "996688",
+        "976093",
+        "20595",
+        "80.31%",
+        "65.88%",
+        "50%"
+      ],
+      "printedStatsRow": "臺南市      1,883,562 1,512,778      2 1 1 1 1 0 996,688 976,093       20,595     29   80.31    65.88    50.00",
+      "winnerNotice": [
+        "賴清德",
+        "男",
+        "民主進步黨",
+        711557,
+        1
+      ],
+      "registrationRows": [
+        "103/09/03  臺南市        賴清德           民主進步黨",
+        "103/09/02  臺南市        黃秀霜           中國國民黨"
+      ],
+      "candidates": [
+        [
+          "2014-mayor:台南市:regional:台南市:1",
+          1,
+          73,
+          "賴清德",
+          "赖清德",
+          "民主進步黨",
+          "民主进步党",
+          "男",
+          true,
+          true,
+          711557,
+          72.89,
+          [
+            "臺南市",
+            "賴清德",
+            "01",
+            "M",
+            "1959",
+            "民主進步黨",
+            "711557",
+            "72.9%",
+            "Y",
+            "Y"
+          ],
+          752,
+          711557
+        ],
+        [
+          "2014-mayor:台南市:regional:台南市:2",
+          2,
+          74,
+          "黃秀霜",
+          "黄秀霜",
+          "中國國民黨",
+          "中国国民党",
+          "女",
+          false,
+          false,
+          264536,
+          27.1,
+          [
+            "臺南市",
+            "黃秀霜",
+            "02",
+            "F",
+            "1961",
+            "中國國民黨",
+            "264536",
+            "27.1%",
+            "N",
+            "N"
+          ],
+          752,
+          264536
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "tainan.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E8%87%BA%E5%8D%97%E5%B8%82.csv?v=20261215012911",
+        "bytes": 158201,
+        "sha256": "707444beb88808a443116f2815d91ba84c5cffacbca14a8d8f0119b1eaefde2d",
+        "rows": 1504
+      }
+    }
+  }
+}

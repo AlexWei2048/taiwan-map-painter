@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "number": 774,
+  "head": "1d8e8b2105b7b5d70cfb2d23adcce3314e7b4980",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "2026-11-28 Hsinchu County 13 township regional contests; existing 193 whole-station villages only",
+  "githubStateAtReview": "closed",
+  "originalPR": 774,
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-hsinchu-county-township-village-returns.md",
+      "head": "f729d39c1e3a73058b138260c00abd3991830328",
+      "main": "f729d39c1e3a73058b138260c00abd3991830328"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/crosscheck.json",
+      "head": "76d3201cdd4283fe09f2d59c962d05c873b95ecd",
+      "main": "76d3201cdd4283fe09f2d59c962d05c873b95ecd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/electorate-differences.json.gz",
+      "head": "c8798ae24f2dfc1e68f4b16d464f555438dcb3ac",
+      "main": "c8798ae24f2dfc1e68f4b16d464f555438dcb3ac"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/ledger-entry.json",
+      "head": "f9278fb9b2f19a01f024433d89184c1174921743",
+      "main": "f9278fb9b2f19a01f024433d89184c1174921743"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/legal-seat-transcript.json",
+      "head": "9227b5c963fdac6422accf89330de7514a99c847",
+      "main": "9227b5c963fdac6422accf89330de7514a99c847"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-00.tar.gz",
+      "head": "1a6ac6065488762f80e6438a2d97a7c6f41c8351",
+      "main": "1a6ac6065488762f80e6438a2d97a7c6f41c8351"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-01.tar.gz",
+      "head": "0de2eba9bb4f4d7947a04f4e95d96c965c8d8ae6",
+      "main": "0de2eba9bb4f4d7947a04f4e95d96c965c8d8ae6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-02.tar.gz",
+      "head": "7a50cbe18f453660e81dd608985b9a554edde7df",
+      "main": "7a50cbe18f453660e81dd608985b9a554edde7df"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-03.tar.gz",
+      "head": "20075def1f79b0b84e5f6fa9f0d844204e4683a4",
+      "main": "20075def1f79b0b84e5f6fa9f0d844204e4683a4"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-04.tar.gz",
+      "head": "afd1297cb1f8814d8cb260f308edf4a9ae18c753",
+      "main": "afd1297cb1f8814d8cb260f308edf4a9ae18c753"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-05.tar.gz",
+      "head": "49c26cb2baf0343610781d0cc9d90b7389752761",
+      "main": "49c26cb2baf0343610781d0cc9d90b7389752761"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/official-pages-06.tar.gz",
+      "head": "cdf4b06e136b7c5a41c1925e13538cf2409435ab",
+      "main": "cdf4b06e136b7c5a41c1925e13538cf2409435ab"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/scope-and-comparison.tar.gz",
+      "head": "5d5b3ca78dbaca3d54824ddb00a00055ea57cee9",
+      "main": "5d5b3ca78dbaca3d54824ddb00a00055ea57cee9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/source-manifest.json.gz",
+      "head": "95c6c147ae54d73b19b81b1cadd7093b9a38e49a",
+      "main": "95c6c147ae54d73b19b81b1cadd7093b9a38e49a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/sources.json",
+      "head": "71315b382249a84a0a5b63168718972707cdf59b",
+      "main": "71315b382249a84a0a5b63168718972707cdf59b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/station-returns.json.gz",
+      "head": "6aacd30225e5adb78e1055a9ff65ef6c7e742b91",
+      "main": "6aacd30225e5adb78e1055a9ff65ef6c7e742b91"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/verify.py",
+      "head": "82c3e173e3dd6ba9b1e058ceddfa39551c85beee",
+      "main": "82c3e173e3dd6ba9b1e058ceddfa39551c85beee"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-county-township-village-returns/village-returns.json.gz",
+      "head": "ee69cb205441d3ca2c3820ef5c4f6a3b5b2b17d4",
+      "main": "ee69cb205441d3ca2c3820ef5c4f6a3b5b2b17d4"
+    }
+  ],
+  "allEighteenFilesExactOnOriginalHeadAndMain": true,
+  "sourceReplay": {
+    "rawCECPageArchives": 7,
+    "rawHTMLPages": 518,
+    "all519OriginalMembersSHA256ExactManifest": true,
+    "scopeMemberSha256": "4c2b8f49195a51d03ecb09ad8c377e27efbddec5980f25699f753ec963762bd9",
+    "physicalStationCount": 492,
+    "actualGeneralElectorScopeAssignments": 492,
+    "stationCandidateCells": 1206,
+    "stationStatisticsFields": 1968,
+    "eachStationParsedOriginalTDVotePageAndSDRowExact": true,
+    "allStationReaggregationsExact": true,
+    "allVillageFormalUnitsAndSourceRowsExact": true,
+    "TaiwanVotesFrozenCandidateCellsExact": 456,
+    "TaiwanVotesCSVsha256": "14e479cd98d90ad8a6dd7709196ccec019363b77ab4f77688c2e5c1027b13308",
+    "TaiwanVotesSameSourceNotIndependentThreeSource": true,
+    "zeroEstimation": true,
+    "townshipVersusMayorElectorates": {
+      "archiveRows": 346,
+      "townshipOriginalStationValuesReplayedExact": true,
+      "reportedFrozenMayorComparatorDelta": -942,
+      "mayorOriginalNotIndependentlyReparsedThisRound": true
+    }
+  },
+  "formalAndLive": {
+    "path": "assets/village-elections/2026-township-regional/10004.json",
+    "blob": "603d21ab5721eeb1fb323f96e19b78b5b5e86101",
+    "bytes": 414127,
+    "sha256": "83d0564d5857f6c10cebcae88ea0e083e60550d7528d4d18037601b526c7fbf2",
+    "actualLiveURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-township-regional/10004.json",
+    "exactRawBytes": true,
+    "units": 193,
+    "voteCells": 456,
+    "statisticsFields": 772,
+    "referenceUnits": 193,
+    "formalWinnerFlags": 13
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "observedAt": "2026-12-31T07:41:00Z",
+    "selection": [
+      "乡镇市区长",
+      "乡镇市长",
+      "定期选举",
+      "2026",
+      "村里",
+      "新竹县"
+    ],
+    "pathCount": 193,
+    "summary": "193 个单村里 · 0 个合并统计单元 · 参考地图匹配 193/193；当届准确边界与跨年同一性待核。",
+    "resultRows": 456,
+    "sample": {
+      "town": "竹北市",
+      "village": "斗仑里",
+      "votes": [
+        [
+          "曾圣凯",
+          2035,
+          "42.98%"
+        ],
+        [
+          "吴旭智",
+          1426,
+          "30.12%"
+        ],
+        [
+          "邱臣远",
+          1274,
+          "26.91%"
+        ]
+      ],
+      "stats": [
+        7404,
+        4792,
+        4735,
+        57
+      ],
+      "officialCodeDisplay": "原件未列，待核",
+      "referenceBoundary": "现行参考边界 2026-11-26 · 非投票日法定边界"
+    }
+  },
+  "remaining": {
+    "coreTaskKeys": [
+      "0faa76a6b5c1059d4e10e501",
+      "6ac4bb05ecc8ba247a16e75c"
+    ],
+    "villageParents": [
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:竹北市",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        31
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:竹東鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        25
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:新埔鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        19
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:關西鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        21
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:湖口鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        20
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:新豐鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        18
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:芎林鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        12
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:橫山鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        11
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:北埔鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        9
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:寶山鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        10
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:峨眉鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        6
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:尖石鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        7
+      ],
+      [
+        "village:2026-township-regional:10004:source:2026-mayor:10004:五峰鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        4
+      ]
+    ],
+    "allThirteenParentsRetained": true,
+    "officialVillageCodeUnitGapRecords": 193,
+    "originalCECPrintedOfficialCodeMissing": true,
+    "upcomingRISCodeOnlyEnhancementRequiresActualGeneratedCompatibleReplay": true
+  },
+  "dependencies": [
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/map-villages-current.json",
+      "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-loader.js",
+      "139c0bc03c4bd5ff519ff360f60b00b32f5ffb01"
+    ],
+    [
+      "history-villages.js",
+      "1596d71834b4fca247b2fc3e6f945bd4fd12935f"
+    ],
+    [
+      "history-village-core.js",
+      "41b8d090a227612130aa93fa4ff7f46414223621"
+    ],
+    [
+      "history-coverage.js",
+      "55e1f54d31cebd3d63b9897fa47679f0240aca0e"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "3cd5cb58ac8941efb5a321f79af0dfdef20c50ff"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "2567bcf3bbc3e4495895bc082b44c81f8ad2f263"
+    ],
+    [
+      "assets/village-elections/2026-township-regional/10004.json",
+      "603d21ab5721eeb1fb323f96e19b78b5b5e86101"
+    ]
+  ],
+  "exclusions": [
+    "No new official votes/statistics/winner fields or maps; existing adoption only.",
+    "13 existing official winner flags observed, no fresh external signed-file retrieval or new winner adjudication claimed.",
+    "TaiwanVotes same-source only; no independent three-source verification, no transfer of mayor ballot's registered voters.",
+    "No exact election-day legal boundary, historical roster, station-mapping-review closure, cross-year same unit or official town code closure.",
+    "Original CEC official village code absent; future independently corroborated RIS code must be exact generated compatibility, not original printed code."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

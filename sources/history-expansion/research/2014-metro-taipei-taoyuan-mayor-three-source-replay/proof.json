@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "office": "mayor",
+  "scope": "Remaining Taipei and Taoyuan direct municipal mayor (C1) source verification only; CEC/NCCU/TaiwanVotes exact counts and profiles; 2014 signed winner and municipal review records, original CEC truncation versus NCCU rounding preserved. No raw candidate, vote, geography or boundary change.",
+  "sources": {
+    "catalogue": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/catalogue.json",
+      "url": "https://db.cec.gov.tw/static/elections/list/ELC_C1.json",
+      "bytes": 5839,
+      "sha256": "2841312f4e1516a7e3bcd755dcfe69c68d003fe560c52bd0c73cc11ee5ed6d82"
+    },
+    "tickets": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+      "bytes": 10288,
+      "sha256": "0a10a770e90be6ef91a33dfa8bd6e05096eb7cdd4f2f91b6ee146e2a9b1f1f88",
+      "rows": 20
+    },
+    "profiles": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/profiles.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/C1/00/45ca615ee3ff7b12238c79783524bd8f/C/00_000_00_000_0000.json",
+      "bytes": 3420,
+      "sha256": "0a48c585d125fe55729e4a5a29af5e2c6f3c2e812967a1f9ef4fcd901945180f",
+      "rows": 6
+    },
+    "nccuCandidates": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/nccu-cand.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote3_d.asp?pass1=L%3A89%3CI8888888888iii",
+      "bytes": 11859,
+      "sha256": "289bd926729f61605cf2c1f964d455397f00dd281b8c59f5630942cedba27e0c",
+      "rows": 20
+    },
+    "nccuProfiles": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/nccu-prof.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote421_d.asp?pass1=L%3A89%3CI8888888888iii",
+      "bytes": 5979,
+      "sha256": "e0b263e9a4b56cb1468857028af8cbd3f07cdb47cefbc4b27250c510c6db22f0",
+      "rows": 6
+    },
+    "registration": {
+      "file": "../2014-metro-central-south-mayor-three-source-replay/registration.pdf",
+      "url": "https://web.cec.gov.tw/api/file/14b17255-567b-4ca0-bfb9-1fab2f9dba5b.pdf",
+      "bytes": 67965,
+      "sha256": "31ecdd1193a20d48fc2ec59e9157577cd30af3ed76149e0a2fc7660ab4833d1c"
+    },
+    "printedStats": {
+      "file": "../2014-four-county-mayor-three-source-replay/stats.pdf",
+      "url": "https://web.cec.gov.tw/api/file/833fb566-25dc-496e-aa8e-50ff29fbb8b4.pdf",
+      "bytes": 116241,
+      "sha256": "85d1aac25de57480969a178cb24b258acc41aa74669fb3595b7166267ca526fb"
+    },
+    "signedWinner": {
+      "file": "../2014-four-county-mayor-three-source-replay/winners.pdf",
+      "url": "https://web.cec.gov.tw/api/file/c9f0c410-197e-4b41-8f1f-81909986a5a0.pdf",
+      "bytes": 1393427,
+      "sha256": "eaf776b37cc195f25918237cf62b7a4b4e6e66563e29d6a4443699233a5e4987"
+    },
+    "taipeiMunicipalReview": {
+      "file": "taipei-review.pdf",
+      "url": "https://web.cec.gov.tw/api/file/20a44574-f7b2-4e3f-942a-e40efdfabc6f.pdf",
+      "bytes": 84341,
+      "sha256": "06a487a2b070abad62e3b7757df9d56bbf6e65f30d8ac7769a83a1b07328b97f"
+    },
+    "taoyuanMunicipalReview": {
+      "file": "taoyuan-review.pdf",
+      "url": "https://web.cec.gov.tw/api/file/07659753-ebf6-4d85-b3fc-8f918ba60574.pdf",
+      "bytes": 198704,
+      "sha256": "61605f85cb0a76dfabaef4a9e23ce859f36466344afa3028cf7c79101b56c218"
+    },
+    "taoyuanDistrictCount": {
+      "file": "taoyuan-count.pdf",
+      "url": "https://web.cec.gov.tw/api/file/8245d4c7-08c4-4c0d-a882-266522a1964c.pdf",
+      "bytes": 61166,
+      "sha256": "5b88fa8630e7548c114325c92f198aff436862c2a604d92eddd5c236f9080dec"
+    }
+  },
+  "winnerNoticeDocument": {
+    "number": "中選務字第10331502381號",
+    "published": "2014-12-05",
+    "visuallyVerifiedPages": [
+      1
+    ]
+  },
+  "registrationDocument": {
+    "date": "2014-10-20",
+    "page": 1,
+    "candidateCount": 20
+  },
+  "rateDifferenceCount": 6,
+  "counties": {
+    "台北市": {
+      "taskId": "760be9d9eb80dbfc808f9d6f",
+      "officialCounty": "臺北市",
+      "nccuCounty": "台北市",
+      "contestId": "2014-mayor:台北市:regional:台北市",
+      "stats": [
+        2146939,
+        1512724,
+        1494046,
+        18678
+      ],
+      "nccuProfile": [
+        "台北市",
+        "2697644",
+        "2146939",
+        "7",
+        "7",
+        "--",
+        "1",
+        "1",
+        "--",
+        "1512724",
+        "1494046",
+        "18678",
+        "79.59%",
+        "70.46%",
+        "14.29%"
+      ],
+      "printedStatsRow": "臺北市      2,697,644 2,146,939      7 7 0 1 1 0 1,512,724 1,494,046   18,678     77   79.59    70.46    14.29",
+      "winnerNotice": [
+        "柯文哲",
+        "男",
+        "無",
+        853983,
+        1
+      ],
+      "registrationRows": [
+        "103/09/05  臺北市        陳汝斌     三等國民公義人權自救黨",
+        "103/09/05  臺北市        趙衍慶              無",
+        "103/09/05  臺北市        李宏信              無",
+        "103/09/05  臺北市        陳永昌              無",
+        "103/09/05  臺北市        馮光遠              無",
+        "103/09/02  臺北市        連勝文           中國國民黨",
+        "103/09/05  臺北市        柯文哲              無"
+      ],
+      "candidates": [
+        [
+          "2014-mayor:台北市:regional:台北市:1",
+          1,
+          58,
+          "陳汝斌",
+          "陈汝斌",
+          "三等國民公義人權自救黨",
+          "三等国民公义人权自救党",
+          "男",
+          false,
+          false,
+          1624,
+          0.1,
+          [
+            "台北市",
+            "陳汝斌",
+            "01",
+            "M",
+            "1937",
+            "三等國民公義人權自救黨",
+            "1624",
+            "0.11%",
+            "N",
+            "N"
+          ],
+          456,
+          1624
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:2",
+          2,
+          59,
+          "趙衍慶",
+          "赵衍庆",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          15898,
+          1.06,
+          [
+            "台北市",
+            "趙衍慶",
+            "02",
+            "M",
+            "1936",
+            "無黨籍及未經政黨推薦",
+            "15898",
+            "1.06%",
+            "N",
+            "N"
+          ],
+          456,
+          15898
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:3",
+          3,
+          60,
+          "李宏信",
+          "李宏信",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          2621,
+          0.17,
+          [
+            "台北市",
+            "李宏信",
+            "03",
+            "M",
+            "1940",
+            "無黨籍及未經政黨推薦",
+            "2621",
+            "0.18%",
+            "N",
+            "N"
+          ],
+          456,
+          2621
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:4",
+          4,
+          61,
+          "陳永昌",
+          "陈永昌",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          1908,
+          0.12,
+          [
+            "台北市",
+            "陳永昌",
+            "04",
+            "M",
+            "1952",
+            "無黨籍及未經政黨推薦",
+            "1908",
+            "0.13%",
+            "N",
+            "N"
+          ],
+          456,
+          1908
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:5",
+          5,
+          62,
+          "馮光遠",
+          "冯光远",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          8080,
+          0.54,
+          [
+            "台北市",
+            "馮光遠",
+            "05",
+            "M",
+            "1953",
+            "無黨籍及未經政黨推薦",
+            "8080",
+            "0.54%",
+            "N",
+            "N"
+          ],
+          456,
+          8080
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:6",
+          6,
+          63,
+          "連勝文",
+          "连胜文",
+          "中國國民黨",
+          "中国国民党",
+          "男",
+          false,
+          false,
+          609932,
+          40.82,
+          [
+            "台北市",
+            "連勝文",
+            "06",
+            "M",
+            "1970",
+            "中國國民黨",
+            "609932",
+            "40.82%",
+            "N",
+            "N"
+          ],
+          456,
+          609932
+        ],
+        [
+          "2014-mayor:台北市:regional:台北市:7",
+          7,
+          64,
+          "柯文哲",
+          "柯文哲",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          true,
+          853983,
+          57.15,
+          [
+            "台北市",
+            "柯文哲",
+            "07",
+            "M",
+            "1959",
+            "無黨籍及未經政黨推薦",
+            "853983",
+            "57.16%",
+            "Y",
+            "N"
+          ],
+          456,
+          853983
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "taipei.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E8%87%BA%E5%8C%97%E5%B8%82.csv?v=20261215012911",
+        "bytes": 375249,
+        "sha256": "6b596ff963ea1393bc12b2753099e1c1469139f48a33bbb9f623dfa56b0ad24b",
+        "rows": 3192
+      }
+    },
+    "桃园市": {
+      "taskId": "75a653e8c6d26d67b9b7c913",
+      "officialCounty": "桃園市",
+      "nccuCounty": "桃園市",
+      "contestId": "2014-mayor:桃园市:regional:桃园市",
+      "stats": [
+        1568713,
+        984099,
+        965490,
+        18609
+      ],
+      "nccuProfile": [
+        "桃園市",
+        "2055259",
+        "1568713",
+        "3",
+        "3",
+        "--",
+        "1",
+        "1",
+        "--",
+        "984099",
+        "965490",
+        "18609",
+        "76.33%",
+        "62.73%",
+        "33.33%"
+      ],
+      "printedStatsRow": "桃園市      2,055,259 1,568,713      3 3 0 1 1 0 984,099 965,490       18,609     52   76.33    62.73    33.33",
+      "winnerNotice": [
+        "鄭文燦",
+        "男",
+        "民主進步黨",
+        492414,
+        1
+      ],
+      "registrationRows": [
+        "103/09/02  桃園市        鄭文燦           民主進步黨",
+        "103/09/02  桃園市        吳志揚           中國國民黨",
+        "103/09/04  桃園市        許睿智              無"
+      ],
+      "candidates": [
+        [
+          "2014-mayor:桃园市:regional:桃园市:1",
+          1,
+          68,
+          "鄭文燦",
+          "郑文灿",
+          "民主進步黨",
+          "民主进步党",
+          "男",
+          false,
+          true,
+          492414,
+          51.0,
+          [
+            "桃園市",
+            "鄭文燦",
+            "01",
+            "M",
+            "1967",
+            "民主進步黨",
+            "492414",
+            "51%",
+            "Y",
+            "N"
+          ],
+          495,
+          492414
+        ],
+        [
+          "2014-mayor:桃园市:regional:桃园市:2",
+          2,
+          69,
+          "吳志揚",
+          "吴志扬",
+          "中國國民黨",
+          "中国国民党",
+          "男",
+          false,
+          false,
+          463133,
+          47.96,
+          [
+            "桃園市",
+            "吳志揚",
+            "02",
+            "M",
+            "1969",
+            "中國國民黨",
+            "463133",
+            "47.97%",
+            "N",
+            "N"
+          ],
+          495,
+          463133
+        ],
+        [
+          "2014-mayor:桃园市:regional:桃园市:3",
+          3,
+          70,
+          "許睿智",
+          "许睿智",
+          "無黨籍及未經政黨推薦",
+          "无党籍",
+          "男",
+          false,
+          false,
+          9943,
+          1.02,
+          [
+            "桃園市",
+            "許睿智",
+            "03",
+            "M",
+            "1938",
+            "無黨籍及未經政黨推薦",
+            "9943",
+            "1.03%",
+            "N",
+            "N"
+          ],
+          495,
+          9943
+        ]
+      ],
+      "taiwanVotes": {
+        "file": "taoyuan.csv",
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2014_%E6%A1%83%E5%9C%92%E5%B8%82.csv?v=20261215012911",
+        "bytes": 163832,
+        "sha256": "01858ad947ea7d43afe537899eadc40c4900070bf15c770890b9302820153b0d",
+        "rows": 1485
+      },
+      "districtOfficialCounts": [
+        [
+          "桃園區",
+          102208,
+          77643,
+          1839,
+          181690,
+          3350
+        ],
+        [
+          "龜山區",
+          34208,
+          28853,
+          580,
+          63641,
+          1204
+        ],
+        [
+          "八德區",
+          44497,
+          42636,
+          891,
+          88024,
+          1948
+        ],
+        [
+          "蘆竹區",
+          37787,
+          27369,
+          648,
+          65804,
+          1042
+        ],
+        [
+          "大園區",
+          23920,
+          17881,
+          464,
+          42265,
+          799
+        ],
+        [
+          "大溪區",
+          24850,
+          19697,
+          428,
+          44975,
+          904
+        ],
+        [
+          "復興區",
+          1702,
+          4485,
+          68,
+          6255,
+          180
+        ],
+        [
+          "中壢區",
+          82983,
+          97143,
+          1909,
+          182035,
+          3515
+        ],
+        [
+          "平鎮區",
+          48744,
+          51530,
+          1049,
+          101323,
+          1881
+        ],
+        [
+          "楊梅區",
+          33370,
+          39034,
+          799,
+          73203,
+          1350
+        ],
+        [
+          "龍潭區",
+          24694,
+          29754,
+          514,
+          54962,
+          1243
+        ],
+        [
+          "新屋區",
+          14810,
+          12469,
+          332,
+          27611,
+          493
+        ],
+        [
+          "觀音區",
+          18641,
+          14639,
+          422,
+          33702,
+          700
+        ]
+      ]
+    }
+  },
+  "recountReview": {
+    "taipei": {
+      "municipalReviewDate": "2014-12-02",
+      "meeting": 287,
+      "pages": [
+        1,
+        2
+      ],
+      "resolution": "通過，函報中央選舉委員會。",
+      "election": "臺北市第6屆市長選舉",
+      "winnerSignedDate": "2014-12-05",
+      "winnerVotes": 853983
+    },
+    "taoyuan": {
+      "municipalReviewDate": "2014-12-03",
+      "meeting": 5,
+      "pages": [
+        1,
+        2
+      ],
+      "originalProfile": [
+        1568713,
+        984099,
+        965490,
+        18609
+      ],
+      "winnerSignedDate": "2014-12-05",
+      "winnerVotes": 492414
+    },
+    "decision": "中選會現行2014第6屆台北/第1屆桃園票數及正式2014-12-05簽章當選公告完全相同，兩地方市選委會原2014審定證據另固定；本輪定向檢索未見2014更正，命中的台北驗票更正屬107年2018第7屆，不套用至本屆；不聲稱窮盡一切行政或法院檔案。",
+    "excludedOtherYearRecount": {
+      "url": "https://web.cec.gov.tw/api/file/7bdd5702-140d-4b72-8a50-77239de96794.pdf#page=32",
+      "election": "107年臺北市第7屆市長選舉，非103年第6屆"
+    }
+  },
+  "taoyuanIncumbencyReview": "2014桃園市第1屆直轄市長選舉。吳志揚時任桃園縣長，三源正式CEC與NCCU均記當屆直轄市長競選非現任；現有欄位按當屆職位原印保留，不能跨行政性質推定。"
+}

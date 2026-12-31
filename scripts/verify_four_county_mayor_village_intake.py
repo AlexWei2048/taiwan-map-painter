@@ -90,14 +90,16 @@ def scope_ods(archive,manifest):
             out[station]=(town,a[3],a[4],sn,i)
     return out
 # An independently sourced RIS code does not retroactively become a code printed in the original
-# CEC vote table. Only these two specifically accepted mayor shards may be projected back to
-# their exact, immutable original JSON; all other counties still require sourceCode is None.
+# CEC vote table. Only these four explicitly accepted mayor shards may be projected back to
+# their exact, immutable original JSON; any other county still requires sourceCode is None.
 def git_blob(b):
     return hashlib.sha1(b'blob '+str(len(b)).encode('ascii')+b'\0'+b).hexdigest()
 def original_unprinted_mayor_codes(shard, code):
     accepted={
         '10007': ('sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json','f22c4a61cebfb26957def7e8469eada197c2f7b7','1abe6048813c8d09ac03fd4d6353d1fdfb07cfaf'),
         '10008': ('sources/history-expansion/research/2026-ris-cec-mayor-official-village-code-467/evidence.json','93be2d70c4e2e79426cb2f456ddc8a348d9c9bd7','f0ceaa110662f3bd3061974bc1c4ab3410075b7a'),
+        '10004': ('sources/history-expansion/research/2026-hsinchu-county-ris-cec-official-village-code-579/evidence.json','0ac02fdae8cfdf521f487599b8dc2c054553d7a6','f61a0cc83d0584e70895d266149e8f911b232083'),
+        '10010': ('sources/history-expansion/research/2026-chiayi-county-ris-cec-official-village-code-1074/evidence.json','78f721a46a5eeef9fd42794b28ad907635cc39d2','76c2e1b2c6c327a936a0f07cda7d8a008e40ec19'),
     }
     if code not in accepted:
         return shard
@@ -110,6 +112,11 @@ def original_unprinted_mayor_codes(shard, code):
         record=next(x for x in proof['shards'] if x['office']=='mayor')
         require(record['path']=='assets/village-elections/2026-mayor-regional/10007.json' and not record['remainingHold'],'accepted scope',code)
         rows=record['good']+record['resolvedAliases']
+        dept_key,li_key='cecDept','cecLi'
+    elif code in ('10004','10010'):
+        record,=[x for x in proof['shards'] if x['path']==f'assets/village-elections/2026-mayor-regional/{code}.json']
+        require(record['path']==f'assets/village-elections/2026-mayor-regional/{code}.json' and record['hold']==[],'accepted exact scope',code)
+        rows=record['good']
         dept_key,li_key='cecDept','cecLi'
     else:
         record=proof['countyScopes'][code]

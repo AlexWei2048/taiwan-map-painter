@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "number": 774,
+  "head": "1d8e8b2105b7b5d70cfb2d23adcce3314e7b4980",
+  "reviewId": "20261231-closed774-hsinchu-county-township-village-existing-adoption",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20261231-closed774-hsinchu-county-township-village-actual-adoption-proof.json",
+  "taskKeys": [
+    "village-scope:township:2026:新竹县"
+  ],
+  "remaining": [
+    "0faa76a6b5c1059d4e10e501",
+    "6ac4bb05ecc8ba247a16e75c",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:竹北市",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:竹東鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:新埔鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:關西鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:湖口鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:新豐鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:芎林鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:橫山鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:北埔鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:寶山鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:峨眉鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:尖石鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:五峰鄉"
+  ],
+  "retainedTaskKeys": [
+    "0faa76a6b5c1059d4e10e501",
+    "6ac4bb05ecc8ba247a16e75c",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:竹北市",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:竹東鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:新埔鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:關西鎮",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:湖口鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:新豐鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:芎林鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:橫山鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:北埔鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:寶山鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:峨眉鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:尖石鄉",
+    "village:2026-township-regional:10004:source:2026-mayor:10004:五峰鄉"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingFormalUnits": 193,
+    "existingFormalVoteCells": 456,
+    "existingFormalStatisticsFields": 772,
+    "existingReferenceUnits": 193,
+    "actualOriginalRows": 492,
+    "newFormalAdoption": 0,
+    "releasePending": true
+  },
+  "exclusions": [
+    "No new official votes/statistics/winner fields or maps; existing adoption only.",
+    "13 existing official winner flags observed, no fresh external signed-file retrieval or new winner adjudication claimed.",
+    "TaiwanVotes same-source only; no independent three-source verification, no transfer of mayor ballot's registered voters.",
+    "No exact election-day legal boundary, historical roster, station-mapping-review closure, cross-year same unit or official town code closure.",
+    "Original CEC official village code absent; future independently corroborated RIS code must be exact generated compatibility, not original printed code."
+  ]
+}
