@@ -18,6 +18,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install original PDF verification dependency
+        run: |
+          if ! command -v pdftotext >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          pdftotext -v
       - name: Calculation and regression tests
         run: node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
       - name: 2026 official intake Python and browser-data contract

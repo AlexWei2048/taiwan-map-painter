@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "actualReviewedHead": "ce89e68a21c302886139f8ff2b5f4aecf10e61c5",
+  "scope": "862:data",
+  "ledgerBeforeBlob": "225cd60ffb20854367feac738db27b95193f918b",
+  "priorTotalReceipts": 450,
+  "priorValidReceipts": 283,
+  "priorStaleReceipts": 167,
+  "changedDependency": {
+    "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+    "oldBlob": "9fa07498d5951a20160f247e44645c99db598df0",
+    "newBlob": "b2c1dc61fd215a5b9fbaf761319b0b4c231d31c8",
+    "oldPinActuallyValid": true
+  },
+  "onlyOneExistingDependencyReanchored": true,
+  "other449ReceiptsDeepEqualAndOrderPreserved": true,
+  "affectedReceiptAllOtherMetadataDeepEqual": true,
+  "stale167ObjectsByteAndOrderPreserved": true,
+  "allOriginalRemainingAndTaskKeysClosureFreezePreserved": true,
+  "workflowCompatibility": {
+    "path": ".github/workflows/checks.yml",
+    "newBlob": "30c3b596",
+    "reason": "Native test runner lacked pdftotext; explicit poppler-utils dependency installation, not changes to test coverage, job requirements, or permissions.",
+    "ledgerDependencyCount": 0
+  },
+  "regressionCompatibility": {
+    "testPath": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+    "actualAffectedNativeTestPassed": 3,
+    "totalAffectedNativeTests": 3,
+    "reason": "Existing cache regex anchored old semantic revision tail. Verify original 747+40 map results, negative scope and both HTML/cache entries preserved with current exact token.",
+    "noDataOrMapChange": true
+  },
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
