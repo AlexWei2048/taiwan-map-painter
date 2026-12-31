@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "number": 734,
+  "head": "b420dba1c4a4964cde42725985ed8618848a7fa3",
+  "reviewedAtMain": "7940f45b208e0ffd7b1e807e0d0395d723fb173d",
+  "actualPublishedMain": "7940f45b208e0ffd7b1e807e0d0395d723fb173d",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/734",
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-12-12-2026-miaoli-township-precinct-votes.md",
+      "head": "ce57c41daa47bd20b305507ee26faf1147bf3aac",
+      "main": "ce57c41daa47bd20b305507ee26faf1147bf3aac"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-01.tar.gz",
+      "head": "3eaa14134b54be100fed04c25d2e030f9ed0ee97",
+      "main": "3eaa14134b54be100fed04c25d2e030f9ed0ee97"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-02.tar.gz",
+      "head": "484b280e5997464d48eae393bc0535f4bea572cc",
+      "main": "484b280e5997464d48eae393bc0535f4bea572cc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-03.tar.gz",
+      "head": "5e89384608c82b42949c64d8a81475a238acddaf",
+      "main": "5e89384608c82b42949c64d8a81475a238acddaf"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-04.tar.gz",
+      "head": "8a211140af1ba008e6c7139437c65e6f8e999d54",
+      "main": "8a211140af1ba008e6c7139437c65e6f8e999d54"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-05.tar.gz",
+      "head": "b85ffb92e52a4ada9596748e0419f0bfebf77afc",
+      "main": "b85ffb92e52a4ada9596748e0419f0bfebf77afc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/crosscheck.json",
+      "head": "4ae5e1ac74998ef0b342ba4d509bfeb9e358d9d3",
+      "main": "4ae5e1ac74998ef0b342ba4d509bfeb9e358d9d3"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/ledger-entry.json",
+      "head": "73611d888c07707cfdffe35224726a873f50eace",
+      "main": "73611d888c07707cfdffe35224726a873f50eace"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/source-manifest.json",
+      "head": "ea5114e513aca4b940ce6ed82509d3950831d70e",
+      "main": "ea5114e513aca4b940ce6ed82509d3950831d70e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/station-candidate-votes.csv.gz",
+      "head": "e1ea99b42abd47231347043a08c93db1ce6b6a80",
+      "main": "e1ea99b42abd47231347043a08c93db1ce6b6a80"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/verify.py",
+      "head": "25bedf9f238a062463e6b7e9361f0aec8e286a88",
+      "main": "25bedf9f238a062463e6b7e9361f0aec8e286a88"
+    }
+  ],
+  "allElevenFilesOriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "source": "fixed 544 official original CEC township precinct, township summary and station listing documents",
+    "nativeReplay": "PASS",
+    "originalStations": 508,
+    "originalVoteCells": 1177,
+    "explicitZeroVoteCells": 0,
+    "townshipContestCount": 18,
+    "townCandidateChecks": 39,
+    "countyValidVotesSumDistinctTownContests": 275261,
+    "turnoutOriginalPR731ArtifactSHA256": "6c4ab1e4976e668d4d4007865e08c8956299f4b877d3ca3f293e9edab31a12e4",
+    "allOriginalCandidateNumberNameVoteRateSourceURLSHAExact": 1177,
+    "allOriginalTurnoutSourceURLSHAExact": 508,
+    "allOriginalStationCountAndUniqueScopeExact": true
+  },
+  "formalAndLive": [
+    {
+      "path": "assets/village-elections/2026-township-regional/10005.json",
+      "blob": "eebcea6d1738751e17829f62ca94de24e0157342",
+      "bytes": 319329,
+      "sha256": "ac100ac63e1200c493de8cfef375d694c194d946af1e84712d3cf9d3c6fa1cb0",
+      "actualLiveByteExact": true,
+      "formalUnits": 277,
+      "formalVoteCells": 613,
+      "formalStatsFieldsCompared": 1108,
+      "formalStationIdsAllExactAndNonduplicate": 508,
+      "allVoteStatRollupsExact": true
+    },
+    {
+      "path": "assets/village-precincts/2026-township-regional-miaoli.json",
+      "blob": "525d5635e58502380cc786eee9f3cc3d564a5e7a",
+      "bytes": 684452,
+      "sha256": "ea522d710b2a02e50986c4970fa707f98962042a89a35e17ca5cb68ef8f5afd1",
+      "actualLiveByteExact": true,
+      "precinctStations": 508,
+      "precinctVoteRows": 1177,
+      "precinctStatsFieldsCompared": 2032
+    },
+    {
+      "path": "assets/village-precincts/2026-miaoli-executive-intake.json",
+      "blob": "509078e8b91749c36dd75e6b62148344b7d04306",
+      "bytes": 2047,
+      "sha256": "29e630829adf630fecbd63d8a7aeceba16c8732116a209f2bb4a34cfa8a559e4",
+      "actualLiveByteExact": true
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+      "bytes": 6125170,
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "actualLiveByteExact": true
+    }
+  ],
+  "actualLiveUI": {
+    "checkedAt": "2026-12-31T10:02:00Z",
+    "entry": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "releaseLabel": "2026年12月31日 17:07（北京时间， GMT + 8）",
+    "filters": "2026 乡镇市区长 苗栗县 村里",
+    "paths": 277,
+    "tableUnits": 277,
+    "tableRecords": 613,
+    "referenceCoverage": "277/277 historical/reference only",
+    "sample": "苗栗市中苗里",
+    "sampleVoteRows": [
+      "余文忠259/40.47%",
+      "林月琴253/39.53%",
+      "禹耀东97/15.16%",
+      "杨燕梅31/4.84%"
+    ],
+    "sampleStats": [
+      1082,
+      652,
+      640,
+      12
+    ],
+    "sampleCodeEvidenceSeparate": "10005010001",
+    "sampleCodeProof": "sources/history-expansion/research/2026-miaoli-ris-cec-official-village-code-831/evidence.json",
+    "applicationErrors": []
+  },
+  "remaining": {
+    "coreTaskKeys": [
+      "2a39925b3b8454e0d9930ba2",
+      "e4e5e32cf1e55c691444296c"
+    ],
+    "parents": [
+      {
+        "id": "village:2026-township-regional:10005:10005010",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005020",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005030",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005040",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005050",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005060",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005070",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005080",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005090",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005100",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005110",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005120",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005130",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005140",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005150",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005160",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005170",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      },
+      {
+        "id": "village:2026-township-regional:10005:10005180",
+        "office": "township",
+        "ballot": "regional",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGapCounts": {}
+      }
+    ],
+    "officialVillageCodeFieldsPrior1464": 277,
+    "officialVillageCodeFieldsCurrent": 0,
+    "officialCodeResolvedByPrior1464SeparateIncrement": 277,
+    "all18ParentIdsAndOtherSixFieldsRetained": true
+  },
+  "dependencies": [
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-coverage.js",
+      "6d9bed9ff5cf7fbac9db8403cc73c17ec4bc9d9b"
+    ],
+    [
+      "history-loader.js",
+      "e21c637e4ded87c49b32831275e13af642c58add"
+    ],
+    [
+      "history-village-core.js",
+      "921ac58f3bb26c3c8003f74c9b169017cb806958"
+    ],
+    [
+      "history-villages.js",
+      "06528ca070f5badc955aa669010253a5c0227b21"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "ff6713c643a30509273bca4dfa9d65ddf503b273"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "4b9445a6eb418fadf6c42ad20d65ebed970036eb"
+    ],
+    [
+      "sources/history-expansion/research/2026-miaoli-precinct-turnout/source-manifest.json",
+      "45fd1f9d3b07e05b8014173eecfeac9119c98f23"
+    ],
+    [
+      "sources/history-expansion/research/2026-miaoli-precinct-turnout/station-voting-statistics.csv.gz",
+      "d1ddf2c1de8613766a553b2f74f1a61efb1b427f"
+    ],
+    [
+      "assets/history-2026.json",
+      "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    ],
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/village-elections/2026-township-regional/10005.json",
+      "eebcea6d1738751e17829f62ca94de24e0157342"
+    ],
+    [
+      "assets/village-history/2026-11-26-council-canonical/10005.json",
+      "b7a2b4a1fdcd8686465ea2f9ae57c15ade614c4c"
+    ],
+    [
+      "assets/village-precincts/2026-miaoli-executive-intake.json",
+      "509078e8b91749c36dd75e6b62148344b7d04306"
+    ],
+    [
+      "assets/village-precincts/2026-township-regional-miaoli.json",
+      "525d5635e58502380cc786eee9f3cc3d564a5e7a"
+    ],
+    [
+      "sources/history-expansion/research/2026-miaoli-ris-cec-official-village-code-831/evidence.json",
+      "dc122fd653982c0706c7c85ec49b7d71e5eb6a1c"
+    ]
+  ],
+  "exclusions": [
+    "Frozen official 544 source documents rehashed/replayed, not represented as a new external download of all documents. Existing actual formal equations verified; no independent three-source or new boundary claim.",
+    "Own township ballot 1177 original precinct vote records and 613 existing formal village vote cells; township electorate and statistics compared exact but not counted twice as new adoption under #731. No transfer from county mayor ballot; in sample township registered1082 and valid640, mayor different1083/643.",
+    "Official village administrative codes were absent in the original CEC ballot source. All277 formal township codes now independently confirmed by #1464 external RIS/CEC evidence (separate prior increment), not attributed as newly adopted historical PR evidence. Raw referenceMapId stays absent/null; 277 dynamic reference paths are existing, not election-day legal geometry. All18 parents,6 noncode parent fields and2 core tasks retained.",
+    "No new formal votes/stats, no new map/code, no closure or freezing; no duplicate with #731/732/735."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

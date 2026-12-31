@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "year": 2014,
+  "office": "council",
+  "county": "连江县",
+  "taskId": "d44c55bb32884fd8666b15ba",
+  "base": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "sources": {
+    "ticketsVillage": {
+      "file": "tickets.raw",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/L/09_007_00_000_0000.json",
+      "bytes": 19378,
+      "sha256": "f9dd56fb548c8de4734d1e9867a663af1a11d78719f61bceab71b7621a3ea949"
+    },
+    "profilesVillage": {
+      "file": "profiles.raw",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/L/09_007_00_000_0000.json",
+      "bytes": 4613,
+      "sha256": "e6bc0584a3ce2676f4aeb634f7861bbd971b9cbaebae8d949ddef85fd01f32b0"
+    },
+    "tv": {
+      "file": "tv.raw",
+      "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2014_%E9%80%A3%E6%B1%9F%E7%B8%A3.csv?v=20261215012911",
+      "bytes": 5262,
+      "sha256": "a659b1d06b8deb8f7a91eee31083d27297c3e7b1be1705158930adc0591d6554"
+    },
+    "tickets": {
+      "file": "a-tickets.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/09_007_00_000_0000.json",
+      "bytes": 7811,
+      "sha256": "87b98499145fdbb020c174574a7e2b7dbd1bc8c444cab65b65c494058a8a8d38"
+    },
+    "profiles": {
+      "file": "a-profiles.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/11316a6845489f12a74b9a505e5212ab/A/09_007_00_000_0000.json",
+      "bytes": 2240,
+      "sha256": "175486394b051225e9aa62b82379d1080e455b197608ff5e8f7113e07581883f"
+    },
+    "gazette": {
+      "file": "gazette.pdf",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg020235/ch02/type3/gov15/num3/Eg.pdf",
+      "bytes": 279566,
+      "sha256": "b8e6a3ad194dd506e50596fa2dc6ffd6b6a078294a14356ee75f212d157575d0"
+    },
+    "nccu": {
+      "file": "nccu.pdf",
+      "url": "https://vote.nccu.edu.tw/cec/G2014005.PDF",
+      "bytes": 301391,
+      "sha256": "58308af946453632b98516a48c50df9951fccbeecac142f1df987c5c56b234a6"
+    }
+  },
+  "candidates": [
+    [
+      "2014-council:连江县:regional:第1选举区:1",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      1,
+      22506,
+      "朱秀平",
+      "朱秀平",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      false,
+      369,
+      9.84,
+      9.847878
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:2",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      2,
+      22507,
+      "林貽祥",
+      "林贻祥",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      true,
+      526,
+      14.03,
+      14.037897
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:3",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      3,
+      22508,
+      "曹以標",
+      "曹以标",
+      "無黨籍及未經政黨推薦",
+      "无党籍",
+      "男",
+      true,
+      true,
+      681,
+      18.17,
+      18.17454
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:4",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      4,
+      22509,
+      "林惠萍",
+      "林惠萍",
+      "中國國民黨",
+      "中国国民党",
+      "女",
+      true,
+      false,
+      314,
+      8.38,
+      8.380037
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:5",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      5,
+      22510,
+      "林明揚",
+      "林明扬",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      true,
+      487,
+      12.99,
+      12.997064
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:6",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      6,
+      22511,
+      "陳書建",
+      "陈书建",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      true,
+      445,
+      11.87,
+      11.876168
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:7",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      7,
+      22512,
+      "曹丞君",
+      "曹丞君",
+      "無黨籍及未經政黨推薦",
+      "无党籍",
+      "女",
+      true,
+      true,
+      491,
+      13.1,
+      13.103816
+    ],
+    [
+      "2014-council:连江县:regional:第1选举区:8",
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      8,
+      22513,
+      "曹爾章",
+      "曹尔章",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      true,
+      false,
+      434,
+      11.58,
+      11.582599
+    ],
+    [
+      "2014-council:连江县:regional:第2选举区:1",
+      "2014-council:连江县:regional:第2选举区",
+      2,
+      1,
+      22514,
+      "陳貴忠",
+      "陈贵忠",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      true,
+      true,
+      438,
+      33.43,
+      33.435115
+    ],
+    [
+      "2014-council:连江县:regional:第2选举区:2",
+      "2014-council:连江县:regional:第2选举区",
+      2,
+      2,
+      22515,
+      "王長明",
+      "王长明",
+      "無黨籍及未經政黨推薦",
+      "无党籍",
+      "男",
+      true,
+      false,
+      394,
+      30.07,
+      30.076336
+    ],
+    [
+      "2014-council:连江县:regional:第2选举区:3",
+      "2014-council:连江县:regional:第2选举区",
+      2,
+      3,
+      22516,
+      "周瑞國",
+      "周瑞国",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      true,
+      478,
+      36.48,
+      36.48855
+    ],
+    [
+      "2014-council:连江县:regional:第3选举区:1",
+      "2014-council:连江县:regional:第3选举区",
+      3,
+      1,
+      22517,
+      "柯玉官",
+      "柯玉官",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      false,
+      309,
+      39.92,
+      39.922481
+    ],
+    [
+      "2014-council:连江县:regional:第3选举区:2",
+      "2014-council:连江县:regional:第3选举区",
+      3,
+      2,
+      22518,
+      "陳貽斌",
+      "陈贻斌",
+      "中國國民黨",
+      "中国国民党",
+      "男",
+      false,
+      true,
+      465,
+      60.07,
+      60.077519
+    ],
+    [
+      "2014-council:连江县:regional:第4选举区:1",
+      "2014-council:连江县:regional:第4选举区",
+      4,
+      1,
+      22519,
+      "張永江",
+      "张永江",
+      "無黨籍及未經政黨推薦",
+      "无党籍",
+      "男",
+      true,
+      true,
+      490,
+      60.56,
+      60.568603
+    ],
+    [
+      "2014-council:连江县:regional:第4选举区:2",
+      "2014-council:连江县:regional:第4选举区",
+      4,
+      2,
+      22520,
+      "馮印才",
+      "冯印才",
+      "無黨籍及未經政黨推薦",
+      "无党籍",
+      "男",
+      false,
+      false,
+      319,
+      39.43,
+      39.431397
+    ]
+  ],
+  "contests": [
+    [
+      "2014-council:连江县:regional:第1选举区",
+      1,
+      5949,
+      3799,
+      3747,
+      52,
+      5
+    ],
+    [
+      "2014-council:连江县:regional:第2选举区",
+      2,
+      1879,
+      1333,
+      1310,
+      23,
+      2
+    ],
+    [
+      "2014-council:连江县:regional:第3选举区",
+      3,
+      1211,
+      783,
+      774,
+      9,
+      1
+    ],
+    [
+      "2014-council:连江县:regional:第4选举区",
+      4,
+      996,
+      813,
+      809,
+      4,
+      1
+    ]
+  ],
+  "winners": [
+    [
+      1,
+      "林貽祥",
+      "男",
+      "中國國民黨",
+      526
+    ],
+    [
+      1,
+      "曹以標",
+      "男",
+      "無黨籍及未經政黨推薦",
+      681
+    ],
+    [
+      1,
+      "林明揚",
+      "男",
+      "中國國民黨",
+      487
+    ],
+    [
+      1,
+      "陳書建",
+      "男",
+      "中國國民黨",
+      445
+    ],
+    [
+      1,
+      "曹丞君",
+      "女",
+      "無黨籍及未經政黨推薦",
+      491
+    ],
+    [
+      2,
+      "陳貴忠",
+      "男",
+      "中國國民黨",
+      438
+    ],
+    [
+      2,
+      "周瑞國",
+      "男",
+      "中國國民黨",
+      478
+    ],
+    [
+      3,
+      "陳貽斌",
+      "男",
+      "中國國民黨",
+      465
+    ],
+    [
+      4,
+      "張永江",
+      "男",
+      "無黨籍及未經政黨推薦",
+      490
+    ]
+  ],
+  "sourceChecks": {
+    "villageVoteCells": 36,
+    "villageStats": 32,
+    "officialGazettePage": 31,
+    "nccuPage": 1,
+    "nccuCountyPartyTotals": [
+      6640,
+      4265,
+      2375
+    ],
+    "governmentContemporary": {
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2618?mcid=64799",
+      "date": "2014-12-01",
+      "rows": {
+        "朱秀平": 369,
+        "林貽祥": 526,
+        "曹以標": 681,
+        "林惠萍": 314,
+        "林明揚": 487,
+        "陳書建": 445,
+        "曹丞君": 491,
+        "曹爾章": 434,
+        "陳貴忠": 438,
+        "王長明": 394,
+        "周瑞國": 478,
+        "柯玉官": 309,
+        "陳貽斌": 465,
+        "張永江": 490,
+        "馮印才": 319
+      }
+    },
+    "glyph": "Search OCR misread 林貽祥 as 林皓祥; actual original PDF native text is 林貽祥 (NFKC 林貽祥), matching official A/L and TV raw.",
+    "rate": "CEC district original percentages truncated to two decimals; exact formal rates remain unchanged"
+  },
+  "limitations": [
+    "No historical legal boundary claim; existing whole joint reporting units retained",
+    "NCCU aggregate CEC-derived; independent contemporary reporting corroborates all 15 candidate totals; TV raw archived exactly and fresh recovered",
+    "No new votes/statistics; only one source verification task eligible"
+  ]
+}
