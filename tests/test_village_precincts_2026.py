@@ -119,6 +119,38 @@ def yunlin_builder_before_supplement(data,office):
     assert hashlib.sha256(raw).hexdigest()==previous['sha256']
     return old
 
+# Pingtung's one different literal village glyph remains outside the accepted
+# code set. Restore only the 442 exact fields after checking the pinned proof.
+PINGTUNG_PROOF='sources/history-expansion/research/2026-pingtung-ris-cec-official-village-code-1326/evidence.json'
+PINGTUNG_ORIGINAL={'mayor':'086071b8e493d3d98d488da71ab9684e39b4638f','council':'a1aa3dba6b4cc781a7b145ef6961a2c6e4125553','township':'49eacebf0c6da5cd29cfafd54ba351f916c344ae'}
+
+def pingtung_original_after_proof(data,office):
+    proof_bytes=(ROOT/PINGTUNG_PROOF).read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(proof_bytes)).encode()+b'\0'+proof_bytes).hexdigest()=='a355973e169e1c5741570ccc354b3876cc24676b'
+    assert data['countyCode']=='10013' and data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    proof=json.loads(proof_bytes)
+    spec,=[p for p in proof['shards'] if p['office']==office]
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/10013.json' and spec['oldBlob']==PINGTUNG_ORIGINAL[office]
+    codes={r['id']:r for r in spec['good']};held={r['id']:r for r in spec['hold']}
+    assert len(codes)==442 and len(held)==1 and len(data['units'])==443 and set(codes).isdisjoint(held)
+    h,=held.values();assert h['code']=='10013170001' and h['town']=='新園鄉' and h['village']=='瓦磘村' and h['risVillage']=='瓦\U000fffa8村'
+    assert proof['holdCodes']==['10013170001'] and len(proof['separateIndigenousScopeDifferences'])==64
+    old=copy.deepcopy(data)
+    for u in old['units']:
+        row=codes.get(u['id']) or held[u['id']]
+        assert (u['countyOfficial'],u['townOfficial'],u['nameOfficial'],u['stationIds'])==(row['county'],row['town'],row['village'],row['stationIds'])
+        if u['id'] in held:
+            assert u['sourceCode'] is None and u['sourceCodeStatus']=='not_in_source_pending' and 'sourceCodeEvidence' not in u
+            continue
+        assert u['sourceCode']==row['code'] and u['sourceCodeStatus']=='official_ris_election_period_corroborated'
+        assert u['sourceCodeEvidence']=={'kind':'official_ris_cec_election_period','proofFile':PINGTUNG_PROOF,'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+        u['sourceCode']=None
+        u['sourceCodeStatus']='not_in_source_pending'
+        del u['sourceCodeEvidence']
+    raw=(json.dumps(old,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==PINGTUNG_ORIGINAL[office]
+    return old
+
 class PrecinctBatches(unittest.TestCase):
     def test_pinned_research(self):
         self.assertEqual(len(INDEX),40)
@@ -130,6 +162,7 @@ class PrecinctBatches(unittest.TestCase):
     def test_replay(self):
         subprocess.run([sys.executable,str(ROOT/MIAOLI_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         subprocess.run([sys.executable,str(ROOT/YUNLIN_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable,str(ROOT/PINGTUNG_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         for office in OFFICES:
             for code in AREAS:
                 with self.subTest(office=office,code=code):
@@ -137,6 +170,7 @@ class PrecinctBatches(unittest.TestCase):
                     data = read(OUT/f'2026-{office}-regional/{code}.json')
                     if code=='10005':data=miaoli_original_after_proof(data,office)
                     if code=='10009':data=yunlin_original_after_proof(data,office)
+                    if code=='10013':data=pingtung_original_after_proof(data,office)
                     self.assertEqual(json.loads(json.dumps(raw)),data)
                     units = data['units']
                     stations = [s for u in units for s in u['stationIds']]

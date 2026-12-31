@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "year": 2022,
+  "office": "township",
+  "county": "新北市／台北县",
+  "pollingDate": "2022-11-26",
+  "sourceVerified": true,
+  "geographyVerified": false,
+  "boundaryVerified": false,
+  "candidateBase": "0a9f857928bcb3ef981ede03790da90b283d0ae7",
+  "taskId": "0bf8a343995da90caaee8c01",
+  "contestId": "2022-township:mountain:65000290",
+  "stats": [
+    5089,
+    3666,
+    3555,
+    111
+  ],
+  "candidateRows": [
+    [
+      "cand-79f38d0428822a68f002",
+      1,
+      "周至剛",
+      "周至刚",
+      1020,
+      true,
+      false,
+      28.69
+    ],
+    [
+      "cand-a9fd5bb0f8847fe0a772",
+      2,
+      "蔡馬新",
+      "蔡马新",
+      901,
+      false,
+      false,
+      25.34
+    ],
+    [
+      "cand-a75522f36d15e921c068",
+      3,
+      "林東暭",
+      "林东暭",
+      279,
+      false,
+      false,
+      7.85
+    ],
+    [
+      "cand-78939ada29ee1672089f",
+      4,
+      "周守信",
+      "周守信",
+      980,
+      false,
+      true,
+      27.57
+    ],
+    [
+      "cand-32a8ad78b335c4c7829d",
+      5,
+      "王子瑋",
+      "王子玮",
+      375,
+      false,
+      false,
+      10.55
+    ]
+  ],
+  "sources": {
+    "tickets": {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D1/00/4adab8fcd6f5426b4f0347fbc985fbab/D/65_000_00_000_0000.json",
+      "sha256": "dc11f55c8af38ab73760ec25dddb0ed3f448bf41a6edbf2207b9b1d693dde449",
+      "bytes": 2659,
+      "file": "65-tickets.json"
+    },
+    "profiles": {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D1/00/4adab8fcd6f5426b4f0347fbc985fbab/D/65_000_00_000_0000.json",
+      "sha256": "920d3bea83f72992e0fb0134eb33422effd38256247f4de95123bf9f65850e37",
+      "bytes": 576,
+      "file": "65-profiles.json"
+    },
+    "registration": {
+      "url": "https://web.cec.gov.tw/api/file/65989527-48d3-40ea-a397-7b7ed7b554e6.pdf",
+      "sha256": "e6a846563b942c4e7ac6379ae78613edf8084d8f255ae1450600b965becc5509",
+      "bytes": 84579,
+      "page": 1,
+      "rawName": "林東暭",
+      "incumbentRows": [
+        [
+          "周至剛",
+          "否"
+        ],
+        [
+          "周守信",
+          "是"
+        ],
+        [
+          "林東暭",
+          "否"
+        ],
+        [
+          "王子瑋",
+          "否"
+        ],
+        [
+          "蔡馬新",
+          "否"
+        ]
+      ]
+    },
+    "results": {
+      "url": "https://web.cec.gov.tw/api/file/54e64a6a-7346-42f8-9ed0-061a4e5ed63e.pdf",
+      "sha256": "608c60cc9d877f375d22aef55e4995847620f0a586358b977d06e334d4a3a0a2",
+      "bytes": 1616044,
+      "page": 8,
+      "table": "縣表11-3",
+      "rawName": "林東暭",
+      "printedRows": [
+        [
+          "周至剛",
+          1,
+          1020,
+          "是"
+        ],
+        [
+          "周守信",
+          4,
+          980,
+          "否"
+        ],
+        [
+          "蔡馬新",
+          2,
+          901,
+          "否"
+        ],
+        [
+          "王子瑋",
+          5,
+          375,
+          "否"
+        ],
+        [
+          "林東暭",
+          3,
+          279,
+          "否"
+        ]
+      ]
+    },
+    "precinct": {
+      "url": "https://web.cec.gov.tw/api/file/5f29afce-bd7f-4dc7-aa5a-242e11456b9e.pdf",
+      "sha256": "a74a4a1b85b4e962c2e7157c67a6386702fcd8723b87adc786987ae1afaec79b",
+      "bytes": 10869817,
+      "page": 594,
+      "table": "縣表3-3",
+      "rawName": "林東暭",
+      "printedVoteTotals": [
+        1020,
+        901,
+        279,
+        980,
+        375
+      ],
+      "printedStats": [
+        5089,
+        3666,
+        3555,
+        111
+      ],
+      "precinctRows": [
+        [
+          "忠治里",
+          2397,
+          146,
+          166,
+          49,
+          167,
+          56,
+          893,
+          614,
+          584,
+          30
+        ],
+        [
+          "忠治里",
+          2398,
+          125,
+          80,
+          45,
+          144,
+          76,
+          635,
+          478,
+          470,
+          8
+        ],
+        [
+          "烏來里",
+          2399,
+          161,
+          258,
+          63,
+          174,
+          78,
+          1138,
+          753,
+          734,
+          19
+        ],
+        [
+          "烏來里",
+          2400,
+          317,
+          174,
+          72,
+          203,
+          54,
+          1126,
+          837,
+          820,
+          17
+        ],
+        [
+          "孝義里",
+          2401,
+          42,
+          53,
+          4,
+          68,
+          21,
+          226,
+          192,
+          188,
+          4
+        ],
+        [
+          "信賢里",
+          2402,
+          99,
+          70,
+          20,
+          83,
+          25,
+          476,
+          318,
+          297,
+          21
+        ],
+        [
+          "福山里",
+          2403,
+          130,
+          100,
+          26,
+          141,
+          65,
+          595,
+          474,
+          462,
+          12
+        ]
+      ]
+    },
+    "bulletin": {
+      "url": "https://eebulletin.cec.gov.tw/111/03%E6%96%B0%E5%8C%97%E5%B8%82/03%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7/%E6%96%B0%E5%8C%97%E5%B8%82%E7%83%8F%E4%BE%86%E5%8D%80%E7%AC%AC3%E5%B1%86%E5%8D%80%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+      "sha256": "1e79f318c5d67f818de2c6cd278b29ab5648def96ce7740b7b7d681c47d1822b",
+      "bytes": 940484,
+      "page": 1,
+      "rawName": "林東暭",
+      "visualInspected": true
+    },
+    "signed": {
+      "url": "https://web.cec.gov.tw/api/file/cb5b5247-c9ed-4d4d-99e4-158f24353cb3.pdf",
+      "sha256": "caa38b2a3b6afc322810b458eebed8a9749339ca77c1dd4975f2317f544ddfa3",
+      "bytes": 364332,
+      "file": "signed-winner-announcement.pdf",
+      "page": 1,
+      "date": "2022-11-29",
+      "document": "新北選一字第1113150527號",
+      "visualInspected": true
+    },
+    "winner": {
+      "url": "https://web.cec.gov.tw/api/file/cac0e32e-3435-411b-bec8-5548bef5e0ab.pdf",
+      "sha256": "3e229ce8ba440ac35ad25a82958ff76fabef83964cd11922e00d673136a85263",
+      "bytes": 129608,
+      "page": 1,
+      "table": "縣表12-3",
+      "row": [
+        "烏來區",
+        "周至剛",
+        "男",
+        "無",
+        1020
+      ]
+    },
+    "travel": {
+      "url": "https://www.wulai.ntpc.gov.tw/uploaddowndoc?file=govdata%2F202101211626590.pdf&filedisplay=1061023%E5%87%BA%E5%9C%8B%E8%80%83%E5%AF%9F%E5%A0%B1%E5%91%8A%28%E8%A5%BF%E5%AE%89%29.pdf&flag=doc",
+      "sha256": "358c8596ad89f70c064ec1e2cdeaed4259130a85ae3625adfd0d983d346a0638",
+      "bytes": 949043,
+      "page": 1,
+      "rawName": "林東暭",
+      "role": "新北市烏來區公所課員",
+      "date": "2017-12-31"
+    },
+    "nccuThesis": {
+      "url": "https://thesis.lib.nccu.edu.tw/thesis/detail/c39df19f8d409e8dbb4bec234dbf9472/?goto=1&seq=3",
+      "locator": "Author and Department",
+      "rawName": "林東暭",
+      "program": "土地政策與環境規劃碩士原住民專班",
+      "note": "同名、专业与当届公报职历交叉支持，不以学校名义当作选举数据来源。"
+    },
+    "voteTw": {
+      "url": "https://votetw.com/data/election/20221101G1D3?%E7%9C%81%E5%B8%82=65&%E9%84%89%E9%8E%AE%E5%B8%82%E5%8D%80=290",
+      "access": "web-crawled full public table visually read; direct raw HTTP403",
+      "note": "同一中选会资料的独立网页整理，不称独立计票。",
+      "rows": [
+        [
+          1,
+          "周至剛",
+          "男",
+          "無黨籍及未經政黨推薦",
+          1020,
+          28.69,
+          false,
+          true
+        ],
+        [
+          2,
+          "蔡馬新",
+          "男",
+          "無黨籍及未經政黨推薦",
+          901,
+          25.34,
+          false,
+          false
+        ],
+        [
+          3,
+          "林東暭",
+          "男",
+          "無黨籍及未經政黨推薦",
+          279,
+          7.85,
+          false,
+          false
+        ],
+        [
+          4,
+          "周守信",
+          "男",
+          "無黨籍及未經政黨推薦",
+          980,
+          27.57,
+          true,
+          false
+        ],
+        [
+          5,
+          "王子瑋",
+          "男",
+          "無黨籍及未經政黨推薦",
+          375,
+          10.55,
+          false,
+          false
+        ]
+      ],
+      "stats": [
+        5089,
+        3666,
+        3555,
+        111
+      ],
+      "villageRows": [
+        [
+          "烏來里",
+          478,
+          432,
+          135,
+          377,
+          132,
+          2264,
+          1590,
+          1554,
+          36
+        ],
+        [
+          "忠治里",
+          271,
+          246,
+          94,
+          311,
+          132,
+          1528,
+          1092,
+          1054,
+          38
+        ],
+        [
+          "福山里",
+          130,
+          100,
+          26,
+          141,
+          65,
+          595,
+          474,
+          462,
+          12
+        ],
+        [
+          "信賢里",
+          99,
+          70,
+          20,
+          83,
+          25,
+          476,
+          318,
+          297,
+          21
+        ],
+        [
+          "孝義里",
+          42,
+          53,
+          4,
+          68,
+          21,
+          226,
+          192,
+          188,
+          4
+        ]
+      ],
+      "locator": "public page full lines 10–27 and 40–86, all candidate rows and four stats plus five village totals"
+    },
+    "taiwanVotes": {
+      "url": "https://www.taiwanvotes.tw/%E6%96%B0%E5%8C%97%E5%B8%82/%E7%83%8F%E4%BE%86%E5%8D%80/",
+      "access": "indexed 2022原住民区长摘要",
+      "winner": "周至剛",
+      "votes": 1020,
+      "turnout": 72.04,
+      "csvAccess": "HTTP403; no raw CSV obtained"
+    },
+    "independentPress": {
+      "url": "https://election.ltn.com.tw/2022/news/breakingnews/4096729",
+      "note": "当届抽签报道第3号林東暭、周守信现任。另原视2022候选介绍https://news.ipcf.org.tw/57744同名并述其公务员及原住民硕士班履历。"
+    }
+  },
+  "nccuNotCovered": {
+    "catalog": "https://vote.nccu.edu.tw/cec/cechead.asp",
+    "candidate": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A8%3A%3A8%3E%3A88888888iii%28%28",
+      "sha256": "13508b1f2f7950efdeda6dcad77c33a45b0beeb2b9d9c01cba977234a287a6cc",
+      "bytes": 237191,
+      "file": "nccu-township-national-cand.html",
+      "rows": 470
+    },
+    "profile": {
+      "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=P%3A8%3A%3A8%3E%3A88888888",
+      "sha256": "286f524dc784bae7d703a4b09b4bad32fcafa33d6ba925eb5ed9f67996e1d9ff",
+      "bytes": 129834,
+      "file": "nccu-township-national-prof.html",
+      "rows": 188
+    },
+    "districtsAbsent": [
+      "烏來區",
+      "復興區",
+      "和平區",
+      "茂林區",
+      "桃源區",
+      "那瑪夏區"
+    ],
+    "note": "NCCU only township/county chief, no separate indigenous metro chief category; these six districts absent from actual national rows. Alternate VoteTW independently structured full district tables from CEC; not claimed independent original count."
+  },
+  "ocrReview": {
+    "priorAutoExtracted": [
+      "林東暉",
+      "林東暐"
+    ],
+    "actualOriginal": "林東暭",
+    "normRegistration": "林東暭",
+    "decision": "报名表NFKC、选举公报、结果清册、投开票表原PDF文本及CEC原JSON全同字。网页自动OCR生成暉／暐异文，不是底层原件异文。2017公务报告与政大作者名同字交叉支持。正式旧姓名保留，不改数据。"
+  },
+  "limits": [
+    "只确认单一2022新北乌来区长范围5人4统计，不更新地图、边界、原票、原名。",
+    "未取到TaiwanVotes原CSV与VoteTW原HTML；后者公开完整表五人、四统计及五村原汇总明确核对，前者公开2022摘要当选票及投票率核对。政大源不覆盖六直辖市山地原住民区长。使用多份官方原始证据、签章公告及独立当届来源裁定，不声称三个独立计票数据源。"
+  ]
+}
