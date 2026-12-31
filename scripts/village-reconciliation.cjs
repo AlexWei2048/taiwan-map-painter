@@ -475,6 +475,28 @@ function checkedKaohsiung2006RosterReference(s){
  return ids.size===89&&used.size===89;
 }
 // The original 2005 indigenous cohort and its old fixed scope index are untouched.
+// Restore the one later Taichung township-only reference marker for the frozen
+// 2005 indigenous same-day source pin. The original source and all old map
+// matches remain byte/record exact; the shared runtime must authenticate all
+// 92 new reference matches before this narrow compatibility path is accepted.
+function restoreTaichung2005TownshipSource(current,pin,features){
+ const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ const file='assets/village-elections/2005-township-regional/10006.json',geometryFile='assets/village-history/2011-01-01/10006-2008-reference.json',
+  oldSHA='c51d301c800125ea74b730bd9364b6080e70c87ade4851fb352e1ffa748906e3',geometrySHA='f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77';
+ const m=current.taichung2005Township92Reference;
+ if(pin.path!==file||pin.blob!=='fb30ae342fe6cc71a01dc544f7af64c373e8fe2b'||pin.sha256!==oldSHA||
+    current.countyCode!=='10006'||current.year!==2005||current.electionDate!=='2005-12-03'||current.nature!=='regular'||current.office!=='township'||current.ballot!=='regional'||
+    !m||m.oldShardSHA256!==oldSHA||m.geometrySHA256!==geometrySHA||m.geometryCount!==408||m.oldMatched!==275||!eq(m.files,[geometryFile])||
+    Object.keys(m.unitCodes||{}).length!==92||new Set(Object.values(m.unitCodes)).size!==92)return null;
+ const old={...current};delete old.taichung2005Township92Reference;
+ if(hash(JSON.stringify(old)+'\n')!==oldSHA)return null;
+ const geo=features===undefined?read(geometryFile,p=>JSON.parse(fs.readFileSync(p))):features;
+ if(!Array.isArray(geo)||geo.length!==408||hash(JSON.stringify(geo)+'\n')!==geometrySHA)return null;
+ const C=require('../history-village-core.js'),before=C.shardReferenceMatches(old,geo),after=C.shardReferenceMatches(current,geo);
+ if(before.size!==275||after.size!==367||[...before].some(([id,f])=>!eq(after.get(id),f)))return null;
+ if(Object.entries(m.unitCodes).some(([id,mapId])=>before.has(id)||after.get(id)?.id!==mapId||after.get(id)?.exactElectionDayBoundary!==false))return null;
+ return old;
+}
 function checkedCouncil2005IndRosterReference(s){
  const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  const proofSHA='fed7e09a90cb808bc8b5e5bfdc0742c8b0cb0a048f48eb2fe3c59d02993497fe';
@@ -501,7 +523,7 @@ function checkedCouncil2005IndRosterReference(s){
      // Reconstruct the older exact source only after verifying the new map proof.
      // A later Hsinchu township marker is also reference-only; authenticate its own
      // exact marker, proof and geometry before restoring the pinned original bytes.
-     const current=JSON.parse(b),townshipSource=pin.path==='assets/village-elections/2005-township-regional/'+current.countyCode+'.json'&&['10004','10005','10007','10012'].includes(current.countyCode)&&current.office==='township',old=townshipSource?(current.countyCode==='10004'?checkedHsinchuTownship2005Proof(current):current.countyCode==='10012'?checkedFengshanTownship2005Proof(current):checkedMCTownship2005Proof(current)):checkedMC2005CouncilProof(current)||checkedHS2005CouncilProof(current)||checkedPTTD2005Proof(current);
+     const current=JSON.parse(b),townshipSource=pin.path==='assets/village-elections/2005-township-regional/'+current.countyCode+'.json'&&['10004','10005','10006','10007','10012'].includes(current.countyCode)&&current.office==='township',old=townshipSource?(current.countyCode==='10004'?checkedHsinchuTownship2005Proof(current):current.countyCode==='10006'?restoreTaichung2005TownshipSource(current,pin):current.countyCode==='10012'?checkedFengshanTownship2005Proof(current):checkedMCTownship2005Proof(current)):checkedMC2005CouncilProof(current)||checkedHS2005CouncilProof(current)||checkedPTTD2005Proof(current);
      if(!old||(!townshipSource&&(pin.path!=='assets/village-elections/2005-council-regional/'+current.countyCode+'.json'||!['10004','10005','10007','10013','10014'].includes(current.countyCode)))||hash(JSON.stringify(old)+'\n')!==pin.sha256)throw Error('2005 same-day source digest');
      d=old;
     }
@@ -2383,4 +2405,4 @@ function reconcile(s){
  }
  return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes,restoreChiayi0405DecemberSourceBytes};
+module.exports={compare,reconcile,restoreTaichung2005TownshipSource,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes,restoreChiayi0405DecemberSourceBytes};
