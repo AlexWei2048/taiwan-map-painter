@@ -151,6 +151,34 @@ def pingtung_original_after_proof(data,office):
     assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==PINGTUNG_ORIGINAL[office]
     return old
 
+# Taitung exact 139 active village IDs in each ordinary ballot. The official
+# directory separately retains eleven disabled labels; they are not units.
+TAITUNG_PROOF='sources/history-expansion/research/2026-taitung-ris-cec-official-village-code-417/evidence.json'
+TAITUNG_ORIGINAL={'mayor':'c55a10cc50af9ebcf786d721156531223063b0ce','council':'32ce1f2c1e2728d89521202198ad81801ebd16f5','township':'01433d55d9779fab001c0027e03d86127ef48ca5'}
+
+def taitung_original_after_proof(data,office):
+    proof_bytes=(ROOT/TAITUNG_PROOF).read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(proof_bytes)).encode()+b'\0'+proof_bytes).hexdigest()=='f9970455be0888075b20ecbcd791657873dd4f63'
+    assert data['countyCode']=='10014' and data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    proof=json.loads(proof_bytes)
+    spec,=[p for p in proof['shards'] if p['office']==office]
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/10014.json' and spec['oldBlob']==TAITUNG_ORIGINAL[office]
+    codes={r['id']:r for r in spec['good']}
+    assert len(codes)==len(data['units'])==139 and not spec['hold'] and not proof['holdCodes']
+    assert len(proof['disabledDirectoryLabels'])==11 and len(proof['separateMountainNoticeExceptions'])==2
+    old=copy.deepcopy(data)
+    for u in old['units']:
+        row=codes[u['id']]
+        assert (u['countyOfficial'],u['townOfficial'],u['nameOfficial'],u['stationIds'])==(row['county'],row['town'],row['village'],row['stationIds'])
+        assert u['sourceCode']==row['code'] and u['sourceCodeStatus']=='official_ris_election_period_corroborated'
+        assert u['sourceCodeEvidence']=={'kind':'official_ris_cec_election_period','proofFile':TAITUNG_PROOF,'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+        u['sourceCode']=None
+        u['sourceCodeStatus']='not_in_source_pending'
+        del u['sourceCodeEvidence']
+    raw=(json.dumps(old,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==TAITUNG_ORIGINAL[office]
+    return old
+
 class PrecinctBatches(unittest.TestCase):
     def test_pinned_research(self):
         self.assertEqual(len(INDEX),40)
@@ -163,6 +191,7 @@ class PrecinctBatches(unittest.TestCase):
         subprocess.run([sys.executable,str(ROOT/MIAOLI_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         subprocess.run([sys.executable,str(ROOT/YUNLIN_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         subprocess.run([sys.executable,str(ROOT/PINGTUNG_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+        subprocess.run([sys.executable,str(ROOT/TAITUNG_PROOF.replace('evidence.json','verify.py'))],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         for office in OFFICES:
             for code in AREAS:
                 with self.subTest(office=office,code=code):
@@ -171,6 +200,7 @@ class PrecinctBatches(unittest.TestCase):
                     if code=='10005':data=miaoli_original_after_proof(data,office)
                     if code=='10009':data=yunlin_original_after_proof(data,office)
                     if code=='10013':data=pingtung_original_after_proof(data,office)
+                    if code=='10014':data=taitung_original_after_proof(data,office)
                     self.assertEqual(json.loads(json.dumps(raw)),data)
                     units = data['units']
                     stations = [s for u in units for s in u['stationIds']]
