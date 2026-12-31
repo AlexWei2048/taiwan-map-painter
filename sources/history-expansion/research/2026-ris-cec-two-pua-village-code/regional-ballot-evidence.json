@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exactly two previously held 2026 regional village codes. All actual station rows unique, original votes and four statistics fully equal formal village. No other glyph, vote, identity, boundaries, cross-year comparison or source-coverage claim.",
+  "administrativeIdentityProof": "sources/history-expansion/research/2026-ris-cec-two-pua-village-code/evidence.json",
+  "administrativeIdentityProofBlob": "49786a40a0a8bd7532cd10cec24658ac7ba6e677",
+  "sharedRISProof": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/evidence.json",
+  "sharedRawManifest": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw-manifest.json",
+  "accepted": [
+    {
+      "path": "assets/village-elections/2026-council-regional/10020.json",
+      "unitId": "2026-11-28:council:10020:02:西區:磚磘里",
+      "county": "嘉義市",
+      "town": "西區",
+      "nameOfficial": "磚磘里",
+      "code": "10020020018",
+      "cecDept": "020",
+      "cecLi": "018",
+      "stationIds": [
+        "0115",
+        "0116",
+        "0117"
+      ],
+      "stats": {
+        "registered_voters": 3429,
+        "ballots_cast": 2099,
+        "valid_votes": 2057,
+        "invalid_votes": 42
+      },
+      "votes": [
+        [
+          "council:10020:02:019",
+          117
+        ],
+        [
+          "council:10020:02:015",
+          7
+        ],
+        [
+          "council:10020:02:001",
+          125
+        ],
+        [
+          "council:10020:02:004",
+          274
+        ],
+        [
+          "council:10020:02:002",
+          153
+        ],
+        [
+          "council:10020:02:018",
+          7
+        ],
+        [
+          "council:10020:02:003",
+          134
+        ],
+        [
+          "council:10020:02:010",
+          229
+        ],
+        [
+          "council:10020:02:011",
+          131
+        ],
+        [
+          "council:10020:02:020",
+          23
+        ],
+        [
+          "council:10020:02:021",
+          18
+        ],
+        [
+          "council:10020:02:009",
+          88
+        ],
+        [
+          "council:10020:02:012",
+          68
+        ],
+        [
+          "council:10020:02:013",
+          79
+        ],
+        [
+          "council:10020:02:007",
+          170
+        ],
+        [
+          "council:10020:02:014",
+          36
+        ],
+        [
+          "council:10020:02:017",
+          11
+        ],
+        [
+          "council:10020:02:005",
+          122
+        ],
+        [
+          "council:10020:02:008",
+          34
+        ],
+        [
+          "council:10020:02:016",
+          91
+        ],
+        [
+          "council:10020:02:006",
+          140
+        ]
+      ],
+      "stationArchive": {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/station-returns.json.gz",
+        "gitBlob": "7454de1135e5114242351570397b32d36ef5a397",
+        "sha256": "bc4eb7ee70c1ad7731e73fb77752379b5224d5084f0cc76dc4a3e30019e91854",
+        "bytes": 17100
+      }
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10008.json",
+      "unitId": "2026-11-28:township:10008:10008040:竹山鎮:硘磘里",
+      "county": "南投縣",
+      "town": "竹山鎮",
+      "nameOfficial": "硘磘里",
+      "code": "10008040005",
+      "cecDept": "040",
+      "cecLi": "005",
+      "stationIds": [
+        "0424",
+        "0425"
+      ],
+      "stats": {
+        "registered_voters": 1719,
+        "ballots_cast": 1211,
+        "valid_votes": 1181,
+        "invalid_votes": 30
+      },
+      "votes": [
+        [
+          "township:10008:10008040:003",
+          86
+        ],
+        [
+          "township:10008:10008040:001",
+          458
+        ],
+        [
+          "township:10008:10008040:002",
+          637
+        ]
+      ],
+      "stationArchive": {
+        "path": "sources/history-expansion/research/2026-nantou-township-village-returns/station-returns.json.gz",
+        "gitBlob": "8d1d54e1ccb4f9349e064eebe208fbbebc6216a0",
+        "sha256": "da0d2d99bbf38946d0edf805ce3be12ee746c90c0469cb4dc3659233ce4656a4",
+        "bytes": 21801
+      }
+    }
+  ],
+  "priorHeldCount": 2,
+  "remainingCodeGapsWithinThreeScopes": 0
+}

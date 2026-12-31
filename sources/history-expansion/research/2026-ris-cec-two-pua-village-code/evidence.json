@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "scope": "2026-11-28 only two administrative village-code identities; no global character normalization, no legal election-day geometry or source-family adjudication",
+  "referenceSharedProofBlob": "f60e4eb29b5bf917f6fe569ee393006b9bf501ba",
+  "risSeptember": {
+    "url": "https://www.ris.gov.tw/documents/data/5/1/11509VillageUTF8.txt",
+    "bytes": 241310,
+    "sha256": "c7241fd8f93bc7d330e4fc52b89365a8fa7a8f695bb09012dce01c5dfbfa24b6",
+    "rows": [
+      "10008040005,10008040,硘󿾨里",
+      "10020020018,10020020,磚󿾨里"
+    ]
+  },
+  "risMonths": {
+    "11510": {
+      "pages": [
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11510",
+          "bytes": 9977352,
+          "sha256": "ed6ebe64cf0aaab34b3ba63e3174360f42f8e1db69efc2788b784522c04ff963",
+          "page": 1,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11510?page=2",
+          "bytes": 9928933,
+          "sha256": "cb74d072ea00ee9d07fd8864ffdbc79b0cb5dd787bf4fe9cc5d774a31e32d8e7",
+          "page": 2,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11510?page=3",
+          "bytes": 9846254,
+          "sha256": "791f48e06087635ddc282e9446e51b8910558b92971ebfba323740f37f2f621e",
+          "page": 3,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11510?page=4",
+          "bytes": 8752161,
+          "sha256": "27dda4f1b9249c1f460097c3779d1acfa4145d850812fc14c940da5080ea07ec",
+          "page": 4,
+          "totalDataSize": "7781"
+        }
+      ],
+      "rows": [
+        {
+          "statistic_yyymm": "11510",
+          "district_code": "10008040005",
+          "site_id": "南投縣竹山鎮",
+          "village": "硘󿾨里"
+        },
+        {
+          "statistic_yyymm": "11510",
+          "district_code": "10020020018",
+          "site_id": "嘉義市西區",
+          "village": "磚󿾨里"
+        }
+      ]
+    },
+    "11511": {
+      "pages": [
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11511",
+          "bytes": 9977250,
+          "sha256": "6ced35105d5ffdc77f99b909deeb369a0e2c51a5cd141e59761291da17356272",
+          "page": 1,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11511?page=2",
+          "bytes": 9929024,
+          "sha256": "4e6e1d703dbbf613c952d4f5258578a5e19a06c26f17637ad799db1f756bc4a6",
+          "page": 2,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11511?page=3",
+          "bytes": 9845898,
+          "sha256": "fabd747e1f1a16dff2261f7f29662a475b3e74c700d93c7570658667d872b853",
+          "page": 3,
+          "totalDataSize": "7781"
+        },
+        {
+          "url": "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/11511?page=4",
+          "bytes": 8751956,
+          "sha256": "893cd8a8c18ecc2801c707abe8664376dcbf84981c7a573fe55889a3d2c95740",
+          "page": 4,
+          "totalDataSize": "7781"
+        }
+      ],
+      "rows": [
+        {
+          "statistic_yyymm": "11511",
+          "district_code": "10008040005",
+          "site_id": "南投縣竹山鎮",
+          "village": "硘󿾨里"
+        },
+        {
+          "statistic_yyymm": "11511",
+          "district_code": "10020020018",
+          "site_id": "嘉義市西區",
+          "village": "磚󿾨里"
+        }
+      ]
+    }
+  },
+  "nlscOriginals": [
+    {
+      "path": "chiayi.xml",
+      "url": "https://api.nlsc.gov.tw/other/ListVillage/I/I02",
+      "http": 200,
+      "sha256": "048c9bd5dd17fe6b56d1c231dcf3dad93076a8eb3e4eaffd8740d237b9c81edc",
+      "length": 4988,
+      "retrievedDate": "Thu, 31 Dec 2026 05:09:29 GMT",
+      "lastModified": null,
+      "rowCount": 45,
+      "uniqueIdCount": 45,
+      "matches": [
+        [
+          "10020020018",
+          "磚[磘]里"
+        ]
+      ],
+      "blob": "52678f7614225a8b6e8a922e464892f426e9f40a"
+    },
+    {
+      "path": "nantou.xml",
+      "url": "https://api.nlsc.gov.tw/other/ListVillage/M/M04",
+      "http": 200,
+      "sha256": "9795d31fe5d48d5b998e724cd382fc7134c6a323f6d27e9a3c5dcb3a8ac06930",
+      "length": 3135,
+      "retrievedDate": "Thu, 31 Dec 2026 05:09:29 GMT",
+      "lastModified": null,
+      "rowCount": 28,
+      "uniqueIdCount": 28,
+      "matches": [
+        [
+          "10008040005",
+          "硘[磘]里"
+        ]
+      ],
+      "blob": "5b16379e44772ac98ba306fb6809dee83a64f9cc"
+    },
+    {
+      "path": "nantou-town.xml",
+      "url": "https://api.nlsc.gov.tw/other/ListTown/M",
+      "http": 200,
+      "sha256": "1fb19780a38b010baf253d64bad826a026e592a7501caaf2f8cc83f810f95a5d",
+      "length": 1318,
+      "retrievedDate": "Thu, 31 Dec 2026 05:09:29 GMT",
+      "lastModified": null,
+      "rowCount": 0,
+      "uniqueIdCount": 0,
+      "matches": [],
+      "blob": "7b7f031ca71595f2a5b84605e771d76c133ce024"
+    }
+  ],
+  "cdcMachineCodeTable": {
+    "url": "https://build.fhir.org/ig/fhir-nidrs/nidrs/branches/main/CodeSystem-cdc-village-code.json",
+    "httpStatus": 200,
+    "bytes": 3907891,
+    "sha256": "2808e40862783128a3a362b9ae73a3b7aeacd196f93d0bf1a11c308ec7b79510",
+    "rows": [
+      {
+        "code": "10020020018",
+        "village": "磚磘里",
+        "county": "嘉義市",
+        "town": "西區"
+      },
+      {
+        "code": "10008040005",
+        "village": "硘磘里",
+        "county": "南投縣",
+        "town": "竹山鎮"
+      }
+    ],
+    "note": "Official CDC code system continuous-integration rendering; independent current NLSC source and election-date CEC roster plus RIS three months provide primary direct identity. Exact published date of this CI payload not asserted."
+  },
+  "cnsZip": {
+    "url": "https://www.cns11643.gov.tw/opendata/MapingTables.zip",
+    "httpStatus": 200,
+    "bytes": 809868,
+    "sha256": "4502fcf7b433d679dee51127298929543ec7f4aa99be93cd219df1552bc3d2bf",
+    "members": [
+      {
+        "path": "Unicode/CNS2UNICODE_Unicode 15.txt",
+        "sha256": "baf46bb1606872b59ad90e580e0d729d250a1bc3ff3c9f9d47ef8b7e89e73893",
+        "line": "15-5067\tFFFA8"
+      },
+      {
+        "path": "Unicode/CNS2UNICODE_Unicode BMP.txt",
+        "sha256": "34fbe0e494a803680440c5cfd19d0ddf92da6766470e9439a4ef311cb502e595",
+        "line": "3-6574\t78D8"
+      }
+    ],
+    "note": "Official code mapping to two distinct CNS codes and two Unicode scalars; no assertion of globally identical glyphs. Both kai images fetched independently but pixels differ (variant shape). Do not substitute any other village or any global PUA."
+  },
+  "identityRule": [
+    {
+      "code": "10020020018",
+      "parentCode": "10020020",
+      "parent": "嘉義市西區",
+      "risName": "磚󿾨里",
+      "nlscName": "磚[磘]里",
+      "cecName": "磚磘里"
+    },
+    {
+      "code": "10008040005",
+      "parentCode": "10008040",
+      "parent": "南投縣竹山鎮",
+      "risName": "硘󿾨里",
+      "nlscName": "硘[磘]里",
+      "cecName": "硘磘里"
+    }
+  ],
+  "boundaryReview": {
+    "priorReview": "Three monthly official names/codes plus 2026-11-28 official CEC village and station assignments are exact. No intervening code/name change found in reviewed official notices; no claim of exhaustive notices or exact election-day geometry.",
+    "additional": "2026 local formal school catchment table (March) lists 硘磘里 1-11鄰 and expressly identifies 中山里 41→35鄰 as alteration effective 115-03-01; no change to the two unit codes or name observed in September–November election bracket and current NLSC. Public announcement search did not identify a change affecting these two entities. No claim of exhaustive administrative notices or geometry identity across dates.",
+    "schoolSource": "https://data.nantou.gov.tw/dataset/31775505-f06e-4550-bb93-9d039b68afdd/resource/ba4aa724-51c8-414a-aae7-9005b8bc3675/download/115.pdf#page=2"
+  },
+  "limits": [
+    "Only fill officialVillageCode after per-ballot station and raw-vote verification.",
+    "No changes to raw vote/statistics, map ID, legal-election-day geometry, or cross-year comparability.",
+    "Identity uses official same village code, same county/town, unique NLSC code and CEC original municipality/name; not inferred from referenceMapId."
+  ]
+}
