@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261231-1278-yunlin-keelung-official-codes-taoyuan262-sameday-reference-exact-replay",
+  "reviewRevision": "20261231-1278-yunlin-keelung-official-codes-taoyuan262-sameday-reference-exact-replay-keelung-runtime-file-wrapper-exact-v2",
   "release": "release/20261231-1278-village-codes-taoyuan262-historical-reference",
   "base": "7940f45b208e0ffd7b1e807e0d0395d723fb173d",
   "acceptedCandidates": [
@@ -13,6 +13,7 @@
     "2026云林县387里×县长/区域议员/乡镇首长，共1161精确官方村里码；5个未充分确认原印字形×3保持待核。官方同期RIS、CEC原辖里及乡级父原票统计严格复放，不改变原始票、原范围、原referenceMapId或法定边界。",
     "2026基隆平地69+山地48原统计里，共117官方村里码，以分票种官方辖里独立原件；144正票及18原印0投所受证，15无明确零站及8整组留待核，148范围与717票保留，不推断合法单里边界。",
     "2005桃园县长262当届同日乡镇已认证参考关联，旧73→335严格、69定位保留、58未核，原票786格和1048投票统计均保持，不拆票、不称历史参考为法定边界。",
-    "候选实际预期村里字段1278官方码和262 reference_geometry_match，共1540精确去重任务键、79父；根已基于实际#1464任务逐项验证，预计核心及两补选队列保持不变。正式生成、独立验收和线上实际通过后方计进度。历史#729、#730暂分开狭义成果采用核实，生成后精确重锚，未证明范围不结案。"
+    "候选实际预期村里字段1278官方码和262 reference_geometry_match，共1540精确去重任务键、79父；根已基于实际#1464任务逐项验证，预计核心及两补选队列保持不变。正式生成、独立验收和线上实际通过后方计进度。历史#729、#730暂分开狭义成果采用核实，生成后精确重锚，未证明范围不结案。",
+    "首次标准生成52937886231仅基隆两个票种旧对账hash失败；独立复现实际audit通过已知file元数据包装对象导致哈希变，原JSON和冻结原件blob精确不变。仅允许当前票种精确已知数据文件的可选runtime file，去除此单项后原新和逆剥旧哈希均严格固定；错误file、附加字段及票/原值变造继续失败。不得读取失败artifact作为正式报告。"
   ]
 }

@@ -73,6 +73,9 @@ const codeProof='sources/history-expansion/research/2026-keelung-indigenous-coun
 function legacyCodeView(read,s){
  if(!s.units.some(u=>u.sourceCode!==null||u.sourceCodeEvidence))return s;
  const p=read(codeProof).ballots[s.ballot];A.ok(p);
+ // The full scanner wraps the immutable shard with its own exact manifest path.
+ // Reject every other wrapper value, and hash only the original raw object.
+ if(Object.hasOwn(s,'file')){A.equal(s.file,dataFile(s.ballot));const {file,...raw}=s;s=raw;}
  const gitBlob=x=>{const b=Buffer.from(JSON.stringify(x)+'\n');return require('node:crypto').createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')};
  A.equal(gitBlob(s),p.newBlob);
  const old=structuredClone(s),rows=new Map(p.rows.map(r=>[r.id,r]));let count=0;
