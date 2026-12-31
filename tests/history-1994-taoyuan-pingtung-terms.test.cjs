@@ -34,9 +34,9 @@ test('only empty fields on reviewed ballots change, guarding against stale or co
   assert.throws(()=>L.apply1994TaoyuanPingtungTerms(a),/桃园屏东/);
  }
 });
-test('public council rows and candidate IDs match all 91 decisions and keep five holds',async()=>{
+test('public council rows and candidate IDs match all 91 decisions and resolve five distinct peers',async()=>{
  const s=await L.loadCycle(1994,'council',fetcher);
- for(const [county,expected,votes] of [['桃园县',[38,94,5],634634],['屏东县',[9,6,101],466616]]){
+ for(const [county,expected,votes] of [['桃园县',[38,99,0],634634],['屏东县',[9,6,101],466616]]){
   const rows=s.rows.filter(r=>r.type==='council'&&r.county===county);
   assert.deepEqual([true,false,null].map(v=>rows.filter(r=>r.incumbent===v).length),expected);
   assert.equal(rows.reduce((a,r)=>a+r.votes,0),votes);
@@ -45,6 +45,6 @@ test('public council rows and candidate IDs match all 91 decisions and keep five
   const c=s.candidacies.find(c=>c.candidacy_id===x.recordId);
   assert.equal(c.candidate_name_official,x.candidate[1]);
   assert.equal(c.votes,x.candidate[2]);
-  assert.equal(c.incumbent_at_election,x.value??null);
+  assert.equal(c.incumbent_at_election,x.value??false);
  }
 });

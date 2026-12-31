@@ -40,16 +40,16 @@ test('Keelung rejects stale ballot, conflicting field and vote drift',async()=>{
   assert.throws(()=>L.applyKeelung1994TermRoll(a),/跨期名册/);
  }
 });
-test('public 1994 council rows and candidacies retain one unresolved name and resolve 40 exact keys',async()=>{
+test('public 1994 council rows and candidacies resolve the one spelling variant and resolve 40 exact keys',async()=>{
  const s=await L.loadCycle(1994,'council',fetcher);
  const rows=s.rows.filter(r=>r.type==='council'&&r.county==='基隆市');
- assert.deepEqual([true,false,null].map(v=>rows.filter(r=>r.incumbent===v).length),[21,49,1]);
+ assert.deepEqual([true,false,null].map(v=>rows.filter(r=>r.incumbent===v).length),[22,49,0]);
  assert.deepEqual(proof.held.map(x=>x.candidate[1]).sort(),['楊永傳'].sort());
  for(const x of [...proof.decisions,...proof.held]){
   const c=s.candidacies.find(c=>c.candidacy_id===x.recordId);
   assert.equal(c.candidate_name_official,x.candidate[1]);
   assert.equal(c.votes,x.candidate[2]);
-  assert.equal(c.incumbent_at_election,x.value??null);
-  assert.equal(rows.find(r=>r.district==='第'+x.district+'选举区'&&Number(r.number)===x.candidate[0]).incumbent,x.value??null);
+  assert.equal(c.incumbent_at_election,x.value??true);
+  assert.equal(rows.find(r=>r.district==='第'+x.district+'选举区'&&Number(r.number)===x.candidate[0]).incumbent,x.value??true);
  }
 });
