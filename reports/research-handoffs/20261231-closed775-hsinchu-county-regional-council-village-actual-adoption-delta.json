@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "number": 775,
+  "head": "c1b39e7227a833e656c5686fc03e694a00d2b93c",
+  "reviewId": "20261231-closed775-hsinchu-county-regional-council-village-existing-adoption",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20261231-closed775-hsinchu-county-regional-council-village-actual-adoption-proof.json",
+  "taskKeys": [
+    "village-scope:council:regional:2026:新竹县"
+  ],
+  "remaining": [
+    "d593b3610105b8dd51a2ffc5",
+    "f9fcee0c84929657f5bdc1ae",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:竹北市",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:湖口鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:新豐鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:關西鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:新埔鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:橫山鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:尖石鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:芎林鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:竹東鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:五峰鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:寶山鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:北埔鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:峨眉鄉"
+  ],
+  "retainedTaskKeys": [
+    "d593b3610105b8dd51a2ffc5",
+    "f9fcee0c84929657f5bdc1ae",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:竹北市",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:湖口鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:新豐鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:關西鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:新埔鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:橫山鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:尖石鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:芎林鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:竹東鎮",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:五峰鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:寶山鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:北埔鄉",
+    "village:2026-council-regional:10004:source:2026-mayor:10004:峨眉鄉"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingFormalUnits": 193,
+    "existingFormalVoteCells": 1103,
+    "existingFormalStatisticsFields": 772,
+    "existingReferenceUnits": 193,
+    "actualOriginalRows": 492,
+    "newFormalAdoption": 0,
+    "releasePending": true
+  },
+  "exclusions": [
+    "Historical PR already implemented; no new official votes/statistics/roster/winner fields/maps or task delta.",
+    "Formal 34 winner flags as observed; older research signed winner evidence kept but no fresh external signed-file retrieval or new winner adjudication claimed here.",
+    "Zhubei two constituencies must not be mixed; no generalization to Indigenous ballots or legal geometry.",
+    "Original CEC printed official village code absent; candidate RIS external code proposal must be proven against actual generated task records without claiming original contained it. Not exact election-day legal boundary, independent three-source review, station mapping completion, township division or cross-year identity."
+  ]
+}

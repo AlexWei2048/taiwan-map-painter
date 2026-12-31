@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "number": 767,
+  "head": "dcfbd021b622f3b7979321a97ac307dd0ba99888",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "2026-11-28 Nantou County regional council districts 1–5 only, existing 263 whole-station village candidate votes/statistics and reference map rendering",
+  "githubStateAtReview": "closed",
+  "originalPR": 767,
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-nantou-regional-council-village-returns.md",
+      "head": "d830912fd8dfc8d24109351c417f463af94d618d",
+      "main": "d830912fd8dfc8d24109351c417f463af94d618d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/crosscheck.json",
+      "head": "d90c5353c5667ed4bfa7369f36f83e8dcf1508ba",
+      "main": "d90c5353c5667ed4bfa7369f36f83e8dcf1508ba"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/files.sha256",
+      "head": "4ab44583bc96087952095e38a25076be866e7309",
+      "main": "4ab44583bc96087952095e38a25076be866e7309"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/ledger-entry.json",
+      "head": "c4a70d877579fa2f234cfe90ee2f654e376a2446",
+      "main": "c4a70d877579fa2f234cfe90ee2f654e376a2446"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/legal-evidence.json",
+      "head": "ad110ad5972705ea9bd4afbdd77b57ece40436b8",
+      "main": "ad110ad5972705ea9bd4afbdd77b57ece40436b8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/queries.py",
+      "head": "9057deda50980541c8344acf2968f133eda08819",
+      "main": "9057deda50980541c8344acf2968f133eda08819"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/raw-pages-01.tgz",
+      "head": "c6891cba21f389038f324867d693a61ad13f9749",
+      "main": "c6891cba21f389038f324867d693a61ad13f9749"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/raw-pages-02.tgz",
+      "head": "9f9419bba10444927ae5a013edd352075dc6be91",
+      "main": "9f9419bba10444927ae5a013edd352075dc6be91"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/raw-pages-03.tgz",
+      "head": "12caff939a0f6361eef365ac91773d9f0159f457",
+      "main": "12caff939a0f6361eef365ac91773d9f0159f457"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/raw-pages-04.tgz",
+      "head": "2ac7085bce3e23417c1fe5fc844bf9d44713d586",
+      "main": "2ac7085bce3e23417c1fe5fc844bf9d44713d586"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/raw-pages-05.tgz",
+      "head": "09cea93b2182d3ba439383be89d2ef9a9a9f8963",
+      "main": "09cea93b2182d3ba439383be89d2ef9a9a9f8963"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/replay.sh",
+      "head": "0db7800ee89e35a39d3b6cfa05b0fbe627ae58a5",
+      "main": "0db7800ee89e35a39d3b6cfa05b0fbe627ae58a5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/source-manifest.json",
+      "head": "c6fa01a0c5153859522418c4f3ffacc967da68c3",
+      "main": "c6fa01a0c5153859522418c4f3ffacc967da68c3"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/station-returns.json.gz",
+      "head": "965b5cf49e439dd4495131ca4ef244e083c69949",
+      "main": "965b5cf49e439dd4495131ca4ef244e083c69949"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/verify.py",
+      "head": "233e31521a044f2e5f6255e7e759558c864eb239",
+      "main": "233e31521a044f2e5f6255e7e759558c864eb239"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/verify_pdfs.py",
+      "head": "3a3b69a7f32b8b0c9c196f5cfaf1d9781436ce08",
+      "main": "3a3b69a7f32b8b0c9c196f5cfaf1d9781436ce08"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-regional-council-village-returns/village-returns.json.gz",
+      "head": "ede3e08c1d33e2dbfc47c4796efd453c7905de59",
+      "main": "ede3e08c1d33e2dbfc47c4796efd453c7905de59"
+    }
+  ],
+  "allSeventeenFilesExactOnOriginalHeadAndMain": true,
+  "sourceReplay": {
+    "rawCECPageArchives": 5,
+    "rawHTMLPages": 527,
+    "scopeArchive": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/scope-originals.tgz",
+    "scopeArchiveSha256": "7649b72afb2a3c743058dad9547704175cd1c2bec0d9cff89e6e56422a3984b1",
+    "scopeFileFingerprints": 4,
+    "all531OriginalMemberSHA256ExactManifest": true,
+    "physicalStationCount": 496,
+    "actualScopeAssignments": 496,
+    "station0436PrintedTwoNeighborhoodRowsOneSameGuangxingVillage": true,
+    "station0436CountedOnce": true,
+    "stationCandidateCells": 5718,
+    "stationStatisticsFields": 1984,
+    "eachStationParsedOriginalT1VotePageAndSTRowExact": true,
+    "allStationReaggregationsExact": true,
+    "allVillageFormalUnitsAndSourceRowsExact": true,
+    "zeroEstimation": true
+  },
+  "formalAndLive": {
+    "path": "assets/village-elections/2026-council-regional/10008.json",
+    "blob": "505fd06a76220fbf7515b5e2ac0479e9d37eae4c",
+    "bytes": 526633,
+    "sha256": "e941d08e8752deda5881f0633c5c005fc37a1a360b73add90a1ff7e5308b3990",
+    "actualLiveURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-regional/10008.json?audit=767",
+    "liveFileExactByteIdentical": true,
+    "existingUnitCount": 263,
+    "existingCandidateVoteFields": 2891,
+    "existingStatisticsFields": 1052,
+    "existingCandidateRoster": 55,
+    "existingReferenceMapIDs": 263,
+    "notNewOfficialCode": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/council/2026?view=map",
+    "controls": [
+      "岛屿图鉴",
+      "县市议员",
+      "2026",
+      "南投县",
+      "村里",
+      "区域议员"
+    ],
+    "countySummary": "263 个单村里 · 0 个合并统计单元 · 参考地图匹配 263/263；当届准确边界与跨年同一性待核。263 个统计单元 · 2,891 条记录",
+    "village": "南投市龍泉里",
+    "actualVillageId": "2026-11-28:council:10008:01:南投市:龍泉里",
+    "actualMapPath": "南投县 · 南投市龙泉里 · 无党籍 · 252 票 · 46.32%；投票率 66.75%；有效率 99.27%",
+    "actualVisibleCandidateRow": "14 赖燕雪 民主进步党 121 22.24%",
+    "actualVisibleVoteRecordCount": 17,
+    "actualVisibleFourStatistics": [
+      821,
+      548,
+      544,
+      4
+    ],
+    "actualDisplayedReferenceBoundaryNotLegalVerified": true
+  },
+  "remaining": {
+    "core": [
+      [
+        "bd4171b5d2468803a9541e0b",
+        "geography_verification"
+      ],
+      [
+        "da0570bf9ed7a0f9577fbf95",
+        "boundary_verification"
+      ]
+    ],
+    "parents": [
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:南投市",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        34
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:名間鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        23
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:草屯鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        27
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:中寮鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        18
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:集集鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        11
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:水里鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        19
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:魚池鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        13
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:信義鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        15
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:竹山鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        28
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        13
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:埔里鎮",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        33
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:國姓鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        13
+      ],
+      [
+        "village:2026-council-regional:10008:source:2026-mayor:10008:仁愛鄉",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        16
+      ]
+    ],
+    "allThirteenParentsRetained": true,
+    "officialVillageCodeUnitGapRecords": 263,
+    "preserveOriginalCECMissingCode": true
+  },
+  "dependencies": [
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/map-villages-current.json",
+      "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-loader.js",
+      "139c0bc03c4bd5ff519ff360f60b00b32f5ffb01"
+    ],
+    [
+      "history-villages.js",
+      "1596d71834b4fca247b2fc3e6f945bd4fd12935f"
+    ],
+    [
+      "history-village-core.js",
+      "41b8d090a227612130aa93fa4ff7f46414223621"
+    ],
+    [
+      "history-coverage.js",
+      "55e1f54d31cebd3d63b9897fa47679f0240aca0e"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "3cd5cb58ac8941efb5a321f79af0dfdef20c50ff"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "2567bcf3bbc3e4495895bc082b44c81f8ad2f263"
+    ],
+    [
+      "assets/village-elections/2026-council-regional/10008.json",
+      "505fd06a76220fbf7515b5e2ac0479e9d37eae4c"
+    ],
+    [
+      "sources/history-expansion/research/2026-nantou-magistrate-village-returns/scope-originals.tgz",
+      "59a11087283428b18143d9f336a20a02e86de805"
+    ]
+  ],
+  "exclusions": [
+    "Original historic PR already implemented, no new data or map increments, no task reduction.",
+    "Election-specific general electorate only; mountain/plains separate. Candidate and county-level signed legal/winner PDF from old evidence not freshly re-fetched or adjudicated; this receipt limited to already-adopted village votes/statistics and visible reference map scope.",
+    "Do not convert CEC concatenated reference id to original statutory village code, certify election-time legal boundary, assert independent three source, station mapping completion, or legal election-day code/roster/comparability."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

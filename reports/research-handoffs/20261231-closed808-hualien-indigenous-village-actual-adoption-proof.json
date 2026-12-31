@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "number": 808,
+  "head": "df8df0709a6da300ba2baf410e1406265d1431be",
+  "reviewedAtMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "actualPublishedMain": "d40be067e101b2f6e5cc48a952c19e1a1fc24189",
+  "scope": "2026-11-28 Hualien council plains districts 5–7 and mountain districts8–10, preexisting village vote and four-stat fields plus original whole-group display, not exact legal boundary",
+  "originalPR": 808,
+  "priorReleasePR": 870,
+  "githubStateAtReview": "closed",
+  "originalSourcePins": [
+    {
+      "path": "reports/research-handoffs/2026-hualien-indigenous-council-village-reconciliation.md",
+      "head": "cb169c6e020b343c8dc37a62ab40508ab83be166",
+      "main": "cb169c6e020b343c8dc37a62ab40508ab83be166"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+      "head": "dff5ceeb3aaf17ee7425f9b78d9798fae943a3ed",
+      "main": "dff5ceeb3aaf17ee7425f9b78d9798fae943a3ed"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/differences.json.gz",
+      "head": "c338c772da6f836ab5b6052000b1564b9cc5c08d",
+      "main": "c338c772da6f836ab5b6052000b1564b9cc5c08d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/metrics.json",
+      "head": "986b3c4b540a84335b0a134fa500abe9240ce464",
+      "main": "986b3c4b540a84335b0a134fa500abe9240ce464"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/research-record.json",
+      "head": "7d66d75de28e48489dee6095aca8d877a3235006",
+      "main": "7d66d75de28e48489dee6095aca8d877a3235006"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/sources.json",
+      "head": "8a56dd23ebb1f93c066bf8b07abcefc2982d19b0",
+      "main": "8a56dd23ebb1f93c066bf8b07abcefc2982d19b0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/station-scope-evidence.json.gz",
+      "head": "fed7694022c0ae1feb0fe6fff86cb0fc031d25e5",
+      "main": "fed7694022c0ae1feb0fe6fff86cb0fc031d25e5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/verify.py",
+      "head": "f2e6f1f835261e3ee4f569dd220a5d80a2276adf",
+      "main": "f2e6f1f835261e3ee4f569dd220a5d80a2276adf"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/village-original-votes-and-evidence.json.gz",
+      "head": "47861749fbf43e3f142ad58957e5e0fb6ad4ad2b",
+      "main": "47861749fbf43e3f142ad58957e5e0fb6ad4ad2b"
+    }
+  ],
+  "allNineFilesOriginalHeadAndMainIdentical": true,
+  "archivedEvidence": {
+    "stationRows": 688,
+    "actualMappedStationBallotRows": 682,
+    "physicalPrecincts": 344,
+    "zeroElectorateHolds": [
+      "09:0248",
+      "09:0256",
+      "09:0270",
+      "10:0301",
+      "10:0311",
+      "10:0324"
+    ],
+    "allSixEntireFourStatsAndVoteValuesZero": true,
+    "independentOfficialBallotScopeRows": 596,
+    "countyPaperExplicitIndigenousColumnRows": 86,
+    "sourceSpecificMappingOnly": true,
+    "sourceHashes": {
+      "deptLi.json": "f33ce234e861b7919d76899b0620a3e3239e2a19deea361c7815ccdf708bd7a9",
+      "scope01.json": "40818c420e9da33b5bfbff725087638750bfaeef9185bf77c1fff3cf7e190a11",
+      "scope02.json": "d326d68111f07f6e4949edc85b659d50276ce5d8a643070618fd14df5c154e27",
+      "scope03.json": "bfefaafd0f4cc6c1ad643b305bfc9fb36654fd0742d11e49fa35c9967935a0f9",
+      "山地.csv": "54fd7d7942513b3d6143f791c4e84f0b1efa1ea9a7b48f14dd4269bd597fc820",
+      "平地.csv": "9c310e09c6a77e53fc036fa08b2ff4007087a219cb78fff9b7ab3b121a9a60e8"
+    },
+    "originalCsvRowsReplayedExactly": 1196,
+    "independentStationVoteAndStatisticsRecomputed": true,
+    "originalCsvRowsValidation": "for every original source row, exact contest, township, printed village grouping, ballot number and vote; every adopted formal source row matched station archive row and reported scope; station sums exact"
+  },
+  "formalAndLive": {
+    "plains": {
+      "units": 178,
+      "candidateVoteFields": 748,
+      "statisticsFields": 712,
+      "individualReferenceMatches": 178,
+      "blob": "a8217cef6e9a77648137c1727c25a9bcdc9819d5",
+      "sha256": "f6f7191eb854d7ef64831b5dce2870096551e001c6790d0e300fb462692b508d",
+      "bytes": 639882,
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-plains/10015.json"
+    },
+    "mountain": {
+      "units": 176,
+      "candidateVoteFields": 448,
+      "statisticsFields": 704,
+      "individualReferenceMatches": 174,
+      "blob": "7922b9723f6c7d75603048942593e614a24bcaff",
+      "sha256": "a4c821bdfd04abf8c1aab4378768bfa2b84e0a94638a928e7f1910c2bf95bbf3",
+      "bytes": 418077,
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-mountain/10015.json"
+    },
+    "bothActualLiveFilesExactByteIdentical": true,
+    "individualReferenceMapIds": 352,
+    "combinedGroups": 2,
+    "allUnits": 354,
+    "allVoteFields": 1196,
+    "allStatisticsFields": 1416,
+    "wholeGroupReference": {
+      "version": "nlsc-2026-11-26",
+      "electionDayLegalBoundary": false,
+      "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250a5f809bcd9023d",
+      "groups": [
+        {
+          "name": "長橋里、森榮里",
+          "town": "鳳林鎮",
+          "contest": "09",
+          "station": "0247",
+          "votes": [
+            25,
+            15
+          ],
+          "statistics": [
+            77,
+            42,
+            40,
+            2
+          ],
+          "memberCodes": [
+            "10015020011",
+            "10015020012"
+          ]
+        },
+        {
+          "name": "東里村、萬寧村",
+          "town": "富里鄉",
+          "contest": "10",
+          "station": "0323",
+          "votes": [
+            6,
+            2
+          ],
+          "statistics": [
+            21,
+            9,
+            8,
+            1
+          ],
+          "memberCodes": [
+            "10015100002",
+            "10015100003"
+          ]
+        }
+      ]
+    }
+  },
+  "runtimeProof": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/council/2026?view=map",
+    "actualUIExamples": [
+      {
+        "ballot": "plains",
+        "town": "吉安乡",
+        "village": "仁和村",
+        "votes": [
+          210,
+          120,
+          68,
+          66,
+          33
+        ],
+        "statistics": [
+          911,
+          506,
+          497,
+          9
+        ],
+        "aria": "花莲县 · 吉安乡仁和村 · 无党籍 · 309 票 · 62.17%；投票率 55.54%；有效率 98.22%",
+        "scopeSummary": "178 个单村里 · 0 个合并统计单元 · 参考地图匹配 178/178；当届准确边界与跨年同一性待核。748 条记录"
+      },
+      {
+        "ballot": "mountain",
+        "town": "凤林镇",
+        "village": "长桥里、森荣里",
+        "votes": [
+          25,
+          15
+        ],
+        "statistics": [
+          77,
+          42,
+          40,
+          2
+        ],
+        "aria": "花莲县 · 凤林镇长桥里、森荣里（合并统计，不拆票） · 伊布．达纳毕玛 Ibu·Tanapinma · 25 票 · 62.50%；投票率 54.55%；有效率 95.24%",
+        "dialogActualCandidateRows": true
+      },
+      {
+        "ballot": "mountain",
+        "town": "富里乡",
+        "village": "东里村、万宁村",
+        "votes": [
+          6,
+          2
+        ],
+        "statistics": [
+          21,
+          9,
+          8,
+          1
+        ],
+        "aria": "花莲县 · 富里乡东里村、万宁村（合并统计，不拆票） · 金淑敏 · 6 票 · 75.00%；投票率 42.86%；有效率 88.89%",
+        "dialogActualCandidateRows": true
+      }
+    ],
+    "noElectionDateLegalBoundary": true,
+    "notWinnerClaim": true
+  },
+  "remaining": {
+    "core": [
+      [
+        "dc0c30fe04536f377d058c94",
+        "boundary_verification",
+        ""
+      ],
+      [
+        "dfb1158ba131fdf790698458",
+        "geography_verification",
+        ""
+      ]
+    ],
+    "parents": [
+      [
+        "village:2026-council-mountain:10015:10015050",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        19
+      ],
+      [
+        "village:2026-council-mountain:10015:10015060",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        15
+      ],
+      [
+        "village:2026-council-mountain:10015:10015040",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        9
+      ],
+      [
+        "village:2026-council-mountain:10015:10015110",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        9
+      ],
+      [
+        "village:2026-council-mountain:10015:10015010",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        44
+      ],
+      [
+        "village:2026-council-mountain:10015:10015070",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        14
+      ],
+      [
+        "village:2026-council-mountain:10015:10015090",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        11
+      ],
+      [
+        "village:2026-council-mountain:10015:10015120",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        6
+      ],
+      [
+        "village:2026-council-mountain:10015:10015080",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        5
+      ],
+      [
+        "village:2026-council-mountain:10015:10015020",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        12
+      ],
+      [
+        "village:2026-council-mountain:10015:10015130",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        6
+      ],
+      [
+        "village:2026-council-mountain:10015:10015100",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        13
+      ],
+      [
+        "village:2026-council-mountain:10015:10015030",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        15
+      ],
+      [
+        "village:2026-council-plains:10015:10015050",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        19
+      ],
+      [
+        "village:2026-council-plains:10015:10015040",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        9
+      ],
+      [
+        "village:2026-council-plains:10015:10015110",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        9
+      ],
+      [
+        "village:2026-council-plains:10015:10015010",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        44
+      ],
+      [
+        "village:2026-council-plains:10015:10015070",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        14
+      ],
+      [
+        "village:2026-council-plains:10015:10015060",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        15
+      ],
+      [
+        "village:2026-council-plains:10015:10015120",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        6
+      ],
+      [
+        "village:2026-council-plains:10015:10015080",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        5
+      ],
+      [
+        "village:2026-council-plains:10015:10015020",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        12
+      ],
+      [
+        "village:2026-council-plains:10015:10015130",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        6
+      ],
+      [
+        "village:2026-council-plains:10015:10015100",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        13
+      ],
+      [
+        "village:2026-council-plains:10015:10015030",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        15
+      ],
+      [
+        "village:2026-council-plains:10015:10015090",
+        [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        11
+      ]
+    ],
+    "allParentsRetained": 26,
+    "officialCodeUnitGapRecords": 356,
+    "unitGapNote": "record counts include combined units; official village codes not claimed filled or mapped; all parent fields retained."
+  },
+  "dependencies": [
+    [
+      "assets/village-elections/2026-council-plains/10015.json",
+      "a8217cef6e9a77648137c1727c25a9bcdc9819d5"
+    ],
+    [
+      "assets/village-elections/2026-council-mountain/10015.json",
+      "7922b9723f6c7d75603048942593e614a24bcaff"
+    ],
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/map-villages-current.json",
+      "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-loader.js",
+      "139c0bc03c4bd5ff519ff360f60b00b32f5ffb01"
+    ],
+    [
+      "history-villages.js",
+      "1596d71834b4fca247b2fc3e6f945bd4fd12935f"
+    ],
+    [
+      "history-village-core.js",
+      "41b8d090a227612130aa93fa4ff7f46414223621"
+    ],
+    [
+      "history-coverage.js",
+      "55e1f54d31cebd3d63b9897fa47679f0240aca0e"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "3cd5cb58ac8941efb5a321f79af0dfdef20c50ff"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "2567bcf3bbc3e4495895bc082b44c81f8ad2f263"
+    ]
+  ],
+  "exclusions": [
+    "Original 354 units/1196 vote fields/1416 stats and 352 individual plus 2 whole-group reference geometries already in release #870 or later; no new formal data, map coverage or task delta.",
+    "Original station rows archived and replayed; not a new official precinct-level production dataset. No fresh direct re-download of CEC external original files claimed this round; frozen original source bytes verified and reconciled.",
+    "Do not generalize paper indigenous column to other electorates or split either original whole reporting group. No claimed legal boundary, independent three-source overall review, election-date roster, township division, station mapping completion or cross-year identity."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
