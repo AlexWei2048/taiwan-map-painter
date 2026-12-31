@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "6b03056f070dd348c9058dfc861d3b1a1e455eaf",
+  "revision": "d066ed526b76c47e95ca14dd8a2f0ab51059e309",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5216,
+  "taskCount": 5212,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3533,
+    "P3": 3529,
     "P4": 693
   },
   "byYear": {
@@ -33,7 +33,7 @@
     "2009": 30,
     "2010": 89,
     "2012": 91,
-    "2014": 179,
+    "2014": 175,
     "2016": 91,
     "2018": 152,
     "2020": 90,
@@ -47,14 +47,14 @@
     "council": 1645,
     "township": 790,
     "national-assembly": 457,
-    "mayor": 600,
+    "mayor": 596,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 47,
     "missing": 981,
-    "unverified": 3948,
+    "unverified": 3944,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -96572,30 +96572,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "07442168fbcacb9be30a227d",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0776a1090cd1e7b1074093e1",
       "year": 2014,
       "office": "mayor",
@@ -96678,30 +96654,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "21225c0ab11af4608d3415ed",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -96822,54 +96774,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "357e5d857fd4f7d3d3d3243e",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4593cbea24734efe5122ae27",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
