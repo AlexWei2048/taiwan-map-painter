@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "reviewId": "20261231-closed802-tainan-gender-existing-adoption",
+  "number": 802,
+  "head": "bc29966327aa8432eafb869dac477082e07ef486",
+  "reviewedAtMain": "cc72fa1a061a5bf173bab0d48e3f0ff5132ff9f4",
+  "githubStateAtReview": "closed",
+  "scope": "data",
+  "disposition": "verified",
+  "proof": "reports/research-handoffs/20261231-closed802-tainan-gender-adoption-proof.json",
+  "taskKeys": [
+    "65d4b6a0203cc85f452a7778",
+    "86562cea203eabd24a87debe",
+    "village:2026-council-regional:67000:source:2026-mayor:67000:永康區"
+  ],
+  "remaining": [
+    "65d4b6a0203cc85f452a7778",
+    "86562cea203eabd24a87debe",
+    "village:2026-council-regional:67000:source:2026-mayor:67000:永康區"
+  ],
+  "retainedTaskKeys": [
+    "65d4b6a0203cc85f452a7778",
+    "86562cea203eabd24a87debe",
+    "village:2026-council-regional:67000:source:2026-mayor:67000:永康區"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "netNew": 0,
+    "taskDelta": 0,
+    "candidateGenderFieldIncrement": 0,
+    "existingAdoptedGenderFieldCount": 1,
+    "formalRowsVerified": 3,
+    "actualOnlineRowVerified": true,
+    "originalBytesReplayed": true,
+    "releasePending": true
+  },
+  "exclusions": [
+    "Do not equate historical PR802 wording 当选 with actual elected field: all three actual rows are false and visible elected cell blank. No new winner adjudication is claimed; candidate gender narrow scope only.",
+    "No new vote, map, candidate, gender, or task credit; source and formal result already applied.",
+    "No whole PR799/802 closure, freeze, boundary, geography, independent village-source/roster/station or source-code verification."
+  ]
+}

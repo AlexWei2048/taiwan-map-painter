@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #791 桃园市 2026 indigenous-district-executive whole-station village aggregate adoption retained after precise D1 mountain migration; existing data only",
+  "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "proofPath": "reports/research-handoffs/20261231-closed791-taoyuan-fuxing-2026-mountain-chief-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 791,
+      "head": "19303ed2780c264b71b325ae5839944b920ba097",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-791-taoyuan-fuxing2026-mountain-chief-narrow-adoption",
+      "reviewedAtMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:township:mountain:2026:桃园市"
+      ],
+      "remaining": [
+        "village:2026-township-mountain:68000:68000130"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "blob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-mountain/68000.json",
+          "blob": "d03970cc4651ff4ffea5d02d0095daa96cec3a83",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/68000.json",
+          "blob": "ed9683b6c8d907a5e673cbc61b2d6c44821ec132",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6fb424e3537c8fd70508380f08a92b6b1f7721f9",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "e76f9edb007750f57c0450764d8c0ecbc26cac46",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "2de3985c03be4edb5d30782d88963e19a11f3f68",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "bd005781e3dd2fc0c8edefe6671bdddcc6dc30f4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-taoyuan-fuxing-district-executive-village-returns.md",
+          "blob": "3b84b5add880278304fe09c6e7df37b893c9e023",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed791-taoyuan-fuxing-2026-mountain-chief-village-actual-adoption-proof.json",
+          "blob": "0d5a9e90e7b553ef92e634cfbfaff35085db1967",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "e9dbb05eb39fd8d0c906594968ca0481452a8b0d",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/metrics.json",
+          "blob": "03f2d0461cae33d74a1973e646c4b48f7f12cb2a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+          "blob": "fed8a9c41b99506251babfca1320e4d05e4e4384",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/page-index.json",
+          "blob": "3e8dbfbe0ea5e382221c5d63817efb2b552f4f55",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/research-record.json",
+          "blob": "ca1adbc6a894d08d82d27f855bf8aa2b7f8fd578",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/sources.json",
+          "blob": "246994baa90e3683774f456680fd324228af29ca",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "blob": "54e9d4b611a6ca02c5f74cb428f7325ac2adca57",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/verify.py",
+          "blob": "84857fdfcc7cbbb293eed19cc831f5fe7a525ac0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/village-returns.json",
+          "blob": "87ad61e48f2d6040e363ee6998fc44219968d7c7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/station-statistics.json.gz",
+          "blob": "444aceb4da3710373d909cc8ab369abb2bebbfc6",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed791-taoyuan-fuxing-2026-mountain-chief-village-actual-adoption-proof.json",
+        "scope": "10 previously published whole-station village rolls, 10 candidate votes, 40 statistics, 10 actual mountain reference map paths; migrated #1271 to D1 mountain, exact underlying values and new official code already in current source, prior metadata archived. All 11 raw original station TC equivalents TD/SD exact. Current mountain direct CEC votes/profiles and actual UI independently verified.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 10,
+          "candidateVotes": 10,
+          "statistics": 40,
+          "referenceMapPaths": 10,
+          "originalStations": 11
+        },
+        "actualExistingFields": 50,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 1,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No newly introduced votes/statistics/maps/official codes or task reduction. 1 mountain parent tasks with six fields and 0 county core verification keys remain; official village code gaps already zero. Current actual runtime uses mountain D1, not archived regional station metadata. No independent-three-source or legal geometry claim. No closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ]
+}

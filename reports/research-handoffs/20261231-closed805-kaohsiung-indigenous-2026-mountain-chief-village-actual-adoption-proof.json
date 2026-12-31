@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #805 高雄市 2026 indigenous-district-executive whole-station village aggregate adoption retained after precise D1 mountain migration; existing data only",
+  "main": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "pr": {
+    "number": 805,
+    "state": "closed",
+    "merged": false,
+    "head": "c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-kaohsiung-indigenous-district-executive-village-returns.md",
+        "blob": "3170fd03df063e50477f8f7db0acf2faa4a11284",
+        "currentMainBlob": "3170fd03df063e50477f8f7db0acf2faa4a11284",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/metrics.json",
+        "blob": "2fa921824f750e6d48447b8e2df2dec231ff3dcb",
+        "currentMainBlob": "2fa921824f750e6d48447b8e2df2dec231ff3dcb",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/official-page-index.json",
+        "blob": "ceb0ce63cc4ca0fdfccbf9ebf31bdfe7fffd6525",
+        "currentMainBlob": "ceb0ce63cc4ca0fdfccbf9ebf31bdfe7fffd6525",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/precinct-pages-and-village-csv.tar.gz",
+        "blob": "d9ed4cae444a1dbdb86eea6a56fe5b1b2ee0360a",
+        "currentMainBlob": "d9ed4cae444a1dbdb86eea6a56fe5b1b2ee0360a",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/research-record.json",
+        "blob": "eadb350200f81d38bcc4c19ec0e59e5137e4ef88",
+        "currentMainBlob": "eadb350200f81d38bcc4c19ec0e59e5137e4ef88",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/sources.json",
+        "blob": "1cbff2e7f7073d337233f840c360958514dd7383",
+        "currentMainBlob": "1cbff2e7f7073d337233f840c360958514dd7383",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/station-returns.json",
+        "blob": "0df6995dbe93192bd18cc8ae1c49a41793b24c0c",
+        "currentMainBlob": "0df6995dbe93192bd18cc8ae1c49a41793b24c0c",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/verify.py",
+        "blob": "f9e0bdae69989266e866e1df340ea2b142204bf5",
+        "currentMainBlob": "f9e0bdae69989266e866e1df340ea2b142204bf5",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/village-returns.json",
+        "blob": "ed6830c72602dd6d247035e65d5c1b9a167c6fec",
+        "currentMainBlob": "ed6830c72602dd6d247035e65d5c1b9a167c6fec",
+        "equal": true
+      }
+    ],
+    "originalFormalAdoption": {
+      "pr": 870,
+      "mergeSha": "ab69a86ba149af9d37adab445a0175b1abaab05a",
+      "mergedAt": "2026-12-13T11:39:46Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870"
+    },
+    "mountainMigration": {
+      "pr": 1271,
+      "mergeSha": "9d6de3a8f75986d08f583d36dcad2fa6ea1bd4f6",
+      "mergedAt": "2026-12-22T07:11:12Z",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/1271"
+    }
+  },
+  "actualRawReplay": {
+    "archivedTDandSDManifestEntries": 21,
+    "archivedTDandSDExactHashMatches": 21,
+    "allPrFileBlobsUnchanged": 9,
+    "stations": 15,
+    "stationVoteCells": 39,
+    "stationStatCells": 60,
+    "stationScopeOriginalFresh": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0164000.json",
+      "sha256": "d558a1fd685b19e4ab28c48233441d18b8c89911bb814ba62827303621a26d38",
+      "exactOriginalHash": true,
+      "wholeStationsMatched": 15
+    },
+    "priorScopeSnapshotFresh": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/51ffee99ec64ae2abc3a190599244f2d5b7c4c81/sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz",
+      "sha256": "4b0d96e26d3883b405adefd3719ce06f945db1a964b40511d58c743fec76de7c",
+      "exactOriginalHash": true
+    },
+    "officialOperationsGuideFresh": {
+      "url": "https://web.cec.gov.tw/api/file/591d12b3-cf91-4c6e-8fed-2273bc6f24ad.pdf",
+      "sha256": "b6af8680b5b17b80cb6bc1f979412b115931eb973fdfe27d3b35179e355db31a",
+      "exactOriginalHash": true,
+      "page34Policy": "ordinary district chief ballot retains general-elector station; relocated council elector scope is not this ballot"
+    },
+    "wholeVillageAggregationErrors": 0,
+    "regionalPrior": {
+      "path": "assets/village-elections/2026-township-regional/64000.json",
+      "blob": "f361bc4374561803429b420935fa53c06beb76ec",
+      "bytes": 32180,
+      "actualStationIdsAndVoteStatsEqual": true,
+      "archivedAfterMigration": true
+    },
+    "currentMountain": {
+      "path": "assets/village-elections/2026-township-mountain/64000.json",
+      "blob": "b18d8e637f3a2778458652d29844638951dfdb90",
+      "bytes": 18594,
+      "ballot": "mountain",
+      "candidateVoteCells": 39,
+      "statistics": 60,
+      "officialCodes": 15,
+      "allExactPriorValues": true,
+      "allFreshD1DirectValuesExact": true,
+      "directOriginals": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/64_000_00_000_0000.json",
+          "sha256": "99b248f090361a312e396fa8599043ab3c8ff943437af7af6b694fdf6ed73ea2",
+          "access": "record",
+          "delivery": "official_public_direct_village_candidate_votes",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/D1/00/42a30ef9836076765d94370770b437e7/L/64_000_00_000_0000.json",
+          "sha256": "985ac7c1f9b2a4f2ec29f2c97600eeff30a9450828dc508300dc11e92d01ace1",
+          "access": "record",
+          "delivery": "official_public_direct_village_voting_statistics",
+          "sameSourceFamilyAsCEC": false,
+          "freshHttpHashExact": true
+        }
+      ],
+      "provenanceRetained": true,
+      "stationMetadataRetainedOnlyInPriorRegionalArchive": true,
+      "boundaryStatus": "missing"
+    },
+    "countyScopeVotes": {
+      "township:64000:64000360:001": 1272,
+      "township:64000:64000370:001": 596,
+      "township:64000:64000370:002": 737,
+      "township:64000:64000370:003": 735,
+      "township:64000:64000370:004": 623,
+      "township:64000:64000380:001": 1778
+    },
+    "countyScopeStats": {
+      "registered_voters": 7345,
+      "ballots_cast": 6082,
+      "valid_votes": 5741,
+      "invalid_votes": 341
+    },
+    "notes": "Current formal mountain D1 uses official direct aggregate village rows and official village codes, not old regional shard station metadata. Original study station results remain in old archive. All same contest/name/candidate/count/stat values exact across original station aggregation and current mountain source; does not certify independent-three-source or exact boundaries."
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/township/2026/%E9%AB%98%E9%9B%84%E5%B8%82?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSelectedBallot": "mountain",
+    "actualSVGPaths": 15,
+    "tableCandidateRecords": 39,
+    "mapDisclaimer": "历史参考边界 2026-11-26（山地少数民族区长历史参考） · 非投票日法定边界",
+    "example": "高雄市 · 茂林区茂林里 · 骆韦志 · 575 票 · 100.00%；投票率 88.60%；有效率 90.27%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-township-mountain/64000.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "254efe7caa163eac7bccd24b",
+      "b51b5213942c7a45ddce9c17"
+    ],
+    "villageParents": [
+      "village:2026-township-mountain:64000:64000360",
+      "village:2026-township-mountain:64000:64000370",
+      "village:2026-township-mountain:64000:64000380"
+    ],
+    "parentFields": [
+      "cross_year_comparability",
+      "election_date_boundary",
+      "election_date_roster",
+      "historical_divisions",
+      "independent_source_review",
+      "station_mapping_review"
+    ],
+    "unitGapCount": 0,
+    "unitGapFields": [],
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "independent-three-source verification",
+      "station-mapping review closure",
+      "cross-year comparability",
+      "all other elections",
+      "whole PR closure",
+      "new official code or vote count"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

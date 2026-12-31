@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #766 南投县 2026 regional township whole-station village aggregate actual existing adoption only",
+  "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "proofPath": "reports/research-handoffs/20261231-closed766-nantou-2026-regional-township-chief-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 766,
+      "head": "cb55dc23f610d7a24d9dc5b4e4cd1ede4ddfdbc9",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-766-nantou-2026-regional-township-chief-narrow-adoption",
+      "reviewedAtMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:township:regional:2026:南投县"
+      ],
+      "remaining": [
+        "579d66e806968589e1b3aeb7",
+        "d7a32d772bfb826ad7c9f30a",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:南投市",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:埔里鎮",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:草屯鎮",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:竹山鎮",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:集集鎮",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:名間鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:中寮鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:魚池鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:國姓鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:水里鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:信義鄉",
+        "village:2026-township-regional:10008:source:2026-mayor:10008:仁愛鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "blob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-3.json",
+          "blob": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-4.json",
+          "blob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/10008.json",
+          "blob": "23c3db0ad96c4708bf20c2073c86614aab0d85b5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-coverage.js",
+          "blob": "46feab5868c477d1a6a3f536c875949f0e2e8ef8",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "6fb424e3537c8fd70508380f08a92b6b1f7721f9",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "e76f9edb007750f57c0450764d8c0ecbc26cac46",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "2de3985c03be4edb5d30782d88963e19a11f3f68",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "72a0a2e2581651558a278f36dde6a5b3a3cb99b4",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "bd005781e3dd2fc0c8edefe6671bdddcc6dc30f4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-nantou-township-village-returns.md",
+          "blob": "2027f73aef7918d09ba52f3b713272a0af4a4f8a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed766-nantou-2026-regional-township-chief-village-actual-adoption-proof.json",
+          "blob": "70d8943678bb1fb6a27f76dab391a792afa64a04",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "e9dbb05eb39fd8d0c906594968ca0481452a8b0d",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/crosscheck.json",
+          "blob": "c51f00070ed2657dde12ca9dddc1e7d3b2d01990",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/electorate-differences.json",
+          "blob": "31f906d4b8257026848dfcc19ed41a9dfba453ab",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/files.sha256",
+          "blob": "eb879c2f0c48ca503a33f44a92cdebf1091f76d1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/ledger-entry.json",
+          "blob": "a9f9e34980ca8e438b988188a2ef6b008d3bf92d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-01.tgz",
+          "blob": "5480f85cef89eecb7c3d9e6ccdeb958b3abbca26",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-02.tgz",
+          "blob": "299544300e2ed9a0a69bde18ef6aa4ccd17027cd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-03.tgz",
+          "blob": "00963090c4997d6d589d786bb2fbecbe1b014305",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-04.tgz",
+          "blob": "d079d0c373e4c8e2cfbe05fcc2b4e71c9ba68f68",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-05.tgz",
+          "blob": "f1cf5b18cde5c2586a2831aa82af551b944c6086",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/raw-pages-06.tgz",
+          "blob": "39880973f93bede01c631bcea0ce406f804d7617",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/replay.sh",
+          "blob": "0c96d81ab856149ac285d96b54af64c6dbddc8ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/source-manifest.json",
+          "blob": "32b071db2306da6992e343d94bebbe350521454b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/station-returns.json.gz",
+          "blob": "8d1d54e1ccb4f9349e064eebe208fbbebc6216a0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/verify.py",
+          "blob": "ec0c050ad39d53375bed3431c52e95eb28f4896f",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-township-village-returns/village-returns.json.gz",
+          "blob": "43094d544c7c3b0e61b83a7867a77c974fbd9761",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "4630d448844c131bb4fc151c1a0b374911d2c915",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed766-nantou-2026-regional-township-chief-village-actual-adoption-proof.json",
+        "scope": "263 previously published whole-station village rolls, 654 candidate votes, 1052 statistics and 263 actual current reference map paths; all 496 original stations replayed exact; no newly adopted field.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 263,
+          "candidateVotes": 654,
+          "statistics": 1052,
+          "referenceMapPaths": 263,
+          "originalStations": 496
+        },
+        "actualExistingFields": 1706,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 15,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No new votes/statistics/maps, no task reductions. 13 village parents retain eight fields and 263 official_village_code unit gaps; 2 county core keys retained. No independent-three-source, election-day legal geometry, closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ]
+}

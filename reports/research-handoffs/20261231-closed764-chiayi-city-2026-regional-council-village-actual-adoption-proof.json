@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #764 嘉义市 2026 regional council whole-station village aggregate actual existing adoption only",
+  "main": "4630d448844c131bb4fc151c1a0b374911d2c915",
+  "pr": {
+    "number": 764,
+    "state": "closed",
+    "merged": false,
+    "head": "6f63b08af8210f252fa96ceef086276ea0083020",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-chiayi-city-regional-council-villages.md",
+        "blob": "4bedca10a9924a2627bc3778d06832c9fb7a2b6e",
+        "currentMainBlob": "4bedca10a9924a2627bc3778d06832c9fb7a2b6e",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/ballot-pages-01.tgz",
+        "blob": "0fb5049d16cb22896c5b809de02d208e9b5971e9",
+        "currentMainBlob": "0fb5049d16cb22896c5b809de02d208e9b5971e9",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/ballot-pages-02.tgz",
+        "blob": "e1d80da299d9d7a94d63ed18f8f02fd24b45dc94",
+        "currentMainBlob": "e1d80da299d9d7a94d63ed18f8f02fd24b45dc94",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/crosscheck.json",
+        "blob": "d61600b79e4236b43bad97fc47356e41d6e04bf2",
+        "currentMainBlob": "d61600b79e4236b43bad97fc47356e41d6e04bf2",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/ledger-entry.json",
+        "blob": "17e93ec3ac9fcbb02bded01e77dcf45ad2b8877f",
+        "currentMainBlob": "17e93ec3ac9fcbb02bded01e77dcf45ad2b8877f",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/queries.py",
+        "blob": "406482350aea9599e7921c4fb4cf5ec337db818f",
+        "currentMainBlob": "406482350aea9599e7921c4fb4cf5ec337db818f",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/replay.sh",
+        "blob": "3dd89b4a246eeb89eff9fd1eb59f6e790339ac72",
+        "currentMainBlob": "3dd89b4a246eeb89eff9fd1eb59f6e790339ac72",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/reproduced-data.sha256",
+        "blob": "e015f6cd911c8706902e1f1b5930809b1b771bea",
+        "currentMainBlob": "e015f6cd911c8706902e1f1b5930809b1b771bea",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/source-manifest.json",
+        "blob": "23087f0f1581055573e21c02a44ca00fe76ecc5e",
+        "currentMainBlob": "23087f0f1581055573e21c02a44ca00fe76ecc5e",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/sources.json",
+        "blob": "45e56344189dd2ef89042f4e0b8a8ab5a3318ff4",
+        "currentMainBlob": "45e56344189dd2ef89042f4e0b8a8ab5a3318ff4",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/station-returns.json.gz",
+        "blob": "7454de1135e5114242351570397b32d36ef5a397",
+        "currentMainBlob": "7454de1135e5114242351570397b32d36ef5a397",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/verify.py",
+        "blob": "4a79b6f5d06635f8c31f508a0e1ce90a6b6ae555",
+        "currentMainBlob": "4a79b6f5d06635f8c31f508a0e1ce90a6b6ae555",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/village-returns.json.gz",
+        "blob": "317eba0886f6bbf3730195572e71a7e2d158ce3a",
+        "currentMainBlob": "317eba0886f6bbf3730195572e71a7e2d158ce3a",
+        "equal": true
+      }
+    ],
+    "originalFormalAdoption": {
+      "pr": 872,
+      "mergeSha": "24ae1e1f76b490ecf5cd7ec011cbf798b49b5d9e",
+      "mergedAt": "2026-12-13T12:01:14Z",
+      "commitOnMain": "d6214ce62991921fee1b64c5f5bff05b178d41de",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/872"
+    }
+  },
+  "actualRawReplay": {
+    "n": 764,
+    "manifest": 232,
+    "archived": 227,
+    "external": [
+      {
+        "path": "voter.json",
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/aa3f424764bd212121e396469a25fccc49179d86/sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/voter.json",
+        "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7",
+        "role": "pinned scope or reference from PR #763; no mayor returns reused"
+      },
+      {
+        "path": "10020_deptLi.json",
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/aa3f424764bd212121e396469a25fccc49179d86/sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/10020_deptLi.json",
+        "sha256": "cb6616b2368f34b154700bbadb6b23ab489a422a4eaf13131270aca4999d22f9",
+        "role": "pinned scope or reference from PR #763; no mayor returns reused"
+      },
+      {
+        "path": "0110020_deptLiNeighbor.json",
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/aa3f424764bd212121e396469a25fccc49179d86/sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020_deptLiNeighbor.json",
+        "sha256": "567575e72b9a08920701be8b1010adb3be7d3606bfed7d77eafaef4d92debd69",
+        "role": "pinned scope or reference from PR #763; no mayor returns reused"
+      },
+      {
+        "path": "reference-match.json",
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/aa3f424764bd212121e396469a25fccc49179d86/sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/reference-match.json",
+        "sha256": "19b6b073c1dbd15217730f7c550f6f8ae0341ea123da8c8fa5dfa39f5c32db72",
+        "role": "pinned scope or reference from PR #763; no mayor returns reused"
+      },
+      {
+        "path": "0110020.json",
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/aa3f424764bd212121e396469a25fccc49179d86/sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020.json",
+        "sha256": "a8933512ee0999240a7255811c1c5784a5163aa0a5285c0c3c126f423177fe88",
+        "role": "pinned scope or reference from PR #763; no mayor returns reused"
+      }
+    ],
+    "stations": 221,
+    "stationVotes": 4141,
+    "stationStats": 884,
+    "villages": 84,
+    "votes": 1569,
+    "stats": 336,
+    "formalBlob": "4df9ea2ec9c06b0aaa4b35e5cfb2accdca5f827a",
+    "formalBytes": 363919,
+    "scopeSha": "a8933512ee0999240a7255811c1c5784a5163aa0a5285c0c3c126f423177fe88",
+    "scopeCount": 221,
+    "formalBoundary": [
+      "missing"
+    ],
+    "districtCounts": {
+      "council:10020:01": 39,
+      "council:10020:02": 45
+    },
+    "gazettes": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/7776fb6c-7d6c-49c6-9528-8b8dee9f5d2d.pdf#page=2",
+        "physicalPage": 2,
+        "table": "市長／市議員選舉選舉區劃分",
+        "sha256": "c3a632373a4b077f24dbc818cc53ea6c3a448475a983f6eaf01f753e5ccad938",
+        "rows": [
+          {
+            "district": "第1選舉區",
+            "scope": "東區",
+            "townCecId": "010"
+          },
+          {
+            "district": "第2選舉區",
+            "scope": "西區",
+            "townCecId": "020"
+          }
+        ],
+        "freshExact": true,
+        "printedScopesMatched": false,
+        "textExtractionIssue": "PDF embedded font glyphs replacement; no visual/legal boundary claim"
+      }
+    ],
+    "candidateVotes": {
+      "council:10020:01:012": 3443,
+      "council:10020:01:004": 5227,
+      "council:10020:01:006": 8294,
+      "council:10020:01:001": 3494,
+      "council:10020:01:016": 4702,
+      "council:10020:01:007": 4575,
+      "council:10020:01:003": 3608,
+      "council:10020:01:011": 1117,
+      "council:10020:01:008": 5654,
+      "council:10020:01:014": 2057,
+      "council:10020:01:005": 5592,
+      "council:10020:01:015": 150,
+      "council:10020:01:002": 4137,
+      "council:10020:01:013": 2897,
+      "council:10020:01:010": 530,
+      "council:10020:01:009": 2998,
+      "council:10020:02:019": 4084,
+      "council:10020:02:015": 378,
+      "council:10020:02:001": 5474,
+      "council:10020:02:004": 9335,
+      "council:10020:02:002": 6129,
+      "council:10020:02:018": 212,
+      "council:10020:02:003": 5367,
+      "council:10020:02:010": 6005,
+      "council:10020:02:011": 3116,
+      "council:10020:02:020": 861,
+      "council:10020:02:021": 494,
+      "council:10020:02:009": 4072,
+      "council:10020:02:012": 2515,
+      "council:10020:02:013": 3450,
+      "council:10020:02:007": 7397,
+      "council:10020:02:014": 1735,
+      "council:10020:02:017": 1105,
+      "council:10020:02:005": 4190,
+      "council:10020:02:008": 1359,
+      "council:10020:02:016": 2847,
+      "council:10020:02:006": 2176
+    },
+    "totalStatistics": {
+      "registered_voters": 217263,
+      "ballots_cast": 133461,
+      "valid_votes": 130776,
+      "invalid_votes": 2685
+    },
+    "allPrFileBlobsUnchanged": 13,
+    "archivedPageHashMatches": 227,
+    "officialStationScopeFreshExact": true,
+    "allWholeStationVoteAndStatCellsExact": true,
+    "wholeVillageAggregationErrors": 0,
+    "formalPath": "assets/village-elections/2026-council-regional/10020.json",
+    "formalCurrentLiveBytesExact": true,
+    "sourceFamily": "CEC official station TD/SD pages and scope JSON; same-family, not three independent sources",
+    "scopeCaveat": "Original district gazette hash replayed; embedded font text extraction corrupt on physical page2; only CEC station mapping and formal district assignment are verified; legal geometry and independent sources are not certified."
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/council/2026/%E5%98%89%E4%B9%89%E5%B8%82?villageBallot=regional&villageMetric=party&villageBasis=party&villageView=results&level=village&view=map",
+    "observedOnUTC": "2026-12-31",
+    "actualSelectedBallot": "regional",
+    "actualSVGPaths": 84,
+    "tableCandidateRecords": 1569,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "example": "嘉义市 · 东区荖藤里 · 民主进步党 · 990 票 · 34.27%；投票率 63.41%；有效率 97.54%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-regional/10020.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "05a3c7dc56433a51f4e6e311",
+      "e72a197d59d64beabe6321b4"
+    ],
+    "villageParents": [
+      "village:2026-council-regional:10020:source:2026-mayor:10020:東區",
+      "village:2026-council-regional:10020:source:2026-mayor:10020:西區"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGapCount": 84,
+    "unitGapFields": [
+      "official_village_code"
+    ],
+    "unitGapCountsByParent": {
+      "village:2026-council-regional:10020:source:2026-mayor:10020:東區": 39,
+      "village:2026-council-regional:10020:source:2026-mayor:10020:西區": 45
+    },
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "independent-three-source verification",
+      "station-mapping review closure",
+      "cross-year comparability",
+      "official village/town codes",
+      "other ballots",
+      "whole PR closure",
+      "new vote or reference map"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}
