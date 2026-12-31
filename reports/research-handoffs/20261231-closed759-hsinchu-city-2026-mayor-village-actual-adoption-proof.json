@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #759 新竹市 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "main": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "pr": {
+    "number": 759,
+    "state": "closed",
+    "merged": false,
+    "head": "5fc0610a0639e42f17f64c707d1ce3da6850f061",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-hsinchu-city-mayor-village-returns.md",
+        "blob": "5b47781e75010ea905915838bca305c36cc35dde"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/0110018.json",
+        "blob": "44b3f70695abba7c562b2b89fcea71a9462f3219"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/0110018_deptLiNeighbor.json",
+        "blob": "ae1d836e8125059ecb92ad3b8ed053160d9d67fe"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/10018_deptLi.json",
+        "blob": "1d9918bf8e076b3089a0b25379eb502953602443"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/cec-source-01.tar.gz",
+        "blob": "f26dcb49421805205242c9128dd698662afdcfd1"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/cec-source-02.tar.gz",
+        "blob": "7ca3406e3abf62996dd99d2c9c7658b682640b09"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/cec-source-03.tar.gz",
+        "blob": "832d587885ba81c55b183d48942cf6feb0045b18"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/cec-source-04.tar.gz",
+        "blob": "a612288e3c0e139747a435e30bead0323b449437"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/cec-source-05.tar.gz",
+        "blob": "5cac605812dead095671203d9245b71ab1a5dbf4"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/crosscheck.json",
+        "blob": "aeab8b41c3f1f6f937ceda10ebdd87ca22ec7b23"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/ledger-entry.json",
+        "blob": "fa0f82a5709e37f4bb9f8637b8afe1f9651307b9"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/reference-match.json",
+        "blob": "47ac6a9d9f8da0bb73252b877f724f9cd36ccbb5"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/reference.py",
+        "blob": "2f8cdfaa6e0522719903bc13c04d550fdfe7ceac"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/source-manifest.json.gz",
+        "blob": "2bc83447d6a2e09389bedf94d732b6e9ce38a68a"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/station-returns.json.gz",
+        "blob": "824ed959fb14377520b9e64b2ad0d796ebba3545"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/verify.py",
+        "blob": "810080b3a3154da9712506ba83bee49fed45c8fc"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/village-returns.json.gz",
+        "blob": "17e0585850d8feda32fd50886a52b3ce81b4d147"
+      },
+      {
+        "path": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/voter.json",
+        "blob": "3a407c2c98e811e8f020b007f8fd7d48807a84fe"
+      }
+    ],
+    "previousAcceptancePR": 789,
+    "previousAcceptanceMerge": "c41f398790932f647df166657b1b626b6c8c179d"
+  },
+  "actualRawReplay": {
+    "manifestEntries": 370,
+    "archiveManifestByteSha256Matches": 370,
+    "archiveManifestMismatches": 0,
+    "allPrFileBlobsUnchanged": 18,
+    "stations": 359,
+    "candidateVoteCells": 1077,
+    "statisticCells": 1436,
+    "rawStationErrors": 0,
+    "wholeVillageAggregationErrors": 0,
+    "method": "Independently read all original archive members in memory, match each SHA-256 to the fixed source manifest. Parse original station vote HTML candidate ballot number→formal linked candidate ID and official station statistics rows; exact voter-code 01 scope township/village identifiers per station; independently aggregate archived station rows into every whole village and compare every candidate vote, statistic and station ID with current formal county shard. No neighboring precinct apportionment and no independent-three-source claim.",
+    "formal": {
+      "path": "assets/village-elections/2026-mayor-regional/10018.json",
+      "blob": "9748061dd49a09309b2e695a50247a4575bb313c",
+      "bytes": 279427,
+      "villages": 122,
+      "voteCells": 366,
+      "statCells": 488,
+      "countyStats": [
+        363638,
+        227292,
+        224842,
+        2450
+      ],
+      "candidateVotes": {
+        "mayor:10018:002": 129159,
+        "mayor:10018:003": 6422,
+        "mayor:10018:001": 89261
+      },
+      "allReferenceMapIds": 122,
+      "actualBoundaryStatus": "missing"
+    },
+    "freshDirect": [
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000100000001.html",
+        "http": 200,
+        "bytes": 4136,
+        "sha256": "73e6d8f498d003d5ec91ad8f6ff43dee650ca48f04e9f83783096e90db666296",
+        "archivedExact": true
+      },
+      {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10018000100000000.html",
+        "http": 200,
+        "bytes": 76022,
+        "sha256": "d34ad1591dc84a73a8c3b49d4ebea416d69967435d3f81b426ce0578e0cca36b",
+        "archivedExact": true
+      },
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10018/0110018.json",
+        "http": 200,
+        "bytes": 68017,
+        "sha256": "014c9e5e965211efa3c913a2339007f3d11b09cb2baf73c45b2ed465c6194656",
+        "archivedExact": true
+      }
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/mayor/2026/%E6%96%B0%E7%AB%B9%E5%B8%82?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSVGPaths": 122,
+    "tableCandidateRecords": 366,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "actualMapExample": "新竹市 · 东区南门里 · 高虹安 · 229 票 · 51.35%；投票率 65.60%；有效率 99.11%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10018.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "020540e0b515be8251c468a9",
+      "81237dc6b133e91b020b9b13"
+    ],
+    "villageParents": [
+      "village:2026-mayor-regional:10018:source:2026-mayor:10018:東區",
+      "village:2026-mayor-regional:10018:source:2026-mayor:10018:北區",
+      "village:2026-mayor-regional:10018:source:2026-mayor:10018:香山區"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "unitGaps": 122,
+    "unitGapField": "official_village_code",
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "official village/town code",
+      "independent source verification",
+      "cross-year comparability",
+      "station-to-neighborhood allocation",
+      "other ballot types",
+      "whole PR closure"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

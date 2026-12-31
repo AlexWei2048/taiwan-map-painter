@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #763 嘉义市 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "proofPath": "reports/research-handoffs/20261231-closed763-chiayi-city-2026-mayor-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 763,
+      "head": "aa3f424764bd212121e396469a25fccc49179d86",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-763-chiayi-city2026-mayor-village-narrow-adoption",
+      "reviewedAtMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:mayor:2026:嘉义市"
+      ],
+      "remaining": [
+        "402aafe075f2b531bc4905f7",
+        "40418e7969c30dd07f4560c3",
+        "village:2026-mayor-regional:10020:source:2026-mayor:10020:東區",
+        "village:2026-mayor-regional:10020:source:2026-mayor:10020:西區"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-2.json",
+          "blob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10020.json",
+          "blob": "888ae4e6fa61ae05567356cc00e7086c25bed7a4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "c83cfb18dfe63638e145e7253ede9983a23186a1",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "c4ed6b7a4ca32bf1553a4ad93481fc32522e64b7",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "0bd339cd7fdf1adf3e52a24076c5cbc2a8dfd77c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "3f287e78d7c15c2b6abeb5b1b4bd41d6f284cd1c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-chiayi-city-mayor-village-returns.md",
+          "blob": "e837f0a66e811ac83305a06dcbd2c3307cca39c1",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed763-chiayi-city-2026-mayor-village-actual-adoption-proof.json",
+          "blob": "f1c6e5145bad8e0ca2746df4dbb6870bbba43530",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "87ed8060086347b242a1a0974471000b4aa59113",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020_deptLiNeighbor.json",
+          "blob": "31a686de6ddcddcdd8a05106845b78bff34c9d52",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020.json",
+          "blob": "2455048711d5570c3154c402dcf3a0e4bebfc6ef",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/10020_deptLi.json",
+          "blob": "991c9436f5a3e038bc004deb4215ab8d01c290af",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-01.tar.gz",
+          "blob": "503637f292af30ed86e9555b3d8cd31cb393ec80",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-02.tar.gz",
+          "blob": "98d10476e76a74f5ab028bef4f9f71758ac581f6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-03.tar.gz",
+          "blob": "36f18c86a931f6fe1499f448e00bda67267b2d21",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/cec-source-04.tar.gz",
+          "blob": "870ad886d958022f7b39060207344bc2e4eda16a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/crosscheck.json",
+          "blob": "11a7f36c46ff3c3d19b83b376b02f252517e6ff1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/ledger-entry.json",
+          "blob": "af1ef21bb1af10f9dcccd2ee5e4f3db1a364eec0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/reference-match.json",
+          "blob": "c240aba98b5220e196ec298ef3526e0cb7be53c5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/reference.py",
+          "blob": "7d5b5bb1f32aac78c3c9e7528064cd82902f1baf",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/source-manifest.json.gz",
+          "blob": "7655ab405d8699760b215a6cf1ef8ad325b658e7",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/station-returns.json.gz",
+          "blob": "d6384b76e7a02320458f91a2c702bd39ab3e14a4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/verify.py",
+          "blob": "4fe10528caae5dba40b77ad463439196609f7eca",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/village-returns.json.gz",
+          "blob": "bc1014d968a148766bed9d05c183015adfbf2a39",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/voter.json",
+          "blob": "3a407c2c98e811e8f020b007f8fd7d48807a84fe",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed763-chiayi-city-2026-mayor-village-actual-adoption-proof.json",
+        "scope": "84 previously published whole-station village rolls, 420 candidate votes, 336 statistics, 84 actual reference map paths. All 221 actual raw original station table rows, official scope mapping and source manifest checks exact. Live data and actual UI independently verified, no legal boundary claim.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 84,
+          "candidateVotes": 420,
+          "statistics": 336,
+          "referenceMapPaths": 84,
+          "originalStations": 221
+        },
+        "actualExistingFields": 756,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 4,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No newly introduced votes, statistics, maps or gap shrinkage. 2 village parents with eight fields and 84 unit-code gaps remain; two core geography/boundary tasks retained. No independent-three-source, election-day legal geometry, official codes or cross-year continuity claim. No whole closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}

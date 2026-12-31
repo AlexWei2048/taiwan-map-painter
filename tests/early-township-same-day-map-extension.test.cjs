@@ -1,12 +1,19 @@
 const supplement=require('../reports/research-handoffs/20261224-2005-four-offices-roster-maps/proof.json');
 const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-village-core.js'),G=require('../assets/village-geography.json'),R=require('../scripts/village-reconciliation.cjs'),P=require('../reports/research-handoffs/20261223-2005-township-same-day-map-extension/proof.json');
 const glyph=require('../reports/research-handoffs/20261227-2004-2005-central-glyph-reference/proof.json');
+const {priorMCTownship}=require('./helpers/mc-township2005-proof.cjs'),{priorFengshanTownship}=require('./helpers/fengshan-township2005-proof.cjs');
 const added={
  '10007':[['01:007:00:015:0364','10:007:00:150:0364','10007150012','舊館村'],['01:007:00:015:0365','10:007:00:150:0365','10007150013','南館村'],['01:007:00:015:0366','10:007:00:150:0366','10007150014','新館村'],['01:007:00:015:0372','10:007:00:150:0372','10007150020','埤腳村']],
  '10013':[['01:013:00:017:0310','10:013:00:170:0310','10013170001','瓦窯村']]
 };
 for(const [co,p] of Object.entries(P.counties))test(co+' new same-election-day mayor-township references preserve all votes, scoped dates and names',()=>{
- const t0=require('../assets/village-elections/2005-township-regional/'+co+'.json'),t={...t0};delete t.westNorth2004HistoricalReference;const m=require('../assets/village-elections/2005-mayor-regional/'+co+'.json');a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);
+ const t0=require('../assets/village-elections/2005-township-regional/'+co+'.json');let t={...t0};
+ // The old same-day proof is evaluated on its exact historical fixture. Verify the current composed marker before isolating that fixture.
+ const marker=t.mc2005Township61Reference||t.fengshan2005Township74Reference;
+ if(marker){a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);const old=t.mc2005Township61Reference?priorMCTownship(t):priorFengshanTownship(t);const wholePlan=C.shardGeometrySelection(G,t),wholeGeo=wholePlan.files.flatMap(x=>require('../'+x)),whole=C.shardReferenceMatches(t,wholeGeo),previousPlan=C.shardGeometrySelection(G,old),previousGeo=previousPlan.files.flatMap(x=>require('../'+x)),previous=C.shardReferenceMatches(old,previousGeo);
+  a.equal(wholePlan.exactElectionDayBoundary,false);for(const [id,f] of previous)a.deepEqual(whole.get(id),f);a.deepEqual(new Map([...whole].filter(([id])=>!previous.has(id)).map(([id,f])=>[id,f.id])),new Map(Object.entries(marker.unitCodes)));a.deepEqual(C.shardCombinedReferences(t,wholeGeo),C.shardCombinedReferences(old,previousGeo));t=old;
+ }
+ delete t.westNorth2004HistoricalReference;const m=require('../assets/village-elections/2005-mayor-regional/'+co+'.json');a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);
  const plan=C.shardGeometrySelection(G,t),geo=plan.files.flatMap(x=>require('../'+x)),map=C.shardReferenceMatches(t,geo);
  a.equal(plan.status,'historical_reference');a.equal(plan.date,'2011-01-01');a.equal(plan.exactElectionDayBoundary,false);const originalCount=p.newMapCount+(supplement.files['assets/village-elections/2005-township-regional/'+co+'.json']?.newCount||0),expected=added[co]||[];
  a.equal(map.size,originalCount+expected.length);

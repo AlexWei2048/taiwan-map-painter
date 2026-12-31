@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #765 南投县 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "proofPath": "reports/research-handoffs/20261231-closed765-nantou-2026-mayor-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 765,
+      "head": "cccfacba664febb4a8c77babc0bed8b893de60bf",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-765-nantou2026-mayor-village-narrow-adoption",
+      "reviewedAtMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:mayor:2026:南投县"
+      ],
+      "remaining": [
+        "7c52992d47dbcf87ef801e6d",
+        "ca069c51619e1b6518ef31b6",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:南投市",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:埔里鎮",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:草屯鎮",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:竹山鎮",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:集集鎮",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:名間鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:鹿谷鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:中寮鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:魚池鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:國姓鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:水里鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:信義鄉",
+        "village:2026-mayor-regional:10008:source:2026-mayor:10008:仁愛鄉"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-1.json",
+          "blob": "085057159172a52deaf5da7cda71a16e8c3897b4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10008.json",
+          "blob": "f0ceaa110662f3bd3061974bc1c4ab3410075b7a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "c83cfb18dfe63638e145e7253ede9983a23186a1",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "c4ed6b7a4ca32bf1553a4ad93481fc32522e64b7",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "0bd339cd7fdf1adf3e52a24076c5cbc2a8dfd77c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "3f287e78d7c15c2b6abeb5b1b4bd41d6f284cd1c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-nantou-magistrate-village-returns.md",
+          "blob": "f2bd75d146f9e13bc25447c382fbecd07193fcf8",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed765-nantou-2026-mayor-village-actual-adoption-proof.json",
+          "blob": "72fc614581766c404fb809a10c4aeb48fe76c46b",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "87ed8060086347b242a1a0974471000b4aa59113",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/crosscheck.json",
+          "blob": "0083e6b1a9da35e09b7d31bb9b722bb6c75cc325",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/files.sha256",
+          "blob": "f87be822d534208bb2ead73196ed29b70d7e2db8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/ledger-entry.json",
+          "blob": "9456c7b807a4d54a9dc380b6c66a97ebcb710b87",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-01.tgz",
+          "blob": "daa84cd4e9bd1e61983c6a033592923cfc9150d1",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-02.tgz",
+          "blob": "09ae9b3aa47f64a965a58a3673b60775c0f279d6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-03.tgz",
+          "blob": "d0d1746459b24eb90977102ee5e0cedf0cfd654d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-04.tgz",
+          "blob": "0c740433c82092a39256815d581809fd204e781b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-05.tgz",
+          "blob": "c9329e78798cbc0f6bb5f86068ad22f0b0c27ab9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/raw-pages-06.tgz",
+          "blob": "93e8ef4762a8c96ff2003642e6278d9ad437fe5d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/reference-match.json",
+          "blob": "2e77a0d784c852e36d86fb7456c311b1dffb0721",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/replay.sh",
+          "blob": "5438a08ee63027ac22916f2f72abd52c94e71541",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/scope-originals.tgz",
+          "blob": "59a11087283428b18143d9f336a20a02e86de805",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/source-manifest.json",
+          "blob": "735a5bb089cb758d8b5ad445d32bc4145da5abfa",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/sources.json",
+          "blob": "ff736b2989f870437d604899895f3ce46971a587",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/station-returns.json.gz",
+          "blob": "422e4b74241d20ae35026900e85767f1ae6f3b1c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/verify_notice.py",
+          "blob": "1187c58c0a0ffa991f7f899cdba46c4b020b0f2b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/verify.py",
+          "blob": "55aa028f3a9a7076af189c6a2c3639ff0f3555ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/village-returns.json.gz",
+          "blob": "06e7e9084c1a673546305ba69ac69b4fa80c9234",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed765-nantou-2026-mayor-village-actual-adoption-proof.json",
+        "scope": "263 previously published whole-station village rolls, 526 candidate votes, 1052 statistics, 263 actual reference map paths. All 496 actual raw original station table rows, official scope mapping and source manifest checks exact. Live data and actual UI independently verified, no legal boundary claim.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 263,
+          "candidateVotes": 526,
+          "statistics": 1052,
+          "referenceMapPaths": 263,
+          "originalStations": 496
+        },
+        "actualExistingFields": 1578,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 15,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No newly introduced votes, statistics, maps or gap shrinkage. 13 village parents with eight fields and 263 unit-code gaps remain; two core geography/boundary tasks retained. No independent-three-source, election-day legal geometry, official codes or cross-year continuity claim. No whole closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ],
+  "netNew": 0,
+  "taskDelta": 0
+}
