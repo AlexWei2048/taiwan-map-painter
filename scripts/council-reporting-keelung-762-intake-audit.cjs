@@ -68,7 +68,26 @@ function auditDirect(read,s,h){
 // Whole groups remain original reporting units: never apportion to members.
 const groupProof='reports/research-handoffs/20261224-keelung-whole-groups/geometry-proof.json';
 const scopeProof='reports/research-handoffs/20261224-keelung-whole-groups/scope-candidate.json';
+// A strictly exact code-only extension may be inverted before the older original-returns audit.
+const codeProof='sources/history-expansion/research/2026-keelung-indigenous-council-official-code-117/evidence.json';
+function legacyCodeView(read,s){
+ if(!s.units.some(u=>u.sourceCode!==null||u.sourceCodeEvidence))return s;
+ const p=read(codeProof).ballots[s.ballot];A.ok(p);
+ // The full scanner wraps the immutable shard with its own exact manifest path.
+ // Reject every other wrapper value, and hash only the original raw object.
+ if(Object.hasOwn(s,'file')){A.equal(s.file,dataFile(s.ballot));const {file,...raw}=s;s=raw;}
+ const gitBlob=x=>{const b=Buffer.from(JSON.stringify(x)+'\n');return require('node:crypto').createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')};
+ A.equal(gitBlob(s),p.newBlob);
+ const old=structuredClone(s),rows=new Map(p.rows.map(r=>[r.id,r]));let count=0;
+ for(const u of old.units){const r=rows.get(u.id);if(!r){A.equal(u.sourceCode,null);A.equal(u.sourceCodeEvidence,undefined);continue}
+  A.deepEqual([u.sourceCode,u.sourceCodeStatus,u.nameOfficial,u.townOfficial,u.cecTownId,u.stationIds,u.votes,u.statistics,u.unitType],[r.code,'official_ris_election_period_corroborated',r.village,r.town,r.cecTownId,r.stationIds,r.votes,r.statistics,'village']);
+  A.deepEqual(u.sourceCodeEvidence,{kind:'official_ris_cec_election_period',proofFile:codeProof,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'});
+  u.sourceCode=null;u.sourceCodeStatus='not_in_source_pending';delete u.sourceCodeEvidence;count++;
+ }
+ A.equal(count,p.rows.length);A.equal(gitBlob(old),p.oldBlob);return old;
+}
 function audit(read,s,h){
+ s=legacyCodeView(read,s);
  if(!s.acceptance?.wholeGroupExtensionUnits)return auditDirect(read,s,h);
  const b=s.ballot,groups=s.units.filter(u=>u.sourceId==='762-combined-20261224'),old=s.units.filter(u=>u.sourceId!=='762-combined-20261224'),
   p=read(groupProof), q=read(scopeProof), proof=p.accepted[b], rows=read(oldPaths(b)[2]).units;

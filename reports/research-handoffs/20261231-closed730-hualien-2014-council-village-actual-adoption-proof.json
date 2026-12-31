@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "number": 730,
+  "head": "2a4795db3e323ae70f0d1b31e408fbd592d3cee4",
+  "reviewedAtMain": "ebe0e4d2fb7449c4145808dcd3ae512d2bf89dd5",
+  "actualPublishedMain": "ebe0e4d2fb7449c4145808dcd3ae512d2bf89dd5",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/730",
+  "priorReleasePRs": [
+    960,
+    1273
+  ],
+  "originalResearchPins": [
+    [
+      "reports/research-handoffs/2026-12-12-2014-hualien-council-precinct-villages.md",
+      "43ee53dee2d5f70140f6d646c5ff2118ff0e09b8"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/cec-precinct-votes.pdf",
+      "d29c8d57c375e6dfaa701a02f858c54ea4361583"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/crosscheck.json",
+      "fe668bb50755ec8c2509f1d9325929d687312c6f"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/ledger-entry.json",
+      "49aec4ccfff000d13eb86b6c0197d88769dc6e6a"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/source-layout.txt.gz",
+      "142e3d47d664f8950902b83cb27fb9a43b0fd159"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/station-candidate-votes.csv.gz",
+      "79734149e765c786b2b12f1e03fd31969e73dd84"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/station-statistics.csv.gz",
+      "0bd518416a08fa2a97e306d1ea05ce36c1f5f4e2"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/verify.py",
+      "ea0a07c73fa5f7fe8e551c63fc5f9a7659007f4c"
+    ],
+    [
+      "sources/history-expansion/research/2014-hualien-council-precinct-villages/village-aggregates.csv.gz",
+      "0951d63b5cae29e2c9837698efd15748ac763143"
+    ]
+  ],
+  "allNineFilesOriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "directOriginalUrl": "https://web.cec.gov.tw/api/file/69eef8ce-540a-491b-b4bf-ecf3731765e3.pdf",
+    "freshHTTP": 200,
+    "bytes": 1655868,
+    "sha256": "be88b35c6cb812ffcb0f54230439f75061902c58ccb9056d0308528e58bd3e0c",
+    "physicalPages": 71,
+    "replayScript": "verify.py",
+    "replayResult": "PASS",
+    "savedCsvAndLayoutAndCrosscheckReplayExact": true,
+    "stationBallotRows": 900,
+    "voteCells": 5564,
+    "explicitZeroVotes": 524,
+    "printedStatisticsFieldsRequired": 3600,
+    "villageDistrictRows": 531,
+    "candidateDistrictChecks": 58,
+    "candidateTownChecks": 222,
+    "coreStatisticChecks": 40,
+    "coreDifferences": [],
+    "combinedLabels": []
+  },
+  "formalAndLive": [
+    {
+      "ballot": "regional",
+      "path": "assets/village-elections/2014-council-regional/10015.json",
+      "blob": "f2dac966facf5c8914c67370d0ea1f7c7e1e56d1",
+      "bytes": 240582,
+      "sha256": "9a88eaddfc001d1b9dab073ba098a116fac7e4afdc7920701d6288b71ef7bb45",
+      "actualLiveByteExact": true,
+      "units": 177,
+      "voteCells": 1869,
+      "statisticsFields": 708,
+      "originalAggregateRows": 177,
+      "exactKeyMatch": "contestId, townOfficial, nameOfficial",
+      "voteOrStatisticDisagreements": 0,
+      "referencePaths": 176,
+      "sampleMinliStats": [
+        1263,
+        689,
+        669,
+        20
+      ],
+      "heldSenrongUnitId": "10:015:03:020:0012",
+      "heldStats": [
+        63,
+        47,
+        42,
+        5
+      ]
+    },
+    {
+      "ballot": "plains",
+      "path": "assets/village-elections/2014-council-plains/10015.json",
+      "blob": "8f2b052258d3048b2f8b92c2e4da33ba24476b2d",
+      "bytes": 173855,
+      "sha256": "7986bfbf2813d13774cdcc384cdc33302fe2eea706aea189e9389dbc95800ac8",
+      "actualLiveByteExact": true,
+      "units": 177,
+      "voteCells": 833,
+      "statisticsFields": 708,
+      "originalAggregateRows": 177,
+      "exactKeyMatch": "contestId, townOfficial, nameOfficial",
+      "voteOrStatisticDisagreements": 0,
+      "referencePaths": 176,
+      "sampleMinliStats": [
+        109,
+        54,
+        52,
+        2
+      ],
+      "heldSenrongUnitId": "10:015:06:020:0012",
+      "heldStats": [
+        39,
+        31,
+        30,
+        1
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "path": "assets/village-elections/2014-council-mountain/10015.json",
+      "blob": "4ef49ef65eddf1477742e193358f8505e5529d0d",
+      "bytes": 156716,
+      "sha256": "714202856a7288bd1ea2676a424c792d6087ab19fbdf51a74741536689404e87",
+      "actualLiveByteExact": true,
+      "units": 177,
+      "voteCells": 517,
+      "statisticsFields": 708,
+      "originalAggregateRows": 177,
+      "exactKeyMatch": "contestId, townOfficial, nameOfficial",
+      "voteOrStatisticDisagreements": 0,
+      "referencePaths": 176,
+      "sampleMinliStats": [
+        30,
+        15,
+        15,
+        0
+      ],
+      "heldSenrongUnitId": "10:015:09:020:0012",
+      "heldStats": [
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "actualLiveUI": {
+    "checkedAt": "2026-12-31T08:48:00Z",
+    "entry": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "releaseLabel": "2026年12月31日 16:04（北京时间， GMT + 8）",
+    "filters": "县市议员/2014/村里/花莲县",
+    "panels": [
+      "villageMap",
+      "villageMap-plains",
+      "villageMap-mountain"
+    ],
+    "visibleReferencePathsEach": 176,
+    "recordCountsEach": [
+      1869,
+      833,
+      517
+    ],
+    "unitCountsEach": [
+      177,
+      177,
+      177
+    ],
+    "boundaryLabelEach": "历史参考边界 2014-07（县市议员历史参考） · 非投票日法定边界",
+    "sample": "花莲市民立里",
+    "actualRegionalPopup": {
+      "stats": [
+        1263,
+        689,
+        669,
+        20
+      ],
+      "candidateRows": 13,
+      "partyLeading": "中国国民党 · 383 票 · 57.25%"
+    },
+    "actualPlainsAria": "并列领先：中国国民党、无党籍 · 各 26 票 · 50.00%",
+    "actualMountainAria": "许淑银Otiam Cirig · 11 票 · 73.33%；投票率 50.00%；有效率 100.00%"
+  },
+  "remaining": {
+    "coreTaskKeys": [
+      "0cd039f6923bdc1e0efd2520",
+      "2f436f41cb2abf9f93fcf356",
+      "a499c398e7889d0d4214c8ca"
+    ],
+    "parents": [
+      {
+        "id": "village:2014-council-regional:10015:10015010",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015040",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015110",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015020",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": [
+          [
+            "10:015:03:020:0012",
+            "森荣里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015050",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015060",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015070",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015080",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015120",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015030",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015090",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015100",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-regional:10015:10015130",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015010",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015040",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015050",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015110",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015020",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": [
+          [
+            "10:015:06:020:0012",
+            "森荣里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015060",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015070",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015080",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015120",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015030",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015090",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015100",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-plains:10015:10015130",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015010",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015040",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015050",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015060",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015110",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015020",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": [
+          [
+            "10:015:09:020:0012",
+            "森荣里",
+            [
+              "reference_geometry_match"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015070",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015080",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015090",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015120",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015030",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015100",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      },
+      {
+        "id": "village:2014-council-mountain:10015:10015130",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review"
+        ],
+        "unitGaps": []
+      }
+    ],
+    "unitFieldHolds": 3
+  },
+  "dependencies": [
+    [
+      "assets/history-council-town-2014.json",
+      "4f9683d0e7fc764f2ede0c335216e568dd25982b"
+    ],
+    [
+      "assets/history-local-2014.json",
+      "e6f1d273d46e6866decce523174726a0a6669430"
+    ],
+    [
+      "assets/village-dated-geometry-repairs.json",
+      "fb3d62bfda79310c3e0bc9b2e653b5c76152348e"
+    ],
+    [
+      "assets/village-elections/2014-council-mountain/10015.json",
+      "4ef49ef65eddf1477742e193358f8505e5529d0d"
+    ],
+    [
+      "assets/village-elections/2014-council-plains/10015.json",
+      "8f2b052258d3048b2f8b92c2e4da33ba24476b2d"
+    ],
+    [
+      "assets/village-elections/2014-council-regional/10015.json",
+      "f2dac966facf5c8914c67370d0ea1f7c7e1e56d1"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "assets/village-geography.json",
+      "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a"
+    ],
+    [
+      "assets/village-history/2014-07-01/10015.json",
+      "b30d1f7534408dfff26300ab8c766e0f46e75cd5"
+    ],
+    [
+      "history-coverage.js",
+      "3a5b47d6dc2b085f23984ccff52fe213c1deb938"
+    ],
+    [
+      "history-loader.js",
+      "37803a83a77ee36b582130f4176ee78cf5a44401"
+    ],
+    [
+      "history-village-core.js",
+      "23f20909c0a7e8c9be4c26d9bb82e2a943e09c5f"
+    ],
+    [
+      "history-villages.js",
+      "7a1ce48d567b9d30fb9072795203ab418c83e26d"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "f5a6a6e2a220fa0ef942394fc9375ee4d8c9c9df"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "606dcdd00eb89491c4b365bc5578b0bd8505ef40"
+    ]
+  ],
+  "exclusions": [
+    "Previously published equivalent village-level official result and map data only. The formal data is loaded from separately archived CEC electronic village result sources and corresponding maps, not from the original #730 PDF station assignments. The fresh PDF replay independently confirms every existing vote and required statistic; it does not imply a new whole-PR adoption or station mapping completion.",
+    "SourceCode in the CEC electronic production records is a twelve-digit electronic reporting code. The #730 print table did not give official village code. Do not reinterpret, overwrite or infer official administrative code from a geographic shape.",
+    "All 39 village parents retain six independent-source/election-date boundary/cross-year/roster/historical divisions/station-mapping fields; all three core tasks and three Fenglin Senrong Li reference geometry holds retained. No true legal boundary or village-level winner is certified.",
+    "The same 176 historical reference village surfaces render for each of three ballots, and are three ballot-scope renderings, not 528 newly added geometries. No duplicate with #729 mayor ballot. The missing reference remains deliberately held."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

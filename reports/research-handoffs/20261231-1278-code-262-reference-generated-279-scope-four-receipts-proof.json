@@ -1,0 +1,4387 @@
+{
+  "schemaVersion": 1,
+  "baseActualMain": "7940f45b208e0ffd7b1e807e0d0395d723fb173d",
+  "actualGeneratedHead": "c0b0084859d9b54d2bcf18932e3c6f7611e7eb13",
+  "actualGeneratedTree": "f9f38a93f1374ab08467d8d0d4f6fa2ffdc8f8db",
+  "standards": {
+    "generationRun": 52938548393,
+    "preflight": 52938548421
+  },
+  "priorReviewLedger": {
+    "total": 446,
+    "valid": 279,
+    "stale": 167
+  },
+  "priorValidScopeKeys": [
+    "87|data",
+    "199|data",
+    "323|data",
+    "347|data",
+    "371|data",
+    "564|research_archive",
+    "572|research_archive",
+    "615|research_archive",
+    "619|research_archive",
+    "620|data",
+    "624|data",
+    "627|data",
+    "887|data",
+    "346|data",
+    "350|data",
+    "168|data",
+    "518|data",
+    "522|data",
+    "530|data",
+    "563|research_archive",
+    "600|research_archive",
+    "73|data",
+    "74|data",
+    "75|data",
+    "77|data",
+    "79|data",
+    "81|data",
+    "82|data",
+    "181|data",
+    "285|data",
+    "287|data",
+    "288|data",
+    "290|data",
+    "106|data",
+    "185|data",
+    "279|data",
+    "217|data",
+    "218|data",
+    "219|data",
+    "220|data",
+    "222|data",
+    "223|data",
+    "224|data",
+    "226|data",
+    "227|data",
+    "228|data",
+    "229|data",
+    "230|data",
+    "233|data",
+    "234|data",
+    "235|data",
+    "51|data",
+    "53|data",
+    "54|data",
+    "84|data",
+    "104|data",
+    "107|data",
+    "110|data",
+    "148|research_archive",
+    "203|research_archive",
+    "274|data",
+    "275|data",
+    "277|data",
+    "278|research_archive",
+    "280|data",
+    "281|data",
+    "282|data",
+    "283|data",
+    "284|data",
+    "291|data",
+    "292|data",
+    "134|data",
+    "136|data",
+    "138|data",
+    "140|data",
+    "141|data",
+    "143|data",
+    "145|data",
+    "146|data",
+    "150|data",
+    "151|data",
+    "152|data",
+    "240|data",
+    "241|data",
+    "244|data",
+    "245|data",
+    "246|data",
+    "268|data",
+    "270|data",
+    "271|data",
+    "272|data",
+    "273|data",
+    "197|data",
+    "253|data",
+    "255|data",
+    "257|data",
+    "236|data",
+    "238|data",
+    "249|data",
+    "336|data",
+    "357|data",
+    "313|data",
+    "319|data",
+    "320|data",
+    "340|data",
+    "341|data",
+    "342|data",
+    "415|data",
+    "416|data",
+    "412|data",
+    "445|data",
+    "441|data",
+    "358|data",
+    "361|data",
+    "363|data",
+    "89|data",
+    "90|data",
+    "91|data",
+    "155|data",
+    "156|data",
+    "158|data",
+    "92|data",
+    "93|data",
+    "94|data",
+    "95|data",
+    "49|data",
+    "56|data",
+    "61|data",
+    "62|data",
+    "97|data",
+    "100|data",
+    "101|data",
+    "102|data",
+    "58|data",
+    "64|data",
+    "66|data",
+    "68|data",
+    "69|data",
+    "109|data",
+    "116|data",
+    "129|data",
+    "149|data",
+    "772|data",
+    "823|data",
+    "807|data",
+    "160|data",
+    "212|data",
+    "213|data",
+    "214|data",
+    "215|data",
+    "205|data",
+    "207|data",
+    "208|data",
+    "209|data",
+    "210|data",
+    "162|data",
+    "261|data",
+    "262|data",
+    "265|data",
+    "266|data",
+    "200|data",
+    "650|data",
+    "295|data",
+    "163|data",
+    "202|data",
+    "198|data",
+    "259|data",
+    "260|data",
+    "186|data",
+    "232|data",
+    "325|data",
+    "326|data",
+    "327|data",
+    "329|data",
+    "540|data",
+    "180|data",
+    "191|data",
+    "299|data",
+    "300|data",
+    "302|data",
+    "119|data",
+    "537|data",
+    "549|data",
+    "584|data",
+    "440|data",
+    "495|data",
+    "862|data",
+    "187|data",
+    "193|data",
+    "194|data",
+    "195|data",
+    "607|data",
+    "608|data",
+    "609|data",
+    "610|data",
+    "611|data",
+    "96|data",
+    "99|data",
+    "114|data",
+    "670|data",
+    "671|data",
+    "672|data",
+    "698|data",
+    "699|data",
+    "700|data",
+    "703|data",
+    "705|data",
+    "706|data",
+    "707|data",
+    "708|data",
+    "762|data",
+    "776|data",
+    "783|data",
+    "895|data",
+    "897|data",
+    "898|data",
+    "821|data",
+    "719|data",
+    "720|data",
+    "735|data",
+    "738|data",
+    "424|data",
+    "425|data",
+    "492|data",
+    "612|data",
+    "465|data",
+    "472|data",
+    "487|data",
+    "533|data",
+    "573|data",
+    "535|data",
+    "434|data",
+    "435|data",
+    "438|data",
+    "546|data",
+    "431|data",
+    "660|data",
+    "433|data",
+    "467|data",
+    "478|data",
+    "501|data",
+    "539|data",
+    "588|data",
+    "591|data",
+    "634|data",
+    "590|data",
+    "589|data",
+    "593|data",
+    "592|data",
+    "596|data",
+    "594|data",
+    "595|data",
+    "598|data",
+    "597|data",
+    "585|data",
+    "586|data",
+    "565|data",
+    "544|data",
+    "558|data",
+    "506|data",
+    "758|data",
+    "759|data",
+    "763|data",
+    "765|data",
+    "769|data",
+    "773|data",
+    "779|data",
+    "795|data",
+    "805|data",
+    "791|data",
+    "760|data",
+    "764|data",
+    "766|data",
+    "802|data",
+    "808|data",
+    "767|data",
+    "770|data",
+    "775|data",
+    "774|data"
+  ],
+  "staleObjectsRetainedWholeAndOriginalOrder": true,
+  "oldValidPins": [
+    {
+      "path": "history-loader.js",
+      "oldBlob": "e21c637e4ded87c49b32831275e13af642c58add",
+      "newBlob": "ab8559cd8a55c20f8470e87bb80bd9a230373707",
+      "scopeKeys": [
+        "87|data",
+        "186|data",
+        "180|data",
+        "191|data",
+        "299|data",
+        "300|data",
+        "302|data",
+        "537|data",
+        "549|data",
+        "584|data",
+        "440|data",
+        "495|data",
+        "862|data",
+        "187|data",
+        "193|data",
+        "194|data",
+        "195|data",
+        "607|data",
+        "608|data",
+        "609|data",
+        "610|data",
+        "611|data",
+        "96|data",
+        "99|data",
+        "114|data",
+        "670|data",
+        "671|data",
+        "672|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "895|data",
+        "897|data",
+        "898|data",
+        "821|data",
+        "719|data",
+        "720|data",
+        "735|data",
+        "738|data",
+        "424|data",
+        "425|data",
+        "492|data",
+        "612|data",
+        "465|data",
+        "472|data",
+        "487|data",
+        "533|data",
+        "573|data",
+        "535|data",
+        "434|data",
+        "435|data",
+        "438|data",
+        "546|data",
+        "431|data",
+        "660|data",
+        "433|data",
+        "467|data",
+        "478|data",
+        "501|data",
+        "539|data",
+        "588|data",
+        "591|data",
+        "634|data",
+        "590|data",
+        "589|data",
+        "593|data",
+        "592|data",
+        "596|data",
+        "594|data",
+        "595|data",
+        "598|data",
+        "597|data",
+        "585|data",
+        "586|data",
+        "565|data",
+        "544|data",
+        "558|data",
+        "506|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "802|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "index.html",
+      "oldBlob": "88154eaad6b0adf989d3e58afbb6f1e51fd7e6ac",
+      "newBlob": "fb440376c4686b307b730fa952976e8bcee3bd20",
+      "scopeKeys": [
+        "87|data",
+        "186|data",
+        "537|data",
+        "549|data",
+        "584|data",
+        "440|data",
+        "495|data",
+        "862|data",
+        "187|data",
+        "193|data",
+        "194|data",
+        "195|data",
+        "607|data",
+        "608|data",
+        "609|data",
+        "610|data",
+        "611|data",
+        "96|data",
+        "99|data",
+        "114|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "434|data",
+        "435|data",
+        "438|data",
+        "546|data",
+        "431|data",
+        "660|data",
+        "433|data",
+        "467|data",
+        "478|data",
+        "501|data",
+        "539|data",
+        "588|data",
+        "591|data",
+        "634|data",
+        "590|data",
+        "589|data",
+        "593|data",
+        "592|data",
+        "596|data",
+        "594|data",
+        "595|data",
+        "598|data",
+        "597|data",
+        "585|data",
+        "586|data",
+        "565|data",
+        "544|data",
+        "558|data",
+        "506|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "802|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "map-v60.html",
+      "oldBlob": "88154eaad6b0adf989d3e58afbb6f1e51fd7e6ac",
+      "newBlob": "fb440376c4686b307b730fa952976e8bcee3bd20",
+      "scopeKeys": [
+        "87|data",
+        "186|data",
+        "537|data",
+        "549|data",
+        "584|data",
+        "440|data",
+        "495|data",
+        "862|data",
+        "187|data",
+        "193|data",
+        "194|data",
+        "195|data",
+        "607|data",
+        "608|data",
+        "609|data",
+        "610|data",
+        "611|data",
+        "96|data",
+        "99|data",
+        "114|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "558|data",
+        "506|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "802|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "ff6713c643a30509273bca4dfa9d65ddf503b273",
+      "newBlob": "da4ae003e81dae97815856c829e09ded6c6f629b",
+      "scopeKeys": [
+        "87|data",
+        "620|data",
+        "346|data",
+        "350|data",
+        "168|data",
+        "518|data",
+        "522|data",
+        "530|data",
+        "73|data",
+        "74|data",
+        "75|data",
+        "77|data",
+        "79|data",
+        "81|data",
+        "82|data",
+        "181|data",
+        "285|data",
+        "287|data",
+        "288|data",
+        "290|data",
+        "106|data",
+        "185|data",
+        "279|data",
+        "217|data",
+        "218|data",
+        "219|data",
+        "220|data",
+        "222|data",
+        "223|data",
+        "224|data",
+        "226|data",
+        "227|data",
+        "228|data",
+        "229|data",
+        "230|data",
+        "233|data",
+        "234|data",
+        "235|data",
+        "51|data",
+        "53|data",
+        "54|data",
+        "84|data",
+        "104|data",
+        "107|data",
+        "110|data",
+        "148|research_archive",
+        "203|research_archive",
+        "274|data",
+        "275|data",
+        "277|data",
+        "278|research_archive",
+        "280|data",
+        "281|data",
+        "282|data",
+        "283|data",
+        "284|data",
+        "291|data",
+        "292|data",
+        "134|data",
+        "136|data",
+        "138|data",
+        "140|data",
+        "141|data",
+        "143|data",
+        "145|data",
+        "146|data",
+        "150|data",
+        "151|data",
+        "152|data",
+        "240|data",
+        "241|data",
+        "244|data",
+        "245|data",
+        "246|data",
+        "268|data",
+        "270|data",
+        "271|data",
+        "272|data",
+        "273|data",
+        "197|data",
+        "253|data",
+        "255|data",
+        "257|data",
+        "236|data",
+        "238|data",
+        "357|data",
+        "340|data",
+        "341|data",
+        "342|data",
+        "415|data",
+        "416|data",
+        "358|data",
+        "361|data",
+        "363|data",
+        "89|data",
+        "90|data",
+        "91|data",
+        "155|data",
+        "156|data",
+        "158|data",
+        "92|data",
+        "93|data",
+        "94|data",
+        "95|data",
+        "49|data",
+        "56|data",
+        "61|data",
+        "62|data",
+        "97|data",
+        "100|data",
+        "101|data",
+        "102|data",
+        "58|data",
+        "64|data",
+        "66|data",
+        "68|data",
+        "69|data",
+        "160|data",
+        "212|data",
+        "213|data",
+        "214|data",
+        "215|data",
+        "205|data",
+        "207|data",
+        "208|data",
+        "209|data",
+        "210|data",
+        "162|data",
+        "261|data",
+        "262|data",
+        "265|data",
+        "266|data",
+        "200|data",
+        "295|data",
+        "163|data",
+        "202|data",
+        "198|data",
+        "259|data",
+        "186|data",
+        "180|data",
+        "191|data",
+        "299|data",
+        "300|data",
+        "302|data",
+        "119|data",
+        "495|data",
+        "187|data",
+        "193|data",
+        "194|data",
+        "195|data",
+        "607|data",
+        "608|data",
+        "609|data",
+        "610|data",
+        "611|data",
+        "96|data",
+        "99|data",
+        "670|data",
+        "671|data",
+        "672|data",
+        "698|data",
+        "699|data",
+        "700|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "586|data",
+        "558|data",
+        "506|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "802|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "history-village-core.js",
+      "oldBlob": "921ac58f3bb26c3c8003f74c9b169017cb806958",
+      "newBlob": "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44",
+      "scopeKeys": [
+        "772|data",
+        "823|data",
+        "807|data",
+        "862|data",
+        "670|data",
+        "671|data",
+        "672|data",
+        "698|data",
+        "699|data",
+        "700|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "895|data",
+        "897|data",
+        "898|data",
+        "821|data",
+        "719|data",
+        "720|data",
+        "735|data",
+        "738|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "history-villages.js",
+      "oldBlob": "06528ca070f5badc955aa669010253a5c0227b21",
+      "newBlob": "cd084089e3f048350e146154cea29087a1650600",
+      "scopeKeys": [
+        "772|data",
+        "823|data",
+        "807|data",
+        "862|data",
+        "670|data",
+        "671|data",
+        "672|data",
+        "698|data",
+        "699|data",
+        "700|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "895|data",
+        "897|data",
+        "898|data",
+        "821|data",
+        "719|data",
+        "720|data",
+        "735|data",
+        "738|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "4b9445a6eb418fadf6c42ad20d65ebed970036eb",
+      "newBlob": "03ffa174fe81ea3dbdfbc435a55664c78d16a5b3",
+      "scopeKeys": [
+        "772|data",
+        "823|data",
+        "807|data",
+        "862|data",
+        "670|data",
+        "671|data",
+        "672|data",
+        "698|data",
+        "699|data",
+        "700|data",
+        "703|data",
+        "705|data",
+        "706|data",
+        "707|data",
+        "708|data",
+        "762|data",
+        "776|data",
+        "783|data",
+        "586|data",
+        "558|data",
+        "506|data",
+        "758|data",
+        "759|data",
+        "763|data",
+        "765|data",
+        "769|data",
+        "773|data",
+        "779|data",
+        "795|data",
+        "805|data",
+        "791|data",
+        "760|data",
+        "764|data",
+        "766|data",
+        "802|data",
+        "808|data",
+        "767|data",
+        "770|data",
+        "775|data",
+        "774|data"
+      ]
+    },
+    {
+      "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+      "oldBlob": "dd10e1e69eb5bb49b645fce7509f92f5732a3b3c",
+      "newBlob": "d48d84c9640591f09e915a9d98d508c7a8e512d8",
+      "scopeKeys": [
+        "186|data",
+        "187|data"
+      ]
+    },
+    {
+      "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+      "oldBlob": "f9f12752bf6ba5d6e0563536cb6e9ca075f68cdf",
+      "newBlob": "9fa07498d5951a20160f247e44645c99db598df0",
+      "scopeKeys": [
+        "862|data"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10009.json",
+      "oldBlob": "8ab2f771874e386625d174100e24708434a58032",
+      "newBlob": "d57ea07fdc03833dd9ea103986b196add373af5d",
+      "scopeKeys": [
+        "698|data"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10009.json",
+      "oldBlob": "89e7f4cfe39404aece3547dd811fdcd0914877b5",
+      "newBlob": "6fcf9999e3b767c99ce2a986776e622284bf312d",
+      "scopeKeys": [
+        "699|data"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/10009.json",
+      "oldBlob": "6cd9c686444570834467b1fae1cd738cddf069c7",
+      "newBlob": "2d05c95bc77e5fe7d1ab1c6c6fef5bec7b26f23d",
+      "scopeKeys": [
+        "700|data"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10017.json",
+      "oldBlob": "d481a83401d616d813e08ac0308653ab99172ac1",
+      "newBlob": "377cbdd3cb5010fa65e966cf478fc44e0b523b7b",
+      "scopeKeys": [
+        "762|data"
+      ]
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10017.json",
+      "oldBlob": "c0f40ccba26da1d6bc49268d39b19b1b1f9aca6c",
+      "newBlob": "17fe505696fb09810def5a8cce9999e81f108c27",
+      "scopeKeys": [
+        "762|data"
+      ]
+    },
+    {
+      "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+      "oldBlob": "e51ecbdfa5979ee0fa1f08293a9ead4d52a96d2e",
+      "newBlob": "1664d1afdda130dd193240dc7af9ec376953b11d",
+      "scopeKeys": [
+        "535|data"
+      ]
+    }
+  ],
+  "oldValidPinChanges": 557,
+  "oldValidAffectedScopes": 246,
+  "compatibility": {
+    "actualRootFourQueueGate": {
+      "coreOld": 5065,
+      "coreNew": 5065,
+      "allCoreRecordsAndInactiveDeepEqual": true,
+      "villageOld": 442527,
+      "villageNew": 440987,
+      "exactOfficialVillageCodeFieldsRemoved": 1278,
+      "exactReferenceGeometryMatchFieldsRemoved": 262,
+      "changedParentRecords": 79,
+      "officialCodeAggregateParentFieldsRemoved": 51,
+      "otherParentRecordsDeepEqual": 26562,
+      "byElectionQueuesAndSupplementalDeepEqual": true
+    },
+    "actualCodeOnlyInverseForOldReceiptScopes": [
+      {
+        "number": 698,
+        "oldGapTotals": {
+          "official_village_code": 392
+        },
+        "newGapTotals": {
+          "official_village_code": 5
+        },
+        "changedParents": 20,
+        "remainingParentIds": [
+          "village:2026-mayor-regional:10009:10009130",
+          "village:2026-mayor-regional:10009:10009160",
+          "village:2026-mayor-regional:10009:10009140",
+          "village:2026-mayor-regional:10009:10009150",
+          "village:2026-mayor-regional:10009:10009050",
+          "village:2026-mayor-regional:10009:10009030",
+          "village:2026-mayor-regional:10009:10009180",
+          "village:2026-mayor-regional:10009:10009170",
+          "village:2026-mayor-regional:10009:10009190",
+          "village:2026-mayor-regional:10009:10009200",
+          "village:2026-mayor-regional:10009:10009060",
+          "village:2026-mayor-regional:10009:10009120",
+          "village:2026-mayor-regional:10009:10009110",
+          "village:2026-mayor-regional:10009:10009040",
+          "village:2026-mayor-regional:10009:10009090",
+          "village:2026-mayor-regional:10009:10009100",
+          "village:2026-mayor-regional:10009:10009010",
+          "village:2026-mayor-regional:10009:10009080",
+          "village:2026-mayor-regional:10009:10009020",
+          "village:2026-mayor-regional:10009:10009070"
+        ],
+        "allOtherFieldsDeepEqual": true,
+        "currentParentFields": [
+          [
+            "village:2026-mayor-regional:10009:10009130",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009160",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009140",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009150",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009050",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009030",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009180",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009170",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009190",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009200",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009060",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009120",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009110",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009040",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009090",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009100",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009010",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009080",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009020",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-mayor-regional:10009:10009070",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ]
+        ],
+        "sourceCodeOnlyShards": [
+          {
+            "path": "assets/village-elections/2026-mayor-regional/10009.json",
+            "resolved": 387,
+            "oldBlob": "8ab2f771874e386625d174100e24708434a58032",
+            "newBlob": "d57ea07fdc03833dd9ea103986b196add373af5d",
+            "originalCodeNull": true,
+            "rawAllOtherFieldsIncludingMapVotesStatsStationsDeepEqualAfterExactInverse": true
+          }
+        ]
+      },
+      {
+        "number": 699,
+        "oldGapTotals": {
+          "official_village_code": 392
+        },
+        "newGapTotals": {
+          "official_village_code": 5
+        },
+        "changedParents": 20,
+        "remainingParentIds": [
+          "village:2026-township-regional:10009:10009130",
+          "village:2026-township-regional:10009:10009160",
+          "village:2026-township-regional:10009:10009140",
+          "village:2026-township-regional:10009:10009150",
+          "village:2026-township-regional:10009:10009050",
+          "village:2026-township-regional:10009:10009030",
+          "village:2026-township-regional:10009:10009180",
+          "village:2026-township-regional:10009:10009170",
+          "village:2026-township-regional:10009:10009190",
+          "village:2026-township-regional:10009:10009200",
+          "village:2026-township-regional:10009:10009060",
+          "village:2026-township-regional:10009:10009120",
+          "village:2026-township-regional:10009:10009110",
+          "village:2026-township-regional:10009:10009040",
+          "village:2026-township-regional:10009:10009090",
+          "village:2026-township-regional:10009:10009100",
+          "village:2026-township-regional:10009:10009010",
+          "village:2026-township-regional:10009:10009080",
+          "village:2026-township-regional:10009:10009020",
+          "village:2026-township-regional:10009:10009070"
+        ],
+        "allOtherFieldsDeepEqual": true,
+        "currentParentFields": [
+          [
+            "village:2026-township-regional:10009:10009130",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009160",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009140",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009150",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009050",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009030",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009180",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009170",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009190",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009200",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009060",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009120",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009110",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009040",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009090",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009100",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009010",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009080",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009020",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-township-regional:10009:10009070",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ]
+        ],
+        "sourceCodeOnlyShards": [
+          {
+            "path": "assets/village-elections/2026-township-regional/10009.json",
+            "resolved": 387,
+            "oldBlob": "89e7f4cfe39404aece3547dd811fdcd0914877b5",
+            "newBlob": "6fcf9999e3b767c99ce2a986776e622284bf312d",
+            "originalCodeNull": true,
+            "rawAllOtherFieldsIncludingMapVotesStatsStationsDeepEqualAfterExactInverse": true
+          }
+        ]
+      },
+      {
+        "number": 700,
+        "oldGapTotals": {
+          "official_village_code": 695,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        },
+        "newGapTotals": {
+          "official_village_code": 308,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        },
+        "changedParents": 20,
+        "remainingParentIds": [
+          "village:2026-council-mountain:10009:10009110",
+          "village:2026-council-mountain:10009:10009170",
+          "village:2026-council-mountain:10009:10009060",
+          "village:2026-council-mountain:10009:10009190",
+          "village:2026-council-mountain:10009:10009070",
+          "village:2026-council-mountain:10009:10009180",
+          "village:2026-council-mountain:10009:10009050",
+          "village:2026-council-mountain:10009:10009080",
+          "village:2026-council-mountain:10009:10009120",
+          "village:2026-council-mountain:10009:10009010",
+          "village:2026-council-mountain:10009:10009020",
+          "village:2026-council-mountain:10009:10009100",
+          "village:2026-council-mountain:10009:10009200",
+          "village:2026-council-mountain:10009:10009160",
+          "village:2026-council-mountain:10009:10009090",
+          "village:2026-council-mountain:10009:10009030",
+          "village:2026-council-mountain:10009:10009150",
+          "village:2026-council-mountain:10009:10009040",
+          "village:2026-council-mountain:10009:10009130",
+          "village:2026-council-plains:10009:10009110",
+          "village:2026-council-plains:10009:10009170",
+          "village:2026-council-plains:10009:10009060",
+          "village:2026-council-plains:10009:10009190",
+          "village:2026-council-plains:10009:10009070",
+          "village:2026-council-plains:10009:10009180",
+          "village:2026-council-plains:10009:10009050",
+          "village:2026-council-plains:10009:10009080",
+          "village:2026-council-plains:10009:10009120",
+          "village:2026-council-plains:10009:10009010",
+          "village:2026-council-plains:10009:10009020",
+          "village:2026-council-plains:10009:10009140",
+          "village:2026-council-plains:10009:10009100",
+          "village:2026-council-plains:10009:10009200",
+          "village:2026-council-plains:10009:10009160",
+          "village:2026-council-plains:10009:10009090",
+          "village:2026-council-plains:10009:10009030",
+          "village:2026-council-plains:10009:10009150",
+          "village:2026-council-plains:10009:10009040",
+          "village:2026-council-plains:10009:10009130",
+          "village:2026-council-regional:10009:10009090",
+          "village:2026-council-regional:10009:10009100",
+          "village:2026-council-regional:10009:10009010",
+          "village:2026-council-regional:10009:10009080",
+          "village:2026-council-regional:10009:10009020",
+          "village:2026-council-regional:10009:10009070",
+          "village:2026-council-regional:10009:10009150",
+          "village:2026-council-regional:10009:10009050",
+          "village:2026-council-regional:10009:10009030",
+          "village:2026-council-regional:10009:10009170",
+          "village:2026-council-regional:10009:10009120",
+          "village:2026-council-regional:10009:10009110",
+          "village:2026-council-regional:10009:10009040",
+          "village:2026-council-regional:10009:10009130",
+          "village:2026-council-regional:10009:10009160",
+          "village:2026-council-regional:10009:10009140",
+          "village:2026-council-regional:10009:10009180",
+          "village:2026-council-regional:10009:10009190",
+          "village:2026-council-regional:10009:10009200",
+          "village:2026-council-regional:10009:10009060",
+          "village:2026-council-mountain:10009:remaining-print-scope",
+          "village:2026-council-plains:10009:remaining-print-scope"
+        ],
+        "allOtherFieldsDeepEqual": true,
+        "currentParentFields": [
+          [
+            "village:2026-council-mountain:10009:10009110",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009170",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009060",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009190",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009070",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009180",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009050",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009080",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009120",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009010",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009020",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009100",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009200",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009160",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009090",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009030",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009150",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009040",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:10009130",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009110",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009170",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009060",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009190",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009070",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009180",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009050",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009080",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009120",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009010",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009020",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009140",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009100",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009200",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009160",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009090",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009030",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009150",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009040",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:10009130",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "remaining_village_scope",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009090",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009100",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009010",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009080",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009020",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009070",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009150",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009050",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009030",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009170",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009120",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009110",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009040",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009130",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009160",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009140",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009180",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009190",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009200",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-regional:10009:10009060",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10009:remaining-print-scope",
+            [
+              "remaining_village_returns",
+              "remaining_village_statistics",
+              "combined_units",
+              "ballot_specific_station_mapping"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10009:remaining-print-scope",
+            [
+              "remaining_village_returns",
+              "remaining_village_statistics",
+              "combined_units",
+              "ballot_specific_station_mapping"
+            ]
+          ]
+        ],
+        "sourceCodeOnlyShards": [
+          {
+            "path": "assets/village-elections/2026-council-regional/10009.json",
+            "resolved": 387,
+            "oldBlob": "6cd9c686444570834467b1fae1cd738cddf069c7",
+            "newBlob": "2d05c95bc77e5fe7d1ab1c6c6fef5bec7b26f23d",
+            "originalCodeNull": true,
+            "rawAllOtherFieldsIncludingMapVotesStatsStationsDeepEqualAfterExactInverse": true
+          }
+        ]
+      },
+      {
+        "number": 762,
+        "oldGapTotals": {
+          "official_village_code": 140,
+          "unsplit_combined_source_unit": 8,
+          "historical_geometry": 8
+        },
+        "newGapTotals": {
+          "official_village_code": 23,
+          "unsplit_combined_source_unit": 8,
+          "historical_geometry": 8
+        },
+        "changedParents": 10,
+        "remainingParentIds": [
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:暖暖區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:七堵區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:中山區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:中正區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:仁愛區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:信義區",
+          "village:2026-council-mountain:10017:source:2026-mayor:10017:安樂區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:七堵區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:暖暖區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:中山區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:中正區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:仁愛區",
+          "village:2026-council-plains:10017:source:2026-mayor:10017:信義區"
+        ],
+        "allOtherFieldsDeepEqual": true,
+        "currentParentFields": [
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:暖暖區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:七堵區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:中山區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:中正區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:仁愛區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:信義區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-mountain:10017:source:2026-mayor:10017:安樂區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:七堵區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:暖暖區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:中山區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:中正區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:仁愛區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ],
+          [
+            "village:2026-council-plains:10017:source:2026-mayor:10017:信義區",
+            [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review",
+              "official_town_code"
+            ]
+          ]
+        ],
+        "sourceCodeOnlyShards": [
+          {
+            "path": "assets/village-elections/2026-council-plains/10017.json",
+            "resolved": 69,
+            "oldBlob": "d481a83401d616d813e08ac0308653ab99172ac1",
+            "newBlob": "377cbdd3cb5010fa65e966cf478fc44e0b523b7b",
+            "originalCodeNull": true,
+            "rawAllOtherFieldsIncludingMapVotesStatsStationsDeepEqualAfterExactInverse": true
+          },
+          {
+            "path": "assets/village-elections/2026-council-mountain/10017.json",
+            "resolved": 48,
+            "oldBlob": "c0f40ccba26da1d6bc49268d39b19b1b1f9aca6c",
+            "newBlob": "17fe505696fb09810def5a8cce9999e81f108c27",
+            "originalCodeNull": true,
+            "rawAllOtherFieldsIncludingMapVotesStatsStationsDeepEqualAfterExactInverse": true
+          }
+        ]
+      }
+    ],
+    "originalExistingEvidenceNotRewritten": true,
+    "newHistoricalReceiptScopes": [
+      {
+        "number": 729,
+        "existingFormalUnits": 177,
+        "existingVoteCells": 1062,
+        "existingStatisticsFields": 708,
+        "previouslyRenderedHistoricalReferences": 176,
+        "originalCodeAbsent": true,
+        "existingHoldReferenceGeometry": 1,
+        "all13ParentsAnd2CoreDeepEqualFromOriginalActualMainThroughGenerated": true
+      },
+      {
+        "number": 730,
+        "existingFormalUnits": 531,
+        "existingVoteCells": 3219,
+        "existingStatisticsFields": 2124,
+        "previouslyRenderedBallotScopeReferences": 528,
+        "originalPaperCodeAbsent": true,
+        "existingElectronicReportingCodeDistinct": true,
+        "existingHoldReferenceGeometry": 3,
+        "all39ParentsAnd3CoreDeepEqualFromOriginalActualMainThroughGenerated": true
+      },
+      {
+        "number": 731,
+        "existingFormalUnits": 1341,
+        "existingStatisticsFields": 5364,
+        "originalStationBallotRows": 2540,
+        "originalCodeAbsent": true,
+        "officialCodesPreviouslyIndependentlyResolvedBy1464": 831,
+        "currentRemainingOfficialVillageCodeFields": 510,
+        "currentRemainingUnsplitCombined": 39,
+        "currentRemainingHistoricalGeometry": 68,
+        "currentRemainingSharedPartial": 29,
+        "all90ParentsAnd6CoreRetained": true,
+        "currentRemainingParentFields": [
+          {
+            "id": "village:2026-council-mountain:10005:10005160",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 7,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005130",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 6,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005090",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 17,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 4,
+              "shared_village_partial_return": 2
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005070",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 11
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005110",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 7,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 2
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005080",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 11,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005060",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 20,
+              "shared_village_partial_return": 19,
+              "historical_geometry": 19
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005180",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 8
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005170",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 7
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005040",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 24
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005020",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 24,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 3,
+              "shared_village_partial_return": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005010",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 27,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 3,
+              "shared_village_partial_return": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005140",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 8,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005030",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 21,
+              "unsplit_combined_source_unit": 3,
+              "historical_geometry": 3
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005150",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 8,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005100",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 10
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005050",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 34,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-mountain:10005:10005120",
+            "office": "council",
+            "ballot": "mountain",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 7,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005160",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 6,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 2
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005130",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 6,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005090",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 15,
+              "unsplit_combined_source_unit": 3,
+              "historical_geometry": 3
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005070",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 9,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005110",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 9
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005080",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 11,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 3,
+              "shared_village_partial_return": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005060",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 22,
+              "shared_village_partial_return": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005180",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 8
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005170",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 6,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005040",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 25
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005020",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 21,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 2
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005010",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 27,
+              "shared_village_partial_return": 2,
+              "historical_geometry": 4,
+              "unsplit_combined_source_unit": 2
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005140",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 5,
+              "unsplit_combined_source_unit": 2,
+              "historical_geometry": 2
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005030",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 23,
+              "unsplit_combined_source_unit": 3,
+              "historical_geometry": 5,
+              "shared_village_partial_return": 2
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005150",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 9
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005100",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 9,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005050",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 35
+            }
+          },
+          {
+            "id": "village:2026-council-plains:10005:10005120",
+            "office": "council",
+            "ballot": "plains",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "official_village_code",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {
+              "official_village_code": 7,
+              "unsplit_combined_source_unit": 1,
+              "historical_geometry": 1
+            }
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005010",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005090",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005120",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005100",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005130",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005140",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005020",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005030",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005040",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005060",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005150",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005050",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005110",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005160",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005070",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005080",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005170",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-council-regional:10005:10005180",
+            "office": "council",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005010",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005020",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005030",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005040",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005050",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005060",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005070",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005080",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005090",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005100",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005110",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005120",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005130",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005140",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005150",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005160",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005170",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005180",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005010",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005020",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005030",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005040",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005050",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005060",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005070",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005080",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005090",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005100",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005110",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005120",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005130",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005140",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005150",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005160",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005170",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-township-regional:10005:10005180",
+            "office": "township",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          }
+        ],
+        "onlyOriginalMissingCodeFieldsRemovedByPrior1464": true,
+        "allTargetCurrentParentsAndCoreDeepEqualThroughNewGenerated": true
+      },
+      {
+        "number": 732,
+        "existingFormalUnits": 277,
+        "existingVoteCells": 554,
+        "originalStationVoteRows": 1016,
+        "originalCodeAbsent": true,
+        "officialCodesPreviouslyIndependentlyResolvedBy1464": 277,
+        "currentRemainingOfficialVillageCodeFields": 0,
+        "all18ParentsAnd2CoreRetained": true,
+        "currentRemainingParentFields": [
+          {
+            "id": "village:2026-mayor-regional:10005:10005010",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005020",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005030",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005040",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005050",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005060",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005070",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005080",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005090",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005100",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005110",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005120",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005130",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005140",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005150",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005160",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005170",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          },
+          {
+            "id": "village:2026-mayor-regional:10005:10005180",
+            "office": "mayor",
+            "ballot": "regional",
+            "fields": [
+              "independent_source_review",
+              "election_date_boundary",
+              "cross_year_comparability",
+              "election_date_roster",
+              "historical_divisions",
+              "station_mapping_review"
+            ],
+            "unitGapCounts": {}
+          }
+        ],
+        "allTargetCurrentParentsAndCoreDeepEqualThroughNewGenerated": true
+      }
+    ],
+    "miaoliPrior1464Compatibility": {
+      "baseOriginal": "ebe0e4d2fb7449c4145808dcd3ae512d2bf89dd5",
+      "actualCurrent": "7940f45b208e0ffd7b1e807e0d0395d723fb173d",
+      "formalThreeRegionalShardsEach277SourceCodeOnlyExactInverse": true,
+      "rawReferenceMapIdNullStillNull": true,
+      "indigenousShardsAndBothExistingPrecinctAssetsByteIdentical": true,
+      "sourceProofPath": "sources/history-expansion/research/2026-miaoli-ris-cec-official-village-code-831/evidence.json",
+      "newFormalCodesAlreadyCountedInPrior1464NotHere": true,
+      "actualColdUiVersion": "17:08 Beijing",
+      "actualSampleCode": "10005010001",
+      "actualSampleVotes": [
+        385,
+        258
+      ],
+      "actualSampleStats": [
+        1083,
+        652,
+        643,
+        9
+      ]
+    },
+    "originalProofFiles": [
+      {
+        "number": 729,
+        "kind": "proof",
+        "path": "reports/research-handoffs/20261231-closed729-hualien-2014-mayor-village-actual-adoption-proof.json",
+        "blob": "d71453233831682300943edb4220facfb4ee1cdb"
+      },
+      {
+        "number": 729,
+        "kind": "delta",
+        "path": "reports/research-handoffs/20261231-closed729-hualien-2014-mayor-village-actual-adoption-delta.json",
+        "blob": "e1cff6853d50c608d2d4dc74129e52335103f8c1"
+      },
+      {
+        "number": 730,
+        "kind": "proof",
+        "path": "reports/research-handoffs/20261231-closed730-hualien-2014-council-village-actual-adoption-proof.json",
+        "blob": "586744611a6820cae234a791104e0e925f881cb5"
+      },
+      {
+        "number": 730,
+        "kind": "delta",
+        "path": "reports/research-handoffs/20261231-closed730-hualien-2014-council-village-actual-adoption-delta.json",
+        "blob": "4af64bfb9362c82938936b4cc9c7bfb737fff6a0"
+      },
+      {
+        "number": 731,
+        "kind": "proof",
+        "path": "reports/research-handoffs/20261231-closed731-miaoli-2026-five-ballot-statistics-existing-adoption-proof.json",
+        "blob": "beb68af350b4c438ceb0218fcd82fa1339068536"
+      },
+      {
+        "number": 731,
+        "kind": "delta",
+        "path": "reports/research-handoffs/20261231-closed731-miaoli-2026-five-ballot-statistics-existing-adoption-delta.json",
+        "blob": "f08520ec654948de49b5d5d506f926ffdaea76e5"
+      },
+      {
+        "number": 732,
+        "kind": "proof",
+        "path": "reports/research-handoffs/20261231-closed732-miaoli-2026-mayor-precinct-votes-existing-adoption-proof.json",
+        "blob": "f9c13df4b4c9c3f07ffb20f1e5e49fe1e661dcf3"
+      },
+      {
+        "number": 732,
+        "kind": "delta",
+        "path": "reports/research-handoffs/20261231-closed732-miaoli-2026-mayor-precinct-votes-existing-adoption-delta.json",
+        "blob": "b090222465d9ed43bdde17021df2d39889ef8788"
+      }
+    ],
+    "notes": [
+      "Runtime cache and HTML revisions are reanchored only on exact generated tree. Original data/remaining proof stays intact. This proof is not completion of legal boundaries, independent 3-source proof, or current release online acceptance.",
+      "New scope receipts count only verification of existing published work; no new data or maps or code increment attributed to historical adoption."
+    ]
+  },
+  "newReceipts": 4,
+  "plannedValid": 283,
+  "plannedStale": 167,
+  "netNewHistoricalData": 0,
+  "netNewHistoricalMaps": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
