@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "number": 787,
+  "head": "2e35bff773f4b7a9869d21b3289903b6884fc49c",
+  "reviewedAtMain": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+  "actualPublishedMain": "1510dd88167a22e9e368b1cbfdd6b25e153327d0",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/787",
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-taoyuan-mayor-village-returns.md",
+      "head": "2ba6d99c1d635d07bff49b0ee9cc82013046f5b9",
+      "main": "2ba6d99c1d635d07bff49b0ee9cc82013046f5b9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/bulletin.py",
+      "head": "68bae263ea1437e37a0f427a0287d0206785bfeb",
+      "main": "68bae263ea1437e37a0f427a0287d0206785bfeb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/bundle-00.tar.gz",
+      "head": "6e378e882de60fd75b1c9a49e2748c7efb8f5ed2",
+      "main": "6e378e882de60fd75b1c9a49e2748c7efb8f5ed2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/bundle-01.tar.gz",
+      "head": "7596ca688871d0c6a58d5424ada2b232efe06058",
+      "main": "7596ca688871d0c6a58d5424ada2b232efe06058"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/bundle-02.tar.gz",
+      "head": "6ca6669b5a2fe059a55c5f0edc30242f9ce8a98a",
+      "main": "6ca6669b5a2fe059a55c5f0edc30242f9ce8a98a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/html-files.txt",
+      "head": "f7d81aeddf20db32f09588039ed8303947b43872",
+      "main": "f7d81aeddf20db32f09588039ed8303947b43872"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/metrics.json",
+      "head": "ff2830729a900a4020cd7409fae491b90cb5a161",
+      "main": "ff2830729a900a4020cd7409fae491b90cb5a161"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-page-index.json.gz",
+      "head": "4f2d02dd53f4207a5749e82123605d27b1186a64",
+      "main": "4f2d02dd53f4207a5749e82123605d27b1186a64"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+      "head": "779ad8e30ad8abc8c6c475b7def0a06e6ed290c5",
+      "main": "779ad8e30ad8abc8c6c475b7def0a06e6ed290c5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/reconciliation.json.gz",
+      "head": "7fc059d06dda58745e09d5a2d6d1348209ce83a8",
+      "main": "7fc059d06dda58745e09d5a2d6d1348209ce83a8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/research-record.json",
+      "head": "24fed6e7c7861e67f9f33c6a4c5af195b7158986",
+      "main": "24fed6e7c7861e67f9f33c6a4c5af195b7158986"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/scope-amendments.json.gz",
+      "head": "cc6e787adcd2a5d02a7f1bfa72015774845e5380",
+      "main": "cc6e787adcd2a5d02a7f1bfa72015774845e5380"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/sources.json",
+      "head": "0aa3ae3c704124f41d3dace165afe53dbc237294",
+      "main": "0aa3ae3c704124f41d3dace165afe53dbc237294"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/station-statistics.json.gz",
+      "head": "444aceb4da3710373d909cc8ab369abb2bebbfc6",
+      "main": "444aceb4da3710373d909cc8ab369abb2bebbfc6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/verify.py",
+      "head": "497635fa08b1034c457b78f16d57261793e7edf8",
+      "main": "497635fa08b1034c457b78f16d57261793e7edf8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/village-returns.json.gz",
+      "head": "e278a7b02d602e0b81ccca8a249a70f35236eedd",
+      "main": "e278a7b02d602e0b81ccca8a249a70f35236eedd"
+    }
+  ],
+  "allSixteenOriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "command": "python verify.py",
+    "allSixGeneratedOutputBytesExact": true,
+    "originalSourceFilesHashExact": true,
+    "countyDistricts": 13,
+    "precincts": 1479,
+    "villages": 529,
+    "stationStatisticFields": 5916,
+    "villageStatisticFields": 2116,
+    "villageCandidateVotes": 1058,
+    "mainFieldMatches": 36,
+    "certifiedWinner": "張善政",
+    "winnerVotes": 647498,
+    "countyTotal": [
+      1943537,
+      1174528,
+      1162951,
+      11577
+    ],
+    "amendedStations": 18,
+    "generalScopeAmendedStations": 4,
+    "rawNeighborDifferences67Retained": true,
+    "precinctCandidateVotesIncluded": false,
+    "exactPollingDayBoundary": false,
+    "freshNotices": [
+      [
+        "https://web.cec.gov.tw/api/file/e8853648-65b8-44e7-b397-085fb3f23c5c.pdf",
+        1346390,
+        "3b7fa307bd810690c61a0a70264835c7b13485889d1a3971c68c7f63b8ee2736"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/234a7bea-2308-43f5-a974-ae57481a0c5b.pdf",
+        101206,
+        "6b8ddd5b9bf88afe7cbce2d1069404d2d6f5cc9f0c6521f1007bb7332f8cb9bd"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/9c4168ec-ee2f-48b6-b52a-409004cb4b30.pdf",
+        76997,
+        "b1da9d109c154dfd03c711b1c110619dab499e023739896c6a61989c99668fd5"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/e7b89958-400a-476a-895d-d0617467928c.pdf",
+        88425,
+        "fe807645de0f543c1421507d0755f3ea4fe55ec7314ef9211ef26b5d8f0f69be"
+      ],
+      [
+        "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        1140445,
+        "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794"
+      ]
+    ]
+  },
+  "formalAndLive": {
+    "formalVillages": 529,
+    "formalVoteCells": 1058,
+    "formalStats": 2116,
+    "formalDiffs": [],
+    "stationPointers": 1479,
+    "stationPointerUnique": 1479,
+    "stationPointerDiffs": [],
+    "originalPrecinctStats": 5916,
+    "noPrecinctCandidateVotesClaimed": true,
+    "upperRows": 28,
+    "upperContests": 1,
+    "currentUpperCandidateDiffs": [],
+    "currentUpperStatDiffs": [],
+    "currentRawOfficialCodeNullCount": 529,
+    "sample": {
+      "id": "2026-11-28:mayor:68000:桃園區:三元里",
+      "sourceCode": null,
+      "statistics": {
+        "registered_voters": 4053,
+        "ballots_cast": 2479,
+        "valid_votes": 2450,
+        "invalid_votes": 29
+      },
+      "votes": [
+        [
+          "mayor:68000:002",
+          1141
+        ],
+        [
+          "mayor:68000:001",
+          1309
+        ]
+      ]
+    },
+    "actualFormal529RowsExact": true,
+    "actual1479StationPointerNoticeLocationAndStatsRollupExact": true,
+    "actualCandidateSourceCsvRowsExact": true,
+    "actual28UpperRowsAnd1ContestExact": true,
+    "officialVillageCodeAll529NullStillHeld": true,
+    "publishedFiles": [
+      "assets/village-elections/2026-mayor-regional/68000.json 858176 22441b201bea31dcbc8ffb787c54ad6f8150457337580aeee45598f5229529e6",
+      "assets/history-2026.json 6125170 ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc"
+    ],
+    "allTwoPublishedBytesExact": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2026-12-31 18:55 Beijing",
+    "mapPaths": 529,
+    "tableRows": 1058,
+    "referenceMatch": 529,
+    "county": "桃园市",
+    "office": "mayor",
+    "year": 2026,
+    "sample": {
+      "id": "2026-11-28:mayor:68000:桃園區:三元里",
+      "sourceCode": null,
+      "statistics": {
+        "registered_voters": 4053,
+        "ballots_cast": 2479,
+        "valid_votes": 2450,
+        "invalid_votes": 29
+      },
+      "votes": [
+        [
+          "mayor:68000:002",
+          1141
+        ],
+        [
+          "mayor:68000:001",
+          1309
+        ]
+      ]
+    },
+    "officialCodePendingShown": true,
+    "originalSourceLink": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+    "legalBoundaryAndCrossYearStillPending": true,
+    "guestbookHidden": true
+  },
+  "remaining": {
+    "core": [],
+    "parents": [
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 85
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 91
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 28
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 41
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 39
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 22
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 36
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 52
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 32
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 46
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 23
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 24
+        }
+      },
+      {
+        "id": "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 10
+        }
+      }
+    ]
+  },
+  "dependencies": [
+    [
+      "assets/history-2026.json",
+      "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    ],
+    [
+      "assets/map-villages-current-4.json",
+      "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+    ],
+    [
+      "assets/map-villages-current-5.json",
+      "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+    ],
+    [
+      "assets/village-elections/2026-mayor-regional/68000.json",
+      "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-coverage.js",
+      "678f38458b1c48475b427b90863d2bf117dae45b"
+    ],
+    [
+      "history-loader.js",
+      "86e256231b9723b3135d92c7cf2594a4b39696a8"
+    ],
+    [
+      "history-village-core.js",
+      "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44"
+    ],
+    [
+      "history-villages.js",
+      "8d0c24f3d3c5a57e7937ff69b220f722ed1331d7"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "679b86fb4654bd0c5106d4bd18e76f56a6878256"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "f8f4e64c928bb65a40bc50621588cc524e5694ac"
+    ]
+  ],
+  "exclusions": [
+    "Actual existing #787 ordinary Taoyuan mayor vote and statistical adoption, no precinct-level candidate votes asserted.",
+    "The CEC primary voters/candidate reports and same-origin TaiwanVotes village results do not establish independent three-source verification. All 529 official village codes still null despite reference IDs; no code or exact historical boundary inference.",
+    "67 raw neighborhood differences remain, four non-identical general neighborhood notices retained. No new data, maps, task reduction, closure or freeze."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}

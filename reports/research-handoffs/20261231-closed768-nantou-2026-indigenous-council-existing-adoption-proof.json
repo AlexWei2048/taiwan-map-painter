@@ -1,0 +1,839 @@
+{
+  "schemaVersion": 1,
+  "number": 768,
+  "head": "e79a8d0cc7a934ee8e3f28d61290e0e91a56d0b8",
+  "reviewedAtMain": "3ed8808461bbcf1107b75c035469c8ea4d54f969",
+  "actualPublishedMain": "3ed8808461bbcf1107b75c035469c8ea4d54f969",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/768",
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-nantou-indigenous-council-village-returns.md",
+      "head": "e11225ce1ab4bb54924d0b2402c283a31ee50a4c",
+      "main": "e11225ce1ab4bb54924d0b2402c283a31ee50a4c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/REPORTING-CHECKSUMS.sha256",
+      "head": "f0e42b23fd9279488682c4f7c78c73008ee29fc5",
+      "main": "f0e42b23fd9279488682c4f7c78c73008ee29fc5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/REPORTING-HANDOFF.md",
+      "head": "956d9cfd29df7b77ed28bfcb5079f65e8753a3e5",
+      "main": "956d9cfd29df7b77ed28bfcb5079f65e8753a3e5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/ballot-scope-originals.tgz",
+      "head": "753af7bbd213b33a70b449e6294844b12ff7448a",
+      "main": "753af7bbd213b33a70b449e6294844b12ff7448a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/crosscheck.json",
+      "head": "145db48b31d73a22b0bfc3dcbea285b789f34707",
+      "main": "145db48b31d73a22b0bfc3dcbea285b789f34707"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/files.sha256",
+      "head": "9f187f0e25f5738809b9d57536a560a755c597f8",
+      "main": "9f187f0e25f5738809b9d57536a560a755c597f8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/ledger-entry.json",
+      "head": "3c204ceaa5b868cb2f129c0dcf9058421141ffa0",
+      "main": "3c204ceaa5b868cb2f129c0dcf9058421141ffa0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/legal-evidence.json",
+      "head": "b61de1d6bd56e081347b8732125c818a01b873bd",
+      "main": "b61de1d6bd56e081347b8732125c818a01b873bd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/notice-check.py",
+      "head": "c0549ba00f4d7049fc4e66bc803846df71b36690",
+      "main": "c0549ba00f4d7049fc4e66bc803846df71b36690"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/notice-unresolved-hints.json",
+      "head": "9cac02ace0bd097269e242062a0f5ab8b1a2b7b8",
+      "main": "9cac02ace0bd097269e242062a0f5ab8b1a2b7b8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/queries.py",
+      "head": "9665e354353cf2e5947223076b9521b13df05697",
+      "main": "9665e354353cf2e5947223076b9521b13df05697"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/raw-pages-01.tgz",
+      "head": "831e8fba840fa5605e65c2ac525055b6dc478594",
+      "main": "831e8fba840fa5605e65c2ac525055b6dc478594"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/raw-pages-02.tgz",
+      "head": "6ea7d1e046db95a1ff0232aacdd08e976dd1323c",
+      "main": "6ea7d1e046db95a1ff0232aacdd08e976dd1323c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/raw-pages-03.tgz",
+      "head": "edff73ccb57f93a52ed8f37f0753865ab9a318ae",
+      "main": "edff73ccb57f93a52ed8f37f0753865ab9a318ae"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/raw-pages-04.tgz",
+      "head": "a68630e031ae05e85d6fc3e9c2ace1cd420d01de",
+      "main": "a68630e031ae05e85d6fc3e9c2ace1cd420d01de"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/replay.sh",
+      "head": "e0ebe164aed463d69fdef561e4965852d3699a37",
+      "main": "e0ebe164aed463d69fdef561e4965852d3699a37"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/reporting-labels.json",
+      "head": "8fff1a5edabc29ab815a7d89833c73dc2222cb6f",
+      "main": "8fff1a5edabc29ab815a7d89833c73dc2222cb6f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/reporting-replay.py",
+      "head": "ed67264423d13f96e4457c8148330d77486f7a3c",
+      "main": "ed67264423d13f96e4457c8148330d77486f7a3c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/reporting-sources.json",
+      "head": "a9aa5ec505dde6f35f860c2d435929e4ae0ad27d",
+      "main": "a9aa5ec505dde6f35f860c2d435929e4ae0ad27d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/source-manifest.json",
+      "head": "bec39e861b3b155df03e604fa0c84f0f44512c06",
+      "main": "bec39e861b3b155df03e604fa0c84f0f44512c06"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/station-returns.json.gz",
+      "head": "1e05873e368a80c82139494ee8b8e6de749ff0db",
+      "main": "1e05873e368a80c82139494ee8b8e6de749ff0db"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/unresolved-scope.json.gz",
+      "head": "0310447702fcd8006bd05ec591a27db9637482eb",
+      "main": "0310447702fcd8006bd05ec591a27db9637482eb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/verify.py",
+      "head": "3e200242ad77a9e4fde2fc1a56a6b0f654fd9a6a",
+      "main": "3e200242ad77a9e4fde2fc1a56a6b0f654fd9a6a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-nantou-indigenous-council-village-returns/village-units.json.gz",
+      "head": "09602e7121c19c5475886b80f726974ecbc3fa90",
+      "main": "09602e7121c19c5475886b80f726974ecbc3fa90"
+    }
+  ],
+  "all24OriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "command": "sh replay.sh /tmp/reuse768/history-2026.json",
+    "beforeAndAfterAll14ChecksumsExact": true,
+    "reportingSupplementFourChecksumsExact": true,
+    "stationBallotRecords": 992,
+    "positiveStationBallots": 485,
+    "zeroElectorateOriginalRows": 507,
+    "originalPositiveVoteCells": 939,
+    "originalFourStats": 3968,
+    "pairedTransfers": 63,
+    "originalIndividualUnits": 332,
+    "originalPartialIndividualUnits": 107,
+    "originalCombinedUnits": 49,
+    "originalCombinedValidVotes": 163,
+    "unresolvedPositiveStations": 16,
+    "unresolvedValidVotes": 613,
+    "upperParentDifferences": 0,
+    "sourceIndependentNCCUTaiwanVotesNotClaimed": true
+  },
+  "formalAndLive": {
+    "existing397OriginalGroupsExactByContestAndStationEvidenceKey": true,
+    "originalStationPointers": 485,
+    "all485PointerAndSourceObjectExact": true,
+    "actualOfficialPrecinct992KeysExact": true,
+    "actual3968StatsExact": true,
+    "actual939OriginalPositiveVotesExact": true,
+    "zeroOriginalAbsentVotesNotAttributedTo768": true,
+    "existingOriginalFormalGroupCandidateCells": 804,
+    "existingOriginalFormalGroupStats": 1588,
+    "existing225SingleReferenceUnits": 225,
+    "existing49WholeCombinedUnits": 49,
+    "existing123UnresolvedUnits": 123,
+    "current408FormalUnits": 408,
+    "current828VoteCells": 828,
+    "current1632StatisticsFields": 1632,
+    "current236ReferenceMapUnits": 236,
+    "excludedLater11ZeroUnits": true,
+    "all16OriginalUnknownUnitCurrentCodeAndMapNull": true,
+    "all408OfficialCodesNull": true,
+    "actualPublishedFiles8": [
+      "assets/village-elections/2026-council-plains/10008.json 309908 b4f99fc0bd9677024cd5053063fd91da0eda97c40bb97ab780bdec4686c36740",
+      "assets/village-elections/2026-council-mountain/10008.json 373125 152955de197a171c5c824be72e7f7fbb26fd86d4fd6305c3296a6c559196bc76",
+      "assets/village-precincts/2026-council-plains-10008.json 245394 2eed4e086a86661b491c659f43a920fb197d51d06ac9ed18a72f73a22d0d5125",
+      "assets/village-precincts/2026-council-mountain-10008.json 245818 34ed4f80d31f1348f05c1952d01c3c859e5371384cfccb0ba40e9046ef654add",
+      "assets/village-precincts/2026-council-reporting-10008-plains.json 85853 f8600a827f1cc41d9e5d1b5a598cd5bd977898e5ffb6cb9d20b6d1497a030ff1",
+      "assets/village-precincts/2026-council-reporting-10008-mountain.json 39608 046277440ce7cfdff95ca894b11b90656e14c48c1aefd2c591da6b76e9afcb22",
+      "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json 172544 4c2d9ed29150e03350f2a089107c2e04fd847285ef9e9e1ac083177df5785929",
+      "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json 78659 723c179bd24ec08fe0dff1342470422407fb1add50354534cc13824ac1f8951d"
+    ],
+    "publishedBytesAllEqual": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2026-12-31 18:14 Beijing",
+    "plains": {
+      "mapPaths": 131,
+      "formalUnits": 186,
+      "tableRows": 372,
+      "singles": 104,
+      "combined": 32,
+      "wholeGroupPaths": 27,
+      "unresolved": 50,
+      "sample": "漳興里",
+      "votes": [
+        2,
+        1
+      ],
+      "statistics": [
+        6,
+        3,
+        3,
+        0
+      ]
+    },
+    "mountain": {
+      "mapPaths": 144,
+      "formalUnits": 222,
+      "tableRows": 456,
+      "singles": 132,
+      "combined": 17,
+      "wholeGroupPaths": 12,
+      "unresolved": 73,
+      "sample": "龍泉里",
+      "votes": [
+        0,
+        0,
+        1
+      ],
+      "statistics": [
+        4,
+        1,
+        1,
+        0
+      ]
+    },
+    "hold0486Mountain": {
+      "stillNoMap": true,
+      "originalVotes": [
+        95,
+        200,
+        65
+      ],
+      "originalValid": 360,
+      "wholeReportingNotAssignedToLabel": true
+    },
+    "groupPlainsKangshouSanmin": {
+      "wholeOnePath": true,
+      "originalVotes": [
+        1,
+        0
+      ],
+      "groupStatistics": [
+        4,
+        2,
+        1,
+        1
+      ]
+    },
+    "originalCodePendingShown": true,
+    "legalBoundaryAndCrossYearPendingShown": true,
+    "guestbookHidden": true
+  },
+  "remaining": {
+    "core": [
+      {
+        "taskId": "bd4171b5d2468803a9541e0b",
+        "field": "geography_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "南投县",
+        "district": ""
+      },
+      {
+        "taskId": "da0570bf9ed7a0f9577fbf95",
+        "field": "boundary_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "南投县",
+        "district": ""
+      }
+    ],
+    "parents": [
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:南投市",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 28,
+          "unsplit_combined_source_unit": 3,
+          "historical_geometry": 3
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:竹山鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 21,
+          "shared_village_partial_return": 18,
+          "historical_geometry": 20,
+          "unsplit_combined_source_unit": 2
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:集集鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 10,
+          "unsplit_combined_source_unit": 1,
+          "historical_geometry": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:名間鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 16,
+          "shared_village_partial_return": 15,
+          "historical_geometry": 16,
+          "unsplit_combined_source_unit": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:鹿谷鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 10,
+          "unsplit_combined_source_unit": 1,
+          "historical_geometry": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:水里鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 16,
+          "shared_village_partial_return": 1,
+          "historical_geometry": 2,
+          "unsplit_combined_source_unit": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:信義鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 16,
+          "shared_village_partial_return": 16,
+          "historical_geometry": 16
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:埔里鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 31,
+          "unsplit_combined_source_unit": 3,
+          "historical_geometry": 4,
+          "shared_village_partial_return": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:草屯鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 24
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:中寮鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 11,
+          "shared_village_partial_return": 9,
+          "historical_geometry": 11,
+          "unsplit_combined_source_unit": 2
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:魚池鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 14,
+          "shared_village_partial_return": 13,
+          "historical_geometry": 14,
+          "unsplit_combined_source_unit": 1
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:國姓鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 9,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        }
+      },
+      {
+        "id": "village:2026-council-mountain:10008:source:2026-mayor:10008:仁愛鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 16
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:南投市",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 23,
+          "unsplit_combined_source_unit": 5,
+          "historical_geometry": 5
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:埔里鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 28,
+          "shared_village_partial_return": 1,
+          "historical_geometry": 5,
+          "unsplit_combined_source_unit": 4
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:草屯鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 24,
+          "shared_village_partial_return": 22,
+          "historical_geometry": 24,
+          "unsplit_combined_source_unit": 2
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:竹山鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 17,
+          "unsplit_combined_source_unit": 3,
+          "historical_geometry": 16,
+          "shared_village_partial_return": 13
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:集集鎮",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 7,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:名間鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 13,
+          "unsplit_combined_source_unit": 4,
+          "historical_geometry": 4
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:鹿谷鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 7,
+          "unsplit_combined_source_unit": 1,
+          "historical_geometry": 1
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:中寮鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 6,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:魚池鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 13
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:國姓鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 6,
+          "unsplit_combined_source_unit": 3,
+          "historical_geometry": 3
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:水里鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 13,
+          "unsplit_combined_source_unit": 3,
+          "historical_geometry": 4,
+          "shared_village_partial_return": 1
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:信義鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 14,
+          "shared_village_partial_return": 12,
+          "historical_geometry": 13,
+          "unsplit_combined_source_unit": 1
+        }
+      },
+      {
+        "id": "village:2026-council-plains:10008:source:2026-mayor:10008:仁愛鄉",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 15,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 3,
+          "shared_village_partial_return": 1
+        }
+      }
+    ]
+  },
+  "dependencies": [
+    [
+      "assets/history-2026.json",
+      "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    ],
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/village-elections/2026-council-mountain/10008.json",
+      "9b6d116e46e8ee392cf5bc9c5e4fdd37b9ecf27b"
+    ],
+    [
+      "assets/village-elections/2026-council-plains/10008.json",
+      "f177638d8e482d0143835ccd27fd7ef960388b12"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "assets/village-precincts/2026-council-mountain-10008.json",
+      "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
+    ],
+    [
+      "assets/village-precincts/2026-council-plains-10008.json",
+      "ace144a9a825f7575f7ef2004db5508a83777a3f"
+    ],
+    [
+      "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+      "147b0308ba003c949d0ab53e964bf2902f9075e8"
+    ],
+    [
+      "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+      "0f2002f87d5ee6127449a720db05f6515b8e8028"
+    ],
+    [
+      "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+      "0073b274d6710383a497ac53836422daa6a743d2"
+    ],
+    [
+      "assets/village-precincts/2026-council-reporting-10008-plains.json",
+      "8dc0bab40662f4d753211130284c20d457463fe0"
+    ],
+    [
+      "history-coverage.js",
+      "6d9bed9ff5cf7fbac9db8403cc73c17ec4bc9d9b"
+    ],
+    [
+      "history-loader.js",
+      "ab8559cd8a55c20f8470e87bb80bd9a230373707"
+    ],
+    [
+      "history-village-core.js",
+      "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44"
+    ],
+    [
+      "history-villages.js",
+      "cd084089e3f048350e146154cea29087a1650600"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "da4ae003e81dae97815856c829e09ded6c6f629b"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "03ffa174fe81ea3dbdfbc435a55664c78d16a5b3"
+    ],
+    [
+      "sources/history-expansion/research/2026-nantou-magistrate-village-returns/reference-match.json",
+      "2e77a0d784c852e36d86fb7456c311b1dffb0721"
+    ],
+    [
+      "sources/history-expansion/research/2026-nantou-magistrate-village-returns/scope-originals.tgz",
+      "59a11087283428b18143d9f336a20a02e86de805"
+    ]
+  ],
+  "exclusions": [
+    "#768 existing formal original 397 groups only; 11 later direct zero units and #824/#873 reporting additions not part of this adoption and not recounted.",
+    "16 previously unknown positive stations still displayed as unassigned original scope, no code/map legal correspondence asserted; 0486 original reporting labels not inferred to be actual legal scope.",
+    "No new formal votes, stats, geography, code, cross-year identities, closure, freeze, new-data net increment or task reductions."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
