@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "4630d448",
+  "actualGeneratedHead": "5a472c6635e9f92b4e1a00c32adb66f5c383b61f",
+  "generatorRun": 52900434596,
+  "preflightRun": 52900434615,
+  "workflowConclusions": "success/success",
+  "oldLedger": {
+    "before": 431,
+    "baseValidPins": 264,
+    "baseStale": 167,
+    "staleObjectsExactlyPreserved": true,
+    "staleOrderPreserved": true,
+    "staleBecameValid": [],
+    "changedValidReceipts": 238,
+    "changedPins": 587,
+    "changedDependencyPaths": {
+      "history-loader.js": "06b937ce4d74c9a7f63f9d792cbd5321b3fa71b8",
+      "history-village-core.js": "41b8d090a227612130aa93fa4ff7f46414223621",
+      "reports/backfill-task-library.json": "a16815ee3e4ed040fe548c734de8807a97738d47",
+      "history-villages.js": "1596d71834b4fca247b2fc3e6f945bd4fd12935f",
+      "reports/village-backfill-queue.json": "2567bcf3bbc3e4495895bc082b44c81f8ad2f263",
+      "map-v60.html": "ab6b1f840c5652d20b38b48fa806900b95412023",
+      "tests/history-1989-penghu-map-replay-cache.test.cjs": "3251aa8dc008daf28d3c5a2f3aaa6c9bb6175f55",
+      "tests/history-lienchiang1998-council-township-source.test.cjs": "18fdb4a8a5f8ed519df4c93194b6e4e741dd599d",
+      "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": "751b49ca949c148e70662b908d771a3624125411",
+      "index.html": "ab6b1f840c5652d20b38b48fa806900b95412023",
+      "history-coverage.js": "55e1f54d31cebd3d63b9897fa47679f0240aca0e"
+    },
+    "modifiedOnlyDependencyBlobPins": true
+  },
+  "sourceChanges": {
+    "coreKeysRemoved": [
+      "0fc64ef5ddce0859dc7a9ead",
+      "47ea6b68969a4b6373937e40",
+      "8ce011ba5956910f8f6ff7ac",
+      "ec0cf13fd64d0892080e54ee",
+      "11e299deb759e362ea1dc9ae"
+    ],
+    "oldValidRemainingOverlap": [],
+    "villageReferenceChange": "2005 township 10008/10009/10015 only; old valid receipts pinned to map core are 2026 scopes; original 2026 data/map bytes retained",
+    "oldValidRemainingVillageParentOverlap": [],
+    "sourceVerificationChange": "2014 four county/city mayor source and 2022 Chiayi City council only; source guards specific year/office/county; none of five eliminated keys was an old valid receipt remaining key",
+    "cacheChanges": "history loader and both public entries preserve version chains, append exact new suffix; 3 old pinned tests adjust existing cache suffix only",
+    "generatedReports": "Core library removes exact five source-verification keys. Village queue updated by three 2005 township map reference scopes; no overlap with retained old/new receipt remaining keys."
+  },
+  "newReceipts": [
+    {
+      "number": 769,
+      "coreKeys": [
+        "49bdb9952e4a6d9922d106ec",
+        "e785849294bfbc537812d029"
+      ],
+      "parentCount": 18,
+      "unitGaps": 358,
+      "parentFields": [
+        "cross_year_comparability",
+        "election_date_boundary",
+        "election_date_roster",
+        "historical_divisions",
+        "independent_source_review",
+        "official_town_code",
+        "official_village_code",
+        "station_mapping_review"
+      ],
+      "unitFields": [
+        "official_village_code"
+      ],
+      "priorAdopted": true,
+      "newOpenOrClose": false,
+      "newFormalData": 0,
+      "newMaps": 0,
+      "allRemainingKeysPresent": true,
+      "taskKeysAreEvidenceScopeLabelsNotQueueClosures": true
+    },
+    {
+      "number": 773,
+      "coreKeys": [
+        "28b4fbcbec76d536f24cabc9",
+        "4cae4908bab6afd8e4c9f974"
+      ],
+      "parentCount": 13,
+      "unitGaps": 193,
+      "parentFields": [
+        "cross_year_comparability",
+        "election_date_boundary",
+        "election_date_roster",
+        "historical_divisions",
+        "independent_source_review",
+        "official_town_code",
+        "official_village_code",
+        "station_mapping_review"
+      ],
+      "unitFields": [
+        "official_village_code"
+      ],
+      "priorAdopted": true,
+      "newOpenOrClose": false,
+      "newFormalData": 0,
+      "newMaps": 0,
+      "allRemainingKeysPresent": true,
+      "taskKeysAreEvidenceScopeLabelsNotQueueClosures": true
+    },
+    {
+      "number": 779,
+      "coreKeys": [
+        "2ec4e343a652d6b3feae9e7e",
+        "aee3eae4d139731986735fba"
+      ],
+      "parentCount": 26,
+      "unitGaps": 591,
+      "parentFields": [
+        "cross_year_comparability",
+        "election_date_boundary",
+        "election_date_roster",
+        "historical_divisions",
+        "independent_source_review",
+        "official_town_code",
+        "official_village_code",
+        "station_mapping_review"
+      ],
+      "unitFields": [
+        "official_village_code"
+      ],
+      "priorAdopted": true,
+      "newOpenOrClose": false,
+      "newFormalData": 0,
+      "newMaps": 0,
+      "allRemainingKeysPresent": true,
+      "taskKeysAreEvidenceScopeLabelsNotQueueClosures": true
+    }
+  ],
+  "newReceiptCount": 3,
+  "ledgerAfter": 434,
+  "validAfter": 267,
+  "staleAfter": 167,
+  "noProductionChangesInLedgerCandidate": true,
+  "closureApproved": false
+}

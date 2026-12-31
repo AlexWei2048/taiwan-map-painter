@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "priorScope": "PR #779 彰化县 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "main": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "pr": {
+    "number": 779,
+    "state": "closed",
+    "merged": false,
+    "head": "76a1420fe1b67d60fd45aae46709be588a07b931",
+    "files": [
+      {
+        "path": "reports/research-handoffs/2026-changhua-county-magistrate-village-returns.md",
+        "blob": "838c1ab44617ad111533e7a07e1bd5f244f7d742",
+        "currentMainBlob": "838c1ab44617ad111533e7a07e1bd5f244f7d742",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/archive.py",
+        "blob": "4972fd56a9b89385447d80e9c0d0c810cb5d66cf",
+        "currentMainBlob": "4972fd56a9b89385447d80e9c0d0c810cb5d66cf",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/crosscheck.json",
+        "blob": "8ad0fd81ca18590bb3581f2c4898e3d84ba97d1c",
+        "currentMainBlob": "8ad0fd81ca18590bb3581f2c4898e3d84ba97d1c",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/external-sources.json",
+        "blob": "93ba7a930b21aab567cc9fbe789455fd644cc385",
+        "currentMainBlob": "93ba7a930b21aab567cc9fbe789455fd644cc385",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/fetch.py",
+        "blob": "1683575f8be765981b45a7451e1a7a24b6f2cc3c",
+        "currentMainBlob": "1683575f8be765981b45a7451e1a7a24b6f2cc3c",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-01.tar.gz",
+        "blob": "0d41bd9360a9e68e8c038b44fcc4f873125e65e2",
+        "currentMainBlob": "0d41bd9360a9e68e8c038b44fcc4f873125e65e2",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-02.tar.gz",
+        "blob": "069d38e6fb067b0b1af530cc6ed61bf8fde01406",
+        "currentMainBlob": "069d38e6fb067b0b1af530cc6ed61bf8fde01406",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-03.tar.gz",
+        "blob": "c2dd5f284af0c883e04e5b97452f9ae4b2e91c18",
+        "currentMainBlob": "c2dd5f284af0c883e04e5b97452f9ae4b2e91c18",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-04.tar.gz",
+        "blob": "1aae01f843feb11c6e26ae6ae3a411e6357cddb6",
+        "currentMainBlob": "1aae01f843feb11c6e26ae6ae3a411e6357cddb6",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-05.tar.gz",
+        "blob": "d20c54a883897562408f8a06a932d83423d3e1cd",
+        "currentMainBlob": "d20c54a883897562408f8a06a932d83423d3e1cd",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-06.tar.gz",
+        "blob": "585197bc2f93816bea3c5db743833d554b15a53b",
+        "currentMainBlob": "585197bc2f93816bea3c5db743833d554b15a53b",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-07.tar.gz",
+        "blob": "928531ff9fd5b9ae8d166b5bc608f3c6654fef86",
+        "currentMainBlob": "928531ff9fd5b9ae8d166b5bc608f3c6654fef86",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-08.tar.gz",
+        "blob": "4db601fa520eae7ac090c78426e8963f3a7a1967",
+        "currentMainBlob": "4db601fa520eae7ac090c78426e8963f3a7a1967",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-09.tar.gz",
+        "blob": "04ea212d259e773e3a182a76d7dafb0fc69c82a3",
+        "currentMainBlob": "04ea212d259e773e3a182a76d7dafb0fc69c82a3",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-10.tar.gz",
+        "blob": "928bfcab4b9c95a5356a9c72e25f6fa9df2d752d",
+        "currentMainBlob": "928bfcab4b9c95a5356a9c72e25f6fa9df2d752d",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-11.tar.gz",
+        "blob": "4fb9df151513977fc0c4b4743267cc9f72988586",
+        "currentMainBlob": "4fb9df151513977fc0c4b4743267cc9f72988586",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-12.tar.gz",
+        "blob": "51a0f99867317e858fc3e775b2ac97d87be72d45",
+        "currentMainBlob": "51a0f99867317e858fc3e775b2ac97d87be72d45",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/reference-map-ids.json.gz",
+        "blob": "5fd0085afd7135486a1b9176566e5793b080f4bb",
+        "currentMainBlob": "5fd0085afd7135486a1b9176566e5793b080f4bb",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/research-record.json",
+        "blob": "590ba3112b4138d7bb3d9a0f3ffc77f1be9572e6",
+        "currentMainBlob": "590ba3112b4138d7bb3d9a0f3ffc77f1be9572e6",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/source-manifest.json.gz",
+        "blob": "8ed28a75b3c2fa8297b4aad855774808045398d9",
+        "currentMainBlob": "8ed28a75b3c2fa8297b4aad855774808045398d9",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/station-returns.json.gz",
+        "blob": "b2d2f562f7fbcb746eec7f8eaac9a4594398d91b",
+        "currentMainBlob": "b2d2f562f7fbcb746eec7f8eaac9a4594398d91b",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/verify.py",
+        "blob": "6af875c759db61397be46e72f55a982cf588e3be",
+        "currentMainBlob": "6af875c759db61397be46e72f55a982cf588e3be",
+        "equal": true
+      },
+      {
+        "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/village-returns.json.gz",
+        "blob": "54f0f8137a6c4751fc6d1c6feacf8063c91c257c",
+        "currentMainBlob": "54f0f8137a6c4751fc6d1c6feacf8063c91c257c",
+        "equal": true
+      }
+    ],
+    "formalAdoptionPR": 789,
+    "formalAdoptionMerge": "c41f398790932f647df166657b1b626b6c8c179d",
+    "formalAdoptionMergedAt": "2026-12-13T08:54:51Z",
+    "formalAdoptionPRUrl": "https://github.com/AlexWei2048/taiwan-map-painter/pull/789"
+  },
+  "actualRawReplay": {
+    "manifestEntries": 1146,
+    "archiveManifestByteSha256Matches": 1144,
+    "archiveManifestMismatches": 0,
+    "allPrFileBlobsUnchanged": 23,
+    "stations": 1087,
+    "candidateVoteCells": 4348,
+    "statisticCells": 4348,
+    "rawStationErrors": 0,
+    "wholeVillageAggregationErrors": 0,
+    "method": "Independently read all archive members in memory; verify SHA256 against each fixed manifest. Parse raw TC station vote HTML by actual candidate ballot number and raw SC station statistics rows; parse the ODS original general voter village and officially coded CEC district roster and compare all station scopes. Aggregate each actual station into whole village, compare archived village record and current formal county shard candidate vote, statistics, station IDs and exact referenceMapId. No neighboring scope apportionment, no independent-three-source claim.",
+    "formal": {
+      "path": "assets/village-elections/2026-mayor-regional/10007.json",
+      "blob": "1abe6048813c8d09ac03fd4d6353d1fdfb07cfaf",
+      "bytes": 1026784,
+      "villages": 591,
+      "voteCells": 2364,
+      "statCells": 2364,
+      "countyStats": {
+        "registered_voters": 1013875,
+        "ballots_cast": 668039,
+        "valid_votes": 650833,
+        "invalid_votes": 17206
+      },
+      "candidateVotes": {
+        "mayor:10007:001": 265486,
+        "mayor:10007:002": 300929,
+        "mayor:10007:003": 8785,
+        "mayor:10007:004": 75633
+      },
+      "allReferenceMapIds": 591,
+      "formalSourcePR": {
+        "researchPR": 779,
+        "parentChecks": 216,
+        "reviewer": "主 Chat",
+        "date": "2026-12-13"
+      },
+      "actualBoundaryStatus": "missing"
+    },
+    "freshDirect": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+        "table": "95頁投開票所設置地點一覽表",
+        "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        "table": "正式當選人名單，PDF第2頁",
+        "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794"
+      }
+    ]
+  },
+  "live": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/index.html#/history/mayor/2026/%E5%BD%B0%E5%8C%96%E5%8E%BF?level=village&metric=party",
+    "observedOnUTC": "2026-12-31",
+    "actualSVGPaths": 591,
+    "tableCandidateRecords": 2364,
+    "mapDisclaimer": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "actualMapExample": "彰化县 · 二林镇中西里 · 魏平政 · 348 票 · 45.25%；投票率 57.45%；有效率 94.12%",
+    "liveFile": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10007.json",
+    "localFreshLiveBytesExact": true
+  },
+  "remaining": {
+    "coreKeys": [
+      "2ec4e343a652d6b3feae9e7e",
+      "aee3eae4d139731986735fba"
+    ],
+    "villageParents": [
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:二林鎮",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:二水鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:伸港鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:北斗鎮",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:和美鎮",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:員林市",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:埔心鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:埔鹽鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:埤頭鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:大城鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:大村鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:彰化市",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:永靖鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:溪州鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:溪湖鎮",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:田中鎮",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:田尾鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:社頭鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:福興鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:秀水鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:竹塘鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:線西鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:芬園鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:花壇鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:芳苑鄉",
+      "village:2026-mayor-regional:10007:source:2026-mayor:10007:鹿港鎮"
+    ],
+    "parentFields": [
+      "cross_year_comparability",
+      "election_date_boundary",
+      "election_date_roster",
+      "historical_divisions",
+      "independent_source_review",
+      "official_town_code",
+      "official_village_code",
+      "station_mapping_review"
+    ],
+    "unitGaps": 591,
+    "unitGapField": "official_village_code",
+    "notClaimed": [
+      "exact election-day legal boundary",
+      "official village/town code",
+      "independent source verification",
+      "cross-year comparability",
+      "station-to-neighborhood allocation",
+      "other ballot types",
+      "whole PR closure"
+    ]
+  },
+  "credits": {
+    "newVotes": 0,
+    "newStats": 0,
+    "newMapCoverage": 0,
+    "taskNetRemoval": 0,
+    "newPriorAdoptionScope": 1,
+    "closureApproved": false
+  }
+}

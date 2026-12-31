@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "scope": "PR #779 彰化县 2026 mayor whole-station village aggregates and displayed reference maps only, previously accepted by PR789; no newly introduced fields",
+  "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+  "proofPath": "reports/research-handoffs/20261231-closed779-changhua-county-2026-mayor-village-actual-adoption-proof.json",
+  "receiptCandidates": [
+    {
+      "number": 779,
+      "head": "76a1420fe1b67d60fd45aae46709be588a07b931",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261231-closed-779-changhua-county2026-mayor-village-narrow-adoption",
+      "reviewedAtMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+      "scope": "data",
+      "disposition": "verified",
+      "githubStateAtReview": "closed",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:mayor:2026:彰化县"
+      ],
+      "remaining": [
+        "2ec4e343a652d6b3feae9e7e",
+        "aee3eae4d139731986735fba",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:二林鎮",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:二水鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:伸港鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:北斗鎮",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:和美鎮",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:員林市",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:埔心鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:埔鹽鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:埤頭鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:大城鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:大村鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:彰化市",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:永靖鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:溪州鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:溪湖鎮",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:田中鎮",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:田尾鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:社頭鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:福興鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:秀水鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:竹塘鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:線西鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:芬園鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:花壇鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:芳苑鄉",
+        "village:2026-mayor-regional:10007:source:2026-mayor:10007:鹿港鎮"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-3.json",
+          "blob": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current.json",
+          "blob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10007.json",
+          "blob": "1abe6048813c8d09ac03fd4d6353d1fdfb07cfaf",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/manifest.json",
+          "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "kind": "rule"
+        },
+        {
+          "path": "history-loader.js",
+          "blob": "c83cfb18dfe63638e145e7253ede9983a23186a1",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-village-core.js",
+          "blob": "c4ed6b7a4ca32bf1553a4ad93481fc32522e64b7",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "0bd339cd7fdf1adf3e52a24076c5cbc2a8dfd77c",
+          "kind": "runtime"
+        },
+        {
+          "path": "index.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "map-v60.html",
+          "blob": "eaa6b3b81e0e8ff5ec7d03727b643da5df817c19",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "blob": "3f287e78d7c15c2b6abeb5b1b4bd41d6f284cd1c",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/2026-changhua-county-magistrate-village-returns.md",
+          "blob": "838c1ab44617ad111533e7a07e1bd5f244f7d742",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261231-closed779-changhua-county-2026-mayor-village-actual-adoption-proof.json",
+          "blob": "6e953f8e9c19e4fc8e8fb7a6f681aeb984b96db7",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "blob": "87ed8060086347b242a1a0974471000b4aa59113",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/backfill-research-ledger.json",
+          "blob": "de765390946e4c03c69db135564fb93e94ce7746",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/archive.py",
+          "blob": "4972fd56a9b89385447d80e9c0d0c810cb5d66cf",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/crosscheck.json",
+          "blob": "8ad0fd81ca18590bb3581f2c4898e3d84ba97d1c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/external-sources.json",
+          "blob": "93ba7a930b21aab567cc9fbe789455fd644cc385",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/fetch.py",
+          "blob": "1683575f8be765981b45a7451e1a7a24b6f2cc3c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-01.tar.gz",
+          "blob": "0d41bd9360a9e68e8c038b44fcc4f873125e65e2",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-02.tar.gz",
+          "blob": "069d38e6fb067b0b1af530cc6ed61bf8fde01406",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-03.tar.gz",
+          "blob": "c2dd5f284af0c883e04e5b97452f9ae4b2e91c18",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-04.tar.gz",
+          "blob": "1aae01f843feb11c6e26ae6ae3a411e6357cddb6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-05.tar.gz",
+          "blob": "d20c54a883897562408f8a06a932d83423d3e1cd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-06.tar.gz",
+          "blob": "585197bc2f93816bea3c5db743833d554b15a53b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-07.tar.gz",
+          "blob": "928531ff9fd5b9ae8d166b5bc608f3c6654fef86",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-08.tar.gz",
+          "blob": "4db601fa520eae7ac090c78426e8963f3a7a1967",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-09.tar.gz",
+          "blob": "04ea212d259e773e3a182a76d7dafb0fc69c82a3",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-10.tar.gz",
+          "blob": "928bfcab4b9c95a5356a9c72e25f6fa9df2d752d",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-11.tar.gz",
+          "blob": "4fb9df151513977fc0c4b4743267cc9f72988586",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/raw-12.tar.gz",
+          "blob": "51a0f99867317e858fc3e775b2ac97d87be72d45",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/reference-map-ids.json.gz",
+          "blob": "5fd0085afd7135486a1b9176566e5793b080f4bb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/research-record.json",
+          "blob": "590ba3112b4138d7bb3d9a0f3ffc77f1be9572e6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/source-manifest.json.gz",
+          "blob": "8ed28a75b3c2fa8297b4aad855774808045398d9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/station-returns.json.gz",
+          "blob": "b2d2f562f7fbcb746eec7f8eaac9a4594398d91b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/verify.py",
+          "blob": "6af875c759db61397be46e72f55a982cf588e3be",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/village-returns.json.gz",
+          "blob": "54f0f8137a6c4751fc6d1c6feacf8063c91c257c",
+          "kind": "evidence"
+        }
+      ],
+      "review": {
+        "actualPublishedScopeVerified": true,
+        "formalAdoptionPreviouslyPublished": true,
+        "actualPublishedMain": "9ced81a3de3aaa6c3eb1ccce93f9e749d2e446e8",
+        "netNew": 0,
+        "taskDelta": 0,
+        "proofPath": "reports/research-handoffs/20261231-closed779-changhua-county-2026-mayor-village-actual-adoption-proof.json",
+        "scope": "591 previously published whole-station village rolls, 2364 candidate votes, 2364 statistics, 591 actual reference map paths. All 1087 actual raw original station table rows, scope mapping and source manifest checks exact. Live data and actual UI independently verified, no legal boundary claim.",
+        "actualPreviouslyAdoptedFields": {
+          "villages": 591,
+          "candidateVotes": 2364,
+          "statistics": 2364,
+          "referenceMapPaths": 591,
+          "originalStations": 1087
+        },
+        "actualExistingFields": 4728,
+        "actualGeneratedRemainingKeysVerified": false,
+        "actualGeneratedRemainingCount": 28,
+        "newFormalAdoption": 0,
+        "releasePending": true
+      },
+      "exclusions": [
+        "No newly introduced votes, statistics, maps or gap shrinkage. 26 village parents with eight fields and 591 unit-code gaps remain; two core geography/boundary tasks retained. No independent-three-source, election-day legal geometry, official codes or cross-year continuity claim. No whole closure/freeze."
+      ],
+      "releasePending": true
+    }
+  ]
+}

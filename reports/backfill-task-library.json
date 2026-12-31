@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "467fa043b55bee7c0d0ee9964d905453e77a5254",
+  "revision": "9db2abb3591b1742aca3863c26d35ffeeb7f9513",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5261,
+  "taskCount": 5256,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3538,
+    "P3": 3533,
     "P4": 733
   },
   "byYear": {
@@ -33,28 +33,28 @@
     "2009": 30,
     "2010": 89,
     "2012": 91,
-    "2014": 183,
+    "2014": 179,
     "2016": 91,
     "2018": 152,
     "2020": 90,
-    "2022": 141,
+    "2022": 140,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1104,
     "provincial-council": 291,
-    "council": 1686,
+    "council": 1685,
     "township": 790,
     "national-assembly": 457,
-    "mayor": 604,
+    "mayor": 600,
     "governor": 89,
     "president": 240
   },
   "byAuditStatus": {
     "conflict": 47,
     "missing": 1021,
-    "unverified": 3953,
+    "unverified": 3948,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -96620,30 +96620,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0fc64ef5ddce0859dc7a9ead",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1534b110459edffb7687c78e",
       "year": 2014,
       "office": "mayor",
@@ -96890,30 +96866,6 @@
       "electorate": "",
       "level": "county",
       "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "47ea6b68969a4b6373937e40",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
       "district": "",
       "recordId": "",
       "name": "",
@@ -97478,30 +97430,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "8ce011ba5956910f8f6ff7ac",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "8e8dd17360b6d21ea690e8f7",
       "year": 2014,
       "office": "mayor",
@@ -97992,30 +97920,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ec0cf13fd64d0892080e54ee",
-      "year": 2014,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -107496,30 +107400,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "11e299deb759e362ea1dc9ae",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
