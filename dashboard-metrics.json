@@ -388,8 +388,8 @@
       "beijingDate": "2026-12-30",
       "sourceMain": "cb326187a3d8e5139a54054ce9932698bb570d95",
       "feed": "74d0641f4cb68b610906a71d67213c98bd8c39bc",
-      "asOf": "2026-12-30T15:19:12.374Z",
-      "openPR": 69,
+      "asOf": "2026-12-30T16:00:00.000Z",
+      "openPR": 70,
       "publishedVerifiedAt": "2026-12-30T15:15:57Z",
       "independentVerifiedAt": "2026-12-30T15:18:17Z",
       "verifyLiveRun": 52778156971,
@@ -447,6 +447,17 @@
           "combinedReferenceUnit"
         ],
         "meaning": "Whole reporting unit reference associations, not individual villages or resolved village unit-field gaps; no vote allocation or legal boundary inference."
+      },
+      "sourceSnapshotAt": "2026-12-30T15:19:12.374Z",
+      "cutoffAt": "2026-12-30T16:00:00.000Z",
+      "cutoffEvidence": "Exact calendar-day cutoff. At S #1442 actual deployed and independently verified before S; no next deployment until 12/30 00:40:47Z. At T #1457 was fully accepted; #1458 created 12/30 15:28:12Z and only merged/closed 12/31 03:02:51Z, after T. Authenticated current 69 open tuples all unchanged since T; sole closed-after-T PR created before T is #1458, so actual open70 at T. No fabricated current snapshot or historical PR head timestamp.",
+      "pendingRelease": 1458,
+      "receipts": {
+        "total": 425,
+        "validDependencyPins": 258,
+        "staleDependencyPins": 167,
+        "validClosureApprovedAll": 5,
+        "ledgerBlob": "cab056c879f75af54f26cdb3dc647f5d039109e4"
       }
     }
   ],
@@ -3727,5 +3738,103 @@
       "combinedReferenceUnit"
     ],
     "meaning": "Whole reporting unit reference associations, not individual villages or resolved village unit-field gaps; no vote allocation or legal boundary inference."
+  },
+  "lastDaily24h": {
+    "windowStart": "2026-12-29T16:00:00.000Z",
+    "windowEnd": "2026-12-30T16:00:00.000Z",
+    "windowMs": 86400000,
+    "beijingDay": "2026-12-30",
+    "capturedRetrospectivelyAt": "2026-12-31T03:03:39.106Z",
+    "sourceMain": "cb326187a3d8e5139a54054ce9932698bb570d95",
+    "sourceFeed": "74d0641f4cb68b610906a71d67213c98bd8c39bc",
+    "sourceSnapshotAt": "2026-12-30T15:19:12.374Z",
+    "openPR": 70,
+    "openPRResearch": 61,
+    "pendingRelease": 1458,
+    "baseline": {
+      "sourceMain": "1b82868ccdce318b17f589b9871136b90220c200",
+      "sourceFeed": "bcda0d0ba8fc8fe2a5e4ec3a67ab6d20fa638cb9",
+      "asOf": "2026-12-29T16:00:00.000Z",
+      "openPR": 69,
+      "coreCount": 5371,
+      "villageUnitGaps": 449201,
+      "ledger": {
+        "total": 408,
+        "validDependencyPins": 245,
+        "staleDependencyPins": 163,
+        "validClosureApprovedAll": 5,
+        "ledgerBlob": "719294618e3bf76ea39efe220b45c0e81f27dad4"
+      },
+      "pagesRun": 52557453824,
+      "verifyLiveRun": 52557455949,
+      "effectiveFrom": "2026-12-29T15:56:48Z",
+      "effectiveUntil": "2026-12-30T00:40:47Z"
+    },
+    "current": {
+      "coreCount": 5292,
+      "villageUnitGaps": 448522,
+      "ledger": {
+        "total": 425,
+        "validDependencyPins": 258,
+        "staleDependencyPins": 167,
+        "validClosureApprovedAll": 5,
+        "ledgerBlob": "cab056c879f75af54f26cdb3dc647f5d039109e4"
+      },
+      "pagesRun": 52778153810,
+      "verifyLiveRun": 52778156971,
+      "independentVerifiedAt": "2026-12-30T15:18:17Z"
+    },
+    "deltaOpen": 1,
+    "deltaRegularCore": -79,
+    "taskDelta": {
+      "core": {
+        "removed": 80,
+        "added": 1,
+        "net": -79,
+        "removedByField": {
+          "source_verification": 65,
+          "incumbent_at_election": 11,
+          "gender": 1,
+          "independent_roster": 3
+        },
+        "addedByField": {
+          "gender": 1
+        },
+        "unchangedKeysWithMetadataChanges": 1
+      },
+      "village": {
+        "removed": 685,
+        "added": 6,
+        "net": -679,
+        "removedByField": {
+          "reference_geometry_match": 685
+        },
+        "addedByField": {
+          "official_village_code": 2,
+          "unsplit_combined_source_unit": 2,
+          "historical_geometry": 2
+        }
+      }
+    },
+    "combinedReferenceDelta": {
+      "before": 1632,
+      "after": 1633,
+      "net": 1
+    },
+    "receiptDelta": {
+      "addedDistinctScopes": 17,
+      "removedDistinctScopes": 0,
+      "pinValidDelta": 13,
+      "pinStaleDelta": 4,
+      "closureApprovedDelta": 0
+    },
+    "otherQueueChanges": {
+      "byElectionCore": 0,
+      "byElectionVillage": 0,
+      "aux1994Township": 0,
+      "regularVillageTasks": 0,
+      "discovery": 0
+    },
+    "evidence": "Exact calendar-day cutoff. At S #1442 actual deployed and independently verified before S; no next deployment until 12/30 00:40:47Z. At T #1457 was fully accepted; #1458 created 12/30 15:28:12Z and only merged/closed 12/31 03:02:51Z, after T. Authenticated current 69 open tuples all unchanged since T; sole closed-after-T PR created before T is #1458, so actual open70 at T. No fabricated current snapshot or historical PR head timestamp."
   }
 }
