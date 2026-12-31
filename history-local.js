@@ -184,6 +184,91 @@
   if(changed!==expected)fail();
   return {...archive,districts:archive.districts.map(d=>changes.get(d)??d)};
  }
+ function applyTainanCounty1994Roll(archive){
+  const names=["周清文","吳木桐","楊清田","鄭鴻權","楊來勇","謝錦川","康嘉成","陳永昌","劉桂妙","鐘和邦","梁揚善","黃來鑑","洪德明","梁水上","謝清受","李登財","沈明賢","王國雄","李育全","黃耀湖","鄭仁義","林水吉","陳沛然","連清泰","王榮志","周五六","黃振隆","施清標","鐘明憲","廖昭猛","何麗華","岩順天","鄭碧琴","程雅雲","侯澄財","葉阿坤","陳謝麗珍","黃張阿利","陳寶珍","黃炎禎","何慶忠","楊金月","何謝秀好","林進旺","蔡登瀛","陳進財","方榮岳","林慶鎮","郭瑞南"],successors=new Set(["連清泰","周五六","陳慶泰","劉桂妙","何麗華","蔡登瀛","吳金松","龔吉本","張世賢","鄭鴻權","吳逢麟","賴美惠","陳沛然","楊麗玉","沈進忠","姜金堂","岩順天","黃其福","方隆盛","陳寶珍","黃振隆","余榮和","黃張阿利","謝銀行","楊清田","吳耀進","徐茂喬","林文定","楊登山","王文東","李全富","林丁燦","吳武勝","劉平和","洪德昆","陳特清","陳進財","吳吉雄","黃清沛","郭添寶","洪雪珠","林慶鎮","汪永福","鄭仁義","謝錦川","王敏星","施重男","陳富強","郭瑞南","陳秋萍"]);
+  const result=apply1994TermExclusions(archive,{
+   county:'臺南縣',count:10,seats:50,votes:556192,total:97,size:49,returning:26,expected:62,names,
+   evidence:{"source_url":"https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-12-01/009c-12-01-0933.jpg","source_sha256":"c78a74b2be0d55035e9cb2df635f2d4addda995bdb8d036d0078fb5b22741adf","secondary_source":"https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-12-08/009c-12-08-1014.jpg","secondary_source_sha256":"c7ef0d28e09f3454b2083dd490b1e2fc9499b25492d4cdc720bdd97635185761","source_report":"sources/history-expansion/research/1994-tainan-county-full-roll/evidence.json","method":"full_term_roster_and_late_attendance","confidence":"inferred_from_official_election_records","source_locator":"原台南县议会第十二届第891页49席名册及任末第956–959页出缺席表，排除近名后推定非现任"},
+   targets:[
+    [1,"regional",1,"潘輝全",5182,"民主進步黨","男",false],
+    [1,"regional",2,"沈春輝",4341,"民主進步黨","男",false],
+    [1,"regional",3,"陳建興",2693,"民主進步黨","男",false],
+    [1,"regional",5,"吳金松",5826,"無黨籍","男",true],
+    [1,"regional",8,"徐國書",660,"中國國民黨","男",false],
+    [1,"regional",11,"陳素玉",171,"無黨籍","女",false],
+    [1,"regional",12,"王献彰",4539,"民主進步黨","男",false],
+    [1,"regional",13,"陳慶泰",8422,"無黨籍","男",true],
+    [2,"regional",2,"王錦鐘",698,"無黨籍","男",false],
+    [2,"regional",4,"洪榮川",6473,"民主進步黨","男",false],
+    [2,"regional",7,"吳逢麟",6994,"無黨籍","男",true],
+    [2,"regional",8,"謝曄壽",317,"無黨籍","男",false],
+    [2,"regional",9,"龔吉本",10772,"無黨籍","男",true],
+    [3,"regional",2,"陳金興",4681,"民主進步黨","男",false],
+    [3,"regional",3,"林金生",2709,"民主進步黨","男",false],
+    [3,"regional",6,"方美州",152,"無黨籍","男",false],
+    [3,"regional",8,"胡貴鳳",4964,"無黨籍","女",false],
+    [3,"regional",9,"姜金堂",7595,"無黨籍","男",true],
+    [3,"regional",10,"黃其福",6120,"中國國民黨","男",true],
+    [3,"regional",11,"陳錄星",5567,"中國國民黨","男",false],
+    [3,"regional",12,"沈進忠",7674,"無黨籍","男",true],
+    [4,"regional",2,"黃金生",7037,"中國國民黨","男",false],
+    [4,"regional",4,"謝永宗",6569,"中國國民黨","男",false],
+    [4,"regional",5,"陳清勇",3035,"民主進步黨","男",false],
+    [4,"regional",6,"方隆盛",9019,"民主進步黨","男",true],
+    [4,"regional",8,"陳慧玲",3315,"無黨籍","女",false],
+    [4,"regional",9,"余榮和",7884,"無黨籍","男",true],
+    [5,"regional",2,"徐佳泰",7287,"中國國民黨","男",false],
+    [5,"regional",3,"吳耀進",7783,"無黨籍","男",true],
+    [5,"regional",4,"謝銀行",9997,"中國國民黨","男",true],
+    [5,"regional",5,"陳金華",5325,"民主進步黨","男",false],
+    [6,"regional",1,"楊登山",6728,"無黨籍","男",true],
+    [6,"regional",2,"林文定",6782,"民主進步黨","男",true],
+    [6,"regional",4,"徐茂喬",9748,"中國國民黨","男",true],
+    [6,"regional",5,"楊世名",5411,"無黨籍","男",false],
+    [7,"regional",1,"蔡清章",151,"工黨","男",false],
+    [7,"regional",2,"李全富",7313,"中國國民黨","男",true],
+    [7,"regional",3,"侯水盛",4814,"民主進步黨","男",false],
+    [7,"regional",6,"王文東",12037,"中國國民黨","男",true],
+    [7,"regional",7,"林丁燦",5185,"無黨籍","男",true],
+    [8,"regional",1,"陳金城",6000,"中國國民黨","男",false],
+    [8,"regional",2,"吳武勝",9129,"無黨籍","男",true],
+    [9,"regional",1,"黃太平",3989,"民主進步黨","男",false],
+    [9,"regional",2,"黃國照",2302,"民主進步黨","男",false],
+    [9,"regional",3,"黃清沛",5083,"中國國民黨","男",true],
+    [9,"regional",4,"劉平和",9952,"無黨籍","男",true],
+    [9,"regional",6,"郭添寶",4941,"民主進步黨","男",true],
+    [9,"regional",7,"張主明",4380,"無黨籍","男",false],
+    [9,"regional",8,"李來基",2122,"無黨籍","男",false],
+    [9,"regional",9,"洪雪珠",4709,"中國國民黨","女",true],
+    [9,"regional",12,"林献隆",2299,"無黨籍","男",false],
+    [9,"regional",13,"朱克陸",2263,"新黨","男",false],
+    [9,"regional",15,"林岡欽",3936,"無黨籍","男",false],
+    [9,"regional",18,"吳吉雄",5158,"中國國民黨","男",true],
+    [9,"regional",19,"林任猛",3205,"民主進步黨","男",false],
+    [10,"regional",6,"陳來助",2833,"民主進步黨","男",false],
+    [10,"regional",7,"汪永福",8675,"無黨籍","男",true],
+    [10,"regional",9,"楊明星",5217,"民主進步黨","男",false],
+    [10,"regional",11,"李秀金",2162,"無黨籍","女",false],
+    [10,"regional",12,"曹越英",1487,"中國國民黨","女",false],
+    [10,"regional",13,"陳富強",6876,"中國國民黨","男",true],
+    [10,"regional",15,"林正雄",2391,"無黨籍","男",false]
+   ]
+  });
+  const ds=result.districts.filter(d=>d.county==='臺南縣'),d=ds.find(d=>d.number===1&&d.electorate==='regional');
+  const all=ds.flatMap(x=>x.candidates),winners=all.filter(v=>v[5]).map(v=>v[1]);
+  if(!d||d.seats!==6||d.scope!=='新營市、鹽水鎮、柳營鄉'||names[44]!=='蔡登瀛'||
+     JSON.stringify(d.candidates.find(v=>v[0]===7))!==JSON.stringify([7,'蔡登贏',5968,'中國國民黨','男',true])||
+     Object.hasOwn(d.incumbent_sources,7)||Object.hasOwn(d.name_sources||{},7)||
+     successors.size!==50||!successors.has('蔡登瀛')||all.some(v=>v[1]==='蔡登瀛')||
+     winners.filter(n=>!successors.has(n)).join(',')!=='蔡登贏'||
+     ds.some(x=>x.candidates.some(v=>names.includes(v[1])&&x.incumbent_sources?.[v[0]]?.value!==true)))
+    throw Error('1994原台南县第一选区姓名异文对账失败');
+  const incumbent={"source_url":"https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-12-08/009c-12-08-1017.jpg","source_sha256":"1e74f6b473cf16495d09648d845a60037ebf3256288f4f201579787174b50243","secondary_source":"https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-13-01/009c-13-01-0020.jpg","secondary_source_sha256":"7897856dc9088c2899c16f757daae4623b00f820040b032f588d82814eb46ee1","source_report":"sources/history-expansion/research/1994-tainan-county-full-roll/evidence.json","source_locator":"第十二届第45席蔡登瀛，1994年1月12日、17日出席；第十三届议员简介扫描20左栏同名，六席唯一异文，与1998年同选区现任记录相符。","method":"dated_attendance_and_successor_profile","confidence":"inferred_from_official_election_records","election_date":"1994-01-29","original_name":"蔡登贏","roster_name":"蔡登瀛","ballot_number":7,"votes":5968,"value":true};
+  const identity={source_url:incumbent.secondary_source,source_sha256:incumbent.secondary_source_sha256,
+   source_report:incumbent.source_report,original_name:'蔡登贏',display_name:'蔡登瀛',source_locator:incumbent.source_locator};
+  const corrected={...d,incumbent_sources:{...d.incumbent_sources,7:incumbent},name_sources:{...d.name_sources,7:identity}};
+  return {...result,districts:result.districts.map(x=>x===d?corrected:x)};
+ }
  function applyYunlin1994FullRoll(archive){
   return apply1994TermExclusions(archive,{
    county:'雲林縣',count:6,seats:43,votes:382150,total:77,size:43,returning:33,expected:39,
@@ -479,7 +564,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyYunlin1994TermReview(applyPenghu1994CouncilTerm(archive)))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCounty1994Roll(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyYunlin1994TermReview(applyPenghu1994CouncilTerm(archive))))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -511,7 +596,8 @@
     ...Object.fromEntries(['issued_not_cast','issued_ballots','unused_ballots','ballot_accounting_source_url','ballot_accounting_source_locator'].filter(k=>item[k]!=null).map(k=>[k,item[k]]))
    });
    for(const [ballot,originalName,votes,originalParty,gender,elected] of item.candidates){
-    const number=String(ballot),name=originalName.split('乾').map(normalize).join('乾');
+    const number=String(ballot),display=item.name_sources?.[number]?.display_name??originalName;
+    const name=display.split('乾').map(normalize).join('乾');
     const party=normalize(originalParty)||'政党资料缺失';
     const incumbentSource=item.incumbent_sources?.[number],incumbent=typeof incumbentSource?.value==='boolean'?incumbentSource.value:null;
     candidacies.push({
@@ -1537,7 +1623,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={applyYunlin1994TermReview,applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={applyTainanCounty1994Roll,applyYunlin1994TermReview,applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
