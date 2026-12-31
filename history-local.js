@@ -184,6 +184,54 @@
   if(changed!==expected)fail();
   return {...archive,districts:archive.districts.map(d=>changes.get(d)??d)};
  }
+ function applyYunlin1994FullRoll(archive){
+  return apply1994TermExclusions(archive,{
+   county:'雲林縣',count:6,seats:43,votes:382150,total:77,size:43,returning:33,expected:39,
+   names:["張榮味","陳國益","林錫華","林澄華","林振財","劉奇訓","劉淑卿","侯惠仙","張春連","王清貴","李壽全","丁金水","王麗萍","楊國寬","許水車","吳博忠","鍾任湶","陳憲中","蘇洪雪","林中西","陳清秀","王老榮","林文鴻","李日貴","曾誌文","林再添","謝俊煌","鍾淑娟","陳國松","黃良行","許清鎌","洪森陵","呂寶猜","蔡玉霜","丁深河","陳秀月","許石井","林慧如","林明義","黃淑媛","曾永裕","李俊昌","許振明"],
+   evidence:{"source_url":"https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg","source_sha256":"e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5","secondary_source":"https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg","secondary_source_sha256":"d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6","method":"full_term_roster_and_late_seating_chart","source_report":"sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json","source_locator":"云林县第十二届第一次临时会第6页43人名册、第八次定期会第31页座位表，整届交叉比对，排除近名后推定非现任"},
+   targets:[
+    [1,"regional",2,"江春生",6005,"中國國民黨","男",true],
+    [1,"regional",3,"鄭朝正",2950,"民主進步黨","男",false],
+    [1,"regional",4,"林健雄",5954,"中國國民黨","男",true],
+    [1,"regional",9,"張三龍",5140,"無黨籍","男",false],
+    [1,"regional",10,"陳慶興",5849,"無黨籍","男",true],
+    [1,"regional",12,"吳啓成",6127,"無黨籍","男",true],
+    [2,"regional",2,"陳文山",1486,"無黨籍","男",false],
+    [2,"regional",3,"林秀霞",5628,"中國國民黨","",false],
+    [2,"regional",7,"林順正",1697,"民主進步黨","男",false],
+    [2,"regional",8,"王秋杭",583,"中國國民黨","",false],
+    [2,"regional",9,"張金坤",6843,"無黨籍","男",true],
+    [2,"regional",11,"廖文皓",6235,"中國國民黨","男",true],
+    [2,"regional",12,"黃清水",899,"民主進步黨","",false],
+    [2,"regional",13,"張義雄",3435,"無黨籍","",false],
+    [3,"regional",3,"陳振輝",6694,"無黨籍","男",true],
+    [3,"regional",5,"楊高權",4313,"中國國民黨","",false],
+    [3,"regional",7,"蔡桓生",394,"工黨","男",false],
+    [3,"regional",8,"陳克盛",82,"中國國民黨","男",false],
+    [3,"regional",9,"曾文武",72,"無黨籍","",false],
+    [3,"regional",11,"周榮源",6604,"中國國民黨","男",true],
+    [3,"regional",12,"吳明選",4387,"中國國民黨","男",false],
+    [3,"regional",13,"黃水印",2385,"民主進步黨","",false],
+    [3,"regional",14,"張覆龍",4375,"中國國民黨","",false],
+    [3,"regional",15,"唐惠琴",1317,"無黨籍","",false],
+    [4,"regional",2,"吳順豐",3950,"民主進步黨","男",false],
+    [4,"regional",8,"陳明峰",406,"無黨籍","",false],
+    [4,"regional",9,"邱鴻泳",2031,"民主進步黨","",false],
+    [4,"regional",10,"蔡德福",7311,"無黨籍","男",true],
+    [5,"regional",3,"許留賓",2790,"無黨籍","男",false],
+    [5,"regional",8,"許有朋",348,"無黨籍","",false],
+    [5,"regional",9,"林樹山",4781,"民主進步黨","男",false],
+    [5,"regional",10,"張素蘭",5535,"中國國民黨","女",false],
+    [5,"regional",11,"林萬象",233,"無黨籍","",false],
+    [5,"regional",12,"蘇金志",8203,"中國國民黨","男",true],
+    [6,"regional",1,"林錦山",679,"無黨籍","",false],
+    [6,"regional",3,"洪崑龍",7327,"中國國民黨","男",true],
+    [6,"regional",6,"李芳英",4760,"中國國民黨","",false],
+    [6,"regional",7,"吳義道",7309,"無黨籍","男",true],
+    [6,"regional",10,"徐忠徹",6449,"無黨籍","男",true]
+   ]
+  });
+ }
  function applyHualien1994FullRoll(archive){
   return apply1994TermExclusions(archive,{
    county:'花蓮縣',count:10,seats:33,votes:148031,total:84,size:33,returning:23,expected:55,
@@ -295,6 +343,21 @@
     [6,"regional",6,"歐炳長",1411,"","男",false]
    ]
   });
+ }
+ function applyYunlin1994TermReview(archive){
+  const next=applyYunlin1994FullRoll(archive);
+  const d=next.districts.find(d=>d.county==='雲林縣'&&d.electorate==='regional'&&d.number===2);
+  const old=d.incumbent_sources[4],ballot=d.candidates.find(c=>c[0]===4);
+  if(JSON.stringify(ballot)!==JSON.stringify([4,'鍾俊興',6418,'中國國民黨','男',true])||
+     old?.value!==true||old.original_name!=='鍾俊興'||old.votes!==6418||
+     old.method!=='official_bulletin_previous_term_variant_name'||!old.source_locator.includes('第12、14、15')||
+     old.source_url!=="https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/17%E9%9B%B2%E6%9E%97%E7%B8%A3/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E8%AD%B0%E5%93%A1.pdf")throw Error('1994云林第二区钟俊兴公报校对失败');
+  const correction={value:false,original_name:'鍾俊興',roster_name:'鐘俊興',election_date:'1994-01-29',
+   ballot_number:4,votes:6418,source_url:old.source_url,source_report:'sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json',
+   source_locator:'2005年云林议员第二选区选举公报第1页5号经历第2条为第十三、十四、十五届。第十二届期初43人名册及届末座位表均无鍾俊興或鐘俊興，原第十二届转录有误。',
+   secondary_source:'https://ylcc.digital.th.gov.tw/application.php?act=getimg&file=019z-12-01/019z-12-01-0012.jpg',secondary_source_sha256:'e22923d6dd2a5176358f83563db0954e63451fbf7c3757dc0085eb4c9b8107d5',
+   method:'corrected_bulletin_and_complete_term_roll',confidence:'inferred_from_official_election_records'};
+  return {...next,districts:next.districts.map(x=>x===d?{...x,incumbent_sources:{...x.incumbent_sources,4:correction}}:x)};
  }
  function apply1994TaoyuanPingtungTerms(archive){
   const decisions=[["opening",1,"regional",1,"王黃秀雲",1357,"中國國民黨","女",false],["opening",1,"regional",2,"許睿致",2038,"民主進步黨","男",false],["opening",1,"regional",4,"郭健章",5118,"無黨籍","男",false],["opening",1,"regional",5,"邱創勳",1261,"無黨籍","男",false],["opening",1,"regional",6,"余惠南",1096,"無黨籍","男",false],["opening",1,"regional",7,"林瑞明",1817,"民主進步黨","男",false],["opening",1,"regional",8,"段建台",236,"中國國民黨","男",false],["opening",1,"regional",10,"王榮宏",242,"無黨籍","男",false],["opening",1,"regional",11,"卓德樹",7272,"無黨籍","男",true],["opening",1,"regional",13,"楊添丁",5271,"民主進步黨","男",false],["opening",1,"regional",14,"鍾德財",2211,"無黨籍","男",false],["opening",1,"regional",20,"許振澐",7181,"中國國民黨","男",true],["opening",1,"regional",21,"江新田",727,"無黨籍","男",false],["opening",1,"regional",22,"蕭豐湧",5829,"中國國民黨","男",true],["opening",1,"regional",24,"郭雲輝",2644,"中國國民黨","男",false],["opening",1,"regional",26,"熊有成",2451,"無黨籍","男",false],["opening",2,"regional",1,"黃長材",3261,"中國國民黨","男",false],["opening",2,"regional",3,"簡煌賓",449,"無黨籍","男",false],["opening",2,"regional",5,"龍應達",4127,"中國國民黨","男",false],["opening",2,"regional",6,"呂傳輝",1142,"無黨籍","男",false],["opening",2,"regional",8,"李春融",5259,"中國國民黨","男",true],["opening",2,"regional",9,"牛廉",3077,"新黨","男",false],["opening",2,"regional",10,"曾能芳",5321,"中國國民黨","男",true],["opening",3,"regional",1,"黃光月",4766,"中國國民黨","男",false],["opening",3,"regional",2,"鄭銀福",3148,"中國國民黨","男",false],["opening",3,"regional",3,"唐鴻鑑",628,"中國國民黨","男",false],["opening",3,"regional",6,"陳銘綑",1376,"中國國民黨","男",false],["opening",3,"regional",8,"呂芳義",7015,"中國國民黨","男",true],["opening",3,"regional",9,"張啟雄",1702,"民主進步黨","男",false],["opening",3,"regional",10,"蔡達謀",881,"中國國民黨","男",false],["opening",3,"regional",12,"朱英濠",2599,"新黨","男",false],["opening",3,"regional",14,"王國棟",2314,"中國國民黨","男",false],["opening",4,"regional",1,"陳邱素月",6522,"無黨籍","女",false],["opening",4,"regional",2,"林清松",8214,"中國國民黨","男",true],["opening",4,"regional",5,"許文來",6730,"中國國民黨","男",false],["opening",4,"regional",7,"林晉祿",7499,"民主進步黨","男",true],["opening",5,"regional",2,"呂芳鎮",7364,"中國國民黨","男",true],["opening",5,"regional",4,"周吉村",5583,"民主進步黨","男",false],["opening",6,"regional",1,"陳秀嬌",6631,"中國國民黨","女",true],["opening",6,"regional",2,"洪奕巔",6424,"中國國民黨","男",true],["opening",6,"regional",3,"鄧文昌",7213,"中國國民黨","男",true],["opening",6,"regional",4,"呂誠誼",6584,"民主進步黨","男",true],["opening",6,"regional",5,"劉邦根",3630,"無黨籍","男",false],["opening",6,"regional",7,"莊永晰",888,"無黨籍","男",false],["opening",6,"regional",8,"陳智慧",306,"無黨籍","女",false],["opening",6,"regional",9,"林玉賢",5386,"中國國民黨","男",false],["opening",6,"regional",12,"黎萬煥",4869,"無黨籍","男",false],["opening",6,"regional",17,"李振國",1659,"新黨","男",false],["opening",6,"regional",18,"徐建實",1549,"中國國民黨","男",false],["opening",6,"regional",19,"許學士",4874,"民主進步黨","男",false],["opening",6,"regional",20,"童永康",2293,"中國國民黨","男",false],["opening",6,"regional",22,"鍾珮珍",3265,"無黨籍","女",false],["opening",6,"regional",23,"高志宏",5329,"中國國民黨","男",false],["opening",6,"regional",24,"蔣中千",3443,"中國國民黨","男",false],["opening",6,"regional",25,"陳秋隆",4940,"中國國民黨","男",false],["opening",7,"regional",1,"沈文生",6275,"中國國民黨","男",true],["opening",7,"regional",3,"莊順興",6961,"中國國民黨","男",true],["opening",7,"regional",4,"葉步來",9010,"中國國民黨","男",true],["opening",7,"regional",5,"黎煥春",360,"無黨籍","男",false],["opening",7,"regional",6,"黃美麗",2632,"新黨","女",false],["opening",7,"regional",7,"周北海",448,"無黨籍","男",false],["opening",7,"regional",8,"林長松",5736,"無黨籍","男",true],["opening",7,"regional",10,"陳美玲",4781,"無黨籍","女",false],["opening",7,"regional",13,"江永豐",4238,"中國國民黨","男",false],["opening",7,"regional",14,"黃雲機",3125,"民主進步黨","男",false],["opening",7,"regional",15,"盧朝財",758,"民主進步黨","男",false],["opening",8,"regional",1,"傅燈箕",5285,"民主進步黨","男",true],["opening",8,"regional",2,"段李瑞淵",3447,"中國國民黨","女",false],["opening",8,"regional",3,"盧立強",1749,"無黨籍","男",false],["opening",8,"regional",4,"姜水浪",4564,"無黨籍","男",false],["opening",8,"regional",5,"劉家聲",2513,"民主進步黨","男",false],["opening",8,"regional",6,"張火鑪",3522,"中國國民黨","男",false],["opening",8,"regional",7,"彭基原",7138,"中國國民黨","男",true],["opening",8,"regional",8,"張馨文",5013,"中國國民黨","女",false],["opening",8,"regional",10,"林羅春",5822,"中國國民黨","男",true],["opening",9,"regional",1,"葉發海",9200,"中國國民黨","男",true],["opening",9,"regional",4,"徐文濱",5545,"民主進步黨","男",false],["opening",10,"regional",1,"黃世奇",7378,"無黨籍","男",false],["opening",10,"regional",2,"洪坤地",8780,"中國國民黨","男",true],["opening",10,"regional",4,"彭勝銘",10802,"中國國民黨","男",true],["opening",10,"regional",5,"張永輝",10098,"中國國民黨","男",true],["opening",10,"regional",6,"梁新武",5849,"民主進步黨","男",false],["opening",11,"plains",1,"林明德",582,"中國國民黨","男",true],["opening",11,"plains",2,"林勇義",443,"中國國民黨","男",false],["opening",11,"plains",3,"吳金一",526,"中國國民黨","男",false],["opening",11,"plains",5,"林致百",571,"無黨籍","男",false],["opening",11,"plains",6,"吳光雄",276,"無黨籍","男",false],["opening",12,"mountain",2,"高春生",1297,"中國國民黨","男",false],["opening",12,"mountain",4,"黃文吉",119,"中國國民黨","男",false],["dong",6,"regional",3,"董啟智",4152,"中國國民黨","男",true],["hsu",9,"mountain",2,"許阿桃",1832,"中國國民黨","女",true]];
@@ -416,7 +479,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyPenghu1994CouncilTerm(archive))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilGenderEvidence(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(applyYunlin1994LiaoEvidence(apply1994TaoyuanPingtungTerms(applyKeelung1994TermRoll(applyKeelung1994NonincumbentEvidence(applyTainanCity1994FullRoll(applyHualien1994FullRoll(applyYunlin1994TermReview(applyPenghu1994CouncilTerm(archive)))))))))))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1474,7 +1537,7 @@
   if(Number(year)!==1993||county!=='连江县')return null;
   return {path:'assets/historical-election-returns/1993-lienchiang-mayor.json',count:7,label:'下载连江县逐所票表（JSON）'};
  }
- const api={applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
+ const api={applyYunlin1994TermReview,applyTainanCity1994FullRoll,applyHualien1994FullRoll,apply1994TaoyuanPingtungTerms,applyKeelung1994TermRoll,applyPenghu1994CouncilTerm,enrich1998KinmenTownshipIncumbency,validateTainan1994FourBiographies,regularPrecinctDownload,applyYunlin1994LiaoEvidence,applyKeelung1994NonincumbentEvidence,applyLienchiang1994CouncilGenderEvidence,applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

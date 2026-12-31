@@ -99,3 +99,45 @@ test('Tainan 1994: keep 黃文隆 unresolved and 謝艷德 elected, no change in
  assert.equal(official.length,22);
  for(const c of official)assert.ok(city.openingNames.includes(c.candidate_name_official));
 });
+const yun=require('../sources/history-expansion/research/1994-yunlin-complete-term-replay/evidence.json');
+test('Yunlin: 43 opening seats, 41 late seats, 39 exclusions and one independently corrected term',async()=>{
+ const csv=await fs.readFile(path.join(__dirname,'..',yun.opening),'utf8');
+ assert.deepEqual(csv.trim().split(/\r?\n/).slice(1).map(l=>l.split(',')[4]),yun.openingNames);
+ assert.equal(new Set(yun.openingNames).size,43);
+ assert.equal(new Set(yun.lateNames).size,41);
+ assert.deepEqual(yun.openingNames.filter(n=>!yun.lateNames.includes(n)),['洪森陵','林明義']);
+ assert.equal(new Set(yun.decisions.map(x=>x.taskId)).size,39);
+ const a=await baseline(),next=L.applyYunlin1994TermReview(a),fix=yun.correction;
+ assert.deepEqual(a,await baseline());
+ for(const x of [...yun.decisions,fix]){
+  const d=next.districts.find(d=>d.county==='雲林縣'&&d.number===x.district);
+  const [no,name]=x.candidate;
+  assert.deepEqual(d.candidates.find(v=>v[0]===no),x.candidate);
+  assert.equal(yun.openingNames.includes(name),false);
+  assert.equal(d.incumbent_sources[no].value,false);
+  if(x===fix){
+   assert.equal(no,4);
+   assert.equal(yun.openingNames.includes('鐘俊興'),false);
+   assert.match(d.incumbent_sources[no].source_locator,/第十三、十四、十五届/);
+   assert.equal(d.incumbent_sources[no].source_url,fix.bulletin.url);
+   assert.equal(d.incumbent_sources[no].secondary_source_sha256,yun.sources[0].sha256);
+   d.incumbent_sources[no]=fix.priorSource;
+  }else delete d.incumbent_sources[no];
+ }
+ assert.deepEqual(next,a);
+ a.districts.find(d=>d.county==='雲林縣'&&d.number===2).incumbent_sources[4].value=false;
+ assert.throws(()=>L.applyYunlin1994TermReview(a),/云林/);
+});
+test('Yunlin: preserve 77 candidates, 382150 votes and 33 previously documented returnees',async()=>{
+ const s=await L.loadCycle(1994,'council',fetcher),rows=s.rows.filter(r=>r.type==='council'&&r.county==='云林县');
+ assert.deepEqual([true,false,null].map(v=>rows.filter(r=>r.incumbent===v).length),[33,44,0]);
+ assert.equal(rows.reduce((n,r)=>n+r.votes,0),382150);
+ for(const x of [...yun.decisions,yun.correction]){
+  const c=s.candidacies.find(c=>c.candidacy_id===x.recordId);
+  assert.equal(c.candidate_name_official,x.candidate[1]);
+  assert.equal(c.votes,x.candidate[2]);
+  assert.equal(c.incumbent_at_election,false);
+ }
+ for(const c of s.candidacies.filter(c=>c.candidacy_id.startsWith('1994-council-counties:云林县:')))
+  assert.equal(c.incumbent_at_election,yun.openingNames.includes(c.candidate_name_official));
+});
