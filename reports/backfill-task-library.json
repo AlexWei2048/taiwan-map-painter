@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "413fb82e552817890873e4ee6e69f640887c41b2",
+  "revision": "02aa6d9ca258f2b64b4efa909476803302aac437",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4930,
+  "taskCount": 4924,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3471,
+    "P3": 3465,
     "P4": 469
   },
   "byYear": {
@@ -33,18 +33,18 @@
     "2009": 30,
     "2010": 89,
     "2012": 91,
-    "2014": 160,
+    "2014": 158,
     "2016": 91,
     "2018": 152,
     "2020": 87,
-    "2022": 139,
+    "2022": 135,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1101,
     "provincial-council": 252,
-    "council": 1420,
+    "council": 1414,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 757,
-    "unverified": 3887,
+    "unverified": 3881,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -94484,30 +94484,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3c0dbf2d6119a0651d112e48",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "44a1ff5381132fb0c79dde3a",
       "year": 2014,
       "office": "council",
@@ -95358,30 +95334,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dc70e1fc7548dd2100b6ddcf",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -106388,30 +106340,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "60d6d3e4d74c41846e282fc5",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "6d2eaee4fe6bbc6e8747b29d",
       "year": 2022,
       "office": "council",
@@ -106652,30 +106580,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9346869140003efa7a8de2e1",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "950df1da4166bd7bd2053bed",
       "year": 2022,
       "office": "council",
@@ -106844,30 +106748,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b8535b768abda183f286b6c8",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bade462bcd60108f073c67cb",
       "year": 2022,
       "office": "council",
@@ -106926,30 +106806,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c28499e888af5d6d44dbd58e",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
