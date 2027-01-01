@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473",
+  "reviewRevision": "20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473-official-alias-strict-replay",
   "release": "release/20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473",
   "base": "74966aad4c24db009a90692112be424f7e81eb2f",
   "acceptedCandidates": [
     "a49112dc9537de5033c96ef0686563801a4b3c30",
     "f03738e36c34a90fcb34acd005adf513fa701782",
-    "d7ff418c31e0575b0930bd8f53f2ca49f58f8c8a"
+    "d7ff418c31e0575b0930bd8f53f2ca49f58f8c8a",
+    "d335458c05f12b9b81061067d2e47bc0e469a013"
   ],
   "remaining": [
     "2026新北市市长与区域议员各1035官方村里代码，4+4待核保留；台南市平地417、山地423官方村里代码，8待核保留；合计2910字段、128父项，原始票/统计/既有地图/合并组不动。",
     "2005旧高雄县县长与区域议员各71严格参考关联，原340→411各票种，原21定位→3，36定位升级、106新渲染；保持旧74的原始严格链及原民议员旧地图，不称当届法律边界。",
     "2022南投县议员唯一source_verification=e177e9fc9e8a8c2d2cfc0dd9，原票、四统计、其他字段保持。",
-    "生成后逐键核四库及既有台账，另加入已独立线上验收的#792与#793狭义回执（不重复计票、地图、缺口或整PR结案），仅合规正式保护、Pages及线上冷访后计上线。"
+    "生成后逐键核四库及既有台账，另加入已独立线上验收的#792与#793狭义回执（不重复计票、地图、缺口或整PR结案），仅合规正式保护、Pages及线上冷访后计上线。",
+    "额外严格复验原 reviewed alias 12旧null实例：真实旧shard Git blob完整回放，保留原4负例；新北4个官方码仅明确瑞芳濓新／濓洞两票种，独立证据和8负例，余8仍null。不改生产文件或正式字段，重跑标准生成。"
   ]
 }
