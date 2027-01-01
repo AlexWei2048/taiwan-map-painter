@@ -136,6 +136,7 @@ const move862='sources/history-expansion/research/2026-kaohsiung-indigenous-nove
 const tail862=' 同德里依据11月全里辖所修正及最终选举人数、当届原票完整两所核对；1205原列真零，1211安生不移票；原档保留，父层不增。';
 const hash862=(f)=>createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',f))).digest('hex');
 function prior862(s){
+ const priorCodes=require('../history-village-core.js').kaohsiung2026OfficialCodesPrior(s);if(priorCodes)s=priorCodes;
  const acceptance={...s.acceptance},rows={...s.councilWorkbook2026.rows},verification={...s.verification};
  delete acceptance.mountain862Extension;delete rows[id862];
  assert.ok(verification.decision.endsWith(tail862));verification.decision=verification.decision.slice(0,-tail862.length);
@@ -143,6 +144,7 @@ function prior862(s){
  delete base.mountain862Reference;return base;
 }
 function check862(read,s,parent){
+ const priorCodes=require('../history-village-core.js').kaohsiung2026OfficialCodesPrior(s);if(priorCodes)s=priorCodes;
  let checks=0;const eq=(x,y)=>{same(x,y);checks++},ok=x=>{assert.ok(x);checks++};
  eq([s.year,s.electionDate,s.nature,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],[2026,'2026-11-28','regular','council','mountain','64000',false,'kh803_mountain_disjoint_from_original_reporting']);
  eq(hash862(proof862),'be0df7d7a8ed046a2472784dbd401711e54be3cc9f190e6920af38d92150cdb7');
@@ -188,6 +190,7 @@ function check862(read,s,parent){
  return {base,checks};
 }
 function audit161(read,s,parent){const n=require('./council-reporting-kaohsiung-mountain-161-exact.cjs').check(read,s,parent),old=auditOld(read,n.base,parent);return {...old,checks:old.checks+n.checks,newGroups:787,archiveOnlyGroups:27,mountain161ExtensionGroups:161};}
-function audit(read,s,parent){if(s.mountain862Reference||s.acceptance?.mountain862Extension||s.units.some(x=>x.id===id862||x.sourceId===source862)){const n=check862(read,s,parent),old=audit161(read,n.base,parent);return {...old,checks:old.checks+n.checks,newGroups:788,archiveOnlyGroups:26,mountain862ExtensionGroups:1};}return audit161(read,s,parent);}
+function audit(read,s,parent){
+ const priorCodes=require('../history-village-core.js').kaohsiung2026OfficialCodesPrior(s);if(priorCodes)s=priorCodes;if(s.mountain862Reference||s.acceptance?.mountain862Extension||s.units.some(x=>x.id===id862||x.sourceId===source862)){const n=check862(read,s,parent),old=audit161(read,n.base,parent);return {...old,checks:old.checks+n.checks,newGroups:788,archiveOnlyGroups:26,mountain862ExtensionGroups:1};}return audit161(read,s,parent);}
 module.exports={audit,prior862,check862,dataFile,oldFile,witnessFile};
 

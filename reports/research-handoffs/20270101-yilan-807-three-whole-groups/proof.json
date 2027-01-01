@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "sourcePR": 807,
+  "sourceHead": "7f5df6a0cc62024431deef97d450a46dfbc3d7c8",
+  "scope": "Three previously missing complete original whole groups; CEC original workbook, signed notice and current dedicated mountain station scope; retain zero intermediates and no allocation or legal geometry claim.",
+  "sources": {
+    "sources/history-expansion/research/2026-yilan-council-original/official-precinct-workbook-10002.xls.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/sources/history-expansion/research/2026-yilan-council-original/official-precinct-workbook-10002.xls.gz",
+      "sha256": "63492dac886897a7dcf7cef80f4b59bebcc64432feea64eba64a33769366333c",
+      "bytes": 90145,
+      "gitBlob": "4be7e33e0c682b6f4e0e42d73e911ff369a05b70"
+    },
+    "sources/villages/2026-yilan-original-scope-820/signed-notice.pdf": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/sources/villages/2026-yilan-original-scope-820/signed-notice.pdf",
+      "sha256": "7b603a8a02ba990ec96e9b2d3ff3f64315e83453fea916a5b7206a6f597c18d7",
+      "bytes": 492982,
+      "gitBlob": "d6b61d29729886a2f063e034e9463236ae2285bb"
+    },
+    "assets/village-elections/2026-council-mountain/10002.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/village-elections/2026-council-mountain/10002.json",
+      "sha256": "63e677224ca21c840f1dd041d5955e6506d70e513eddf40985c868d75294c098",
+      "bytes": 266629,
+      "gitBlob": "ae37c55ee162c0f0000364fed088a74eefda826d"
+    },
+    "assets/map-villages-current.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current.json",
+      "sha256": "f653ff0d8f3fef827850a19106132f052c987e2db5a1ae86ffe5a68d5e1c744b",
+      "bytes": 32853,
+      "gitBlob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    },
+    "assets/map-villages-current-1.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-1.json",
+      "sha256": "d922ab8e54b6354f05b312ef60a10994777ab909d84c92c4fe3e98105c38c377",
+      "bytes": 1825308,
+      "gitBlob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+    },
+    "assets/map-villages-current-2.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-2.json",
+      "sha256": "a4dcfb4f902d28c75d84026a07b53e77735e7f284f31e68ce7aa995a57c6cda4",
+      "bytes": 1465649,
+      "gitBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    },
+    "assets/map-villages-current-3.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-3.json",
+      "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+      "bytes": 1545158,
+      "gitBlob": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a"
+    },
+    "assets/map-villages-current-4.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-4.json",
+      "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+      "bytes": 1430906,
+      "gitBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+    },
+    "assets/map-villages-current-5.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-5.json",
+      "sha256": "9d59e5376529562816e882dbb4b84304039d12d74ac371f06effcf9655209801",
+      "bytes": 1754593,
+      "gitBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+    },
+    "TV": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/7f5df6a0cc62024431deef97d450a46dfbc3d7c8/sources/history-expansion/research/2026-yilan-indigenous-council-village-reconciliation/village-original-votes-and-evidence.json.gz",
+      "sha256": "28d512f1fde9916e1e4bf70646556ac2a08a6157ffd69bc30127633013c60e41",
+      "bytes": 16570,
+      "gitBlob": "3f473aa5395590a988aec1df9e6d945e6ef4dbb7"
+    },
+    "core": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/history-2026.json",
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "bytes": 6125170,
+      "gitBlob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    "ordinary": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10002/0110002.json",
+      "sha256": "d67832a509a925c62b7a089ff39dfbae9981aa397a7a29de716fe97c67da76d9",
+      "bytes": 87448,
+      "gitBlob": "1bbd484987e17b63ef2863c927f12ff50c850b27"
+    },
+    "mountain": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10002/0210002.json",
+      "sha256": "4e6bdc720028eaa32f2fd1d550c9f8a2056bd150180a0f0e2a47822d7849da8e",
+      "bytes": 83032,
+      "gitBlob": "20559f48cbe2b5eccb0f95eb4bf72631fa4b2999"
+    },
+    "directory": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10002_deptLi.json",
+      "sha256": "104d862afb56488acca615aeea562ce0a1d3c14f16fe1759262c7c66efaad041",
+      "bytes": 9617,
+      "gitBlob": "9b38ededea43288a8bece27d37c6a949447ac46c"
+    }
+  },
+  "oldFormalCount": 209,
+  "oldFormalCanonicalSha256": "e97196af9dfc3dd1c5c5a67d97bcb4437efe895ea4d9349388a7d64bc3f3636e",
+  "rows": [
+    {
+      "unit": {
+        "id": "2026-11-28:council:10002:12:三星鄉:尚武村、大洲村",
+        "county": "宜兰县",
+        "countyOfficial": "宜蘭縣",
+        "countyCode": "10002",
+        "town": "三星乡",
+        "townOfficial": "三星鄉",
+        "townCode": "10002100",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "尚武村、大洲村",
+        "nameOfficial": "尚武村、大洲村",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "100",
+        "districtCode": "12",
+        "contestId": "council:10002:12",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 8,
+          "ballots_cast": 6,
+          "valid_votes": 6,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "council:10002:12:002",
+            4
+          ],
+          [
+            "council:10002:12:001",
+            2
+          ]
+        ],
+        "stationIds": [
+          "0416",
+          "0417"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0416",
+            "sourcePR": 807,
+            "sourceFile": "reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              249
+            ],
+            "officialNoticePage": 19
+          },
+          {
+            "id": "0417",
+            "sourcePR": 807,
+            "sourceFile": "reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              250,
+              251
+            ],
+            "officialNoticePage": 19
+          }
+        ],
+        "sourceRows": [
+          249,
+          250,
+          251
+        ],
+        "printedVillageLabels": [
+          "尚武村",
+          "大洲村"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-yilan-807-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "electionDate": "2026-11-28",
+        "countyCode": "10002",
+        "office": "council",
+        "contestId": "council:10002:12",
+        "electorate": "mountain",
+        "town": "三星鄉",
+        "rawVillageLabel": "尚武村、大洲村",
+        "memberVillages": [
+          "尚武村",
+          "大洲村"
+        ],
+        "officialVillageCodes": [
+          "10002100016",
+          "10002100017"
+        ],
+        "unit": "combined_villages",
+        "candidateVotes": {
+          "council:10002:12:002": 4,
+          "council:10002:12:001": 2
+        },
+        "originalCsvRows": {
+          "council:10002:12:002": 408,
+          "council:10002:12:001": 409
+        },
+        "originalCsvFile": "山地.csv",
+        "evidenceMappedStations": [
+          "0416",
+          "0417"
+        ],
+        "unverifiedScopeMatchedStatistics": {
+          "registered_voters": 8,
+          "ballots_cast": 6,
+          "valid_votes": 6,
+          "invalid_votes": 0
+        },
+        "statistics": {
+          "registered_voters": 8,
+          "ballots_cast": 6,
+          "valid_votes": 6,
+          "invalid_votes": 0
+        },
+        "mappingStatus": "candidate_by_candidate_and_statistics_reconciled"
+      },
+      "allOriginalStations": [
+        {
+          "station": "0415",
+          "town": "三星鄉",
+          "originalLabels": [
+            "尚武村"
+          ],
+          "sourceRows": [
+            248
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        },
+        {
+          "station": "0416",
+          "town": "三星鄉",
+          "originalLabels": [
+            "大洲村"
+          ],
+          "sourceRows": [
+            249
+          ],
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 1
+          }
+        },
+        {
+          "station": "0417",
+          "town": "三星鄉",
+          "originalLabels": [
+            "尚武村、",
+            "大洲村"
+          ],
+          "sourceRows": [
+            250,
+            251
+          ],
+          "statistics": {
+            "registered_voters": 5,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 1
+          }
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0415",
+          "town": "三星鄉",
+          "originalLabels": [
+            "尚武村"
+          ],
+          "sourceRows": [
+            248
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        }
+      ],
+      "signedScope": {
+        "ordinary": {
+          "尚武村": [
+            {
+              "station": "0415",
+              "scopeOriginal": "尚武村",
+              "neighborOriginal": "尚武村"
+            }
+          ],
+          "大洲村": [
+            {
+              "station": "0416",
+              "scopeOriginal": "大洲村",
+              "neighborOriginal": "1-6"
+            },
+            {
+              "station": "0417",
+              "scopeOriginal": "大洲村",
+              "neighborOriginal": "7-17"
+            }
+          ]
+        },
+        "mountain": {
+          "尚武村": [
+            {
+              "station": "0415",
+              "scopeOriginal": "尚武村（不含山地原住民議員）",
+              "neighborOriginal": "尚武村（不含山地原住民議員）"
+            },
+            {
+              "station": "0417",
+              "scopeOriginal": "<span style=\"color:#E8710A\">尚武村山地原住民議員異動至本所</span>",
+              "neighborOriginal": "<span style=\"color:#E8710A\">尚武村山地原住民議員異動至本所</span>"
+            }
+          ],
+          "大洲村": [
+            {
+              "station": "0416",
+              "scopeOriginal": "大洲村",
+              "neighborOriginal": "1-6"
+            },
+            {
+              "station": "0417",
+              "scopeOriginal": "大洲村",
+              "neighborOriginal": "7-17"
+            }
+          ]
+        }
+      },
+      "signedNoticePage": 19,
+      "signedNoticePhrase": "尚武村全村山地原住民跨村",
+      "referenceMembers": [
+        [
+          "10002100016",
+          "尚武村",
+          "尚武村"
+        ],
+        [
+          "10002100017",
+          "大洲村",
+          "大洲村"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10002100016",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002100016",
+            "county": "宜兰县",
+            "name": "尚武村",
+            "town": "三星乡",
+            "townId": "10002100",
+            "scope": "三星乡尚武村",
+            "d": "M393.64,108.92L393.6,108.8L393.54,108.79L393.41,108.85L393.37,108.74L391.84,109.24L391.9,109.42L391.78,109.46L391.72,109.28L391.6,109.32L391.62,109.38L391.44,109.44L391.47,109.56L390.85,109.76L390.69,109.25L389.89,109.5L389.42,109.61L389.49,109.93L389.0,110.03L388.96,109.86L388.83,109.31L388.8,109.32L388.65,109.05L388.54,109.04L388.52,109.0L388.19,109.1L388.37,108.78L388.37,108.77L388.59,108.37L388.42,108.32L388.29,108.31L388.15,108.34L388.12,107.89L388.65,107.85L388.64,107.7L388.45,107.7L388.45,107.58L388.75,107.57L389.26,107.53L389.57,107.52L389.75,107.52L390.09,107.51L390.27,107.48L390.51,107.38L390.72,107.36L390.97,107.35L391.12,107.37L391.27,107.41L391.47,107.49L391.73,107.54L391.83,107.55L392.08,107.6L392.19,107.61L392.34,107.6L392.58,107.68L392.79,107.68L393.0,107.78L393.15,107.73L393.29,107.62L393.44,107.58L393.62,107.5L393.92,107.42L394.19,107.32L394.44,107.27L394.64,107.19L394.77,107.59L394.02,107.85L394.12,108.14L394.35,108.07L394.37,108.14L394.14,108.22L394.22,108.47L393.84,108.59L393.91,108.83L393.64,108.92Z",
+            "box": [
+              388.12,
+              107.19,
+              394.77,
+              110.03
+            ],
+            "center": [
+              391.06,
+              108.42
+            ],
+            "labelAnchor": [
+              391.14,
+              108.67
+            ]
+          }
+        },
+        {
+          "code": "10002100017",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002100017",
+            "county": "宜兰县",
+            "name": "大洲村",
+            "town": "三星乡",
+            "townId": "10002100",
+            "scope": "三星乡大洲村",
+            "d": "M396.87,109.22L396.7,109.26L396.62,109.26L396.45,109.2L396.3,109.32L396.22,109.4L396.05,109.29L395.96,109.37L395.81,109.43L395.71,109.54L395.58,109.62L395.48,109.67L395.29,109.84L395.18,109.89L395.02,109.92L394.95,110.07L394.71,110.27L394.68,110.35L394.19,110.59L393.85,109.87L393.79,109.9L393.64,109.54L393.5,109.09L393.46,108.98L393.64,108.92L393.91,108.83L393.84,108.59L394.22,108.47L394.14,108.22L394.37,108.14L394.35,108.07L394.12,108.14L394.02,107.85L394.77,107.59L394.64,107.19L394.92,107.12L395.1,107.02L395.32,106.8L395.68,106.67L395.79,106.61L395.88,106.53L396.05,106.43L396.24,106.36L396.36,106.29L396.52,106.22L396.78,106.18L396.94,106.13L397.36,106.57L397.14,106.8L397.25,106.92L397.14,107.05L397.25,107.17L397.17,107.25L397.12,107.19L397.0,107.27L396.97,107.2L396.72,107.47L396.82,107.59L396.41,108.0L396.47,108.06L396.56,107.98L396.51,108.17L396.65,108.4L396.48,108.57L396.87,109.22Z",
+            "box": [
+              393.46,
+              106.13,
+              397.36,
+              110.59
+            ],
+            "center": [
+              395.39,
+              108.31
+            ],
+            "labelAnchor": [
+              395.38,
+              108.31
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "unit": {
+        "id": "2026-11-28:council:10002:12:員山鄉:湖東村、湖西村",
+        "county": "宜兰县",
+        "countyOfficial": "宜蘭縣",
+        "countyCode": "10002",
+        "town": "员山乡",
+        "townOfficial": "員山鄉",
+        "townCode": "10002070",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "湖东村、湖西村",
+        "nameOfficial": "湖東村、湖西村",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "070",
+        "districtCode": "12",
+        "contestId": "council:10002:12",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 9,
+          "ballots_cast": 5,
+          "valid_votes": 5,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "council:10002:12:002",
+            2
+          ],
+          [
+            "council:10002:12:001",
+            3
+          ]
+        ],
+        "stationIds": [
+          "0305"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0305",
+            "sourcePR": 807,
+            "sourceFile": "reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              222,
+              223
+            ],
+            "officialNoticePage": 14
+          }
+        ],
+        "sourceRows": [
+          222,
+          223
+        ],
+        "printedVillageLabels": [
+          "湖東村",
+          "湖西村"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-yilan-807-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "electionDate": "2026-11-28",
+        "countyCode": "10002",
+        "office": "council",
+        "contestId": "council:10002:12",
+        "electorate": "mountain",
+        "town": "員山鄉",
+        "rawVillageLabel": "湖東村、湖西村",
+        "memberVillages": [
+          "湖東村",
+          "湖西村"
+        ],
+        "officialVillageCodes": [
+          "10002070013",
+          "10002070016"
+        ],
+        "unit": "combined_villages",
+        "candidateVotes": {
+          "council:10002:12:002": 2,
+          "council:10002:12:001": 3
+        },
+        "originalCsvRows": {
+          "council:10002:12:002": 298,
+          "council:10002:12:001": 299
+        },
+        "originalCsvFile": "山地.csv",
+        "evidenceMappedStations": [
+          "0305"
+        ],
+        "unverifiedScopeMatchedStatistics": {
+          "registered_voters": 9,
+          "ballots_cast": 5,
+          "valid_votes": 5,
+          "invalid_votes": 0
+        },
+        "statistics": {
+          "registered_voters": 9,
+          "ballots_cast": 5,
+          "valid_votes": 5,
+          "invalid_votes": 0
+        },
+        "mappingStatus": "candidate_by_candidate_and_statistics_reconciled"
+      },
+      "allOriginalStations": [
+        {
+          "station": "0305",
+          "town": "員山鄉",
+          "originalLabels": [
+            "湖東村、",
+            "湖西村"
+          ],
+          "sourceRows": [
+            222,
+            223
+          ],
+          "statistics": {
+            "registered_voters": 9,
+            "ballots_cast": 5,
+            "valid_votes": 5,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 2,
+            "council:10002:12:001": 3
+          }
+        },
+        {
+          "station": "0308",
+          "town": "員山鄉",
+          "originalLabels": [
+            "湖西村"
+          ],
+          "sourceRows": [
+            226
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        },
+        {
+          "station": "0309",
+          "town": "員山鄉",
+          "originalLabels": [
+            "湖西村"
+          ],
+          "sourceRows": [
+            227
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0308",
+          "town": "員山鄉",
+          "originalLabels": [
+            "湖西村"
+          ],
+          "sourceRows": [
+            226
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        },
+        {
+          "station": "0309",
+          "town": "員山鄉",
+          "originalLabels": [
+            "湖西村"
+          ],
+          "sourceRows": [
+            227
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:12:002": 0,
+            "council:10002:12:001": 0
+          }
+        }
+      ],
+      "signedScope": {
+        "ordinary": {
+          "湖東村": [
+            {
+              "station": "0305",
+              "scopeOriginal": "湖東村",
+              "neighborOriginal": "湖東村"
+            }
+          ],
+          "湖西村": [
+            {
+              "station": "0308",
+              "scopeOriginal": "湖西村",
+              "neighborOriginal": "1-12"
+            },
+            {
+              "station": "0309",
+              "scopeOriginal": "湖西村",
+              "neighborOriginal": "13-29"
+            }
+          ]
+        },
+        "mountain": {
+          "湖東村": [
+            {
+              "station": "0305",
+              "scopeOriginal": "湖東村",
+              "neighborOriginal": "湖東村"
+            }
+          ],
+          "湖西村": [
+            {
+              "station": "0309",
+              "scopeOriginal": "湖西村",
+              "neighborOriginal": "13-29"
+            },
+            {
+              "station": "0308",
+              "scopeOriginal": "湖西村（不含山地原住民議員）",
+              "neighborOriginal": "湖西村（不含山地原住民議員）"
+            },
+            {
+              "station": "0305",
+              "scopeOriginal": "<span style=\"color:#E8710A\">湖西村山地原住民議員異動至本所</span>",
+              "neighborOriginal": "<span style=\"color:#E8710A\">湖西村山地原住民議員異動至本所</span>"
+            }
+          ]
+        }
+      },
+      "signedNoticePage": 14,
+      "signedNoticePhrase": "湖西村全村山地原住民跨村",
+      "referenceMembers": [
+        [
+          "10002070013",
+          "湖东村",
+          "湖東村"
+        ],
+        [
+          "10002070016",
+          "湖西村",
+          "湖西村"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10002070013",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002070013",
+            "county": "宜兰县",
+            "name": "湖东村",
+            "town": "员山乡",
+            "townId": "10002070",
+            "scope": "员山乡湖东村",
+            "d": "M391.26,96.3L391.15,96.68L391.05,96.98L391.02,97.21L390.87,97.7L390.84,97.81L390.96,97.9L391.06,97.94L391.17,98.02L391.22,98.18L391.38,98.52L391.51,98.58L391.63,98.7L391.76,98.78L391.8,98.78L391.91,98.84L392.1,98.97L392.17,99.01L392.32,99.03L392.41,99.07L392.66,99.22L392.91,99.31L392.95,99.34L392.93,99.41L392.8,99.42L392.79,99.45L392.86,99.57L393.17,99.71L393.38,99.75L393.33,99.78L392.98,100.14L392.94,100.24L392.92,100.38L392.82,100.48L392.72,100.46L392.59,100.29L392.52,100.33L392.48,100.43L392.28,100.6L392.14,100.77L392.02,100.79L392.01,100.61L392.03,100.38L391.87,100.35L391.82,100.39L391.74,100.32L391.48,100.27L391.48,100.06L391.61,99.92L391.63,99.76L391.53,99.62L391.45,99.4L391.36,99.36L391.26,99.28L390.99,99.13L390.9,99.07L390.65,98.93L390.53,98.89L390.44,98.83L390.21,98.86L389.99,98.84L389.91,98.89L389.85,99.15L389.69,99.19L389.56,99.25L389.45,99.5L389.39,99.53L389.22,99.46L389.26,99.28L389.19,99.27L389.25,98.89L389.24,98.78L389.17,98.75L389.21,98.61L389.21,98.5L389.1,98.23L389.06,98.1L389.06,97.65L388.99,97.57L388.71,97.51L388.42,97.28L388.36,97.12L388.43,96.84L388.43,96.72L388.26,96.55L388.07,96.25L388.07,95.77L388.08,95.63L388.12,95.08L388.42,95.24L388.82,95.36L389.39,95.76L389.59,95.94L390.09,95.99L390.21,96.01L390.5,96.3L390.63,96.31L391.22,96.31L391.26,96.3Z",
+            "box": [
+              388.07,
+              95.08,
+              393.38,
+              100.79
+            ],
+            "center": [
+              390.28,
+              97.81
+            ],
+            "labelAnchor": [
+              390.03,
+              97.92
+            ]
+          }
+        },
+        {
+          "code": "10002070016",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002070016",
+            "county": "宜兰县",
+            "name": "湖西村",
+            "town": "员山乡",
+            "townId": "10002070",
+            "scope": "员山乡湖西村",
+            "d": "M388.12,95.08L388.08,95.63L388.07,95.77L388.07,96.25L388.26,96.55L388.43,96.72L388.43,96.84L388.36,97.12L388.42,97.28L388.71,97.51L388.99,97.57L389.06,97.65L389.06,98.1L389.1,98.23L389.21,98.5L389.21,98.61L389.17,98.75L389.24,98.78L389.25,98.89L389.19,99.27L389.14,99.32L389.13,99.52L389.07,99.69L389.11,99.75L389.06,99.89L389.11,99.92L389.17,100.06L389.08,100.16L389.06,100.23L389.08,100.39L389.04,100.46L389.02,100.58L388.98,100.75L388.93,100.81L388.82,100.8L388.35,100.66L388.21,100.67L388.09,100.71L387.84,100.64L387.67,100.57L387.34,100.78L387.16,100.93L386.99,101.13L386.86,101.39L386.82,101.56L386.79,101.76L386.81,102.04L386.98,102.39L387.22,102.98L386.48,103.06L386.34,103.11L386.11,103.29L386.03,103.4L385.98,103.58L385.43,103.19L384.83,103.01L384.61,102.99L384.5,102.91L384.24,102.82L384.01,102.68L383.89,102.53L383.48,102.71L383.12,102.75L383.09,102.88L383.08,103.16L382.99,103.28L382.89,103.32L382.79,103.32L382.66,103.26L382.61,103.2L382.53,103.27L382.4,103.26L382.3,103.13L382.21,103.22L382.1,103.4L381.98,103.39L381.95,103.3L381.87,103.28L381.82,103.43L381.67,103.44L381.43,103.3L381.31,103.26L380.56,103.18L380.34,103.16L380.27,103.11L380.16,102.96L379.93,102.69L379.76,102.66L379.54,102.63L379.07,102.81L378.84,102.83L378.52,102.85L377.99,103.09L377.62,103.16L377.47,103.1L377.35,103.14L377.36,103.24L377.27,103.31L377.03,103.28L376.97,103.36L377.1,103.57L376.92,103.68L376.79,103.7L376.59,103.67L376.32,103.6L376.16,103.59L376.11,103.61L376.06,103.7L376.06,103.91L376.03,103.96L375.85,104.04L375.43,104.19L375.3,104.17L375.11,104.08L375.03,104.01L374.99,103.92L374.99,103.78L374.95,103.66L374.89,103.6L374.88,103.5L375.04,103.13L375.08,102.92L375.1,102.7L375.1,102.43L375.05,102.35L374.95,102.32L374.51,102.48L374.39,102.6L374.37,102.69L374.21,102.67L373.95,102.68L373.9,102.63L373.88,102.54L373.9,102.47L373.97,102.32L374.07,102.18L374.1,102.11L374.09,101.96L373.97,101.73L373.96,101.68L374.0,101.53L374.08,101.38L374.12,101.17L374.15,100.96L374.13,100.79L374.06,100.64L373.98,100.61L373.89,100.51L373.83,100.39L373.71,100.27L373.6,100.22L373.56,99.95L373.61,99.84L373.74,99.76L373.89,99.75L373.99,99.71L374.07,99.64L374.12,99.54L374.26,99.36L374.24,99.33L374.15,99.31L374.11,99.27L374.09,99.17L374.02,99.02L373.81,99.03L373.65,99.01L373.42,98.9L373.34,98.84L373.28,98.73L373.24,98.43L373.18,98.25L373.12,98.16L373.19,97.8L373.3,97.67L373.41,97.53L373.4,97.38L373.36,97.29L373.36,97.19L373.45,97.01L373.61,96.81L373.7,96.63L373.82,96.47L374.0,96.3L374.2,96.18L374.27,96.1L374.27,96.03L374.16,95.74L374.16,95.69L374.24,95.55L374.44,95.28L374.48,95.19L374.47,95.12L374.38,94.94L374.18,94.52L374.09,94.29L374.07,94.19L373.98,94.03L373.95,93.91L373.97,93.8L373.95,93.64L373.89,93.55L373.82,93.53L373.78,93.45L373.77,93.37L373.78,93.14L373.81,93.01L373.8,92.94L373.73,92.73L373.57,92.51L373.59,92.47L373.7,92.49L373.78,92.54L374.01,92.54L374.53,92.47L374.67,92.47L374.83,92.39L375.06,92.3L376.01,93.48L376.4,93.52L376.9,93.61L378.02,94.12L378.56,94.47L379.78,94.76L380.22,94.86L380.73,95.07L380.9,95.19L380.97,95.3L381.16,95.31L381.56,95.37L381.83,95.26L381.9,95.2L382.36,95.22L382.56,95.21L382.8,95.21L382.9,95.13L383.86,94.76L383.97,94.72L384.11,94.68L384.35,94.6L384.5,94.53L384.68,94.43L384.85,94.32L385.01,94.24L385.18,94.17L385.41,94.16L385.68,94.2L385.9,94.29L386.35,94.48L386.69,94.63L386.98,94.71L387.22,94.75L387.46,94.76L387.64,94.82L387.9,94.95L388.12,95.08Z",
+            "box": [
+              373.12,
+              92.3,
+              389.25,
+              104.19
+            ],
+            "center": [
+              380.75,
+              98.63
+            ],
+            "labelAnchor": [
+              381.14,
+              98.24
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "unit": {
+        "id": "2026-11-28:council:10002:13:蘇澳鎮:存仁里、港邊里",
+        "county": "宜兰县",
+        "countyOfficial": "宜蘭縣",
+        "countyCode": "10002",
+        "town": "苏澳镇",
+        "townOfficial": "蘇澳鎮",
+        "townCode": "10002030",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "存仁里、港边里",
+        "nameOfficial": "存仁里、港邊里",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "030",
+        "districtCode": "13",
+        "contestId": "council:10002:13",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 6,
+          "ballots_cast": 3,
+          "valid_votes": 2,
+          "invalid_votes": 1
+        },
+        "votes": [
+          [
+            "council:10002:13:001",
+            2
+          ],
+          [
+            "council:10002:13:002",
+            0
+          ]
+        ],
+        "stationIds": [
+          "0148"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0148",
+            "sourcePR": 807,
+            "sourceFile": "reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579",
+            "worksheet": "第13選舉區",
+            "workbookRows": [
+              73,
+              74
+            ],
+            "officialNoticePage": 8
+          }
+        ],
+        "sourceRows": [
+          73,
+          74
+        ],
+        "printedVillageLabels": [
+          "存仁里",
+          "港邊里"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-yilan-807-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "electionDate": "2026-11-28",
+        "countyCode": "10002",
+        "office": "council",
+        "contestId": "council:10002:13",
+        "electorate": "mountain",
+        "town": "蘇澳鎮",
+        "rawVillageLabel": "存仁里、港邊里",
+        "memberVillages": [
+          "存仁里",
+          "港邊里"
+        ],
+        "officialVillageCodes": [
+          "10002030004",
+          "10002030005"
+        ],
+        "unit": "combined_villages",
+        "candidateVotes": {
+          "council:10002:13:001": 2,
+          "council:10002:13:002": 0
+        },
+        "originalCsvRows": {
+          "council:10002:13:001": 152,
+          "council:10002:13:002": 153
+        },
+        "originalCsvFile": "山地.csv",
+        "evidenceMappedStations": [
+          "0148"
+        ],
+        "unverifiedScopeMatchedStatistics": {
+          "registered_voters": 6,
+          "ballots_cast": 3,
+          "valid_votes": 2,
+          "invalid_votes": 1
+        },
+        "statistics": {
+          "registered_voters": 6,
+          "ballots_cast": 3,
+          "valid_votes": 2,
+          "invalid_votes": 1
+        },
+        "mappingStatus": "candidate_by_candidate_and_statistics_reconciled"
+      },
+      "allOriginalStations": [
+        {
+          "station": "0146",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "存仁里"
+          ],
+          "sourceRows": [
+            71
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        },
+        {
+          "station": "0147",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "存仁里"
+          ],
+          "sourceRows": [
+            72
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        },
+        {
+          "station": "0148",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "存仁里、",
+            "港邊里"
+          ],
+          "sourceRows": [
+            73,
+            74
+          ],
+          "statistics": {
+            "registered_voters": 6,
+            "ballots_cast": 3,
+            "valid_votes": 2,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 2,
+            "council:10002:13:002": 0
+          }
+        },
+        {
+          "station": "0149",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "港邊里"
+          ],
+          "sourceRows": [
+            75
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0146",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "存仁里"
+          ],
+          "sourceRows": [
+            71
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        },
+        {
+          "station": "0147",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "存仁里"
+          ],
+          "sourceRows": [
+            72
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        },
+        {
+          "station": "0149",
+          "town": "蘇澳鎮",
+          "originalLabels": [
+            "港邊里"
+          ],
+          "sourceRows": [
+            75
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10002:13:001": 0,
+            "council:10002:13:002": 0
+          }
+        }
+      ],
+      "signedScope": {
+        "ordinary": {
+          "存仁里": [
+            {
+              "station": "0146",
+              "scopeOriginal": "存仁里",
+              "neighborOriginal": "1-8"
+            },
+            {
+              "station": "0147",
+              "scopeOriginal": "存仁里",
+              "neighborOriginal": "9-14"
+            }
+          ],
+          "港邊里": [
+            {
+              "station": "0148",
+              "scopeOriginal": "港邊里",
+              "neighborOriginal": "1-11"
+            },
+            {
+              "station": "0149",
+              "scopeOriginal": "港邊里",
+              "neighborOriginal": "12-15"
+            }
+          ]
+        },
+        "mountain": {
+          "存仁里": [
+            {
+              "station": "0147",
+              "scopeOriginal": "存仁里9-14鄰（不含山地原住民議員）",
+              "neighborOriginal": "存仁里9-14鄰（不含山地原住民議員）"
+            },
+            {
+              "station": "0148",
+              "scopeOriginal": "<span style=\"color:#E8710A\">存仁里山地原住民議員異動至本所</span>",
+              "neighborOriginal": "<span style=\"color:#E8710A\">存仁里山地原住民議員異動至本所</span>"
+            }
+          ],
+          "港邊里": [
+            {
+              "station": "0148",
+              "scopeOriginal": "港邊里",
+              "neighborOriginal": "12-15"
+            },
+            {
+              "station": "0148",
+              "scopeOriginal": "港邊里",
+              "neighborOriginal": "1-11"
+            }
+          ]
+        }
+      },
+      "signedNoticePage": 8,
+      "signedNoticePhrase": "存仁里全里山地原住民跨里",
+      "referenceMembers": [
+        [
+          "10002030004",
+          "存仁里",
+          "存仁里"
+        ],
+        [
+          "10002030005",
+          "港边里",
+          "港邊里"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10002030004",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002030004",
+            "county": "宜兰县",
+            "name": "存仁里",
+            "town": "苏澳镇",
+            "townId": "10002030",
+            "scope": "苏澳镇存仁里",
+            "d": "M414.82,119.75L414.84,119.81L414.9,119.87L414.92,119.99L414.98,120.14L415.04,120.18L415.17,120.43L415.24,120.66L415.33,120.78L415.35,120.88L415.51,121.2L415.66,121.4L415.7,121.51L415.9,121.79L415.88,122.05L415.86,122.1L415.8,122.35L415.8,122.39L415.68,122.44L415.62,122.39L415.51,122.18L415.36,121.98L415.27,121.91L414.97,121.79L414.91,121.78L414.67,121.64L414.64,121.6L414.41,121.51L414.33,121.47L414.27,121.51L414.24,121.63L413.87,121.68L413.66,121.38L413.25,120.99L412.95,120.72L412.92,120.68L412.07,120.03L412.05,119.25L412.32,119.21L412.46,119.2L413.14,119.16L413.87,119.19L414.06,119.45L414.35,119.81L414.82,119.75Z",
+            "box": [
+              412.05,
+              119.16,
+              415.9,
+              122.44
+            ],
+            "center": [
+              413.95,
+              120.49
+            ],
+            "labelAnchor": [
+              414.21,
+              120.83
+            ]
+          }
+        },
+        {
+          "code": "10002030005",
+          "part": "assets/map-villages-current-3.json",
+          "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+          "feature": {
+            "id": "10002030005",
+            "county": "宜兰县",
+            "name": "港边里",
+            "town": "苏澳镇",
+            "townId": "10002030",
+            "scope": "苏澳镇港边里",
+            "d": "M415.9,121.79L415.99,121.91L416.04,122.11L416.39,122.48L416.62,122.64L416.99,123.03L417.22,123.28L417.41,123.38L417.59,123.45L417.78,123.5L417.84,123.5L417.99,123.41L418.04,123.43L418.37,123.48L418.44,123.52L418.52,123.66L418.5,123.73L418.57,123.94L418.65,124.01L418.86,124.04L419.07,124.1L419.12,124.1L419.25,124.05L419.46,124.0L419.56,124.03L419.65,124.27L419.71,124.35L419.79,124.39L419.88,124.4L420.16,124.36L420.19,124.33L420.22,124.41L420.13,124.48L420.14,124.51L420.02,124.6L420.01,124.75L420.1,124.8L420.17,124.88L420.37,124.91L420.38,125.04L420.24,124.99L420.09,124.89L419.94,124.78L419.71,124.57L419.66,124.49L419.58,124.44L419.48,124.26L419.45,124.15L419.34,124.18L419.33,124.23L419.25,124.26L419.06,124.22L419.01,124.23L418.9,124.19L418.66,124.28L418.55,124.26L418.52,124.18L418.39,124.04L418.27,123.97L418.23,123.88L417.66,123.74L417.02,123.83L416.87,123.9L416.72,123.9L416.57,123.85L416.4,123.84L416.14,123.91L415.86,123.92L415.7,123.97L415.61,124.02L415.25,124.32L414.78,124.18L414.43,124.35L414.27,124.36L414.22,124.36L413.69,124.05L413.67,124.0L413.65,123.95L413.65,123.34L413.7,122.97L413.74,122.81L413.85,122.59L414.02,122.47L414.1,122.43L414.1,122.33L413.93,122.18L413.83,122.14L413.78,122.02L413.66,121.89L413.63,121.9L413.54,121.82L413.51,121.86L413.4,121.74L413.65,121.71L413.75,121.79L413.87,121.68L414.24,121.63L414.27,121.51L414.33,121.47L414.41,121.51L414.64,121.6L414.67,121.64L414.91,121.78L414.97,121.79L415.27,121.91L415.36,121.98L415.51,122.18L415.62,122.39L415.68,122.44L415.8,122.39L415.8,122.35L415.86,122.1L415.88,122.05L415.9,121.79Z",
+            "box": [
+              413.4,
+              121.47,
+              420.38,
+              125.04
+            ],
+            "center": [
+              415.57,
+              123.17
+            ],
+            "labelAnchor": [
+              415.39,
+              123.15
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "parentChecks": {
+    "三星鄉": {
+      "raw": {
+        "registered_voters": 276,
+        "ballots_cast": 174,
+        "valid_votes": 171,
+        "invalid_votes": 3,
+        "council:10002:12:002": 97,
+        "council:10002:12:001": 74
+      },
+      "oldFormal": {
+        "valid_votes": 165,
+        "invalid_votes": 3,
+        "ballots_cast": 168,
+        "registered_voters": 268,
+        "council:10002:12:001": 72,
+        "council:10002:12:002": 93
+      },
+      "newFormal": {
+        "valid_votes": 171,
+        "invalid_votes": 3,
+        "ballots_cast": 174,
+        "registered_voters": 276,
+        "council:10002:12:001": 74,
+        "council:10002:12:002": 97
+      },
+      "remaining": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "council:10002:12:002": 0,
+        "council:10002:12:001": 0
+      },
+      "officialTownVotes": {
+        "council:10002:12:001": 74,
+        "council:10002:12:002": 97
+      }
+    },
+    "員山鄉": {
+      "raw": {
+        "registered_voters": 313,
+        "ballots_cast": 185,
+        "valid_votes": 179,
+        "invalid_votes": 6,
+        "council:10002:12:002": 95,
+        "council:10002:12:001": 84
+      },
+      "oldFormal": {
+        "valid_votes": 174,
+        "invalid_votes": 6,
+        "ballots_cast": 180,
+        "registered_voters": 304,
+        "council:10002:12:001": 81,
+        "council:10002:12:002": 93
+      },
+      "newFormal": {
+        "valid_votes": 179,
+        "invalid_votes": 6,
+        "ballots_cast": 185,
+        "registered_voters": 313,
+        "council:10002:12:001": 84,
+        "council:10002:12:002": 95
+      },
+      "remaining": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "council:10002:12:002": 0,
+        "council:10002:12:001": 0
+      },
+      "officialTownVotes": {
+        "council:10002:12:001": 84,
+        "council:10002:12:002": 95
+      }
+    },
+    "蘇澳鎮": {
+      "raw": {
+        "registered_voters": 287,
+        "ballots_cast": 148,
+        "valid_votes": 139,
+        "invalid_votes": 9,
+        "council:10002:13:001": 80,
+        "council:10002:13:002": 59
+      },
+      "oldFormal": {
+        "ballots_cast": 145,
+        "invalid_votes": 8,
+        "registered_voters": 281,
+        "valid_votes": 137,
+        "council:10002:13:001": 78,
+        "council:10002:13:002": 59
+      },
+      "newFormal": {
+        "ballots_cast": 148,
+        "invalid_votes": 9,
+        "registered_voters": 287,
+        "valid_votes": 139,
+        "council:10002:13:001": 80,
+        "council:10002:13:002": 59
+      },
+      "remaining": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "council:10002:13:001": 0,
+        "council:10002:13:002": 0
+      },
+      "officialTownVotes": {
+        "council:10002:13:001": 80,
+        "council:10002:13:002": 59
+      }
+    },
+    "council:10002:12": {
+      "raw": {
+        "registered_voters": 5493,
+        "ballots_cast": 4234,
+        "valid_votes": 4124,
+        "invalid_votes": 110,
+        "council:10002:12:002": 2277,
+        "council:10002:12:001": 1847
+      },
+      "newFormal": {
+        "ballots_cast": 4202,
+        "invalid_votes": 110,
+        "registered_voters": 5429,
+        "valid_votes": 4092,
+        "council:10002:12:001": 1831,
+        "council:10002:12:002": 2261
+      },
+      "remaining": {
+        "registered_voters": 64,
+        "ballots_cast": 32,
+        "valid_votes": 32,
+        "invalid_votes": 0,
+        "council:10002:12:002": 16,
+        "council:10002:12:001": 16
+      }
+    },
+    "council:10002:13": {
+      "raw": {
+        "registered_voters": 5847,
+        "ballots_cast": 4356,
+        "valid_votes": 4223,
+        "invalid_votes": 133,
+        "council:10002:13:001": 2346,
+        "council:10002:13:002": 1877
+      },
+      "newFormal": {
+        "ballots_cast": 4276,
+        "invalid_votes": 131,
+        "registered_voters": 5691,
+        "valid_votes": 4145,
+        "council:10002:13:001": 2302,
+        "council:10002:13:002": 1843
+      },
+      "remaining": {
+        "registered_voters": 156,
+        "ballots_cast": 80,
+        "valid_votes": 78,
+        "invalid_votes": 2,
+        "council:10002:13:001": 44,
+        "council:10002:13:002": 34
+      }
+    }
+  },
+  "summary": {
+    "newUnits": 3,
+    "candidateCells": 6,
+    "statsCells": 12,
+    "validVotes": 13,
+    "electorate": 23,
+    "cast": 14,
+    "invalid": 1,
+    "wholeReferenceAssociations": 3,
+    "memberPathCount": 6,
+    "individualReferenceAssociations": 0,
+    "legalBoundaryIncrease": 0,
+    "zeroIntermediateStations": 6
+  }
+}

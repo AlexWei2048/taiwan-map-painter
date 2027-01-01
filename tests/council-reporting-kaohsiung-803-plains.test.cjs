@@ -1,7 +1,7 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const spec=require('../scripts/council-reporting-kaohsiung-803-plains-audit.cjs');
 const core=require('../history-village-core.js'),v=require('../scripts/village-reconciliation.cjs');
-const read=f=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',f))),s=read(spec.dataFile),p=read('assets/history-2026.json');
+const read=f=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',f))),current=read(spec.dataFile),s=core.kaohsiung2026OfficialCodesPrior(current)??current,p=read('assets/history-2026.json');
 test('Gaoxiong plains: 781 formal units and 33 held original groups close official upper totals',()=>{
  a.deepEqual(core.validate(s),[]);a.deepEqual([s.units.length,s.units.filter(x=>x.unitType==='combined').length,s.units.reduce((n,x)=>n+x.votes.length,0),s.mapRenderable],[781,34,2343,false]);
  a.deepEqual(v.reconcile(s),{checks:1057,issues:[]});

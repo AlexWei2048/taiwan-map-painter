@@ -114,6 +114,12 @@ if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-pr
   node --test tests/history-coverage-2016-islands-legislative-source.test.js tests/history-coverage-2016-east-chiayi-legislative-source.test.js tests/history-coverage-2016-north-three-legislative-source.test.js tests/history-coverage-2016-hsinchu-county-legislative-source.test.js tests/history-coverage-2016-nantou-county-legislative-source.test.js tests/history-coverage-2016-miaoli-county-legislative-source.test.js tests/history-coverage-2016-yunlin-county-legislative-source.test.js tests/history-coverage-2016-thirteen-legislative-composite.test.js tests/history-coverage-2016-thirteen-short-entry.test.cjs tests/history-loader-short-entry.test.cjs tests/history-2004-2005-taoyuan-stable515.test.cjs tests/history-2026-pingtung-indigenous-ris-official-village-code.test.cjs
   git add -- history-coverage.js history-loader.js index.html map-v60.html
 fi
+# Materialize the separate four-source + historical/raw/code composite only on an explicitly reviewed release request.
+if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("apply2016FourLaterHistoricalRawCodeComposite") is True else 1)'; then
+  python3 scripts/materialize_2016_four_later_historical_raw_code.py
+  node --test tests/history-coverage-2016-chiayi-county-legislative-source.test.js tests/history-coverage-2016-pingtung-county-legislative-source.test.js tests/history-coverage-2016-changhua-county-legislative-source.test.js tests/history-coverage-2016-tainan-city-legislative-source.test.js tests/history-coverage-2016-four-later-composite.test.js tests/history-coverage-2016-thirteen-legislative-composite.test.js tests/history-coverage-2016-thirteen-short-entry.test.cjs tests/history-loader-short-entry.test.cjs tests/history-2024-2012-scoped-cache-revisions.test.cjs tests/history-2004-2005-kaohsiung-county-four-towns290.test.cjs tests/history-2004-2005-taipei-county-five-towns500.test.cjs tests/history-2005-taoyuan-indigenous-stable524.test.cjs tests/history-2026-changhua-yilan-chiayi-combined-codes-whole.test.cjs tests/history-2026-kaohsiung-indigenous-ris-official-village-code.test.cjs tests/history-2026-new-taipei-indigenous-ris-official-code.test.cjs tests/taoyuan-2026-bade-assets-version.test.cjs tests/tainan-2026-eight-assets-version.test.cjs
+  git add -- history-coverage.js history-loader.js history-villages.js index.html map-v60.html
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

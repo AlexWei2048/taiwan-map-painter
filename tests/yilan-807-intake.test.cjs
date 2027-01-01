@@ -4,7 +4,7 @@ const P=require('../reports/research-handoffs/20261221-yilan-indigenous-village-
 const E=require('../reports/research-handoffs/20261223-yilan-807-extension/proof.json');
 const N={plains:require('../reports/research-handoffs/20261225-yilan-plains-sixtysix/proof.json'),mountain:require('../reports/research-handoffs/20261225-yilan-mountain-seventyfive/proof.json')};
 const Q=require('../reports/research-handoffs/20261221-yilan-indigenous-village-proof/geometry-result.json');
-for(const [b,total,map,vc] of [['plains',222,140,222],['mountain',209,110,418]])test('Yilan '+b+' formal partial shard and dated reference',()=>{
+for(const [b,total,map,vc] of [['plains',222,140,222],['mountain',212,110,424]])test('Yilan '+b+' formal partial shard and dated reference',()=>{
  const s=require('../assets/village-elections/2026-council-'+b+'/10002.json');
  A.deepEqual(C.validate(s),[]);A.equal(s.units.length,total);A.equal(s.units.reduce((n,u)=>n+u.votes.length,0),vc);
  A.equal(s.mapRenderable,false);A.ok(s.acceptance.partialCoverage);
