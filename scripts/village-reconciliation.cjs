@@ -510,6 +510,23 @@ function restoreKaohsiung2005IndigenousSource(s,pin){
  }
  return old&&hash(JSON.stringify(old)+'\n')===pin.sha256?old:null;
 }
+function restoreTaichung2005DayaIndigenousSource(current,pin){
+ if(!current||!pin||current.countyCode!=='10006'||current.year!==2005||current.electionDate!=='2005-12-03'||current.ballot!=='regional'||current.nature!=='regular'||!current.daya2004to2005Stable12Reference)return null;
+ const pins={
+  council:['104e588f5bcbd69ba4f2b90cecbb69ae9bf263ca','42aab81542ee0289bb63f407c97b81ff4356b811877831aa6c263d0587898982'],
+  mayor:['1d5370f0d7a7ae7b828274f6391b48715f4ae04e','54e3f21862ba9130b5d38d467bc4f9cd95b747f09d390e3096e0d9608fa60bb6'],
+  township:['fb30ae342fe6cc71a01dc544f7af64c373e8fe2b','c51d301c800125ea74b730bd9364b6080e70c87ade4851fb352e1ffa748906e3']
+ },expected=pins[current.office];
+ if(!expected||pin.path!=='assets/village-elections/2005-'+current.office+'-regional/10006.json'||pin.blob!==expected[0]||pin.sha256!==expected[1])return null;
+ // Verify the actual Daya proof and geometry before removing its overlay.
+ // The township source additionally carries the exact previously admitted 92.
+ const prior=checkedDaya2004to2005StableProof(current);
+ if(!prior)return null;
+ const old=current.office==='township'?restoreTaichung2005TownshipSource(prior,pin):prior;
+ if(!old)return null;
+ const bytes=Buffer.from(JSON.stringify(old)+'\n'),hash=require('node:crypto').createHash;
+ return hash('sha256').update(bytes).digest('hex')===pin.sha256&&hash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')===pin.blob?old:null;
+}
 function checkedCouncil2005IndRosterReference(s){
  const hash=b=>require('node:crypto').createHash('sha256').update(b).digest('hex'),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  const proofSHA='fed7e09a90cb808bc8b5e5bfdc0742c8b0cb0a048f48eb2fe3c59d02993497fe';
@@ -542,13 +559,15 @@ function checkedCouncil2005IndRosterReference(s){
      // never alter the original voting unit, name or statistics, and recheck the old pin.
      const fengshanExecSource=current.countyCode==='10012'&&['mayor','council'].includes(current.office)&&pin.path==='assets/village-elections/2005-'+current.office+'-regional/10012.json'&&current.year===2005&&current.electionDate==='2005-12-03'&&current.ballot==='regional'&&current.nature==='regular';
      const taitungCitySource=current.countyCode==='10014'&&['mayor','council','township'].includes(current.office)&&pin.path==='assets/village-elections/2005-'+current.office+'-regional/10014.json'&&current.year===2005&&current.electionDate==='2005-12-03'&&current.ballot==='regional'&&current.nature==='regular'&&!!current.taitungCity2005Stable46Reference;
+     const dayaSource=current.countyCode==='10006'&&['mayor','council','township'].includes(current.office)&&pin.path==='assets/village-elections/2005-'+current.office+'-regional/10006.json'&&current.year===2005&&current.electionDate==='2005-12-03'&&current.ballot==='regional'&&current.nature==='regular'&&!!current.daya2004to2005Stable12Reference;
      let old;
-     if(townshipSource&&current.countyCode==='10012'||fengshanExecSource)old=restoreKaohsiung2005IndigenousSource(current,pin);
+     if(dayaSource)old=restoreTaichung2005DayaIndigenousSource(current,pin);
+     else if(townshipSource&&current.countyCode==='10012'||fengshanExecSource)old=restoreKaohsiung2005IndigenousSource(current,pin);
      else if(taitungCitySource){
       // Verify the exact later 46 reference overlay before the independently pinned 68-scope original. Both old source hashes still apply.
       const prior=checkedTaitungCity2005StableProof(current);old=prior&&(hash(JSON.stringify(prior)+'\n')===pin.sha256?prior:current.office==='council'?checkedPTTD2005Proof(prior):null);
      }else old=townshipSource?(current.countyCode==='10004'?checkedHsinchuTownship2005Proof(current):current.countyCode==='10006'?restoreTaichung2005TownshipSource(current,pin):checkedMCTownship2005Proof(current)):checkedMC2005CouncilProof(current)||checkedHS2005CouncilProof(current)||checkedPTTD2005Proof(current);
-     if(!old||(!townshipSource&&!fengshanExecSource&&!taitungCitySource&&(pin.path!=='assets/village-elections/2005-council-regional/'+current.countyCode+'.json'||!['10004','10005','10007','10013','10014'].includes(current.countyCode)))||hash(JSON.stringify(old)+'\n')!==pin.sha256)throw Error('2005 same-day source digest');
+     if(!old||(!townshipSource&&!fengshanExecSource&&!taitungCitySource&&!dayaSource&&(pin.path!=='assets/village-elections/2005-council-regional/'+current.countyCode+'.json'||!['10004','10005','10007','10013','10014'].includes(current.countyCode)))||hash(JSON.stringify(old)+'\n')!==pin.sha256)throw Error('2005 same-day source digest');
      d=old;
     }
     originalRegionalSources.set(pin.path,d);
@@ -2535,4 +2554,4 @@ function reconcile(s){
  }
  return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile,restoreTaichung2005TownshipSource,restoreKaohsiung2005IndigenousSource,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes,restoreChiayi0405DecemberSourceBytes};
+module.exports={compare,reconcile,restoreTaichung2005TownshipSource,restoreTaichung2005DayaIndigenousSource,restoreKaohsiung2005IndigenousSource,datongVersionParents,verifiedMayor1993BracketSource,restoreWestNorthDecemberSourceBytes,restoreChiayi0405DecemberSourceBytes};
