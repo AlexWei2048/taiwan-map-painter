@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 1,
+  "number": 785,
+  "head": "4894163152a249790336b10289463f73094dc9e0",
+  "reviewedAtMain": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
+  "actualPublishedMain": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
+  "scope": "data",
+  "githubStateAtReview": "closed",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/785",
+  "originalResearchPins": [
+    {
+      "path": "reports/research-handoffs/2026-taipei-regional-council-village-returns.md",
+      "head": "b5b2385758b29f5e340868f07c29a7a1c9ae01ff",
+      "main": "b5b2385758b29f5e340868f07c29a7a1c9ae01ff"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/bundle-00.tar.gz",
+      "head": "756165bd6afb870c743ea4f88385fff2666a2dec",
+      "main": "756165bd6afb870c743ea4f88385fff2666a2dec"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/bundle-01.tar.gz",
+      "head": "927eb1401ea4836401089193d7fc62e468abf958",
+      "main": "927eb1401ea4836401089193d7fc62e468abf958"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/bundle-02.tar.gz",
+      "head": "d54caed4053f4a26f2e2d30e82fbfaf1cd218e1a",
+      "main": "d54caed4053f4a26f2e2d30e82fbfaf1cd218e1a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/html-files.txt",
+      "head": "82cbbc2a29e30d5e58478b5335594accd9ead670",
+      "main": "82cbbc2a29e30d5e58478b5335594accd9ead670"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/metrics.json",
+      "head": "27f8889fa73b93f513255c198daf1541374d84cc",
+      "main": "27f8889fa73b93f513255c198daf1541374d84cc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/official-page-index.json.gz",
+      "head": "d05115e10f535b7d73368267bf44fac0a5b4b3a0",
+      "main": "d05115e10f535b7d73368267bf44fac0a5b4b3a0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/original-village-csv.tar.gz",
+      "head": "65c9b73fb610c2275d9c28d8abfa92e72358afe7",
+      "main": "65c9b73fb610c2275d9c28d8abfa92e72358afe7"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/reconciliation.json.gz",
+      "head": "144918a51879451bdc2ed3a881eb6a791da6d1c2",
+      "main": "144918a51879451bdc2ed3a881eb6a791da6d1c2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/research-record.json",
+      "head": "45f73b70141661013ece2801f846357781eecf95",
+      "main": "45f73b70141661013ece2801f846357781eecf95"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/source-differences.json",
+      "head": "9a4e674c7b2077843429ef02d2c47f6695220469",
+      "main": "9a4e674c7b2077843429ef02d2c47f6695220469"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/sources.json",
+      "head": "d0edfad9dbff79a79516be71942ce686b3e98e31",
+      "main": "d0edfad9dbff79a79516be71942ce686b3e98e31"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/station-statistics.json.gz",
+      "head": "1e9856409adbb3332e8a1ed67271ecb792e783cd",
+      "main": "1e9856409adbb3332e8a1ed67271ecb792e783cd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/table.py",
+      "head": "cc91cd42acca681d5586f1a80f7a3d3644112e1d",
+      "main": "cc91cd42acca681d5586f1a80f7a3d3644112e1d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/verify.py",
+      "head": "a1e55df2a2030339f199691bef40aa38fc102ef1",
+      "main": "a1e55df2a2030339f199691bef40aa38fc102ef1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/village-returns.json.gz",
+      "head": "4d8a8acfd710a24f48b8161c2921f638ef0a2527",
+      "main": "4d8a8acfd710a24f48b8161c2921f638ef0a2527"
+    }
+  ],
+  "allSixteenOriginalHeadAndMainExact": true,
+  "sourceReplay": {
+    "command": "python verify.py",
+    "allSixGeneratedOutputsByteExact": true,
+    "sourceHashesExact": true,
+    "stations": 1790,
+    "villages": 456,
+    "districts": 6,
+    "administrativeDistricts": 12,
+    "candidates": 92,
+    "villageCandidateCells": 7193,
+    "stationStatisticFields": 7160,
+    "villageStatisticFields": 1824,
+    "mainFieldMatches": 496,
+    "certifiedWinners": 59,
+    "countyRegionalStats": [
+      2013210,
+      1452745,
+      1428565,
+      24180
+    ],
+    "stationDenominatorDifferencesVsMayor": 1544,
+    "exactPollingDayBoundary": false,
+    "voteConflictCells": 0,
+    "precinctCandidatePages": 0,
+    "freshOfficialLegal": {
+      "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+      "bytes": 523029,
+      "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+      "page": 3
+    },
+    "freshOfficialWinners": {
+      "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+      "bytes": 1140445,
+      "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794"
+    }
+  },
+  "formalAndLive": {
+    "formalVillages": 456,
+    "formalVoteCells": 7193,
+    "formalStats": 1824,
+    "formalDiffs": [],
+    "stationPointers": 1790,
+    "stationPointerUnique": 1790,
+    "stationPointerDiffs": [],
+    "originalPrecinctStats": 7160,
+    "upperRows": 276,
+    "upperContests": 6,
+    "currentUpperCandidateDiffs": [],
+    "currentUpperStatDiffs": [],
+    "currentRawOfficialCodeNullCount": 456,
+    "sample": {
+      "id": "2026-11-28:council:63000:01:士林區:三玉里",
+      "sourceCode": null,
+      "statistics": {
+        "registered_voters": 4650,
+        "ballots_cast": 3372,
+        "valid_votes": 3305,
+        "invalid_votes": 67
+      },
+      "votes": [
+        [
+          "council:63000:01:003",
+          209
+        ],
+        [
+          "council:63000:01:001",
+          136
+        ],
+        [
+          "council:63000:01:019",
+          166
+        ],
+        [
+          "council:63000:01:009",
+          201
+        ],
+        [
+          "council:63000:01:008",
+          170
+        ],
+        [
+          "council:63000:01:018",
+          30
+        ],
+        [
+          "council:63000:01:020",
+          26
+        ],
+        [
+          "council:63000:01:005",
+          107
+        ],
+        [
+          "council:63000:01:012",
+          34
+        ],
+        [
+          "council:63000:01:017",
+          14
+        ],
+        [
+          "council:63000:01:013",
+          329
+        ],
+        [
+          "council:63000:01:015",
+          47
+        ],
+        [
+          "council:63000:01:006",
+          296
+        ],
+        [
+          "council:63000:01:002",
+          386
+        ],
+        [
+          "council:63000:01:016",
+          10
+        ],
+        [
+          "council:63000:01:011",
+          329
+        ],
+        [
+          "council:63000:01:014",
+          6
+        ],
+        [
+          "council:63000:01:004",
+          93
+        ],
+        [
+          "council:63000:01:010",
+          473
+        ],
+        [
+          "council:63000:01:007",
+          243
+        ]
+      ]
+    },
+    "remaining": {
+      "core": [
+        {
+          "taskId": "20f544c62f4a9988a8563c0a",
+          "field": "geography_verification",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": ""
+        },
+        {
+          "taskId": "c743283ea5bcf07c386ae3db",
+          "field": "boundary_verification",
+          "electorate": "",
+          "level": "county",
+          "county": "台北市",
+          "district": ""
+        }
+      ],
+      "parents": [
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:士林區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 51
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:北投區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 42
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:南港區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 20
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:內湖區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 39
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:松山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 33
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:信義區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 41
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:中山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 42
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:大同區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 25
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:中正區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 31
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:萬華區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 36
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:大安區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 53
+          }
+        },
+        {
+          "id": "village:2026-council-regional:63000:source:2026-mayor:63000:文山區",
+          "fields": [
+            "independent_source_review",
+            "election_date_boundary",
+            "cross_year_comparability",
+            "official_village_code",
+            "election_date_roster",
+            "historical_divisions",
+            "station_mapping_review",
+            "official_town_code"
+          ],
+          "gapCounts": {
+            "official_village_code": 43
+          }
+        }
+      ]
+    },
+    "actualAll456VillageRowsAnd1790StationPointersExact": true,
+    "actual276UpperCandidateRowsAnd6ContestValuesExact": true,
+    "actualTwoPublishedBytesExact": true,
+    "publishedFiles": [
+      "assets/village-elections/2026-council-regional/63000.json 1157728 9f2f70abf4d7415e24d43b9ed45e7bc9d09cd5509dc19fb537791652f87d7bca",
+      "assets/history-2026.json 6125170 ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc"
+    ],
+    "officialCodesNullAll456": true
+  },
+  "actualLiveUI": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027-01-01 09:43 Beijing",
+    "mapPaths": 456,
+    "tableRows": 7193,
+    "referenceMatch": 456,
+    "sample": {
+      "id": "2026-11-28:council:63000:01:士林區:三玉里",
+      "sourceCode": null,
+      "statistics": {
+        "registered_voters": 4650,
+        "ballots_cast": 3372,
+        "valid_votes": 3305,
+        "invalid_votes": 67
+      },
+      "votes": [
+        [
+          "council:63000:01:003",
+          209
+        ],
+        [
+          "council:63000:01:001",
+          136
+        ],
+        [
+          "council:63000:01:019",
+          166
+        ],
+        [
+          "council:63000:01:009",
+          201
+        ],
+        [
+          "council:63000:01:008",
+          170
+        ],
+        [
+          "council:63000:01:018",
+          30
+        ],
+        [
+          "council:63000:01:020",
+          26
+        ],
+        [
+          "council:63000:01:005",
+          107
+        ],
+        [
+          "council:63000:01:012",
+          34
+        ],
+        [
+          "council:63000:01:017",
+          14
+        ],
+        [
+          "council:63000:01:013",
+          329
+        ],
+        [
+          "council:63000:01:015",
+          47
+        ],
+        [
+          "council:63000:01:006",
+          296
+        ],
+        [
+          "council:63000:01:002",
+          386
+        ],
+        [
+          "council:63000:01:016",
+          10
+        ],
+        [
+          "council:63000:01:011",
+          329
+        ],
+        [
+          "council:63000:01:014",
+          6
+        ],
+        [
+          "council:63000:01:004",
+          93
+        ],
+        [
+          "council:63000:01:010",
+          473
+        ],
+        [
+          "council:63000:01:007",
+          243
+        ]
+      ]
+    },
+    "officialCodePendingShown": true,
+    "originalSourceLink": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+    "legalBoundaryAndCrossYearStillPending": true,
+    "guestbookHidden": true
+  },
+  "remaining": {
+    "core": [
+      {
+        "taskId": "20f544c62f4a9988a8563c0a",
+        "field": "geography_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "台北市",
+        "district": ""
+      },
+      {
+        "taskId": "c743283ea5bcf07c386ae3db",
+        "field": "boundary_verification",
+        "electorate": "",
+        "level": "county",
+        "county": "台北市",
+        "district": ""
+      }
+    ],
+    "parents": [
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:士林區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 51
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:北投區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 42
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:南港區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 20
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:內湖區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 39
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:松山區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 33
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:信義區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 41
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:中山區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 42
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:大同區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 25
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:中正區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 31
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:萬華區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 36
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:大安區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 53
+        }
+      },
+      {
+        "id": "village:2026-council-regional:63000:source:2026-mayor:63000:文山區",
+        "fields": [
+          "independent_source_review",
+          "election_date_boundary",
+          "cross_year_comparability",
+          "official_village_code",
+          "election_date_roster",
+          "historical_divisions",
+          "station_mapping_review",
+          "official_town_code"
+        ],
+        "gapCounts": {
+          "official_village_code": 43
+        }
+      }
+    ]
+  },
+  "dependencies": [
+    [
+      "assets/history-2026.json",
+      "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    ],
+    [
+      "assets/map-villages-current-1.json",
+      "085057159172a52deaf5da7cda71a16e8c3897b4"
+    ],
+    [
+      "assets/map-villages-current-2.json",
+      "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    ],
+    [
+      "assets/village-elections/2026-council-regional/63000.json",
+      "71737578dda9a578c62184e40f54f137ef9ad50f"
+    ],
+    [
+      "assets/village-elections/manifest.json",
+      "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    ],
+    [
+      "history-coverage.js",
+      "8b56f64fd4032739ed14b71324e8510309509c1f"
+    ],
+    [
+      "history-loader.js",
+      "86af82c4614dfe6156e7772da70283b4ccc64c2b"
+    ],
+    [
+      "history-village-core.js",
+      "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44"
+    ],
+    [
+      "history-villages.js",
+      "746a3ae29f2ee513ee2ce4cd50a101bf001cf312"
+    ],
+    [
+      "reports/backfill-task-library.json",
+      "f54402c8de10106a85a5ddaac228f02ac994dac2"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-mayor-village-returns/station-statistics.json.gz",
+      "f94930971a71ad5d933c30742773d71dc8e28f4f"
+    ],
+    [
+      "reports/village-backfill-queue.json",
+      "0192147f1d3d8bbbe89792f1fb0250d26afef6fc"
+    ]
+  ],
+  "exclusions": [
+    "Only regional districts1–6, no duplicated #784 mayor ballot or indigenous ballots; no precinct candidate votes claimed.",
+    "TaiwanVotes same-origin data crosschecked against official higher-level source, independent count not established.",
+    "All456 official village codes still pending and 12 parents with eight fields plus2 core retain. No new data, maps, closure, freeze or task reduction."
+  ],
+  "netNewData": 0,
+  "newMapCoverage": 0,
+  "taskDelta": 0,
+  "closureApproved": false,
+  "freezeApproved": false
+}
