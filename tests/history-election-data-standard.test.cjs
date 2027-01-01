@@ -16,7 +16,16 @@ test('all six expansion cycles share the browser loader and generate actionable 
   const r=await loadExpansionCoverage(office,year,norm,fetcher);
   assert.equal(r.office,office);assert.equal(r.year,year);assert.ok(r.all&&r.counties.length);
   const scan=scanExpansionCoverage(r);
-  assert.ok(scan.issues.some(x=>x.fields==='source_verification'));
+  if(office==='governor'&&year===1994){
+   assert.equal(r.all.verifiedFieldCount,3222);
+   assert.equal(r.counties.length,21);
+   for(const e of [r.all,...r.counties]){
+    assert.deepEqual(e.evidenceDimensions,{roster:true,source:true,geography:true,boundary:false});
+    assert.equal(e.verificationStatus,'partial');
+    assert.deepEqual(e.verificationSummary,{passed:e.verifiedFieldCount,total:e.verifiedFieldCount,conflicts:0,unread:0});
+   }
+   assert.deepEqual(scan.issues.map(x=>x.fields),['historical_boundary']);
+  }else assert.ok(scan.issues.some(x=>x.fields==='source_verification'));
   assert.ok(scan.issues.every(x=>x.year===year&&x.office===office&&x.status!=='missing'));
   if(office==='governor'||office==='national-assembly'&&year===2005)assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
   else if(office==='provincial-council'&&[1989,1994].includes(year)){
