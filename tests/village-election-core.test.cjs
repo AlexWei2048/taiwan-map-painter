@@ -93,8 +93,21 @@ test('Village survey events distinguish namesakes, correction dates and split da
  }
 });
 test('Village 2026 reviewed display aliases require the exact ballot row and actual station',()=>{
- const proof=require('../sources/villages/2026-reference-review.json'),registry=require('../assets/village-geography.json');
- let checked=0;
+ const proof=require('../sources/villages/2026-reference-review.json'),registry=require('../assets/village-geography.json'),crypto=require('node:crypto');
+ const officialPath='sources/history-expansion/research/2026-new-taipei-ris-cec-official-code-2070/evidence.json',official=require('../'+officialPath),identity={kind:'official_ris_cec_election_period',proofFile:officialPath,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'};
+ const pins=new Map([['2026-11-28:mayor:65000:瑞芳區:濓新里','65000120027'],['2026-11-28:mayor:65000:瑞芳區:濓洞里','65000120028'],['2026-11-28:council:65000:10:瑞芳區:濓新里','65000120027'],['2026-11-28:council:65000:10:瑞芳區:濓洞里','65000120028']]);
+ const blob=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),pack=v=>Buffer.from(JSON.stringify(v)+'\n'),oldShards=new Map(),seen=new Set();
+ assert.equal(blob(fs.readFileSync(path.join(__dirname,'..',officialPath))),'6ffe66923c40701366a4a981382ce9d674bf8d2f');
+ for(const [office,q] of Object.entries(official.ballots)){
+  const current=require('../'+q.path),old=structuredClone(current),rows=new Map(q.acceptedRows.map(r=>[r[0],r])),holds=new Set(q.heldRows.map(r=>r.id));
+  assert.equal(current.office,office);assert.equal(blob(pack(current)),q.newBlob);assert.equal(rows.size,1035);assert.equal(holds.size,4);
+  for(const u of old.units){const row=rows.get(u.id);if(!row){assert.ok(holds.has(u.id));assert.equal(u.sourceCode,null);assert.equal(u.sourceCodeStatus,'not_in_source_pending');assert.equal(u.sourceCodeEvidence,undefined);continue}
+   assert.deepEqual([u.sourceCode,u.townOfficial,u.nameOfficial,u.stationIds,u.sourceGrain],[row[1],row[2],row[3],row[6],row[7]]);assert.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');assert.deepEqual(u.sourceCodeEvidence,identity);
+   u.sourceCode=null;u.sourceCodeStatus='not_in_source_pending';delete u.sourceCodeEvidence;
+  }
+  assert.equal(blob(pack(old)),q.oldBlob);oldShards.set(q.path,old);
+ }
+ let checked=0,officialChecked=0;
  for(const pair of proof.pairs){
   const code=pair.feature.slice(0,5);
   const feature=registry.reference.countyParts[code].flatMap(n=>require('../assets/map-villages-current-'+n+'.json')).find(f=>f.id===pair.feature);
@@ -102,15 +115,25 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
    const sh=d.counties.find(c=>c.code===code);
    if(!sh)continue;
    for(const u of require('../'+sh.file).units.filter(u=>pair.unitIds.includes(u.id))){
-    assert.equal(u.sourceCode,null);
-    assert.equal(C.referenceMatch(u,[feature])?.feature,feature);
+    assert.ok(!seen.has(u.id));seen.add(u.id);
+    let old=u;
+    if(pins.has(u.id)){
+     const q=official.ballots[require('../'+sh.file).office],rows=q.acceptedRows.filter(r=>r[0]===u.id);assert.equal(sh.file,q.path);assert.equal(rows.length,1);assert.deepEqual(rows[0].slice(1,4),[pins.get(u.id),pair.town,pair.name]);assert.deepEqual(rows[0][6],[pair.station]);
+     assert.equal(u.sourceCode,pins.get(u.id));assert.equal(u.sourceCode,pair.feature);assert.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');assert.deepEqual(u.sourceCodeEvidence,identity);
+     old=oldShards.get(sh.file).units.find(x=>x.id===u.id);assert.ok(old);assert.deepEqual(u.votes,old.votes);assert.deepEqual(u.statistics,old.statistics);
+     assert.equal(C.referenceMatch(u,[feature])?.feature,feature);
+     for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'},{sourceCode:'65000120000'},{sourceCodeEvidence:{...identity,proofFile:'other'}},{votes:u.votes.map((v,i)=>i?[...v]:[v[0],v[1]+1])},{statistics:{...u.statistics,valid_votes:u.statistics.valid_votes+1}}])assert.equal(C.referenceMatch({...u,...change},[feature]),null);
+     officialChecked++;
+    }else {assert.equal(u.sourceCode,null);assert.equal(u.sourceCodeEvidence,undefined);}
+    assert.equal(old.sourceCode,null);
+    assert.equal(C.referenceMatch(old,[feature])?.feature,feature);
     for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'}])
-     assert.equal(C.referenceMatch({...u,...change},[feature]),null);
+     assert.equal(C.referenceMatch({...old,...change},[feature]),null);
     checked++;
    }
   }
  }
- assert.equal(checked,12);
+ assert.equal(checked,12);assert.equal(officialChecked,4);assert.deepEqual([...pins.keys()].filter(id=>!seen.has(id)),[]);
 });
 
  test('legend totals include votes from nonpainted units and do not merge independent candidates',()=>{const candidates=[{id:'a',name:'甲',party:'无党籍',number:1},{id:'b',name:'乙',party:'无党籍',number:2}];const unit=(id,a,b)=>({id,statistics:{valid_votes:a+b,invalid_votes:0,ballots_cast:a+b,registered_voters:a+b},votes:[['a',a],['b',b]]});const rs=[C.result(unit('one',60,40),candidates),C.result(unit('two',10,90),candidates)];const t=C.legendVoteTotals(rs,'candidate',(_,c)=>c.id);assert.equal(t.total,200);assert.equal(t.share('a'),35);assert.equal(t.share('b'),65);assert.deepEqual(C.canvasInsetBox([20,160,140,220],[42,172,130,239]),[20,160,140,244]);});
