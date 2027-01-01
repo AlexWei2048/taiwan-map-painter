@@ -2,7 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const C=require('../history-village-core.js'),read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8')),sha=s=>crypto.createHash('sha256').update(s).digest('hex'),r=read('assets/village-geography.json');
 for(const k of ['mayor','council']){
-const s=read('assets/village-elections/2005-'+k+'-regional/10012.json'),{fengshan2005ExecutiveCouncil74Reference:pin,...old}=s,p=read(pin.proofFile),oldf=read(p.geometry.geometryFiles[0]),f=p.geometry.geometryFiles.flatMap(read);
+const live=read('assets/village-elections/2005-'+k+'-regional/10012.json'),s=require('./helpers/kaohsiung-exec71-proof.cjs').verifyAndPriorKhExec71(live,r),{fengshan2005ExecutiveCouncil74Reference:pin,...old}=s,p=read(pin.proofFile),oldf=read(p.geometry.geometryFiles[0]),f=p.geometry.geometryFiles.flatMap(read);
 const oldM=C.shardReferenceMatches(old,oldf),newM=C.shardReferenceMatches(s,f);
 const loc=(a,b,m)=>C.displayLocations(a,C.shardGeometrySelection(r,a),b,m,C.shardCombinedReferences(a,b),r);
 test(k+' original independent ballot exact, 74 historical references only, prior maps/votes/held unchanged',()=>{
