@@ -11,6 +11,7 @@ const parse=r=>Object.fromEntries(r.candidate_votes_by_ballot_number.split(';').
 const counts=rs=>Object.fromEntries(F.map(k=>[k,rs.reduce((n,r)=>n+Number(r[k]),0)]));
 const votes=(rs,nums)=>Object.fromEntries(nums.map(k=>[k,rs.reduce((n,r)=>n+(parse(r)[k]??0),0)]));
 function audit(read,s,main){
+ const prior=require('../history-village-core.js').pingtung2026OfficialCodesPrior(s);if(prior)s=prior;
  const b=s.ballot,e=expected[b],scope=read(dir+b+'-scope-sanitized.json'),summary=read(dir+'summary.json')[b];
  A.ok(e);A.deepEqual([s.year,s.office,s.countyCode,s.electionDate,s.coverageScope,s.mapRenderable,s.units.length],[2026,'council','10013','2026-11-28','pt681_'+b+'_disjoint_verified_villages',false,e.units+e.whole]);
  A.equal(s.acceptance.partialCoverage,true);A.equal(s.acceptance.sourceScopeSha256,scope.sha256);

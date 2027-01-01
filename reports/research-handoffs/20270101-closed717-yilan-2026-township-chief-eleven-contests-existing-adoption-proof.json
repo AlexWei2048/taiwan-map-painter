@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "number": 717,
+  "head": "5fbad6d6b166f9dfc28ef33d3230f815522ef5d0",
+  "reviewId": "20270101-closed717-yilan-2026-township-chief-eleven-contests-existing-adoption",
+  "reviewedAtMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/717",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-township-precinct-votes.md",
+      "blob": "2df6c004c426133fdaafc9f03a74771ab068afa6",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-1.tar.gz",
+      "blob": "bb482ba79cf7546f66efc7979faae4c8d439afcc",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-2.tar.gz",
+      "blob": "f4b2825f8f4dee3a1447ea5bfa2905472f6e401c",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-3.tar.gz",
+      "blob": "e78a05c93f679569d6e9cd0ffc65f799ecccb338",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-4.tar.gz",
+      "blob": "1f5b57a438ffc04a2166b4699464f67c41d7ce13",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/crosscheck.json",
+      "blob": "bc2212901753cf86342b95e5b55a8b0d0eddb3af",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/ledger-entry.json",
+      "blob": "b18fd1b7b47b4dab96f267764499a9ea839240d5",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/source-manifest.json",
+      "blob": "77ec3a7c4f5cf9bc8aec07e71e0f781d07513566",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "85655c362859b77317e810e125910ce6f1e2aaae",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/verify.py",
+      "blob": "93399d3a365b47ebc20cd7413d9e1b2281d99060",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-township-precinct-votes.md",
+      "blob": "2df6c004c426133fdaafc9f03a74771ab068afa6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-1.tar.gz",
+      "blob": "bb482ba79cf7546f66efc7979faae4c8d439afcc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-2.tar.gz",
+      "blob": "f4b2825f8f4dee3a1447ea5bfa2905472f6e401c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-3.tar.gz",
+      "blob": "e78a05c93f679569d6e9cd0ffc65f799ecccb338"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/cec-source-4.tar.gz",
+      "blob": "1f5b57a438ffc04a2166b4699464f67c41d7ce13"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/crosscheck.json",
+      "blob": "bc2212901753cf86342b95e5b55a8b0d0eddb3af"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/ledger-entry.json",
+      "blob": "b18fd1b7b47b4dab96f267764499a9ea839240d5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/source-manifest.json",
+      "blob": "77ec3a7c4f5cf9bc8aec07e71e0f781d07513566"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "85655c362859b77317e810e125910ce6f1e2aaae"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-township-precinct-votes/verify.py",
+      "blob": "93399d3a365b47ebc20cd7413d9e1b2281d99060"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-township-regional/10002.json",
+      "blob": "12045feacd0629a08135b86a33217f35747f9247"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "eae87027bf7e8d954c4736fb4a46e833e77f5e44"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "7297946df310b260889abd971929489e1d0afb8c"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "e7eb0673c46a9c1543ac430df61ce3a8e73c573c"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "20de9450e5b6a2044a45d7dfb11caeee6f861481"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "3eb2f91fc77e473c57a99c467c4bb59458c641bf"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "0ee63a444f756688bd3b1443ba07f0ea3a008c97"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-ordinary-ris-cec-official-code-701/evidence.json",
+      "blob": "b0d7081a70106b4be5f7ed8afbf71bafe8ea2b27"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/county-amendment-signed.pdf",
+      "blob": "c27ac45721f86bbbd043eb16af94e88552050beb"
+    },
+    {
+      "path": "reports/research-handoffs/20261219-datong-village-opening-vs-court.json",
+      "blob": "a595fdb9b2c207f97dcd2514e0c40bf8a8aa76fc"
+    }
+  ],
+  "originalReplay": {
+    "at": "2027-01-01T09:44:29.394Z",
+    "archiveSha256": [
+      "0d9f72924305b21c0d8f9bc605fcb7b98e72e73a932abf2f199f23172ecb2cf8",
+      "9695fb62fbafa678f0f03850074b91de7dbc37f9ee25b237109e164726cae71f",
+      "fccc8a49a1366fd821649787ac4c335eae1f2753946dd44f93845f03398e4975",
+      "ac514db58f701f222e62562ac0d523d833a57ea1c7cb28685e7f1e3d5e756dbd"
+    ],
+    "originalPinnedHistory": {
+      "commit": "5fbad6d6b166f9dfc28ef33d3230f815522ef5d0",
+      "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6"
+    },
+    "originalSourceFileCount": 460,
+    "originalStationCount": 436,
+    "originalVoteCells": 1128,
+    "originalZeroVoteCells": 0,
+    "originalUpperCandidateComparisons": 31,
+    "openingValidSum": 242730,
+    "turnoutArtifactSha256": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b",
+    "replay": "Original script PASS on its frozen pre-recount head history-2026 and original #713 stats. On current accepted c23 script intentionally fails at Datong because certified recount changed only two candidates. Current original candidate upper comparison independently exact for all other candidates."
+  },
+  "actualFormal": {
+    "publicRawSha256": "7cf54cffed46ae14f5b20b3b438bb897f98e7438261892ce4f7ade977266c91f",
+    "currentNarrowAdoption": {
+      "contests": 11,
+      "singleVillages": 227,
+      "existingFormalVoteCells": 591,
+      "existingStationPointers": 426,
+      "validVotes": 238860,
+      "separatelyPublishedVillageCodes": 227
+    },
+    "excludedDatongOpening": {
+      "contest": "township:10002:10002110",
+      "units": 10,
+      "stationPointers": 10,
+      "voteCells": 20,
+      "originalValid": 3870,
+      "officialVillageCodesMissing": 10,
+      "countyCandidateComparisons": [
+        {
+          "candidate": "胡文聪",
+          "opening": 1934,
+          "certified": 1932
+        },
+        {
+          "candidate": "赖正兰",
+          "opening": 1936,
+          "certified": 1934
+        }
+      ],
+      "noRecountVillageDistributionClaim": true
+    },
+    "exactVoteAndStatAggregation": "All 237 original whole village records and 436 station pointers sum exactly to archived candidate+stats; adoption receipt only 11 unchanged contests, 227 villages and 591 existing candidate cells. #713 stats excluded attribution."
+  },
+  "actualBrowser": {
+    "at": "2027-01-01T09:44:29.394Z",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027年1月1日 16:42（北京时间， GMT + 8）",
+    "scope": "2026 Yilan township chiefs, village layer",
+    "map": "237/237 current reference match including 10 opening-only Datong; actual table 611, only 591 within this narrow proof",
+    "sample": "宜兰市民族里",
+    "votes": [
+      654,
+      482,
+      22
+    ],
+    "candidates": [
+      "陈美玲",
+      "韩莹",
+      "杨仟慧"
+    ],
+    "turnout": "61.10%",
+    "validRate": "98.30%",
+    "originalSource": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+    "independentCode": "10002010036",
+    "datongVisibleCaveat": "Datong 寒溪村 live dialog original 411/312, no explicit opening-only label in this dialog; no certified village inference. Separate UI warning candidate needed, not counted."
+  },
+  "remaining": {
+    "taskKeys": [
+      "294f31b254775f383ad4a39a",
+      "ce42ea173671824fb1977099",
+      "village:2026-township-regional:10002:10002010",
+      "village:2026-township-regional:10002:10002020",
+      "village:2026-township-regional:10002:10002030",
+      "village:2026-township-regional:10002:10002040",
+      "village:2026-township-regional:10002:10002050",
+      "village:2026-township-regional:10002:10002060",
+      "village:2026-township-regional:10002:10002070",
+      "village:2026-township-regional:10002:10002080",
+      "village:2026-township-regional:10002:10002090",
+      "village:2026-township-regional:10002:10002100",
+      "village:2026-township-regional:10002:10002110",
+      "village:2026-township-regional:10002:10002120"
+    ],
+    "parents": 12,
+    "fieldsPerNonDatongParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "datongAdditionalField": "official_village_code",
+    "unitFieldGaps": {
+      "official_village_code": 10
+    }
+  },
+  "exclusions": [
+    "Only original #717 actual existing candidate vote adoption for eleven unchanged contests, 227 villages/591 cells/426 station pointers. Datong original opening values 10 villages/20 cells/10 stations excluded from certified-current scope; later official recount parent preserved, no allocation. #713 statistics and other original assignment/geographic evidence separate. 227 independently published official codes not counted again. No new votes/maps/fields/task reductions/closure/freeze."
+  ]
+}

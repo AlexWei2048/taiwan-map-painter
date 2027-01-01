@@ -1,0 +1,1 @@
+{"path":"scripts/council-reporting-pingtung-681-village-audit.cjs","operations":[{"old":"function audit(read,s,main){","new":"function audit(read,s,main){\n const prior=require('../history-village-core.js').pingtung2026OfficialCodesPrior(s);if(prior)s=prior;"}]}

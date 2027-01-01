@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "number": 749,
+  "head": "3e00f5d7a959f35e46903226b1c2d129317c054d",
+  "reviewedAtMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "reviewId": "20270101-closed749-yilan-two-legal-division-warnings-existing-adoption",
+  "scope": "map",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/749",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "WORK_PROGRESS.md",
+      "blob": "9a365b0789ee0a8393a7d7f676882bd71004abbc",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "blob": "c03f9d3f5f4c956be35ee528627fdc4ed91caba7",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-history/changes-202511-202604.json",
+      "blob": "34a8c026d69f5818cba2595628dc29c556b1eb77",
+      "status": "added"
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "5a95ba5d167d991b9110f0dfc0d81953add04359",
+      "status": "modified"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "71a55577ed3288ab06ad828f234c4ab89bf2f555",
+      "status": "modified"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "c7a78c1857d34c452d514eb937bb16cc9568f1c2",
+      "status": "modified"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "4d690e10869a6d973a76f8933e4813fbbbabd1c6",
+      "status": "modified"
+    },
+    {
+      "path": "index.html",
+      "blob": "f7e5970be54390c5a400bc09bb6c9e18fd328f34",
+      "status": "modified"
+    },
+    {
+      "path": "reports/research-handoffs/2025-11-village-boundary-ntpc-yilan.md",
+      "blob": "e20bd4020071f0d9daa9a0c74eb246f856c194ac",
+      "status": "added"
+    },
+    {
+      "path": "reports/research-handoffs/2026-02-04-village-boundary-yuanshan-guantian.md",
+      "blob": "e75bee50924eb86b55c8d5c9f598b870f580d4fe",
+      "status": "added"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "39a5d5591fc2f6cfe69795cd37458c1fb32cc9f4",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-completeness.json",
+      "blob": "d992d30d74990cf3f3817e02342b75dd6c9bca89",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-completeness.md",
+      "blob": "57d6adf737ab1776799ae0f76afa5af5a733071c",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-evaluation.json",
+      "blob": "cc9dfb1d298ecc51066e021f6365a3732f68ee14",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/audit_village_elections.cjs",
+      "blob": "f08cc601a34d2925773731eaf72ce17f5e533bce",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/build_village_revisions.py",
+      "blob": "f46f03ddc027d8ba6ca02af0cef957483f8d893e",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/changes.csv",
+      "blob": "7ee8cc4c51125636d854c4ac8e70ec8145e956c9",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/ledger-entry.json",
+      "blob": "43c09e2529eeea0060d23d12638e699fc67c52f1",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/verify.py",
+      "blob": "3c9082c03edba800902d0c8e04dd06a4aa204226",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/zhuangwei-relations.json",
+      "blob": "829b3eb5f6a00d066a6ded305f7f9f05ef8da3a6",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/changes.csv",
+      "blob": "4949ee627a0807912f6e5cee91c18cb5d04a3cee",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/ledger-entry.json",
+      "blob": "835d6f2ed139b427d5342b7a529ade058e88a43d",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/relations.json",
+      "blob": "5849335fe62e8a242e11ad4c59072baef9438594",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/verify.py",
+      "blob": "855d4e3728fc926d5bc32742157aaae01b03100a",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/2026-boundary-evidence.json",
+      "blob": "7ca471935135c01785b4624bd65428c95b86635a",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/2026-reference-review.json",
+      "blob": "37a9ae7e01f4cf21dbe40df6e1654c5c191c3f3c",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/apr.pdf.gz",
+      "blob": "8d2a79d284b458e53ea3aa949644352b66d55690",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/feb.pdf.gz",
+      "blob": "457b7f3cd283981c808a5db7b2fa467d94431614",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/gt.pdf.gz",
+      "blob": "d021327121a65b14b211ffb2583d9d8ba709a7f7",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/nov2025.pdf.gz",
+      "blob": "345276e7ee4850e9a269440cd9cf944df078c9c9",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/village-code.html.gz",
+      "blob": "7ac42d8c2df1175bce6913cd350062ba2fb72419",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/ys-cec.pdf.gz",
+      "blob": "ce4f1c9014ca191eaf30b1534b89fa5a56d59dbc",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2026/boundary-review/zhuangwei.pdf.gz",
+      "blob": "a8a6689e280532e825d36c1837164cac229db912",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/research-ledger.json",
+      "blob": "c8ccf44420a248fa6158283f9b812c215a7ac733",
+      "status": "modified"
+    },
+    {
+      "path": "tests/village-browser.mjs",
+      "blob": "439b8d59ab825f556282a10d3b33ce201f0f3130",
+      "status": "modified"
+    },
+    {
+      "path": "tests/village-election-core.test.cjs",
+      "blob": "c102ea37f1493f1d8d66ac3b6d8b3aabe2150fce",
+      "status": "modified"
+    }
+  ],
+  "originalFilePins": {
+    "reports/research-handoffs/2025-11-village-boundary-ntpc-yilan.md": "e20bd4020071f0d9daa9a0c74eb246f856c194ac",
+    "reports/research-handoffs/2026-02-04-village-boundary-yuanshan-guantian.md": "e75bee50924eb86b55c8d5c9f598b870f580d4fe",
+    "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/changes.csv": "7ee8cc4c51125636d854c4ac8e70ec8145e956c9",
+    "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/ledger-entry.json": "43c09e2529eeea0060d23d12638e699fc67c52f1",
+    "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/verify.py": "3c9082c03edba800902d0c8e04dd06a4aa204226",
+    "sources/history-expansion/research/2025-11-village-boundary-ntpc-yilan/zhuangwei-relations.json": "829b3eb5f6a00d066a6ded305f7f9f05ef8da3a6",
+    "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/changes.csv": "4949ee627a0807912f6e5cee91c18cb5d04a3cee",
+    "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/ledger-entry.json": "835d6f2ed139b427d5342b7a529ade058e88a43d",
+    "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/relations.json": "5849335fe62e8a242e11ad4c59072baef9438594",
+    "sources/history-expansion/research/2026-02-04-village-boundary-yuanshan-guantian/verify.py": "855d4e3728fc926d5bc32742157aaae01b03100a",
+    "sources/villages/2026-boundary-evidence.json": "7ca471935135c01785b4624bd65428c95b86635a",
+    "sources/villages/raw/2026/boundary-review/apr.pdf.gz": "8d2a79d284b458e53ea3aa949644352b66d55690",
+    "sources/villages/raw/2026/boundary-review/feb.pdf.gz": "457b7f3cd283981c808a5db7b2fa467d94431614",
+    "sources/villages/raw/2026/boundary-review/gt.pdf.gz": "d021327121a65b14b211ffb2583d9d8ba709a7f7",
+    "sources/villages/raw/2026/boundary-review/nov2025.pdf.gz": "345276e7ee4850e9a269440cd9cf944df078c9c9",
+    "sources/villages/raw/2026/boundary-review/ys-cec.pdf.gz": "ce4f1c9014ca191eaf30b1534b89fa5a56d59dbc",
+    "sources/villages/raw/2026/boundary-review/zhuangwei.pdf.gz": "a8a6689e280532e825d36c1837164cac229db912"
+  },
+  "formalAndRuntimePins": {
+    "assets/village-geography.json": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+    "assets/village-history/changes-202511-202604.json": "c23e857d6f6cfb5f203584eb4b65f3d764d859cc",
+    "assets/village-elections/2026-mayor-regional/10002.json": "80e4772579b77401d789539c004c537e4c1475c9",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-village-core.js": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+    "history-villages.js": "feaac034fd16272046b9bf87bed154228ed8ac05",
+    "history-loader.js": "65286a4c11773d7dced6ccc78345314eab582138",
+    "reports/village-backfill-queue.json": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba",
+    "reports/backfill-task-library.json": "7647408fa13924b5e43c99b43c63f0c35861aca5",
+    "assets/village-elections/2024-president-regional/10002.json": "6e3d7e6574d35d073cb119e4af08bf94b4abdf66",
+    "assets/village-elections/2024-president-regional/68000.json": "eef4fc933169d90b4fcdd762bfc5973ee69d633b",
+    "assets/village-elections/2024-president-regional/10005.json": "aefacbcff74c7398c669b5fbbac131771e38ba27",
+    "assets/village-elections/2024-president-regional/65000.json": "8b45932106ffd7216a3e29721b3ec7b6e5c5a9e4",
+    "assets/village-elections/2024-president-regional/64000.json": "1efcdd4dda2ca267c71421499338183090e3afaa",
+    "assets/village-elections/2024-president-regional/10014.json": "7558fa315aee96c5ac26ba31aa71a96c95c4ee77",
+    "assets/village-elections/2024-president-regional/67000.json": "e925d5f6224826366c90348043208b7593d012a6"
+  },
+  "originalReplay": {
+    "scripts": [
+      {
+        "researchPR": 690,
+        "records": 735,
+        "exactCSV": true,
+        "originalHashVerification": true
+      },
+      {
+        "researchPR": 691,
+        "records": 85,
+        "exactCSV": true,
+        "originalHashVerification": true
+      }
+    ],
+    "officialOriginalSixSha256": {
+      "apr.pdf": "09573f3e798311b2957d46556d470491035f6b7fa468444bcaa3fc3125f20ef9",
+      "feb.pdf": "b9385bc439f8921b61eab93a3bdce6af37b6fc57888abf689b336d180244298a",
+      "gt.pdf": "243b8961b581ba6ec60a317185170a6a02a2ec77131bb3d95aefafad6551987c",
+      "nov2025.pdf": "d112f49bbc8784e4ca74d34dbde2d72fa553c33d3195c99f0926fc92984da469",
+      "ys-cec.pdf": "5a8f3eb7c4ab203fbbdb7c09a03b30a99e272dd18665604e8f45842ea0e96b49",
+      "zhuangwei.pdf": "a3b66f9e9f483698ae17ee2467eefd72ad1a69618b742c02b185fb4c730a1ce9"
+    },
+    "allSixReadArchivedOriginalBytes": true,
+    "notFreshExternalDownload": true
+  },
+  "actualFormal": {
+    "events": [
+      {
+        "id": "zhuangwei-2025-12-01-reorganization",
+        "county": "宜兰县",
+        "effectiveFrom": "2025-12-01",
+        "verification": "official_notice_and_research_handoff",
+        "geometryStatus": "not_certified",
+        "comparability": "not_directly_comparable_without_verified_common_geometry",
+        "evidence": {
+          "url": "https://www.civil.taichung.gov.tw/21804/21807/21825/3130776",
+          "researchPR": 690,
+          "notice": "壯鄉民字第1140005436號",
+          "original": "sources/villages/raw/2026/boundary-review/zhuangwei.pdf.gz",
+          "sha256": "a3b66f9e9f483698ae17ee2467eefd72ad1a69618b742c02b185fb4c730a1ce9",
+          "page": 1
+        },
+        "changes": [
+          [
+            "壮围乡",
+            [
+              "忠孝村"
+            ],
+            [
+              "壮六村",
+              "顺和村"
+            ]
+          ],
+          [
+            "壮围乡",
+            [
+              "美城村"
+            ],
+            [
+              "美城村",
+              "美间村"
+            ]
+          ]
+        ],
+        "partialTransfers": [
+          [
+            "复兴村",
+            "壮六村"
+          ],
+          [
+            "过岭村",
+            "顺和村"
+          ],
+          [
+            "功劳村",
+            "顺和村"
+          ],
+          [
+            "古亭村",
+            "美城村"
+          ]
+        ],
+        "townCode": "10002060"
+      },
+      {
+        "id": "yuanshan-2026-03-01-split",
+        "county": "宜兰县",
+        "townCode": "10002070",
+        "effectiveFrom": "2026-03-01",
+        "verification": "official_notice_and_2026_returns",
+        "geometryStatus": "not_certified",
+        "comparability": "not_directly_comparable_without_verified_common_geometry",
+        "changes": [
+          [
+            "员山乡",
+            [
+              "员山村"
+            ],
+            [
+              "员山村",
+              "金古村",
+              "金泰村"
+            ]
+          ]
+        ],
+        "evidence": {
+          "researchPR": 691,
+          "url": "https://web.cec.gov.tw/api/file/baf947d9-3ba5-405d-8a70-f4d95c6595bb.pdf#page=2",
+          "notice": "宜選一字第11431501631號",
+          "page": 2,
+          "original": "sources/villages/raw/2026/boundary-review/ys-cec.pdf.gz",
+          "sha256": "5a8f3eb7c4ab203fbbdb7c09a03b30a99e272dd18665604e8f45842ea0e96b49"
+        }
+      }
+    ],
+    "originalEventObjectsExactlyEqual": true,
+    "runtime": "divisionChanges exact county, townCode and village name; boundaryFor includes official date warning (not geometrical certificate)",
+    "actualMayoralAffected": [
+      {
+        "id": "zhuangwei-2025-12-01-reorganization",
+        "townCode": "10002060",
+        "units": [
+          "復興村",
+          "過嶺村",
+          "壯六村",
+          "順和村",
+          "古亭村",
+          "功勞村",
+          "美城村",
+          "美間村"
+        ]
+      },
+      {
+        "id": "yuanshan-2026-03-01-split",
+        "townCode": "10002070",
+        "units": [
+          "金古村",
+          "金泰村",
+          "員山村"
+        ]
+      }
+    ],
+    "existingWarningUnits": 11,
+    "actualOnlineExactSHA256": {
+      "assets/village-geography.json": "f34c62a408b906fdd5b9eb2f5b77788703911611cee861faca61c73168648220",
+      "assets/village-elections/2026-mayor-regional/10002.json": "33627e17be2674d55166fd4987449c7f52d014d9bf8a0f380b5f137bd999a6e4",
+      "history-village-core.js": "9b69d411d1a8807ad4545fc2fcad85d0de05695db4a07db844592d862649e15c"
+    }
+  },
+  "actualBrowser": {
+    "livePage": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "publishedFooter": "2027年1月1日 14:19（北京时间， GMT + 8）",
+    "checked": [
+      "員山鄉金古村: 487 votes/52.03%, 18/18 reference maps, actual dialog displayed 2026-03-01 区划调整，跨年范围不可直接比较",
+      "壯圍鄉壯六村:333 votes/53.80%,16/16 reference maps, actual dialog displayed 2025-12-01 区划调整，跨年范围不可直接比较"
+    ],
+    "nonlegalBoundaryDisclaimer": true
+  },
+  "remaining": {
+    "taskKeys": [
+      "57a99a7c64dd00352be2acfc",
+      "b05d9efba4d6b523c8c19416",
+      "village:2026-mayor-regional:10002:10002060",
+      "village:2026-mayor-regional:10002:10002070"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "originalCodeFieldsStillHeld": 34,
+    "allParentTasksRetained": true,
+    "guantianExcluded": {
+      "event": "guantian-2026-04-30-split",
+      "reason": "actual raw mayor townCode source:2026-mayor:67000:官田區 not equal registry 67000100; warning absent on live 2026 東庄里. Do not claim this event scope until exact source binding and actual verified repair."
+    }
+  },
+  "exclusions": [
+    "Only two independently observed legal administrative event warnings across the 2026 Yilan mayor 11 affected units. No whole #749 closure or implication 820 survey dates are legal events; no adoption count for all 820 rows, 12 unrelated reference aliases, or Guantian warning. No new vote, statistic, map, boundary certification, comparability, official code or net task closure. Prior original archival evidence preserved; 34 original code gaps held as-of exact e75d1; future independently published code scope distinct."
+  ]
+}

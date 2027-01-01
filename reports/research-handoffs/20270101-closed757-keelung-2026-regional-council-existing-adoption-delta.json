@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "number": 757,
+  "head": "9e4e4ea5099ce93cc526827ba014d6db27ae1098",
+  "reviewId": "20270101-closed757-keelung-2026-regional-council-existing-adoption",
+  "reviewedAtMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20270101-closed757-keelung-2026-regional-council-existing-adoption-proof.json",
+  "taskKeys": [
+    "village-scope:council:2026:基隆市"
+  ],
+  "remaining": [
+    "7697b0fa4bdb3affc4146f32",
+    "b2f39f19a2a4d0200a30ef4d",
+    "village:2026-council-regional:10017:source:2026-council:10017:中正區",
+    "village:2026-council-regional:10017:source:2026-council:10017:信義區",
+    "village:2026-council-regional:10017:source:2026-council:10017:仁愛區",
+    "village:2026-council-regional:10017:source:2026-council:10017:中山區",
+    "village:2026-council-regional:10017:source:2026-council:10017:安樂區",
+    "village:2026-council-regional:10017:source:2026-council:10017:暖暖區",
+    "village:2026-council-regional:10017:source:2026-council:10017:七堵區"
+  ],
+  "retainedTaskKeys": [
+    "7697b0fa4bdb3affc4146f32",
+    "b2f39f19a2a4d0200a30ef4d",
+    "village:2026-council-regional:10017:source:2026-council:10017:中正區",
+    "village:2026-council-regional:10017:source:2026-council:10017:信義區",
+    "village:2026-council-regional:10017:source:2026-council:10017:仁愛區",
+    "village:2026-council-regional:10017:source:2026-council:10017:中山區",
+    "village:2026-council-regional:10017:source:2026-council:10017:安樂區",
+    "village:2026-council-regional:10017:source:2026-council:10017:暖暖區",
+    "village:2026-council-regional:10017:source:2026-council:10017:七堵區"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingFormalUnits": 157,
+    "existingFormalVoteCells": 1205,
+    "existingFormalStatisticsFields": 628,
+    "existingReferenceUnits": 157,
+    "actualOriginalRows": 288,
+    "actualOriginalVoteCells": 2265,
+    "newFormalAdoption": 0,
+    "releasePending": true,
+    "currentOfficialVillageCodeFields": 157
+  },
+  "exclusions": [
+    "Only preexisting regional council D1–7 157 whole-station village rolls, distinguish mayor #758 and special ballots #783; 576 original special station rows excluded from this adoption, no ordinary electorate mappings reused for them.",
+    "11 same-village neighbor overlaps preserved, no below-village vote allocation, no official legal boundary, official RIS administrative code or independent three-source claim. All seven village parent tasks and two core keys retained, no closure/freeze or new data counts."
+  ]
+}

@@ -108,6 +108,12 @@ if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation
   node --test tests/history-2026-datong-recount.test.cjs tests/history-datong-notice-version.test.cjs tests/history-datong-village-reconciliation.test.cjs tests/history-datong-village-version.test.cjs
   git add assets/history-2026.json assets/history-2026-availability.json assets/village-precincts/2026-{council,mayor-five-city,miaoli-executive}-intake.json
 fi
+# Materialize exactly the reviewed 2016 thirteen-source + 1024-map composite in its named release.
+if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("apply2016ThirteenNext1024Composite") is True else 1)'; then
+  python3 scripts/materialize_2016_thirteen_next1024.py
+  node --test tests/history-coverage-2016-islands-legislative-source.test.js tests/history-coverage-2016-east-chiayi-legislative-source.test.js tests/history-coverage-2016-north-three-legislative-source.test.js tests/history-coverage-2016-hsinchu-county-legislative-source.test.js tests/history-coverage-2016-nantou-county-legislative-source.test.js tests/history-coverage-2016-miaoli-county-legislative-source.test.js tests/history-coverage-2016-yunlin-county-legislative-source.test.js tests/history-coverage-2016-thirteen-legislative-composite.test.js tests/history-coverage-2016-thirteen-short-entry.test.cjs tests/history-loader-short-entry.test.cjs tests/history-2004-2005-taoyuan-stable515.test.cjs tests/history-2026-pingtung-indigenous-ris-official-village-code.test.cjs
+  git add -- history-coverage.js history-loader.js index.html map-v60.html
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

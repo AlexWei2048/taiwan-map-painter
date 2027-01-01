@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "number": 757,
+  "head": "9e4e4ea5099ce93cc526827ba014d6db27ae1098",
+  "reviewedAtMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "reviewId": "20270101-closed757-keelung-2026-regional-council-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/757",
+  "originalFilePins": {
+    "reports/research-handoffs/2026-keelung-council-village-returns.md": "fde86518417207ddbec29161a52b13557be28e70",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/crosscheck.json": "d7e074c431a510c633834844ade8df9c215a03b5",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/ledger-entry.json": "7626e915cb476f642e2f5bc518d80eb192e717c1",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/roster.py": "a578086fe4eed602085567ead9efdfd473378a9e",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/scope-check.json": "78dca72feea7c872a074d8d8809aa32e14ba305d",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/scope.ods": "a78c4b10421a685aae792b2c8afd4823f38b44e7",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-01.tar.gz": "d9d949d69d0f9fa810fc69526766cd834e4151ec",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-02.tar.gz": "219b865d489d84a161ec10bcee61dc2e6c47a241",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-03.tar.gz": "fe5b09b7162fa6b3e5c64bee58cd831d41432f79",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-04.tar.gz": "bfd637444eeb996a76320515b82d7c212837c038",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-05.tar.gz": "6934316ab0e0a7c67b7205b9d8b10941347e9d02",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-06.tar.gz": "68a8b460725b4afa299f6aa8b71578b35b495e45",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-07.tar.gz": "270670b51577421ddcfe4b6bb2b64e10da49f947",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-08.tar.gz": "0395548957c6716f154fe687244856032b577a75",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-09.tar.gz": "88aac719118ef8a1ce99160bb5a2d1de5e27d353",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-10.tar.gz": "4104a5d8d4838e64c6a578586918fae1545695c0",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/source-manifest.json.gz": "1536ea14105e17c62875085a461c2862b9e1ecc9",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/station-returns.json.gz": "be6ea9486bd83ab630ce25b32aa9a360e2380cc1",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/station-village-crosswalk.json": "1a2e9b7ea3ccd4a2af4a1ac2fd88cc4e9340c040",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/verify.py": "c79a1fb9888fa37cfaa7e23f17b61401eb9fc403",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/village-returns.json.gz": "4633f45519e14ae1f2f7d89a23f5c941f0c029f8",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/villages.py": "4c6bd3b8ecd68297a31780504a3f20d471516e1e",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/0110017.json": "2146e9f609f68633603197658c9d0faccab81384",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/0110017_deptLiNeighbor.json": "4c000c87c1dc05eb52d807d0c397d760d6921a69",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/10017_deptLi.json": "6db159bbfbec6f2a24b05a0d67afd41c75d07605",
+    "sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/voter.json": "3a407c2c98e811e8f020b007f8fd7d48807a84fe"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/map-villages-current-1.json": "085057159172a52deaf5da7cda71a16e8c3897b4",
+    "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "assets/village-elections/2026-council-regional/10017.json": "00cf1ebbcea14d3a4a5155808593b3ffd8280f9f",
+    "history-coverage.js": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9",
+    "history-loader.js": "65286a4c11773d7dced6ccc78345314eab582138",
+    "history-village-core.js": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+    "history-villages.js": "feaac034fd16272046b9bf87bed154228ed8ac05",
+    "reports/backfill-task-library.json": "7647408fa13924b5e43c99b43c63f0c35861aca5",
+    "reports/village-backfill-queue.json": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+  },
+  "originalReplay": {
+    "all26OriginalGitBlobsExact": true,
+    "commands": [
+      "python verify.py old-history-2026.json",
+      "python villages.py"
+    ],
+    "originalHistoryBaseline": "a6e5e5b8220aa7866a7513b33d317289f84e81a7",
+    "allReplayedOutputsByteExact": [
+      "source-manifest.json (decompressed archived gzip)",
+      "crosscheck.json",
+      "station-returns.json.gz",
+      "scope-check.json",
+      "station-village-crosswalk.json",
+      "village-returns.json.gz"
+    ],
+    "archivedCECOriginalHTMLPages": 915,
+    "freshOfficialScopeInputs": [
+      {
+        "name": "scope.ods",
+        "url": "https://web.cec.gov.tw/api/file/85d72681-d26d-4f57-9a75-15837cd70232.ods",
+        "sha256": "20a3bf1ba402a4add40355c5d5de3db6dbca0c599bda7042fa04cdbada96bd06",
+        "bytes": 14629
+      },
+      {
+        "name": "0110017.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017.json",
+        "sha256": "2d897d32cfea43cf6d6510f5004bd0a8d9ebaa87eb63daf2ce999dca4ccc2560",
+        "bytes": 63122
+      },
+      {
+        "name": "0110017_deptLiNeighbor.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017_deptLiNeighbor.json",
+        "sha256": "604a7656d07b0ef8635719026abeb954ad77e109897e677d0437e08e2d92e5fb",
+        "bytes": 11810
+      },
+      {
+        "name": "10017_deptLi.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10017_deptLi.json",
+        "sha256": "a5887f9d2ac361ae183abe898303cddd0677a450d2c4c094349b10d0f87f8855",
+        "bytes": 6327
+      },
+      {
+        "name": "voter.json",
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/voter.json",
+        "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7",
+        "bytes": 159
+      }
+    ],
+    "allFiveFreshSameBytesAsOriginal": true,
+    "allThreeBallotStationRows864": 864,
+    "allThreeBallotCandidateCells3993": 3993,
+    "allThreeBallotStatistics3456": 3456,
+    "allThreeBallotSourceZeroCandidateCells940": 940,
+    "allThreeBallotSourceZeroElectorateRows104": 104,
+    "regionalOnlyStationRows": 288,
+    "regionalOnlyStationCandidateCells": 2265,
+    "regionalOnlyStationStatisticsCells": 1152,
+    "regionalVillageCount": 157,
+    "regionalVillageVoteCells": 1205,
+    "regionalVillageStatisticsFields": 628,
+    "regionalCandidates": 53,
+    "regionalCountyStats": {
+      "registered_voters": 302545,
+      "ballots_cast": 192473,
+      "valid_votes": 188984,
+      "invalid_votes": 3489
+    },
+    "sameVillageNeighborOverlap11": 11,
+    "specialBallotOriginalRowsExcluded": 576,
+    "originalCECStationLabelsNotOfficialRISCode": true
+  },
+  "actualFormal": {
+    "all157VillageScopeNameCodeAndStationGroupingExact": true,
+    "all1205VoteCells628StatisticsExact": true,
+    "all288ScopeJsonPathAndStationSourceExact": true,
+    "all53RegionalCandidateIdentityNumbersGenderExact": true,
+    "actualAll157FormalSourceCodeNull": true,
+    "actual157ReferenceMapIDsExact": true,
+    "formalShard": {
+      "path": "assets/village-elections/2026-council-regional/10017.json",
+      "blob": "00cf1ebbcea14d3a4a5155808593b3ffd8280f9f",
+      "sha256": "e51587db02567913c102e88a0c921306b2d61832c6609f45147e3b5cf432ff11",
+      "bytes": 379977,
+      "actualLiveByteExact": true
+    },
+    "actualWinnerCountNotReverifiedThisScope": 30
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedOn": "2027-01-01T07:03:30.760Z",
+    "footer": "2027年1月1日 14:19（北京时间， GMT + 8）",
+    "selected": "2026基隆市县市议员区域·村里",
+    "coverage": "157 个单村里 · 0 个合并统计单元 · 参考地图匹配 157/157；当届准确边界与跨年同一性待核。",
+    "table": "157 个统计单元 · 1,205 条记录",
+    "sample": {
+      "unit": "中正區德義里",
+      "candidateVotes": {
+        "藍敏煌": 97,
+        "黃紀仁": 93,
+        "江清容": 70,
+        "呂美玲": 42,
+        "林廷翰": 38,
+        "林孟泓": 19,
+        "王珍玨": 11,
+        "張文彬": 6
+      },
+      "statistics": [
+        583,
+        385,
+        376,
+        9
+      ]
+    },
+    "nonElectionDayBoundaryLabel": "现行参考边界 2026-11-26 · 非投票日法定边界",
+    "applicationErrors": 0
+  },
+  "remaining": {
+    "taskKeys": [
+      "7697b0fa4bdb3affc4146f32",
+      "b2f39f19a2a4d0200a30ef4d",
+      "village:2026-council-regional:10017:source:2026-council:10017:中正區",
+      "village:2026-council-regional:10017:source:2026-council:10017:信義區",
+      "village:2026-council-regional:10017:source:2026-council:10017:仁愛區",
+      "village:2026-council-regional:10017:source:2026-council:10017:中山區",
+      "village:2026-council-regional:10017:source:2026-council:10017:安樂區",
+      "village:2026-council-regional:10017:source:2026-council:10017:暖暖區",
+      "village:2026-council-regional:10017:source:2026-council:10017:七堵區"
+    ],
+    "parentCounts": {
+      "中正區": 26,
+      "信義區": 20,
+      "仁愛區": 29,
+      "中山區": 24,
+      "安樂區": 25,
+      "暖暖區": 13,
+      "七堵區": 20
+    },
+    "eachParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "officialVillageCodeFields": 157,
+    "remainingCore": 2
+  },
+  "exclusions": [
+    "Only preexisting regional council D1–7 157 whole-station village rolls, distinguish mayor #758 and special ballots #783; 576 original special station rows excluded from this adoption, no ordinary electorate mappings reused for them.",
+    "11 same-village neighbor overlaps preserved, no below-village vote allocation, no official legal boundary, official RIS administrative code or independent three-source claim. All seven village parent tasks and two core keys retained, no closure/freeze or new data counts."
+  ]
+}

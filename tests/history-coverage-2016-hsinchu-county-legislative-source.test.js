@@ -1,0 +1,26 @@
+'use strict'; const test=require('node:test'),assert=require('node:assert/strict'),path=require('node:path');const local=process.env.ISLAND_2016_LOCAL;const root=local||path.resolve(__dirname,'..');const C=require(path.join(root,local?'history-coverage-patched.js':'history-coverage.js')),s=require(path.join(root,local?'history-legislative-2016.json':'assets/history-legislative-2016.json')),e=require(path.join(root,local?'coverage-evidence-v2.json':'reports/coverage-evidence-v2.json')),t=require(path.join(root,local?'history-legislative-turnout-2016.json':'assets/history-legislative-turnout-2016.json')),p=require(path.join(root,local?'proof.json':'sources/history-expansion/research/2016-hsinchu-county-legislative-four-ballots-source/evidence.json')),m=require(path.join(root,local?'history-legislative-candidates.js':'assets/history-legislative-candidates.js'))['2016'].candidates;
+s.candidacies=s.candidacies.map(c=>m[c.candidacy_id]?{...c,gender:m[c.candidacy_id][0],incumbent_at_election:m[c.candidacy_id][1]}:c);
+const counties=Object.keys(p.counties),apply=(ss=s,tt=t,pp=p,office='legislative')=>C.appendHsinchuCounty2016LegislativeSource(ss,office,e,tt,pp),verified=ev=>ev.entries.filter(x=>x.year===2016&&x.office==='legislative'&&counties.includes(x.county)&&x.sourceVerified).map(x=>x.county).sort(),clone=x=>structuredClone(x), analysis=ev=>C.analyze(s,'legislative',undefined,{turnout:t,evidence:ev}).counties;
+test('one actual scope verified without raw data or geography changes',()=>{const before=JSON.stringify(s),old=analysis(e),out=apply();assert.deepEqual(verified(e),[]);assert.deepEqual(verified(out),counties.slice().sort());for(const row of analysis(out)){const b=old.find(x=>x.county===row.county);if(counties.includes(row.county)){assert.equal(row.sourceState,'verified');assert.equal(row.status,'core');assert.deepEqual(row.verificationSummary,{passed:3,conflicts:0,unread:0,total:3});assert.deepEqual(row.geographyGaps,b.geographyGaps)}else assert.deepEqual(row,b)}assert.equal(JSON.stringify(s),before)});
+test('tampered proof and wrong election cannot promote',()=>{for(const change of [q=>q.officialArchive.rangeSha256='changed',q=>q.counties['新竹县'].ballots.regional.stations[0][3][0]++,q=>q.counties['新竹县'].nccuCandidateRows[0][0]='tamper']){const q=clone(p);change(q);assert.deepEqual(verified(apply(s,t,q)),[])}assert.deepEqual(verified(apply({...s,year:2024})),[]);assert.deepEqual(verified(apply(s,t,p,'council')),[])});
+test('runtime vote, turnout and candidate mismatch fail only affected county',()=>{const county='新竹县',remaining=counties.filter(x=>x!==county).sort();const v=clone(s);v.rows.find(r=>r.county===county&&r.level==='town'&&r.electorate==='party').votes++;assert.deepEqual(verified(apply(v)),remaining);const tt=clone(t);tt.ballots.mountain.county[county][1]++;assert.deepEqual(verified(apply(s,tt)),remaining);const c=clone(s);c.candidacies.find(r=>r.candidacy_id===p.counties[county].candidates[0][0]).gender='女';assert.deepEqual(verified(apply(c)),remaining)});
+test('prepareOptions actual load and rejection',async()=>{const opts=await C.prepareOptions(s,'legislative',{turnout:t,evidence:e,fetcher:async url=>({ok:url.includes('2016-hsinchu-county-legislative-four-ballots-source'),json:async()=>p})});assert.deepEqual(verified(opts.evidence),counties.slice().sort());});
+test('explicit original zero-stat-only records never become candidate vote rows',()=>{
+ const county='新竹县',x=p.counties[county],b=x.ballots.plains;
+ assert.equal(b.noVoteRows.length,19);
+ assert(b.noVoteRows.every(r=>r.length===4&&r[3].every(n=>n===0)));
+ assert(b.stations.some(r=>r[1]!==r[5]));
+ const seen=new Set(b.stations.map(r=>r[0]+'|'+r[2]));assert(b.noVoteRows.every(r=>!seen.has(r[0]+'|'+r[2])));
+ for(const change of [
+  q=>q.counties[county].ballots.plains.noVoteRows[0][3][2]=1,
+  q=>q.counties[county].ballots.plains.noVoteRows.pop(),
+  q=>q.counties[county].ballots.plains.stations[0][5]='changed',
+  q=>q.counties[county].ballots.plains.noVoteRows.push([...q.counties[county].ballots.plains.stations[0].slice(0,3),[0,0,0,0]])
+ ]){const q=clone(p);change(q);assert.deepEqual(verified(apply(s,t,q)),[]);}
+});
+test('actual archived source originals and exact source-only counts',()=>{
+ const fs=require('node:fs'),crypto=require('node:crypto'),d=local?root:path.join(root,'sources/history-expansion/research/2016-hsinchu-county-legislative-four-ballots-source'),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(d,f))).digest('hex');
+ assert.equal(hash('nccu.html'),p.nccu.candidateSha256);assert.equal(hash('nccu-profile.html'),p.nccu.profileSha256);assert.equal(hash('signed.pdf'),p.announcement.signedSha256);assert.equal(hash('gazette.pdf'),p.announcement.gazetteSha256);
+ const ballots=Object.values(p.counties).flatMap(c=>Object.values(c.ballots));for(const q of ballots)assert.equal(hash(q.taiwanVotes.file),q.taiwanVotes.sha256);
+ assert.equal(ballots.reduce((n,q)=>n+q.stations.length,0),1502);assert.equal(ballots.reduce((n,q)=>n+q.noVoteRows.length,0),38);assert.equal(ballots.reduce((n,q)=>n+q.stations.length*q.projectOrder.length,0),18428);assert.equal(ballots.reduce((n,q)=>n+q.summaries.length*q.projectOrder.length,0),686);assert.equal(ballots.reduce((n,q)=>n+q.summaries.length*4,0),224);
+});

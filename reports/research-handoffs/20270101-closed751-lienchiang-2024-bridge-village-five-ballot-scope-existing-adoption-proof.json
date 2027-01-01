@@ -1,0 +1,1341 @@
+{
+  "schemaVersion": 1,
+  "number": 751,
+  "head": "d57e1cf98a55f91c9a483a68c552af2bd48f1f93",
+  "reviewId": "20270101-closed751-lienchiang-2024-bridge-village-five-ballot-scope-existing-adoption",
+  "reviewedAtMain": "fc91915a81583d7be86850425728bc927ec4ba8f",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/751",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "WORK_PROGRESS.md",
+      "blob": "2ca981a1cf02383b454111c30041c4c90be0c0e5",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/09020.json",
+      "blob": "4724e7a62071b8aff43132a669cfcdedee1256d3",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10004.json",
+      "blob": "13e2fa4d5b7a3fd4dade0331aa540b8b5f507196",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10007.json",
+      "blob": "3695da74ca8fa270b05b5db2e12d431ce0cebe51",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10008.json",
+      "blob": "11c892484e965532991b750e697e17640bdda11e",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10010.json",
+      "blob": "f501cbd4ef0a062bdf9524c2b2b6fdf8a7cfac96",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10016.json",
+      "blob": "e5fb849bdd9a4bd81046f8aa51ee3bd90d5c28bd",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/64000.json",
+      "blob": "da391aa16fa5bc622af5a7c1236b885aa3898e4a",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/09020.json",
+      "blob": "07d9ee472a4e06e5ffe64c931e3a55375003d176",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10004.json",
+      "blob": "168800d6a2288d6951f130f06b0e7f0f838ac4ed",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10007.json",
+      "blob": "1a785f4077fbef374834966e39ced6cd75adfb2e",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10008.json",
+      "blob": "b7640049e600f79bb588456e94b2b7c73f135f25",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10010.json",
+      "blob": "4134069fddc0c039ba4ed14c3c185bc98478dd02",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10016.json",
+      "blob": "6ec3d2f27484b54500d8ee8ba45fded12d22eddb",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/64000.json",
+      "blob": "b6f8a5c821511f8ae420391dd525a028be3835ae",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "876dfa8eee6acbf029923f5866ab3f3d0e1f66bf",
+      "status": "modified"
+    },
+    {
+      "path": "assets/village-precincts/2012-lienchiang-notice.json",
+      "blob": "d2726e75c32a315394b23a5dc4f79426416a47aa",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2016-president-regional.json",
+      "blob": "f20da8d349ab72226e43b0b86a77e3f23b69254c",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2020-president-regional.json",
+      "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2022-mayor-regional-city.json",
+      "blob": "c0f86d1156c4d036b109527a2075775cbd14dd6e",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2022-mayor-regional-prv.json",
+      "blob": "651761b27d9f472ddd0aeaa85edc060db9a3ecdd",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-kinmen-notice.json",
+      "blob": "6fdfbc7b48ae5de3fbfe14633d94848c26033cf2",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-legislative-mountain.json",
+      "blob": "66bffa780c51af44bab68d23df960b6a1fc0a90b",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-legislative-party.json",
+      "blob": "07cb7d6a8aa5692af8cbe8d7efcc448c0d9bbc96",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-legislative-plains.json",
+      "blob": "c55ef984dcbbecd69d4e630e9d7dbe4e874d837d",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-legislative-regional.json",
+      "blob": "17d5d2a115d451259571a2ea3a34f5c8c721f1e4",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-lienchiang-notice.json",
+      "blob": "f372438d9704c8627fe84425cf5c78b7d6e4fe20",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-penghu-notice.json",
+      "blob": "7bb27ba895433248b1a4ee9ee25504fa938bbb92",
+      "status": "added"
+    },
+    {
+      "path": "assets/village-precincts/2024-president-regional.json",
+      "blob": "08facc70ef5da61f9f0af2ae01981aa075c3feeb",
+      "status": "added"
+    },
+    {
+      "path": "docs/village-elections.md",
+      "blob": "8f694a090235a47e57d96a03959c0c2175fb5995",
+      "status": "modified"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "d42021cb01a54e20b08777b7ea380c34ccfb35e6",
+      "status": "modified"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "3fdac2bca334d7af862d6a07c8e8f3c2c2069df5",
+      "status": "modified"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "d3e5dd6df0c5c04ccfb8dfeb8744088437dca831",
+      "status": "modified"
+    },
+    {
+      "path": "index.html",
+      "blob": "165b32d33783a5ec4a78372d354ea18fc4e21b1f",
+      "status": "modified"
+    },
+    {
+      "path": "reports/research-handoffs/2024-penghu-five-ballots-precincts.md",
+      "blob": "358846ea7af9d91a3d8214199095bf2b57c8ba59",
+      "status": "added"
+    },
+    {
+      "path": "reports/research-handoffs/2024-penghu-station-neighborhood-notice.md",
+      "blob": "a1e3b2b9e13c1ca9c91d1487d62a8df20c250b8a",
+      "status": "added"
+    },
+    {
+      "path": "reports/research-handoffs/20261212-2024-kinmen-precinct-electorates.md",
+      "blob": "79982b0954db68fdc78bdb6e4dce752f19e8fd9a",
+      "status": "added"
+    },
+    {
+      "path": "reports/research-handoffs/20261212-lienchiang-2012-2024-precinct-scope.md",
+      "blob": "1eb331abe4d0f8c93915d8a40181474150493118",
+      "status": "added"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "745a625ddbe604a3d18a6f03bb5b4c15c1cd2a82",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-completeness.json",
+      "blob": "95d45846a52b1aec309402584a5a73ed0641e42e",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-completeness.md",
+      "blob": "0240419ecd54f5b6006817b08307e6a0c032dd0f",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-evaluation.json",
+      "blob": "5b9eeca4d3be0c9e8bd9bfac4b82631038bce04d",
+      "status": "modified"
+    },
+    {
+      "path": "reports/village-offshore-notices.json",
+      "blob": "4b667c6558c8379b83142fe964935ce69c1519a0",
+      "status": "added"
+    },
+    {
+      "path": "reports/village-precinct-intake.json",
+      "blob": "fc32d9667c997dd116ff0787d571281c04149cf2",
+      "status": "added"
+    },
+    {
+      "path": "scripts/audit_village_elections.cjs",
+      "blob": "c27bd804399498162c5bae7bfce20356887c9a76",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/build_offshore_notices.py",
+      "blob": "74ab6eb23140c5d57e7f304623fb88d27c430a5e",
+      "status": "added"
+    },
+    {
+      "path": "scripts/build_precinct_returns.py",
+      "blob": "9ae70985a210d9a32e8bc941fb53fdaa2b34e7a3",
+      "status": "added"
+    },
+    {
+      "path": "scripts/build_village_elections.py",
+      "blob": "080b1a05cf520c4f4c1b15234e4d8aad1738541d",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/build_village_local_2022.py",
+      "blob": "c1477f1df3a3a721613675b49661485835f44025",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/village-evaluation.cjs",
+      "blob": "03279cf4050a247790e71862f02401076f210127",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/village-precinct-audit.cjs",
+      "blob": "66bc3de163e3939794a41c35e47ff454a9200d9f",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-kinmen-precinct-electorates/evidence.json",
+      "blob": "0d4c262bef374b845084d7cd9de6301cc9762fa9",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-kinmen-precinct-electorates/verify.py",
+      "blob": "819ffb459fb48759f95144f3635e655960aa6df8",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/ballot-column-map.csv",
+      "blob": "1085826a45c848e0d860a1d8836dc7885304fc8c",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/ledger-entry.json",
+      "blob": "54e6f270d1cfe98f6610b6405e31fa98ee595547",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/mountain-precincts.csv",
+      "blob": "5829a1efc2c3183ef3515c097680b2f326dd84c2",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/party-precincts.csv",
+      "blob": "a6a04f0b87f99af3474cf6c3fa5bd36496dcf655",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/party-villages-derived.csv",
+      "blob": "56faa10d6f232f4b61188ff01f0df618fa8f0288",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/plains-precincts.csv",
+      "blob": "a72ff2fbd23ab34dd48d76f65f954ea815d0ca5e",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/president-precincts.csv",
+      "blob": "383cbe347de72688782374afe8252a1652abfde5",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/president-villages.csv",
+      "blob": "75bf5957f72958d4da16757ec3463af4ee84f42f",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/regional-precincts.csv",
+      "blob": "fbc1d2cb3af4b12d0f6ce293eee33cf45bd2ddd7",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/regional-villages-derived.csv",
+      "blob": "3a1672b45ff445f491da205376cb6486fe50c306",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-five-ballots-precincts/verify.py",
+      "blob": "c5ac0c67c6216b67183c46acc2cf55a8366f1d3a",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-station-neighborhood-notice/ledger-entry.json",
+      "blob": "0d6d48c7a6789fadf2308c1b4e3962331b208409",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-station-neighborhood-notice/scope-differences.csv",
+      "blob": "4d96561771a9c335560f4c649a7296d6bbd62e85",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-station-neighborhood-notice/station-notice.csv",
+      "blob": "1c760d5cb0a9f6cc66977fcfef831f4c1411c7f6",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2024-penghu-station-neighborhood-notice/verify.py",
+      "blob": "f4eb5bf94cff0959db3db916ef8d359be27c22be",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/lienchiang-2012-2024-precinct-scope/evidence.json",
+      "blob": "21a27013f8830ae86ebd0feec7d4cd294c1f6843",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/2012-2024-offshore-evidence.json",
+      "blob": "6be222ff0008522e68eb3f720694e3e797b26605",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/2024-penghu-evidence.json",
+      "blob": "d7344ac337d45c6c192ff223612b767f53a50e55",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/09007.gz",
+      "blob": "44f8f2e067cc22bbcee52235afab9ffa6291c6ec",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/09020.gz",
+      "blob": "b42bbdb572eab92206d3861fcd7421395fe01faa",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10002.gz",
+      "blob": "84a24370d64f16f608d8391494636919f91a0e6d",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10004.gz",
+      "blob": "c5142fec118a4e67cdf8c5b09a691cbe0d8da103",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10005.gz",
+      "blob": "dfa066c5488cf529473779961c054d14a1c5cf92",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10007.gz",
+      "blob": "45839a9e30e47441e78ecc573b5b3de4c16a5401",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10008.gz",
+      "blob": "8d770f7b52d57df2d9d4a947e5f7e3d5ae34af69",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10009.gz",
+      "blob": "e4f16bff69022d7cc419ccf67f1fa63b06443379",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10010.gz",
+      "blob": "df7598ba97ab6890542c41ebd031e1145cfb08eb",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10013.gz",
+      "blob": "f325360af1537345fca4288113002c015aa413c7",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10014.gz",
+      "blob": "03b4c779ca27c7c80fb656252fe1196f29387fe6",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10015.gz",
+      "blob": "4d2cf8e04e4b4033f66757b147911014234d9ca8",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10016.gz",
+      "blob": "8651f4c7b20834f0e73da29b521132f4cf157752",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10017.gz",
+      "blob": "dd2add1e4b47796f7842ee0f2e835a31e972fdac",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10018.gz",
+      "blob": "8a2a11da09f66b6c12165b0f5d646d7661125896",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/10020.gz",
+      "blob": "1622a7dabe3ebce772be5b18de8f7490ad135e28",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/2024.gz",
+      "blob": "ac8b33cb9e3db36df30e4a398f54810f61c07fe2",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/63000.gz",
+      "blob": "ddd278af9d90c27dad68520d76b16da082cb34aa",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/64000.gz",
+      "blob": "fde424374789fd1a343b38b5d11ef3ea603327dc",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/65000.gz",
+      "blob": "a4567a1bd6c1a3fed073517c8d863e16ae0b88ea",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/66000.gz",
+      "blob": "9bc77607f7cd012a66be79347f51904e6dda7666",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/67000.gz",
+      "blob": "4c8dd03eaa34facbb3bdc973c30a6c0749225b60",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/nccu/68000.gz",
+      "blob": "1a9325ce39ed29202182d5cdbfb3e9cd1c09a2d0",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/09007.gz",
+      "blob": "44c0d3116b19c16606ea10088bd8e8ebdb3b2ea9",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/09020.gz",
+      "blob": "bd7e00cc257c17b254fb0976a22934a9461b98bf",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/10002.gz",
+      "blob": "6fb9593943b5acf2f3dfee8770fbd53fbacf0b72",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/10004.gz",
+      "blob": "af2b157903c34f757736d1c7c63c8278a595b6a7",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/10005.gz",
+      "blob": "750facf2f9e2ad3cf2a879a077073b8d101875ec",
+      "status": "added"
+    },
+    {
+      "path": "sources/villages/raw/2024/party/taiwanvotes/10007.gz",
+      "blob": "40410e9b5758117cee20d9e82d1adcbbcfd91eae",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": {
+    "assets/village-precincts/2024-lienchiang-notice.json": "f372438d9704c8627fe84425cf5c78b7d6e4fe20",
+    "sources/villages/2012-2024-offshore-evidence.json": "6be222ff0008522e68eb3f720694e3e797b26605",
+    "reports/village-offshore-notices.json": "4b667c6558c8379b83142fe964935ce69c1519a0",
+    "sources/history-expansion/research/lienchiang-2012-2024-precinct-scope/evidence.json": "21a27013f8830ae86ebd0feec7d4cd294c1f6843",
+    "reports/research-handoffs/20261212-lienchiang-2012-2024-precinct-scope.md": "1eb331abe4d0f8c93915d8a40181474150493118",
+    "assets/village-precincts/2024-legislative-mountain.json": "66bffa780c51af44bab68d23df960b6a1fc0a90b",
+    "assets/village-precincts/2024-legislative-party.json": "07cb7d6a8aa5692af8cbe8d7efcc448c0d9bbc96",
+    "assets/village-precincts/2024-legislative-plains.json": "c55ef984dcbbecd69d4e630e9d7dbe4e874d837d",
+    "assets/village-precincts/2024-legislative-regional.json": "17d5d2a115d451259571a2ea3a34f5c8c721f1e4",
+    "assets/village-precincts/2024-president-regional.json": "08facc70ef5da61f9f0af2ae01981aa075c3feeb"
+  },
+  "formalAndRuntimePins": {
+    "sources/villages/raw/notices/announcement2024.pdf.gz": "4a178c26d1a0f557efec6f645b1113b20d23087f",
+    "sources/villages/raw/2024/mountain/elprof.csv.gz": "d57fe2079dfb96b62e8fd2686b92c057baac93aa",
+    "sources/villages/raw/2024/mountain/elctks.csv.gz": "26dc127e502dc6515f38c4d5d2c5fa8e1a720615",
+    "sources/villages/raw/2024/party/elprof.csv.gz": "c6552fa8e3c730828530b77cb9d960f54036d1c4",
+    "sources/villages/raw/2024/party/elctks.csv.gz": "3623c2b33734cbe5d694b918cb6de4863c757222",
+    "sources/villages/raw/2024/plains/elprof.csv.gz": "1b39e922c27bbdf0bfcc8b51a08cad1212b8b8e4",
+    "sources/villages/raw/2024/plains/elctks.csv.gz": "a69147ccb968a1f9ce1f1536ef4786f1a9cf2e3b",
+    "sources/villages/raw/2024/regional/elprof.csv.gz": "18607122c0fb6f332c02871a730676e9a1e7d5f0",
+    "sources/villages/raw/2024/regional/elctks.csv.gz": "caa2dbdca8dfacdcd9d37a9e0ad44378e88d19e1",
+    "sources/villages/raw/2024/president/elprof.csv.gz": "dbd57fb38c5055b93111dd82153ea6dbd0ea277a",
+    "sources/villages/raw/2024/president/elctks.csv.gz": "8b382f8e537ad99f31ab1f5145d1c759fef0ebb2",
+    "assets/village-elections/2024-legislative-mountain/09007.json": "8ad6b62ebcf01236a392f4a02c8e85a54733df95",
+    "assets/village-elections/2024-legislative-party/09007.json": "2a52ac04402197007ed174e8a76b094a59603a27",
+    "assets/village-elections/2024-legislative-plains/09007.json": "ad2581637f23bfe9097330a334d8fdf4765a3b22",
+    "assets/village-elections/2024-legislative-regional/09007.json": "65e899a151290886e334dcca49fdcec3eb3bea6b",
+    "assets/village-elections/2024-president-regional/09007.json": "566cb0ec8be17070c686858770ae14feb00cc39d",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-loader.js": "88966f8138256bda802198f75b50c7531b51f3fa",
+    "history-villages.js": "07806cd63db502a1e56414327784af06133cece2",
+    "history-village-core.js": "299bdc9a9f26ac3ba77de146fd082e6fdbbf9946",
+    "history-coverage.js": "044802bc61a42d8c81c99cf4944259e095bfe48c",
+    "reports/village-backfill-queue.json": "77b6c448375bef4c857d3b3b1c304abfb1fff430",
+    "reports/backfill-task-library.json": "74784d0dd3f5432fdd8471c2ef1b9707acc0d77d"
+  },
+  "originalReplay": {
+    "signedCECNotice": {
+      "url": "https://web.cec.gov.tw/api/file/724fe8bd-07e3-439f-bd70-7ba5f506b8a9.pdf",
+      "notice": "連選一字第1123150108號",
+      "http": 200,
+      "bytes": 419249,
+      "sha256": "e67f9f2d6087c7cafae34610b3d9fecdc06c79f937ab1657ceab947f716eaef7",
+      "archivedDecompressedExact": true,
+      "visualPage2": true,
+      "station6": [
+        "塘岐村",
+        "后沃村"
+      ],
+      "station7": [
+        "坂里村",
+        "白沙村",
+        "芹壁村",
+        "橋仔村"
+      ],
+      "correction": "Old 666 transcribed 橋仔村 at station 6; signed original explicitly has it at 7. Historical old 2012 scope retained, not reassessed."
+    },
+    "originalCSV10DecompressedSHA256Verified": true,
+    "exactProfileAndVoteRowsReplayed": 10,
+    "exactCandidateCells": 82,
+    "exactStatisticsFields": 40,
+    "wholeCombinedGroups": 10,
+    "eachStatisticalUnitRetainsAllOriginalVotes": true
+  },
+  "actualFormal": {
+    "fiveBallotExactStationGroupResults": [
+      {
+        "dataset": "2024-legislative-mountain",
+        "unitGroups": [
+          {
+            "id": "09:007:01:020:0A01",
+            "station": "0006",
+            "profileRow": 17696,
+            "voteRows": [
+              176951,
+              176952,
+              176953,
+              176954,
+              176955,
+              176956,
+              176957,
+              176958,
+              176959,
+              176960
+            ],
+            "names": "塘岐村、后沃村",
+            "memberSourceCodes": [
+              "090070200001",
+              "090070200002"
+            ],
+            "stats": {
+              "valid_votes": 5,
+              "invalid_votes": 0,
+              "ballots_cast": 5,
+              "registered_voters": 21
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                0
+              ],
+              [
+                "00:000:01:2",
+                0
+              ],
+              [
+                "00:000:01:3",
+                0
+              ],
+              [
+                "00:000:01:4",
+                0
+              ],
+              [
+                "00:000:01:5",
+                4
+              ],
+              [
+                "00:000:01:6",
+                0
+              ],
+              [
+                "00:000:01:7",
+                0
+              ],
+              [
+                "00:000:01:8",
+                1
+              ],
+              [
+                "00:000:01:9",
+                0
+              ],
+              [
+                "00:000:01:10",
+                0
+              ]
+            ]
+          },
+          {
+            "id": "09:007:01:020:0A02",
+            "station": "0007",
+            "profileRow": 17697,
+            "voteRows": [
+              176961,
+              176962,
+              176963,
+              176964,
+              176965,
+              176966,
+              176967,
+              176968,
+              176969,
+              176970
+            ],
+            "names": "橋仔村、芹壁村、坂里村、白沙村",
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "stats": {
+              "valid_votes": 5,
+              "invalid_votes": 1,
+              "ballots_cast": 6,
+              "registered_voters": 14
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                1
+              ],
+              [
+                "00:000:01:2",
+                0
+              ],
+              [
+                "00:000:01:3",
+                0
+              ],
+              [
+                "00:000:01:4",
+                0
+              ],
+              [
+                "00:000:01:5",
+                1
+              ],
+              [
+                "00:000:01:6",
+                0
+              ],
+              [
+                "00:000:01:7",
+                0
+              ],
+              [
+                "00:000:01:8",
+                1
+              ],
+              [
+                "00:000:01:9",
+                0
+              ],
+              [
+                "00:000:01:10",
+                2
+              ]
+            ]
+          }
+        ],
+        "officialRawSources": [
+          {
+            "file": "sources/villages/raw/2024/mountain/elprof.csv.gz",
+            "sha256": "58af62dcb677020232e0d455eedbe6ee908abb17d2add674006a2f6a585d1e9f"
+          },
+          {
+            "file": "sources/villages/raw/2024/mountain/elctks.csv.gz",
+            "sha256": "63d79dc74b29ea7d323b116698f3d4e5520b29c89adbdd0fc601c263dfcba5f0"
+          }
+        ],
+        "formalPath": "assets/village-elections/2024-legislative-mountain/09007.json",
+        "formalSha256": "92e501ac674c910c739a4aff0871a8c9c7c20a588b07f9c762a9c24df33af281",
+        "formalBytes": 13036,
+        "liveByteExact": true
+      },
+      {
+        "dataset": "2024-legislative-party",
+        "unitGroups": [
+          {
+            "id": "09:007:01:020:0A01",
+            "station": "0006",
+            "profileRow": 17696,
+            "voteRows": [
+              283121,
+              283122,
+              283123,
+              283124,
+              283125,
+              283126,
+              283127,
+              283128,
+              283129,
+              283130,
+              283131,
+              283132,
+              283133,
+              283134,
+              283135,
+              283136
+            ],
+            "names": "塘岐村、后沃村",
+            "memberSourceCodes": [
+              "090070200001",
+              "090070200002"
+            ],
+            "stats": {
+              "valid_votes": 616,
+              "invalid_votes": 19,
+              "ballots_cast": 635,
+              "registered_voters": 1372
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                2
+              ],
+              [
+                "00:000:01:2",
+                2
+              ],
+              [
+                "00:000:01:3",
+                1
+              ],
+              [
+                "00:000:01:4",
+                1
+              ],
+              [
+                "00:000:01:5",
+                2
+              ],
+              [
+                "00:000:01:6",
+                55
+              ],
+              [
+                "00:000:01:7",
+                0
+              ],
+              [
+                "00:000:01:8",
+                5
+              ],
+              [
+                "00:000:01:9",
+                415
+              ],
+              [
+                "00:000:01:10",
+                1
+              ],
+              [
+                "00:000:01:11",
+                1
+              ],
+              [
+                "00:000:01:12",
+                124
+              ],
+              [
+                "00:000:01:13",
+                0
+              ],
+              [
+                "00:000:01:14",
+                4
+              ],
+              [
+                "00:000:01:15",
+                0
+              ],
+              [
+                "00:000:01:16",
+                3
+              ]
+            ]
+          },
+          {
+            "id": "09:007:01:020:0A02",
+            "station": "0007",
+            "profileRow": 17697,
+            "voteRows": [
+              283137,
+              283138,
+              283139,
+              283140,
+              283141,
+              283142,
+              283143,
+              283144,
+              283145,
+              283146,
+              283147,
+              283148,
+              283149,
+              283150,
+              283151,
+              283152
+            ],
+            "names": "橋仔村、芹壁村、坂里村、白沙村",
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "stats": {
+              "valid_votes": 616,
+              "invalid_votes": 14,
+              "ballots_cast": 630,
+              "registered_voters": 1388
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                6
+              ],
+              [
+                "00:000:01:2",
+                2
+              ],
+              [
+                "00:000:01:3",
+                8
+              ],
+              [
+                "00:000:01:4",
+                1
+              ],
+              [
+                "00:000:01:5",
+                1
+              ],
+              [
+                "00:000:01:6",
+                49
+              ],
+              [
+                "00:000:01:7",
+                2
+              ],
+              [
+                "00:000:01:8",
+                11
+              ],
+              [
+                "00:000:01:9",
+                364
+              ],
+              [
+                "00:000:01:10",
+                1
+              ],
+              [
+                "00:000:01:11",
+                5
+              ],
+              [
+                "00:000:01:12",
+                156
+              ],
+              [
+                "00:000:01:13",
+                0
+              ],
+              [
+                "00:000:01:14",
+                4
+              ],
+              [
+                "00:000:01:15",
+                1
+              ],
+              [
+                "00:000:01:16",
+                5
+              ]
+            ]
+          }
+        ],
+        "officialRawSources": [
+          {
+            "file": "sources/villages/raw/2024/party/elprof.csv.gz",
+            "sha256": "49c1b8ba5682cdad494ccd1e5f91e2bd3efca76a21b19a78dcbd3791370c4718"
+          },
+          {
+            "file": "sources/villages/raw/2024/party/elctks.csv.gz",
+            "sha256": "1153b3555322d3b6f84ff38df40f40919af1f86b1456baf73a7c71c944324c29"
+          }
+        ],
+        "formalPath": "assets/village-elections/2024-legislative-party/09007.json",
+        "formalSha256": "789a645826e74804e42aaf55e47b174c31a945f5d30ac62cbfe3219d2a3c5499",
+        "formalBytes": 13972,
+        "liveByteExact": true
+      },
+      {
+        "dataset": "2024-legislative-plains",
+        "unitGroups": [
+          {
+            "id": "09:007:01:020:0A01",
+            "station": "0006",
+            "profileRow": 17696,
+            "voteRows": [
+              159256,
+              159257,
+              159258,
+              159259,
+              159260,
+              159261,
+              159262,
+              159263,
+              159264
+            ],
+            "names": "塘岐村、后沃村",
+            "memberSourceCodes": [
+              "090070200001",
+              "090070200002"
+            ],
+            "stats": {
+              "valid_votes": 4,
+              "invalid_votes": 0,
+              "ballots_cast": 4,
+              "registered_voters": 18
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                0
+              ],
+              [
+                "00:000:01:2",
+                0
+              ],
+              [
+                "00:000:01:3",
+                0
+              ],
+              [
+                "00:000:01:4",
+                0
+              ],
+              [
+                "00:000:01:5",
+                0
+              ],
+              [
+                "00:000:01:6",
+                0
+              ],
+              [
+                "00:000:01:7",
+                3
+              ],
+              [
+                "00:000:01:8",
+                0
+              ],
+              [
+                "00:000:01:9",
+                1
+              ]
+            ]
+          },
+          {
+            "id": "09:007:01:020:0A02",
+            "station": "0007",
+            "profileRow": 17697,
+            "voteRows": [
+              159265,
+              159266,
+              159267,
+              159268,
+              159269,
+              159270,
+              159271,
+              159272,
+              159273
+            ],
+            "names": "橋仔村、芹壁村、坂里村、白沙村",
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "stats": {
+              "valid_votes": 7,
+              "invalid_votes": 0,
+              "ballots_cast": 7,
+              "registered_voters": 13
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                1
+              ],
+              [
+                "00:000:01:2",
+                2
+              ],
+              [
+                "00:000:01:3",
+                1
+              ],
+              [
+                "00:000:01:4",
+                0
+              ],
+              [
+                "00:000:01:5",
+                0
+              ],
+              [
+                "00:000:01:6",
+                0
+              ],
+              [
+                "00:000:01:7",
+                1
+              ],
+              [
+                "00:000:01:8",
+                0
+              ],
+              [
+                "00:000:01:9",
+                2
+              ]
+            ]
+          }
+        ],
+        "officialRawSources": [
+          {
+            "file": "sources/villages/raw/2024/plains/elprof.csv.gz",
+            "sha256": "0003e02bf7ac0bc40ad4adcdccafe238f8fd634379263b0ca753e0070bdea817"
+          },
+          {
+            "file": "sources/villages/raw/2024/plains/elctks.csv.gz",
+            "sha256": "de2c1157b27d96e91c7a70a6ae91e6c11cf90af32c4e1b4b31dbb97625cb3d54"
+          }
+        ],
+        "formalPath": "assets/village-elections/2024-legislative-plains/09007.json",
+        "formalSha256": "3fb04119bba1e0413266bfcbf239ed159750340658b6dad02dc123f496baf19f",
+        "formalBytes": 12505,
+        "liveByteExact": true
+      },
+      {
+        "dataset": "2024-legislative-regional",
+        "unitGroups": [
+          {
+            "id": "09:007:01:020:0A01",
+            "station": "0006",
+            "profileRow": 17696,
+            "voteRows": [
+              76733,
+              76734,
+              76735
+            ],
+            "names": "塘岐村、后沃村",
+            "memberSourceCodes": [
+              "090070200001",
+              "090070200002"
+            ],
+            "stats": {
+              "valid_votes": 608,
+              "invalid_votes": 15,
+              "ballots_cast": 623,
+              "registered_voters": 1323
+            },
+            "votes": [
+              [
+                "09:007:01:1",
+                124
+              ],
+              [
+                "09:007:01:2",
+                138
+              ],
+              [
+                "09:007:01:3",
+                346
+              ]
+            ]
+          },
+          {
+            "id": "09:007:01:020:0A02",
+            "station": "0007",
+            "profileRow": 17697,
+            "voteRows": [
+              76736,
+              76737,
+              76738
+            ],
+            "names": "橋仔村、芹壁村、坂里村、白沙村",
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "stats": {
+              "valid_votes": 598,
+              "invalid_votes": 14,
+              "ballots_cast": 612,
+              "registered_voters": 1322
+            },
+            "votes": [
+              [
+                "09:007:01:1",
+                145
+              ],
+              [
+                "09:007:01:2",
+                165
+              ],
+              [
+                "09:007:01:3",
+                288
+              ]
+            ]
+          }
+        ],
+        "officialRawSources": [
+          {
+            "file": "sources/villages/raw/2024/regional/elprof.csv.gz",
+            "sha256": "5ce7f33f9bb310d48b9f415a57c38d1b547c4286ed917e249b9d3ada45e107ee"
+          },
+          {
+            "file": "sources/villages/raw/2024/regional/elctks.csv.gz",
+            "sha256": "d855c81abf812b474cc342c6a9353b8e44c9c3effe6a4d1901a1d24fd8eabe51"
+          }
+        ],
+        "formalPath": "assets/village-elections/2024-legislative-regional/09007.json",
+        "formalSha256": "ea5a0873951b483b089540284c089eef620fd4fdf20c1637fcde4c9d1064acef",
+        "formalBytes": 10111,
+        "liveByteExact": true
+      },
+      {
+        "dataset": "2024-president-regional",
+        "unitGroups": [
+          {
+            "id": "09:007:01:020:0A01",
+            "station": "0006",
+            "profileRow": 17696,
+            "voteRows": [
+              53086,
+              53087,
+              53088
+            ],
+            "names": "塘岐村、后沃村",
+            "memberSourceCodes": [
+              "090070200001",
+              "090070200002"
+            ],
+            "stats": {
+              "valid_votes": 630,
+              "invalid_votes": 5,
+              "ballots_cast": 635,
+              "registered_voters": 1372
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                148
+              ],
+              [
+                "00:000:01:2",
+                71
+              ],
+              [
+                "00:000:01:3",
+                411
+              ]
+            ]
+          },
+          {
+            "id": "09:007:01:020:0A02",
+            "station": "0007",
+            "profileRow": 17697,
+            "voteRows": [
+              53089,
+              53090,
+              53091
+            ],
+            "names": "橋仔村、芹壁村、坂里村、白沙村",
+            "memberSourceCodes": [
+              "090070200003",
+              "090070200004",
+              "090070200005",
+              "090070200006"
+            ],
+            "stats": {
+              "valid_votes": 625,
+              "invalid_votes": 4,
+              "ballots_cast": 629,
+              "registered_voters": 1386
+            },
+            "votes": [
+              [
+                "00:000:01:1",
+                180
+              ],
+              [
+                "00:000:01:2",
+                64
+              ],
+              [
+                "00:000:01:3",
+                381
+              ]
+            ]
+          }
+        ],
+        "officialRawSources": [
+          {
+            "file": "sources/villages/raw/2024/president/elprof.csv.gz",
+            "sha256": "7f6bf9c8be0b32ff54b0b46c4835f23d382194f0f97e9e6c0e1cfe82477c5525"
+          },
+          {
+            "file": "sources/villages/raw/2024/president/elctks.csv.gz",
+            "sha256": "c11d93e1deed66fb91e87af234a58aabb72cab527ad0735c850da45d01196a25"
+          }
+        ],
+        "formalPath": "assets/village-elections/2024-president-regional/09007.json",
+        "formalSha256": "22af762245f45059b2aa13433c03bfd74a706c987e3879018a200744ce1fb602",
+        "formalBytes": 10842,
+        "liveByteExact": true
+      }
+    ],
+    "existingFormalUnits": 10,
+    "existingFormalVoteCells": 82,
+    "existingFormalStatisticsFields": 40,
+    "newMapOrDataCount": 0,
+    "sourceNoticeUsedToRetainWholeReportingScopeNotEstablishExactGeometry": true
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027年1月1日 15:29（北京时间， GMT + 8）",
+    "president": "Correct station7 橋仔村、芹壁村、坂里村、白沙村 whole result 381 votes/60.96%; station6 塘岐村、后沃村 411 votes/65.24%; whole group 2023-09-28 historical reference, do not split",
+    "legislativeFourMaps": "All four distinct actual maps show exactly same two whole scope labels, station7 regional 陳雪生288 (48.16%), party KMT364 (59.09%), plains KMT3 (42.86%), mountain independent3 (60%); separate denominators preserved",
+    "legalBoundaryDisclaimer": true
+  },
+  "remaining": {
+    "taskKeys": [
+      "04458e92a7aa6fc0cb78c343",
+      "880c0cbc84d6fbc13f5e30d9",
+      "8c833b29a3e0790524284d61",
+      "village:2024-legislative-mountain:09007:09007020",
+      "village:2024-legislative-party:09007:09007020",
+      "village:2024-legislative-plains:09007:09007020",
+      "village:2024-legislative-regional:09007:09007020",
+      "village:2024-president-regional:09007:09007020"
+    ],
+    "coreCount": 3,
+    "parentCount": 5,
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitGaps": {
+      "unsplit_combined_source_unit": 10,
+      "historical_geometry": 10
+    },
+    "allEightRetained": true
+  },
+  "exclusions": [
+    "Only exact 2024 Lienchiang Northern Township station 6 and 7 official scope corrections across five ballot returns; original whole groups and votes remain indivisible. Not adoption of all #751 113 notices, 2012 election scope, 2024 Kinmen/Penghu evidence, new village codes or exact legal boundaries. No new data/map/field/task closure or full PR closure. Existing group-boundary and comparability remain pending; no allocation."
+  ]
+}
