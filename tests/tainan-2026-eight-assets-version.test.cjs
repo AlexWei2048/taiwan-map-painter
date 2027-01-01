@@ -4,7 +4,8 @@ test('Tainan D13 eight formal scopes update only the intended shared and specifi
  const read=f=>fs.readFileSync(f,'utf8'),m=JSON.parse(read('assets/village-elections/manifest.json')).datasets.find(x=>x.id==='2026-council-mountain'),s=JSON.parse(read('assets/village-elections/2026-council-mountain/67000.json'));
  const c=m.counties.find(x=>x.code==='67000'),y=m.counties.find(x=>x.code==='10002');
  A.deepEqual([c.units,c.villages,c.combined,c.unresolved,c.towns,s.units.length,s.units.reduce((n,u)=>n+u.votes.length,0)],[473,427,46,0,37,473,946]);
- A.deepEqual([m.unitCount,m.candidateVoteCells,m.parentChecks,y.units,y.villages,y.combined,y.towns],[6200,25269,12899,209,199,10,12]);
+ require('./helpers/hsinchu-2026-manifest-delta.cjs').assertHsinchuManifestDelta(m,[6200,25269,12899]);
+ A.deepEqual([y.units,y.villages,y.combined,y.towns],[209,199,10,12]);
  const ui=read('history-villages.js'),needle="['assets/village-elections/2026-council-mountain/67000.json'].includes(entry.file)?'?v=20261225-tainan2026-eight-v1'";
  A.ok(ui.includes(needle));A.ok(ui.includes('"assets/village-elections/2026-council-mountain/67000.json":"?v=20261225-tainan2026-eight-v1-tn2026-indigenous-ris-code-v1"'));A.ok(ui.includes("['assets/village-elections/2026-council-plains/10002.json','assets/village-elections/2026-council-mountain/10002.json'].includes(entry.file)?'?v=20261225-yilan2026-141-v1'"));
  A.ok(ui.includes("['assets/village-elections/2026-council-plains/10004.json','assets/village-elections/2026-council-mountain/10004.json'].includes(entry.file)?'?v=20261225-hsinchu2026-six-v1'"));
