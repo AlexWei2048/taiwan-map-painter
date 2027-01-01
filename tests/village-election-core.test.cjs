@@ -107,7 +107,22 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
   }
   assert.equal(blob(pack(old)),q.oldBlob);oldShards.set(q.path,old);
  }
- let checked=0,officialChecked=0;
+ const indigenousPath='sources/history-expansion/research/2026-new-taipei-indigenous-ris-cec-code/evidence.json',indigenous=require('../'+indigenousPath),indigenousIdentity={...identity,proofFile:indigenousPath};
+ assert.equal(blob(fs.readFileSync(path.join(__dirname,'..',indigenousPath))),'e89732abbd646bcf050c335bcf663a7043de17eb');
+ const indigenousPins=new Map([['2026-11-28:council:65000:12:瑞芳區:濓新里','65000120027']]);
+ const indigenousRows=new Map();
+ for(const q of indigenous.shards){
+  const current=require('../'+q.path),prior=C.newTaipei2026IndigenousCodesPrior(current),accepted=new Map(q.accepted.map(r=>[r.id,r])),held=new Set(q.held.map(r=>r.id));
+  assert.ok(prior);assert.equal(blob(fs.readFileSync(path.join(__dirname,'..',q.path))),q.newBlob);assert.equal(blob(Buffer.from(JSON.stringify(prior)+q.suffix)),q.oldBlob);
+  assert.deepEqual([accepted.size,held.size],q.ballot==='plains'?[925,125]:[850,221]);assert.equal(current.units.length,accepted.size+held.size);
+  for(const u of current.units){const old=prior.units.find(x=>x.id===u.id),row=accepted.get(u.id);assert.ok(old);if(!row){assert.ok(held.has(u.id));assert.equal(u.sourceCode,null);assert.deepEqual(u,old);continue}
+   assert.equal(u.sourceCode,row.code);assert.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');assert.deepEqual(u.sourceCodeEvidence,indigenousIdentity);assert.equal(old.sourceCode,null);assert.deepEqual(u.votes,old.votes);assert.deepEqual(u.statistics,old.statistics);
+   if(indigenousPins.has(u.id)){assert.equal(row.code,indigenousPins.get(u.id));assert.equal(q.ballot,'plains');indigenousRows.set(u.id,{q,row});}
+  }
+  oldShards.set(q.path,prior);
+ }
+ assert.deepEqual([...indigenousRows.keys()],[...indigenousPins.keys()]);
+ let checked=0,officialChecked=0,indigenousChecked=0;
  for(const pair of proof.pairs){
   const code=pair.feature.slice(0,5);
   const feature=registry.reference.countyParts[code].flatMap(n=>require('../assets/map-villages-current-'+n+'.json')).find(f=>f.id===pair.feature);
@@ -124,6 +139,17 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
      assert.equal(C.referenceMatch(u,[feature])?.feature,feature);
      for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'},{sourceCode:'65000120000'},{sourceCodeEvidence:{...identity,proofFile:'other'}},{votes:u.votes.map((v,i)=>i?[...v]:[v[0],v[1]+1])},{statistics:{...u.statistics,valid_votes:u.statistics.valid_votes+1}}])assert.equal(C.referenceMatch({...u,...change},[feature]),null);
      officialChecked++;
+    }else if(indigenousPins.has(u.id)){
+     const {q,row}=indigenousRows.get(u.id),current=require('../'+sh.file);assert.equal(sh.file,q.path);assert.equal(row.code,pair.feature);assert.equal(u.sourceCode,pair.feature);assert.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');assert.deepEqual(u.sourceCodeEvidence,indigenousIdentity);
+     assert.deepEqual([row.cecTown,row.cecVillage,row.rows.length,row.rows[0].station,row.rows[0].cecRows],['120','027',1,pair.station,[[pair.town,pair.name,'120','027',pair.name]]]);
+     assert.deepEqual(u.stationIds,[pair.station]);assert.equal(row.rows[0].statistics.valid_votes,u.statistics.valid_votes);assert.equal(row.rows[0].statistics.registered_voters,u.statistics.registered_voters);
+     old=oldShards.get(sh.file).units.find(x=>x.id===u.id);assert.ok(old);assert.deepEqual(u.votes,old.votes);assert.deepEqual(u.statistics,old.statistics);
+     assert.equal(C.referenceMatch(u,[feature])?.feature,feature);assert.equal(C.referenceMatches([u],[feature]).get(u.id),feature);
+     // Newly assigned official codes are admitted only under the whole exact current/old scope proof, not by weakening the original null-alias controls below.
+     for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'},{sourceCode:'65000120000'},{sourceCodeEvidence:{...indigenousIdentity,proofFile:'other'}},{votes:u.votes.map((v,i)=>i?[...v]:[v[0],v[1]+1])},{statistics:{...u.statistics,valid_votes:u.statistics.valid_votes+1}}]){
+      const bad={...current,units:current.units.map(x=>x.id===u.id?{...x,...change}:x)};assert.equal(C.newTaipei2026IndigenousCodesPrior(bad),null);
+     }
+     indigenousChecked++;
     }else {assert.equal(u.sourceCode,null);assert.equal(u.sourceCodeEvidence,undefined);}
     assert.equal(old.sourceCode,null);
     assert.equal(C.referenceMatch(old,[feature])?.feature,feature);
@@ -133,7 +159,7 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
    }
   }
  }
- assert.equal(checked,12);assert.equal(officialChecked,4);assert.deepEqual([...pins.keys()].filter(id=>!seen.has(id)),[]);
+ assert.equal(checked,12);assert.equal(officialChecked,4);assert.equal(indigenousChecked,1);assert.deepEqual([...pins.keys(),...indigenousPins.keys()].filter(id=>!seen.has(id)),[]);
 });
 
  test('legend totals include votes from nonpainted units and do not merge independent candidates',()=>{const candidates=[{id:'a',name:'甲',party:'无党籍',number:1},{id:'b',name:'乙',party:'无党籍',number:2}];const unit=(id,a,b)=>({id,statistics:{valid_votes:a+b,invalid_votes:0,ballots_cast:a+b,registered_voters:a+b},votes:[['a',a],['b',b]]});const rs=[C.result(unit('one',60,40),candidates),C.result(unit('two',10,90),candidates)];const t=C.legendVoteTotals(rs,'candidate',(_,c)=>c.id);assert.equal(t.total,200);assert.equal(t.share('a'),35);assert.equal(t.share('b'),65);assert.deepEqual(C.canvasInsetBox([20,160,140,220],[42,172,130,239]),[20,160,140,244]);});
