@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "577763038e36fcdbcf7b10874ba96d713aa1534d",
+  "revision": "8dfbfb817fc65bd17b66165e166448d7b5078418",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4727,
+  "taskCount": 4723,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3396,
+    "P3": 3392,
     "P4": 341
   },
   "byYear": {
@@ -36,13 +36,13 @@
     "2014": 158,
     "2016": 91,
     "2018": 152,
-    "2020": 87,
+    "2020": 83,
     "2022": 132,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1101,
+    "legislative": 1097,
     "provincial-council": 252,
     "council": 1283,
     "township": 789,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3812,
+    "unverified": 3808,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -102288,60 +102288,12 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2517e161ccb27af8f23b42d8",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2c41c39cdfcc13462c12d2a2",
       "year": 2020,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "2ca0e5f741fef1e18ce18093",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -103008,30 +102960,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b5920ca9d812071cb5c2b283",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b661958bda53fbe486ab651f",
       "year": 2020,
       "office": "legislative",
@@ -103518,30 +103446,6 @@
       "electorate": "",
       "level": "county",
       "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f42e0ca2671e54c9df0f6c0f",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
       "district": "",
       "recordId": "",
       "name": "",
