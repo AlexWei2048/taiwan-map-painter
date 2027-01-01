@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "074bf8c30fb80d2ca320edc345ee5e3d41cfdead",
+  "revision": "ce5ad127d6c5ea68827ad50c404b00116edc09f1",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4728,
+  "taskCount": 4727,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3397,
+    "P3": 3396,
     "P4": 341
   },
   "byYear": {
@@ -37,14 +37,14 @@
     "2016": 91,
     "2018": 152,
     "2020": 87,
-    "2022": 133,
+    "2022": 132,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1101,
     "provincial-council": 252,
-    "council": 1284,
+    "council": 1283,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3813,
+    "unverified": 3812,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -105270,30 +105270,6 @@
       "electorate": "",
       "level": "county",
       "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e177e9fc9e8a8c2d2cfc0dd9",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
       "district": "",
       "recordId": "",
       "name": "",

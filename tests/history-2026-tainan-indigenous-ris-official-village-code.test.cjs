@@ -1,0 +1,46 @@
+'use strict';
+const A=require('node:assert/strict'),{test}=require('node:test'),fs=require('fs'),p=require('path'),z=require('zlib'),crypto=require('crypto');
+const C=require('../history-village-core.js'),V=require('../scripts/village-evaluation.cjs'),R=require('../scripts/village-reconciliation.cjs'),audit=require('../scripts/council-reporting-tainan-798-mountain-audit.cjs');
+const root=p.join(__dirname,'..'),dir='sources/history-expansion/research/2026-tainan-indigenous-ris-cec-official-code-840/',proofFile=dir+'evidence.json',bytes=f=>fs.readFileSync(p.join(root,f)),read=f=>JSON.parse(bytes(f)),P=read(proofFile),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),blob=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),pack=x=>Buffer.from(JSON.stringify(x)+'\n'),fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],K=(...x)=>JSON.stringify(x),sort=x=>x.slice().sort();
+const eqPin=(b,m)=>{A.deepEqual([b.length,sha(b),blob(b)],[m.bytes,m.sha256,m.gitBlob]);return b},unique=(m,k,v)=>{A.ok(!m.has(k),k);m.set(k,v)},identity={kind:'official_ris_cec_election_period',proofFile,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'};
+const expected={plains:['d97bfdd53c87546516134b4e27e05c9d5550930b','53d309f428497b9036dfa5e0738a31e176490f5c',417,421,47,80],mountain:['68ef226020d30262324fbc59d5588463e25f3864','375cfd9ada9e45ba16683903c53d08ca100d5422',423,427,46,276]};
+let ris={'11509':new Map,'11510':new Map,'11511':new Map},roster=new Map,towns=new Map,orig=new Map,raw=new Map;
+test('Tainan exact 650 administrative entries per month and fixed original research source archives',()=>{
+ A.equal(blob(bytes(P.risArchiveManifest.path)),P.risArchiveManifest.gitBlob);A.equal(P.risOriginalArchives.length,9);
+ for(const r of P.risOriginalArchives){let a=bytes(r.archivePath),d=z.gunzipSync(a),m=r.name.slice(0,5);A.deepEqual([a.length,blob(a),sha(a),d.length,sha(d)],[r.archiveBytes,r.gitBlob,r.archiveSHA256,r.rawBytes,r.rawSHA256]);if(m==='11509')for(const l of d.toString().split(/\r?\n/))if(l.startsWith('67000')){const x=l.split(',');unique(ris[m],x[0],x)}if(m!=='11509')for(const x of JSON.parse(d).responseData)if(x.district_code.startsWith('67000'))unique(ris[m],x.district_code,[x.statistic_yyymm,x.site_id,x.village]);}
+ const g=JSON.parse(eqPin(bytes(dir+'roster.json'),P.cecSources['roster.json']));for(const t of g.depts){unique(towns,t.deptCode,t.deptName);for(const v of t.lis)unique(roster,K(t.deptName,v.liName),['67000'+t.deptCode+v.liCode,t.deptCode,v.liCode]);}
+ A.deepEqual([roster.size,...Object.values(ris).map(m=>m.size)],[650,650,650,650]);
+ for(const [f,pin] of Object.entries(P.originalSources)){const rows=JSON.parse(z.gunzipSync(eqPin(bytes(f),pin)));if(f.endsWith('original-village-units.json.gz'))for(const x of rows)unique(orig,K(x.electorate,x.town,x.rawVillageLabel),x);else for(const x of rows)unique(raw,K(x.electorate,x.station),x)}
+ A.deepEqual([orig.size,raw.size],[1166,3126]);
+});
+for(const b of ['plains','mountain'])test('Tainan '+b+' exact official code-only intake, source-vote/statistic replay, unchanged map/groups/parent, and negative controls',()=>{
+ const q=P.ballots[b],s=read(q.path),[ob,nb,n,m,g,checks]=expected[b];A.deepEqual([q.old.gitBlob,q.new.gitBlob,q.acceptedRows.length,q.heldRows.length,q.wholeGroupIds.length],[ob,nb,n,4,g]);eqPin(bytes(q.path),q.new);
+ const old=C.tainan2026OfficialCodesPrior(s);A.ok(old);eqPin(pack(old),q.old);A.deepEqual(C.tainan2026OfficialCodesPrior({...s,file:q.path}),old);A.equal(C.tainan2026OfficialCodesPrior({...s,file:'wrong.json'}),null);A.equal(C.tainan2026OfficialCodesPrior({...s,extra:1}),null);
+ const scope=new Map,global=new Map,doc=JSON.parse(eqPin(bytes(dir+q.scopeFile),P.cecSources[q.scopeFile]));
+ for(const t of doc.depts)for(const v of t.lis){const k=K(towns.get(t.deptCode),v.liName);unique(scope,k,[t.deptCode,v.liCode,v.tboxs]);for(const row of v.tboxs){const a=global.get(row.tboxNo)||[];a.push([k,row.ScopeLiName]);global.set(row.tboxNo,a)}}
+ A.deepEqual([s.year,s.electionDate,s.office,s.ballot,s.countyCode,s.units.length],[2026,'2026-11-28','council',b,'67000',m+g]);
+ const a=new Map(q.acceptedRows.map(r=>[r[0],r])),held=new Set(q.heldRows.map(r=>r.id)),whole=new Set(q.wholeGroupIds),used=new Set;
+ for(const u of s.units){const past=old.units.find(v=>v.id===u.id);A.ok(past);if(whole.has(u.id)){A.equal(u.unitType,'combined');A.deepEqual(u,past);continue;}
+  const k=K(u.townOfficial,u.nameOfficial),o=orig.get(K(b,u.townOfficial,u.nameOfficial)),rs=u.stationIds.map(st=>{A.ok(!used.has(st));used.add(st);const r=raw.get(K(b,st));A.ok(r&&r.town===u.townOfficial&&r.contestId===u.contestId);return r});
+  A.deepEqual(Object.fromEntries(u.votes),o.candidateVotes);A.deepEqual(u.statistics,o.mappedPrecinctStatistics);for(const field of fields)A.equal(rs.reduce((n,x)=>n+x.statistics[field],0),u.statistics[field]);
+  if(held.has(u.id)){A.deepEqual(u,past);continue;}const r=a.get(u.id),id=u.sourceCode,r0=roster.get(k),r1=scope.get(k);A.deepEqual(r,[u.id,id,u.townOfficial,u.nameOfficial,r0[1],r0[2],u.stationIds,u.sourceId]);A.equal(id,r0[0]);A.deepEqual(r0.slice(1),r1.slice(0,2));
+  A.deepEqual([u.unitType,u.sourceCodeStatus,u.sourceCodeEvidence],['village','official_ris_election_period_corroborated',identity]);
+  A.deepEqual(ris['11509'].get(id),[id,id.slice(0,8),u.nameOfficial]);for(const mo of ['11510','11511'])A.deepEqual(ris[mo].get(id),[mo,'臺南市'+u.townOfficial,u.nameOfficial]);
+  A.deepEqual(sort(r1[2].map(x=>x.tboxNo)),sort(u.stationIds));A.ok(r1[2].every(x=>x.ScopeLiName===u.nameOfficial)&&rs.every(x=>x.originalUnitLabel===u.nameOfficial));
+  for(const st of u.stationIds)A.deepEqual(global.get(st),[[k,u.nameOfficial]]);A.equal(s.scopedReference.unitCodes[u.id][0],id);
+  const t={...u,sourceCode:null,sourceCodeStatus:'not_in_source_pending'};delete t.sourceCodeEvidence;A.deepEqual(t,past);
+ }
+ A.equal(s.units.filter(u=>u.sourceCode).length,n);A.deepEqual(C.validate(s),[]);
+ const features=JSON.parse(eqPin(bytes(P.geometry.path),P.geometry)),registry=read('assets/village-geography.json'),plan=C.shardGeometrySelection(registry,s);A.deepEqual(plan,C.shardGeometrySelection(registry,old));A.deepEqual([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference','2026-11-26',false]);
+ const x=C.shardReferenceMatches(old,features),y=C.shardReferenceMatches(s,features),xg=C.shardCombinedReferences(old,features),yg=C.shardCombinedReferences(s,features);A.deepEqual([x.size,y.size,xg.size,yg.size],[m,m,g,g]);A.deepEqual(x,y);A.deepEqual(xg,yg);A.deepEqual(C.usableVillageFeatures(s,features),C.usableVillageFeatures(old,features));A.deepEqual(C.displayLocations(s,plan,features,y,yg,registry),C.displayLocations(old,plan,features,x,xg,registry));
+ // Formal raw station ledger is independently byte-pinned. Recheck every current unit including all unchanged groups, and every 1563 original station's four controls.
+ const pin=q.officialStationAsset, precinct=JSON.parse(eqPin(bytes(pin.path),pin)).stations.filter(x=>x.countyCode==='67000'),pm=new Map(),usedAll=new Set;
+ for(const r of precinct){unique(pm,r.station,r);const o=raw.get(K(b,r.station));A.ok(o&&o.town===r.townOfficial&&o.contestId===r.contestId&&r.unitId===null);A.deepEqual(o.statistics,r.statistics);}
+ A.deepEqual([pm.size,precinct.reduce((n,r)=>n+r.votes.length,0),precinct.length*4],[pin.countyStationRows,pin.countyVoteCells,pin.countyStatisticsFields]);
+ for(const u of s.units){const rs=u.stationIds.map(st=>{A.ok(!usedAll.has(st));usedAll.add(st);const r=pm.get(st);A.ok(r&&r.contestId===u.contestId&&r.townOfficial===u.townOfficial);return r});for(const k of fields)A.equal(rs.reduce((n,r)=>n+r.statistics[k],0),u.statistics[k]);for(const [id,v] of u.votes)A.equal(rs.reduce((n,r)=>n+r.votes.find(x=>x[0]===id)[2],0),v);}
+ A.deepEqual([usedAll.size,s.units.reduce((n,u)=>n+u.votes.length,0),s.units.length*4],[pin.adoptedStationRows,pin.adoptedVillageVoteCells,pin.adoptedVillageStatisticsFields]);
+ const parent=R.reconcile(old);A.equal(parent.checks,checks);A.deepEqual(R.reconcile(s),parent);A.deepEqual(R.reconcile({...s,file:q.path}),parent);
+ const scan=v=>{const issues=v.units.filter(u=>!u.sourceCode).map(u=>({county:u.county,town:u.town,unitId:u.id,name:u.name,fields:['official_village_code']})),tasks=[...new Set(v.units.map(u=>u.townCode))].map(townCode=>({townCode,town:v.units.find(u=>u.townCode===townCode).town,fields:[]})),errors=[];return {r:V.evaluate({...v,file:q.path},{issues},tasks,errors),tasks,errors}};
+ const before=scan(old),after=scan(s);A.deepEqual([before.r.missingCodes,after.r.missingCodes,before.r.matched,after.r.matched,before.errors.length,after.errors.length],[m+g,g+4,m+g,m+g,0,0]);A.deepEqual(before.r.status,after.r.status);A.deepEqual(before.r.parentIssues,after.r.parentIssues);A.equal(before.tasks.length,after.tasks.length);
+ for(const mutation of [u=>u.sourceCode+='0',u=>u.sourceCodeEvidence.proofFile+='x',u=>u.stationIds[0]='9999',u=>u.votes[0][1]++,u=>u.statistics.valid_votes++,u=>u.nameOfficial+='x']){const t=structuredClone(s);mutation(t.units.find(u=>u.sourceCode));A.equal(C.tainan2026OfficialCodesPrior(t),null);A.ok(C.shardReferenceMatches(t,features).size<m);if(b==='mountain')A.throws(()=>audit.audit(read,t,read('assets/history-2026.json')));}
+});

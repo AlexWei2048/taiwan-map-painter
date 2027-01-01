@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "number": 793,
+  "head": "2cdee5010a0620e8cf066b8c0a420b055d10841e",
+  "reviewedAtMain": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
+  "reviewId": "20270101-closed793-taichung-2026-regional-council-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/793",
+  "originalFilePins": {
+    "reports/research-handoffs/2026-taichung-regional-council-village-returns.md": "2122ba5d5a63fc1cddd1aaed18f19c31846184ec",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-00.tar.gz": "ca0021b9f50b4df0c4555784f871ff22077dbea4",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-01.tar.gz": "0cd7415e7326e967b4b5b390f26222ffaffe53ab",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-02.tar.gz": "268e7b6552f13f5ff4fa87e6ee30a1f1c8da3f0c",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-03.tar.gz": "a89d98be866de0f9186eccd2abd52cfc172237fc",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-04.tar.gz": "7cd27edb4294d074c96c9bec975f77ccf48ffa59",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-05.tar.gz": "26eb467a8a2dba56ccdcb7ca890de2ed8f029901",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-06.tar.gz": "a2f91b96588191295d203731794143e695877636",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/bundle-07.tar.gz": "705e8ebf1fa56a68e3a83dc72b48d08e331339a2",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/html-files.txt": "063d8a4c8618de1c644ea504366b136d90f62b23",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/layout.py": "e2f4d98f6209908d798549226b401c4e61155f9e",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/metrics.json": "4a6f6a5d93d804a31dd0e44b9191587679a94411",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/official-page-index.json.gz": "b32d5022afe2037bce4e8b6f3ddd7bee3394b34d",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/original-village-csv.tar.gz": "2cd123e173cfcb650e3fbc3d6011120b0c1bbaac",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/reconciliation.json.gz": "c6e38d02c6eb6c995c32d11d617e96fd6624f4ee",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/research-record.json": "70ebd22400dfc4a45034423c9fe186c45004256a",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/source-differences.json": "02292aa9bb6612f4388d59ea393e86eda43f0c81",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/sources.json": "c97df59ab4852d4d4086c9fa92fcdbcea6ea9fff",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/station-statistics.json.gz": "a485aeceaf7ebc9710b24e7e04fdd9ced5b01a2e",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/table.py": "d64ee44b7f9075e55f3f36e82ea1b4b7ded8d5e4",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/verify.py": "f07f7cdaba664ac744a97777d4a9f7cb4e63e80c",
+    "sources/history-expansion/research/2026-taichung-regional-council-village-returns/village-returns.json.gz": "986584b7d8d62e8119ea5fa33fc6b80bb5691588"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/map-villages-current-1.json": "085057159172a52deaf5da7cda71a16e8c3897b4",
+    "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-coverage.js": "8b56f64fd4032739ed14b71324e8510309509c1f",
+    "history-loader.js": "86af82c4614dfe6156e7772da70283b4ccc64c2b",
+    "history-village-core.js": "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44",
+    "history-villages.js": "746a3ae29f2ee513ee2ce4cd50a101bf001cf312",
+    "reports/backfill-task-library.json": "f54402c8de10106a85a5ddaac228f02ac994dac2",
+    "reports/village-backfill-queue.json": "0192147f1d3d8bbbe89792f1fb0250d26afef6fc",
+    "assets/village-elections/2026-council-regional/66000.json": "bac59334d90cd0044aa03202b5d5e2b9aada58f5",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/station-statistics.json.gz": "18c3d69e0b4dff860aef9e1ed01b32596c41ffd0"
+  },
+  "originalReplay": {
+    "command": "python verify.py; compare six outputs",
+    "all22OriginalGitBlobsExact": true,
+    "all6ReconstructedOutputBytesEqual": true,
+    "allOriginalSourceHashesValidated": true,
+    "publishedPrior": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870",
+    "stationRows": 1980,
+    "stationStatisticFields": 7920,
+    "villageRows": 625,
+    "villageVoteCells": 4179,
+    "villageStatisticFields": 2500,
+    "candidates": 93,
+    "certifiedWinners": 62,
+    "certifiedWinnerPages": [
+      9,
+      10,
+      11
+    ],
+    "mainFieldMatchesAtOriginalReplay": 544,
+    "scopeDistricts": 14,
+    "administrativeDistricts": 29,
+    "countyStatistics": [
+      2339731,
+      1526158,
+      1497664,
+      28494
+    ],
+    "stationDenominatorDifferencesVsMayor": 1818,
+    "officialPdf": [
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+        "bytes": 523029,
+        "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        "bytes": 1140445,
+        "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+        "pages": [
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "caveat": "CEC regional statistics distinct from mayor. Archived TV CSV independence not established. Only #792 ordinary station-village notice assignment referenced, no claims of new mayor evidence."
+  },
+  "actualFormal": {
+    "file": "assets/village-elections/2026-council-regional/66000.json",
+    "gitBlob": "bac59334d90cd0044aa03202b5d5e2b9aada58f5",
+    "bytes": 1176798,
+    "sha256": "865882e9c40291bcc46fd8b2e79eccbd68750da0451a3cd21fb63bde86421a8a",
+    "all625VillageStatisticsVotesSourcePointerCecIDsAndContestExact": true,
+    "all1980StationStatsPageIDsAndNoticePagesExact": true,
+    "all625CodesOriginalMissing": true,
+    "liveFileBytesMatch": true,
+    "upperHistoryFile": {
+      "path": "assets/history-2026.json",
+      "bytes": 6125170,
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "liveBytesMatch": true
+    }
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedOn": "2027-01-01 UTC",
+    "footer": "2027年1月1日 09:43（北京时间，GMT+8）",
+    "selected": "2026 县市议员·台中市·村里",
+    "regionalStatisticsUnits": 625,
+    "regionalRecords": 4179,
+    "checkedStatUnit": "大甲区中山里 第1选区",
+    "candidateVotes": {
+      "杨启邦": 839,
+      "施志昌": 767,
+      "吴中源": 668,
+      "李文杰": 552
+    },
+    "statistics": [
+      4653,
+      2874,
+      2826,
+      48
+    ],
+    "originalCodePending": true,
+    "boundaryLabel": "现行参考边界2026-11-26·非投票日法定边界",
+    "guestbookVisible": false,
+    "applicationErrors": 0,
+    "otherBallotsSeparate": true
+  },
+  "remaining": {
+    "taskKeys": [
+      "1b8a5118e12a1c33b14d0b4d",
+      "ed453a20d50f3b6da2d394fa",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:中區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:東區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:南區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:西區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:北區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:西屯區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:南屯區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:北屯區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:豐原區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:東勢區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:大甲區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:清水區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:沙鹿區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:梧棲區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:后里區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:神岡區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:潭子區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:大雅區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:新社區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:石岡區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:外埔區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:大安區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:烏日區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:大肚區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:龍井區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:霧峰區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:太平區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:大里區",
+      "village:2026-council-regional:66000:source:2026-mayor:66000:和平區"
+    ],
+    "parentCounts": {
+      "中區": 8,
+      "東區": 17,
+      "南區": 22,
+      "西區": 25,
+      "北區": 36,
+      "西屯區": 39,
+      "南屯區": 25,
+      "北屯區": 42,
+      "豐原區": 36,
+      "東勢區": 25,
+      "大甲區": 29,
+      "清水區": 32,
+      "沙鹿區": 21,
+      "梧棲區": 14,
+      "后里區": 18,
+      "神岡區": 16,
+      "潭子區": 16,
+      "大雅區": 15,
+      "新社區": 13,
+      "石岡區": 10,
+      "外埔區": 11,
+      "大安區": 12,
+      "烏日區": 16,
+      "大肚區": 17,
+      "龍井區": 16,
+      "霧峰區": 20,
+      "太平區": 39,
+      "大里區": 27,
+      "和平區": 8
+    },
+    "eachParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "officialVillageCodeFields": 625,
+    "remainingCore": 2
+  },
+  "exclusions": [
+    "Only regional council D1–14, not mayor vote nor plains/mountain D15–17. #792 ordinary station notice links remain distinct; 1818 station denominator differences are kept, not normalized.",
+    "第12区黄/黃佳恬原形并存; no global normalization. No precinct candidate votes. Independent three-source unresolved. No exact election-day boundaries or same-name interyear certification. No new count/closure/freeze."
+  ]
+}

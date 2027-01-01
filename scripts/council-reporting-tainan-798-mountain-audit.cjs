@@ -125,6 +125,6 @@ function auditPrior(read,s,parent,full=s){
  return {checks,issues:[],newGroups:463,archiveOnlyGroups:125,unallocatedToLegalVillages:37};
 }
 function auditOld(read,s,parent){return require('./council-reporting-tainan-taoyuan-828-830-direct-audit.cjs').auditDirect(read,s,parent,auditPrior);}
-function audit(read,s,parent){return require('./council-reporting-tainan-20261225-eight-exact.cjs').auditEight(read,s,parent,auditOld);}
+function audit(read,s,parent){const prior=require('../history-village-core.js').tainan2026OfficialCodesPrior(s);return require('./council-reporting-tainan-20261225-eight-exact.cjs').auditEight(read,prior??s,parent,auditOld);}
 module.exports={audit,dataFile,oldFile,witnesses};
 

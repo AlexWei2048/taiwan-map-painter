@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "number": 792,
+  "head": "56e1cf9359392aa193887f9d0a3585b37dd555ca",
+  "reviewedAtMain": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
+  "reviewId": "20270101-closed792-taichung-2026-mayor-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+  "originalFilePins": {
+    "reports/research-handoffs/2026-taichung-mayor-village-returns.md": "ec6e759956ac7452b0005ad68b5bde691c76cfc8",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bulletin.py": "edf61280ebc7940b67e854bdf624e8ed3ba78608",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bundle-00.tar.gz": "9e4f567fa4f74b0e6f7fe9394be7e141e0b6cca7",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bundle-01.tar.gz": "34fc50c18d0135c2635c7ad1585e0e7cb1265953",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bundle-02.tar.gz": "74825b7c23141525c3302acac0b8420396debab1",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bundle-03.tar.gz": "8a59a882186ad8f6d3c18d3c7744b127992c6fd1",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/bundle-04.tar.gz": "88153bb64ab5bb4fd2f8b2eff2c7fe795787fafd",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/html-files.txt": "7cceda2973588a8f04068bfb8de11e3658543627",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/metrics.json": "d6fe386e436669a2dfb37b6c9f53dfbf687d330e",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/official-page-index.json.gz": "a6283da3a8872496b73889301a6747652cb9a75f",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/official-scope-and-village-csv.tar.gz": "2dd947400c3cd745c56ad144f761c4916436f583",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/reconciliation.json.gz": "bc2e37cf710637ddd802cafc0ce54370e40ed22f",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/research-record.json": "04cfcbad18d24c0cd7a0cc273358f2f6468f7921",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/scope-amendments.json.gz": "1fd578f0af23519aebc22360ce34a12af74aa105",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/sources.json": "e46e08075dae92e401fde20b96b520f7dbab6bef",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/station-statistics.json.gz": "18c3d69e0b4dff860aef9e1ed01b32596c41ffd0",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/verify.py": "16359e3c062a47971deb021724fe20ebff899168",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/village-returns.json.gz": "048c6f67d622ff29e908138f8f4ddd0bda7bc325"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/map-villages-current-1.json": "085057159172a52deaf5da7cda71a16e8c3897b4",
+    "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-coverage.js": "8b56f64fd4032739ed14b71324e8510309509c1f",
+    "history-loader.js": "86af82c4614dfe6156e7772da70283b4ccc64c2b",
+    "history-village-core.js": "f9c0d26fb4e2fa8dd7053a0baf7abd91a60c5f44",
+    "history-villages.js": "746a3ae29f2ee513ee2ce4cd50a101bf001cf312",
+    "reports/backfill-task-library.json": "f54402c8de10106a85a5ddaac228f02ac994dac2",
+    "reports/village-backfill-queue.json": "0192147f1d3d8bbbe89792f1fb0250d26afef6fc",
+    "assets/village-elections/2026-mayor-regional/66000.json": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4"
+  },
+  "originalReplay": {
+    "command": "python verify.py, compare six output bytes",
+    "all18OriginalGitBlobsExact": true,
+    "all6ReconstructedOutputBytesEqual": true,
+    "allOriginalSourceHashesValidated": true,
+    "publishedPrior": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870",
+    "stationRows": 1980,
+    "stationStatisticFields": 7920,
+    "validVillageRows": 625,
+    "villageVoteCells": 1875,
+    "villageStatisticFields": 2500,
+    "mainFieldMatchesAtOriginalReplay": 100,
+    "scopeDistricts": 29,
+    "countyStatistics": [
+      2376502,
+      1545945,
+      1531654,
+      14291
+    ],
+    "officialWinner": "何欣純",
+    "winnerVotes": 776310,
+    "officialPdf": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/c7660ecc-2a23-4072-98a5-e9d415b6c0a9.pdf",
+        "bytes": 1276417,
+        "sha256": "aa62b3a87cff34dc98996a071e9495ba37ccbda04784ea00c08ddc2ce35ae05a"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        "bytes": 1140445,
+        "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794"
+      }
+    ],
+    "caveat": "Archived TaiwanVotes CSV same origin independent status unknown; CEC published winner and station statistics directly replayed. No station candidate vote estimates."
+  },
+  "actualFormal": {
+    "file": "assets/village-elections/2026-mayor-regional/66000.json",
+    "gitBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+    "bytes": 1721637,
+    "sha256": "1978dacdb58fa71f2daa6f88b29e11746dbce3436877e2f7f65bf452aeaec802",
+    "all625VillageStatisticsVotesSourcePointerAndCecIDsExact": true,
+    "all1980StationSourcePointersPageAndNoticeRowsExact": true,
+    "all625CodesOriginalMissing": true,
+    "liveFileBytesMatch": true,
+    "upperHistoryFile": {
+      "path": "assets/history-2026.json",
+      "bytes": 6125170,
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "liveBytesMatch": true
+    }
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedAt": "2027-01-01T03:30:31Z",
+    "footer": "2027年1月1日 09:43（北京时间，GMT+8）",
+    "selected": "2026 县市长·台中市·村里",
+    "mapSummary": "625 个单村里 · 0 个合并统计单元 · 参考地图匹配625/625；当届准确边界与跨年同一性待核",
+    "records": 1875,
+    "checkedStatUnit": "南区工学里",
+    "sample": {
+      "candidateVotes": {
+        "何欣纯": 2285,
+        "江启臣": 2203,
+        "洪丽华": 30
+      },
+      "statistics": [
+        7099,
+        4542,
+        4518,
+        24
+      ],
+      "originalCodePending": true
+    },
+    "otherVisible": "大安区龟[壳]里 江启臣450票50.11%",
+    "boundaryLabel": "现行参考边界2026-11-26·非投票日法定边界",
+    "guestbookVisible": false,
+    "applicationErrors": 0,
+    "browserExtensionMetadataErrorsNotApplication": true
+  },
+  "remaining": {
+    "taskKeys": [
+      "093ec373177b2253ef2990b1",
+      "204b60d6e70e0eecbf4e39fe",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+      "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區"
+    ],
+    "parentCounts": {
+      "中區": 8,
+      "東區": 17,
+      "南區": 22,
+      "西區": 25,
+      "北區": 36,
+      "西屯區": 39,
+      "南屯區": 25,
+      "北屯區": 42,
+      "豐原區": 36,
+      "東勢區": 25,
+      "大甲區": 29,
+      "清水區": 32,
+      "沙鹿區": 21,
+      "梧棲區": 14,
+      "后里區": 18,
+      "神岡區": 16,
+      "潭子區": 16,
+      "大雅區": 15,
+      "新社區": 13,
+      "石岡區": 10,
+      "外埔區": 11,
+      "大安區": 12,
+      "烏日區": 16,
+      "大肚區": 17,
+      "龍井區": 16,
+      "霧峰區": 20,
+      "太平區": 39,
+      "大里區": 27,
+      "和平區": 8
+    },
+    "eachParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "officialVillageCodeFields": 625,
+    "remainingCore": 2
+  },
+  "exclusions": [
+    "大安0066/0067 paper glyph(龜売里) / online 龜@2F85A@里 / CSV 龜売里 are explicitly retained, not a global normalization; current display is descriptive and no legal code inferred.",
+    "工学里1564/1565邻组互换 paper vs online remains; never split votes by neighborhood. Independent three-source unresolved. No candidate votes at station level. No exact election-day boundaries or interyear identity. No new count/closure/freeze."
+  ]
+}
