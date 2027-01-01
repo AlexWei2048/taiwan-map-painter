@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "number": 701,
+  "head": "3325b3673e2f717a7eb6194454f5e8cd8cf538e9",
+  "reviewId": "20270101-closed701-yunlin-2026-three-ballot-official-precinct-village-assignment-existing-adoption",
+  "reviewedAtMain": "dc016bbde246496f785e63508eb94a542365019d",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/701",
+  "originalGitHubState": {
+    "state": "closed"
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/20261212-2026-yunlin-precinct-scope.md",
+      "blob": "676d86d018f7de1e0490947e9c059d54726ea72e",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/amended-0001-0063.tsv",
+      "blob": "6cd862d8efc0e717dee29377b31edd679d407a50",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/general-village-reference.csv",
+      "blob": "ecd0319191ae8e7d62de6f189769cd6f12c38963",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/ledger-entry.json",
+      "blob": "045a5060e44076eaa43731a468ebcc8ffde671e2",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/verify.py",
+      "blob": "375fa9fc43eb084cbb0128a1f052a082b2baccaf",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/20261212-2026-yunlin-precinct-scope.md",
+      "blob": "676d86d018f7de1e0490947e9c059d54726ea72e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/amended-0001-0063.tsv",
+      "blob": "6cd862d8efc0e717dee29377b31edd679d407a50"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/general-village-reference.csv",
+      "blob": "ecd0319191ae8e7d62de6f189769cd6f12c38963"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/ledger-entry.json",
+      "blob": "045a5060e44076eaa43731a468ebcc8ffde671e2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-precinct-scope/verify.py",
+      "blob": "375fa9fc43eb084cbb0128a1f052a082b2baccaf"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10009.json",
+      "blob": "d57ea07fdc03833dd9ea103986b196add373af5d"
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10009.json",
+      "blob": "6fcf9999e3b767c99ce2a986776e622284bf312d"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/10009.json",
+      "blob": "2d05c95bc77e5fe7d1ab1c6c6fef5bec7b26f23d"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "7a69782f52d917a9ceb474438da01a5750716779"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "c4699cda67047a3cd4585284710dbe20ede0a89f"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "e569b9f874304621c169be10923498b06a431d37"
+    },
+    {
+      "path": "index.html",
+      "blob": "f09050120e083c98f3f36a43f69f79ae8b623ccb"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "a6a5ab1a4c9fe4ef0424319f86c07100d601a2e9"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "af4a43516117e17664bf9d3e33f59edbb49441dd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-ris-cec-official-village-code-1161/notice.ods",
+      "blob": "351b0f89b753fe70cea854ded7ffd2e6f2839d45"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yunlin-ris-cec-official-village-code-1161/amendment.pdf",
+      "blob": "8312569bc32d0efe26f278faa7089fd1330f399d"
+    }
+  ],
+  "originalReplay": {
+    "freshOfficialSourceHTTP": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/1dfbb1b5-a719-4022-83e0-522fedbb319d.ods",
+        "status": 200,
+        "bytes": 30974,
+        "sha256": "163f40c24e0854eab678323af3f4f720006d23b6e0d15583be73fe8b446101c3"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/52279f16-d99d-4f8e-b383-4c0b6aca5797.pdf",
+        "status": 200,
+        "bytes": 3357122,
+        "sha256": "5a5f9f3a7aaa3724dd00c5477f7d5839ef9067f57dbcec13ad4dc8a62252a792"
+      }
+    ],
+    "bothSHA256ExactFrozenLedgerAndArchivedGit": true,
+    "ODSXmlIndependentReplay": true,
+    "stationLabelsExactFrozenCSV": true,
+    "stations": 638,
+    "towns": 20,
+    "villages": 392,
+    "amendedRowsOriginallyTranscribed": 63,
+    "amendedRowsNewlyTranscribed": 0,
+    "unknownNeighborEndpointPreserved": "0061 / 32-"
+  },
+  "actualFormal": {
+    "scope": "three ordinary ballot whole station-village labels only",
+    "unitsPerBallot": 392,
+    "distinctStationsEach": 638,
+    "actualExistingStationVillagePointers": 1914,
+    "allExactFormalTownOfficialAndNameOfficialMatch": true,
+    "duplicateOrMissingStations": 0,
+    "ballotSourceIds": [
+      "698",
+      "699",
+      "700"
+    ],
+    "netNew": 0
+  },
+  "actualLive": {
+    "publicShardHashes": [
+      [
+        "mayor-regional",
+        "0671e4e0556414b5b2e82ad6d85398e0b64228fde82e31e0f7db4df95835a158"
+      ],
+      [
+        "township-regional",
+        "1f2364ce2b59ad055f2bdb80137b7e91f8a56430f2ed3c7c27aeed4a07174f5b"
+      ],
+      [
+        "council-regional",
+        "40d65ec5e53e0309ffbdc513f364bfeb7776d19eae70c0b4c72899570eea6d3d"
+      ]
+    ],
+    "allThreePublicShardByteExactPinnedGit": true,
+    "publicRuntimeByteExact": [
+      "history-village-core.js",
+      "history-villages.js",
+      "history-loader.js",
+      "index.html"
+    ],
+    "actualRuntimeExecuted": "validate/result/summary all1176 existing village units, actual showDetail/drawStats/CSV consume unit results; no original station view claim",
+    "countyTotalsOrder": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "countyTotalsByBallot": [
+      [
+        551747,
+        371358,
+        362473,
+        8885
+      ],
+      [
+        550966,
+        370959,
+        350442,
+        20517
+      ],
+      [
+        548928,
+        369710,
+        359905,
+        9805
+      ]
+    ],
+    "browserUIFreshlyObserved": false
+  },
+  "remaining": {
+    "taskKeys": [
+      "0b06f997b83a7a6c2d7705ca",
+      "0e153e1250cfdf1907c27cb5",
+      "d1b539379997a2d0d1b384d6",
+      "f86d5500e8508c3d1edb9907",
+      "19a5d7034144d4f557db6bec",
+      "2b9f442d4df9016242afc988",
+      "37dde5676fa00388b6494cbb",
+      "village:2026-council-regional:10009:10009010",
+      "village:2026-council-regional:10009:10009020",
+      "village:2026-council-regional:10009:10009030",
+      "village:2026-council-regional:10009:10009040",
+      "village:2026-council-regional:10009:10009050",
+      "village:2026-council-regional:10009:10009060",
+      "village:2026-council-regional:10009:10009070",
+      "village:2026-council-regional:10009:10009080",
+      "village:2026-council-regional:10009:10009090",
+      "village:2026-council-regional:10009:10009100",
+      "village:2026-council-regional:10009:10009110",
+      "village:2026-council-regional:10009:10009120",
+      "village:2026-council-regional:10009:10009130",
+      "village:2026-council-regional:10009:10009140",
+      "village:2026-council-regional:10009:10009150",
+      "village:2026-council-regional:10009:10009160",
+      "village:2026-council-regional:10009:10009170",
+      "village:2026-council-regional:10009:10009180",
+      "village:2026-council-regional:10009:10009190",
+      "village:2026-council-regional:10009:10009200",
+      "village:2026-mayor-regional:10009:10009010",
+      "village:2026-mayor-regional:10009:10009020",
+      "village:2026-mayor-regional:10009:10009030",
+      "village:2026-mayor-regional:10009:10009040",
+      "village:2026-mayor-regional:10009:10009050",
+      "village:2026-mayor-regional:10009:10009060",
+      "village:2026-mayor-regional:10009:10009070",
+      "village:2026-mayor-regional:10009:10009080",
+      "village:2026-mayor-regional:10009:10009090",
+      "village:2026-mayor-regional:10009:10009100",
+      "village:2026-mayor-regional:10009:10009110",
+      "village:2026-mayor-regional:10009:10009120",
+      "village:2026-mayor-regional:10009:10009130",
+      "village:2026-mayor-regional:10009:10009140",
+      "village:2026-mayor-regional:10009:10009150",
+      "village:2026-mayor-regional:10009:10009160",
+      "village:2026-mayor-regional:10009:10009170",
+      "village:2026-mayor-regional:10009:10009180",
+      "village:2026-mayor-regional:10009:10009190",
+      "village:2026-mayor-regional:10009:10009200",
+      "village:2026-township-regional:10009:10009010",
+      "village:2026-township-regional:10009:10009020",
+      "village:2026-township-regional:10009:10009030",
+      "village:2026-township-regional:10009:10009040",
+      "village:2026-township-regional:10009:10009050",
+      "village:2026-township-regional:10009:10009060",
+      "village:2026-township-regional:10009:10009070",
+      "village:2026-township-regional:10009:10009080",
+      "village:2026-township-regional:10009:10009090",
+      "village:2026-township-regional:10009:10009100",
+      "village:2026-township-regional:10009:10009110",
+      "village:2026-township-regional:10009:10009120",
+      "village:2026-township-regional:10009:10009130",
+      "village:2026-township-regional:10009:10009140",
+      "village:2026-township-regional:10009:10009150",
+      "village:2026-township-regional:10009:10009160",
+      "village:2026-township-regional:10009:10009170",
+      "village:2026-township-regional:10009:10009180",
+      "village:2026-township-regional:10009:10009190",
+      "village:2026-township-regional:10009:10009200"
+    ],
+    "parents": 60,
+    "core": 7,
+    "unitOfficialVillageCodeGaps": 15,
+    "parentFields": {
+      "eachBallotSixFields": 16,
+      "eachBallotSevenFieldsIncludingOfficialCode": 4
+    }
+  },
+  "exclusions": [
+    "Only #701 original official general voter station-to-village assignment, not address or precinct venue geometry. Current 638 stations per three ordinary ballots mapped exactly, #698/#699/#700 original candidate votes, statistics and existing maps are distinct and not counted again. 1161 official village codes published before this proof and not attributed again; 15 held village code fields remain.",
+    "Amendment full PDF fresh hash exact but not newly transcribed; original 63 rows retain neighborhood-only evidence, source 0061 printed 32- without endpoint held, 0040 Indigenous annotation differs from multi-village original ballot scope and is not estimated. No claim legal boundary, all amendment rows reviewed, independent multi-source closure, or station_mapping_review completion."
+  ]
+}

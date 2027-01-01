@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "number": 713,
+  "head": "2cbdc35ec57b1a3784cdfc62454568089c75dc30",
+  "reviewId": "20270101-closed713-yilan-2026-regional-council-station-statistics-existing-adoption",
+  "reviewedAtMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/713",
+  "originalGitHubState": {
+    "state": "closed"
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-precinct-turnout.md",
+      "blob": "bbb8341ba7ece5b0073d3b0b9d60ea10245e0a44",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/crosscheck.json",
+      "blob": "bd9b0bee4985f493f767e6a33c0e8c3220c5ec71",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/inputs.tsv",
+      "blob": "0b8933a52d245372743a89a82546c534919f048e",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/ledger-entry.json",
+      "blob": "98d3a2bb9f975e462c7c1377d0d28f2ba9ff2f4f",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/official-cec-fragments.tar.gz",
+      "blob": "6f56a74a0330654f9139c7c7783c146081d76b83",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/source-manifest.json",
+      "blob": "37cc47b02b589bbbc4f5ac9522e35e4a75910d00",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/verify.py",
+      "blob": "4b6f405cd4fe37cadd865a786f27833307aad5ff",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-precinct-turnout.md",
+      "blob": "bbb8341ba7ece5b0073d3b0b9d60ea10245e0a44"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/crosscheck.json",
+      "blob": "bd9b0bee4985f493f767e6a33c0e8c3220c5ec71"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/inputs.tsv",
+      "blob": "0b8933a52d245372743a89a82546c534919f048e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/ledger-entry.json",
+      "blob": "98d3a2bb9f975e462c7c1377d0d28f2ba9ff2f4f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/official-cec-fragments.tar.gz",
+      "blob": "6f56a74a0330654f9139c7c7783c146081d76b83"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/source-manifest.json",
+      "blob": "37cc47b02b589bbbc4f5ac9522e35e4a75910d00"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/verify.py",
+      "blob": "4b6f405cd4fe37cadd865a786f27833307aad5ff"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-council-regional/10002.json",
+      "blob": "274ec878c36547c6c09b8b5ba4fc692fb453dcd0"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "7297946df310b260889abd971929489e1d0afb8c"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "e7eb0673c46a9c1543ac430df61ce3a8e73c573c"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "20de9450e5b6a2044a45d7dfb11caeee6f861481"
+    },
+    {
+      "path": "index.html",
+      "blob": "8e832baafc3f228bf505f062d1c08da775a34c59"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "3eb2f91fc77e473c57a99c467c4bb59458c641bf"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "0ee63a444f756688bd3b1443ba07f0ea3a008c97"
+    }
+  ],
+  "originalReplay": {
+    "independentlyParsedAllRetainedHTML": true,
+    "archiveMembers": 60,
+    "allManifestSHA256Exact": true,
+    "rawRows": 2180,
+    "rawFourStatisticCells": 8720,
+    "allCSVRowsEqual": true,
+    "identities": [
+      "source_url",
+      "station"
+    ],
+    "arithmetic": "registered_voters >= ballots_cast == valid_votes + invalid_votes",
+    "noWritingOriginals": true
+  },
+  "actualFormal": {
+    "shard": "assets/village-elections/2026-council-regional/10002.json",
+    "office": "council",
+    "ballot": "regional",
+    "date": "2026-11-28",
+    "existingUnits": 237,
+    "stationPointers": 436,
+    "distinctStations": 436,
+    "duplicateStations": 0,
+    "allFourFieldsSumFromExactAssignedStationRows": true,
+    "unitStatisticsCells": 948,
+    "existingStationStatisticsCells": 1744,
+    "fields": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "countyTotal": [
+      365284,
+      239322,
+      232726,
+      6596
+    ],
+    "sample": {
+      "name": "民族里",
+      "values": [
+        1902,
+        1162,
+        1133,
+        29
+      ]
+    },
+    "netNew": 0
+  },
+  "actualLive": {
+    "observedAtUTC": "2027-01-01T10:51:35Z",
+    "publicShardSHA256": "5122e805a36134f1773695c1abe3b5df12a6c8d3f8eec6550ef5dbd84d17d892",
+    "publicShardByteExactPinnedGit": true,
+    "publicRuntimeByteExact": [
+      "history-villages.js",
+      "history-village-core.js",
+      "history-loader.js",
+      "index.html"
+    ],
+    "exactConsumerExecuted": "HistoryVillageCore.validate -> result -> summary for all units, totals/turnout/validRate exact; deployed history-villages.js showDetail and drawStats display all four raw fields, CSV explicitly reads four fields.",
+    "browserUIFreshlyObserved": false,
+    "liveURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-council-regional/10002.json",
+    "observationPrecision": "checked before timestamp during current audit; timestamp recorded after comparison"
+  },
+  "remaining": {
+    "taskKeys": [
+      "906ad78547be97a6cefc3d1f",
+      "957e81961982ac70bf0f3915",
+      "village:2026-council-regional:10002:10002010",
+      "village:2026-council-regional:10002:10002040",
+      "village:2026-council-regional:10002:10002050",
+      "village:2026-council-regional:10002:10002070",
+      "village:2026-council-regional:10002:10002060",
+      "village:2026-council-regional:10002:10002020",
+      "village:2026-council-regional:10002:10002090",
+      "village:2026-council-regional:10002:10002080",
+      "village:2026-council-regional:10002:10002100",
+      "village:2026-council-regional:10002:10002110",
+      "village:2026-council-regional:10002:10002030",
+      "village:2026-council-regional:10002:10002120"
+    ],
+    "parents": 12,
+    "fieldsPerParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitFieldGaps": 0,
+    "coreFields": [
+      "boundary_verification",
+      "geography_verification"
+    ]
+  },
+  "exclusions": [
+    "Only regional ordinary council four-statistics adoption. Other ballots preserved but not attributed: Datong township judicial recount not allocated and Indigenous existing reporting groups; no candidate votes, maps, source codes or station assignments counted again. No new formal fields, task reduction, closure or freeze.",
+    "Previous #719 candidate vote receipt expressly assigned zero archive statistical cells; #713 is the distinct original four-statistics evidence."
+  ]
+}
