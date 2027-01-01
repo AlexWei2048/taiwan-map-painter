@@ -1,19 +1,21 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270101-taipei-taoyuan-taichung3217-official-codes-after-1474",
-  "release": "release/20270101-taipei-taoyuan-taichung3217-official-codes-after-1474",
-  "base": "0143f398f5be95f8de987c0c1ddca4145a0fbdda",
+  "reviewRevision": "20270101-keelung-mailiao188-reference-yilan-hualien1235-codes-four-sources-after-1475",
+  "release": "release/20270101-keelung-mailiao188-reference-yilan-hualien1235-codes-four-sources-after-1475",
+  "base": "e75d1dbb489eb2718a061842e695493a17052bff",
   "acceptedCandidates": [
-    "c98a877499279399a8b851e94eef761b6d92b48d",
-    "a798c38f35f1c20e5092af5ae2a64e00355eca87",
-    "519805df1d8a2b30ee8b9a585cf11aa7a18de123",
-    "23048f5c3e8bdb2908973cab40f6f4d4b9f88cf3",
-    "bb43163e3c8f13d5c9278da9ddfd47c5ea68e427"
+    "6b414cfbd0d5a344e57e379b7298d3b4cb1557f1",
+    "75c68f253aa63fe6b8a7e275145b2bce89d40c12",
+    "a566cc22827769c31b4dcd10ed9d5d98c781be43",
+    "0d038db4347145ded5fe41a12097e54559bf02fb",
+    "4a073aba11f12a6a8f9c0a35ae0bb65cd41087c9",
+    "e71758d577e365356bef123332e52555868c7ff0",
+    "a5308c40861f7157ff5e8797d97a3ea9a25ae1a0"
   ],
   "remaining": [
-    "2026台北普通 mayor455/council456、桃园529/529、台中624/624；合计3217个当届官方村里代码，108父项，105父项官方码聚合标签自然清除，3精确held保留（台北市长康樂里、台中市长与区域议员大安區龜売里）。原始票/统计/候选人/现行地图/法界/whole group原样，不增加地图票数。",
-    "当前正式村里单位字段435973，预期严格逐键3217处official_village_code→432756；26641父项及171 discovery个数不变，108父项只允许对应unitGaps移除和105个自然聚合标签清除，其他26533父项逐对象精确相同，所有七项其他字段维持。三类其他任务库（核心/补选/村里补选）均不得改口径或增删. 全部历史成果台账和实际采用范围保持，不提前计新历史PR完成。",
-    "继续维护旧台北/桃园/台中校正候选原字、未确认行政/法界、原地理图层和官方编码证据。全新6条分片URL精准缓存版本，既有1613条URL精确保持，双入口及前一发布的原票与证据分别核验。",
-    "标准生成及四库逐键gate、历史回执精确兼容重锚后，必须完成正式保护CI、原生/Chromium、Pages、线上冷验收与数据补齐看板同步，才记为正式上线。"
+    "2020立法机构四票种嘉义市、台东县、花莲县、宜兰县四来源核验实际source keys，4727→4723；只允许移除b5920ca9d812071cb5c2b283、2517e161ccb27af8f23b42d8、2ca0e5f741fef1e18ce18093、f42e0ca2671e54c9df0f6c0f，原候选人、票/统计、地理与边界任务不改。",
+    "2026宜兰普通三票种237、237、227，合计701当届官方码，10乡镇长大同乡post_recount_precinct_unavailable明确保留；花莲普通178×3=534当届官方码。共1235个真实code fields，74父项及74自然聚合标签。原始票/统计/候选人/旧报告标签/地理与组范围逐对象保持。",
+    "2005基隆市县市长、区域议员、国大政党票各59；云林麦寮区域议员11，合计188历史参考（非当届法律界），10父项，基隆每票种10017020及10017070各18、10017060为23，麦寮10009130为11；历史地图原票/统计/原始代码均不改。按dataFile+unitId绑定，排除跨年重复。村里总字段432756→431333（−1423）且其他全部字段、父与discovery保留。两补选库应字节不变。",
+    "正式标准生成、四库逐键gate、历史回执兼容重锚、保护原生/Chromium、GitHub Pages、线上冷验收及看板同步后才计上线；本次新增仍不计新票数，所有原hold如实保留。"
   ]
 }

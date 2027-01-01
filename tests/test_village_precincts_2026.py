@@ -179,6 +179,85 @@ def taitung_original_after_proof(data,office):
     assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==TAITUNG_ORIGINAL[office]
     return old
 
+
+# Yilan's 2026 ordinary three ballots have a later independent, code-only
+# RIS/CEC confirmation. Ten Datong township post-recount precinct labels
+# remain explicitly held; the original builder must reproduce the old shard.
+YILAN_CODE_PROOF='sources/history-expansion/research/2026-yilan-ordinary-ris-cec-official-code-701/evidence.json'
+YILAN_ORIGINAL={'mayor':'80e4772579b77401d789539c004c537e4c1475c9','council':'1af4d3889d4dc3cff49a463a8f7029f738c7f503','township':'aea05355d265a2c659fbbce051f359307a734429'}
+
+def yilan_original_after_proof(data,office):
+    def hashes(raw):
+        return {'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),
+                'gitBlob':hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()}
+    def pack(value):
+        return (json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    raw=(ROOT/YILAN_CODE_PROOF).read_bytes()
+    assert hashes(raw)['gitBlob']=='b0d7081a70106b4be5f7ed8afbf71bafe8ea2b27'
+    proof=json.loads(raw)
+    assert proof['administrativeIdentityOnly'] is True and proof['electionDayLegalBoundary'] is False
+    spec=proof['ballots'][office]
+    assert data['countyCode']=='10002' and data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/10002.json'
+    assert hashes((ROOT/spec['path']).read_bytes())==spec['new']==hashes(pack(data))
+    accepted={r[0]:r for r in spec['acceptedRows']};held=dict(spec['heldRows'])
+    assert len(accepted)==len(spec['acceptedRows'])==(227 if office=='township' else 237)
+    assert len(held)==len(spec['heldRows'])==(10 if office=='township' else 0)
+    assert not set(accepted)&set(held) and set(accepted)|set(held)=={u['id'] for u in data['units']}
+    assert all(reason==['post_recount_precinct_unavailable'] and ':10002110:大同鄉:' in uid for uid,reason in held.items())
+    old=copy.deepcopy(data)
+    identity={'kind':'official_ris_cec_election_period','proofFile':YILAN_CODE_PROOF,'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+    for unit in old['units']:
+        uid=unit['id']
+        if uid in held:
+            assert unit['sourceCode'] is None and unit['sourceCodeStatus']=='not_in_source_pending' and 'sourceCodeEvidence' not in unit
+            continue
+        row=accepted[uid]
+        assert [uid,unit['sourceCode'],unit['sourceCodeStatus'],unit['stationIds'],unit['sourceCodeEvidence']]==[row[0],row[1],'official_ris_election_period_corroborated',row[3],identity]
+        assert unit['sourceCode'][:8]==unit['townCode']
+        unit['sourceCode']=None
+        unit['sourceCodeStatus']=row[2]
+        del unit['sourceCodeEvidence']
+    assert hashes(pack(old))==spec['prior'] and spec['prior']['gitBlob']==YILAN_ORIGINAL[office]
+    return old
+
+HUALIEN_CODE_PROOF='sources/history-expansion/research/2026-hualien-ordinary-ris-cec-official-code-534/evidence.json'
+HUALIEN_ORIGINAL={'mayor':'c993258051afee78215ae042ef1008477ea8b7a6','council':'8c0053ed02ac1dcb1fb828e819802b7d29c1ec03','township':'e04f62bffa904071c757c42fe7f5ba8dd9d473ac'}
+
+def hualien_original_after_proof(data,office):
+    def hashes(raw):
+        return {'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),
+                'gitBlob':hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()}
+    def pack(value):
+        return (json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    raw=(ROOT/HUALIEN_CODE_PROOF).read_bytes()
+    assert hashes(raw)['gitBlob']=='f862f6daff537f7de85ac900e1db7ebf60d11269'
+    proof=json.loads(raw)
+    assert proof['administrativeIdentityOnly'] is True and proof['electionDayLegalBoundary'] is False
+    spec=proof['ballots'][office]
+    assert data['countyCode']=='10015' and data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/10015.json'
+    assert hashes((ROOT/spec['path']).read_bytes())==spec['new']==hashes(pack(data))
+    accepted={r[0]:r for r in spec['acceptedRows']};held=dict(spec['heldRows'])
+    assert len(accepted)==len(spec['acceptedRows'])==178
+    assert len(held)==len(spec['heldRows'])==0
+    assert not set(accepted)&set(held) and set(accepted)|set(held)=={u['id'] for u in data['units']}
+    old=copy.deepcopy(data)
+    identity={'kind':'official_ris_cec_election_period','proofFile':HUALIEN_CODE_PROOF,'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+    for unit in old['units']:
+        uid=unit['id']
+        if uid in held:
+            assert unit['sourceCode'] is None and unit['sourceCodeStatus']=='not_in_source_pending' and 'sourceCodeEvidence' not in unit
+            continue
+        row=accepted[uid]
+        assert [uid,unit['sourceCode'],unit['sourceCodeStatus'],unit['stationIds'],unit['sourceCodeEvidence']]==[row[0],row[1],'official_ris_election_period_corroborated',row[3],identity]
+        assert unit['sourceCode'][:8]==unit['townCode']
+        unit['sourceCode']=None
+        unit['sourceCodeStatus']=row[2]
+        del unit['sourceCodeEvidence']
+    assert hashes(pack(old))==spec['prior'] and spec['prior']['gitBlob']==HUALIEN_ORIGINAL[office]
+    return old
+
 class PrecinctBatches(unittest.TestCase):
     def test_pinned_research(self):
         self.assertEqual(len(INDEX),40)
@@ -201,6 +280,8 @@ class PrecinctBatches(unittest.TestCase):
                     if code=='10009':data=yunlin_original_after_proof(data,office)
                     if code=='10013':data=pingtung_original_after_proof(data,office)
                     if code=='10014':data=taitung_original_after_proof(data,office)
+                    if code=='10002':data=yilan_original_after_proof(data,office)
+                    if code=='10015':data=hualien_original_after_proof(data,office)
                     self.assertEqual(json.loads(json.dumps(raw)),data)
                     units = data['units']
                     stations = [s for u in units for s in u['stationIds']]
