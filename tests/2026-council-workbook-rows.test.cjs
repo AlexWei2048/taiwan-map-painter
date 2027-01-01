@@ -23,3 +23,17 @@ test('2026 council source rows are same-source, exact member locators and existi
  }
  A.deepEqual([shards,counties.size,units,cells,4*units,rowRefs],[27,14,6317,20719,25268,8683]);
 });
+
+test('New Hsinchu #776/#777 original positive reporting scopes retain exact workbook source links',()=>{
+ const expected=[['plains','reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json',3],['mountain','reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json',5]];
+ for(const [b,file,n] of expected){
+  const s=read('assets/village-elections/2026-council-'+b+'/10004.json'),proof=read(file),fn=source(s);
+  A.equal(proof.rows.length,n);
+  for(const q of proof.rows){
+   const u=s.units.find(v=>v.id===q.unit.id);A.deepEqual(u,q.unit);const r=fn(u);
+   A.equal(r?.delivery,'verified_council_workbook');A.equal(r.url,'https://vote.cec.gov.tw/home/assets/all.zip');A.equal(r.sha256,proof.workbookSHA256);A.match(r.file,/縣表3-2-10004/);
+   A.equal(r.locator,u.county+' · 县表3-2 · 第'+Number(u.districtCode)+'选举区 · 第'+u.sourceRows.join('、')+'行');
+   for(const change of [v=>v.sourceId='wrong',v=>v.stationIds.push('0000'),v=>v.sourceRows.pop(),v=>v.stationEvidence[0].sourceFile='wrong',v=>v.stationEvidence[0].originalWorkbookSha256='0'.repeat(64),v=>v.votes[0][1]++,v=>v.statistics.registered_voters++,v=>v.districtCode='00',v=>v.nameOfficial='wrong',v=>v.stationEvidence[0].workbookRows.push(9999)]){const v=structuredClone(u);change(v);A.notEqual(fn(v)?.delivery,'verified_council_workbook');}
+  }
+ }
+});
