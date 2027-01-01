@@ -54,3 +54,16 @@ test('reject even balanced vote swaps and valid-looking modifications to the ros
   await assert.rejects(load(d));
  }
 });
+test('audit only separates boundary work when independent source checks are complete',async()=>{
+ const {scanExpansionCoverage:scan}=require('../scripts/audit_data_completeness_expansion.cjs');
+ const r=await load(snapshot),e=r.counties[0];
+ assert.deepEqual(scan(r).issues.map(i=>i.fields),['historical_boundary']);
+ const failed=()=>scan(r).issues.filter(i=>i.fields==='source_verification').map(i=>i.county);
+ e.evidenceDimensions.source=false;assert.deepEqual(failed(),[e.county]);e.evidenceDimensions.source=true;
+ for(const k of ['conflicts','unread','passed','total']){
+  const value=e.verificationSummary[k];e.verificationSummary[k]++;
+  assert.deepEqual(failed(),[e.county]);e.verificationSummary[k]=value;
+ }
+ e.verificationStatus='conflict';assert.deepEqual(failed(),[e.county]);
+ assert.ok(scan(r).issues.some(i=>i.fields==='source_conflict'));
+});
