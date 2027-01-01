@@ -1,4 +1,5 @@
 """Source contracts for the accepted New Taipei and Kinmen 2026 mayor batch."""
+import copy
 import csv
 import gzip
 import hashlib
@@ -83,14 +84,66 @@ class Village2026(unittest.TestCase):
         self.assertEqual(stations['0036']['statistics']['issued_not_cast'], 1)
 
     def test_missing_codes_and_unverified_boundaries_are_explicit(self):
+        # The original printed vote table never supplied these codes. Keep its
+        # exact original null-code scope separate from later RIS corroboration.
+        proof_path = 'sources/history-expansion/research/2026-new-taipei-ris-cec-official-code-2070/evidence.json'
+
+        def git_blob(raw):
+            return hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
+
+        proof_raw = (ROOT / proof_path).read_bytes()
+        self.assertEqual(git_blob(proof_raw), '6ffe66923c40701366a4a981382ce9d674bf8d2f')
+        proof = json.loads(proof_raw)['ballots']['mayor']
+        self.assertEqual(proof['path'], 'assets/village-elections/2026-mayor-regional/65000.json')
+        self.assertEqual(git_blob((ROOT / proof['path']).read_bytes()), proof['newBlob'])
+        identity = {'kind': 'official_ris_cec_election_period', 'proofFile': proof_path,
+                    'risMonths': ['11509', '11510', '11511'], 'electionDate': '2026-11-28'}
+        accepted = {r[0]: r for r in proof['acceptedRows']}
+        held = {r['id']: r for r in proof['heldRows']}
+        self.assertEqual((len(accepted), len(held)), (1035, 4))
+        self.assertEqual(len(proof['acceptedRows']), len(accepted))
+        self.assertEqual(len(proof['heldRows']), len(held))
+        self.assertFalse(set(accepted) & set(held))
+
         for shard in self.shards:
             self.assertEqual(shard['electionDate'], '2026-11-28')
-            for unit in shard['units']:
+            prior = copy.deepcopy(shard)
+            if shard['countyCode'] == '65000':
+                self.assertEqual({u['id'] for u in prior['units']}, set(accepted) | set(held))
+                for unit in prior['units']:
+                    uid = unit['id']
+                    if uid in accepted:
+                        row = accepted[uid]
+                        self.assertEqual([unit['sourceCode'], unit['townOfficial'], unit['nameOfficial'],
+                                          unit['stationIds'], unit['sourceGrain']],
+                                         [row[1], row[2], row[3], row[6], row[7]])
+                        self.assertEqual(unit['sourceCodeStatus'], 'official_ris_election_period_corroborated')
+                        self.assertEqual(unit['sourceCodeEvidence'], identity)
+                        unit['sourceCode'] = None
+                        unit['sourceCodeStatus'] = 'not_in_source_pending'
+                        del unit['sourceCodeEvidence']
+                    else:
+                        self.assertEqual([unit['townOfficial'], unit['nameOfficial'], unit['stationIds']],
+                                         [held[uid]['townOfficial'], held[uid]['sourceVillageOfficial'], held[uid]['stationIds']])
+                        self.assertIsNone(unit['sourceCode'])
+                        self.assertEqual(unit['sourceCodeStatus'], 'not_in_source_pending')
+                        self.assertNotIn('sourceCodeEvidence', unit)
+                # The entire source shard, not merely a hand-picked unit, must
+                # reproduce the byte-identical original Git blob.
+                prior_raw = (json.dumps(prior, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
+                self.assertEqual(git_blob(prior_raw), proof['oldBlob'])
+                self.assertEqual(proof['oldBlob'], '45fd21cc965e239b48511ad46e3f29703641a732')
+                self.assertEqual(sum(u['sourceCode'] is None for u in shard['units']), 4)
+            for live, unit in zip(shard['units'], prior['units']):
+                self.assertEqual(live['id'], unit['id'])
+                self.assertEqual(live['votes'], unit['votes'])
+                self.assertEqual(live['statistics'], unit['statistics'])
                 self.assertIsNone(unit['sourceCode'])
                 self.assertEqual(unit['sourceCodeStatus'], 'not_in_source_pending')
-                self.assertEqual(unit['townCodeStatus'], 'internal_source_key_not_official_code')
-                self.assertEqual(unit['boundaryStatus'], 'missing')
-                self.assertEqual(unit['comparability'], 'unverified')
+                for row in (live, unit):
+                    self.assertEqual(row['townCodeStatus'], 'internal_source_key_not_official_code')
+                    self.assertEqual(row['boundaryStatus'], 'missing')
+                    self.assertEqual(row['comparability'], 'unverified')
         dataset = next(d for d in read('assets/village-elections/manifest.json')['datasets'] if d['id'] == '2026-mayor-regional')
         codes = [c['code'] for c in dataset['counties']]
         self.assertEqual(len(codes), len(set(codes)))
