@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473-official-alias-strict-replay",
-  "release": "release/20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473",
-  "base": "74966aad4c24db009a90692112be424f7e81eb2f",
+  "reviewRevision": "20270101-taipei-taoyuan-taichung3217-official-codes-after-1474",
+  "release": "release/20270101-taipei-taoyuan-taichung3217-official-codes-after-1474",
+  "base": "0143f398f5be95f8de987c0c1ddca4145a0fbdda",
   "acceptedCandidates": [
-    "a49112dc9537de5033c96ef0686563801a4b3c30",
-    "f03738e36c34a90fcb34acd005adf513fa701782",
-    "d7ff418c31e0575b0930bd8f53f2ca49f58f8c8a",
-    "d335458c05f12b9b81061067d2e47bc0e469a013"
+    "c98a877499279399a8b851e94eef761b6d92b48d",
+    "a798c38f35f1c20e5092af5ae2a64e00355eca87",
+    "519805df1d8a2b30ee8b9a585cf11aa7a18de123",
+    "23048f5c3e8bdb2908973cab40f6f4d4b9f88cf3",
+    "bb43163e3c8f13d5c9278da9ddfd47c5ea68e427"
   ],
   "remaining": [
-    "2026新北市市长与区域议员各1035官方村里代码，4+4待核保留；台南市平地417、山地423官方村里代码，8待核保留；合计2910字段、128父项，原始票/统计/既有地图/合并组不动。",
-    "2005旧高雄县县长与区域议员各71严格参考关联，原340→411各票种，原21定位→3，36定位升级、106新渲染；保持旧74的原始严格链及原民议员旧地图，不称当届法律边界。",
-    "2022南投县议员唯一source_verification=e177e9fc9e8a8c2d2cfc0dd9，原票、四统计、其他字段保持。",
-    "生成后逐键核四库及既有台账，另加入已独立线上验收的#792与#793狭义回执（不重复计票、地图、缺口或整PR结案），仅合规正式保护、Pages及线上冷访后计上线。",
-    "额外严格复验原 reviewed alias 12旧null实例：真实旧shard Git blob完整回放，保留原4负例；新北4个官方码仅明确瑞芳濓新／濓洞两票种，独立证据和8负例，余8仍null。不改生产文件或正式字段，重跑标准生成。"
+    "2026台北普通 mayor455/council456、桃园529/529、台中624/624；合计3217个当届官方村里代码，108父项，105父项官方码聚合标签自然清除，3精确held保留（台北市长康樂里、台中市长与区域议员大安區龜売里）。原始票/统计/候选人/现行地图/法界/whole group原样，不增加地图票数。",
+    "当前正式村里单位字段435973，预期严格逐键3217处official_village_code→432756；26641父项及171 discovery个数不变，108父项只允许对应unitGaps移除和105个自然聚合标签清除，其他26533父项逐对象精确相同，所有七项其他字段维持。三类其他任务库（核心/补选/村里补选）均不得改口径或增删. 全部历史成果台账和实际采用范围保持，不提前计新历史PR完成。",
+    "继续维护旧台北/桃园/台中校正候选原字、未确认行政/法界、原地理图层和官方编码证据。全新6条分片URL精准缓存版本，既有1613条URL精确保持，双入口及前一发布的原票与证据分别核验。",
+    "标准生成及四库逐键gate、历史回执精确兼容重锚后，必须完成正式保护CI、原生/Chromium、Pages、线上冷验收与数据补齐看板同步，才记为正式上线。"
   ]
 }

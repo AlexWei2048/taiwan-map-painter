@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "number": 788,
+  "head": "983224bc0f8f0432ef570396ac72690e22d6c406",
+  "reviewedAtMain": "74966aad4c24db009a90692112be424f7e81eb2f",
+  "reviewId": "20270101-closed788-taoyuan-2026-regional-council-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/788",
+  "originalFilePins": {
+    "reports/research-handoffs/2026-taoyuan-regional-council-village-returns.md": "18eb9dd1d51c001c20ce075c0a5594eb258f807c",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/bundle-00.tar.gz": "5de4e6fc6b21e0266cfaee703b3df27d83cc2a7d",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/bundle-01.tar.gz": "46e50a64926dbe51a84e12840e65afd2894cc202",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/bundle-02.tar.gz": "39006b295aee9742b4fe97ac146b1094982b237c",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/bundle-03.tar.gz": "a96ec2653ad621022baaba136eed5cc2ccc3d295",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/html-files.txt": "b25c0a6a344987d90c8da0b5909bcec40bd7193d",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/metrics.json": "ab2b9c70d6ac1a946806c693767ee19b55e3ef99",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/official-page-index.json.gz": "00f30347d553c145834a8e71356e1c58945479af",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/original-village-csv.tar.gz": "f18683cb7d11faeeb7749b1321122c6e96053a85",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/reconciliation.json.gz": "73dcc58cd5292e0fac45cbd9bab53d412f19cbbc",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/research-record.json": "e351a15b1449042ec97e2827fe7669d1ccdc32f5",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/source-differences.json": "9a4e674c7b2077843429ef02d2c47f6695220469",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/sources.json": "fa80ac08d925d4292997a540a06ebe19f08b02f1",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/station-statistics.json.gz": "2b965e8bc2dd6af0a53b6593c64aa4df841190ef",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/table.py": "dbb0c4775e81c33153c8b37b587fa316760a3336",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/verify.py": "f6c38691c17e2dde5c5df435e419f3787b99a30a",
+    "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/village-returns.json.gz": "35739fe7ea4b1ffebb0b936292febd88977a7a51"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-coverage.js": "c0f38fb394b4ed3fc99d9fdaabe670c84e9459fe",
+    "history-loader.js": "ca2c2d04179091db84da12798ac4c18112b0f2f9",
+    "history-village-core.js": "a7214970f0e25e3525eeeb227362ab867870c6a1",
+    "history-villages.js": "c49b80c73b062327b84ba667d7a3c7ae17a466a3",
+    "reports/backfill-task-library.json": "19332daf6fecae9f5289e507496e159db3fb2309",
+    "reports/village-backfill-queue.json": "7f1283e19dddb0fd0f62aab99411fde129c73329",
+    "assets/village-elections/2026-council-regional/68000.json": "af989279803b860e9bd6e8d8fc3d8067f473ba08",
+    "assets/map-villages-current-4.json": "83dd55e1784d1bc3206dd314ddd06ccddff309ae",
+    "assets/map-villages-current-5.json": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+    "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/station-statistics.json.gz": "444aceb4da3710373d909cc8ab369abb2bebbfc6"
+  },
+  "originalReplay": {
+    "command": "python verify.py; compare six output bytes",
+    "all17OriginalGitBlobsExact": true,
+    "all6ReconstructedOutputBytesEqual": true,
+    "allOriginalSourceHashesValidated": true,
+    "publishedPrior": "https://github.com/AlexWei2048/taiwan-map-painter/pull/870",
+    "stationRows": 1479,
+    "stationStatisticFields": 5916,
+    "villageRows": 529,
+    "villageVoteCells": 5417,
+    "villageStatisticFields": 2116,
+    "candidates": 94,
+    "certifiedWinners": 57,
+    "certifiedWinnerPages": [
+      7,
+      8,
+      9
+    ],
+    "mainFieldMatchesAtOriginalReplay": 453,
+    "scopeDistricts": 12,
+    "administrativeDistricts": 13,
+    "countyStatistics": [
+      1874285,
+      1141237,
+      1122134,
+      19103
+    ],
+    "stationDenominatorDifferencesVsMayor": 1367,
+    "officialPdf": [
+      {
+        "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+        "bytes": 523029,
+        "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+        "bytes": 1140445,
+        "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "caveat": "CEC regional station statistics distinct from mayor. #787 ordinary station-village notice assignment referenced but not claimed again. No candidate votes at station granularity."
+  },
+  "actualFormal": {
+    "file": "assets/village-elections/2026-council-regional/68000.json",
+    "gitBlob": "af989279803b860e9bd6e8d8fc3d8067f473ba08",
+    "bytes": 1070732,
+    "sha256": "d30146818f6e85651fac72221fb77910fe095bdd9b85738667632621608c47f1",
+    "all529VillageStatisticsVotesSourcePointerCecIDsAndContestExact": true,
+    "all1479StationStatsPageIDsAndNoticePagesExact": true,
+    "all529CodesOriginalMissing": true,
+    "liveFileBytesMatch": true,
+    "upperHistoryFile": {
+      "path": "assets/history-2026.json",
+      "bytes": 6125170,
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "liveBytesMatch": true
+    }
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedOn": "2027-01-01 UTC",
+    "footer": "2027年1月1日 12:33（北京时间，GMT+8）",
+    "selected": "2026 县市议员·桃园市·区域议员·村里",
+    "statisticsUnits": 529,
+    "records": 5417,
+    "mapReferenceMatched": 529,
+    "checkedStatUnit": "桃园区三元里 第1选区",
+    "candidateCount": 19,
+    "candidateVotesByNumber": {
+      "1": 183,
+      "2": 152,
+      "3": 88,
+      "4": 185,
+      "5": 267,
+      "6": 116,
+      "7": 210,
+      "8": 55,
+      "9": 157,
+      "10": 98,
+      "11": 150,
+      "12": 312,
+      "13": 86,
+      "14": 26,
+      "15": 104,
+      "16": 121,
+      "17": 65,
+      "18": 4,
+      "19": 3
+    },
+    "statistics": [
+      3924,
+      2418,
+      2382,
+      36
+    ],
+    "boundaryLabel": "现行参考边界2026-11-26·非投票日法定边界",
+    "guestbookVisible": false,
+    "applicationErrors": 0
+  },
+  "remaining": {
+    "taskKeys": [
+      "village:2026-council-regional:68000:source:2026-mayor:68000:桃園區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:龜山區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:八德區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:蘆竹區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:大園區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:大溪區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:復興區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:中壢區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:平鎮區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:楊梅區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:龍潭區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:新屋區",
+      "village:2026-council-regional:68000:source:2026-mayor:68000:觀音區"
+    ],
+    "parentCounts": {
+      "桃園區": 85,
+      "龜山區": 36,
+      "八德區": 52,
+      "蘆竹區": 39,
+      "大園區": 22,
+      "大溪區": 28,
+      "復興區": 10,
+      "中壢區": 91,
+      "平鎮區": 46,
+      "楊梅區": 41,
+      "龍潭區": 32,
+      "新屋區": 23,
+      "觀音區": 24
+    },
+    "eachParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "officialVillageCodeFields": 529,
+    "remainingCore": 0,
+    "coreQueueCheck": "2026桃园council no matching county core record at latest74966; this review removes none."
+  },
+  "exclusions": [
+    "Only regional council D1–12; #787 ordinary station correspondence but not mayor votes, exclude plains/mountain. 1367 station electorate denominators differ from mayor, retained per ballot; no precinct candidate votes or inferred split.",
+    "Archived TV origin independence not established; NCCU unchecked. No exact election-day legal boundary or cross-year comparability. 13 parent tasks and 529 official code fields still pending. No new count/closure/freeze."
+  ]
+}

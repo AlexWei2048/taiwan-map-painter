@@ -1,0 +1,4492 @@
+{
+  "schemaVersion": 1,
+  "publishedBaseline": "0143f398f5be95f8de987c0c1ddca4145a0fbdda",
+  "actualStandardGeneratedHead": "a6b9143a858aa1e44b37dac72af3e3c75bc5aca2",
+  "actualStandardGenerator": "53095523035",
+  "actualStandardPreflight": "53095523070",
+  "priorLedger": {
+    "path": "reports/pr-backlog/review-cache-v1.json",
+    "blob": "639a913eb7af8e583b7cbcee93b9a56b0e314f1f",
+    "receipts": 461,
+    "valid": 294,
+    "stale": 167
+  },
+  "priorValidScopeKeys": [
+    "87|data",
+    "199|data",
+    "323|data",
+    "347|data",
+    "371|data",
+    "564|research_archive",
+    "572|research_archive",
+    "615|research_archive",
+    "619|research_archive",
+    "620|data",
+    "624|data",
+    "627|data",
+    "887|data",
+    "346|data",
+    "350|data",
+    "168|data",
+    "518|data",
+    "522|data",
+    "530|data",
+    "563|research_archive",
+    "600|research_archive",
+    "73|data",
+    "74|data",
+    "75|data",
+    "77|data",
+    "79|data",
+    "81|data",
+    "82|data",
+    "181|data",
+    "285|data",
+    "287|data",
+    "288|data",
+    "290|data",
+    "106|data",
+    "185|data",
+    "279|data",
+    "217|data",
+    "218|data",
+    "219|data",
+    "220|data",
+    "222|data",
+    "223|data",
+    "224|data",
+    "226|data",
+    "227|data",
+    "228|data",
+    "229|data",
+    "230|data",
+    "233|data",
+    "234|data",
+    "235|data",
+    "51|data",
+    "53|data",
+    "54|data",
+    "84|data",
+    "104|data",
+    "107|data",
+    "110|data",
+    "148|research_archive",
+    "203|research_archive",
+    "274|data",
+    "275|data",
+    "277|data",
+    "278|research_archive",
+    "280|data",
+    "281|data",
+    "282|data",
+    "283|data",
+    "284|data",
+    "291|data",
+    "292|data",
+    "134|data",
+    "136|data",
+    "138|data",
+    "140|data",
+    "141|data",
+    "143|data",
+    "145|data",
+    "146|data",
+    "150|data",
+    "151|data",
+    "152|data",
+    "240|data",
+    "241|data",
+    "244|data",
+    "245|data",
+    "246|data",
+    "268|data",
+    "270|data",
+    "271|data",
+    "272|data",
+    "273|data",
+    "197|data",
+    "253|data",
+    "255|data",
+    "257|data",
+    "236|data",
+    "238|data",
+    "249|data",
+    "336|data",
+    "357|data",
+    "313|data",
+    "319|data",
+    "320|data",
+    "340|data",
+    "341|data",
+    "342|data",
+    "415|data",
+    "416|data",
+    "412|data",
+    "445|data",
+    "441|data",
+    "358|data",
+    "361|data",
+    "363|data",
+    "89|data",
+    "90|data",
+    "91|data",
+    "155|data",
+    "156|data",
+    "158|data",
+    "92|data",
+    "93|data",
+    "94|data",
+    "95|data",
+    "49|data",
+    "56|data",
+    "61|data",
+    "62|data",
+    "97|data",
+    "100|data",
+    "101|data",
+    "102|data",
+    "58|data",
+    "64|data",
+    "66|data",
+    "68|data",
+    "69|data",
+    "109|data",
+    "116|data",
+    "129|data",
+    "149|data",
+    "772|data",
+    "823|data",
+    "807|data",
+    "160|data",
+    "212|data",
+    "213|data",
+    "214|data",
+    "215|data",
+    "205|data",
+    "207|data",
+    "208|data",
+    "209|data",
+    "210|data",
+    "162|data",
+    "261|data",
+    "262|data",
+    "265|data",
+    "266|data",
+    "200|data",
+    "650|data",
+    "295|data",
+    "163|data",
+    "202|data",
+    "198|data",
+    "259|data",
+    "260|data",
+    "186|data",
+    "232|data",
+    "325|data",
+    "326|data",
+    "327|data",
+    "329|data",
+    "540|data",
+    "180|data",
+    "191|data",
+    "299|data",
+    "300|data",
+    "302|data",
+    "119|data",
+    "537|data",
+    "549|data",
+    "584|data",
+    "440|data",
+    "495|data",
+    "862|data",
+    "187|data",
+    "193|data",
+    "194|data",
+    "195|data",
+    "607|data",
+    "608|data",
+    "609|data",
+    "610|data",
+    "611|data",
+    "96|data",
+    "99|data",
+    "114|data",
+    "670|data",
+    "671|data",
+    "672|data",
+    "698|data",
+    "699|data",
+    "700|data",
+    "703|data",
+    "705|data",
+    "706|data",
+    "707|data",
+    "708|data",
+    "762|data",
+    "776|data",
+    "783|data",
+    "895|data",
+    "897|data",
+    "898|data",
+    "821|data",
+    "719|data",
+    "720|data",
+    "735|data",
+    "738|data",
+    "424|data",
+    "425|data",
+    "492|data",
+    "612|data",
+    "465|data",
+    "472|data",
+    "487|data",
+    "533|data",
+    "573|data",
+    "535|data",
+    "434|data",
+    "435|data",
+    "438|data",
+    "546|data",
+    "431|data",
+    "660|data",
+    "433|data",
+    "467|data",
+    "478|data",
+    "501|data",
+    "539|data",
+    "588|data",
+    "591|data",
+    "634|data",
+    "590|data",
+    "589|data",
+    "593|data",
+    "592|data",
+    "596|data",
+    "594|data",
+    "595|data",
+    "598|data",
+    "597|data",
+    "585|data",
+    "586|data",
+    "565|data",
+    "544|data",
+    "558|data",
+    "506|data",
+    "758|data",
+    "759|data",
+    "763|data",
+    "765|data",
+    "769|data",
+    "773|data",
+    "779|data",
+    "795|data",
+    "805|data",
+    "791|data",
+    "760|data",
+    "764|data",
+    "766|data",
+    "802|data",
+    "808|data",
+    "767|data",
+    "770|data",
+    "775|data",
+    "774|data",
+    "729|data",
+    "730|data",
+    "731|data",
+    "732|data",
+    "734|data",
+    "771|data",
+    "768|data",
+    "780|data",
+    "781|data",
+    "787|data",
+    "784|data",
+    "785|data",
+    "792|data",
+    "793|data",
+    "797|data"
+  ],
+  "oldStaleScopeKeys": [
+    "86|data",
+    "88|data",
+    "108|data",
+    "112|data",
+    "121|data",
+    "124|data",
+    "125|data",
+    "127|data",
+    "131|data",
+    "147|data",
+    "154|data",
+    "159|data",
+    "161|data",
+    "164|data",
+    "165|data",
+    "166|data",
+    "167|data",
+    "169|data",
+    "170|data",
+    "171|data",
+    "172|data",
+    "173|data",
+    "174|data",
+    "175|data",
+    "176|data",
+    "177|data",
+    "182|data",
+    "184|data",
+    "189|data",
+    "190|data",
+    "192|data",
+    "286|data",
+    "293|data",
+    "294|data",
+    "297|data",
+    "298|data",
+    "301|data",
+    "310|data",
+    "314|data",
+    "335|data",
+    "337|data",
+    "338|data",
+    "339|data",
+    "343|data",
+    "344|data",
+    "345|data",
+    "362|data",
+    "365|data",
+    "377|data",
+    "379|data",
+    "383|data",
+    "389|data",
+    "390|data",
+    "391|data",
+    "396|data",
+    "400|data",
+    "403|data",
+    "406|data",
+    "409|data",
+    "410|data",
+    "411|data",
+    "413|data",
+    "414|data",
+    "418|data",
+    "419|data",
+    "436|data",
+    "453|data",
+    "454|data",
+    "456|data",
+    "459|data",
+    "461|data",
+    "463|data",
+    "474|data",
+    "476|data",
+    "483|data",
+    "484|data",
+    "490|data",
+    "497|data",
+    "515|data",
+    "551|data",
+    "552|data",
+    "553|data",
+    "557|data",
+    "560|data",
+    "569|data",
+    "570|data",
+    "571|data",
+    "576|data",
+    "604|data",
+    "605|data",
+    "606|data",
+    "614|data",
+    "622|data",
+    "632|data",
+    "637|data",
+    "638|data",
+    "639|data",
+    "641|data",
+    "642|data",
+    "655|data",
+    "761|data",
+    "777|data",
+    "786|data",
+    "790|data",
+    "798|data",
+    "803|data",
+    "806|data",
+    "811|data",
+    "814|data",
+    "815|data",
+    "816|data",
+    "817|data",
+    "820|data",
+    "822|data",
+    "824|data",
+    "825|data",
+    "826|data",
+    "828|data",
+    "829|data",
+    "830|data",
+    "831|data",
+    "832|data",
+    "833|data",
+    "834|data",
+    "835|data",
+    "836|data",
+    "837|data",
+    "838|data",
+    "841|data",
+    "842|data",
+    "843|research_archive",
+    "844|research_archive",
+    "845|research_archive",
+    "847|data",
+    "848|data",
+    "850|data",
+    "851|data",
+    "852|data",
+    "853|data",
+    "854|data",
+    "855|data",
+    "856|data",
+    "857|data",
+    "858|data",
+    "859|data",
+    "860|data",
+    "861|data",
+    "864|data",
+    "865|data",
+    "868|data",
+    "869|research_archive",
+    "871|data",
+    "873|data",
+    "882|data",
+    "883|data",
+    "889|data",
+    "899|data",
+    "303|data",
+    "306|data",
+    "352|data",
+    "568|data",
+    "582|data",
+    "153|data",
+    "308|data",
+    "420|data",
+    "71|data",
+    "122|data"
+  ],
+  "oldStaleWholeObjectsPreserved": true,
+  "oldScopeMetadataAllUnchangedExceptExactChangedDependencyPins": true,
+  "changedDependencyPins": [
+    {
+      "scope": "87|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "87|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "87|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "87|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "620|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "346|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "350|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "168|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "518|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "522|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "530|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "73|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "74|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "75|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "77|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "79|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "81|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "82|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "181|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "285|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "287|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "288|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "290|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "106|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "185|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "279|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "217|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "218|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "219|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "220|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "222|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "223|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "224|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "226|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "227|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "228|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "229|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "230|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "233|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "234|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "235|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "51|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "53|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "54|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "84|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "104|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "107|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "110|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "148|research_archive",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "203|research_archive",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "274|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "275|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "277|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "278|research_archive",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "280|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "281|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "282|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "283|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "284|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "291|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "292|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "134|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "136|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "138|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "140|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "141|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "143|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "145|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "146|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "150|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "151|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "152|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "240|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "241|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "244|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "245|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "246|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "268|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "270|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "271|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "272|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "273|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "197|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "253|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "255|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "257|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "236|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "238|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "357|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "340|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "341|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "342|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "415|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "416|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "358|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "361|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "363|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "89|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "90|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "91|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "155|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "156|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "158|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "92|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "93|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "94|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "95|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "49|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "56|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "61|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "62|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "97|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "100|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "101|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "102|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "58|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "64|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "66|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "68|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "69|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "772|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "772|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "823|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "823|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "807|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "807|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "160|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "212|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "213|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "214|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "215|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "205|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "207|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "208|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "209|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "210|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "162|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "261|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "262|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "265|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "266|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "200|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "295|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "163|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "202|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "198|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "259|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "186|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "186|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "186|data",
+      "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+      "oldBlob": "25c05ce0d441914085d493db9fc1460230a6c9df",
+      "newBlob": "f86f00fa0a54d60c399b14a28b636d8ef98ea28b"
+    },
+    {
+      "scope": "186|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "186|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "180|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "180|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "191|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "191|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "299|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "299|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "300|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "300|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "302|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "302|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "119|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "537|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "537|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "537|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "549|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "549|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "549|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "584|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "584|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "584|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "440|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "440|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "440|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "495|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "495|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "495|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "495|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "862|data",
+      "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+      "oldBlob": "bb9bc6f4e152e821a9440ab2cf2df21c41e863a4",
+      "newBlob": "d971185ef2c61bcd664e6b3ef9c9b4c49b071db0"
+    },
+    {
+      "scope": "862|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "862|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "862|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "862|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "862|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "187|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "187|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "187|data",
+      "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+      "oldBlob": "25c05ce0d441914085d493db9fc1460230a6c9df",
+      "newBlob": "f86f00fa0a54d60c399b14a28b636d8ef98ea28b"
+    },
+    {
+      "scope": "187|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "187|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "193|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "193|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "193|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "193|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "194|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "194|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "194|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "194|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "195|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "195|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "195|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "195|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "607|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "607|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "607|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "607|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "608|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "608|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "608|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "608|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "609|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "609|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "609|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "609|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "610|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "610|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "610|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "610|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "611|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "611|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "611|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "611|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "96|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "96|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "96|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "96|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "99|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "99|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "99|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "99|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "114|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "114|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "114|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "670|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "670|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "670|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "670|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "671|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "671|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "671|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "671|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "672|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "672|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "672|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "672|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "698|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "698|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "698|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "699|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "699|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "699|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "700|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "700|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "700|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "703|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "703|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "703|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "703|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "703|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "703|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "705|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "705|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "705|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "705|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "705|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "705|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "706|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "706|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "706|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "706|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "706|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "706|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "707|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "707|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "707|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "707|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "707|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "707|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "708|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "708|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "708|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "708|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "708|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "708|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "762|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "762|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "762|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "762|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "762|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "762|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "776|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "776|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "776|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "776|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "776|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "776|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "783|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "783|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "783|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "783|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "783|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "783|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "895|data",
+      "path": "assets/village-elections/2026-council-regional/63000.json",
+      "oldBlob": "71737578dda9a578c62184e40f54f137ef9ad50f",
+      "newBlob": "f171b8b09e35fc798abd0c85d4eb743bbfe2a35c"
+    },
+    {
+      "scope": "895|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "895|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "897|data",
+      "path": "assets/village-elections/2026-council-regional/68000.json",
+      "oldBlob": "af989279803b860e9bd6e8d8fc3d8067f473ba08",
+      "newBlob": "02a433f6e43050bd0d5dd9684e4880fa53761230"
+    },
+    {
+      "scope": "897|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "897|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "898|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "898|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "821|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "821|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "719|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "719|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "720|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "720|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "735|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "735|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "738|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "738|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "424|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "425|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "492|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "612|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "465|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "472|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "487|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "533|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "573|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "535|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "535|data",
+      "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+      "oldBlob": "f518a7f850600d10ee4bfc6d1b7d54adca968091",
+      "newBlob": "1ed43a306cbdf0b7b3f3f45f9f85f8ec751b542b"
+    },
+    {
+      "scope": "434|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "434|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "435|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "435|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "438|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "438|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "546|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "546|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "431|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "431|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "660|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "660|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "433|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "433|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "467|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "467|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "478|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "478|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "501|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "501|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "539|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "539|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "588|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "588|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "591|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "591|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "634|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "634|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "590|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "590|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "589|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "589|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "593|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "593|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "592|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "592|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "596|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "596|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "594|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "594|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "595|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "595|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "598|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "598|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "597|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "597|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "585|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "585|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "586|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "586|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "586|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "586|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "565|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "565|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "544|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "544|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "558|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "558|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "558|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "558|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "558|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "506|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "506|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "506|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "506|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "506|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "758|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "758|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "758|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "758|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "758|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "758|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "759|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "759|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "759|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "759|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "759|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "759|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "763|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "763|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "763|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "763|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "763|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "763|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "765|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "765|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "765|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "765|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "765|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "765|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "769|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "769|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "769|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "769|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "769|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "769|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "773|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "773|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "773|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "773|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "773|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "773|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "779|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "779|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "779|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "779|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "779|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "779|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "795|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "795|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "795|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "795|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "795|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "795|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "805|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "805|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "805|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "805|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "805|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "805|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "791|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "791|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "791|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "791|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "791|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "791|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "760|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "760|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "760|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "760|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "760|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "760|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "764|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "764|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "764|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "764|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "764|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "764|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "766|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "766|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "766|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "766|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "766|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "766|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "802|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "802|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "802|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "802|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "802|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "808|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "808|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "808|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "808|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "808|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "808|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "767|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "767|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "767|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "767|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "767|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "767|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "770|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "770|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "770|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "770|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "770|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "770|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "775|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "775|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "775|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "775|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "775|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "775|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "774|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "774|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "774|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "774|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "774|data",
+      "path": "index.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "774|data",
+      "path": "map-v60.html",
+      "oldBlob": "c3fbb6e4411c22f88b1a5d7005654a4ec9cdac69",
+      "newBlob": "2f257f3b9e3e2b8f3fdf390f85b93951a1af47e9"
+    },
+    {
+      "scope": "729|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "729|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "729|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "729|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "730|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "730|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "730|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "730|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "731|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "731|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "731|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "731|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "732|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "732|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "732|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "732|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "734|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "734|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "734|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "734|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "771|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "771|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "771|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "771|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "768|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "768|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "768|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "768|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "780|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "780|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "780|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "780|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "781|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "781|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "781|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "781|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "787|data",
+      "path": "assets/village-elections/2026-mayor-regional/68000.json",
+      "oldBlob": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+      "newBlob": "3d83056911b762210b982625beb850004ea12086"
+    },
+    {
+      "scope": "787|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "787|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "787|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "787|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "784|data",
+      "path": "assets/village-elections/2026-mayor-regional/63000.json",
+      "oldBlob": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+      "newBlob": "50cd07e4745227649ffb5b6bcac8b20847e80a4d"
+    },
+    {
+      "scope": "784|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "784|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "784|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "784|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "785|data",
+      "path": "assets/village-elections/2026-council-regional/63000.json",
+      "oldBlob": "71737578dda9a578c62184e40f54f137ef9ad50f",
+      "newBlob": "f171b8b09e35fc798abd0c85d4eb743bbfe2a35c"
+    },
+    {
+      "scope": "785|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "785|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "785|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "785|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "792|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "792|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "792|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "792|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "792|data",
+      "path": "assets/village-elections/2026-mayor-regional/66000.json",
+      "oldBlob": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+      "newBlob": "37089ace6d30aa139f452dfda64612510a34cc1b"
+    },
+    {
+      "scope": "793|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "793|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "793|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "793|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    },
+    {
+      "scope": "793|data",
+      "path": "assets/village-elections/2026-council-regional/66000.json",
+      "oldBlob": "bac59334d90cd0044aa03202b5d5e2b9aada58f5",
+      "newBlob": "1158df92bcbe519d29e066986f322e01b7e059b7"
+    },
+    {
+      "scope": "797|data",
+      "path": "history-loader.js",
+      "oldBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+      "newBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+    },
+    {
+      "scope": "797|data",
+      "path": "history-villages.js",
+      "oldBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+      "newBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+    },
+    {
+      "scope": "797|data",
+      "path": "reports/backfill-task-library.json",
+      "oldBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+      "newBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+    },
+    {
+      "scope": "797|data",
+      "path": "reports/village-backfill-queue.json",
+      "oldBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+      "newBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+    }
+  ],
+  "changedPinCount": 575,
+  "changedReceiptCount": 261,
+  "actualGeneratedQueue": {
+    "coreRecords": 4727,
+    "coreAndInactiveUnchanged": true,
+    "villageParents": 26641,
+    "targetParents": 108,
+    "nonTargetDeepEqual": 26533,
+    "codeNetRemoved": 3217,
+    "allDiscoveryDeepEqual": true,
+    "officialCodeHolds": [
+      "2026-11-28:council:66000:01:大安區:龜売里",
+      "2026-11-28:mayor:63000:中山區:康樂里",
+      "2026-11-28:mayor:66000:大安區:龜売里"
+    ],
+    "scopeResults": {
+      "assets/village-elections/2026-council-regional/63000.json": {
+        "sourceCodeOriginalNull": 456,
+        "sourceCodeNowVerified": 456,
+        "holds": [],
+        "nonCodeWholeShardDeepEqual": true
+      },
+      "assets/village-elections/2026-council-regional/66000.json": {
+        "sourceCodeOriginalNull": 625,
+        "sourceCodeNowVerified": 624,
+        "holds": [
+          "2026-11-28:council:66000:01:大安區:龜売里"
+        ],
+        "nonCodeWholeShardDeepEqual": true
+      },
+      "assets/village-elections/2026-council-regional/68000.json": {
+        "sourceCodeOriginalNull": 529,
+        "sourceCodeNowVerified": 529,
+        "holds": [],
+        "nonCodeWholeShardDeepEqual": true
+      },
+      "assets/village-elections/2026-mayor-regional/63000.json": {
+        "sourceCodeOriginalNull": 456,
+        "sourceCodeNowVerified": 455,
+        "holds": [
+          "2026-11-28:mayor:63000:中山區:康樂里"
+        ],
+        "nonCodeWholeShardDeepEqual": true
+      },
+      "assets/village-elections/2026-mayor-regional/66000.json": {
+        "sourceCodeOriginalNull": 625,
+        "sourceCodeNowVerified": 624,
+        "holds": [
+          "2026-11-28:mayor:66000:大安區:龜売里"
+        ],
+        "nonCodeWholeShardDeepEqual": true
+      },
+      "assets/village-elections/2026-mayor-regional/68000.json": {
+        "sourceCodeOriginalNull": 529,
+        "sourceCodeNowVerified": 529,
+        "holds": [],
+        "nonCodeWholeShardDeepEqual": true
+      }
+    }
+  },
+  "actualCurrentCodeResolutionByOldReceipt": {
+    "784|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "5f90580bd203ac5566a929b4",
+        "cfa835d9892af5869bcf04e3",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 456,
+      "actualCurrentOfficialCodeFields": 1,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 455,
+      "holdUnitIDs": [
+        "2026-11-28:mayor:63000:中山區:康樂里"
+      ],
+      "actualRelevantParentCount": 12,
+      "parentAggregateCodeLabelsRemoved": 11,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taipei-ordinary-ris-cec-official-code-911/evidence.json",
+      "comparisonScopeOnly": false,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "785|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "20f544c62f4a9988a8563c0a",
+        "c743283ea5bcf07c386ae3db",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:北投區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:中山區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:文山區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 456,
+      "actualCurrentOfficialCodeFields": 0,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 456,
+      "holdUnitIDs": [],
+      "actualRelevantParentCount": 12,
+      "parentAggregateCodeLabelsRemoved": 12,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taipei-ordinary-ris-cec-official-code-911/evidence.json",
+      "comparisonScopeOnly": false,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "787|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 529,
+      "actualCurrentOfficialCodeFields": 0,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 529,
+      "holdUnitIDs": [],
+      "actualRelevantParentCount": 13,
+      "parentAggregateCodeLabelsRemoved": 13,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taoyuan-ordinary-ris-cec-official-code-1058/evidence.json",
+      "comparisonScopeOnly": false,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "792|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "093ec373177b2253ef2990b1",
+        "204b60d6e70e0eecbf4e39fe",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 625,
+      "actualCurrentOfficialCodeFields": 1,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 624,
+      "holdUnitIDs": [
+        "2026-11-28:mayor:66000:大安區:龜売里"
+      ],
+      "actualRelevantParentCount": 29,
+      "parentAggregateCodeLabelsRemoved": 28,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taichung-ordinary-ris-cec-official-code-1248/evidence.json",
+      "comparisonScopeOnly": false,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "793|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "1b8a5118e12a1c33b14d0b4d",
+        "ed453a20d50f3b6da2d394fa",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:和平區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 625,
+      "actualCurrentOfficialCodeFields": 1,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 624,
+      "holdUnitIDs": [
+        "2026-11-28:council:66000:01:大安區:龜売里"
+      ],
+      "actualRelevantParentCount": 29,
+      "parentAggregateCodeLabelsRemoved": 28,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taichung-ordinary-ris-cec-official-code-1248/evidence.json",
+      "comparisonScopeOnly": false,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "895|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "20f544c62f4a9988a8563c0a",
+        "c743283ea5bcf07c386ae3db",
+        "village:2026-council-mountain:63000:source:2026-council:63000:中山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:中正區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:信義區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:北投區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:南港區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:士林區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大同區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大安區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:文山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:松山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:萬華區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中正區",
+        "village:2026-council-plains:63000:source:2026-council:63000:信義區",
+        "village:2026-council-plains:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-plains:63000:source:2026-council:63000:北投區",
+        "village:2026-council-plains:63000:source:2026-council:63000:南港區",
+        "village:2026-council-plains:63000:source:2026-council:63000:士林區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大同區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大安區",
+        "village:2026-council-plains:63000:source:2026-council:63000:文山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:松山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:萬華區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:北投區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:中山區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-council-regional:63000:source:2026-mayor:63000:文山區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 456,
+      "actualCurrentOfficialCodeFields": 0,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 456,
+      "holdUnitIDs": [],
+      "actualRelevantParentCount": 12,
+      "parentAggregateCodeLabelsRemoved": 12,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taipei-ordinary-ris-cec-official-code-911/evidence.json",
+      "comparisonScopeOnly": true,
+      "otherBallotsAndControlsUnchanged": true
+    },
+    "897|data": {
+      "oldReceiptWholeMetadataUnchangedExceptProductionPins": true,
+      "originalReceiptRemainingParentsAndCoreIDsPreserved": [
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:八德區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:八德區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:觀音區"
+      ],
+      "originalContributionsUnchanged": true,
+      "independentFormalCodeEnhancementNotHistoricalAdoption": true,
+      "recordedHistoricalOriginalPrintCodeMissing": 529,
+      "actualCurrentOfficialCodeFields": 0,
+      "actualOfficialCodeFieldsResolvedBySeparateRelease": 529,
+      "holdUnitIDs": [],
+      "actualRelevantParentCount": 13,
+      "parentAggregateCodeLabelsRemoved": 13,
+      "allUnrelatedRemainingParentFieldsDeepEqual": true,
+      "wholeOldFormalShardRecoveredByInverse": true,
+      "officialCodeEvidenceFile": "sources/history-expansion/research/2026-taoyuan-ordinary-ris-cec-official-code-1058/evidence.json",
+      "comparisonScopeOnly": true,
+      "otherBallotsAndControlsUnchanged": true
+    }
+  },
+  "priorReceiptRemainingChanges": [],
+  "newReceipts": [
+    {
+      "scope": "801|data",
+      "remaining": [
+        "0104c1485d6290efc59a5b4b",
+        "cf7535204915e6931a2ca4b7",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "priorPublishedMain": "74966aad4c24db009a90692112be424f7e81eb2f",
+      "authorizedActualSourceEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/801",
+      "originalArchiveAllPinsUnchanged": true,
+      "originalArchiveCount": 17,
+      "currentFormalRuntimeDependencyChanges": [
+        {
+          "path": "history-coverage.js",
+          "priorProofBlob": "c0f38fb394b4ed3fc99d9fdaabe670c84e9459fe",
+          "actualPublishedBaselineBlob": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9",
+          "actualGeneratedBlob": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9"
+        },
+        {
+          "path": "history-loader.js",
+          "priorProofBlob": "ca2c2d04179091db84da12798ac4c18112b0f2f9",
+          "actualPublishedBaselineBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+          "actualGeneratedBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+        },
+        {
+          "path": "history-village-core.js",
+          "priorProofBlob": "a7214970f0e25e3525eeeb227362ab867870c6a1",
+          "actualPublishedBaselineBlob": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+          "actualGeneratedBlob": "fd09c7b5a2098d169d6116295a396fbf6d891c3d"
+        },
+        {
+          "path": "history-villages.js",
+          "priorProofBlob": "c49b80c73b062327b84ba667d7a3c7ae17a466a3",
+          "actualPublishedBaselineBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+          "actualGeneratedBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "priorProofBlob": "19332daf6fecae9f5289e507496e159db3fb2309",
+          "actualPublishedBaselineBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+          "actualGeneratedBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "priorProofBlob": "7f1283e19dddb0fd0f62aab99411fde129c73329",
+          "actualPublishedBaselineBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+          "actualGeneratedBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+        }
+      ],
+      "allRemainingParentsAndCoreDeepEqualExceptSeparateOfficialCodeFields": true,
+      "actualGeneratedRemainingKeysVerified": true,
+      "officialCodeGapOriginal": 893,
+      "officialCodeGapCurrent": 893,
+      "officialCodeFieldsResolvedBySeparateRelease": 0,
+      "originalVotesAndMapProofOnly": true,
+      "newFormalAdoption": 0,
+      "netNew": 0,
+      "taskDelta": 0,
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "scope": "788|data",
+      "remaining": [
+        "village:2026-council-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-council-regional:68000:source:2026-mayor:68000:觀音區"
+      ],
+      "priorPublishedMain": "74966aad4c24db009a90692112be424f7e81eb2f",
+      "authorizedActualSourceEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/788",
+      "originalArchiveAllPinsUnchanged": true,
+      "originalArchiveCount": 17,
+      "currentFormalRuntimeDependencyChanges": [
+        {
+          "path": "history-coverage.js",
+          "priorProofBlob": "c0f38fb394b4ed3fc99d9fdaabe670c84e9459fe",
+          "actualPublishedBaselineBlob": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9",
+          "actualGeneratedBlob": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9"
+        },
+        {
+          "path": "history-loader.js",
+          "priorProofBlob": "ca2c2d04179091db84da12798ac4c18112b0f2f9",
+          "actualPublishedBaselineBlob": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+          "actualGeneratedBlob": "65286a4c11773d7dced6ccc78345314eab582138"
+        },
+        {
+          "path": "history-village-core.js",
+          "priorProofBlob": "a7214970f0e25e3525eeeb227362ab867870c6a1",
+          "actualPublishedBaselineBlob": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+          "actualGeneratedBlob": "fd09c7b5a2098d169d6116295a396fbf6d891c3d"
+        },
+        {
+          "path": "history-villages.js",
+          "priorProofBlob": "c49b80c73b062327b84ba667d7a3c7ae17a466a3",
+          "actualPublishedBaselineBlob": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+          "actualGeneratedBlob": "feaac034fd16272046b9bf87bed154228ed8ac05"
+        },
+        {
+          "path": "reports/backfill-task-library.json",
+          "priorProofBlob": "19332daf6fecae9f5289e507496e159db3fb2309",
+          "actualPublishedBaselineBlob": "dc534ab1d7c20b07189c743da0046ced40aca729",
+          "actualGeneratedBlob": "7647408fa13924b5e43c99b43c63f0c35861aca5"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "priorProofBlob": "7f1283e19dddb0fd0f62aab99411fde129c73329",
+          "actualPublishedBaselineBlob": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+          "actualGeneratedBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/68000.json",
+          "priorProofBlob": "af989279803b860e9bd6e8d8fc3d8067f473ba08",
+          "actualPublishedBaselineBlob": "af989279803b860e9bd6e8d8fc3d8067f473ba08",
+          "actualGeneratedBlob": "02a433f6e43050bd0d5dd9684e4880fa53761230"
+        }
+      ],
+      "allRemainingParentsAndCoreDeepEqualExceptSeparateOfficialCodeFields": "13 parents remain; natural aggregate official_village_code fields and 529 associated unit fields removed independently; seven other fields and all other metadata exactly preserved",
+      "actualGeneratedRemainingKeysVerified": true,
+      "officialCodeGapOriginal": 529,
+      "officialCodeGapCurrent": 0,
+      "officialCodeFieldsResolvedBySeparateRelease": 529,
+      "originalVotesAndMapProofOnly": true,
+      "newFormalAdoption": 0,
+      "netNew": 0,
+      "taskDelta": 0,
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "newScopeCount": 2,
+  "actualExpectedValid": 296,
+  "exclusions": [
+    "Original closed review receipts are historical as-of; no rewriting original metadata or removing parent IDs. Actual current code resolution explicit in separate compatibility scope.",
+    "Independent 3217 official code fields only: all six whole old data shards reverse exactly, no candidate vote/location/statistic/geometry modification, exact three held code IDs remain. No historical PR gains included in 3217.",
+    "Only #801 and #788 narrow actual published adoption records added. Their original proof and delta bytes untouched. No new vote, map, or task reduction claimed by these historical receipts. No closure/freeze; release still pending protection/deployment/online verification."
+  ]
+}
