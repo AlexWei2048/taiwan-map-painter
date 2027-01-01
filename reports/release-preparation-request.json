@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270101-governor1994-replay-3",
-  "release": "release/20270101-governor1994-replay",
-  "base": "2376f450966e787ea8bef9a10bf544f2b4d36c60",
+  "reviewRevision": "20270101-kaohsiung219-reference-two-council-source-after-1472",
+  "release": "release/20270101-kaohsiung219-reference-two-council-source-after-1472",
+  "base": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
   "acceptedCandidates": [
-    "5eaee9878df63b2995f1df077bc2e8cf302a108b",
-    "a402f273fadeca0e7c4f59afcdf2947dcc32058d",
-    "90cf65e403b62f6c392192cddb15d9132487653e"
+    "03c83aad38eec2c7721649236673dbe51cdef18b",
+    "abe1791812de96528cb579a3c43c2c3752cd768b"
   ],
   "remaining": [
-    "1994年省长公报名录与全省、21县市、336乡镇逐号得票及四项统计复核。仅核定当届统计地理，历史边界仍待核。",
-    "核对66项定期任务差异及其他三库，重核旧回执。",
-    "验证完整的来源独立复核与边界分开，来源证据缺失或有冲突仍须列入任务。"
+    "2022台东、花莲县议员仅清除两项source_verification（569a057b47996bd59d32c7cc，8f9ef8c1765655f9767eb1e8），原票、候选与四统计保持。",
+    "2005旧高雄县219历史参考关联：县长/区域议员凤山各74，乡镇长大寮24、冈山29、旗山18；仅reference_geometry_match，不认定当届法律边界，原票、其它地图、合并组及全部未核实保留。",
+    "统一生成并精确核对四库、保留既有验收回执与原始证据，完成保护CI、部署及独立线上验收后方计上线。"
   ]
 }
