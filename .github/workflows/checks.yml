@@ -12,7 +12,8 @@ jobs:
   test:
     if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Full native suite must finish as the evidence corpus grows; no checks skipped.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
