@@ -1,0 +1,7 @@
+     // 2022 Hualien council D03 ballot 11 is signed and registered 鄭乾龍.
+     // Only the exact prior NCCU raw fingerprint and new receipt may compare
+     // legacy stored 郑干龙 despite the correct public display 郑乾龙.
+     if(year===2022&&office==='council'&&county==='花莲县'&&kind==='candidate_records'&&c.candidacy_id==='cand-d8084230f84cadeb04cd'&&(e.report===hualienCounty2022CouncilSourcePath||(!e.report&&e.source==='https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O:8::8>:9=888888iii(('))){
+      const names=root.CandidateNameNormalization||(typeof module!=='undefined'&&module.exports?require('./candidate-name-normalization.js'):null);
+      return c.contest_id==='2022-council:c424b9ec5cd4993824bb'&&Number(c.ballot_number)===11&&c.candidate_name_official==='鄭乾龍'&&c.candidate_name==='郑干龙'&&c.votes===3365&&names?.convert(c.candidate_name_official,norm)==='郑乾龙'&&names?.correct(sourceText(c.candidate_name))==='郑乾龙'?'郑干龙':null;
+     }

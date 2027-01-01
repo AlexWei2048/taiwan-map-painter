@@ -10,7 +10,7 @@ const added={
  '10013':[['01:013:00:017:0310','10:013:00:170:0310','10013170001','瓦窯村']]
 };
 for(const [co,p] of Object.entries(P.counties))test(co+' new same-election-day mayor-township references preserve all votes, scoped dates and names',()=>{
- const t0=require('../assets/village-elections/2005-township-regional/'+co+'.json');let t=verifyAndPriorTaichungPingtung({...t0},C);
+ const t0=require('../assets/village-elections/2005-township-regional/'+co+'.json');let t=verifyAndPriorTaichungPingtung(require('./helpers/kaohsiung-township2005-proof.cjs').verifyAndPriorKaohsiung71({...t0},C),C);
  // The old same-day proof is evaluated on its exact historical fixture. Verify the current composed marker before isolating that fixture.
  const marker=t.mc2005Township61Reference||t.fengshan2005Township74Reference||t.yunlin2005Township93Reference||t.sameDay2005TownshipReference;
  if(marker){a.deepEqual(C.validate(t),[]);a.deepEqual(R.reconcile(t).issues,[]);const old=t.mc2005Township61Reference?priorMCTownship(t):t.fengshan2005Township74Reference?priorFengshanTownship(t):t.yunlin2005Township93Reference?priorYunlinTownship(t):priorSameDay2005Township(t);const wholePlan=C.shardGeometrySelection(G,t),wholeGeo=wholePlan.files.flatMap(x=>require('../'+x)),whole=C.shardReferenceMatches(t,wholeGeo),previousPlan=C.shardGeometrySelection(G,old),previousGeo=previousPlan.files.flatMap(x=>require('../'+x)),previous=C.shardReferenceMatches(old,previousGeo);
