@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "number": 827,
+  "head": "315feedf0911a3f6362adf8dc799e2a17c52b5e8",
+  "reviewedAtMain": "0143f398f5be95f8de987c0c1ddca4145a0fbdda",
+  "reviewId": "20270101-closed827-taichung-2026-indigenous-original-zero-statistics-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/827",
+  "originalFilePins": {
+    "reports/research-handoffs/2026-taichung-indigenous-official-report-unit-statistics.md": "8b768bc38264e56e46d52550b5c039bae7e98ac3",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/fetch-inputs.sh": "0ce933026e981f572444795f6dbdbcb879f14cec",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/metrics-and-sources.json": "38863c86d1b41cccc8f6b09328e8cf179ab7a959",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz": "e7d8e6acd2aa6ebe6c3a7ed87c5f42e1bd4c6afe",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/reconcile-cities.py": "dbb914323822760ec6c2f7da952ae8f2dcd62c7a",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/reference-inputs.tsv": "1db2c70ccb31b12135ddb86c1d3ac56da59bd359",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz": "b98ecebc639f0dce3c75178004968c58264cda30",
+    "sources/history-expansion/research/2026-taichung-indigenous-official-report-unit-statistics/verify-county.py": "442a5f2a6d3223b2b8f5cb99c39e9d31700a66f7"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/map-villages-current-1.json": "085057159172a52deaf5da7cda71a16e8c3897b4",
+    "assets/map-villages-current-2.json": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-coverage.js": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9",
+    "history-loader.js": "a00c8d7585601f9d6ff91855671293eead9c28a0",
+    "history-village-core.js": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+    "history-villages.js": "51763c65d29f5a77d265e9031cb2bde99bcb4bec",
+    "reports/backfill-task-library.json": "dc534ab1d7c20b07189c743da0046ced40aca729",
+    "reports/village-backfill-queue.json": "b69c0868e4efa3715d1ae43d5799c794ba8ef649",
+    "assets/village-elections/2026-council-plains/66000.json": "bd2a46f95e17216db9dd5d49314b4ecb5cf79dc0",
+    "assets/village-elections/2026-council-mountain/66000.json": "575c95605cdb86c43623960a6ac1c93b48874bea",
+    "sources/history-expansion/research/2026-taichung-mayor-village-returns/station-statistics.json.gz": "18c3d69e0b4dff860aef9e1ed01b32596c41ffd0",
+    "sources/history-expansion/research/2026-taichung-indigenous-council-village-returns/original-village-units.json.gz": "c0af300cc2c5043b6a679fbb704b4d295a0bdeb7",
+    "sources/history-expansion/research/2026-taichung-indigenous-council-village-returns/station-ballot-statistics.json.gz": "b7c28b90bf9a6fb0d14824590e743e0d2298136a"
+  },
+  "originalReplay": {
+    "all8OriginalGitBlobsExact": true,
+    "originalWorkbook": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "bytes": 10201964,
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "member": "全國投開票所一覽表/計票/66000臺中市/縣表3-2-66000(臺中市)-115年臺中市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "d6e62ed4176adaf1c61006d09239249cafe8133b2f159565ae55d2b44658a67f"
+    },
+    "fixedPriorHistory": {
+      "head": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+      "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6"
+    },
+    "prior796ReferenceSha256": {
+      "original-village-units.json.gz": "80bf59c7efd8a6810f3deea357da17131806dd507fb9e571cb6677f91dc75ce9",
+      "station-ballot-statistics.json.gz": "7cb08ba9e834845ed83a3d6125c97f3c21007e0778815b9d96602e9cb726303c"
+    },
+    "commands": [
+      "python verify-county.py 66000",
+      "python reconcile-cities.py 66000"
+    ],
+    "threeReconstructedOutputsByteExact": [
+      "metrics-and-sources.json",
+      "new-original-report-unit-statistics.json.gz",
+      "scope-and-reporting-differences.json.gz"
+    ],
+    "stationBallotRowsIncludingRegional5940": 5940,
+    "allStationCandidateCellsIncludingRegional": 25198,
+    "indigenousStationRowsCompared": 3960,
+    "confirmedOldUnitsNotCounted": 1148,
+    "newOriginalExplicitZeroElectorateUnits": 45,
+    "newOriginalStatisticsFields": 180,
+    "previousConflictsPreserved": 7,
+    "otherHeld": 84,
+    "positiveElectorateHeld": 8,
+    "combinedNewUnits": 0,
+    "legalScopeClaim": false
+  },
+  "actualFormal": {
+    "scopeUnits45": [
+      "2026-11-28:council:66000:15:外埔區:中山里",
+      "2026-11-28:council:66000:15:大安區:海墘里",
+      "2026-11-28:council:66000:15:大安區:福住里",
+      "2026-11-28:council:66000:15:大安區:頂安里",
+      "2026-11-28:council:66000:15:大甲區:武陵里",
+      "2026-11-28:council:66000:15:大甲區:福德里",
+      "2026-11-28:council:66000:15:大甲區:薰風里",
+      "2026-11-28:council:66000:15:大肚區:中和里",
+      "2026-11-28:council:66000:15:大里區:夏田里",
+      "2026-11-28:council:66000:15:新社區:月湖里",
+      "2026-11-28:council:66000:15:東勢區:下城里",
+      "2026-11-28:council:66000:15:沙鹿區:沙鹿里",
+      "2026-11-28:council:66000:15:清水區:中興里",
+      "2026-11-28:council:66000:15:清水區:靈泉里",
+      "2026-11-28:council:66000:15:清水區:高南里",
+      "2026-11-28:council:66000:15:清水區:高西里",
+      "2026-11-28:council:66000:15:石岡區:土牛里",
+      "2026-11-28:council:66000:15:石岡區:龍興里",
+      "2026-11-28:council:66000:15:豐原區:下街里",
+      "2026-11-28:council:66000:15:豐原區:中山里",
+      "2026-11-28:council:66000:15:豐原區:富春里",
+      "2026-11-28:council:66000:15:豐原區:豐西里",
+      "2026-11-28:council:66000:16:外埔區:土城里",
+      "2026-11-28:council:66000:16:外埔區:永豐里",
+      "2026-11-28:council:66000:16:大安區:南埔里",
+      "2026-11-28:council:66000:16:大安區:海墘里",
+      "2026-11-28:council:66000:16:大安區:福興里",
+      "2026-11-28:council:66000:16:大甲區:平安里",
+      "2026-11-28:council:66000:16:大甲區:朝陽里",
+      "2026-11-28:council:66000:16:大甲區:武陵里",
+      "2026-11-28:council:66000:16:大甲區:西岐里",
+      "2026-11-28:council:66000:16:大甲區:龍泉里",
+      "2026-11-28:council:66000:16:新社區:中和里",
+      "2026-11-28:council:66000:16:清水區:中興里",
+      "2026-11-28:council:66000:16:清水區:北寧里",
+      "2026-11-28:council:66000:16:清水區:菁埔里",
+      "2026-11-28:council:66000:16:清水區:高東里",
+      "2026-11-28:council:66000:16:石岡區:土牛里",
+      "2026-11-28:council:66000:16:石岡區:石岡里",
+      "2026-11-28:council:66000:16:石岡區:龍興里",
+      "2026-11-28:council:66000:16:豐原區:富春里",
+      "2026-11-28:council:66000:16:豐原區:葫蘆里",
+      "2026-11-28:council:66000:17:大肚區:中和里",
+      "2026-11-28:council:66000:17:沙鹿區:美仁里",
+      "2026-11-28:council:66000:17:霧峰區:丁台里"
+    ],
+    "plains22": 22,
+    "mountain23": 23,
+    "all45UnitExactOriginalWorkbookRowsAndPriorCandidateSourceMatched": true,
+    "all180StatisticsArePrintedExplicitZeros": true,
+    "all45FormalSourceId827": true,
+    "all45OriginalStatisticsPreviouslyMissing": true,
+    "all45RawOfficialVillageCodeNull": true,
+    "sourceGrain": "original_village_reporting_unit",
+    "scopeEvidenceStatus": "reporting_unit_only_not_legal_neighborhood",
+    "all45CandidateVotesUnchangedAndAlreadyCountedIn796": true,
+    "actualFormalAndLivePublicBytesEqual": true,
+    "plains": {
+      "path": "assets/village-elections/2026-council-plains/66000.json",
+      "gitBlob": "bd2a46f95e17216db9dd5d49314b4ecb5cf79dc0",
+      "bytes": 924518,
+      "sha256": "2e5916b8f1512391f8c1edc225cb2f0ee0bd9a6ac5547ac86cdd4ff31cc7df7c",
+      "units": 594,
+      "printedCandidateCells": 1188,
+      "referenceSingleVillages": 567,
+      "combinedUnits": 27,
+      "liveFileBytesMatch": true
+    },
+    "mountain": {
+      "path": "assets/village-elections/2026-council-mountain/66000.json",
+      "gitBlob": "575c95605cdb86c43623960a6ac1c93b48874bea",
+      "bytes": 983152,
+      "sha256": "80aa3304504dfba12f03c33d055bebad83b47dc024257f491d69447c8163eb6f",
+      "units": 606,
+      "printedCandidateCells": 1972,
+      "referenceSingleVillages": 593,
+      "combinedUnits": 13,
+      "liveFileBytesMatch": true
+    }
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedOn": "2027-01-01T06:08:44.710Z",
+    "footer": "2027年1月1日 13:31（北京时间， GMT + 8）",
+    "actualScopeChecks": [
+      {
+        "ballot": "plains",
+        "town": "外埔區",
+        "unit": "中山里",
+        "votes": {
+          "楊玉花": 0,
+          "吳建德": 0
+        },
+        "fourStatistics": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visibleExact": "原表选举人数为0，无该票种选举人。村里领先不代表正式当选。现行参考边界 2026-11-26。",
+        "originalWorkbookRows": [
+          112
+        ],
+        "station": "0096"
+      },
+      {
+        "ballot": "mountain",
+        "town": "外埔區",
+        "unit": "土城里",
+        "votes": {
+          "古秀英": 0,
+          "黃永光": 0
+        },
+        "fourStatistics": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "visibleExact": "原表选举人数为0，无该票种选举人。村里领先不代表正式当选。现行参考边界 2026-11-26。"
+      }
+    ],
+    "applicationErrors": 0
+  },
+  "remaining": {
+    "taskKeys": [
+      "1b8a5118e12a1c33b14d0b4d",
+      "ed453a20d50f3b6da2d394fa",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:中區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:東區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:南區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:西區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:北區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:西屯區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:南屯區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:北屯區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:豐原區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:東勢區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:大甲區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:清水區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:沙鹿區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:梧棲區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:后里區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:神岡區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:潭子區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:大雅區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:新社區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:石岡區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:外埔區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:大安區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:烏日區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:大肚區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:龍井區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:霧峰區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:太平區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:大里區",
+      "village:2026-council-mountain:66000:source:2026-mayor:66000:和平區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:中區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:東區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:南區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:西區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:北區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:西屯區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:南屯區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:北屯區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:豐原區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:東勢區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:大甲區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:清水區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:沙鹿區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:梧棲區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:后里區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:神岡區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:潭子區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:大雅區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:新社區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:石岡區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:外埔區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:大安區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:烏日區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:大肚區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:龍井區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:霧峰區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:太平區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:大里區",
+      "village:2026-council-plains:66000:source:2026-mayor:66000:和平區"
+    ],
+    "parents": 58,
+    "eachParentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review",
+      "official_town_code"
+    ],
+    "officialVillageCodeFields": 1200,
+    "combinedGroupUnitFields": [
+      [
+        "unsplit_combined_source_unit",
+        "historical_geometry",
+        40
+      ]
+    ],
+    "remainingCore": 2,
+    "unadoptedTwoUnitsKeptAsOriginalHolds": true,
+    "otherHeld84": 84,
+    "priorConflict7": 7,
+    "twoOriginalLabelHolds": [
+      {
+        "ballot": "plains",
+        "contest": "council:66000:15",
+        "town": "大安區",
+        "CSVName": "龜売里",
+        "XLSName": "龜里",
+        "sheet": "第15選舉區",
+        "ExcelRows": [
+          80,
+          81
+        ],
+        "stations": [
+          "0066",
+          "0067"
+        ],
+        "CSVRows": [
+          894,
+          895
+        ],
+        "formalAdoption": false
+      },
+      {
+        "ballot": "mountain",
+        "contest": "council:66000:16",
+        "town": "大安區",
+        "CSVName": "龜売里",
+        "XLSName": "龜里",
+        "sheet": "第16選舉區",
+        "ExcelRows": [
+          78,
+          79
+        ],
+        "stations": [
+          "0066",
+          "0067"
+        ],
+        "CSVRows": [
+          1420,
+          1421
+        ],
+        "formalAdoption": false
+      }
+    ]
+  },
+  "exclusions": [
+    "This receipt only verifies the already deployed 45×4 supplemental statistics exact explicit zero electorate, distinct from #796 previously mapped 1155×4. Zero new votes/maps/units/task removals. No duplicate counts.",
+    "Retain 7 earlier conflicting scopes, 84 other-held, exact two glyph-differing originals, all existing code/combined scope and core task keys; no alias, legal historical boundary or independent three-source claim. No closure/freeze."
+  ]
+}
