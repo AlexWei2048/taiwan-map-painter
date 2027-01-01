@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "8e29cd3d77621759ecdb4399e2d372f0c93d9b92",
+  "revision": "074bf8c30fb80d2ca320edc345ee5e3d41cfdead",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4730,
+  "taskCount": 4728,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3399,
+    "P3": 3397,
     "P4": 341
   },
   "byYear": {
@@ -37,14 +37,14 @@
     "2016": 91,
     "2018": 152,
     "2020": 87,
-    "2022": 135,
+    "2022": 133,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
     "legislative": 1101,
     "provincial-council": 252,
-    "council": 1286,
+    "council": 1284,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3815,
+    "unverified": 3813,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -104616,30 +104616,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "569a057b47996bd59d32c7cc",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5a51a52cd72e87f65df6ac63",
       "year": 2022,
       "office": "council",
@@ -104866,30 +104842,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8f9ef8c1765655f9767eb1e8",
-      "year": 2022,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
