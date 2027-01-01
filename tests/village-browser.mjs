@@ -922,14 +922,24 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
 
 test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{timeout:120000},async t=>{
  const p=await page(t,route('council',2026,'新竹县','plains'));
- for(const [b,n,groups,total] of [['plains',168,6,1208],['mountain',176,5,9309]]){
+ const C=require('../history-village-core.js'),registry=require('../assets/village-geography.json');
+ for(const [b,n,groups,total,newN,newGroups,newTotal] of [['plains',168,6,1208,168,9,1241],['mountain',176,5,9309,179,7,9380]]){
+  const live=require('../assets/village-elections/2026-council-'+b+'/10004.json');
+  const prior=b==='plains'?require('../scripts/council-reporting-hsinchu-776-three-whole-groups.cjs').prior776(live):require('../scripts/council-reporting-hsinchu-777-five-scope.cjs').prior777(live);
+  const plan=C.shardGeometrySelection(registry,prior),features=plan.files.flatMap(x=>require('../'+x)).filter(x=>x.county===prior.county);
+  const former=C.shardReferenceMatches(prior,features),formerGroups=C.shardCombinedReferences(prior,features);
+  assert.deepEqual([prior.units.length,former.size,formerGroups.size,prior.units.reduce((v,u)=>v+u.statistics.valid_votes,0)],[n+groups,n,groups,total]);
+  const oldIds=prior.units.map(u=>u.id),oldSingles=[...former.keys()],oldWhole=[...formerGroups.keys()],newIds=live.units.filter(u=>!oldIds.includes(u.id)).map(u=>u.id);
+  assert.equal(newIds.length,b==='plains'?3:5);
   await p.selectOption('#villageBallot',b);
-  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
+  await p.waitForFunction(([b,n,g])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n&&HistoryVillages.getData().combined.size===g,[b,newN,newGroups]);
   const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor({state:'attached'});
-  assert.match(await scope.textContent(),/168个单村及6个合报.*176个单村及5个合报.*不是全乡或全选区合计/);
+  assert.match(await scope.textContent(),/168个单村及9个合报.*179个单村及7个合报.*不是全乡或全选区合计/);
   assert.match(await scope.textContent(),/2026-11-26.*非投票日法定边界/);
-  const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),[...d.combined.values()].map(f=>f.memberIds.length).sort((a,b)=>a-b)]});
-  assert.deepEqual(x,[b,n+groups,n,groups,total,b==='plains'?[2,2,2,2,2,3]:[2,2,2,2,2]]);
+  const x=await p.evaluate(({oldIds,oldSingles,oldWhole,newIds})=>{const d=HistoryVillages.getData(),old=new Set(oldIds),newSet=new Set(newIds),oldUnits=d.units.filter(u=>old.has(u.id)),newUnits=d.units.filter(u=>newSet.has(u.id));const current=[d.d.ballot,d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),[...d.combined.values()].map(f=>f.memberIds.length).sort((a,b)=>a-b)];return {current,prior:[oldUnits.length,oldSingles.filter(id=>d.matches.has(id)).length,oldWhole.filter(id=>d.combined.has(id)).length,oldUnits.reduce((v,u)=>v+u.statistics.valid_votes,0)],oldGroups:oldWhole.map(id=>d.combined.get(id)?.memberIds.length).sort((a,b)=>a-b),newRows:newUnits.map(u=>[u.id,d.matches.has(u.id),d.combined.has(u.id),u.statistics.valid_votes])}},{oldIds,oldSingles,oldWhole,newIds});
+  assert.deepEqual(x.prior,[n+groups,n,groups,total]);assert.deepEqual(x.oldGroups,b==='plains'?[2,2,2,2,2,3]:[2,2,2,2,2]);
+  assert.deepEqual(x.current,[b,newN+newGroups,newN,newGroups,newTotal,b==='plains'?[2,2,2,2,2,2,2,2,3]:[2,2,2,2,2,2,2]]);
+  assert.deepEqual(x.newRows,live.units.filter(u=>newIds.includes(u.id)).map(u=>[u.id,u.unitType==='village',u.unitType==='combined',u.statistics.valid_votes]));
   await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
 });
