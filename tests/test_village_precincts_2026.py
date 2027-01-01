@@ -258,6 +258,50 @@ def hualien_original_after_proof(data,office):
     assert hashes(pack(old))==spec['prior'] and spec['prior']['gitBlob']==HUALIEN_ORIGINAL[office]
     return old
 
+# Exact later code-only island admissions. Their original printed return and
+# old builder scope remain byte-identical; combined units are never split.
+ISLAND_CODE_PINS={'10016': {'proof': 'sources/history-expansion/research/2026-penghu-ordinary-ris-cec-official-code-285/evidence.json', 'proofBlob': '0bc2247e2b4350cfd2af40c8afd15cd304419139', 'accepted': 95, 'held': 1, 'ballots': {'mayor': ('cdbcddea4f0b127e94a34a43b517cb3c9208ef15', '2df0b3246a6cca998d50cca871a201969679c4b7'), 'council': ('fc80106e4ce331eaacdec76a70628c0dc6f96004', '76a90b633748a14009e1ef74328cb792846a3611'), 'township': ('1461b9bef8b26646a1afeb31549d260c8147c933', '3efbd10eac817873b10716153b5f74bad04d4b63')}}, '09020': {'proof': 'sources/history-expansion/research/2026-kinmen-ordinary-ris-cec-official-code-111/evidence.json', 'proofBlob': 'fd75f2ac5d6ac5721e065c3ccd795303975cf262', 'accepted': 37, 'held': 0, 'ballots': {'mayor': ('6796f2187e05d5b4d1a56695838c1d06a67a7306', '460342eac5d96bc96e7074994eb96bb1f8be7c51'), 'council': ('3fa14d20e803a78503425faeab68a45ce7351d3f', '9977d9d9aa90b613286212418f1139f189950e2a'), 'township': ('299695788fc3c8ac2b16418d41b7bf9f0074833e', '0e7a2703177e179bd12699436012ea8c430c10b2')}}, '09007': {'proof': 'sources/history-expansion/research/2026-lienchiang-ordinary-ris-cec-official-code-12/evidence.json', 'proofBlob': '19859fbcda7fdec09782af61059e49ee366f9b83', 'accepted': 4, 'held': 7, 'ballots': {'mayor': ('ae6aa8c9eb4730eefbc7cc626259306d6f535d83', '8c1b6258683189f865ec0b146815faafacefc62f'), 'council': ('42716ec10c29e6b33f8e32ab52adde1753b12380', '78a2e899516bb1dfe19010a3af763096e505f0be'), 'township': ('1891b73a812ed324fc990dad219d6e15fac53f12', '7a1274ff04db173b4b3b503c13b382a95b10486f')}}}
+
+def island_original_after_proof(data,office):
+    def blob(b):
+        return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+    code=data['countyCode']
+    p=ISLAND_CODE_PINS[code]
+    assert data['office']==office and data['ballot']=='regional' and data['year']==2026 and data['electionDate']=='2026-11-28'
+    bb=(ROOT/p['proof']).read_bytes()
+    assert blob(bb)==p['proofBlob']
+    spec=json.loads(bb)['ballots'][office]
+    prior_blob,new_blob=p['ballots'][office]
+    assert spec['path']==f'assets/village-elections/2026-{office}-regional/{code}.json'
+    assert spec['prior']['gitBlob']==prior_blob and spec['new']['gitBlob']==new_blob
+    assert blob((ROOT/spec['path']).read_bytes())==new_blob
+    assert read(ROOT/spec['path'])==data
+    codes={r[0]:r for r in spec['acceptedRows']}
+    held={r[0]:r[1] for r in spec['heldRows']}
+    assert len(codes)==len(spec['acceptedRows'])==p['accepted']
+    assert len(held)==len(spec['heldRows'])==p['held']
+    assert set(codes).isdisjoint(held)
+    assert {u['id'] for u in data['units']}==set(codes)|set(held)
+    old=copy.deepcopy(data)
+    for u in old['units']:
+        if u['id'] in held:
+            assert u['sourceCode'] is None and u['sourceCodeStatus']=='not_in_source_pending' and 'sourceCodeEvidence' not in u
+            if code=='10016':
+                assert u['unitType']=='village' and u['nameOfficial']=='嵵裡里' and held[u['id']]==['ris']
+            else:
+                assert code=='09007' and u['unitType']=='combined' and held[u['id']]==['original_combined_unit_no_single_official_code']
+            continue
+        row=codes[u['id']]
+        assert u['unitType']=='village' and u['stationIds']==row[3] and row[2]=='not_in_source_pending'
+        assert u['sourceCode']==row[1] and u['sourceCodeStatus']=='official_ris_election_period_corroborated'
+        assert u['sourceCodeEvidence']=={'kind':'official_ris_cec_election_period','proofFile':p['proof'],'risMonths':['11509','11510','11511'],'electionDate':'2026-11-28'}
+        u['sourceCode']=None
+        u['sourceCodeStatus']=row[2]
+        del u['sourceCodeEvidence']
+    raw=(json.dumps(old,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    assert blob(raw)==prior_blob
+    return old
+
 class PrecinctBatches(unittest.TestCase):
     def test_pinned_research(self):
         self.assertEqual(len(INDEX),40)
@@ -282,6 +326,7 @@ class PrecinctBatches(unittest.TestCase):
                     if code=='10014':data=taitung_original_after_proof(data,office)
                     if code=='10002':data=yilan_original_after_proof(data,office)
                     if code=='10015':data=hualien_original_after_proof(data,office)
+                    if code in ('10016','09007'):data=island_original_after_proof(data,office)
                     self.assertEqual(json.loads(json.dumps(raw)),data)
                     units = data['units']
                     stations = [s for u in units for s in u['stationIds']]
@@ -298,7 +343,9 @@ class PrecinctBatches(unittest.TestCase):
         for code,office,ballot in new.PLANS:
             with self.subTest(code=code,office=office,ballot=ballot):
                 s = new.build(code,office,ballot)
-                self.assertEqual(s,read(OUT/f'2026-{office}-{ballot}/{code}.json'))
+                data=read(OUT/f'2026-{office}-{ballot}/{code}.json')
+                if code=='09020' and ballot=='regional':data=island_original_after_proof(data,office)
+                self.assertEqual(s,data)
                 for u in s['units']:
                     self.assertEqual(u['stationIds'],[e['id'] for e in u['stationEvidence']])
                     self.assertTrue(all(e['pages'] and min(e['pages'])>0 for e in u['stationEvidence']))
