@@ -1,6 +1,7 @@
 'use strict';
 const A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),root=path.resolve(__dirname,'../..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),raw=p=>fs.readFileSync(path.join(root,p)),read=p=>JSON.parse(raw(p)),V=require('../../history-village-core.js'),R=require('../../scripts/village-reconciliation.cjs');
 function verifyAndPriorFengshanExecutiveCouncil(s,registry){
+ s=require('./kaohsiung-exec71-proof.cjs').verifyAndPriorKhExec71(s,registry);
  const key='fengshan2005ExecutiveCouncil74Reference';if(!s[key])return s;const pin=s[key],office=s.office,old={...s};delete old[key];
  A.deepEqual([s.countyCode,s.year,s.electionDate,s.office,s.ballot,s.nature],['10012',2005,'2005-12-03',office,'regional','regular']);A.ok(['mayor','council'].includes(office));
  const file='reports/research-handoffs/20261231-2005-kaohsiung-fengshan-'+office+'74/proof.json',bytes=raw(file),p=JSON.parse(bytes);A.equal(pin.proofFile,file);A.equal(sha(bytes),office==='mayor'?'9fb9676ab70bbafdc46dd210b9f3bea59e1db5fcaadacf35cab1e988b6a7d384':'f5d08381ee33bb4a9e718d9e307234b8416db0ed24913cd8a10f387d6b615e6a');A.equal(pin.proofSHA256,sha(bytes));A.equal(sha(JSON.stringify(old)+'\n'),pin.oldShardSHA256);A.deepEqual(pin.unitCodes,p.unitCodes);A.equal(p.rows.length,74);A.equal(p.held.length,3);A.ok(p.formalDataUnchanged&&p.all77OriginalVotesAndStatsExact&&p.all77OriginalNameAndIdentityExact);

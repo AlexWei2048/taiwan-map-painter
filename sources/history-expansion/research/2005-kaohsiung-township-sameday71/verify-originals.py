@@ -53,6 +53,12 @@ if not build:
  previous=read(Q+'proof.json')['originalSameDayReplay']
  for office,pinned in [('mayor','9fb9676ab70bbafdc46dd210b9f3bea59e1db5fcaadacf35cab1e988b6a7d384'),('council','f5d08381ee33bb4a9e718d9e307234b8416db0ed24913cd8a10f387d6b615e6a')]:
   x=oldNodes[office]
+  if 'kaohsiung2005ExecutiveCouncil71Reference' in x:
+   m=x.pop('kaohsiung2005ExecutiveCouncil71Reference');b=data('reports/research-handoffs/20261231-2005-kaohsiung-executive-council-sameday142/proof.json');assert sha(b)=='b076686535784fd1fb077dd9b5fe74c4e3d91d5a6ccb9c8ef2139f8904d5f95d'
+   q=json.loads(b);e=q['offices'][office];assert q['exactElectionDayBoundary'] is False and e['formalDataUnchanged'] is True and m==e['pin'] and sha(compact(x))==m['oldShardSHA256'] and len(e['rows'])==71 and len(e['held'])==15
+   units={u['id']:u for u in x['units']}
+   for r in e['rows']:
+    u=units[r['id']];assert m['unitCodes'][u['id']]==r['mapId'] and u['nameOfficial']==r['name'] and u['townCode']==r['townCode'] and u['originalReportingCode']==r['originalReportingCode'] and u['originalReportingKey']==r['originalReportingKey'] and u['votes']==r['votes'] and u['statistics']==r['statistics']
   if 'fengshan2005ExecutiveCouncil74Reference' in x:
    marker=x.pop('fengshan2005ExecutiveCouncil74Reference');proofPath='reports/research-handoffs/20261231-2005-kaohsiung-fengshan-'+office+'74/proof.json'
    b=data(proofPath);assert sha(b)==pinned==marker['proofSHA256'] and marker['proofFile']==proofPath
