@@ -3,6 +3,7 @@ const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('no
 // Restore only the independently verified later Tainan 78-reference overlay.
 // The historic west/north glyph test keeps its original Git and source pins.
 function priorTainan2005Township(s,reg){
+ s=require('./helpers/tainan-county-stable53-proof.cjs').verifyAndPriorTainanCounty53(s,V);
  const target=s.countyCode==='10011'&&s.year===2005&&s.office==='township'&&s.ballot==='regional'&&s.nature==='regular';
  if(!target){a.equal(s.tainan2005Township78Reference,undefined);return s}
  const pf='reports/research-handoffs/20261231-2005-tainan-township-sameday78/proof.json',rawProof=bytes(pf),P=JSON.parse(rawProof),pin=s.tainan2005Township78Reference;

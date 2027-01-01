@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "number": 712,
+  "head": "f92194658432de0d51e05ca3c1e9259ce06d24b1",
+  "reviewId": "20270101-closed712-lienchiang-2026-three-ballot-existing-adoption",
+  "reviewedAtMain": "fc91915a81583d7be86850425728bc927ec4ba8f",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/712",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/20261212-lienchiang-2026-three-ballot-precinct-returns.md",
+      "blob": "a870f69f9025e562b726a270f3e644f7e41cd799",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/crosscheck.json",
+      "blob": "14783fc118710ff4732b87702c3c570ff166308c",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/ledger-entry.json",
+      "blob": "731151068a4ca9c918ae22a822bd264880f0db90",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/official-cec-fragments.tar.gz",
+      "blob": "b202ec997ba4b818a2520ce33f37b3b21edfef16",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/registered-voter-gender.json",
+      "blob": "eb63216aa8d455d3ef193f1b8faf9db5962309a1",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/source-manifest.json",
+      "blob": "5ad4f8b9220132d205ee2f9d186abf8616b84a4f",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/station-votes.csv",
+      "blob": "5ee2b09029604e29e0f2e4bcb0536ebf5d22e4e2",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/station-voting-statistics.csv",
+      "blob": "ce230638a6ac1b7b52a32d0d6b6ff21b519de1a5",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/verify.py",
+      "blob": "aa6e4a17aa4a0d110b77ded7a58281f4de657083",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/20261212-lienchiang-2026-three-ballot-precinct-returns.md",
+      "blob": "a870f69f9025e562b726a270f3e644f7e41cd799"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/crosscheck.json",
+      "blob": "14783fc118710ff4732b87702c3c570ff166308c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/ledger-entry.json",
+      "blob": "731151068a4ca9c918ae22a822bd264880f0db90"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/official-cec-fragments.tar.gz",
+      "blob": "b202ec997ba4b818a2520ce33f37b3b21edfef16"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/registered-voter-gender.json",
+      "blob": "eb63216aa8d455d3ef193f1b8faf9db5962309a1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/source-manifest.json",
+      "blob": "5ad4f8b9220132d205ee2f9d186abf8616b84a4f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/station-votes.csv",
+      "blob": "5ee2b09029604e29e0f2e4bcb0536ebf5d22e4e2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/station-voting-statistics.csv",
+      "blob": "ce230638a6ac1b7b52a32d0d6b6ff21b519de1a5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns/verify.py",
+      "blob": "aa6e4a17aa4a0d110b77ded7a58281f4de657083"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-mayor-regional/09007.json",
+      "blob": "ae6aa8c9eb4730eefbc7cc626259306d6f535d83"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/09007.json",
+      "blob": "42716ec10c29e6b33f8e32ab52adde1753b12380"
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/09007.json",
+      "blob": "1891b73a812ed324fc990dad219d6e15fac53f12"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "74fef367bae21b22411bb82190ddd207bc8ab2d4"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "044802bc61a42d8c81c99cf4944259e095bfe48c"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "88966f8138256bda802198f75b50c7531b51f3fa"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "299bdc9a9f26ac3ba77de146fd082e6fdbbf9946"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "07806cd63db502a1e56414327784af06133cece2"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "74784d0dd3f5432fdd8471c2ef1b9707acc0d77d"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "77b6c448375bef4c857d3b3b1c304abfb1fff430"
+    },
+    {
+      "path": "reports/research-handoffs/20261212-lienchiang-2026-precinct-scope.md",
+      "blob": "a5900473cc49e98999fd88d886cc5a34d1b7504b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-lienchiang-precinct-scope/evidence.json",
+      "blob": "1a8d879c7634961b2067d2ecf777117340c66551"
+    }
+  ],
+  "originalReplay": {
+    "at": "2027-01-01T08:34:10.172Z",
+    "archiveSha256": "73f2378dacefe3f4b78d77ec0fd11fdb3e4d92ab858453852330f411f9c79b90",
+    "sourceManifestSha256": "24205a110fb7277272fd3ec7fa79a98a6c8da82048acccfffa8f6bf8b0e3ce9c",
+    "originalFragments": 72,
+    "stationBallots": 36,
+    "originalVoteCells": 98,
+    "originalStatisticsFields": 144,
+    "mainChecks": {
+      "townOrContestStatFields": 48,
+      "townCandidateValues": 27,
+      "countyMayorFields": 6
+    },
+    "replay": "Actual original verify.py against exact fc919 assets/history-2026.json PASS; 72 CEC archived fragments and original station vote/statistics/crosscheck/source-manifest bytes reproduced; gender row arithmetic only, no claim town gender field publication or fresh original signed document retrieval."
+  },
+  "actualFormal": {
+    "exactAggregation": [
+      {
+        "o": "mayor",
+        "units": 11,
+        "pointers": 12,
+        "votes": 22,
+        "stats": 44,
+        "sourceIds": [
+          "712"
+        ],
+        "types": [
+          "village",
+          "village",
+          "village",
+          "village",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined"
+        ],
+        "codes": 11
+      },
+      {
+        "o": "council",
+        "units": 11,
+        "pointers": 12,
+        "votes": 54,
+        "stats": 44,
+        "sourceIds": [
+          "712"
+        ],
+        "types": [
+          "village",
+          "village",
+          "village",
+          "village",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined"
+        ],
+        "codes": 11
+      },
+      {
+        "o": "township",
+        "units": 11,
+        "pointers": 12,
+        "votes": 12,
+        "stats": 44,
+        "sourceIds": [
+          "712"
+        ],
+        "types": [
+          "village",
+          "village",
+          "village",
+          "village",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined",
+          "combined"
+        ],
+        "codes": 11
+      }
+    ],
+    "publicRawSha256": {
+      "mayor": "962460ee9f10471d2f368dae8703ac36a2b2e1d10ca5472f6edd2956ed9ed7c9",
+      "council": "720b19850dd5f87ed7ccd98743bfed29929e7334ee16d7922862125f095e174a",
+      "township": "2bfeda370f9a54cc272cf718932b73b888b32542e6df56658ef0c775ed97b2f7"
+    },
+    "existingFormalUnits": 33,
+    "existingFormalVoteCells": 88,
+    "existingFormalStatisticsFields": 132,
+    "existingStationPointers": 36,
+    "existingWholeCombinedUnits": 21,
+    "exactNote": "Each current formal record sourceId 712, original 12 stations once per ballot. Exact vote-candidate ID sum and four-statistics sum for all 33 units, 88 vote cells /132 fields. #694 separate original precinct assignment excluded from scope; sourceId alone not relied upon."
+  },
+  "actualBrowser": {
+    "at": "2027-01-01T08:34:10.172Z",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027年1月1日 15:29（北京时间， GMT + 8）",
+    "scope": "2026 county chief, regional council, township chief; Matsu village",
+    "sample": "介寿村",
+    "mayor": {
+      "candidateVotes": [
+        636,
+        535
+      ],
+      "valid": 1171,
+      "turnout": "67.50%",
+      "tableRecords": 22
+    },
+    "council": {
+      "candidateVotes": [
+        365,
+        206,
+        192,
+        180,
+        119,
+        108,
+        21
+      ],
+      "valid": 1191,
+      "turnout": "67.50%",
+      "tableRecords": 54
+    },
+    "township": {
+      "candidateVotes": [
+        1056
+      ],
+      "valid": 1056,
+      "turnout": "67.39%",
+      "tableRecords": 12
+    },
+    "each": {
+      "singleVillage": 4,
+      "combined": 7,
+      "reference": "4/11 plus 7 groups whole",
+      "sourceLink": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+      "noLegalBoundaryClaim": true
+    }
+  },
+  "remaining": {
+    "taskKeys": [
+      "3bbaf37b9f5170c8236cf5b7",
+      "3fef56290911a3708b46c491",
+      "42ac0b15a64552a0d2db41e7",
+      "6d62b926e4431d27f278e8e2",
+      "a74d0956e41b98dfa10edca2",
+      "f56ef8e13f6c5db9f2148ba8",
+      "village:2026-council-regional:09007:09007010",
+      "village:2026-council-regional:09007:09007020",
+      "village:2026-council-regional:09007:09007030",
+      "village:2026-council-regional:09007:09007040",
+      "village:2026-mayor-regional:09007:09007010",
+      "village:2026-mayor-regional:09007:09007020",
+      "village:2026-mayor-regional:09007:09007030",
+      "village:2026-mayor-regional:09007:09007040",
+      "village:2026-township-regional:09007:09007010",
+      "village:2026-township-regional:09007:09007020",
+      "village:2026-township-regional:09007:09007030",
+      "village:2026-township-regional:09007:09007040"
+    ],
+    "parents": 12,
+    "fieldsPerParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "official_village_code",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitFieldCounts": {
+      "official_village_code": 33,
+      "unsplit_combined_source_unit": 21,
+      "historical_geometry": 21
+    }
+  },
+  "exclusions": [
+    "Only original #712 2026-11-28 Lienchiang three-ballot station source and current actual 33 formal statistical units, 88 votes, 132 voting statistics, 36 station pointers. No new data or maps, closure or field reduction. 21 original combined units remain whole; #694 precinct assignment research not double counted. The 24 sex-specific elector fields are not claimed as user-visible adoption; official original fresh signed PDF not re-obtained. All core and village remaining tasks preserved."
+  ]
+}

@@ -33,7 +33,19 @@ test('Missing parent fields remain unknown and zero is tested against actual sub
  assert.equal(r.issues.filter(i=>i.state==='conflict').length,2);
 });
 test('A roster alone cannot certify references, missing codes or unreviewed parent sources',()=>{
- const s=structuredClone(require('../assets/village-elections/2026-mayor-regional/09020.json'));
+ const live=structuredClone(require('../assets/village-elections/2026-mayor-regional/09020.json'));
+ const fs=require('node:fs'),crypto=require('node:crypto'),proofPath='sources/history-expansion/research/2026-kinmen-ordinary-ris-cec-official-code-111/evidence.json',P=require('../'+proofPath),q=P.ballots.mayor;
+ const fingerprint=b=>({bytes:b.length,sha256:crypto.createHash('sha256').update(b).digest('hex'),gitBlob:crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')});
+ assert.equal(q.path,'assets/village-elections/2026-mayor-regional/09020.json');
+ assert.deepEqual(fingerprint(fs.readFileSync(q.path)),q.new);
+ assert.deepEqual([live.units.length,q.acceptedRows.length,q.heldRows.length],[37,37,0]);
+ const accepted=new Map(q.acceptedRows.map(r=>[r[0],r]));assert.equal(accepted.size,37);
+ const identity={kind:'official_ris_cec_election_period',proofFile:proofPath,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'};
+ const s={...live,units:live.units.map(u=>{
+  const r=accepted.get(u.id);assert.ok(r);assert.deepEqual([u.id,u.sourceCode,u.sourceCodeStatus,u.stationIds,u.sourceCodeEvidence],[r[0],r[1],'official_ris_election_period_corroborated',r[3],identity]);assert.match(u.sourceCode,/^09020[0-9]{6}$/);
+  const old={...u,sourceCode:null,sourceCodeStatus:r[2]};delete old.sourceCodeEvidence;return old;
+ })};
+ assert.deepEqual(fingerprint(Buffer.from(JSON.stringify(s,null,q.space)+'\n')),q.prior);
  const ids=s.units.map(u=>u.id);
  const review={unitIds:ids,date:s.electionDate,accepted:true,rosterEvidence:['dated roster'],dimensions:{}};
  for(const key of Object.keys(index.dimensions))review.dimensions[key]={state:'na',evidence:['test'],reason:'not reported'};
@@ -48,6 +60,16 @@ test('A roster alone cannot certify references, missing codes or unreviewed pare
  assert.notEqual(result().status.parents,'recorded');
  review.date='2022-11-26';
  assert.equal(result().expectedVillages,null);
+
+ // The newly evidenced complete 37-code roster may be admitted, but the same
+ // roster-only review cannot certify a legal boundary or an unreviewed parent.
+ const rosterReview={unitIds:ids,date:live.electionDate,accepted:true,rosterEvidence:[proofPath],dimensions:{roster:{state:'recorded',verifiedIds:ids,evidence:[proofPath]}}};
+ const good=evaluate(live,{issues:[]},[],[],rosterReview);
+ assert.equal(good.expectedVillages,37);assert.equal(good.missingCodes,0);assert.equal(good.status.roster,'recorded');
+ assert.notEqual(good.status.boundary,'recorded');assert.notEqual(good.status.parents,'recorded');assert.notEqual(good.state,'recorded');
+ const missing=structuredClone(live);missing.units[0].sourceCode=null;missing.units[0].sourceCodeStatus=accepted.get(missing.units[0].id)[2];delete missing.units[0].sourceCodeEvidence;
+ const withheld=evaluate(missing,{issues:[]},[],[],rosterReview);
+ assert.equal(withheld.missingCodes,1);assert.notEqual(withheld.status.roster,'recorded');assert.notEqual(withheld.status.boundary,'recorded');assert.notEqual(withheld.status.parents,'recorded');
 });
 test('Public wording normalization leaves archived village candidate names unchanged',()=>{
  const {normalize}=require('../news-wording.js');

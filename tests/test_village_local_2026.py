@@ -134,6 +134,35 @@ class Village2026(unittest.TestCase):
                 self.assertEqual(git_blob(prior_raw), proof['oldBlob'])
                 self.assertEqual(proof['oldBlob'], '45fd21cc965e239b48511ad46e3f29703641a732')
                 self.assertEqual(sum(u['sourceCode'] is None for u in shard['units']), 4)
+            elif shard['countyCode'] == '09020':
+                # Kinmen now has a separate exact election-period RIS/CEC
+                # administrative code proof. Never replace the printed result.
+                km_path = 'sources/history-expansion/research/2026-kinmen-ordinary-ris-cec-official-code-111/evidence.json'
+                km_raw = (ROOT / km_path).read_bytes()
+                self.assertEqual(git_blob(km_raw), 'fd75f2ac5d6ac5721e065c3ccd795303975cf262')
+                km = json.loads(km_raw)['ballots']['mayor']
+                self.assertEqual(km['path'], 'assets/village-elections/2026-mayor-regional/09020.json')
+                self.assertEqual(git_blob((ROOT / km['path']).read_bytes()), km['new']['gitBlob'])
+                self.assertEqual(km['new']['gitBlob'], '460342eac5d96bc96e7074994eb96bb1f8be7c51')
+                km_accepted = {r[0]: r for r in km['acceptedRows']}
+                self.assertEqual((len(km_accepted), len(km['acceptedRows']), len(km['heldRows'])), (37, 37, 0))
+                self.assertEqual({u['id'] for u in prior['units']}, set(km_accepted))
+                km_identity = {'kind': 'official_ris_cec_election_period', 'proofFile': km_path,
+                               'risMonths': ['11509', '11510', '11511'], 'electionDate': '2026-11-28'}
+                for unit in prior['units']:
+                    row = km_accepted[unit['id']]
+                    self.assertEqual([unit['sourceCode'], unit['stationIds'], unit['sourceGrain']],
+                                     [row[1], row[3], 'explicit_station_village_mapping'])
+                    self.assertEqual(row[2], 'not_in_source_pending')
+                    self.assertEqual(unit['sourceCodeStatus'], 'official_ris_election_period_corroborated')
+                    self.assertEqual(unit['sourceCodeEvidence'], km_identity)
+                    unit['sourceCode'] = None
+                    unit['sourceCodeStatus'] = row[2]
+                    del unit['sourceCodeEvidence']
+                prior_raw = (json.dumps(prior, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
+                self.assertEqual(git_blob(prior_raw), km['prior']['gitBlob'])
+                self.assertEqual(km['prior']['gitBlob'], '6796f2187e05d5b4d1a56695838c1d06a67a7306')
+                self.assertEqual(sum(u['sourceCode'] is None for u in shard['units']), 0)
             for live, unit in zip(shard['units'], prior['units']):
                 self.assertEqual(live['id'], unit['id'])
                 self.assertEqual(live['votes'], unit['votes'])
