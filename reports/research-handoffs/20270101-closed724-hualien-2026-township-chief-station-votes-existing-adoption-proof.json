@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "number": 724,
+  "head": "c971cf151201824d19e786b68cec0b2c218b1364",
+  "reviewId": "20270101-closed724-hualien-2026-township-chief-station-votes-existing-adoption",
+  "reviewedAtMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/724",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/2026-12-12-2026-hualien-township-precinct-votes.md",
+      "blob": "ac6325327a33d02905fde4e40441fb1be44cb4c6",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-01.tar.gz",
+      "blob": "bc07f5dd94b340de039a87ad5610fdce37cab718",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-02.tar.gz",
+      "blob": "3b1248ab4acfafe348377e9e316b4238412ce4db",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-03.tar.gz",
+      "blob": "9d72f50df62dbcbe469ac1119ce0322c08586bf6",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-04.tar.gz",
+      "blob": "d3563bae2581ed37ae383b658dd8a670da8f4d90",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/crosscheck.json",
+      "blob": "7c638879fbe344f57b678f3121d8d7159c362eab",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/ledger-entry.json",
+      "blob": "5f2178b0f836cd055e255e354fc91c7debc70b0a",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/source-manifest.json",
+      "blob": "20e652b242e68bf25e09eadce047ec7cc9ca2572",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "8dc0ff02c37a1e2733b03c3da6c6e19433a60698",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/verify.py",
+      "blob": "462e02027dcb5f43b77c6e2fe8436bc3b22667c9",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/2026-12-12-2026-hualien-township-precinct-votes.md",
+      "blob": "ac6325327a33d02905fde4e40441fb1be44cb4c6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-01.tar.gz",
+      "blob": "bc07f5dd94b340de039a87ad5610fdce37cab718"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-02.tar.gz",
+      "blob": "3b1248ab4acfafe348377e9e316b4238412ce4db"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-03.tar.gz",
+      "blob": "9d72f50df62dbcbe469ac1119ce0322c08586bf6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/cec-source-04.tar.gz",
+      "blob": "d3563bae2581ed37ae383b658dd8a670da8f4d90"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/crosscheck.json",
+      "blob": "7c638879fbe344f57b678f3121d8d7159c362eab"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/ledger-entry.json",
+      "blob": "5f2178b0f836cd055e255e354fc91c7debc70b0a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/source-manifest.json",
+      "blob": "20e652b242e68bf25e09eadce047ec7cc9ca2572"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "8dc0ff02c37a1e2733b03c3da6c6e19433a60698"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-township-precinct-votes/verify.py",
+      "blob": "462e02027dcb5f43b77c6e2fe8436bc3b22667c9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "93c8859224851c1adc1e30fb3158692f9d0b54a8"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-township-regional/10015.json",
+      "blob": "94ea16b6350ea224009df81f2fcf83c5c25679c0"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "eae87027bf7e8d954c4736fb4a46e833e77f5e44"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "7297946df310b260889abd971929489e1d0afb8c"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "e7eb0673c46a9c1543ac430df61ce3a8e73c573c"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "20de9450e5b6a2044a45d7dfb11caeee6f861481"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "3eb2f91fc77e473c57a99c467c4bb59458c641bf"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "0ee63a444f756688bd3b1443ba07f0ea3a008c97"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-ordinary-ris-cec-official-code-534/evidence.json",
+      "blob": "f862f6daff537f7de85ac900e1db7ebf60d11269"
+    }
+  ],
+  "originalReplay": {
+    "at": "2027-01-01T09:35:05.778Z",
+    "archiveSha256": [
+      "6904c8c885e6c17f75110a76938fc308e1e74483e11487cf82ecce1026eba0eb",
+      "9abb6253e29a6173322e228336f19eaeb8d4b6b67a6f27b680929a1df63b5c21",
+      "ab16cb559561eed4a0a47c38b03d5e9ab1d3d0b04e53fbd0e64d49d684a8bd93",
+      "a09bf83a1fc062018f2d4663c069f60a8341dbf837779323d7a78ccf80c73332"
+    ],
+    "sourceFileCount": 370,
+    "stationCount": 344,
+    "originalVoteCells": 1074,
+    "originalZeroVoteCells": 1,
+    "upperCandidateComparisons": 35,
+    "valid": 163531,
+    "turnoutArtifactSha256": "4aa0a44dacbff40e0d3516c7b1b2b22f540da1e397625aedae3250df81d53c22",
+    "replay": "Actual original verify.py PASS on exact c23 history-2026.json and frozen #722 turnout CSV; original vote cells and proof manifests/reports compared by original script."
+  },
+  "actualFormal": {
+    "publicRawSha256": "17ab49384d04ec9ed05d0148b9a797bbe5fee724351295c3ccfd916638820459",
+    "singleVillages": 178,
+    "existingFormalVoteCells": 507,
+    "existingStationPointers": 344,
+    "actualCounts": "All exact current candidate-ID sums vs original station vote rows on 344 unique stations, provenance sourceId exact. Four stat sums per unit separately verified with frozen #722 but no #722 statistics attributed to this scoped receipt.",
+    "otherSourceAlreadyPublished": {
+      "villageCodes": 178,
+      "source": "2026-hualien-ordinary-ris-cec-official-code-534/evidence.json",
+      "remainingCodeGaps": 0,
+      "notAttributed": true
+    }
+  },
+  "actualBrowser": {
+    "at": "2027-01-01T09:35:05.778Z",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027年1月1日 16:42（北京时间， GMT + 8）",
+    "scope": "2026 township-chief Hualien village layer",
+    "map": "178/178 reference matches, 178 single villages, 507 candidate table rows, historical legal boundaries and cross-year identity pending",
+    "sample": "花莲市民德里",
+    "candidateNames": [
+      "魏嘉彦",
+      "戴于文",
+      "赖威任"
+    ],
+    "votes": [
+      547,
+      211,
+      137
+    ],
+    "turnout": "65.81%",
+    "validRate": "97.07%",
+    "originalSource": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+    "separateOfficialCurrentCode": "10015010009 separately linked to RIS proof, not original ballot source code"
+  },
+  "remaining": {
+    "taskKeys": [
+      "24c59c9a2d5d408788f22f42",
+      "d6f9bb884f3337629a267078",
+      "village:2026-township-regional:10015:10015010",
+      "village:2026-township-regional:10015:10015020",
+      "village:2026-township-regional:10015:10015030",
+      "village:2026-township-regional:10015:10015040",
+      "village:2026-township-regional:10015:10015050",
+      "village:2026-township-regional:10015:10015060",
+      "village:2026-township-regional:10015:10015070",
+      "village:2026-township-regional:10015:10015080",
+      "village:2026-township-regional:10015:10015090",
+      "village:2026-township-regional:10015:10015100",
+      "village:2026-township-regional:10015:10015110",
+      "village:2026-township-regional:10015:10015120",
+      "village:2026-township-regional:10015:10015130"
+    ],
+    "parents": 13,
+    "fieldsPerParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitFieldGaps": 0
+  },
+  "exclusions": [
+    "Only #724 original township-chief candidate vote evidence and current actual 178 villages/507 candidate cells/344 station links. #722 four voting statistics and #693 assignment evidence independent and not attributed; #723 county chief scope excluded; existing 178 separately published official codes not counted again. Same-election 泰昌里14邻 overlapping station assignment remains a scope review, no new boundary classification or allocation. No new data, maps, task reduction, closure or freeze."
+  ]
+}

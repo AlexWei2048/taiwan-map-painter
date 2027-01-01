@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "number": 812,
+  "head": "7e56c7acab4947fcd64845a7cc2e4e3a501b5af4",
+  "reviewId": "20270101-closed812-maolin-2026-chief-exact-name-existing-adoption",
+  "reviewedAtMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20270101-closed812-maolin-2026-chief-exact-name-existing-adoption-proof.json",
+  "taskKeys": [
+    "township:64000:64000360:001:name"
+  ],
+  "remaining": [
+    "254efe7caa163eac7bccd24b",
+    "b51b5213942c7a45ddce9c17",
+    "village:2026-township-mountain:64000:64000360",
+    "village:2026-township-mountain:64000:64000370",
+    "village:2026-township-mountain:64000:64000380"
+  ],
+  "retainedTaskKeys": [
+    "254efe7caa163eac7bccd24b",
+    "b51b5213942c7a45ddce9c17",
+    "village:2026-township-mountain:64000:64000360",
+    "village:2026-township-mountain:64000:64000370",
+    "village:2026-township-mountain:64000:64000380"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+    "netNew": 0,
+    "taskDelta": 0,
+    "existingNameCorrections": 1,
+    "existingDisplayProjectionFields": 2,
+    "existingFormalUnits": 0,
+    "existingFormalVoteCells": 0,
+    "existingFormalStatisticsFields": 0,
+    "existingReferenceUnits": 0,
+    "newFormalAdoption": 0,
+    "releasePending": true,
+    "prior805VillageAdoptionExcluded": true
+  },
+  "exclusions": [
+    "Only one already adopted candidate-display-name correction (two projection fields) from historical #812; preserve official source name and all numeric fields. Existing three mountain chief races and #805 15 units/39 votes/60 stats/15 references excluded. Not a new name edit or new data/map increment.",
+    "No whole #812 closure/merge claim; original workflow/reports evolved, original closed PR not merged. No new legal boundary, source/roster/independent verification or winner claim; retain five keys."
+  ]
+}

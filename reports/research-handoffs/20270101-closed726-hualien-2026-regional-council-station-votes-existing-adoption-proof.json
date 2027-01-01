@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "number": 726,
+  "head": "30acb7b0df33603ea386d6bce195711d563c2742",
+  "reviewId": "20270101-closed726-hualien-2026-regional-council-station-votes-existing-adoption",
+  "reviewedAtMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/726",
+  "originalGitHubState": {
+    "state": "closed",
+    "merged": true
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/2026-12-12-2026-hualien-regional-council-precinct-votes.md",
+      "blob": "6d5b95ed1aaffebfc059df7477786aabf09899d9",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/candidate-display-pairs.json",
+      "blob": "9305b983ab6a10a85da6685702063a22d06e4791",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-01.tar.gz",
+      "blob": "8b0350e958505a296cbaa0ef3423d2cd812e33e8",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-02.tar.gz",
+      "blob": "1bb21717e06063f7f5c5c00b90462cd7b10fee65",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-03.tar.gz",
+      "blob": "ec16a139965bb91be0da9bd91f941eed6b34fe5a",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-04.tar.gz",
+      "blob": "d54608c19d3d6935aa71fc7989f001e0d27302de",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/crosscheck.json",
+      "blob": "041988238fe8e1cd697742942abd0a98fd9f70b2",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/inputs.tsv",
+      "blob": "ca366ffc89d0f28af331d303fe4d6bb1b2617d6f",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/ledger-entry.json",
+      "blob": "e0f067e9131d3c90227f28487cdbbc5cdfcc45f5",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/source-manifest.json",
+      "blob": "01c1ad47048c6b4422d84cd25569e457c9eda5b4",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "bad4bcd126fd63efee821f0a7d85a578afecff20",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/verify.py",
+      "blob": "7fac31c2a47fac1bc35e84809b8bebb37160feb5",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/2026-12-12-2026-hualien-regional-council-precinct-votes.md",
+      "blob": "6d5b95ed1aaffebfc059df7477786aabf09899d9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/candidate-display-pairs.json",
+      "blob": "9305b983ab6a10a85da6685702063a22d06e4791"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-01.tar.gz",
+      "blob": "8b0350e958505a296cbaa0ef3423d2cd812e33e8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-02.tar.gz",
+      "blob": "1bb21717e06063f7f5c5c00b90462cd7b10fee65"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-03.tar.gz",
+      "blob": "ec16a139965bb91be0da9bd91f941eed6b34fe5a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/cec-source-04.tar.gz",
+      "blob": "d54608c19d3d6935aa71fc7989f001e0d27302de"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/crosscheck.json",
+      "blob": "041988238fe8e1cd697742942abd0a98fd9f70b2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/inputs.tsv",
+      "blob": "ca366ffc89d0f28af331d303fe4d6bb1b2617d6f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/ledger-entry.json",
+      "blob": "e0f067e9131d3c90227f28487cdbbc5cdfcc45f5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/source-manifest.json",
+      "blob": "01c1ad47048c6b4422d84cd25569e457c9eda5b4"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "bad4bcd126fd63efee821f0a7d85a578afecff20"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes/verify.py",
+      "blob": "7fac31c2a47fac1bc35e84809b8bebb37160feb5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "93c8859224851c1adc1e30fb3158692f9d0b54a8"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-council-regional/10015.json",
+      "blob": "976f442708bedd7fdb64198233f49750481d5d9e"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "eae87027bf7e8d954c4736fb4a46e833e77f5e44"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "7297946df310b260889abd971929489e1d0afb8c"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "e7eb0673c46a9c1543ac430df61ce3a8e73c573c"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "20de9450e5b6a2044a45d7dfb11caeee6f861481"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "3eb2f91fc77e473c57a99c467c4bb59458c641bf"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "0ee63a444f756688bd3b1443ba07f0ea3a008c97"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-ordinary-ris-cec-official-code-534/evidence.json",
+      "blob": "f862f6daff537f7de85ac900e1db7ebf60d11269"
+    }
+  ],
+  "originalReplay": {
+    "at": "2027-01-01T09:35:05.778Z",
+    "archiveSha256": [
+      "903ec2aff88eeeaf8d1fd52b2adfc076e29bb91c91ab73b76472956be880f276",
+      "d6c47ec8f0546ffec3db23bf0a2d4e5d8178751bd6ddd68cdf13cffec12cec93",
+      "a2c40d28849a787d23f5a2b9b116f7c4cb8ade6fc53ebd3cc28ee33a6185d177",
+      "911c0f21e317ddd2fd4879df02bc01ea1d76d6a80687b5d19eee431bfa6fd812"
+    ],
+    "sourceFileCount": 374,
+    "stationCount": 344,
+    "originalVoteCells": 3808,
+    "originalZeroVoteCells": 170,
+    "upperCandidateComparisons": 159,
+    "valid": 117634,
+    "turnoutArtifactSha256": "4aa0a44dacbff40e0d3516c7b1b2b22f540da1e397625aedae3250df81d53c22",
+    "replay": "Actual original verify.py PASS on exact c23 history-2026.json and frozen #722 turnout CSV; original vote cells and proof manifests/reports compared by original script."
+  },
+  "actualFormal": {
+    "publicRawSha256": "817ae51403747cf7e69d644c9bdd8c13128267f394c9058a0a8bccdd0c9bdd9a",
+    "singleVillages": 178,
+    "existingFormalVoteCells": 1915,
+    "existingStationPointers": 344,
+    "actualCounts": "All exact current candidate-ID sums vs original station vote rows on 344 unique stations, provenance sourceId exact. Four stat sums per unit separately verified with frozen #722 but no #722 statistics attributed to this scoped receipt.",
+    "otherSourceAlreadyPublished": {
+      "villageCodes": 178,
+      "source": "2026-hualien-ordinary-ris-cec-official-code-534/evidence.json",
+      "remainingCodeGaps": 0,
+      "notAttributed": true
+    }
+  },
+  "actualBrowser": {
+    "at": "2027-01-01T09:35:05.778Z",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "footer": "2027年1月1日 16:42（北京时间， GMT + 8）",
+    "scope": "2026 regional-council Hualien village layer",
+    "map": "178/178 reference matches, 178 single villages, 1915 candidate table rows, historical legal boundaries and cross-year identity pending",
+    "sample": "花莲市民德里",
+    "candidateNames": [
+      "黄达祥",
+      "蔡翼阳",
+      "田珍绮",
+      "林宗昆",
+      "胡仁顺",
+      "谢国荣",
+      "韩林梅",
+      "庄依婕",
+      "江跃辰",
+      "徐子芳",
+      "许愿神",
+      "傅国渊",
+      "谢豪杰",
+      "陈财能",
+      "洪士闵"
+    ],
+    "votes": [
+      101,
+      101,
+      96,
+      94,
+      82,
+      60,
+      57,
+      56,
+      48,
+      44,
+      28,
+      26,
+      19,
+      12,
+      5
+    ],
+    "turnout": "67.22%",
+    "validRate": "96.96%",
+    "originalSource": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+    "separateOfficialCurrentCode": "10015010009 separately linked to RIS proof, not original ballot source code"
+  },
+  "remaining": {
+    "taskKeys": [
+      "dc0c30fe04536f377d058c94",
+      "dfb1158ba131fdf790698458",
+      "village:2026-council-regional:10015:10015010",
+      "village:2026-council-regional:10015:10015020",
+      "village:2026-council-regional:10015:10015030",
+      "village:2026-council-regional:10015:10015040",
+      "village:2026-council-regional:10015:10015050",
+      "village:2026-council-regional:10015:10015060",
+      "village:2026-council-regional:10015:10015070",
+      "village:2026-council-regional:10015:10015080",
+      "village:2026-council-regional:10015:10015090",
+      "village:2026-council-regional:10015:10015100",
+      "village:2026-council-regional:10015:10015110",
+      "village:2026-council-regional:10015:10015120",
+      "village:2026-council-regional:10015:10015130"
+    ],
+    "parents": 13,
+    "fieldsPerParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitFieldGaps": 0
+  },
+  "exclusions": [
+    "Only #726 original regional-council candidate vote evidence and current actual 178 villages/1915 candidate cells/344 station links. #722 four voting statistics and #693 assignment evidence independent and not attributed; #723 county chief scope excluded; existing 178 separately published official codes not counted again. Same-election 泰昌里14邻 overlapping station assignment remains a scope review, no new boundary classification or allocation. No new data, maps, task reduction, closure or freeze."
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "number": 812,
+  "head": "7e56c7acab4947fcd64845a7cc2e4e3a501b5af4",
+  "reviewedAtMain": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "reviewId": "20270101-closed812-maolin-2026-chief-exact-name-existing-adoption",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/812",
+  "originalGitHubState": "closed_not_merged",
+  "originalAllChangedFileInventory": [
+    {
+      "path": ".github/workflows/20261213-kaohsiung-district-executives-intake.yml",
+      "originalBlob": "4145bcc7cd201ca3dea9c1d3a36c6c03e85e11ae",
+      "currentBlob": null,
+      "changedStatus": "added"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "originalBlob": "e96e9512dab222ce7efba799c2c49b333aee635b",
+      "currentBlob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/64000.json",
+      "originalBlob": "f361bc4374561803429b420935fa53c06beb76ec",
+      "currentBlob": "f361bc4374561803429b420935fa53c06beb76ec",
+      "changedStatus": "added"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "originalBlob": "f7cb933ceee5405e83c4e0fa4c95c193276ec242",
+      "currentBlob": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "reports/research-handoffs/2026-kaohsiung-indigenous-district-executive-village-returns.md",
+      "originalBlob": "3170fd03df063e50477f8f7db0acf2faa4a11284",
+      "currentBlob": "3170fd03df063e50477f8f7db0acf2faa4a11284",
+      "changedStatus": "added"
+    },
+    {
+      "path": "reports/research-handoffs/20261213-kaohsiung-district-executives-intake.json",
+      "originalBlob": "7d7f7fd4d3a371168d8c8858edfd4f56aafe9e86",
+      "currentBlob": "7d7f7fd4d3a371168d8c8858edfd4f56aafe9e86",
+      "changedStatus": "added"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "originalBlob": "6e9123d7818d37471a136b823e6a73c9017fa8e1",
+      "currentBlob": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "reports/village-completeness.json",
+      "originalBlob": "1a23069c0e76d686d2d2c732de7f7358ab55339b",
+      "currentBlob": "ddd70b68e3b083e1a28bf8eae6b3ba14abd2a45c",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "reports/village-completeness.md",
+      "originalBlob": "e729f444fc323399728231605b5240dbb1d53c98",
+      "currentBlob": "56315fbd888318b358c418565d2bbfb5fd234fb9",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "reports/village-evaluation.json",
+      "originalBlob": "eca82a19ff2ef934dcbc522096bcb9dfb438dc59",
+      "currentBlob": "74645a88419ab2ad8a4531367e46aafffe7d8b73",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/metrics.json",
+      "originalBlob": "2fa921824f750e6d48447b8e2df2dec231ff3dcb",
+      "currentBlob": "2fa921824f750e6d48447b8e2df2dec231ff3dcb",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/official-page-index.json",
+      "originalBlob": "ceb0ce63cc4ca0fdfccbf9ebf31bdfe7fffd6525",
+      "currentBlob": "ceb0ce63cc4ca0fdfccbf9ebf31bdfe7fffd6525",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/operations.pdf",
+      "originalBlob": "dd9d4e3eb0f3d5b30396f70a7eaa6a5793fd9093",
+      "currentBlob": "dd9d4e3eb0f3d5b30396f70a7eaa6a5793fd9093",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/precinct-pages-and-village-csv.tar.gz",
+      "originalBlob": "d9ed4cae444a1dbdb86eea6a56fe5b1b2ee0360a",
+      "currentBlob": "d9ed4cae444a1dbdb86eea6a56fe5b1b2ee0360a",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/research-record.json",
+      "originalBlob": "eadb350200f81d38bcc4c19ec0e59e5137e4ef88",
+      "currentBlob": "eadb350200f81d38bcc4c19ec0e59e5137e4ef88",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/sources.json",
+      "originalBlob": "1cbff2e7f7073d337233f840c360958514dd7383",
+      "currentBlob": "1cbff2e7f7073d337233f840c360958514dd7383",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/station-returns.json",
+      "originalBlob": "0df6995dbe93192bd18cc8ae1c49a41793b24c0c",
+      "currentBlob": "0df6995dbe93192bd18cc8ae1c49a41793b24c0c",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/verify.py",
+      "originalBlob": "f9e0bdae69989266e866e1df340ea2b142204bf5",
+      "currentBlob": "f9e0bdae69989266e866e1df340ea2b142204bf5",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/village-returns.json",
+      "originalBlob": "ed6830c72602dd6d247035e65d5c1b9a167c6fec",
+      "currentBlob": "ed6830c72602dd6d247035e65d5c1b9a167c6fec",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz",
+      "originalBlob": "b4fe8b9cfdfa81f76f6a78c5209311b663bc16f2",
+      "currentBlob": "b4fe8b9cfdfa81f76f6a78c5209311b663bc16f2",
+      "changedStatus": "added"
+    },
+    {
+      "path": "sources/villages/research-ledger.json",
+      "originalBlob": "624dc7318a03be1295ea0cc0f4fe24b331099180",
+      "currentBlob": "9c5eb7fcd5ebe7824b76777485282a2c2721becd",
+      "changedStatus": "modified"
+    },
+    {
+      "path": "tests/village-browser.mjs",
+      "originalBlob": "06516b0d5013a4dd3141d60bec8a7b4d10c5c0cf",
+      "currentBlob": "01ca2252ea0b41fb438fb8f4145634d909d2ce6e",
+      "changedStatus": "modified"
+    }
+  ],
+  "originalFilePins": {
+    "reports/research-handoffs/20261213-kaohsiung-district-executives-intake.json": "7d7f7fd4d3a371168d8c8858edfd4f56aafe9e86",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/official-page-index.json": "ceb0ce63cc4ca0fdfccbf9ebf31bdfe7fffd6525",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/precinct-pages-and-village-csv.tar.gz": "d9ed4cae444a1dbdb86eea6a56fe5b1b2ee0360a",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/sources.json": "1cbff2e7f7073d337233f840c360958514dd7383",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/station-returns.json": "0df6995dbe93192bd18cc8ae1c49a41793b24c0c"
+  },
+  "formalAndRuntimePins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/village-elections/2026-township-mountain/64000.json": "b18d8e637f3a2778458652d29844638951dfdb90",
+    "assets/village-elections/manifest.json": "74fef367bae21b22411bb82190ddd207bc8ab2d4",
+    "history-loader.js": "65286a4c11773d7dced6ccc78345314eab582138",
+    "history-village-core.js": "fd09c7b5a2098d169d6116295a396fbf6d891c3d",
+    "history-villages.js": "feaac034fd16272046b9bf87bed154228ed8ac05",
+    "history-coverage.js": "8aee8110c7de703185da53f5f64a4d6dbf8b79e9",
+    "reports/backfill-task-library.json": "7647408fa13924b5e43c99b43c63f0c35861aca5",
+    "reports/village-backfill-queue.json": "b3ec0178d498c1d6969a146d0bb2b4aaa00f54ba",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/candidate-results.xlsx": "6bf24566ac1ad38b60996e6b885531926199e319",
+    "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/evidence.json": "573162cc8ac9c506bf48ab64915922a44ed88d8c",
+    "reports/research-handoffs/20261231-closed805-kaohsiung-indigenous-2026-mountain-chief-village-actual-adoption-proof.json": "46932aa179080156335cd012f2ecacda75e7f2fe"
+  },
+  "originalReplay": {
+    "exactCandidateId": "township:64000:64000360:001",
+    "originalNameBefore": "骆章志",
+    "correctedName": "骆韦志",
+    "officialName": "駱韋志",
+    "originalBaseHead": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+    "originalBaseHistoryBlob": "41a1862c7bcd774158bd24ade32323c495e967a2",
+    "originalIntakeHistoryBlob": "e96e9512dab222ce7efba799c2c49b333aee635b",
+    "exactTwoDisplayFields": [
+      "candidacies[candidate_id].candidate_name",
+      "rows[candidateId].name"
+    ],
+    "reverseOnlyTwoChangedDisplayFieldsMakesWholePriorJSONDeepEqual": true,
+    "sourceOriginalNameAlreadyCorrect": true,
+    "sourceVoteFieldsNoChange": 1272,
+    "freshOfficialTD36": {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html",
+      "bytes": 3197,
+      "sha256": "e405d08e3fff120caa79365be1300abfd0990b7679e9de1e73d40da82f93b6bf",
+      "exactArchiveMember": "raw/TD_64000003600000000.html",
+      "exactFreshMatchesArchived": true,
+      "parsed": [
+        "◎",
+        "1",
+        "駱韋志",
+        "男",
+        "1,272",
+        "100.00",
+        "無黨籍及未經政黨推薦"
+      ]
+    },
+    "freshOfficialRegistration": {
+      "url": "https://web.cec.gov.tw/api/file/1278f66e-1d15-4ecf-aeeb-9ea5cba61f00.pdf",
+      "bytes": 60298,
+      "sha256": "4fc59f8d50a7c1ebe7e3e7e477a5ebce6fc01c3f9718aa604db4b7d036a910a4",
+      "page": 1,
+      "publicationDate": "115/09/07",
+      "parsed": [
+        "高雄市茂林區",
+        "115/09/03",
+        "駱韋志",
+        "無"
+      ]
+    },
+    "frozenOfficialWorkbook": {
+      "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-chief-original/candidate-results.xlsx",
+      "blob": "6bf24566ac1ad38b60996e6b885531926199e319",
+      "bytes": 19437,
+      "sha256": "67418ad39e148137bdc0a8b1f3ca16e0304703256e50d8ab91a81219e5da48c7",
+      "worksheetRow": 2,
+      "parsed": [
+        "茂林區",
+        "駱韋志",
+        1,
+        "男",
+        "1964",
+        "無黨籍及未經政黨推薦",
+        "1,272",
+        "100.00%",
+        "*",
+        "是"
+      ]
+    },
+    "scopeNameCorrectionOnly": true,
+    "distinctPrior805Scope": "15 village units/39 votes/60 statistics/map references already verified and excluded; prior source verification evidence is not this historical patch inverse."
+  },
+  "actualFormal": {
+    "actualPublishedHistory": {
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+      "bytes": 6125170,
+      "sha256": "ad8016dc4824eeefac94061d94d36f014b1c15b39cf841cef81615184a2029dc",
+      "actualLiveBytesExact": true
+    },
+    "actualMountainShard": {
+      "blob": "b18d8e637f3a2778458652d29844638951dfdb90",
+      "bytes": 18594,
+      "actualLiveBytesExact": true,
+      "candidateName": "骆韦志",
+      "candidateNameOfficial": "駱韋志"
+    },
+    "actualOneCandidacyOneTownRowExact": true,
+    "actualPreservedBallot": 1,
+    "actualPreservedVotes": 1272,
+    "actualPreservedOfficialName": "駱韋志",
+    "actualDisplayName": "骆韦志",
+    "correctionAlreadyAdopted": true,
+    "noNewWinnerGenderOrVoteClaim": true
+  },
+  "actualBrowser": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/",
+    "checkedOn": "2027-01-01T07:16:06.584Z",
+    "footer": "2027年1月1日 14:19（北京时间， GMT + 8）",
+    "villageThreeVisibleRows": [
+      "骆韦志 575",
+      "骆韦志 299",
+      "骆韦志 398"
+    ],
+    "districtDialogTitle": "高雄市 · 茂林区 · 2026年 乡镇市区长选举结果",
+    "actualVisibleRow": "1 骆韦志 男 现任 无党籍 1,272 100.00% 当选",
+    "oldErroneousNameNotVisible": true,
+    "applicationErrors": 0
+  },
+  "remaining": {
+    "taskKeys": [
+      "254efe7caa163eac7bccd24b",
+      "b51b5213942c7a45ddce9c17",
+      "village:2026-township-mountain:64000:64000360",
+      "village:2026-township-mountain:64000:64000370",
+      "village:2026-township-mountain:64000:64000380"
+    ],
+    "parentFields": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitCodeGaps": 0,
+    "prior805AllFiveKeysStillPending": true
+  },
+  "exclusions": [
+    "Only one already adopted candidate-display-name correction (two projection fields) from historical #812; preserve official source name and all numeric fields. Existing three mountain chief races and #805 15 units/39 votes/60 stats/15 references excluded. Not a new name edit or new data/map increment.",
+    "No whole #812 closure/merge claim; original workflow/reports evolved, original closed PR not merged. No new legal boundary, source/roster/independent verification or winner claim; retain five keys."
+  ]
+}
