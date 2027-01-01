@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270101-kaohsiung219-reference-two-council-source-after-1472-same-day-indigenous-inverse-replay",
-  "release": "release/20270101-kaohsiung219-reference-two-council-source-after-1472",
-  "base": "e43c6a259a64cfd8c81a253f6703ccc713000b48",
+  "reviewRevision": "20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473",
+  "release": "release/20270101-newtaipei-tainan2910-code-kaohsiung142-reference-nantou-source-after-1473",
+  "base": "74966aad4c24db009a90692112be424f7e81eb2f",
   "acceptedCandidates": [
-    "03c83aad38eec2c7721649236673dbe51cdef18b",
-    "abe1791812de96528cb579a3c43c2c3752cd768b",
-    "c74dca48a774a46df68f2e5137f2a44402f637cb"
+    "a49112dc9537de5033c96ef0686563801a4b3c30",
+    "f03738e36c34a90fcb34acd005adf513fa701782",
+    "d7ff418c31e0575b0930bd8f53f2ca49f58f8c8a"
   ],
   "remaining": [
-    "2022台东、花莲县议员仅清除两项source_verification（569a057b47996bd59d32c7cc，8f9ef8c1765655f9767eb1e8），原票、候选与四统计保持。",
-    "2005旧高雄县219历史参考关联：县长/区域议员凤山各74，乡镇长大寮24、冈山29、旗山18；仅reference_geometry_match，不认定当届法律边界，原票、其它地图、合并组及全部未核实保留。",
-    "统一生成并精确核对四库、保留既有验收回执与原始证据，完成保护CI、部署及独立线上验收后方计上线。",
-    "原2005平地／山地议员同日来源严格回放：三种regional原文件逐级逆剥新参考marker，原hash、原票与统计复核；不放宽catalog或删除场次，重跑标准生成。"
+    "2026新北市市长与区域议员各1035官方村里代码，4+4待核保留；台南市平地417、山地423官方村里代码，8待核保留；合计2910字段、128父项，原始票/统计/既有地图/合并组不动。",
+    "2005旧高雄县县长与区域议员各71严格参考关联，原340→411各票种，原21定位→3，36定位升级、106新渲染；保持旧74的原始严格链及原民议员旧地图，不称当届法律边界。",
+    "2022南投县议员唯一source_verification=e177e9fc9e8a8c2d2cfc0dd9，原票、四统计、其他字段保持。",
+    "生成后逐键核四库及既有台账，另加入已独立线上验收的#792与#793狭义回执（不重复计票、地图、缺口或整PR结案），仅合规正式保护、Pages及线上冷访后计上线。"
   ]
 }
