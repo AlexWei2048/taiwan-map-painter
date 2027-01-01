@@ -14,9 +14,9 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
- for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',174,348,15,171,168,6],['mountain',181,785,10,162,176,5]]){
+ for(const [ballot,units,cells,archiveOnly,linked,singles,whole] of [['plains',177,354,15,171,168,9],['mountain',186,806,7,165,179,7]]){
   const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
-  if(ballot==='mountain'){assert.equal(h.archivedAdditionalWholeGroupsPromoted,1);assert.equal(h.archivedAdditionalWholeGroupSource,'assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json');}
+  if(ballot==='mountain'){assert.equal(h.archivedAdditionalWholeGroupsPromoted,1);assert.equal(h.archivedAdditionalWholeGroupSource,'assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json');assert.equal(h.archivedStandaloneRowsPromoted,10);assert.equal(h.archivedAdditionalStandaloneRowsPromoted,3);assert.equal(h.archivedAdditionalStandaloneRowsSource,'reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json');}
   assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.combinedReferences,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',linked,archiveOnly,singles,whole,0]);
  }
  for(const [b,units,cells,matches,whole,left,archiveLinked] of [['plains',222,222,218,4,9,193],['mountain',209,418,199,10,14,194]]){
@@ -72,5 +72,18 @@ test('Six new Hsinchu witnesses match only exact #946 archive keys and preserve 
    assert.throws(()=>exact(read,u,'10004:'+b,[v,v],false));assert.throws(()=>exact(read,u,'10004:'+b,[v],true));
   }
   assert.equal(checks,b==='plains'?4:2);
+ }
+});
+
+test('Three #777 mountain archival witnesses preserve exact positive stations and true-zero controls',()=>{
+ const exact=require('../scripts/council-reporting-multicontest-audit.cjs').assertHsinchu777Archive,proof=read('reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json');
+ const a=read('assets/village-precincts/2026-council-reporting-10004-mountain.json'),s=read('assets/village-elections/2026-council-mountain/10004.json');
+ const controls=read('sources/villages/2026-council-reporting-control-919-920.json'),raw=new Map(controls.contests.filter(c=>c.contestId==='council:10004:13').flatMap(c=>c.rows.map(r=>[c.contestId+':'+r.station,r])));
+ const pins=[['4c6866d926d5b7a0f4b09b7c','東平里',['0012','0013']],['71a09e1257030b31fd371193','南山里',[]],['81144660aeb8d4d1945d33af','西安里',['0264']]];
+ for(const [key,name,zeros] of pins){const u=a.units.find(x=>x.reportingKey===key),q=proof.rows.find(x=>x.unit.nameOfficial===name),v=s.units.find(x=>x.id===q.unit.id);assert.ok(u&&v);assert.deepEqual(q.zeroOutside.map(x=>x.station),zeros);assert.equal(exact(read,u,'10004:mountain',[v],false,raw),key);
+  for(const mut of [x=>x.sourceCode='fabricated',x=>x.stationIds.push('0000'),x=>x.votes[0][1]++,x=>x.statistics.registered_voters++,x=>x.nameOfficial='wrong']){const m=structuredClone(v);mut(m);assert.throws(()=>exact(read,u,'10004:mountain',[m],false,raw));}
+  for(const mut of [x=>x.reportingKey='unproved',x=>x.stationEvidence.pop(),x=>x.statisticsAfter.valid_votes++,x=>x.originalMembers.push('虚构村')]){const m=structuredClone(u);mut(m);assert.throws(()=>exact(read,m,'10004:mountain',[v],false,raw));}
+  assert.throws(()=>exact(read,u,'10004:mountain',[v,v],false,raw));assert.throws(()=>exact(read,u,'10004:mountain',[v],true,raw));
+  for(const z of zeros){const wrong=new Map(raw),r=structuredClone(wrong.get(u.contestId+':'+z));r.statistics.registered_voters++;wrong.set(u.contestId+':'+z,r);assert.throws(()=>exact(read,u,'10004:mountain',[v],false,wrong));}
  }
 });

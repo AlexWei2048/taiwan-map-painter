@@ -3,7 +3,7 @@ const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('no
 const C=require('../history-village-core.js'),{check}=require('../scripts/council-reporting-hcyl-whole-groups.cjs');
 const read=file=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',file)));
 for(const [co,b,singles,groups] of [['10004','plains',168,6],['10004','mountain',176,5],['10002','plains',218,4],['10002','mountain',199,10]])test('original whole groups '+co+' '+b,()=>{
- const s=read('assets/village-elections/2026-council-'+b+'/'+co+'.json'),h=read('assets/history-2026.json');
+ const live=read('assets/village-elections/2026-council-'+b+'/'+co+'.json'),h=read('assets/history-2026.json'),s=require('../scripts/council-reporting-hsinchu-776-three-whole-groups.cjs').prior776(require('../scripts/council-reporting-hsinchu-777-five-scope.cjs').prior777(live));if(co==='10004'&&b==='plains')A.deepEqual(check(read,live,h).new776.map(u=>u.id),live.units.slice(-3).map(u=>u.id));if(co==='10004'&&b==='mountain')A.deepEqual(check(read,live,h).new777.map(u=>u.id),live.units.slice(-5).map(u=>u.id));
  const g=read('assets/village-geography.json'),m=read('assets/village-history/2026-11-26-council-canonical/'+co+'.json');
  A.deepEqual(C.validate(s),[]);const audited=check(read,s,h);A.equal(audited.groups.length,groups);
  const newCount=co==='10004'?(b==='plains'?4:2):0,oldCount=co==='10004'?(b==='plains'?3:2):groups;

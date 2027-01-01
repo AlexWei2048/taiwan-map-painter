@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "8dfbfb817fc65bd17b66165e166448d7b5078418",
+  "revision": "1c22e0b63253279ea6e5641b56cfdf3c680242fd",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4723,
+  "taskCount": 4720,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3392,
+    "P3": 3389,
     "P4": 341
   },
   "byYear": {
@@ -36,13 +36,13 @@
     "2014": 158,
     "2016": 91,
     "2018": 152,
-    "2020": 83,
+    "2020": 80,
     "2022": 132,
     "2024": 67,
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1097,
+    "legislative": 1094,
     "provincial-council": 252,
     "council": 1283,
     "township": 789,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3808,
+    "unverified": 3805,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -102360,30 +102360,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "359795e997e4394c5c87b8b4",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "36ecaea73b88d5c826622ce8",
       "year": 2020,
       "office": "legislative",
@@ -102658,30 +102634,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "590a6eb7d70b061774f248fd",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -103426,30 +103378,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f275904a3f5817096d6cfe31",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

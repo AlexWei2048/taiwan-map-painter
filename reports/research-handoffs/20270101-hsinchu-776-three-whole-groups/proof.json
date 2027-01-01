@@ -1,0 +1,1567 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "e75d1dbb489eb2718a061842e695493a17052bff",
+  "sourcePR": 776,
+  "sourceHead": "9e576ccfbe8be2dba47521c1c64306b90757c9f0",
+  "scope": "Three complete original TaiwanVotes whole reporting groups corroborated by CEC archived worksheet, signed station notice and current dedicated ballot scope; no vote allocation, no legal boundary.",
+  "sources": {
+    "assets/village-elections/2026-council-plains/10004.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/village-elections/2026-council-plains/10004.json",
+      "sha256": "634e954d1d471a90fb581aaa056ffe35d49fca65f3985ef62774d2744f6e6bf6",
+      "bytes": 265036,
+      "gitBlob": "24264ffe9e17ad3684263c8ad929c392c0e92985"
+    },
+    "assets/village-precincts/2026-council-plains-10004.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/village-precincts/2026-council-plains-10004.json",
+      "sha256": "e24b24d0461efe1cdb570247276699547aebbb312c068f566dbb0b49dfa20e07",
+      "bytes": 243330,
+      "gitBlob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+    },
+    "sources/history-expansion/research/2026-hsinchu-county-council-original/official-precinct-workbook-10004.xls.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/sources/history-expansion/research/2026-hsinchu-county-council-original/official-precinct-workbook-10004.xls.gz",
+      "sha256": "0060d691b7c225630619903622a1be489e229cf65b7a9cc2f8198d1de0c712e1",
+      "bytes": 106823,
+      "gitBlob": "c6fe730f174feeeeb1c2ba4f6e4db607ea7b38d1"
+    },
+    "sources/history-expansion/research/2026-hsinchu-county-plains-council-village-returns/taiwanvotes-original-village-units.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/9e576ccfbe8be2dba47521c1c64306b90757c9f0/sources/history-expansion/research/2026-hsinchu-county-plains-council-village-returns/taiwanvotes-original-village-units.json.gz",
+      "sha256": "eae2b821c2d5d7e249fe85939e3844c91cfe98b425cfc98b090d104971f2da87",
+      "bytes": 6788,
+      "gitBlob": "bb439556683d3655fdafc2e45042377ad0eb42cc"
+    },
+    "scope": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10004/0310004.json",
+      "sha256": "cd16f53a4ab7d7a624fa51c65589bcf5e40cc4dad283f120616d94d244fc6045",
+      "bytes": 45538,
+      "gitBlob": "b2ae5b4cc5e13b337daecd69289a87f547f37489"
+    },
+    "directory": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10004_deptLi.json",
+      "sha256": "b713c2cba08183ebe9dc9a6e27a1a2a72ea5175eb91781d2380de3e6ea9fea0a",
+      "bytes": 7995,
+      "gitBlob": "bfe3ef6bfd07991b7dcf7602da5786ff6dfe4a12"
+    },
+    "notice": {
+      "url": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+      "sha256": "82fb7f280c961b829e25e199c0c65ce95db3faced2928a3113b4f4ebe63fcfdf",
+      "bytes": 790782,
+      "gitBlob": "8c7a7d8d584e53b5a39716c5a08eee3eb5a66092"
+    },
+    "amendment": {
+      "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+      "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+      "bytes": 83858,
+      "gitBlob": "25696cf2fc105396169a87633ac0e08620b8870d"
+    },
+    "assets/map-villages-current.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current.json",
+      "sha256": "f653ff0d8f3fef827850a19106132f052c987e2db5a1ae86ffe5a68d5e1c744b",
+      "bytes": 32853,
+      "gitBlob": "7bc8a743db3b01fc0a75bac83d6633a3238b8186"
+    },
+    "assets/map-villages-current-1.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-1.json",
+      "sha256": "d922ab8e54b6354f05b312ef60a10994777ab909d84c92c4fe3e98105c38c377",
+      "bytes": 1825308,
+      "gitBlob": "085057159172a52deaf5da7cda71a16e8c3897b4"
+    },
+    "assets/map-villages-current-2.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-2.json",
+      "sha256": "a4dcfb4f902d28c75d84026a07b53e77735e7f284f31e68ce7aa995a57c6cda4",
+      "bytes": 1465649,
+      "gitBlob": "b7c050bde7d5cefad8fd2c5ed70f594d4c4eb381"
+    },
+    "assets/map-villages-current-3.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-3.json",
+      "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+      "bytes": 1545158,
+      "gitBlob": "0cc00af71070b24f7cf7a40d56f46e81c2c7005a"
+    },
+    "assets/map-villages-current-4.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-4.json",
+      "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+      "bytes": 1430906,
+      "gitBlob": "83dd55e1784d1bc3206dd314ddd06ccddff309ae"
+    },
+    "assets/map-villages-current-5.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/e75d1dbb489eb2718a061842e695493a17052bff/assets/map-villages-current-5.json",
+      "sha256": "9d59e5376529562816e882dbb4b84304039d12d74ac371f06effcf9655209801",
+      "bytes": 1754593,
+      "gitBlob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e"
+    }
+  },
+  "workbookSHA256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+  "workbookBytes": 404480,
+  "coreBlob": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+  "rows": [
+    {
+      "unit": {
+        "id": "2026-11-28:council:10004:12:竹東鎮:東華里、中山里",
+        "county": "新竹县",
+        "countyOfficial": "新竹縣",
+        "countyCode": "10004",
+        "town": "竹东镇",
+        "townOfficial": "竹東鎮",
+        "townCode": "10004020",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "东华里、中山里",
+        "nameOfficial": "東華里、中山里",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "020",
+        "districtCode": "12",
+        "contestId": "council:10004:12",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 10,
+          "ballots_cast": 5,
+          "valid_votes": 4,
+          "invalid_votes": 1
+        },
+        "votes": [
+          [
+            "council:10004:12:002",
+            2
+          ],
+          [
+            "council:10004:12:001",
+            2
+          ]
+        ],
+        "stationIds": [
+          "0169",
+          "0170"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0169",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              177,
+              178
+            ],
+            "officialNoticePage": 16
+          },
+          {
+            "id": "0170",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              179
+            ],
+            "officialNoticePage": 16
+          }
+        ],
+        "sourceRows": [
+          177,
+          178,
+          179
+        ],
+        "printedVillageLabels": [
+          "東華里",
+          "中山里"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-hsinchu-776-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "townCode": "020",
+        "town": "竹東鎮",
+        "originalLabel": "東華里、中山里",
+        "villages": [
+          "中山里",
+          "東華里"
+        ],
+        "referenceMapIds": [
+          "10004020020",
+          "10004020008"
+        ],
+        "votes": [
+          {
+            "candidateId": "council:10004:12:002",
+            "number": "1",
+            "votes": 2,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "竹東鎮",
+              "村里": "東華里、中山里",
+              "選區": "新竹縣第12選舉區",
+              "號次": "1",
+              "候選人": "法隆伊佑",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "2",
+              "當選註記": ""
+            }
+          },
+          {
+            "candidateId": "council:10004:12:001",
+            "number": "2",
+            "votes": 2,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "竹東鎮",
+              "村里": "東華里、中山里",
+              "選區": "新竹縣第12選舉區",
+              "號次": "2",
+              "候選人": "林秉君 kaying．kuying．kalang",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "2",
+              "當選註記": "*"
+            }
+          }
+        ],
+        "statistics": null,
+        "precinctComparison": "not_equal_to_partial_subtotal_not_a_source_conflict"
+      },
+      "officialScope": {
+        "東華里": [
+          {
+            "station": "0172",
+            "scopeOriginal": "東華里（不含平地原住民議員）",
+            "neighborOriginal": "東華里（不含平地原住民議員）"
+          },
+          {
+            "station": "0169",
+            "scopeOriginal": "<span style=\"color:#E8710A\">東華里平地原住民議員異動至本所</span>",
+            "neighborOriginal": "<span style=\"color:#E8710A\">東華里平地原住民議員異動至本所</span>"
+          }
+        ],
+        "中山里": [
+          {
+            "station": "0169",
+            "scopeOriginal": "中山里",
+            "neighborOriginal": "1-10"
+          },
+          {
+            "station": "0170",
+            "scopeOriginal": "中山里",
+            "neighborOriginal": "11-20"
+          }
+        ]
+      },
+      "allStations": [
+        {
+          "station": "0169",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 177,
+            "continuationRows": [
+              178
+            ]
+          },
+          "rawLabelLines": [
+            "東華里、",
+            "中山里"
+          ],
+          "stats": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "votes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 2
+          },
+          "noticePage": 16
+        },
+        {
+          "station": "0170",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 179,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "中山里"
+          ],
+          "stats": {
+            "valid_votes": 1,
+            "invalid_votes": 1,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "votes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 16
+        },
+        {
+          "station": "0172",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 181,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "東華里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 16
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0172",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 181,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "東華里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 16
+        }
+      ],
+      "referenceMembers": [
+        [
+          "10004020008",
+          "东华里",
+          "東華里"
+        ],
+        [
+          "10004020020",
+          "中山里",
+          "中山里"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10004020008",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004020008",
+            "county": "新竹县",
+            "name": "东华里",
+            "town": "竹东镇",
+            "townId": "10004020",
+            "scope": "竹东镇东华里",
+            "d": "M294.01,101.53L294.02,101.77L293.79,101.77L293.74,101.74L293.68,101.69L293.85,101.46L293.92,101.38L294.01,101.34L294.01,101.53Z",
+            "box": [
+              293.68,
+              101.34,
+              294.02,
+              101.77
+            ],
+            "center": [
+              293.89,
+              101.6
+            ],
+            "labelAnchor": [
+              293.88,
+              101.61
+            ]
+          }
+        },
+        {
+          "code": "10004020020",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004020020",
+            "county": "新竹县",
+            "name": "中山里",
+            "town": "竹东镇",
+            "townId": "10004020",
+            "scope": "竹东镇中山里",
+            "d": "M294.21,102.67L294.16,102.67L293.88,102.55L293.8,102.5L293.79,102.31L293.77,102.26L294.0,102.28L294.14,102.18L294.17,102.16L294.15,102.23L294.21,102.32L294.31,102.4L294.43,102.42L294.41,102.49L294.26,102.55L294.21,102.67Z",
+            "box": [
+              293.77,
+              102.16,
+              294.43,
+              102.67
+            ],
+            "center": [
+              294.07,
+              102.43
+            ],
+            "labelAnchor": [
+              294.08,
+              102.41
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "unit": {
+        "id": "2026-11-28:council:10004:12:竹東鎮:柯湖里、二重里",
+        "county": "新竹县",
+        "countyOfficial": "新竹縣",
+        "countyCode": "10004",
+        "town": "竹东镇",
+        "townOfficial": "竹東鎮",
+        "townCode": "10004020",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "柯湖里、二重里",
+        "nameOfficial": "柯湖里、二重里",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "020",
+        "districtCode": "12",
+        "contestId": "council:10004:12",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 61,
+          "ballots_cast": 27,
+          "valid_votes": 25,
+          "invalid_votes": 2
+        },
+        "votes": [
+          [
+            "council:10004:12:002",
+            12
+          ],
+          [
+            "council:10004:12:001",
+            13
+          ]
+        ],
+        "stationIds": [
+          "0216",
+          "0209",
+          "0210",
+          "0211",
+          "0212",
+          "0213",
+          "0214",
+          "0215",
+          "0217",
+          "0218",
+          "0219"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0216",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              218,
+              219
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0209",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              220
+            ],
+            "officialNoticePage": 19
+          },
+          {
+            "id": "0210",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              221
+            ],
+            "officialNoticePage": 19
+          },
+          {
+            "id": "0211",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              222
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0212",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              223
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0213",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              224
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0214",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              225
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0215",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              226
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0217",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              227
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0218",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              228
+            ],
+            "officialNoticePage": 20
+          },
+          {
+            "id": "0219",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              229
+            ],
+            "officialNoticePage": 20
+          }
+        ],
+        "sourceRows": [
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229
+        ],
+        "printedVillageLabels": [
+          "柯湖里",
+          "二重里"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-hsinchu-776-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "townCode": "020",
+        "town": "竹東鎮",
+        "originalLabel": "柯湖里、二重里",
+        "villages": [
+          "二重里",
+          "柯湖里"
+        ],
+        "referenceMapIds": [
+          "10004020019",
+          "10004020018"
+        ],
+        "votes": [
+          {
+            "candidateId": "council:10004:12:002",
+            "number": "1",
+            "votes": 12,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "竹東鎮",
+              "村里": "柯湖里、二重里",
+              "選區": "新竹縣第12選舉區",
+              "號次": "1",
+              "候選人": "法隆伊佑",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "12",
+              "當選註記": ""
+            }
+          },
+          {
+            "candidateId": "council:10004:12:001",
+            "number": "2",
+            "votes": 13,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "竹東鎮",
+              "村里": "柯湖里、二重里",
+              "選區": "新竹縣第12選舉區",
+              "號次": "2",
+              "候選人": "林秉君 kaying．kuying．kalang",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "13",
+              "當選註記": "*"
+            }
+          }
+        ],
+        "statistics": null,
+        "precinctComparison": "not_equal_to_partial_subtotal_not_a_source_conflict"
+      },
+      "officialScope": {
+        "柯湖里": [
+          {
+            "station": "0227",
+            "scopeOriginal": "柯湖里（不含平地原住民議員）",
+            "neighborOriginal": "柯湖里（不含平地原住民議員）"
+          },
+          {
+            "station": "0216",
+            "scopeOriginal": "<span style=\"color:#E8710A\">柯湖里平地原住民議員異動至本所</span>",
+            "neighborOriginal": "<span style=\"color:#E8710A\">柯湖里平地原住民議員異動至本所</span>"
+          }
+        ],
+        "二重里": [
+          {
+            "station": "0209",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "1-2,10-11,27"
+          },
+          {
+            "station": "0210",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "3-4,6-9,5"
+          },
+          {
+            "station": "0211",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "5"
+          },
+          {
+            "station": "0212",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "12"
+          },
+          {
+            "station": "0213",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "12"
+          },
+          {
+            "station": "0214",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "12"
+          },
+          {
+            "station": "0215",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "13-14,25-26"
+          },
+          {
+            "station": "0216",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "15"
+          },
+          {
+            "station": "0217",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "16"
+          },
+          {
+            "station": "0218",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "17,15"
+          },
+          {
+            "station": "0219",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "18,16,15"
+          },
+          {
+            "station": "0220",
+            "scopeOriginal": "二重里",
+            "neighborOriginal": "19-24"
+          }
+        ]
+      },
+      "allStations": [
+        {
+          "station": "0216",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 218,
+            "continuationRows": [
+              219
+            ]
+          },
+          "rawLabelLines": [
+            "柯湖里、",
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          },
+          "votes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0209",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 220,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 6
+          },
+          "votes": {
+            "council:10004:12:002": 3,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 19
+        },
+        {
+          "station": "0210",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 221,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 2,
+            "invalid_votes": 1,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          },
+          "votes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 19
+        },
+        {
+          "station": "0211",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 222,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 2
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0212",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 223,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 3
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0213",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 224,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 2
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0214",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 225,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 3
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0215",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 226,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 9
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 2
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0217",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 227,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 13
+          },
+          "votes": {
+            "council:10004:12:002": 2,
+            "council:10004:12:001": 3
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0218",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 228,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 5,
+            "invalid_votes": 1,
+            "ballots_cast": 6,
+            "registered_voters": 9
+          },
+          "votes": {
+            "council:10004:12:002": 3,
+            "council:10004:12:001": 2
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0219",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 229,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 3
+          },
+          "votes": {
+            "council:10004:12:002": 2,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0220",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 230,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0227",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 237,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "柯湖里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 21
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0220",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 230,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "二重里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 20
+        },
+        {
+          "station": "0227",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 237,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "柯湖里"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 21
+        }
+      ],
+      "referenceMembers": [
+        [
+          "10004020018",
+          "柯湖里",
+          "柯湖里"
+        ],
+        [
+          "10004020019",
+          "二重里",
+          "二重里"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10004020018",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004020018",
+            "county": "新竹县",
+            "name": "柯湖里",
+            "town": "竹东镇",
+            "townId": "10004020",
+            "scope": "竹东镇柯湖里",
+            "d": "M286.68,96.39L286.7,96.49L286.76,96.64L286.81,96.81L286.87,97.2L286.88,97.47L286.92,97.64L287.07,97.78L287.54,98.44L287.51,98.52L287.42,98.63L287.31,98.69L287.24,98.69L287.19,98.77L287.07,98.82L286.99,98.77L286.89,98.78L286.8,98.75L286.7,98.81L286.61,98.78L286.55,98.8L286.41,98.9L286.3,99.02L286.13,98.95L286.1,98.87L285.98,98.8L285.82,98.96L285.82,99.04L285.77,99.15L285.67,99.18L285.61,99.32L285.61,99.5L285.54,99.57L285.41,99.65L285.33,99.6L285.23,99.58L285.15,99.44L285.12,99.35L285.02,99.3L284.9,99.15L284.86,99.02L284.68,98.87L284.63,98.73L284.47,98.54L284.37,98.51L284.37,98.36L284.32,98.22L284.18,98.08L284.1,97.97L283.99,97.96L283.93,97.94L283.98,97.89L284.11,97.89L284.24,97.81L284.31,97.73L284.37,97.58L284.51,97.46L284.61,97.32L284.71,97.3L284.89,97.23L284.95,97.17L285.0,96.99L285.06,96.93L285.07,96.81L284.99,96.67L284.83,96.62L284.74,96.54L284.59,96.5L284.49,96.4L284.47,96.31L284.46,96.13L284.39,96.01L284.38,95.97L284.43,95.85L284.4,95.6L284.54,95.53L284.56,95.41L284.47,95.32L284.39,95.28L284.26,95.26L284.22,95.23L284.23,95.14L284.31,95.0L284.42,94.76L284.47,94.61L284.45,94.54L284.3,94.61L284.17,94.57L284.11,94.52L284.13,94.4L284.19,94.27L284.16,94.23L284.02,94.24L283.88,94.22L283.71,94.04L283.71,93.95L283.81,93.98L283.88,93.98L283.95,93.91L284.36,94.13L284.36,94.27L284.49,94.44L284.56,94.73L284.62,94.85L284.6,95.19L284.62,95.26L284.79,95.32L285.28,95.31L285.59,95.37L285.86,95.42L285.99,95.42L286.31,95.52L286.48,95.62L286.59,95.85L286.56,95.97L286.58,96.05L286.66,96.23L286.68,96.39Z",
+            "box": [
+              283.71,
+              93.91,
+              287.54,
+              99.65
+            ],
+            "center": [
+              285.63,
+              97.25
+            ],
+            "labelAnchor": [
+              285.91,
+              96.74
+            ]
+          }
+        },
+        {
+          "code": "10004020019",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004020019",
+            "county": "新竹县",
+            "name": "二重里",
+            "town": "竹东镇",
+            "townId": "10004020",
+            "scope": "竹东镇二重里",
+            "d": "M289.4,92.77L289.5,92.9L289.55,93.02L289.58,93.19L289.58,93.5L289.63,93.74L289.63,93.92L289.68,94.0L289.85,94.15L290.09,94.23L290.35,94.28L290.44,94.32L290.37,94.49L290.58,94.99L289.98,95.11L289.68,95.19L289.29,95.26L289.25,95.57L289.27,95.72L289.33,95.82L289.32,95.89L289.2,96.01L289.2,96.21L288.9,96.68L288.82,97.3L288.73,97.43L288.49,97.6L288.44,97.67L288.43,97.81L288.46,97.93L288.44,97.98L288.29,98.04L288.23,98.12L288.22,98.38L288.15,98.39L287.99,98.31L287.89,98.3L287.72,98.48L287.68,98.46L287.66,98.39L287.57,98.37L287.54,98.44L287.07,97.78L286.92,97.64L286.88,97.47L286.87,97.2L286.81,96.81L286.76,96.64L286.7,96.49L286.68,96.39L286.85,96.24L286.91,96.12L286.91,96.02L287.06,95.94L287.24,95.86L287.24,95.78L287.32,95.76L287.42,95.65L287.51,95.66L287.58,95.77L287.62,95.77L287.6,95.62L287.68,95.5L287.79,95.42L287.77,95.36L287.69,95.28L287.78,95.21L287.8,95.17L287.76,94.94L287.9,94.69L287.79,94.41L287.62,94.12L287.52,94.07L287.5,94.03L287.5,93.89L287.46,93.46L287.59,93.35L287.78,93.08L287.9,92.96L288.22,92.76L288.34,92.66L288.44,92.53L288.59,92.29L288.79,92.36L288.96,92.41L289.13,92.53L289.27,92.64L289.4,92.77Z",
+            "box": [
+              286.68,
+              92.29,
+              290.58,
+              98.48
+            ],
+            "center": [
+              288.41,
+              95.33
+            ],
+            "labelAnchor": [
+              288.53,
+              95.39
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "unit": {
+        "id": "2026-11-28:council:10004:12:芎林鄉:永興村、石潭村",
+        "county": "新竹县",
+        "countyOfficial": "新竹縣",
+        "countyCode": "10004",
+        "town": "芎林乡",
+        "townOfficial": "芎林鄉",
+        "townCode": "10004070",
+        "townCodeStatus": "same_election_cec_directory",
+        "name": "永兴村、石潭村",
+        "nameOfficial": "永興村、石潭村",
+        "sourceCode": null,
+        "sourceCodeStatus": "combined_original_reporting_unit_no_member_allocation",
+        "cecTownId": "070",
+        "districtCode": "12",
+        "contestId": "council:10004:12",
+        "unitType": "combined",
+        "sourceGrain": "explicit_station_village_mapping",
+        "statistics": {
+          "registered_voters": 11,
+          "ballots_cast": 5,
+          "valid_votes": 4,
+          "invalid_votes": 1
+        },
+        "votes": [
+          [
+            "council:10004:12:002",
+            1
+          ],
+          [
+            "council:10004:12:001",
+            3
+          ]
+        ],
+        "stationIds": [
+          "0404",
+          "0405"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0404",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              422,
+              423
+            ],
+            "officialNoticePage": 37
+          },
+          {
+            "id": "0405",
+            "sourcePR": 776,
+            "sourceFile": "reports/research-handoffs/20270101-hsinchu-776-three-whole-groups/proof.json",
+            "originalWorkbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+            "worksheet": "第12選舉區",
+            "workbookRows": [
+              424
+            ],
+            "officialNoticePage": 37
+          }
+        ],
+        "sourceRows": [
+          422,
+          423,
+          424
+        ],
+        "printedVillageLabels": [
+          "永興村",
+          "石潭村"
+        ],
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceId": "20270101-hsinchu-776-three-whole-groups"
+      },
+      "originalTaiwanVotes": {
+        "townCode": "070",
+        "town": "芎林鄉",
+        "originalLabel": "永興村、石潭村",
+        "villages": [
+          "永興村",
+          "石潭村"
+        ],
+        "referenceMapIds": [
+          "10004070004",
+          "10004070005"
+        ],
+        "votes": [
+          {
+            "candidateId": "council:10004:12:002",
+            "number": "1",
+            "votes": 1,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "芎林鄉",
+              "村里": "永興村、石潭村",
+              "選區": "新竹縣第12選舉區",
+              "號次": "1",
+              "候選人": "法隆伊佑",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "1",
+              "當選註記": ""
+            }
+          },
+          {
+            "candidateId": "council:10004:12:001",
+            "number": "2",
+            "votes": 3,
+            "raw": {
+              "選舉名稱": "2026年縣市平地原住民議員選舉",
+              "屆期": "2026",
+              "縣市": "新竹縣",
+              "鄉鎮市區": "芎林鄉",
+              "村里": "永興村、石潭村",
+              "選區": "新竹縣第12選舉區",
+              "號次": "2",
+              "候選人": "林秉君 kaying．kuying．kalang",
+              "政黨": "無黨籍及未經政黨推薦",
+              "得票數": "3",
+              "當選註記": "*"
+            }
+          }
+        ],
+        "statistics": null,
+        "precinctComparison": "not_equal_to_partial_subtotal_not_a_source_conflict"
+      },
+      "officialScope": {
+        "永興村": [
+          {
+            "station": "0403",
+            "scopeOriginal": "永興村8,9,10鄰（不含平地原住民議員）",
+            "neighborOriginal": "永興村8,9,10鄰（不含平地原住民議員）"
+          },
+          {
+            "station": "0404",
+            "scopeOriginal": "<span style=\"color:#E8710A\">永興村平地原住民議員異動至本所</span>",
+            "neighborOriginal": "<span style=\"color:#E8710A\">永興村平地原住民議員異動至本所</span>"
+          }
+        ],
+        "石潭村": [
+          {
+            "station": "0404",
+            "scopeOriginal": "石潭村",
+            "neighborOriginal": "5,9,10,11"
+          },
+          {
+            "station": "0405",
+            "scopeOriginal": "石潭村",
+            "neighborOriginal": "1,2,3,6"
+          }
+        ]
+      },
+      "allStations": [
+        {
+          "station": "0403",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 421,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "永興村"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 37
+        },
+        {
+          "station": "0404",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 422,
+            "continuationRows": [
+              423
+            ]
+          },
+          "rawLabelLines": [
+            "永興村、",
+            "石潭村"
+          ],
+          "stats": {
+            "valid_votes": 3,
+            "invalid_votes": 1,
+            "ballots_cast": 4,
+            "registered_voters": 7
+          },
+          "votes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 2
+          },
+          "noticePage": 37
+        },
+        {
+          "station": "0405",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 424,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "石潭村"
+          ],
+          "stats": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 4
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 1
+          },
+          "noticePage": 37
+        }
+      ],
+      "zeroOutside": [
+        {
+          "station": "0403",
+          "sourceLocator": {
+            "sheet": "第12選舉區",
+            "row": 421,
+            "continuationRows": []
+          },
+          "rawLabelLines": [
+            "永興村"
+          ],
+          "stats": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "noticePage": 37
+        }
+      ],
+      "referenceMembers": [
+        [
+          "10004070004",
+          "永兴村",
+          "永興村"
+        ],
+        [
+          "10004070005",
+          "石潭村",
+          "石潭村"
+        ]
+      ],
+      "mapProof": [
+        {
+          "code": "10004070004",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004070004",
+            "county": "新竹县",
+            "name": "永兴村",
+            "town": "芎林乡",
+            "townId": "10004070",
+            "scope": "芎林乡永兴村",
+            "d": "M301.29,96.36L301.4,96.44L301.52,96.5L301.57,96.55L301.47,96.8L301.46,96.89L301.31,97.24L301.27,97.4L301.29,97.57L301.27,97.93L301.25,98.13L301.27,98.34L301.22,98.52L301.27,98.67L301.24,98.75L301.19,98.79L300.97,98.9L300.72,98.95L300.61,98.95L300.35,98.9L300.24,98.86L300.15,98.88L299.95,98.88L299.86,98.9L299.77,98.91L299.55,98.86L299.43,98.97L299.33,99.03L299.13,99.11L299.08,99.22L299.01,99.26L298.85,99.23L298.68,99.31L298.38,99.46L298.29,99.56L298.22,99.7L298.22,99.94L298.17,100.15L298.07,100.47L298.05,100.59L298.0,100.66L297.91,100.85L297.82,101.1L297.79,101.22L297.63,101.21L297.42,101.26L297.33,101.3L297.21,101.3L297.1,101.25L296.9,101.09L296.77,100.88L296.66,100.81L296.59,100.81L296.45,100.88L296.44,100.87L296.36,100.71L296.34,100.61L296.33,100.33L296.32,100.26L296.25,100.18L296.38,100.06L296.53,99.89L296.68,99.67L296.71,99.6L296.8,99.2L296.8,99.11L296.82,98.96L296.88,98.77L297.04,98.5L297.16,98.23L297.19,98.09L297.37,98.02L297.79,97.94L297.94,97.9L298.08,97.82L298.11,97.79L298.16,97.6L298.23,97.25L298.27,96.88L298.31,96.87L298.38,96.76L298.47,96.54L298.6,96.37L298.84,96.39L299.01,96.33L299.08,96.26L299.17,96.27L299.35,96.35L299.47,96.34L299.59,96.29L299.69,96.3L299.77,96.36L299.9,96.52L299.99,96.48L300.06,96.49L300.27,96.45L300.35,96.36L300.5,96.43L300.59,96.56L300.7,96.53L300.81,96.57L300.89,96.55L300.93,96.49L301.05,96.46L301.19,96.36L301.29,96.36Z",
+            "box": [
+              296.25,
+              96.26,
+              301.57,
+              101.3
+            ],
+            "center": [
+              298.88,
+              98.43
+            ],
+            "labelAnchor": [
+              299.04,
+              98.78
+            ]
+          }
+        },
+        {
+          "code": "10004070005",
+          "part": "assets/map-villages-current-4.json",
+          "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+          "feature": {
+            "id": "10004070005",
+            "county": "新竹县",
+            "name": "石潭村",
+            "town": "芎林乡",
+            "townId": "10004070",
+            "scope": "芎林乡石潭村",
+            "d": "M297.19,98.09L297.16,98.23L297.04,98.5L296.88,98.77L296.82,98.96L296.8,99.11L296.8,99.2L296.71,99.6L296.68,99.67L296.53,99.89L296.38,100.06L296.25,100.18L296.14,100.1L295.84,99.91L295.71,99.85L295.33,99.75L294.73,99.55L294.89,99.45L295.11,99.27L295.05,99.15L294.85,98.83L294.59,98.34L294.35,97.73L294.66,97.57L294.71,97.42L294.85,97.22L294.98,97.2L295.16,97.25L295.22,97.26L295.39,97.21L295.55,97.2L295.77,97.12L296.0,97.1L296.14,97.18L296.27,97.37L296.45,97.58L296.53,97.61L296.65,97.63L296.75,97.73L296.81,97.91L296.86,97.98L297.13,98.03L297.19,98.09Z",
+            "box": [
+              294.35,
+              97.1,
+              297.19,
+              100.18
+            ],
+            "center": [
+              295.79,
+              98.51
+            ],
+            "labelAnchor": [
+              295.85,
+              98.63
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "parentChecks": {
+    "竹東鎮": {
+      "raw": {
+        "valid_votes": 229,
+        "invalid_votes": 10,
+        "ballots_cast": 239,
+        "registered_voters": 510,
+        "council:10004:12:002": 76,
+        "council:10004:12:001": 153
+      },
+      "coreParentVotes": {
+        "council:10004:12:001": 153,
+        "council:10004:12:002": 76
+      },
+      "oldFormal": {
+        "valid_votes": 200,
+        "invalid_votes": 7,
+        "ballots_cast": 207,
+        "registered_voters": 439,
+        "council:10004:12:001": 138,
+        "council:10004:12:002": 62
+      },
+      "newFormal": {
+        "valid_votes": 229,
+        "invalid_votes": 10,
+        "ballots_cast": 239,
+        "registered_voters": 510,
+        "council:10004:12:001": 153,
+        "council:10004:12:002": 76
+      }
+    },
+    "芎林鄉": {
+      "raw": {
+        "valid_votes": 33,
+        "invalid_votes": 1,
+        "ballots_cast": 34,
+        "registered_voters": 81,
+        "council:10004:12:002": 11,
+        "council:10004:12:001": 22
+      },
+      "coreParentVotes": {
+        "council:10004:12:001": 22,
+        "council:10004:12:002": 11
+      },
+      "oldFormal": {
+        "valid_votes": 29,
+        "invalid_votes": 0,
+        "ballots_cast": 29,
+        "registered_voters": 70,
+        "council:10004:12:001": 19,
+        "council:10004:12:002": 10
+      },
+      "newFormal": {
+        "valid_votes": 33,
+        "invalid_votes": 1,
+        "ballots_cast": 34,
+        "registered_voters": 81,
+        "council:10004:12:001": 22,
+        "council:10004:12:002": 11
+      }
+    },
+    "county": {
+      "raw": {
+        "valid_votes": 1284,
+        "invalid_votes": 33,
+        "ballots_cast": 1317,
+        "registered_voters": 2512,
+        "council:10004:12:002": 286,
+        "council:10004:12:001": 998
+      }
+    }
+  },
+  "oldUnitCount": 174,
+  "summary": {
+    "newUnits": 3,
+    "newCandidateCells": 6,
+    "newStatisticCells": 12,
+    "newVotesSum": 33,
+    "newElectorate": 82,
+    "wholeReferenceAssociations": 3,
+    "individualVillageMapsAdded": 0,
+    "legalBoundaryIncrease": 0,
+    "zeroEligibleStationsRetained": 4,
+    "sourceStations": 19,
+    "positiveEligibleStations": 15
+  },
+  "oldUnitsJsonSHA256": "22041d5fab70f94c9ba150d8fb6653d7c90a843dc0ceb292b46909593607ba50",
+  "oldWholeReferenceJsonSHA256": "1ac9928198c467ddf61cb037cbfc268d0e523f536142eff5a9aee7643b12e321",
+  "oldScopedReferenceJsonSHA256": "d753b201ff683e210f24effa3b855fa122b9ff1ea4c2212ef01edca2c7fed81c",
+  "oldProvenanceJsonSHA256": "c1dfed28e497df69edd81c0ed242f8439c9f565b57771104c58ea75d54b7fec1",
+  "oldCandidatesJsonSHA256": "638f8f4d68972014626df0f79108430ce86c4a884205e8531f45e81580e91182"
+}

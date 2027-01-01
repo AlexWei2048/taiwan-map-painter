@@ -6,6 +6,7 @@ const assert=require('node:assert/strict');
 function originalReferenceMatches(core,shard,features){
  shard=require("./keelung-stable59-proof.cjs").verifyAndPriorKeelung59(shard,core,features);
  shard=require("./mailiao-council11-proof.cjs").verifyAndPriorMailiaoCouncil11(shard,core,features);
+ shard=require("./tainan-city-stable85-proof.cjs").verifyAndPriorTainanCity85(shard,core,features);
  const priorTaoyuan=require('./taoyuan-mayor262-proof.cjs').verifyAndPriorTaoyuanMayor262(shard,core,features);shard=priorTaoyuan.shard;features=priorTaoyuan.features;
  if(shard.kaohsiung2005Township71Reference||shard.fengshan2005ExecutiveCouncil74Reference){
   const registry=require('../../assets/village-geography.json'),plan=core.shardGeometrySelection(registry,shard),actual=plan.files.flatMap(f=>require('../../'+f));assert.deepEqual(features,actual);
