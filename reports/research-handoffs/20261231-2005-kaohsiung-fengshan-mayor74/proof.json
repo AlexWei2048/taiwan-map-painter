@@ -1,0 +1,2332 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_historical_reference_only",
+  "base": "ebe0e4d2fb7449c4145808dcd3ae512d2bf89dd5",
+  "office": "mayor",
+  "year": 2005,
+  "electionDate": "2005-12-03",
+  "county": "高雄县",
+  "town": "鳳山市",
+  "exactElectionDayBoundary": false,
+  "sourceFile": "assets/village-elections/2005-mayor-regional/10012.json",
+  "oldShardSHA256": "bef9895cb18c8420ff48e04eb326f131b50514b594968fd45ff4eded23b34ffe",
+  "sourceCodesUnchanged": true,
+  "formalDataUnchanged": true,
+  "priorTownshipProof": "reports/research-handoffs/20261230-2005-kaohsiung-fengshan-township74/proof.json",
+  "priorTownshipProofSHA256": "50d7d5962b6939be15cd1d720c1c63e3ae17aa795cf93e45d9c0d580b57209ff",
+  "priorTownshipShard": "assets/village-elections/2005-township-regional/10012.json",
+  "priorTownshipShardSHA256": "c6700257d2bbbec9370235122d42967b8f7ae5263536bb97cde592c9452ccf79",
+  "rawCEC": [
+    {
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elbase.csv",
+      "sha256": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+      "access": "record",
+      "delivery": "fixed_original_electronic_CEC",
+      "bytes": 217683,
+      "freshHashExact": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elctks.csv",
+      "sha256": "f74ec1e15735f4805b32f7a1ac01c132d2b64d20169bb16586ebdbd0e7d8baf7",
+      "access": "record",
+      "delivery": "fixed_original_electronic_CEC",
+      "bytes": 2655889,
+      "freshHashExact": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005%E7%B8%A3%E5%B8%82%E9%95%B7/elprof.csv",
+      "sha256": "cd298b4e44b82d8b7f3ce1224f70d6d39196235687ce52e95467d86f15d1f394",
+      "access": "record",
+      "delivery": "fixed_original_electronic_CEC",
+      "bytes": 1532375,
+      "freshHashExact": true
+    }
+  ],
+  "all77OriginalNameAndIdentityExact": true,
+  "all77OriginalVotesAndStatsExact": true,
+  "originalVoteCells": 154,
+  "originalStatsCells": 308,
+  "selectedVoteCells": 148,
+  "selectedStatsCells": 296,
+  "referenceOnlyCount": 74,
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10012-2005-township-fengshan74-reference.json",
+    "SHA256": "cb5ac25f386c139f9c0408f256980426b5da6927dc3b0a5cca69930a2ce9ba27",
+    "selectedGeometrySHA256": "cb5ac25f386c139f9c0408f256980426b5da6927dc3b0a5cca69930a2ce9ba27",
+    "geometryFiles": [
+      "assets/village-history/2011-01-01/10012-2008-reference.json",
+      "assets/village-history/2011-01-01/10012-2005-township-fengshan74-reference.json"
+    ],
+    "geometryLengths": [
+      314,
+      74
+    ],
+    "geometrySHA256s": [
+      "80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c",
+      "cb5ac25f386c139f9c0408f256980426b5da6927dc3b0a5cca69930a2ce9ba27"
+    ],
+    "parentOldCodedReference": "assets/village-history/2011-01-01/10012-2008-office-split-reference.json",
+    "parentOldCodedReferenceSHA256": "d38c2272f45fc4eb7895aa9fd3161f501a904d49ef83e30ddf4c968b7dfadaf2",
+    "priorReference": "assets/village-history/2011-01-01/64000-2012-reference.json",
+    "priorReferenceSHA256": "abdc55cedb9e8febccef2bc9c0b71798ad003192510225b67ceb41033e490717",
+    "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/64000.json",
+    "rawAtlasSHA256": "d2870865b34a18cf0a5108c95ace73ca72c27b381c532b79035156c69e4c6595",
+    "rawAtlasPropertyExactCount": 74,
+    "subsetExactObjectCount": 74,
+    "sourceTopologyRawAndProjected": {
+      "exactProjectionPaths": 431,
+      "pairCount": 293,
+      "maxRawIntersectionArea": 0,
+      "maxProjectedIntersectionArea": 0,
+      "invalidPairs": []
+    },
+    "limitations": "2011-01 historical reference; not election-day legal boundary"
+  },
+  "unitCodes": {
+    "10:012:00:010:0001": "10012010007",
+    "10:012:00:010:0002": "10012010010",
+    "10:012:00:010:0003": "10012010042",
+    "10:012:00:010:0004": "10012010012",
+    "10:012:00:010:0005": "10012010054",
+    "10:012:00:010:0006": "10012010009",
+    "10:012:00:010:0007": "10012010059",
+    "10:012:00:010:0008": "10012010025",
+    "10:012:00:010:0009": "10012010011",
+    "10:012:00:010:0010": "10012010057",
+    "10:012:00:010:0011": "10012010049",
+    "10:012:00:010:0012": "10012010040",
+    "10:012:00:010:0013": "10012010060",
+    "10:012:00:010:0014": "10012010061",
+    "10:012:00:010:0015": "10012010002",
+    "10:012:00:010:0016": "10012010001",
+    "10:012:00:010:0017": "10012010003",
+    "10:012:00:010:0018": "10012010006",
+    "10:012:00:010:0019": "10012010047",
+    "10:012:00:010:0020": "10012010005",
+    "10:012:00:010:0021": "10012010052",
+    "10:012:00:010:0022": "10012010022",
+    "10:012:00:010:0023": "10012010043",
+    "10:012:00:010:0024": "10012010004",
+    "10:012:00:010:0025": "10012010048",
+    "10:012:00:010:0026": "10012010019",
+    "10:012:00:010:0027": "10012010045",
+    "10:012:00:010:0028": "10012010008",
+    "10:012:00:010:0029": "10012010053",
+    "10:012:00:010:0030": "10012010020",
+    "10:012:00:010:0031": "10012010046",
+    "10:012:00:010:0032": "10012010013",
+    "10:012:00:010:0033": "10012010018",
+    "10:012:00:010:0034": "10012010032",
+    "10:012:00:010:0035": "10012010031",
+    "10:012:00:010:0036": "10012010051",
+    "10:012:00:010:0037": "10012010062",
+    "10:012:00:010:0038": "10012010063",
+    "10:012:00:010:0039": "10012010036",
+    "10:012:00:010:0042": "10012010023",
+    "10:012:00:010:0043": "10012010024",
+    "10:012:00:010:0044": "10012010035",
+    "10:012:00:010:0045": "10012010038",
+    "10:012:00:010:0046": "10012010039",
+    "10:012:00:010:0047": "10012010064",
+    "10:012:00:010:0048": "10012010065",
+    "10:012:00:010:0049": "10012010027",
+    "10:012:00:010:0050": "10012010026",
+    "10:012:00:010:0051": "10012010067",
+    "10:012:00:010:0052": "10012010069",
+    "10:012:00:010:0053": "10012010068",
+    "10:012:00:010:0054": "10012010034",
+    "10:012:00:010:0055": "10012010066",
+    "10:012:00:010:0056": "10012010037",
+    "10:012:00:010:0057": "10012010017",
+    "10:012:00:010:0058": "10012010072",
+    "10:012:00:010:0059": "10012010070",
+    "10:012:00:010:0060": "10012010071",
+    "10:012:00:010:0061": "10012010041",
+    "10:012:00:010:0063": "10012010029",
+    "10:012:00:010:0064": "10012010073",
+    "10:012:00:010:0065": "10012010074",
+    "10:012:00:010:0066": "10012010016",
+    "10:012:00:010:0067": "10012010055",
+    "10:012:00:010:0068": "10012010076",
+    "10:012:00:010:0069": "10012010075",
+    "10:012:00:010:0070": "10012010077",
+    "10:012:00:010:0071": "10012010056",
+    "10:012:00:010:0072": "10012010033",
+    "10:012:00:010:0073": "10012010058",
+    "10:012:00:010:0074": "10012010044",
+    "10:012:00:010:0075": "10012010030",
+    "10:012:00:010:0076": "10012010078",
+    "10:012:00:010:0077": "10012010050"
+  },
+  "rows": [
+    {
+      "id": "10:012:00:010:0001",
+      "townshipId": "01:012:00:001:0001",
+      "name": "鳳崗里",
+      "townCode": "10012010",
+      "mapId": "10012010007",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          413
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          372
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1279,
+        "ballots_cast": 796,
+        "valid_votes": 785,
+        "invalid_votes": 11
+      },
+      "originalReportingCode": "0001"
+    },
+    {
+      "id": "10:012:00:010:0002",
+      "townshipId": "01:012:00:001:0002",
+      "name": "縣衙里",
+      "townCode": "10012010",
+      "mapId": "10012010010",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          251
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          257
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 853,
+        "ballots_cast": 517,
+        "valid_votes": 508,
+        "invalid_votes": 9
+      },
+      "originalReportingCode": "0002"
+    },
+    {
+      "id": "10:012:00:010:0003",
+      "townshipId": "01:012:00:001:0003",
+      "name": "曹公里",
+      "townCode": "10012010",
+      "mapId": "10012010042",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          662
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          629
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2237,
+        "ballots_cast": 1308,
+        "valid_votes": 1291,
+        "invalid_votes": 17
+      },
+      "originalReportingCode": "0003"
+    },
+    {
+      "id": "10:012:00:010:0004",
+      "townshipId": "01:012:00:001:0004",
+      "name": "鎮西里",
+      "townCode": "10012010",
+      "mapId": "10012010012",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1795
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1332
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4969,
+        "ballots_cast": 3178,
+        "valid_votes": 3127,
+        "invalid_votes": 51
+      },
+      "originalReportingCode": "0004"
+    },
+    {
+      "id": "10:012:00:010:0005",
+      "townshipId": "01:012:00:001:0005",
+      "name": "北門里",
+      "townCode": "10012010",
+      "mapId": "10012010054",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1449
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1027
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4041,
+        "ballots_cast": 2515,
+        "valid_votes": 2476,
+        "invalid_votes": 39
+      },
+      "originalReportingCode": "0005"
+    },
+    {
+      "id": "10:012:00:010:0006",
+      "townshipId": "01:012:00:001:0006",
+      "name": "鎮北里",
+      "townCode": "10012010",
+      "mapId": "10012010009",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1650
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1009
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4474,
+        "ballots_cast": 2703,
+        "valid_votes": 2659,
+        "invalid_votes": 44
+      },
+      "originalReportingCode": "0006"
+    },
+    {
+      "id": "10:012:00:010:0007",
+      "townshipId": "01:012:00:001:0007",
+      "name": "武松里",
+      "townCode": "10012010",
+      "mapId": "10012010059",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          833
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          559
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2467,
+        "ballots_cast": 1409,
+        "valid_votes": 1392,
+        "invalid_votes": 17
+      },
+      "originalReportingCode": "0007"
+    },
+    {
+      "id": "10:012:00:010:0008",
+      "townshipId": "01:012:00:001:0008",
+      "name": "忠誠里",
+      "townCode": "10012010",
+      "mapId": "10012010025",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          995
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          655
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2793,
+        "ballots_cast": 1676,
+        "valid_votes": 1650,
+        "invalid_votes": 26
+      },
+      "originalReportingCode": "0008"
+    },
+    {
+      "id": "10:012:00:010:0009",
+      "townshipId": "01:012:00:001:0009",
+      "name": "文英里",
+      "townCode": "10012010",
+      "mapId": "10012010011",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          983
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          744
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2950,
+        "ballots_cast": 1758,
+        "valid_votes": 1727,
+        "invalid_votes": 31
+      },
+      "originalReportingCode": "0009"
+    },
+    {
+      "id": "10:012:00:010:0010",
+      "townshipId": "01:012:00:001:0010",
+      "name": "文華里",
+      "townCode": "10012010",
+      "mapId": "10012010057",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1538
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          2183
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6118,
+        "ballots_cast": 3766,
+        "valid_votes": 3721,
+        "invalid_votes": 45
+      },
+      "originalReportingCode": "0010"
+    },
+    {
+      "id": "10:012:00:010:0011",
+      "townshipId": "01:012:00:001:0011",
+      "name": "文山里",
+      "townCode": "10012010",
+      "mapId": "10012010049",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1983
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1161
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5306,
+        "ballots_cast": 3191,
+        "valid_votes": 3144,
+        "invalid_votes": 47
+      },
+      "originalReportingCode": "0011"
+    },
+    {
+      "id": "10:012:00:010:0012",
+      "townshipId": "01:012:00:001:0012",
+      "name": "文德里",
+      "townCode": "10012010",
+      "mapId": "10012010040",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1518
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1527
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6148,
+        "ballots_cast": 3069,
+        "valid_votes": 3045,
+        "invalid_votes": 24
+      },
+      "originalReportingCode": "0012"
+    },
+    {
+      "id": "10:012:00:010:0013",
+      "townshipId": "01:012:00:001:0013",
+      "name": "文衡里",
+      "townCode": "10012010",
+      "mapId": "10012010060",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          778
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          586
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2532,
+        "ballots_cast": 1380,
+        "valid_votes": 1364,
+        "invalid_votes": 16
+      },
+      "originalReportingCode": "0013"
+    },
+    {
+      "id": "10:012:00:010:0014",
+      "townshipId": "01:012:00:001:0014",
+      "name": "文福里",
+      "townCode": "10012010",
+      "mapId": "10012010061",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1547
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1607
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6057,
+        "ballots_cast": 3200,
+        "valid_votes": 3154,
+        "invalid_votes": 46
+      },
+      "originalReportingCode": "0014"
+    },
+    {
+      "id": "10:012:00:010:0015",
+      "townshipId": "01:012:00:001:0015",
+      "name": "成功里",
+      "townCode": "10012010",
+      "mapId": "10012010002",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          322
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          196
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 779,
+        "ballots_cast": 522,
+        "valid_votes": 518,
+        "invalid_votes": 4
+      },
+      "originalReportingCode": "0015"
+    },
+    {
+      "id": "10:012:00:010:0016",
+      "townshipId": "01:012:00:001:0016",
+      "name": "縣口里",
+      "townCode": "10012010",
+      "mapId": "10012010001",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          153
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          156
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 474,
+        "ballots_cast": 315,
+        "valid_votes": 309,
+        "invalid_votes": 6
+      },
+      "originalReportingCode": "0016"
+    },
+    {
+      "id": "10:012:00:010:0017",
+      "townshipId": "01:012:00:001:0017",
+      "name": "光明里",
+      "townCode": "10012010",
+      "mapId": "10012010003",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          493
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          341
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1330,
+        "ballots_cast": 848,
+        "valid_votes": 834,
+        "invalid_votes": 14
+      },
+      "originalReportingCode": "0017"
+    },
+    {
+      "id": "10:012:00:010:0018",
+      "townshipId": "01:012:00:001:0018",
+      "name": "和德里",
+      "townCode": "10012010",
+      "mapId": "10012010006",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          564
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          445
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1632,
+        "ballots_cast": 1030,
+        "valid_votes": 1009,
+        "invalid_votes": 21
+      },
+      "originalReportingCode": "0018"
+    },
+    {
+      "id": "10:012:00:010:0019",
+      "townshipId": "01:012:00:001:0019",
+      "name": "和興里",
+      "townCode": "10012010",
+      "mapId": "10012010047",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1654
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1445
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4941,
+        "ballots_cast": 3141,
+        "valid_votes": 3099,
+        "invalid_votes": 42
+      },
+      "originalReportingCode": "0019"
+    },
+    {
+      "id": "10:012:00:010:0020",
+      "townshipId": "01:012:00:001:0020",
+      "name": "南興里",
+      "townCode": "10012010",
+      "mapId": "10012010005",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          378
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          250
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1034,
+        "ballots_cast": 643,
+        "valid_votes": 628,
+        "invalid_votes": 15
+      },
+      "originalReportingCode": "0020"
+    },
+    {
+      "id": "10:012:00:010:0021",
+      "townshipId": "01:012:00:001:0021",
+      "name": "三民里",
+      "townCode": "10012010",
+      "mapId": "10012010052",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          358
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          346
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1077,
+        "ballots_cast": 712,
+        "valid_votes": 704,
+        "invalid_votes": 8
+      },
+      "originalReportingCode": "0021"
+    },
+    {
+      "id": "10:012:00:010:0022",
+      "townshipId": "01:012:00:001:0022",
+      "name": "新興里",
+      "townCode": "10012010",
+      "mapId": "10012010022",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          577
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          335
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1697,
+        "ballots_cast": 941,
+        "valid_votes": 912,
+        "invalid_votes": 29
+      },
+      "originalReportingCode": "0022"
+    },
+    {
+      "id": "10:012:00:010:0023",
+      "townshipId": "01:012:00:001:0023",
+      "name": "興仁里",
+      "townCode": "10012010",
+      "mapId": "10012010043",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1309
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1048
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3831,
+        "ballots_cast": 2386,
+        "valid_votes": 2357,
+        "invalid_votes": 29
+      },
+      "originalReportingCode": "0023"
+    },
+    {
+      "id": "10:012:00:010:0024",
+      "townshipId": "01:012:00:001:0024",
+      "name": "興中里",
+      "townCode": "10012010",
+      "mapId": "10012010004",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          295
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          219
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 802,
+        "ballots_cast": 521,
+        "valid_votes": 514,
+        "invalid_votes": 7
+      },
+      "originalReportingCode": "0024"
+    },
+    {
+      "id": "10:012:00:010:0025",
+      "townshipId": "01:012:00:001:0025",
+      "name": "協和里",
+      "townCode": "10012010",
+      "mapId": "10012010048",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1088
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1013
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3484,
+        "ballots_cast": 2118,
+        "valid_votes": 2101,
+        "invalid_votes": 17
+      },
+      "originalReportingCode": "0025"
+    },
+    {
+      "id": "10:012:00:010:0026",
+      "townshipId": "01:012:00:001:0026",
+      "name": "忠義里",
+      "townCode": "10012010",
+      "mapId": "10012010019",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1247
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1122
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4142,
+        "ballots_cast": 2391,
+        "valid_votes": 2369,
+        "invalid_votes": 22
+      },
+      "originalReportingCode": "0026"
+    },
+    {
+      "id": "10:012:00:010:0027",
+      "townshipId": "01:012:00:001:0027",
+      "name": "忠孝里",
+      "townCode": "10012010",
+      "mapId": "10012010045",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1521
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1532
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5372,
+        "ballots_cast": 3103,
+        "valid_votes": 3053,
+        "invalid_votes": 50
+      },
+      "originalReportingCode": "0027"
+    },
+    {
+      "id": "10:012:00:010:0028",
+      "townshipId": "01:012:00:001:0028",
+      "name": "中和里",
+      "townCode": "10012010",
+      "mapId": "10012010008",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          873
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1085
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3264,
+        "ballots_cast": 1981,
+        "valid_votes": 1958,
+        "invalid_votes": 23
+      },
+      "originalReportingCode": "0028"
+    },
+    {
+      "id": "10:012:00:010:0029",
+      "townshipId": "01:012:00:001:0029",
+      "name": "誠正里",
+      "townCode": "10012010",
+      "mapId": "10012010053",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          36
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          562
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 967,
+        "ballots_cast": 608,
+        "valid_votes": 598,
+        "invalid_votes": 10
+      },
+      "originalReportingCode": "0029"
+    },
+    {
+      "id": "10:012:00:010:0030",
+      "townshipId": "01:012:00:001:0030",
+      "name": "誠義里",
+      "townCode": "10012010",
+      "mapId": "10012010020",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          405
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          840
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2171,
+        "ballots_cast": 1256,
+        "valid_votes": 1245,
+        "invalid_votes": 11
+      },
+      "originalReportingCode": "0030"
+    },
+    {
+      "id": "10:012:00:010:0031",
+      "townshipId": "01:012:00:001:0031",
+      "name": "生明里",
+      "townCode": "10012010",
+      "mapId": "10012010046",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          449
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          605
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1635,
+        "ballots_cast": 1068,
+        "valid_votes": 1054,
+        "invalid_votes": 14
+      },
+      "originalReportingCode": "0031"
+    },
+    {
+      "id": "10:012:00:010:0032",
+      "townshipId": "01:012:00:001:0032",
+      "name": "鎮東里",
+      "townCode": "10012010",
+      "mapId": "10012010013",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          706
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          511
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2061,
+        "ballots_cast": 1238,
+        "valid_votes": 1217,
+        "invalid_votes": 21
+      },
+      "originalReportingCode": "0032"
+    },
+    {
+      "id": "10:012:00:010:0033",
+      "townshipId": "01:012:00:001:0033",
+      "name": "瑞竹里",
+      "townCode": "10012010",
+      "mapId": "10012010018",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1564
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1577
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4797,
+        "ballots_cast": 3182,
+        "valid_votes": 3141,
+        "invalid_votes": 41
+      },
+      "originalReportingCode": "0033"
+    },
+    {
+      "id": "10:012:00:010:0034",
+      "townshipId": "01:012:00:001:0034",
+      "name": "瑞興里",
+      "townCode": "10012010",
+      "mapId": "10012010032",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1075
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1299
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3925,
+        "ballots_cast": 2415,
+        "valid_votes": 2374,
+        "invalid_votes": 41
+      },
+      "originalReportingCode": "0034"
+    },
+    {
+      "id": "10:012:00:010:0035",
+      "townshipId": "01:012:00:001:0035",
+      "name": "東門里",
+      "townCode": "10012010",
+      "mapId": "10012010031",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1197
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1844
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4826,
+        "ballots_cast": 3086,
+        "valid_votes": 3041,
+        "invalid_votes": 45
+      },
+      "originalReportingCode": "0035"
+    },
+    {
+      "id": "10:012:00:010:0036",
+      "townshipId": "01:012:00:001:0036",
+      "name": "誠德里",
+      "townCode": "10012010",
+      "mapId": "10012010051",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          498
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          830
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2039,
+        "ballots_cast": 1338,
+        "valid_votes": 1328,
+        "invalid_votes": 10
+      },
+      "originalReportingCode": "0036"
+    },
+    {
+      "id": "10:012:00:010:0037",
+      "townshipId": "01:012:00:001:0037",
+      "name": "誠信里",
+      "townCode": "10012010",
+      "mapId": "10012010062",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          261
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          697
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1683,
+        "ballots_cast": 967,
+        "valid_votes": 958,
+        "invalid_votes": 9
+      },
+      "originalReportingCode": "0037"
+    },
+    {
+      "id": "10:012:00:010:0038",
+      "townshipId": "01:012:00:001:0038",
+      "name": "誠智里",
+      "townCode": "10012010",
+      "mapId": "10012010063",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          531
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          748
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2312,
+        "ballots_cast": 1303,
+        "valid_votes": 1279,
+        "invalid_votes": 24
+      },
+      "originalReportingCode": "0038"
+    },
+    {
+      "id": "10:012:00:010:0039",
+      "townshipId": "01:012:00:001:0039",
+      "name": "鳳東里",
+      "townCode": "10012010",
+      "mapId": "10012010036",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1330
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1169
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4094,
+        "ballots_cast": 2533,
+        "valid_votes": 2499,
+        "invalid_votes": 34
+      },
+      "originalReportingCode": "0039"
+    },
+    {
+      "id": "10:012:00:010:0042",
+      "townshipId": "01:012:00:001:0042",
+      "name": "海光里",
+      "townCode": "10012010",
+      "mapId": "10012010023",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          614
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1722
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3830,
+        "ballots_cast": 2359,
+        "valid_votes": 2336,
+        "invalid_votes": 23
+      },
+      "originalReportingCode": "0042"
+    },
+    {
+      "id": "10:012:00:010:0043",
+      "townshipId": "01:012:00:001:0043",
+      "name": "海風里",
+      "townCode": "10012010",
+      "mapId": "10012010024",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          111
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1359
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2236,
+        "ballots_cast": 1491,
+        "valid_votes": 1470,
+        "invalid_votes": 21
+      },
+      "originalReportingCode": "0043"
+    },
+    {
+      "id": "10:012:00:010:0044",
+      "townshipId": "01:012:00:001:0044",
+      "name": "國泰里",
+      "townCode": "10012010",
+      "mapId": "10012010035",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1235
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          970
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3953,
+        "ballots_cast": 2235,
+        "valid_votes": 2205,
+        "invalid_votes": 30
+      },
+      "originalReportingCode": "0044"
+    },
+    {
+      "id": "10:012:00:010:0045",
+      "townshipId": "01:012:00:001:0045",
+      "name": "國光里",
+      "townCode": "10012010",
+      "mapId": "10012010038",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1140
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          928
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3631,
+        "ballots_cast": 2100,
+        "valid_votes": 2068,
+        "invalid_votes": 32
+      },
+      "originalReportingCode": "0045"
+    },
+    {
+      "id": "10:012:00:010:0046",
+      "townshipId": "01:012:00:001:0046",
+      "name": "國隆里",
+      "townCode": "10012010",
+      "mapId": "10012010039",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          979
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          490
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2651,
+        "ballots_cast": 1482,
+        "valid_votes": 1469,
+        "invalid_votes": 13
+      },
+      "originalReportingCode": "0046"
+    },
+    {
+      "id": "10:012:00:010:0047",
+      "townshipId": "01:012:00:001:0047",
+      "name": "國富里",
+      "townCode": "10012010",
+      "mapId": "10012010064",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          691
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          599
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2199,
+        "ballots_cast": 1317,
+        "valid_votes": 1290,
+        "invalid_votes": 27
+      },
+      "originalReportingCode": "0047"
+    },
+    {
+      "id": "10:012:00:010:0048",
+      "townshipId": "01:012:00:001:0048",
+      "name": "武慶里",
+      "townCode": "10012010",
+      "mapId": "10012010065",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          759
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          472
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2126,
+        "ballots_cast": 1249,
+        "valid_votes": 1231,
+        "invalid_votes": 18
+      },
+      "originalReportingCode": "0048"
+    },
+    {
+      "id": "10:012:00:010:0049",
+      "townshipId": "01:012:00:001:0049",
+      "name": "武漢里",
+      "townCode": "10012010",
+      "mapId": "10012010027",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1311
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          874
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3867,
+        "ballots_cast": 2213,
+        "valid_votes": 2185,
+        "invalid_votes": 28
+      },
+      "originalReportingCode": "0049"
+    },
+    {
+      "id": "10:012:00:010:0050",
+      "townshipId": "01:012:00:001:0050",
+      "name": "新甲里",
+      "townCode": "10012010",
+      "mapId": "10012010026",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          906
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          492
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2415,
+        "ballots_cast": 1409,
+        "valid_votes": 1398,
+        "invalid_votes": 11
+      },
+      "originalReportingCode": "0050"
+    },
+    {
+      "id": "10:012:00:010:0051",
+      "townshipId": "01:012:00:001:0051",
+      "name": "新武里",
+      "townCode": "10012010",
+      "mapId": "10012010067",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          717
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          387
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2016,
+        "ballots_cast": 1117,
+        "valid_votes": 1104,
+        "invalid_votes": 13
+      },
+      "originalReportingCode": "0051"
+    },
+    {
+      "id": "10:012:00:010:0052",
+      "townshipId": "01:012:00:001:0052",
+      "name": "新泰里",
+      "townCode": "10012010",
+      "mapId": "10012010069",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          911
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          702
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2948,
+        "ballots_cast": 1630,
+        "valid_votes": 1613,
+        "invalid_votes": 17
+      },
+      "originalReportingCode": "0052"
+    },
+    {
+      "id": "10:012:00:010:0053",
+      "townshipId": "01:012:00:001:0053",
+      "name": "新樂里",
+      "townCode": "10012010",
+      "mapId": "10012010068",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1061
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          816
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3441,
+        "ballots_cast": 1904,
+        "valid_votes": 1877,
+        "invalid_votes": 27
+      },
+      "originalReportingCode": "0053"
+    },
+    {
+      "id": "10:012:00:010:0054",
+      "townshipId": "01:012:00:001:0054",
+      "name": "新強里",
+      "townCode": "10012010",
+      "mapId": "10012010034",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1435
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          987
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4180,
+        "ballots_cast": 2446,
+        "valid_votes": 2422,
+        "invalid_votes": 24
+      },
+      "originalReportingCode": "0054"
+    },
+    {
+      "id": "10:012:00:010:0055",
+      "townshipId": "01:012:00:001:0055",
+      "name": "海洋里",
+      "townCode": "10012010",
+      "mapId": "10012010066",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1118
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          793
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3211,
+        "ballots_cast": 1926,
+        "valid_votes": 1911,
+        "invalid_votes": 15
+      },
+      "originalReportingCode": "0055"
+    },
+    {
+      "id": "10:012:00:010:0056",
+      "townshipId": "01:012:00:001:0056",
+      "name": "新富里",
+      "townCode": "10012010",
+      "mapId": "10012010037",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1341
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          708
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3697,
+        "ballots_cast": 2067,
+        "valid_votes": 2049,
+        "invalid_votes": 18
+      },
+      "originalReportingCode": "0056"
+    },
+    {
+      "id": "10:012:00:010:0057",
+      "townshipId": "01:012:00:001:0057",
+      "name": "老爺里",
+      "townCode": "10012010",
+      "mapId": "10012010017",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          2272
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1160
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 6126,
+        "ballots_cast": 3476,
+        "valid_votes": 3432,
+        "invalid_votes": 44
+      },
+      "originalReportingCode": "0057"
+    },
+    {
+      "id": "10:012:00:010:0058",
+      "townshipId": "01:012:00:001:0058",
+      "name": "中民里",
+      "townCode": "10012010",
+      "mapId": "10012010072",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1171
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          705
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3469,
+        "ballots_cast": 1901,
+        "valid_votes": 1876,
+        "invalid_votes": 25
+      },
+      "originalReportingCode": "0058"
+    },
+    {
+      "id": "10:012:00:010:0059",
+      "townshipId": "01:012:00:001:0059",
+      "name": "中崙里",
+      "townCode": "10012010",
+      "mapId": "10012010070",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          659
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          522
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1980,
+        "ballots_cast": 1200,
+        "valid_votes": 1181,
+        "invalid_votes": 19
+      },
+      "originalReportingCode": "0059"
+    },
+    {
+      "id": "10:012:00:010:0060",
+      "townshipId": "01:012:00:001:0060",
+      "name": "中榮里",
+      "townCode": "10012010",
+      "mapId": "10012010071",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1340
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          996
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3915,
+        "ballots_cast": 2366,
+        "valid_votes": 2336,
+        "invalid_votes": 30
+      },
+      "originalReportingCode": "0060"
+    },
+    {
+      "id": "10:012:00:010:0061",
+      "townshipId": "01:012:00:001:0061",
+      "name": "過埤里",
+      "townCode": "10012010",
+      "mapId": "10012010041",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1431
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1151
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5017,
+        "ballots_cast": 2617,
+        "valid_votes": 2582,
+        "invalid_votes": 35
+      },
+      "originalReportingCode": "0061"
+    },
+    {
+      "id": "10:012:00:010:0063",
+      "townshipId": "01:012:00:001:0063",
+      "name": "一甲里",
+      "townCode": "10012010",
+      "mapId": "10012010029",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1086
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          588
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3165,
+        "ballots_cast": 1688,
+        "valid_votes": 1674,
+        "invalid_votes": 14
+      },
+      "originalReportingCode": "0063"
+    },
+    {
+      "id": "10:012:00:010:0064",
+      "townshipId": "01:012:00:001:0064",
+      "name": "二甲里",
+      "townCode": "10012010",
+      "mapId": "10012010073",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1288
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          791
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3748,
+        "ballots_cast": 2106,
+        "valid_votes": 2079,
+        "invalid_votes": 27
+      },
+      "originalReportingCode": "0064"
+    },
+    {
+      "id": "10:012:00:010:0065",
+      "townshipId": "01:012:00:001:0065",
+      "name": "龍成里",
+      "townCode": "10012010",
+      "mapId": "10012010074",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          958
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          505
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2667,
+        "ballots_cast": 1478,
+        "valid_votes": 1463,
+        "invalid_votes": 15
+      },
+      "originalReportingCode": "0065"
+    },
+    {
+      "id": "10:012:00:010:0066",
+      "townshipId": "01:012:00:001:0066",
+      "name": "鎮南里",
+      "townCode": "10012010",
+      "mapId": "10012010016",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1347
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          884
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3928,
+        "ballots_cast": 2269,
+        "valid_votes": 2231,
+        "invalid_votes": 38
+      },
+      "originalReportingCode": "0066"
+    },
+    {
+      "id": "10:012:00:010:0067",
+      "townshipId": "01:012:00:001:0067",
+      "name": "富甲里",
+      "townCode": "10012010",
+      "mapId": "10012010055",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          658
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          393
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2207,
+        "ballots_cast": 1075,
+        "valid_votes": 1051,
+        "invalid_votes": 24
+      },
+      "originalReportingCode": "0067"
+    },
+    {
+      "id": "10:012:00:010:0068",
+      "townshipId": "01:012:00:001:0068",
+      "name": "善美里",
+      "townCode": "10012010",
+      "mapId": "10012010076",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1459
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          933
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4613,
+        "ballots_cast": 2419,
+        "valid_votes": 2392,
+        "invalid_votes": 27
+      },
+      "originalReportingCode": "0068"
+    },
+    {
+      "id": "10:012:00:010:0069",
+      "townshipId": "01:012:00:001:0069",
+      "name": "富榮里",
+      "townCode": "10012010",
+      "mapId": "10012010075",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          607
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          462
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 1986,
+        "ballots_cast": 1081,
+        "valid_votes": 1069,
+        "invalid_votes": 12
+      },
+      "originalReportingCode": "0069"
+    },
+    {
+      "id": "10:012:00:010:0070",
+      "townshipId": "01:012:00:001:0070",
+      "name": "南和里",
+      "townCode": "10012010",
+      "mapId": "10012010077",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          931
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          506
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2450,
+        "ballots_cast": 1452,
+        "valid_votes": 1437,
+        "invalid_votes": 15
+      },
+      "originalReportingCode": "0070"
+    },
+    {
+      "id": "10:012:00:010:0071",
+      "townshipId": "01:012:00:001:0071",
+      "name": "南成里",
+      "townCode": "10012010",
+      "mapId": "10012010056",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1598
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          867
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 4383,
+        "ballots_cast": 2492,
+        "valid_votes": 2465,
+        "invalid_votes": 27
+      },
+      "originalReportingCode": "0071"
+    },
+    {
+      "id": "10:012:00:010:0072",
+      "townshipId": "01:012:00:001:0072",
+      "name": "天興里",
+      "townCode": "10012010",
+      "mapId": "10012010033",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1199
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          751
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3400,
+        "ballots_cast": 1987,
+        "valid_votes": 1950,
+        "invalid_votes": 37
+      },
+      "originalReportingCode": "0072"
+    },
+    {
+      "id": "10:012:00:010:0073",
+      "townshipId": "01:012:00:001:0073",
+      "name": "大德里",
+      "townCode": "10012010",
+      "mapId": "10012010058",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1300
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          813
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 3731,
+        "ballots_cast": 2155,
+        "valid_votes": 2113,
+        "invalid_votes": 42
+      },
+      "originalReportingCode": "0073"
+    },
+    {
+      "id": "10:012:00:010:0074",
+      "townshipId": "01:012:00:001:0074",
+      "name": "五福里",
+      "townCode": "10012010",
+      "mapId": "10012010044",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1065
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          658
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2918,
+        "ballots_cast": 1739,
+        "valid_votes": 1723,
+        "invalid_votes": 16
+      },
+      "originalReportingCode": "0074"
+    },
+    {
+      "id": "10:012:00:010:0075",
+      "townshipId": "01:012:00:001:0075",
+      "name": "福興里",
+      "townCode": "10012010",
+      "mapId": "10012010030",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          1869
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          1094
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 5239,
+        "ballots_cast": 3004,
+        "valid_votes": 2963,
+        "invalid_votes": 41
+      },
+      "originalReportingCode": "0075"
+    },
+    {
+      "id": "10:012:00:010:0076",
+      "townshipId": "01:012:00:001:0076",
+      "name": "福祥里",
+      "townCode": "10012010",
+      "mapId": "10012010078",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          959
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          459
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2547,
+        "ballots_cast": 1439,
+        "valid_votes": 1418,
+        "invalid_votes": 21
+      },
+      "originalReportingCode": "0076"
+    },
+    {
+      "id": "10:012:00:010:0077",
+      "townshipId": "01:012:00:001:0077",
+      "name": "福誠里",
+      "townCode": "10012010",
+      "mapId": "10012010050",
+      "votes": [
+        [
+          "2005-mayor:高雄县:regional:高雄县:1",
+          984
+        ],
+        [
+          "2005-mayor:高雄县:regional:高雄县:2",
+          546
+        ]
+      ],
+      "statistics": {
+        "registered_voters": 2878,
+        "ballots_cast": 1556,
+        "valid_votes": 1530,
+        "invalid_votes": 26
+      },
+      "originalReportingCode": "0077"
+    }
+  ],
+  "held": [
+    {
+      "id": "10:012:00:010:0040",
+      "townshipId": "01:012:00:001:0040",
+      "name": "埤頂里",
+      "reason": "95.01.01 receives former 美齡里 (later geometry not election-date)"
+    },
+    {
+      "id": "10:012:00:010:0041",
+      "townshipId": "01:012:00:001:0041",
+      "name": "中正里",
+      "reason": "95.01.01 receives former 美齡里 (later geometry not election-date)"
+    },
+    {
+      "id": "10:012:00:010:0062",
+      "townshipId": "01:012:00:001:0062",
+      "name": "正義里",
+      "reason": "95.01.01 splits off 保安里 (government official year95 table and Fongshan HRO historical gazette)"
+    }
+  ],
+  "removedUnitFieldKeys": [
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0001",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0002",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0003",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0004",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0005",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0006",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0007",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0008",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0009",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0010",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0011",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0012",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0013",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0014",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0015",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0016",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0017",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0018",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0019",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0020",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0021",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0022",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0023",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0024",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0025",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0026",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0027",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0028",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0029",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0030",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0031",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0032",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0033",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0034",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0035",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0036",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0037",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0038",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0039",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0042",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0043",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0044",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0045",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0046",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0047",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0048",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0049",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0050",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0051",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0052",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0053",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0054",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0055",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0056",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0057",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0058",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0059",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0060",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0061",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0063",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0064",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0065",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0066",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0067",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0068",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0069",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0070",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0071",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0072",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0073",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0074",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0075",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0076",
+      "reference_geometry_match"
+    ],
+    [
+      "village:2005-mayor-regional:10012:10012010",
+      "10:012:00:010:0077",
+      "reference_geometry_match"
+    ]
+  ],
+  "proofLimits": "Same date and exact source town/village names and code identities. Independent ballot original counted independently. Reuse previously verified historical reference geometry without extending geometry or asserting election-day legal boundary. Three held remain. No votes, stats, sourceCodes, legal boundaries or other gaps modified."
+}
