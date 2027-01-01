@@ -37,7 +37,9 @@ function checkOld(read,s,parent){
 }
 const fresh=require('./council-reporting-hsinchu-six-scopes.cjs');
 function check(read,s,parent){
- const newest=s.hsinchu777BaoshanGroup?require('./council-reporting-hsinchu-777-baoshan-whole-group.cjs').check(read,s,parent):{base:s,additional:[]};const {base:prior,additional}=fresh.check(read,newest.base,parent),old=checkOld(read,prior,parent);
- return {base:old.base,groups:[...old.groups,...additional.filter(u=>u.unitType==='combined'),...newest.additional],additional,newest:newest.additional};
+ const newest777=require('./council-reporting-hsinchu-777-five-scope.cjs').check(read,s,parent);
+ const newest776=require('./council-reporting-hsinchu-776-three-whole-groups.cjs').check(read,newest777.base,parent);const base776=newest776.base;
+ const newest=base776.hsinchu777BaoshanGroup?require('./council-reporting-hsinchu-777-baoshan-whole-group.cjs').check(read,base776,parent):{base:base776,additional:[]};const {base:prior,additional}=fresh.check(read,newest.base,parent),old=checkOld(read,prior,parent);
+ return {base:old.base,groups:[...old.groups,...additional.filter(u=>u.unitType==='combined'),...newest.additional],additional,newest:newest.additional,new776:newest776.additional,new776Checks:newest776.checks,new777:newest777.additional,new777Checks:newest777.checks,new777Archive:newest777.promotedArchive??0};
 }
 module.exports={check,archiveFile};

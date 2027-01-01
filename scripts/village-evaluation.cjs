@@ -632,6 +632,11 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=checked.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=checked.linked*4;
     r.archivedStandaloneRowsPromoted=r.ballot==='plains'?5:10;
+    if(r.ballot==='mountain'&&read(r.file).acceptance?.fiveRemainingScopeEvidence==='reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json'){
+     if(checked.linked!==165||checked.archiveOnly!==7)throw Error('新竹县山地#777三个旧档正式采用范围不符 '+r.id);
+     r.archivedAdditionalStandaloneRowsPromoted=3;
+     r.archivedAdditionalStandaloneRowsSource='reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json';
+    }
     if(r.ballot==='mountain'&&read(r.file).hsinchu777BaoshanGroup){r.archivedAdditionalWholeGroupsPromoted=1;r.archivedAdditionalWholeGroupSource='assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json';}
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',

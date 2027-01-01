@@ -166,7 +166,7 @@ function activeArchiveExisting(read,s,p){
  A.equal(linked,2+(s.acceptance?.directExtensionUnits??0)+(s.acceptance?.noticeExtensionUnits??0));A.equal(linked,expected.size);return {linked,archiveOnly:a.units.length-linked};
 }
 const whole=require('./council-reporting-hcyl-whole-groups.cjs');
-function audit(read,s,parent){const {base,groups,additional}=whole.check(read,s,parent);const old=auditExisting(read,base,parent);return {checks:old.checks+[...groups,...additional.filter(u=>u.unitType!=='combined')].reduce((n,u)=>n+u.votes.length+4,0),issues:old.issues};}
-function activeArchive(read,s,p){const {base,groups,additional,newest}=whole.check(read,s);const old=activeArchiveExisting(read,base,p),n=groups.length-newest.length+additional.filter(u=>u.unitType!=='combined').length;return {linked:old.linked+n,archiveOnly:old.archiveOnly-n};}
+function audit(read,s,parent){const {base,groups,additional,new776Checks,new777Checks}=whole.check(read,s,parent);const old=auditExisting(read,base,parent);return {checks:old.checks+[...groups,...additional.filter(u=>u.unitType!=='combined')].reduce((n,u)=>n+u.votes.length+4,0) +new776Checks+new777Checks,issues:old.issues};}
+function activeArchive(read,s,p){const {base,groups,additional,newest,new777Archive}=whole.check(read,s);const old=activeArchiveExisting(read,base,p),n=groups.length-newest.length+additional.filter(u=>u.unitType!=='combined').length+new777Archive;return {linked:old.linked+n,archiveOnly:old.archiveOnly-n};}
 module.exports={audit,activeArchive};
 
