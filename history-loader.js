@@ -295,6 +295,7 @@
  versions['history-coverage.js']+='-council2022-chiayi-county-original-source-v1';
  versions['history-coverage.js']+='-council2022-yilan-county-original-source-v1';
  versions['history-coverage.js']='20261230-ph90roll-'+versions['history-coverage.js'];
+ versions['history-coverage.js']='20270101-gov94check-'+versions['history-coverage.js'];
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

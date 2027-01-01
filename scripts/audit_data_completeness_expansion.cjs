@@ -28,7 +28,13 @@ function scanExpansionCoverage(result){
    push(field,m.auditState||'unverified',m.label+'：'+m.complete+' / '+(m.total??'待确认分母')+'；专项统计及来源核查，不等同缺失候选人数。');
   }
   if(e.status==='conflict'||e.verificationStatus==='conflict')push('source_conflict','conflict',[e.sourceConflictNote,...(e.coverageNotes||[])].filter(Boolean).join('；'));
-  if(e.verificationStatus!=='verified')push('source_verification','unverified','依当届原件独立核实；已收录、暂存和已核实分别记录。');
+  // A pending boundary does not invalidate a complete, independent source replay.
+  const summary=e.verificationSummary,dims=e.evidenceDimensions;
+  const boundaryOnly=e.status==='core'&&e.verificationStatus==='partial'&&
+   dims?.source===true&&dims.roster===true&&dims.geography===true&&dims.boundary===false&&
+   Number.isSafeInteger(summary?.total)&&summary.total>0&&summary.total===e.verifiedFieldCount&&
+   summary.passed===summary.total&&summary.conflicts===0&&summary.unread===0;
+  if(e.verificationStatus!=='verified'&&!boundaryOnly)push('source_verification','unverified','依当届原件独立核实；已收录、暂存和已核实分别记录。');
   if(all)push('historical_boundary','unverified','适用的历史测绘边界待独立核查；非地域名单不绘制边界。');
  }
  // Do not mix list groups with individual candidates or repeat county totals.
