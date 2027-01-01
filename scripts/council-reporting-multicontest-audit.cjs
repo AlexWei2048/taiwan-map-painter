@@ -30,6 +30,37 @@ function assertHsinchuSixArchive(read,u,k,overlaps,held){
  const e=u.stationEvidence[0];assert.deepEqual([e.station,e.rows??e.excelRows,e.originalLabelLines],[q.station,q.bookRows,q.rawLabelLines]);
  assert.deepEqual([u.statisticsAfter,u.candidateVotesControlOnly],[q.stats,q.votes]);
 }
+const HC777_FILE='reports/research-handoffs/20270101-hsinchu-777-five-scope/proof.json';
+const HC777_WITNESSES=Object.freeze({
+ '4c6866d926d5b7a0f4b09b7c':['2026-11-28:council:10004:13:竹北市:東平里',['0012','0013']],
+ '71a09e1257030b31fd371193':['2026-11-28:council:10004:13:關西鎮:南山里',[]],
+ '81144660aeb8d4d1945d33af':['2026-11-28:council:10004:13:關西鎮:西安里',['0264']]
+});
+function assertHsinchu777Archive(read,u,k,overlaps,held,raw){
+ assert.equal(k,'10004:mountain');assert.ok(!held);
+ assert.equal(sha(HC777_FILE),'255c916791f2116bf63740cbd33ca3d82653826aafccfc8349d0e6ec8147735d');
+ const witness=HC777_WITNESSES[u.reportingKey];assert.ok(witness,'Hsinchu #777 exact original-print key required');
+ assert.equal(overlaps.length,1,'Hsinchu #777 one exclusive formal witness');
+ const v=overlaps[0],p=read(HC777_FILE);assert.equal(p.sourcePR,777);
+ const qs=p.rows.filter(q=>q.unit.id===witness[0]);assert.equal(qs.length,1);const q=qs[0];
+ assert.deepEqual(v,q.unit);assert.equal(v.sourceId,'20270101-hsinchu-777-five-scope');
+ assert.equal(v.unitType,'village');assert.equal(v.sourceCode,null);assert.equal(v.boundaryStatus,'missing');
+ assert.deepEqual([u.contestId,u.townOfficial,u.originalMembers,u.workbookSha256],[v.contestId,v.townOfficial,[v.nameOfficial],p.workbookSHA256]);
+ assert.deepEqual([u.statisticsAfter,u.candidateVotesControlOnly],[v.statistics,Object.fromEntries(v.votes)]);
+ assert.deepEqual(sorted(q.zeroOutside.map(x=>x.station)),sorted(witness[1]));
+ assert.deepEqual(sorted(q.allStations.map(x=>x.station)),sorted(u.stationEvidence.map(x=>x.station)));
+ assert.deepEqual(sorted(v.stationIds),sorted(q.allStations.filter(x=>!witness[1].includes(x.station)).map(x=>x.station)));
+ assert.equal(new Set(q.allStations.map(x=>x.station)).size,q.allStations.length);
+ for(const r of q.allStations){
+  const source=raw.get(u.contestId+':'+r.station),ev=u.stationEvidence.find(x=>x.station===r.station),rows=[r.sourceLocator.row,...r.sourceLocator.continuationRows];
+  assert.ok(source&&ev);assert.deepEqual([source.town,source.sheet,source.rows,source.lines,source.statistics,source.votes],[u.townOfficial,r.sourceLocator.sheet,rows,r.rawLabelLines,r.stats,r.votes]);
+  assert.deepEqual([ev.sheet??ev.worksheet,ev.rows??ev.excelRows,ev.originalLabelLines],[source.sheet,source.rows,source.lines]);
+  if(witness[1].includes(r.station)){
+   assert.deepEqual(q.zeroOutside.find(x=>x.station===r.station),r);assert.ok([...Object.values(r.stats),...Object.values(r.votes)].every(n=>n===0));
+  }else assert.ok(v.stationIds.includes(r.station)&&v.stationEvidence.some(x=>x.id===r.station));
+ }
+ return u.reportingKey;
+}
 function audit(read,old){
  const m=read(FILE),base=read('assets/village-elections/manifest.json'),history=read('assets/history-2026.json');
  assert.equal(m.date,'2026-11-28');assert.equal(m.office,'council');assert.equal(m.grain,GRAIN);assert.equal(m.sourceArchive.sha256,ZIP);
@@ -43,7 +74,7 @@ function audit(read,old){
  assert.equal(m.heldRows,0);
  const controls=read(m.control.file);assert.equal(controls.grain,'raw_source_audit_control_not_new_precinct_returns');assert.deepEqual(controls.sourceArchive,m.sourceArchive);assert.equal(controls.contests.length,19);
  const raw=new Map(),scope=new Map(),mapped=new Map(),source=new Map(),seenGroups=new Set(),seenStations=new Set(),output={};
- const hsinchuLinked=new Map();
+ const hsinchuLinked=new Map(),hsinchu777Seen=new Set();
  let nrows=0;
  for(const c of controls.contests){
   const k=c.countyCode+':'+c.ballot, spec=SPECS[k];assert.ok(spec&&!source.has(c.contestId));assert.ok(!old.groups[k]);source.set(c.contestId,c);
@@ -186,6 +217,8 @@ function audit(read,old){
    // Every overlapping #946 original row is one of six independently admitted
    // exact keys: no zero-outside controls are present in this archive.
    assertHsinchuSixArchive(read,u,k,overlaps,held);
+  }else if(code==='10004'&&overlaps.some(v=>v.sourceId==='20270101-hsinchu-777-five-scope')){
+   const key777=assertHsinchu777Archive(read,u,k,overlaps,held,raw);assert.ok(!hsinchu777Seen.has(key777));hsinchu777Seen.add(key777);
   }else if(code==='10008'&&overlaps.some(v=>v.sourceId==='824-direct-zero-20261223')){
    const proof=read('reports/research-handoffs/20261223-nantou-824-direct-zero/proof.json').groups.filter(x=>x.ballot===b&&x.reportingKey===u.reportingKey);
    assert.ok(!held);assert.equal(proof.length,1);assert.equal(overlaps.length,1);const q=proof[0],v=overlaps[0];
@@ -210,9 +243,11 @@ function audit(read,old){
   }
   assert.deepEqual(count,f.counts);output[k]={file:f.file,...count,...(adopted?{adoptedIntoVillage:adopted}:{})};combine(totals,count);
  }
+ const mountain=mapped.get('10004:mountain').some(v=>v.sourceId==='20270101-hsinchu-777-five-scope');
+ assert.deepEqual(sorted(hsinchu777Seen),mountain?sorted(Object.keys(HC777_WITNESSES)):[]);
  for(const [k,s] of Object.entries(SPECS))assert.equal(output[k].rows,s[1]);
  assert.deepEqual(totals,m.totals);assert.equal(totals.rows,946);assert.equal(totals.statisticsFields,3784);assert.equal(totals.stationRows,1922);assert.equal(totals.zero,127);assert.equal(totals.combined,21);assert.equal(seenGroups.size,946);
  return {file:FILE,grain:GRAIN,groups:output,...totals,heldRows:0,controlStationRows:nrows,priorYilanResearchGroups:193,priorHsinchuResearchGroups:23,priorYilanDifferencesHeld:3,priorYilanWorkbookOnlyHeld:32};
 }
-module.exports={audit,assertHsinchuSixArchive};
+module.exports={audit,assertHsinchuSixArchive,assertHsinchu777Archive};
 
