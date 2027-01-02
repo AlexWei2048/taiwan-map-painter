@@ -55,8 +55,16 @@ function audit(read,old){
   }else if(c.countyCode==='10010'){
    assert.equal(county.length,1);
    const spec=require('./council-reporting-chiayi-772-intake-audit.cjs');
-   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile,42]);
-   spec.audit(read,read(county[0].file),history);
+   const formal=read(county[0].file);
+   // Preserve #917's frozen 42-unit predecessor after authenticating the
+   // separately admitted 64 exact positive scopes and its later code-only layer.
+   // Keep mapped below on the full current shard to check #917 disjointness.
+   let prior=formal;
+   if(formal.chiayi64Extension||formal.units.some(u=>u.sourceId==='20270101-chiayi-772-64-exact')){
+    const n=require('./council-reporting-chiayi-772-64-exact.cjs').source(read,formal,history);
+    prior=n.old;assert.deepEqual([county[0].file,county[0].units,formal.units.length,prior.units.length,n.checks,n.archiveOverlap,n.archiveTotal,n.archiveOnly],[spec.dataFile,106,106,42,320,46,92,46]);
+   }else assert.deepEqual([county[0].file,county[0].units],[spec.dataFile,42]);
+   assert.equal(prior.units.length,42);spec.audit(read,prior,history);
   }else if(c.countyCode==='10017'){
    assert.equal(county.length,1);
    const spec=require('./council-reporting-keelung-762-intake-audit.cjs');
