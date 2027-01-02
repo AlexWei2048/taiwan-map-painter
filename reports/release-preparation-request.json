@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-2018-islands-two-sources-2004-keelung-tainan137-reference-display-after-1484",
+  "reviewRevision": "20270102-2018-islands-two-sources-2004-keelung-tainan137-reference-display-after-1484-strict-original-replay-and-cache-retry2",
   "release": "release/20270102-2018-islands-two-sources-2004-keelung-tainan137-reference-display-after-1484",
   "base": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
   "acceptedCandidates": [
-    "f07c47bb6268d9654574279575698e4a62f61a5e",
-    "43c7a2eceb6e398ea47ce7b7ff32322df5cfd140",
+    "e87b8d52274937ef10a8ba4e89b2ff1672f68209",
+    "16ace96918689851a56a768de9b33b9ddd0ebf32",
     "26bba3e1d6211ab9f527607906bd29c3197bbadc",
     "ea76e3443d6d5d941ea7b8d4a3d51d6cb5d3a3d2",
     "631b261d6879afb771083dd4ddc0efe2cf0d428f",
@@ -16,10 +16,11 @@
     "2018金门、连江议员原始来源各一真实核心source键：实际完整裸OpenCC审计8/8与10/10，原候选人35/13、正式当选19/9、连江8原合报整组均保留；金门谢东龙NCCU原Y异文、1767票正式落选不改，签章原公告及原三源差异完整。预期核心净减少2，其他字段/县市实际生成逐键核验。",
     "2004区域民代基隆及原台南市137精确历史参考，基隆59均原定位升级，原台南市78含41首次绘制与37定位升级，合计96定位升级、41实际新增。原票、原统计单元、正式sourceCodes、候选人、整组、法界及其他图层保持。仅新增137 reference_geometry_match，真实地图不把历史参考当投票日法律区界，旧2005台南85×3源/图精确保留。",
     "新北2024/2026原件邻级局部调整：仅对应6/10村显示跨年范围不可直接比较，原票、匹配、geometry、合报与跨年计算不改，0数据/地图/任务新增。本批独立记录真实来源/显示，不把警示当缺口完成。",
-    "72 map/31 source固定路径及5保留harness，旧cache边界48文件精确更新、1619逐raw加载路线仅10017/10021变化；既有桃园1042、原122/116、原5冻结地图修正、原李乾龙审计护字、历史台账/四库均保留。正式物化四输出与两步覆盖精确Git pins，正式生成、全保护、线上及看板实际验收均必须通过。"
+    "72 map/31 source固定路径及5保留harness，旧cache边界48文件精确更新、1619逐raw加载路线仅10017/10021变化；既有桃园1042、原122/116、原5冻结地图修正、原李乾龙审计护字、历史台账/四库均保留。正式物化四输出与两步覆盖精确Git pins，正式生成、全保护、线上及看板实际验收均必须通过。",
+    "第一次标准生成的三个真实失败：旧台南255原件重放仅精确逆剥新78原文件，旧历史aggregate严格取helper.shard，combined dialog只核同一真实loader标签与唯一独立marker；原四产物、原票地图及生成口径完全不变。"
   ],
   "apply2018IslandsCouncilNextComposite": true,
-  "reviewed2018IslandsCouncilCompositeEvidence": "2c996ec2dd78a279ec18ed75f3fd456e1d21d2c0",
-  "reviewed2018IslandsCouncilCompositeStage": "43c7a2eceb6e398ea47ce7b7ff32322df5cfd140",
-  "reviewedKeelungTainan137MapStage": "f07c47bb6268d9654574279575698e4a62f61a5e"
+  "reviewed2018IslandsCouncilCompositeEvidence": "f2aae6df73ad831a54649290a9808bb17888cb2d",
+  "reviewed2018IslandsCouncilCompositeStage": "16ace96918689851a56a768de9b33b9ddd0ebf32",
+  "reviewedKeelungTainan137MapStage": "e87b8d52274937ef10a8ba4e89b2ff1672f68209"
 }

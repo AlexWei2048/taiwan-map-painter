@@ -5,10 +5,10 @@ ROOT=Path(__file__).resolve().parents[1]
 MANIFEST='sources/history-expansion/research/2018-islands-council-next-keelung-tainan137-composite/file-pins.json'
 REPLAY='sources/history-expansion/research/2018-kinmen-council-complete-source/replay-1484-composite.py'
 REPLAY_LIEN='sources/history-expansion/research/2018-lienchiang-council-complete-source/replay-1484-composite.py'
-EXPECTED_MANIFEST='2c996ec2dd78a279ec18ed75f3fd456e1d21d2c0'
-EXPECTED_STAGE='43c7a2eceb6e398ea47ce7b7ff32322df5cfd140'
-EXPECTED_MAP_STAGE='f07c47bb6268d9654574279575698e4a62f61a5e'
-EXPECTED_MAP_TREE='3ee3ee8fc9828292bb158262fa10bdb9d6d2303d'
+EXPECTED_MANIFEST='f2aae6df73ad831a54649290a9808bb17888cb2d'
+EXPECTED_STAGE='16ace96918689851a56a768de9b33b9ddd0ebf32'
+EXPECTED_MAP_STAGE='e87b8d52274937ef10a8ba4e89b2ff1672f68209'
+EXPECTED_MAP_TREE='8722baced14d8cc9161f23df04cff2bd8d50d872'
 EXPECTED_MAIN_TREE='d6c003c0b3fbcc778c2f5beb5ff91adaeee49452'
 EXPECTED_REPLAY='f4adea255368387c2095342bf055de7a6423c7e9'
 EXPECTED_REPLAY_LIEN='55ac6b098151fad590fe7ac27ccbdd24fefed0a0'
@@ -57,9 +57,9 @@ def main():
     assert hash_path(MANIFEST)==EXPECTED_MANIFEST and hash_path(REPLAY)==EXPECTED_REPLAY and hash_path(REPLAY_LIEN)==EXPECTED_REPLAY_LIEN
     pins=json.loads(Path(MANIFEST).read_text());assert pins['schemaVersion']==2 and set(pins['baseRuntime'])==set(pins['outputRuntime'])==RUNTIME and set(pins['unchangedRuntime'])==UNCHANGED
     assert pins['reviewedMapStage']==EXPECTED_MAP_STAGE and pins['reviewedMapTree']==EXPECTED_MAP_TREE and git('rev-parse',EXPECTED_MAP_STAGE+'^{tree}')==EXPECTED_MAP_TREE
-    assert len(pins['reviewedMapFiles'])==72 and len(pins['reviewedSourceFiles'])==31 and len(pins['retainedSourceHarnessFiles'])==5
+    assert len(pins['reviewedMapFiles'])==73 and len(pins['reviewedSourceFiles'])==32 and len(pins['retainedSourceHarnessFiles'])==4 and pins['rebasedSourceHarnessPreimages']=={'tests/history-combined-dialog-scope.test.cjs':'29d9573e1e2d1f00da5e23958ca9bd314f9ad8f9'}
     assert set(pins['baseMainRuntime'])==RUNTIME|UNCHANGED and pins['coveredSourceKeys']==2 and pins['expectedHistoricalReferenceFields']==137 and pins['referenceMapNew']==41 and pins['locatorUpgrades']==96
-    for p,h in {**pins['baseMainRuntime'],**pins['retainedSourceHarnessFiles']}.items():assert git('rev-parse',main+':'+p)==h,p
+    for p,h in {**pins['baseMainRuntime'],**pins['retainedSourceHarnessFiles'],**pins['rebasedSourceHarnessPreimages']}.items():assert git('rev-parse',main+':'+p)==h,p
     for p,h in {**pins['baseRuntime'],**pins['unchangedRuntime'],**pins['reviewedMapFiles']}.items():assert git('rev-parse',EXPECTED_MAP_STAGE+':'+p)==h,p
     retainedMap={p:pins['reviewedSourceFiles'].get(p,h) for p,h in pins['reviewedMapFiles'].items()}
     assert set(pins['reviewedMapFiles'])&set(pins['reviewedSourceFiles'])=={'tests/closed-pr291-jianshi1998-shared-cache.test.cjs','tests/history-2009-miaoli-penghu-cache.test.cjs','tests/history-city-council-1989-incumbency.test.cjs','tests/yunlin-village-assets-version.test.cjs'}

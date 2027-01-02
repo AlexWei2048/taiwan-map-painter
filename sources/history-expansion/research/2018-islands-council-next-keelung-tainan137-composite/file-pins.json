@@ -25,15 +25,15 @@
     "history-village-core.js": "0b8659785547d9540ccc1270bac834abbec211e7",
     "history-villages.js": "3deb42bd8a94655c4790096f3ec4b53600cbc98e"
   },
-  "reviewedMapStage": "f07c47bb6268d9654574279575698e4a62f61a5e",
-  "reviewedMapTree": "3ee3ee8fc9828292bb158262fa10bdb9d6d2303d",
+  "reviewedMapStage": "e87b8d52274937ef10a8ba4e89b2ff1672f68209",
+  "reviewedMapTree": "8722baced14d8cc9161f23df04cff2bd8d50d872",
   "reviewedMapFiles": {
     "history-village-core.js": "0b8659785547d9540ccc1270bac834abbec211e7",
     "history-villages.js": "3deb42bd8a94655c4790096f3ec4b53600cbc98e",
     "tests/village-browser.mjs": "855d42a8c6ccb4e112321d5404c5e0d822a4edce",
     "tests/history-villages-ntpc-2026-partial-transfer-notice.test.cjs": "309abc6794b7a91869dd6411c9544825503b6af4",
     "tests/history-2004-keelung-stable59.test.cjs": "7b038415a7789f7992426341c562faf81d7d660a",
-    "tests/history-dated-village-map.test.cjs": "a3575736359725b1eed54a40429e8c4d70ad3b67",
+    "tests/history-dated-village-map.test.cjs": "66b4f6407c40371cdd8067f326f7d68489bfdaaf",
     "scripts/village-reconciliation.cjs": "72870530e52b030282db947a31860251531627af",
     "tests/helpers/keelung2004-stable59-proof.cjs": "519591a1746bc93c45570e5e2c000d4337feb1e6",
     "tests/helpers/penghu-original-reference.cjs": "91b3179a607930275d30e2bb5b216b04a95c0886",
@@ -99,7 +99,8 @@
     "assets/village-elections/2004-legislative-regional/10021.json": "fe6d540bd7edde044ad7a609ef2a0807cd92d030",
     "assets/village-history/2011-01-01/10021-2004-east-stable41-reference.json": "ec2a0cb45a7aa699f7f1a4d2a9f60ea7a10453bd",
     "sources/history-expansion/research/2004-tainan-city-stable78/originals.tar.gz": "c4162e9f5e8e2bd3cb2490206b86ae5370b30a59",
-    "sources/history-expansion/research/2004-tainan-city-stable78/verify.py": "3c2179914529b6dfe7d844a09591b671f2e750d2"
+    "sources/history-expansion/research/2004-tainan-city-stable78/verify.py": "3c2179914529b6dfe7d844a09591b671f2e750d2",
+    "sources/history-expansion/research/2005-tainan-city-stable-three-ballots255/verify.py": "8847ef444247135329699cccfaf9f05c5a17f0f5"
   },
   "reviewedSourceFiles": {
     "tests/history-2018-kinmen-council-complete-source.test.cjs": "097aea20d72a3d15e7b03393d51ffef113d413e7",
@@ -132,11 +133,11 @@
     "sources/history-expansion/research/2018-lienchiang-council-complete-source/replay.py": "c6bc8248d1493bb314cc85f63047996c9e55cceb",
     "sources/history-expansion/research/2018-lienchiang-council-complete-source/tickets.json": "48f6eab79d1a649b79d0808ed888c4a371f4dd9b",
     "sources/history-expansion/research/2018-lienchiang-council-complete-source/tv.csv": "a0e92715ce2cd6f42c373038fd13d85db91dcafc",
-    "sources/history-expansion/research/2018-lienchiang-council-complete-source/replay-1484-composite.py": "55ac6b098151fad590fe7ac27ccbdd24fefed0a0"
+    "sources/history-expansion/research/2018-lienchiang-council-complete-source/replay-1484-composite.py": "55ac6b098151fad590fe7ac27ccbdd24fefed0a0",
+    "tests/history-combined-dialog-scope.test.cjs": "a44c7d1b799b1be956e952a3e43b03306d50fc1b"
   },
   "retainedSourceHarnessFiles": {
     "tests/taoyuan-790-dated-reference.test.cjs": "c581c64eeb0803b0154504219d126b1c75e176ef",
-    "tests/history-combined-dialog-scope.test.cjs": "29d9573e1e2d1f00da5e23958ca9bd314f9ad8f9",
     "tests/2022-town13-council52-source.test.cjs": "3c2bcf4ee4077fb5e768cd22b106f02410bdaec1",
     "tests/2026-council-workbook-rows.test.cjs": "b0c4115baf6aae6d72b44a40d39c241f6ce24739",
     "tests/history-coverage-2012-new-taipei-li-qianlong-audit-glyph.test.cjs": "0d599f19124c5838635b1d8300f766c50bd29c5b"
@@ -172,5 +173,8 @@
     "lienchiang": "-lienchiang2018-complete-council-source-v1"
   },
   "referenceMapNew": 41,
-  "locatorUpgrades": 96
+  "locatorUpgrades": 96,
+  "rebasedSourceHarnessPreimages": {
+    "tests/history-combined-dialog-scope.test.cjs": "29d9573e1e2d1f00da5e23958ca9bd314f9ad8f9"
+  }
 }
