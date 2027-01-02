@@ -1919,3 +1919,33 @@ test('2004 Hsinchu East Taitung City and Xinying 116 exact historical references
   assert.ok(await p.evaluate(({file,version})=>performance.getEntriesByType('resource').some(e=>e.name.includes(file+'?v=')&&e.name.endsWith(version)),{file,version}));await p.close();
  }
 });
+
+test('2004 Tainan city 41 newly rendered and 37 location upgrades retain old locations and original CEC result popup source',{timeout:120000},async t=>{
+ const C=require('../history-village-core.js'),H=require('./helpers/tn2004city-stable78-proof.cjs'),P=JSON.parse(await readFile('reports/research-handoffs/20270102-2004-tainan-city-stable78/proof.json','utf8')),s=JSON.parse(await readFile(P.sourceFile,'utf8')),old=H.verifyAndPriorTN0421(s,C).shard,G=require('../assets/village-geography.json'),f=(await Promise.all(P.geometryFiles.map(async x=>JSON.parse(await readFile(x,'utf8'))))).flat(),plan=C.shardGeometrySelection(G,s),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f),l=C.displayLocations(s,plan,f,m,g,G);
+ const p=await page(t,route('legislative',2004,'台南市','regional'));
+ await p.waitForFunction(()=>{const d=HistoryVillages.getData();return d?.shards?.some(s=>s.countyCode==='10021'&&s.year===2004)&&d.matches.size===220&&d.displayOnly.size===2&&document.querySelectorAll('#villageMap path[data-unit]').length===222;});
+ const paths=await p.evaluate(()=>[...document.querySelectorAll('#villageMap path[data-unit]')].map(e=>[e.dataset.unit,e.dataset.locationOnly==='true']).sort((a,b)=>a[0].localeCompare(b[0])));assert.deepEqual(paths,[...m.keys()].map(id=>[id,false]).concat([...l.keys()].map(id=>[id,true])).sort((a,b)=>a[0].localeCompare(b[0])));
+ for(const town of ['東區','南區']){
+  const row=P.rows.find(r=>r.town===town),u=s.units.find(x=>x.id===row.id),ids=[...m.keys(),...l.keys()].filter(id=>s.units.some(x=>x.id===id&&x.townCode===u.townCode)).sort();
+  await p.selectOption('#villageTownFilter',u.townCode);await p.waitForFunction(({town,ids})=>document.querySelector('#villageTownFilter').value===town&&JSON.stringify([...document.querySelectorAll('#villageMap path[data-unit]')].map(e=>e.dataset.unit).sort())===JSON.stringify(ids),{town:u.townCode,ids});
+  const shape=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');assert.notEqual(await shape.getAttribute('data-location-only'),'true');await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.match(await p.locator('#historyDialogMessage').innerText(),/历史参考边界/);assert.equal(await p.locator('#historyDialogMessage a').count(),1);assert.equal(await p.locator('#historyDialogMessage a').getAttribute('href'),s.provenance[0].url);
+  const popup=await p.locator('#historyDialogRows tr').evaluateAll(rs=>rs.map(r=>[Number(r.cells[0].textContent.trim()),Number(r.cells[5].textContent.replace(/,/g,'').trim())]).sort((a,b)=>a[0]-b[0]));assert.deepEqual(popup,u.votes.map(([id,v])=>[Number(s.candidates.find(c=>c.id===id).number),v]).sort((a,b)=>a[0]-b[0]));
+  await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});assert.deepEqual(await p.locator('#villageDetail table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
+ }
+});
+
+test('2004 Keelung 59 exact historical reference upgrades retain old locations and original CEC result popup source',{timeout:120000},async t=>{
+ const C=require('../history-village-core.js'),H=require('./helpers/keelung2004-stable59-proof.cjs'),P=JSON.parse(await readFile('reports/research-handoffs/20270102-2004-keelung-stable59/proof.json','utf8')),s=JSON.parse(await readFile(P.sourceFile,'utf8')),old=H.verifyAndPriorKeelung2004Stable59(s,C),G=require('../assets/village-geography.json'),f=JSON.parse(await readFile(P.geometry.file,'utf8')),plan=C.shardGeometrySelection(G,s),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f),l=C.displayLocations(s,plan,f,m,g,G);
+ const p=await page(t,route('legislative',2004,'基隆市','regional'));
+ await p.waitForFunction(()=>{const d=HistoryVillages.getData();return d?.shards?.some(s=>s.countyCode==='10017'&&s.year===2004)&&d.matches.size===151&&d.displayOnly.size===3&&document.querySelectorAll('#villageMap path[data-unit]').length===154;});
+ const paths=await p.evaluate(()=>[...document.querySelectorAll('#villageMap path[data-unit]')].map(e=>[e.dataset.unit,e.dataset.locationOnly==='true']).sort((a,b)=>a[0].localeCompare(b[0])));assert.deepEqual(paths,[...m.keys()].map(id=>[id,false]).concat([...l.keys()].map(id=>[id,true])).sort((a,b)=>a[0].localeCompare(b[0])));
+ for(const town of ['七堵區','安樂區','信義區']){
+  const row=P.rows.find(r=>r.town===town),u=s.units.find(x=>x.id===row.id),ids=[...m.keys(),...l.keys()].filter(id=>s.units.some(x=>x.id===id&&x.townCode===u.townCode)).sort();
+  await p.selectOption('#villageTownFilter',u.townCode);await p.waitForFunction(({town,ids})=>document.querySelector('#villageTownFilter').value===town&&JSON.stringify([...document.querySelectorAll('#villageMap path[data-unit]')].map(e=>e.dataset.unit).sort())===JSON.stringify(ids),{town:u.townCode,ids});
+  const shape=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');assert.notEqual(await shape.getAttribute('data-location-only'),'true');await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.match(await p.locator('#historyDialogMessage').innerText(),/历史参考边界/);assert.equal(await p.locator('#historyDialogMessage a').count(),1);assert.equal(await p.locator('#historyDialogMessage a').getAttribute('href'),P.raw[0].url);
+  const popup=await p.locator('#historyDialogRows tr').evaluateAll(rs=>rs.map(r=>[Number(r.cells[0].textContent.trim()),Number(r.cells[5].textContent.replace(/,/g,'').trim())]).sort((a,b)=>a[0]-b[0]));assert.deepEqual(popup,u.votes.map(([id,v])=>[Number(s.candidates.find(c=>c.id===id).number),v]).sort((a,b)=>a[0]-b[0]));
+  await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});assert.deepEqual(await p.locator('#villageDetail table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
+ }
+});

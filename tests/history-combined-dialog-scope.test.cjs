@@ -96,6 +96,9 @@ test('both entries pin real loader content and retain separate combined dialog s
  const s=loader.toString('utf8');assert.equal(s.split("versions['history-2022.js']+='-combined-dialog-scope-ballot-v1';").length,2);
  for(const f of ['index.html','map-v60.html']){
   const html=fs.readFileSync(path.join(root,f),'utf8');
-  assert(html.includes('history-loader.js?v=loader-'+hash+'" data-history-dialog-scope-version="-combined-dialog-scope-ballot-v1"'));
+  const tags=html.match(/<script\b[^>]*\bsrc="history-loader\.js\?v=[^"]+"[^>]*>/g)||[];
+  assert.equal(tags.length,1);
+  assert.ok(tags[0].includes('src="history-loader.js?v=loader-'+hash+'"'));
+  assert.equal(tags[0].split(' data-history-dialog-scope-version="-combined-dialog-scope-ballot-v1"').length,2);
  }
 });

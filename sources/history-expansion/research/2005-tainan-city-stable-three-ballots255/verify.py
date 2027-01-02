@@ -10,7 +10,22 @@ subprocess.run(['pdftotext','-layout','crosswalk.pdf','crosswalk.txt'],check=Tru
 for b,p in pin['ballots'].items():
  raw=(root/p['sourceFile']).read_bytes(); u=json.loads(raw);u.pop('tainanCity2005Stable85Reference');raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==p['oldShardSHA256'];Path(b+'.json').write_bytes(raw)
 for name,key in [('geo.json',pin['geometry']),('geo2008.json',pin['geometry']['sameOfficialReference2008']),('ref2004.json',pin['ref2004']),('ref2008.json',pin['ref2008'])]:
- raw=(root/key['file']).read_bytes();assert hashlib.sha256(raw).hexdigest()==key['sha256'];Path(name).write_bytes(raw)
+ raw=(root/key['file']).read_bytes()
+ # A later reviewed 2004 East/South reference may extend this one archived input.
+ # Authenticate the complete new bytes and independent proof, then replay the old bytes exactly.
+ if name=='ref2004.json' and hashlib.sha256(raw).hexdigest()!=key['sha256']:
+  assert key=={'file':'assets/village-elections/2004-legislative-regional/10021.json','sha256':'666f8702809999d41027ace407a5a0e8484d0570f5885806f3e7c6913afcfd3c'}
+  assert hashlib.sha256(raw).hexdigest()=='c9b6996a737c2ff9b123725f11a55dd94ae046c519216ec4b44e0ab015efd91a'
+  now=json.loads(raw); marker=now.pop('tainanCity2004Stable78Reference')
+  pf='reports/research-handoffs/20270102-2004-tainan-city-stable78/proof.json'; evidence=(root/pf).read_bytes()
+  assert hashlib.sha256(evidence).hexdigest()=='a6267dff40e34acb46d14d197e323c203602a55a73519f210ebf65c399c436c4'
+  proof=json.loads(evidence)
+  assert marker['proofFile']==pf and marker['proofSHA256']==hashlib.sha256(evidence).hexdigest()
+  assert marker['sourceFile']==key['file'] and marker['oldShardSHA256']==key['sha256']==proof['oldShardSHA256'] and marker['unitCodes']==proof['unitCodes'] and len(marker['unitCodes'])==78
+  assert (now['year'],now['office'],now['ballot'],now['countyCode'],now['electionDate'])==(2004,'legislative','regional','10021','2004-12-11')
+  assert marker['exactElectionDayBoundary'] is False and proof['exactElectionDayBoundary'] is False
+  raw=(json.dumps(now,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+ assert hashlib.sha256(raw).hexdigest()==key['sha256'];Path(name).write_bytes(raw)
 Path('later.tar.gz').write_bytes((root/pin['laterArchive']).read_bytes());Path('rismanifest.json').write_text(json.dumps([[x['file'],x['url'],x['sha256']] for x in pin['raw'] if x['file'].startswith('ris')]+[['later.tar.gz',pin['laterArchive'],pin['laterSHA256']]]))
 r=lambda p:json.loads(Path(p).read_bytes())
 h=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
