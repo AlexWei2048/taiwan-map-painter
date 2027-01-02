@@ -310,6 +310,7 @@
  versions['history-villages.js']+='-20270102-mc122-original-vote-links-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-hsinchu2004-east44-v1-20270102-taitung2004-city46-v1-20270102-xinying2004-stable26-v1';
  versions['history-villages.js']+='-20270102-legislative2004-116-original-vote-links-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-ty2026-indigenous-ris-code-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
