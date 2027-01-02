@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "scope": "Research only: CEC half-year benchmarks plus two missing contest leads and a result-source review",
+  "benchmarks": [
+    {"start": "2006-01-01", "end": "2006-06-30", "meeting": 358, "source": "https://web.cec.gov.tw/api/file/56fe8f4b-b3f4-4a1f-91a6-f96dcaaf1172.pdf#page=2", "sha256": "972069e2376429122a768d8621def24f3301d88f5a0620710363afab6f6e5df8", "counts": {"town-or-township-chief": 2, "county-mayor": 1}},
+    {"start": "2007-01-01", "end": "2007-06-30", "meeting": 367, "source": "https://web.cec.gov.tw/api/file/8fe2962d-c338-4d08-ba43-d1f0447edc34.pdf#page=2", "sha256": "aa8de936749e4f4bc2e10eadedb4afd4c0517843e8dacb85ee74b50717576dbd", "counts": {"town-or-township-chief": 9, "county-council": 2, "city-mayor": 1}},
+    {"start": "2007-07-01", "end": "2007-12-31", "meeting": 375, "source": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf#page=2", "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6", "counts": {"town-or-township-chief": 5, "city-council": 1}},
+    {"start": "2008-01-01", "end": "2008-06-30", "meeting": 379, "source": "https://web.cec.gov.tw/api/file/4d20120a-6eb4-4324-b439-303c2a0cde3a.pdf#page=2", "sha256": "f1654f97cd9e282c4e83030d431dc066c735d5612ec8245a652e9fb22344d106", "counts": {"town-or-township-chief": 3, "county-council": 2}}
+  ],
+  "catalogLeads": [
+    {
+      "researchKey": "research:township:taitung:chenggong:term15",
+      "county": "台东县",
+      "district": "成功鎮",
+      "term": 15,
+      "status": "by-election-reported; exact-poll-date-pending",
+      "documentedElectionYear": 2006,
+      "pollDate": null,
+      "scheduledDate": null,
+      "reportedWinner": "侯武成",
+      "officialWinner": null,
+      "candidateVotes": null,
+      "sources": [
+        {"url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/97/0970000141009701309b.pdf#page=252", "page": 252, "kind": "official political-finance chronicle, indexed text", "finding": "95年12月26日已出版专刊，明确列95年台东县成功镇第15届镇长出缺补选，以及有会计报告的侯武成；不证明完整名录只有一人。原件下载403，已读索引摘录及另一版官方公报索引。"},
+        {"url": "https://n.yam.com/Article/20120318311267", "kind": "CNA retrospective", "finding": "中央社回顾侯武成辞职后再次投入补选并当选，不载准确投票日或票数。"},
+        {"url": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉#臺東縣成功鎮長補選", "kind": "contradicted secondary date", "finding": "所写2007-04-22与其自身引证的2006年政治献金专刊不符；不能直接替换成2006-04-22。"}
+      ]
+    },
+    {
+      "researchKey": "research:township:tainan:liuying:term15",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "term": 15,
+      "status": "official-scheduled; actual-poll-date-and-result-pending",
+      "scheduledDate": "2007-12-01",
+      "plannedCandidateNoticeDate": "2007-11-20",
+      "plannedElectorateNoticeDate": "2007-11-27",
+      "plannedWinnerNoticeDate": "2007-12-08",
+      "pollDate": null,
+      "reportedWinner": null,
+      "officialWinner": null,
+      "candidateVotes": null,
+      "sources": [
+        {"url": "https://web.cec.gov.tw/tnec/article/13439", "kind": "election commission official work calendar", "finding": "项目1、6、8、10、11、13列出选务安排，不能当成完成投票或结果公告。"},
+        {"url": "https://kmfinance.kinmen.gov.tw/News.aspx?Create=1&PageSize=20&n=55FDE4EAE7CDA1E6&page=20823&sms=4FEFD09995C4BB81&sn=0EBE226EBDDC35EB", "kind": "government archive of dated news reporting incumbency", "finding": "2008-05-09报道在任乡长吴金松，不当作当届正式当选。2007下半年中央统计有一处待配对，但不凭差额把本场标为已投票。"}
+      ]
+    }
+  ],
+  "resultReview": {
+    "contestId": "by:township:2007-10-20:台中县:清水鎮",
+    "taskIds": ["by:township:2007-10-20:台中县:清水鎮#primary-source", "by:township:2007-10-20:台中县:清水鎮#party"],
+    "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
+    "sha256": "a7ffbcaa20ea940b00f574a17bb1e624b405068cccbdb3133479d79e714bf6d1",
+    "sourceStatusForVotesAndElected": "official-original-result-register-visual-review",
+    "columns": ["number", "name", "gender", "votes", "elected", "rawParty"],
+    "rows": [[1, "楊典忠", "男", 9598, false, "民主進步黨"], [2, "顏秋月", "女", 11600, true, null], [3, "楊世黨", "男", 4270, false, null]],
+    "gazetteAlternate": "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+    "gazetteSha256": "920ce0ae324eecba0f71f457da5f6a4a455e7960edf217c3122b8a0c93855e69",
+    "note": "逐栏目视结果清册，核实有效票合计25,468；原件仅明列楊典忠推荐民进党。镇志表4-1-9支持顏秋月代表国民党，不等于正式推荐栏。两项空栏不标无党籍；旧状态 secondary-primary-pending 可按字段复审，不认为找到了第二份完整票表。"
+  }
+}

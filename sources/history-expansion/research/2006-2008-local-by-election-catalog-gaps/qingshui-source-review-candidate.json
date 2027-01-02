@@ -1,0 +1,58 @@
+{
+  "baselineFormalAndPagesSha256": "0fb96157557d81fa8d028fea730fff65ac8c2b1799e5a90bf18ba818a9abafe2",
+  "status": "research-preview-not-production",
+  "newVotes": 0,
+  "contestId": "by:township:2007-10-20:台中县:清水鎮",
+  "office": "township",
+  "actualVoteDate": "2007-10-20",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
+    "sha256": "a7ffbcaa20ea940b00f574a17bb1e624b405068cccbdb3133479d79e714bf6d1",
+    "pdfPage": 1,
+    "method": "visual inspection of original scan plus structured comparison; no OCR inference"
+  },
+  "expectedExistingContestStatus": "secondary-primary-pending",
+  "recommendation": "Attach field-scoped evidence only, not blanket status promotion.",
+  "verifiedOfficialFields": [
+    {
+      "ballotNumber": 1,
+      "nameAsPrinted": "楊典忠",
+      "genderAsPrinted": "男",
+      "votesAsPrinted": 9598,
+      "electedAsPrinted": false,
+      "partyRecommendationAsPrinted": "民主進步黨",
+      "partyReview": "matched"
+    },
+    {
+      "ballotNumber": 2,
+      "nameAsPrinted": "顏秋月",
+      "genderAsPrinted": "女",
+      "votesAsPrinted": 11600,
+      "electedAsPrinted": true,
+      "partyRecommendationAsPrinted": null,
+      "partyReview": "printedBlankNotNoParty"
+    },
+    {
+      "ballotNumber": 3,
+      "nameAsPrinted": "楊世黨",
+      "genderAsPrinted": "男",
+      "votesAsPrinted": 4270,
+      "electedAsPrinted": false,
+      "partyRecommendationAsPrinted": null,
+      "partyReview": "printedBlankNotNoParty"
+    }
+  ],
+  "turnoutControlOnly": {
+    "candidateVotesSum": 25468,
+    "validAlreadyPublished": 25468
+  },
+  "unchanged": [
+    "all candidate values",
+    "all turnout values",
+    "party recommendation evidence for ballot numbers 2 and 3"
+  ],
+  "remainingTasks": [
+    "by:township:2007-10-20:台中县:清水鎮#primary-source",
+    "by:township:2007-10-20:台中县:清水鎮#party"
+  ]
+}
