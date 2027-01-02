@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "ab65dc8b43d2cc26c37df7393eb5463bc4de326a",
+  "revision": "f7aaf344579b24785953ae950bae37c505cdacd5",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4697,
+  "taskCount": 4684,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3366,
+    "P3": 3353,
     "P4": 341
   },
   "byYear": {
@@ -32,7 +32,7 @@
     "2008": 103,
     "2009": 30,
     "2010": 89,
-    "2012": 91,
+    "2012": 78,
     "2014": 158,
     "2016": 74,
     "2018": 152,
@@ -42,7 +42,7 @@
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1071,
+    "legislative": 1058,
     "provincial-council": 252,
     "council": 1283,
     "township": 789,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3782,
+    "unverified": 3769,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -90207,102 +90207,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "01e825104b4a309a9297600a",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "08bf0c94c1e9580648b3900c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0b3bb9363f5c570098e75bef",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "14e6d55b80a86ee9b2ce220c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "18d5a3eaa8f313d2b9800abe",
       "year": 2012,
       "office": "legislative",
@@ -90327,30 +90231,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1c2e9e547075448757f61e2d",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1f5c0dd1959ac7dd7a7495d0",
       "year": 2012,
       "office": "legislative",
@@ -90361,30 +90241,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "2dcd8644f7beb74f5d13763d",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90639,60 +90495,12 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "52b337d8e856849345aea8d7",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "56eb251ff7024e4e99b0b15a",
       "year": 2012,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5b89347700256304e6d9250f",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -91095,30 +90903,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "903725fcce4b14e9b09bbe02",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "93c6d0a1bd2d7c2eae8f31fc",
       "year": 2012,
       "office": "legislative",
@@ -91161,30 +90945,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9b05454041daba54c4f84980",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -91671,48 +91431,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e6a41c1f708ca43e7ae68f60",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-06",
-        "state": "unresolved",
-        "researchPR": 214,
-        "researchPRs": [
-          214
-        ],
-        "checkedSources": [
-          {
-            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
-            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
-            "locator": "3-7.xls 第21行",
-            "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
-            "access": "蛋卷原XLS复核；整合保留原印日期"
-          }
-        ],
-        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
-        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
-      },
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "eb28100235bcaaba412439d0",
       "year": 2012,
       "office": "legislative",
@@ -91758,69 +91476,6 @@
       ],
       "priority": "P3",
       "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ef23bec86def056855fedca2",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f4fd0b70d183bbbe70b61d9a",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-07",
-        "state": "unresolved",
-        "researchPRs": [
-          311
-        ],
-        "checkedSources": [
-          {
-            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/311",
-            "locator": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
-            "access": "研究原始转录与当前仓库逐键复算；2012原PDF正文可读，截图失败；2005原件未重新取得。"
-          }
-        ],
-        "decision": "2012台东区域16乡镇80票格、64核心统计与县级汇总完全一致；212所覆盖为研究转录所述，复阅原PDF正文但截图不可取；不认证其他票种或范围。",
-        "acceptance": "继续补齐整县独立核源及当届法定范围，未关闭任务。"
-      },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
@@ -119170,6 +118825,29 @@
   ],
   "inactiveLedger": [
     {
+      "taskId": "e6a41c1f708ca43e7ae68f60",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 214,
+        "researchPRs": [
+          214
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+            "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+            "locator": "3-7.xls 第21行",
+            "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+            "access": "蛋卷原XLS复核；整合保留原印日期"
+          }
+        ],
+        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
       "taskId": "1bbe15b8bfe08f67b3fc8458",
       "research": {
         "checkedAt": "2026-12-06",
@@ -123965,6 +123643,26 @@
         ],
         "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
         "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f4fd0b70d183bbbe70b61d9a",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          311
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/311",
+            "locator": "reports/research-handoffs/20261207-taitung-310-311-acceptance.md",
+            "access": "研究原始转录与当前仓库逐键复算；2012原PDF正文可读，截图失败；2005原件未重新取得。"
+          }
+        ],
+        "decision": "2012台东区域16乡镇80票格、64核心统计与县级汇总完全一致；212所覆盖为研究转录所述，复阅原PDF正文但截图不可取；不认证其他票种或范围。",
+        "acceptance": "继续补齐整县独立核源及当届法定范围，未关闭任务。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },
