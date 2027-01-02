@@ -1,0 +1,66 @@
+{
+  "districts": {
+    "13": {
+      "stations": 349,
+      "towns": 7,
+      "voteCells": 1310,
+      "zeroVoteCells": 736,
+      "precinctStatistics": 1396,
+      "totals": [
+        8213,
+        5741,
+        5619,
+        122
+      ],
+      "scope": {
+        "zero_registered": 87,
+        "scope_unresolved": 180,
+        "candidate_single_label_agreement": 81,
+        "candidate_combined_label_agreement": 1
+      },
+      "unresolvedValid": 548,
+      "tvOriginalUnits": 124,
+      "tvCombinedUnits": 3,
+      "tvVoteCells": 620,
+      "tvComparison": {
+        "no_exact_label_group_in_precinct_reconstruction": 77,
+        "matches_provisional_precinct_subtotal": 39,
+        "not_equal_to_partial_subtotal_not_a_source_conflict": 8
+      }
+    },
+    "14": {
+      "stations": 143,
+      "towns": 6,
+      "voteCells": 369,
+      "zeroVoteCells": 99,
+      "precinctStatistics": 572,
+      "totals": [
+        6037,
+        3869,
+        3761,
+        108
+      ],
+      "scope": {
+        "scope_unresolved": 7,
+        "candidate_single_label_agreement": 113,
+        "zero_registered": 20,
+        "candidate_combined_label_agreement": 3
+      },
+      "unresolvedValid": 37,
+      "tvOriginalUnits": 62,
+      "tvCombinedUnits": 4,
+      "tvVoteCells": 186,
+      "tvComparison": {
+        "matches_provisional_precinct_subtotal": 51,
+        "no_exact_label_group_in_precinct_reconstruction": 8,
+        "not_equal_to_partial_subtotal_not_a_source_conflict": 3
+      }
+    }
+  },
+  "totalStatistics": [
+    14250,
+    9610,
+    9380,
+    230
+  ]
+}
