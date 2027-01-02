@@ -1,30 +1,27 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485-strict-original-composite-v1-original-xls-dependency-retry1",
-  "release": "release/20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485",
-  "base": "25ec0b5343e6e10dfb289cc926903b728278798b",
+  "reviewRevision": "20270102-changhua16-taitung114-three-2014-council-sources-after-1486-reviewed-exact-composite-v1",
+  "release": "release/20270102-changhua16-taitung114-three-2014-council-sources-after-1486",
+  "base": "9257644766f644943bf99fda76622aa6a3c473ae",
   "acceptedCandidates": [
-    "e110f28e1e6c46627a001b1f17b127d0fa5557bd",
-    "a10ff0962e170839bac9760c155be04f3c1be314",
-    "739fe6580ed2c820e2da0971f96db4741d16e66f",
-    "1aa87f7e7924b4adae45f735241ea490e0e8ba6a",
-    "794a54f247c24290aa05596ad0595b46313a3828",
-    "dab9f73b787e34f11fe0648394c8e05a4b5824b0",
-    "a3cf9c4d384c5607cb3258064283110e57429d7e",
-    "27cb54610b4cbd219928ef107aeff762a330ef36",
-    "17c9b3e4831bf8f867094828f8bc82feb5a0b04a",
-    "205a53691e4dfa44816146d2199daa19abf469c2",
-    "d37e93bd265fad48c4ad525f7996d5bf12755ef7"
+    "371e477b759a3083a0b083eda1919b27cd6fca7a",
+    "989f442c99d66f1dde0e816518f222247d1547a8",
+    "53e72b83a65d5f4b614013c213e60cbf83ab3666",
+    "4cbe81c0129a01be0811b66c1783949797cf9bc1",
+    "0ec5677f4fcaf07f6cc6ea85eed628ba04898975",
+    "148cf49fe0ab726656f21b9b7ee1cd0189a9623c",
+    "3248486a4a420bc8fa8276b078973be84fc1ffb6",
+    "a74ec9690295362dd478308ddc655d9a5630f555",
+    "49448a69e6688098d07a2a2a3ce60b6dea2f5ef3"
   ],
   "remaining": [
-    "2014嘉义市、新竹市、基隆市及云林县县市议员四个精确独立来源：真实原始票表、候选人、签章公告及三源原字段，四县来源核验达到真实标准，其他原字段及未核范围严格保留。预期四个核心source键净减少，不改变原候选、得票、当选或地图。",
-    "2026苗栗原民424、云林原民281、嘉义山地议员9真零原单位同期官码，经原始选举公告、原始村里统计和RIS确切对应。合计714个official_village_code字段；原票及四统计、所有地图/整组/未核法界保持。没有新地图或原始单位，不重复计其他票种。",
-    "2026新竹市第7选区林夏陞原名及423票的显示专用护字，严格限定原候选号次与ID；原正式票表、归档及其他姓名转换规则保持。原始单位、票、统计、任务均0净增。",
-    "旧载入链、31/35原合报冻结范围、原桃园1042、原122/116及137地图、原李乾龙审计护字、原四队列/历史台账均保持；四来源物化精确前像/产物及逐证据固定，标准生成/全部正式保护/线上冷访/看板实际通过后才验收。历史#761/#826独立证据后续依真实生成单独重锚，不计新数据或重复采用。",
-    "首轮标准生成53300621444实际失败，唯一两个原件重放测试缺xlrd，迁移preflight53300621440通过。正式生成及完整原生验收的两原有runner步骤仅增加官方xlrd==2.0.2 universal wheel SHA256 ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9 的隔离安装与同一python3 import/version断言。原件、物化stage、审计门槛、原数据、权限和所有测试调用保持，标准保护必须实际完整运行。"
+    "彰化2026平地/山地议员16原始统计单元，74原候选得票格、64四统计字段、8已核官方村里码、8单村及8整组历史参考地图；不拆分合报、不推定选举日法界。旧票/地图和原印档保持完整，七旧档与九新原档分别归因。",
+    "台东2005市区84首次历史参考地图及关山30既有定位提升，五票种独立原始范围与非当届法界证据；原地图、原票和未核住址/区划保持。114个历史参考字段以实际生成净减少为准。",
+    "2014嘉义县/彰化县/南投县议员三严格原档来源；三独立核验键，原候选、得票、当选、地图无变化，原四已核来源保持。",
+    "审计与生成前后的真实四库、历史回执兼容、所有正式原生及浏览器测试、部署冷访与看板必须完整通过；独立原材料及旧严格逆证、受控物化前像/产物、固定证据均不得凭归档或计划计上线。"
   ],
-  "apply2014FourCouncilSourceNext714Composite": true,
-  "reviewed2014FourCouncilSourceNext714Evidence": "99daff1fa5331b9228a31ad429ffc8882ea5c72a",
-  "reviewed2014FourCouncilSourceNext714Stage": "739fe6580ed2c820e2da0971f96db4741d16e66f",
-  "reviewed714CodeGlyphMapStage": "e110f28e1e6c46627a001b1f17b127d0fa5557bd"
+  "apply2014ThreeCountySourceNext16And114Composite": true,
+  "reviewed2014ThreeCountySourceEvidence": "47c3db6afd0da85c7766a0d7ad123ad788c5d96a",
+  "reviewed2014ThreeCountySourceStage": "53e72b83a65d5f4b614013c213e60cbf83ab3666",
+  "reviewedChanghua16Taitung114MapStage": "371e477b759a3083a0b083eda1919b27cd6fca7a"
 }
