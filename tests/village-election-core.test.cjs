@@ -144,7 +144,8 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
      assert.deepEqual([row.cecTown,row.cecVillage,row.rows.length,row.rows[0].station,row.rows[0].cecRows],['120','027',1,pair.station,[[pair.town,pair.name,'120','027',pair.name]]]);
      assert.deepEqual(u.stationIds,[pair.station]);assert.equal(row.rows[0].statistics.valid_votes,u.statistics.valid_votes);assert.equal(row.rows[0].statistics.registered_voters,u.statistics.registered_voters);
      old=oldShards.get(sh.file).units.find(x=>x.id===u.id);assert.ok(old);assert.deepEqual(u.votes,old.votes);assert.deepEqual(u.statistics,old.statistics);
-     assert.equal(C.referenceMatch(u,[feature])?.feature,feature);assert.equal(C.referenceMatches([u],[feature]).get(u.id),feature);
+     assert.equal(C.referenceMatch(u,[feature]),null);assert.equal(C.referenceMatches([u],[feature]).size,0);
+     assert.equal(C.shardReferenceMatches(current,[feature]).get(u.id),feature);assert.deepEqual(C.shardReferenceMatches(current,[feature]),C.shardReferenceMatches(oldShards.get(sh.file),[feature]));
      // Newly assigned official codes are admitted only under the whole exact current/old scope proof, not by weakening the original null-alias controls below.
      for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'},{sourceCode:'65000120000'},{sourceCodeEvidence:{...indigenousIdentity,proofFile:'other'}},{votes:u.votes.map((v,i)=>i?[...v]:[v[0],v[1]+1])},{statistics:{...u.statistics,valid_votes:u.statistics.valid_votes+1}}]){
       const bad={...current,units:current.units.map(x=>x.id===u.id?{...x,...change}:x)};assert.equal(C.newTaipei2026IndigenousCodesPrior(bad),null);

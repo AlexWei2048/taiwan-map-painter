@@ -4,7 +4,7 @@ import hashlib,json
 root=Path(__file__).resolve().parents[4]
 gh=lambda b:hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
 manifest=Path(__file__).with_name('file-pins.json').read_bytes()
-assert gh(manifest)=='3e5eaf02a42cc855e04b6ad2a1b38943b5003418', 'reviewed manifest changed'
+assert gh(manifest)=='9c48233eb8fd41e02add6b1359f160599a399c4b', 'reviewed manifest changed'
 pins=json.loads(manifest)
 assert pins['schemaVersion']==1 and len(pins['stagedFiles'])==56
 base=pins['baseRuntime']; assert set(base)=={'history-coverage.js','history-loader.js','history-villages.js','index.html','map-v60.html'}
