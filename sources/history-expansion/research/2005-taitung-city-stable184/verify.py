@@ -8,7 +8,14 @@ with tarfile.open(fileobj=io.BytesIO(raw),mode='r:gz') as z:
 for b,p in pin['ballots'].items():
  raw=(root/p['sourceFile']).read_bytes();u=json.loads(raw);u.pop('taitungCity2005Stable46Reference');raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==p['oldShardSHA256'];Path(b+'.json').write_bytes(raw)
 for name,k in [('geo.json',pin['geometry']),('leg2004.json',pin['ref2004']),('leg2008.json',pin['ref2008']),('ref2008.json',pin['pres2008']),('proof2008.json',pin['ref2008Proof'])]:
- raw=(root/k['file']).read_bytes();assert hashlib.sha256(raw).hexdigest()==k['sha256'];Path(name).write_bytes(raw)
+ raw=(root/k['file']).read_bytes()
+ # Only this exact subsequent 2004 reference marker may be projected out.
+ if name=='leg2004.json' and k['file']=='assets/village-elections/2004-legislative-regional/10014.json' and k['sha256']=='eb658789a3a0455c168867bd95ed1d048c030a8feed614601dbba7447953003b' and hashlib.sha256(raw).hexdigest()=='dd4814ab0fd19996b7ceec31abc736fd26e5cc998c96ec7841869ff5dfa6b895':
+  added=(root/'reports/research-handoffs/20270102-2004-taitung-city46/proof.json').read_bytes();assert hashlib.sha256(added).hexdigest()=='45b8255f8a59bcdcfcd766fc498980008669823488453cc22d81cfdc630ca120'
+  q=json.loads(added);d=json.loads(raw);m=d.pop('taitungCity2004Stable46Reference')
+  assert m['proofFile']=='reports/research-handoffs/20270102-2004-taitung-city46/proof.json' and m['proofSHA256']=='45b8255f8a59bcdcfcd766fc498980008669823488453cc22d81cfdc630ca120' and m['unitCodes']==q['unitCodes'] and m['oldShardSHA256']==k['sha256'] and m['exactElectionDayBoundary'] is False
+  at=raw.rfind(b',"taitungCity2004Stable46Reference":');assert at>=0;raw=raw[:at]+b'}\n';assert json.loads(raw)==d
+ assert hashlib.sha256(raw).hexdigest()==k['sha256'];Path(name).write_bytes(raw)
 raw=(root/pin['laterArchive']).read_bytes();assert hashlib.sha256(raw).hexdigest()==pin['laterSHA256'];Path('later.tar.gz').write_bytes(raw);Path('rawmanifest.json').write_text(json.dumps(pin['raw']))
 r=lambda p:json.loads(Path(p).read_bytes())
 h=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()

@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "base": "497f38e5b8ecd52de008d9543171af5899ce39a4",
+  "electionDate": "2004-12-11",
+  "office": "legislative",
+  "ballot": "regional",
+  "countyCode": "10014",
+  "sourceFile": "assets/village-elections/2004-legislative-regional/10014.json",
+  "oldShardSHA256": "eb658789a3a0455c168867bd95ed1d048c030a8feed614601dbba7447953003b",
+  "priorProof": "reports/research-handoffs/20270101-2005-taitung-city-stable184/proof.json",
+  "priorProofSHA256": "112c3329fb818ef1d9c1154ac22b5da6ee3ae07158064a8f638c3cea552b503c",
+  "originals": {
+    "file": "sources/history-expansion/research/2005-taitung-city-stable184/originals.tar.gz",
+    "sha256": "8f7a849e6f5525664611c5956b3e0c8dd7c60307b4404fa5601706785416ce3b",
+    "bytes": 846588
+  },
+  "raw": [
+    {
+      "file": "ref2004-tickets-L.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_014_00_000_0000.json",
+      "sha256": "9d6d8a7b35be9f787435d22ebe1c0fcfc18b5cf342fbc17adcc3d3c0cdd1b7af",
+      "bytes": 223726
+    },
+    {
+      "file": "ref2004-profiles-L.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_014_00_000_0000.json",
+      "sha256": "85ab77c24770eed9aca858077ad433a84d5b228d9d3a623453efe2f2d0e2f23a",
+      "bytes": 80446
+    },
+    {
+      "file": "ref2004-profiles-D.json",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_014_00_000_0000.json",
+      "sha256": "bb696d15288487e48254cac5a3bd64db1056f26d70a6164c8f6d5bfd8e9715c4",
+      "bytes": 8787
+    }
+  ],
+  "sourceCounts": {
+    "units": 46,
+    "voteCells": 138,
+    "statCells": 184,
+    "parentVotes": {
+      "1": 22669,
+      "2": 12447,
+      "3": 140
+    },
+    "parentStatistics": {
+      "registered_voters": 67084,
+      "ballots_cast": 35443,
+      "valid_votes": 35256,
+      "invalid_votes": 187
+    }
+  },
+  "risChecks": [
+    {
+      "file": "ris0.zip",
+      "sha256": "efd1a6cafa06cb14d5a1f59134200c23c89082874a314c1ef9ad669c872fa5b8",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/83123e01-0601-4d17-a03c-4fc00abb7de6.zip",
+      "count": 46
+    },
+    {
+      "file": "ris1.zip",
+      "sha256": "b48f6520ff7335a0dd9d85a2c3a7630174d9064e6074c8a15a48fbaba2cfb400",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e4a2240-a073-4322-98d7-bac14942818a.zip",
+      "count": 46
+    },
+    {
+      "file": "ris2.zip",
+      "sha256": "674b68647c17bc4185dcacd4edfecd57e5af7f9d19dec97d7af7ebbe1ee1d87e",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ddde2f82-6879-404f-8e0d-6efe85c03823.zip",
+      "count": 46
+    },
+    {
+      "file": "ris3.zip",
+      "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/9e7fbeeb-a18d-4d55-9598-4ac862651166.zip",
+      "count": 46
+    },
+    {
+      "file": "ris4.zip",
+      "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/953174f6-d700-4715-83e8-67df451f2399.zip",
+      "count": 46
+    },
+    {
+      "file": "ris5.zip",
+      "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/3c2a418f-d610-45b0-85b8-501b99abee27.zip",
+      "count": 46
+    },
+    {
+      "file": "ris6.zip",
+      "sha256": "566557825caf1c9144d1a4cfbc2e2ff74e6fcb6d0e7aa43e7e40b3639d8ec0a3",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/193fb02d-7098-4474-87d0-7d57e09f1f43.zip",
+      "count": 46
+    },
+    {
+      "file": "ris7.zip",
+      "sha256": "c028347fcb76ea8662291e91c1b6586489fae3587bbbcbb458fbf6d1b20f0051",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/d58b446e-3fc5-4e96-91f5-c3e87636f253.zip",
+      "count": 46
+    },
+    {
+      "file": "ris8.zip",
+      "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/f25d172e-b5f0-4d63-be45-3d5e4ecbd72b.zip",
+      "count": 46
+    },
+    {
+      "file": "ris9.zip",
+      "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/941f1517-b45d-4813-bbe4-204db3112cc2.zip",
+      "count": 46
+    },
+    {
+      "file": "ris10.zip",
+      "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/b6f8c366-003e-4e2e-b168-b0cfeb11b482.zip",
+      "count": 46
+    },
+    {
+      "file": "ris11.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "count": 46
+    },
+    {
+      "artifact": "98-06.zip",
+      "count": 46
+    },
+    {
+      "artifact": "98-12.zip",
+      "count": 46
+    },
+    {
+      "artifact": "99-03.zip",
+      "count": 46
+    },
+    {
+      "artifact": "99-06.zip",
+      "count": 46
+    },
+    {
+      "artifact": "99-07.zip",
+      "count": 46
+    },
+    {
+      "artifact": "99-10.zip",
+      "count": 46
+    },
+    {
+      "artifact": "99-11.zip",
+      "count": 46
+    },
+    {
+      "artifact": "101-12.zip",
+      "count": 46
+    }
+  ],
+  "administrativeChanges": {
+    "countyGovernmentRelease": "county-release.html",
+    "countyGovernmentStatement": "臺東市各里行政區域45年來未曾整編過",
+    "cecOriginalURL": "https://web.cec.gov.tw/api/file/6fd29519-09b4-4103-8a56-c34daf39f5da.pdf",
+    "cecOriginalSHA256": "bbe12c7b4768bf43f8ed115f8ddeaf5d4e24872809ccf0b949c00dcb36f0d03b",
+    "cecOriginalBytes": 28489898,
+    "cecExcerptPage": 135,
+    "cecPrintedPage": 119,
+    "cecStatement": "臺東市原46里1,035鄰，調整為38里719鄰，自110年10月17日起實施。",
+    "segisIndexedURL": "https://segis.moi.gov.tw/STATCloud/QueryInterfaceView?COL=dPGRt7IsDQl%252foBCSxnQEYg%253d%253d",
+    "segisOriginalStatus": "403; only index corroborates",
+    "scope": "2011-01 reference before actual 2021 rearrangement; no claim precise legal boundaries"
+  },
+  "geometry": {
+    "file": "assets/village-history/2011-01-01/10014-2008-reference.json",
+    "sha256": "f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54",
+    "count": 146
+  },
+  "geometryAggregateSHA256": "f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54",
+  "unitCodes": {
+    "03:014:01:001:0001": "10014010023",
+    "03:014:01:001:0002": "10014010013",
+    "03:014:01:001:0003": "10014010012",
+    "03:014:01:001:0004": "10014010008",
+    "03:014:01:001:0005": "10014010009",
+    "03:014:01:001:0006": "10014010018",
+    "03:014:01:001:0007": "10014010014",
+    "03:014:01:001:0008": "10014010015",
+    "03:014:01:001:0009": "10014010019",
+    "03:014:01:001:0010": "10014010016",
+    "03:014:01:001:0011": "10014010021",
+    "03:014:01:001:0012": "10014010022",
+    "03:014:01:001:0013": "10014010017",
+    "03:014:01:001:0014": "10014010020",
+    "03:014:01:001:0015": "10014010024",
+    "03:014:01:001:0016": "10014010026",
+    "03:014:01:001:0017": "10014010028",
+    "03:014:01:001:0018": "10014010036",
+    "03:014:01:001:0019": "10014010025",
+    "03:014:01:001:0020": "10014010027",
+    "03:014:01:001:0021": "10014010037",
+    "03:014:01:001:0022": "10014010007",
+    "03:014:01:001:0023": "10014010011",
+    "03:014:01:001:0024": "10014010010",
+    "03:014:01:001:0025": "10014010032",
+    "03:014:01:001:0026": "10014010031",
+    "03:014:01:001:0027": "10014010033",
+    "03:014:01:001:0028": "10014010034",
+    "03:014:01:001:0029": "10014010035",
+    "03:014:01:001:0030": "10014010038",
+    "03:014:01:001:0031": "10014010039",
+    "03:014:01:001:0032": "10014010040",
+    "03:014:01:001:0033": "10014010041",
+    "03:014:01:001:0034": "10014010001",
+    "03:014:01:001:0035": "10014010002",
+    "03:014:01:001:0036": "10014010006",
+    "03:014:01:001:0037": "10014010003",
+    "03:014:01:001:0038": "10014010005",
+    "03:014:01:001:0039": "10014010004",
+    "03:014:01:001:0040": "10014010030",
+    "03:014:01:001:0041": "10014010029",
+    "03:014:01:001:0042": "10014010042",
+    "03:014:01:001:0043": "10014010043",
+    "03:014:01:001:0044": "10014010044",
+    "03:014:01:001:0045": "10014010045",
+    "03:014:01:001:0046": "10014010046"
+  },
+  "held": [
+    {
+      "id": "03:014:01:003:0055",
+      "name": "里壟里",
+      "town": "關山鎮"
+    },
+    {
+      "id": "03:014:01:011:0121",
+      "name": "公館村",
+      "town": "綠島鄉"
+    },
+    {
+      "id": "03:014:01:012:0125",
+      "name": "廣原村",
+      "town": "海端鄉"
+    },
+    {
+      "id": "03:014:01:015:0142",
+      "name": "台板村",
+      "town": "達仁鄉"
+    },
+    {
+      "id": "03:014:01:015:0143",
+      "name": "土板村",
+      "town": "達仁鄉"
+    }
+  ],
+  "oldRuntime": {
+    "matched": 90,
+    "locations": 6,
+    "groups": 0
+  },
+  "newRuntime": {
+    "matched": 136,
+    "locations": 6,
+    "groups": 0
+  },
+  "locatorUpgrades": 0,
+  "newlyRendered": 46,
+  "formalDataUnchanged": true,
+  "sourceCodesUnchanged": true,
+  "exactElectionDayBoundary": false
+}
