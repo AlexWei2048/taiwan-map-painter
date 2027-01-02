@@ -29,6 +29,12 @@ jobs:
             sudo apt-get install -y --no-install-recommends poppler-utils
           fi
           pdftotext -v
+      - name: Install original XLS verification dependency
+        run: |
+          printf '%s\n' 'xlrd==2.0.2 --hash=sha256:ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9' > "$RUNNER_TEMP/xls-verification-requirements.txt"
+          python3 -m pip install --isolated --require-hashes --only-binary=:all: --no-deps --target "$RUNNER_TEMP/xls-verification" -r "$RUNNER_TEMP/xls-verification-requirements.txt"
+          PYTHONPATH="$RUNNER_TEMP/xls-verification${PYTHONPATH:+:$PYTHONPATH}" python3 -c 'import xlrd; assert xlrd.__version__ == "2.0.2"; print(xlrd.__version__)'
+          echo "PYTHONPATH=$RUNNER_TEMP/xls-verification${PYTHONPATH:+:$PYTHONPATH}" >> "$GITHUB_ENV"
       - name: Rebuild independent reports and derived caches
         run: bash scripts/prepare_release_reports.sh
       - name: Save prepared audit artifacts
