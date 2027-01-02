@@ -1,0 +1,62 @@
+{
+  "schema": "research-catalog-lead/v1",
+  "taskId": "catalog-township-taitung-changbin-term14",
+  "status": "contemporaneous-secondary-evidence; official-return-not-found",
+  "productionImportAllowed": false,
+  "county": "台东县",
+  "countyNameSource": "臺東縣",
+  "district": "长滨乡",
+  "districtNameSource": "長濱鄉",
+  "office": "township",
+  "nature": "by-election",
+  "term": 14,
+  "pollDate": null,
+  "pollDateAfter": "2002-01-26",
+  "reportedAsPastBy": "2004-03-21",
+  "candidateRows": [],
+  "turnout": null,
+  "formalWinner": null,
+  "formalParty": null,
+  "sources": [
+    {
+      "id": "wise-200403210350040",
+      "kind": "contemporaneous-press-reprint",
+      "url": "https://a2015.pori.hk/chinese/tw04/private/newsclips/20040321_641_TW.htm",
+      "locator": "2004-03-21，WiseNews文章号200403210350040，鄭錦晴署名的台东段落",
+      "fetchedAs": "public search index has article text; direct copy returns 404",
+      "rawFileSha256": null,
+      "supports": "发稿前已经举行该乡乡长补选；报道说国民党胜选，但没有写正式推荐或当选人姓名。"
+    },
+    {
+      "id": "wise-20040311",
+      "kind": "contemporaneous-press-reprint",
+      "url": "https://a2013.pori.hk/english/tw04/private/newsclips/20040311_328_TW.htm",
+      "locator": "2004-03-11，《台灣日報》21版，長濱挺扁後援會报道",
+      "supports": "当时称陳進吉为前长滨乡长；不能单独把补选日期上界提前到这一天。"
+    },
+    {
+      "id": "wiki-term-roster",
+      "kind": "later-secondary-roster",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%BF%B1%E9%84%89",
+      "locator": "歷任首長，第14届两行",
+      "supports": "陳進吉列为解职、田璋列为补选；姓名是交叉核对线索，尚无当选公告。"
+    },
+    {
+      "id": "judgment-92-20",
+      "kind": "court-text-mirror",
+      "url": "https://lawbot.tw/judgment/TTDV_92_%E7%B0%A1%E4%B8%8A_20_20050729_1",
+      "locator": "台东地院92年度簡上字第20號，2005-07-29，事实及理由第一段",
+      "supports": "乡公所法定代理人先后变更；不证明补选日期、当选人，也不能推定2003-01-27为解职日期。"
+    }
+  ],
+  "mainAnchors": [
+    {"path": "assets/history-local-2002.json", "contestId": "2002-township:台东县:regional:长滨乡", "date": "2002-01-26", "officialName": "陳進吉", "elected": true},
+    {"path": "assets/history-local-2005.json", "contestId": "2005-township:台东县:regional:长滨乡", "date": "2005-12-03", "officialName": "田璋", "incumbent": true}
+  ],
+  "excludedEvidence": [
+    {"id": "9019919f-aa14-4240-a37e-a50a6caf6c6b", "body": "2024大武乡第19届乡长补选"},
+    {"id": "885a77d6-6fa5-4ee7-9052-ca0f37c21675", "body": "达仁乡民代表补选"},
+    {"id": "e4258cd1-53ca-42fa-b635-1fae5d54d144", "body": "卑南乡温泉村村长补选"},
+    {"id": "b9dc038a-dfcc-46c2-836e-cdf8f4539e50", "body": "关山镇电光里里长补选"}
+  ]
+}
