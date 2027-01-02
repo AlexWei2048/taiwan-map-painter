@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),C=require('../history-village-core.js');
-const ui=fs.readFileSync('history-villages.js','utf8'),source=s=>new Function('loaded',ui.slice(ui.indexOf('function sourceInfo(u)'),ui.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]});
+const ui=fs.readFileSync('history-villages.js','utf8'),source=s=>new Function('loaded',ui.slice(ui.indexOf('const mc122SourcePins='),ui.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]});
 test('2026 council source rows are same-source, exact member locators and existing links retain priority',()=>{
  const manifest=read('assets/village-elections/manifest.json');let shards=0,units=0,cells=0,rowRefs=0,addedUnits=0,addedCells=0,addedRows=0;const counties=new Set();
  for(const d of manifest.datasets.filter(d=>d.year===2026&&d.office==='council'&&['plains','mountain'].includes(d.ballot)))for(const e of d.counties){
