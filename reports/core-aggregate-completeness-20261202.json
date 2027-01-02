@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "718331dba1ab3fe38ab05acb7fa71054f1d1312e",
+  "revision": "9449f7ab8926bd5456215be11b43000624ca16e5",
   "scope": "所有县市",
   "before": {
-    "conflict": 13,
-    "core": 30,
+    "conflict": 14,
+    "core": 29,
     "partial_verified": 12,
     "partial": 1
   },
   "after": {
-    "conflict": 13,
-    "core": 42,
+    "conflict": 14,
+    "core": 41,
     "partial": 1
   },
   "conflictScopeCounts": {
-    "core": 10,
+    "core": 11,
     "ancillary": 2,
     "unclassified": 1
   },
@@ -2172,11 +2172,11 @@
       "office": "legislative",
       "year": 2012,
       "scope": "所有县市",
-      "before": "core",
-      "status": "core",
-      "conflictScope": null,
+      "before": "conflict",
+      "status": "conflict",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
+        "core": 1,
         "ancillary": 0
       },
       "rosterVerified": true,
@@ -2194,9 +2194,22 @@
           "total": 73
         }
       ],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "county": "新北市",
+          "kind": "candidate_records",
+          "expected": "46 records",
+          "actual": "46 records",
+          "source": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J%3A89%3AI8888888888iii%28%28；https://vote.nccu.edu.tw/cec/vote421.asp?pass1=J%3A89%3AI8888888888；https://web.cec.gov.tw/api/file/5f9e141a-5b9e-459c-99c7-104cef7177c8.pdf；https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E7%AB%8B%E5%A7%94%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8%E7%A5%A8_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123"
+        }
+      ],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "conflict"
+        }
+      ]
     },
     {
       "office": "legislative",
