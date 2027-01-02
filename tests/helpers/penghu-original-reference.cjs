@@ -4,6 +4,7 @@ const assert=require('node:assert/strict');
 // The dedicated supplement test independently binds all 26 source rosters,
 // all 1190 new links, geometry bytes, old objects, and tamper rejection.
 function originalReferenceMatches(core,shard,features){
+ const mc=require('./mc-2004-2005-122-proof.cjs').verifyAndPriorMC122(shard,core,features);shard=mc.shard;features=mc.features;
  const prior524=require("./taoyuan-indigenous524-proof.cjs").verifyAndPriorTaoyuanInd524(shard,core,features);shard=prior524.shard;features=prior524.features;
  const kh290=require("./kaohsiung-four-towns290-proof.cjs").verifyAndPriorKaohsiung290(shard,core,features);shard=kh290.shard;features=kh290.features;
  const prior500=require("./taipei-five500-proof.cjs").verifyAndPriorTaipeiFive500(shard,core,features);shard=prior500.shard;features=prior500.features;

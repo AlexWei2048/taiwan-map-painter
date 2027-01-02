@@ -1860,3 +1860,18 @@ test('2005 Fengshan township74 stable historical references preserve all older m
   for(const row of [proof.rows[0],P71.rows[0]]){const u=s.units.find(x=>x.id===row.id);await p.selectOption('#villageTownFilter',row.townCode);const shape=p.locator('#villageMap path[data-unit="'+row.id+'"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of u.votes)assert.ok(detail.includes(String(v[1])));await p.keyboard.press('Escape');await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});}await p.close();
  }
 });
+
+test('2004 and 2005 Miaoli Changhua 122 newly admitted historical references retain original vote popups',{timeout:180000},async t=>{
+ const C=require('../history-village-core.js'),H=require('./helpers/mc-2004-2005-122-proof.cjs');
+ for(const [office,year,county,co] of [['legislative',2004,'苗栗县','10005'],['legislative',2004,'彰化县','10007'],['mayor',2006,'苗栗县','10005'],['mayor',2006,'彰化县','10007']]){
+  const rawYear=office==='mayor'?2005:2004,file='assets/village-elections/'+rawYear+'-'+office+'-regional/'+co+'.json',s=JSON.parse(await readFile(file,'utf8')),checked=H.verifyAndPriorMC122(s,C),pin=s.mc2004Legislative61Reference||s.mc2005Mayor61Reference,q=JSON.parse(await readFile(pin.proofFile,'utf8')).counties[co];
+  assert.equal(checked.ids.size,co==='10005'?21:40);assert.equal(q.newRuntime.matched-q.oldRuntime.matched,checked.ids.size);
+  const p=await page(t,route(office,year,county,'regional'));
+  await p.waitForFunction(({co,rawYear,n})=>{const d=HistoryVillages.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===rawYear)&&d.matches.size===n},{co,rawYear,n:q.newRuntime.matched});
+  const pairs=Object.entries(q.unitCodes),rows=await p.evaluate(pairs=>{const d=HistoryVillages.getData(),els=[...document.querySelectorAll('#villageMap path[data-unit]')];return {counts:[d.matches.size,d.combined.size,d.displayOnly.size,els.length,new Set(els.map(x=>x.dataset.unit)).size],rows:pairs.map(([id])=>{const u=d.units.find(x=>x.id===id),m=d.matches.get(id),paths=els.filter(e=>e.dataset.unit===id);return [id,m?.id,m?.nameOfficial,m?.sourceReportingKey,m?.exactElectionDayBoundary,u?.votes,u?.statistics,paths.length,paths[0]?.dataset.locationOnly!=='true']})}},pairs);
+  assert.deepEqual(rows.counts,[q.newRuntime.matched,q.newRuntime.groups,q.newRuntime.locations,q.newRuntime.matched+q.newRuntime.locations,q.newRuntime.matched+q.newRuntime.locations]);
+  assert.deepEqual(rows.rows,pairs.map(([id,code])=>{const u=s.units.find(x=>x.id===id);return[id,code,u.nameOfficial,u.originalReportingKey,false,u.votes,u.statistics,1,true]}));
+  const u=s.units.find(x=>x.id===pairs[0][0]),path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+  const version=office==='mayor'?'mc2005-mayor61-v1':'mc2004-legislative61-v2';assert.ok(await p.evaluate(({file,version})=>performance.getEntriesByType('resource').some(e=>e.name.includes(file+'?v=')&&e.name.endsWith(version)),{file,version}));
+ }
+});
