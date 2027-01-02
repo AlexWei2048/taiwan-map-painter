@@ -1,0 +1,17 @@
+'use strict';
+const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),cp=require('node:child_process'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),H=require('./helpers/keelung2004-stable59-proof.cjs');
+const read=p=>JSON.parse(fs.readFileSync(p)),G=read('assets/village-geography.json'),proof='reports/research-handoffs/20270102-2004-keelung-stable59/proof.json',P=read(proof),s=read(P.sourceFile),key='keelung2004Stable59Reference',sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const ui=fs.readFileSync('history-villages.js','utf8'),start=ui.indexOf('const mc122SourcePins='),end=ui.indexOf('function sourceFor(',start);A.ok(start>=0&&end>start);const sourceFor=new Function('loaded','u',ui.slice(start,end)+'\nreturn sourceInfo(u);');
+const context=(shard,f)=>({shards:[shard],geometryByCounty:new Map([['10017',C.shardGeometrySelection(G,shard)]]),matches:C.shardReferenceMatches(shard,f)});
+test('2004 Keelung exact 59 historical reference upgrades keep three original mother splits, zero newly drawn maps and original CEC source',()=>{
+ const out=cp.execFileSync('python3',['sources/history-expansion/research/2004-keelung-stable59/verify.py','.'],{encoding:'utf8'});A.match(out,/RIS93\/94 exact, prior 20 RIS 59/);
+ const f=read(P.geometry.file),old=H.verifyAndPriorKeelung2004Stable59(s,C,f),cur=context(s,f),prior=context(old,f);
+ A.deepEqual(C.validate(s),[]);A.deepEqual(R.reconcile(s),R.reconcile(old));A.deepEqual(R.reconcile({...s,file:P.sourceFile}),R.reconcile({...old,file:P.sourceFile}));A.deepEqual(R.reconcile(s).issues,[]);
+ A.equal(R.reconcile({...s,file:'wrong.json'}).issues[0].state,'conflict');A.equal(sha(fs.readFileSync(proof)),s[key].proofSHA256);
+ const source=s.provenance.find(p=>p.url===P.raw[0].url&&p.sha256===P.raw[0].sha256&&p.delivery==='official_direct_village_and_town_scope');A.ok(source);let total=0;
+ for(const u of s.units){if(Object.hasOwn(P.unitCodes,u.id)){A.deepEqual(sourceFor(cur,u),source);A.equal(sourceFor(prior,u),null);total++;}else A.deepEqual(sourceFor(cur,u),sourceFor(prior,u),u.id);}A.equal(total,59);
+ const u=s.units.find(x=>Object.hasOwn(P.unitCodes,x.id)),mut=fn=>{const b=structuredClone(s);fn(b);const v=b.units.find(x=>x.id===u.id);A.equal(sourceFor(context(b,f),v),null);A.deepEqual(C.shardReferenceMatches(b,f),C.shardReferenceMatches({...b,[key]:undefined},f));A.throws(()=>H.verifyAndPriorKeelung2004Stable59(b,C));};
+ mut(b=>b[key].proofFile='wrong.json');mut(b=>b[key].proofSHA256='0'.repeat(64));mut(b=>b[key].unitCodes[u.id]='bad');mut(b=>b.provenance.find(x=>x.url===source.url).sha256='0'.repeat(64));mut(b=>b.units.find(x=>x.id===u.id).votes[0][1]++);mut(b=>b.units.find(x=>x.id===u.id).statistics.valid_votes++);mut(b=>b.units.find(x=>x.id===u.id).townCode='10017010');
+ const bad=structuredClone(f);bad.find(x=>x.id===P.unitCodes[u.id]).d+='M0 0';A.deepEqual(C.shardReferenceMatches(s,bad),C.shardReferenceMatches(old,bad));A.equal(sourceFor(context(s,bad),u),null);A.throws(()=>H.verifyAndPriorKeelung2004Stable59(s,C,bad));A.deepEqual(C.shardReferenceMatches(s,f.slice(0,-1)),C.shardReferenceMatches(old,f.slice(0,-1)));
+ for(const [k,v] of [['id','wrong'],['townId','wrong'],['sourceReportingKey','wrong'],['nameOfficial','wrong'],['exactElectionDayBoundary',true]]){const matches=new Map(cur.matches);matches.set(u.id,{...matches.get(u.id),[k]:v});A.equal(sourceFor({...cur,matches},u),null);}
+});
