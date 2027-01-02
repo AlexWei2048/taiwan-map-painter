@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "kind": "scoped_candidate_name_display_fix_candidate",
+  "baseMain": "2d00c07d10f6b3d7ec4543cf81596c920cb83b7d",
+  "candidateId": "council:10018:07:001",
+  "year": 2026,
+  "office": "council",
+  "ballot": "mountain",
+  "countyCode": "10018",
+  "district": 7,
+  "number": 1,
+  "party": "中国国民党",
+  "votes": 423,
+  "officialPersonalName": "林夏陞",
+  "oldRenderedName": "林夏升",
+  "sources": [
+    {
+      "name": "all.zip",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "bytes": 10201964,
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "locator": "新竹市縣表3-2，第7选区第3行号次1；member SHA b1d18bbd341657c4cae2a9a7109355b1aa04f8b6b0a1b154f37f6522da0ae248"
+    },
+    {
+      "name": "bulletin.pdf",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/115%E5%B9%B4/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+      "bytes": 7856897,
+      "sha256": "85ec4bbfe359633e3ceeae7e4957d283084631e9e1a212f22bc6e829d2aa3b6d",
+      "locator": "第2页第7选举区号次1；候选登记公报"
+    },
+    {
+      "name": "winners.pdf",
+      "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+      "bytes": 1140445,
+      "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+      "locator": "中选务字第1153150417号，2026-12-04，第33页第7选举区"
+    }
+  ],
+  "rawDataPins": {
+    "assets/history-2026.json": "f8b3cba62b278d6635a8542ad157139de8058a7c",
+    "assets/election-2026.js": "64090f0dfb60fe88c6a9c714f4842f483598caa4",
+    "assets/history-2026-winner-notices.json": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d",
+    "assets/village-elections/2026-council-mountain/10018.json": "e3521ff7d5b47456755dbc6853d84802c1dad086"
+  },
+  "oldLive": {
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/?verify=2d00c07d-761-826",
+    "loader": "loader-99e8e89db2dcab1f733d89a5814e67d047eabc23",
+    "mountainMapPaths": 118,
+    "strictSingleVillages": 114,
+    "combinedGroups": 4,
+    "actualMapLabelAndVillageTableIncorrectName": true
+  },
+  "actualNative": {
+    "tests": 4,
+    "pass": 4,
+    "oldNewAll8492HistoricalRowsDeepEqualExceptFourDisplayNames": true,
+    "directoryAllCandidatesExactlyOneChanged": true,
+    "villageMapCandidateCloneExactlyOneChanged": true,
+    "rawSourceNoMutation": true,
+    "noGlobalNameOrCharacterAlias": true
+  },
+  "candidateCodeBlobs": {
+    "history-villages.js": "99009be02ef0694b88a9d4872f3061a1e21a8687",
+    "candidate-name-normalization.js": "4132d50daaa434c421b8be8a7760e2b4ecaa6564",
+    "history-2022.js": "01f8c1abe9c3da66564ddfb12438a6fad44f0c30",
+    "candidate-directory.js": "4a7b3f99ab5816a9b3e8320be33bb137ccd7ba0c"
+  },
+  "limits": [
+    "GitHub code search returned incomplete, so this is NOT a global same-name alias. All entrances require exact candidacy context.",
+    "No vote, candidate ID, party, stats, map, source raw, ledger or reports changed.",
+    "Merge with current release only after exact scoped rebase, update loader and dual entry script cache, run actual protected CI and cold UI before counting."
+  ],
+  "checkedAt": "2027-01-02T11:47:55.665842+00:00"
+}

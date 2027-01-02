@@ -3526,6 +3526,18 @@ function taichung2026OfficialCodesPrior(s){
 
 // Code-only Taoyuan #790 / later direct-scope intake; exact original inverse preserves all map proofs and tally fields.
 const ty2026IndigenousCodePins=Object.freeze({"plains":{"old":"09dd2f19fada06d89b8983353885ba5d94164f35b33c0b0148c1d491c3fc038d","current":"16522a417b6d227a68a2038d9764a3be019f1a6a99544fa3a7b51f96d3af7932","file":"assets/village-elections/2026-council-plains/68000.json","accepted":527},"mountain":{"old":"7152da1f1190dd23e2dd340fea797d17f3a7d395d654577706bcf501b92db4d1","current":"5471054477df0ead5ade66da07edb71b31c2afb0c889f56c9044e4b94002733d","file":"assets/village-elections/2026-council-mountain/68000.json","accepted":515}});
+const miaoli2026IndigenousCodePins=Object.freeze({"plains":{"old":"4c3d2f805076ee08db55c82c63c3e9ca73b26c2dc4c4638cb429a16ad19d9d47","current":"23873bdbd55f1cb8152a062e4e5def5f5b331fd208d889afb4f6095cde0a9bd4","file":"assets/village-elections/2026-council-plains/10005.json","accepted":209},"mountain":{"old":"39100e11c27f23c705b2d30dcc0bb724b91a6e9b4bc2fb99321ba0f9c947e7d8","current":"cc582386890df8e3520ae0ae5024aa241c2b748d6d9213d94e69bec822eb252b","file":"assets/village-elections/2026-council-mountain/10005.json","accepted":215}});
+function miaoli2026IndigenousOfficialCodesPrior(s){
+ const pin=miaoli2026IndigenousCodePins[s?.ballot];if(!pin||s.countyCode!=='10005'||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.nature!=='regular'||!Array.isArray(s.units))return null;
+ const t={...s};if(Object.hasOwn(t,'file')){if(t.file!==pin.file)return null;delete t.file;}if(taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.current)return null;
+ const identity={"kind":"official_ris_cec_election_period","proofFile":"sources/history-expansion/research/2026-miaoli-indigenous-ris-cec-official-code-424/evidence.json","risMonths":["11509","11510","11511"],"electionDate":"2026-11-28"};let n=0;t.units=t.units.map(u=>{if(u.sourceCode===null&&!Object.hasOwn(u,'sourceCodeEvidence'))return u;if(u.unitType!=='village'||u.sourceCodeStatus!=='official_ris_election_period_corroborated'||!/^10005[0-9]{6}$/.test(u.sourceCode)||JSON.stringify(u.sourceCodeEvidence)!==JSON.stringify(identity))return u;++n;const old={...u,sourceCode:null,sourceCodeStatus:'not_in_source_pending'};delete old.sourceCodeEvidence;return old;});if(n!==pin.accepted||taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.old)return null;return t;
+}
+const yunlin2026IndigenousCodePins=Object.freeze({"plains":{"old":"8be23ea2ae4bbef8bc035a9ef4c600662943b70d8bf248eba8141dc1f45c0fd5","current":"fe77ca4a3c2d3ac1edaa7479c187f3762a6d13ddc30dd0cd5309c99b278adbb3","file":"assets/village-elections/2026-council-plains/10009.json","accepted":151},"mountain":{"old":"dcd61e72f947838f52411093559b01c2201826c1b1bd3a939f6ef75c7594d3c0","current":"737562ce560e044185f5f0fb26cc89cf1ceb528e622b57645363e015a31b4545","file":"assets/village-elections/2026-council-mountain/10009.json","accepted":130}});
+function yunlin2026IndigenousOfficialCodesPrior(s){
+ const pin=yunlin2026IndigenousCodePins[s?.ballot];if(!pin||s.countyCode!=='10009'||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.nature!=='regular'||!Array.isArray(s.units))return null;
+ const t={...s};if(Object.hasOwn(t,'file')){if(t.file!==pin.file)return null;delete t.file;}if(taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.current)return null;
+ const identity={"kind":"official_ris_cec_election_period","proofFile":"sources/history-expansion/research/2026-yunlin-indigenous-ris-cec-official-code-281/evidence.json","risMonths":["11509","11510","11511"],"electionDate":"2026-11-28"};let n=0;t.units=t.units.map(u=>{if(u.sourceCode===null&&!Object.hasOwn(u,'sourceCodeEvidence'))return u;if(u.unitType!=='village'||u.sourceCodeStatus!=='official_ris_election_period_corroborated'||!/^10009[0-9]{6}$/.test(u.sourceCode)||JSON.stringify(u.sourceCodeEvidence)!==JSON.stringify(identity))return u;++n;const old={...u,sourceCode:null,sourceCodeStatus:'same_election_cec_code_attached_as_scoped_reference'};delete old.sourceCodeEvidence;return old;});if(n!==pin.accepted||taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.old)return null;return t;
+}
 function taoyuan2026IndigenousOfficialCodesPrior(s){
  const pin=ty2026IndigenousCodePins[s?.ballot];if(!pin||s.countyCode!=='68000'||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.nature!=='regular'||!Array.isArray(s.units))return null;
  const t={...s};if(Object.hasOwn(t,'file')){if(t.file!==pin.file)return null;delete t.file;}
@@ -3578,7 +3590,21 @@ function chiayi2026SixtyFourMatches(s,features){
 
 // Exact existing 32 positive Chiayi mountain source-code additions; restore only matching preimages for legacy map/audit. New 64 original village promotion can coexist when its exact raw preimage is present.
 const cy2026MountainCode32Pin=Object.freeze({"dataFile":"assets/village-elections/2026-council-mountain/10010.json","accepted":32,"codes":{"2026-11-28:council:10010:07:朴子市:仁和里":"10010020015","2026-11-28:council:10010:07:朴子市:大葛里":"10010020017","2026-11-28:council:10010:07:朴子市:大鄉里":"10010020016","2026-11-28:council:10010:07:朴子市:文化里":"10010020008","2026-11-28:council:10010:07:朴子市:永和里":"10010020009","2026-11-28:council:10010:07:朴子市:竹圍里":"10010020010","2026-11-28:council:10010:07:民雄鄉:北斗村":"10010050022","2026-11-28:council:10010:07:民雄鄉:双福村":"10010050023","2026-11-28:council:10010:07:民雄鄉:大崎村":"10010050024","2026-11-28:council:10010:07:民雄鄉:寮頂村":"10010050004","2026-11-28:council:10010:07:民雄鄉:山中村":"10010050020","2026-11-28:council:10010:07:民雄鄉:文隆村":"10010050019","2026-11-28:council:10010:07:民雄鄉:東湖村":"10010050006","2026-11-28:council:10010:07:民雄鄉:松山村":"10010050026","2026-11-28:council:10010:07:民雄鄉:福樂村":"10010050028","2026-11-28:council:10010:07:民雄鄉:福興村":"10010050018","2026-11-28:council:10010:07:民雄鄉:秀林村":"10010050025","2026-11-28:council:10010:07:民雄鄉:興南村":"10010050017","2026-11-28:council:10010:07:民雄鄉:西安村":"10010050003","2026-11-28:council:10010:07:民雄鄉:金興村":"10010050027","2026-11-28:council:10010:07:新港鄉:三間村":"10010070016","2026-11-28:council:10010:07:新港鄉:中庄村":"10010070006","2026-11-28:council:10010:07:新港鄉:大興村":"10010070003","2026-11-28:council:10010:07:新港鄉:宮前村":"10010070001","2026-11-28:council:10010:07:梅山鄉:太和村":"10010150017","2026-11-28:council:10010:07:番路鄉:公田村":"10010160009","2026-11-28:council:10010:07:番路鄉:新福村":"10010160003","2026-11-28:council:10010:07:番路鄉:草山村":"10010160011","2026-11-28:council:10010:07:番路鄉:觸口村":"10010160007","2026-11-28:council:10010:07:大埔鄉:和平村":"10010170002","2026-11-28:council:10010:07:大埔鄉:茄苳村":"10010170004","2026-11-28:council:10010:07:中埔鄉:中崙村":"10010130022"},"variants":[{"old":"6501f1de98de6656f5cb6fdb7d1619da071b4c80459e15ebf3a9d3d87e015e5c","current":"b342ff168b3193d8a6f8a176d36f2a1ece68f55a2ac58f83d47f501e5b322c78","units":42},{"old":"0fdb55b6aac8767ad38d1e3c46f5bc7ba1b3e7b9220a39087db61413fd4f81e9","current":"6fa41a144c1bdb5b41343087e635a15e34b62eff2ea19e1e2331031e144a9212","units":106}]});
+const cy2026MountainZero9Pin=Object.freeze({"dataFile":"assets/village-elections/2026-council-mountain/10010.json","old":"6fa41a144c1bdb5b41343087e635a15e34b62eff2ea19e1e2331031e144a9212","current":"e1b2b7c1ba36eae8cb37d584440cc9fdfbf64e7fd3e5243a205a129a9a7bc64a","codes":{"2026-11-28:council:10010:07:中埔鄉:裕民村":"10010130004","2026-11-28:council:10010:07:布袋鎮:西安里":"10010030019","2026-11-28:council:10010:07:新港鄉:共和村":"10010070023","2026-11-28:council:10010:07:東石鄉:蔦松村":"10010090014","2026-11-28:council:10010:07:民雄鄉:福權村":"10010050005","2026-11-28:council:10010:07:民雄鄉:豊收村":"10010050012","2026-11-28:council:10010:07:溪口鄉:溪東村":"10010060001","2026-11-28:council:10010:07:義竹鄉:仁里村":"10010100004","2026-11-28:council:10010:07:義竹鄉:北華村":"10010100012"},"identity":{"kind":"official_ris_cec_election_period","proofFile":"sources/history-expansion/research/2026-chiayi-mountain-ris-cec-code-zero9/evidence.json","risMonths":["11509","11510","11511"],"electionDate":"2026-11-28"}});
+
+function chiayi2026NineZeroOfficialCodesPrior(s){
+ if(!chiayi2026SixtyFourTarget(s)||!Array.isArray(s.units))return null;
+ const t={...s},p=cy2026MountainZero9Pin;
+ if(Object.hasOwn(t,'file')){if(t.file!==p.dataFile)return null;delete t.file;}
+ if(taoyuan2005SHA(JSON.stringify(t)+'\n')!==p.current)return null;
+ const seen=new Set();t.units=t.units.map(u=>{const code=p.codes[u.id];if(!code)return u;
+ if(seen.has(u.id)||u.sourceCode!==code||u.sourceCodeStatus!=='official_ris_election_period_corroborated'||u.unitType!=='village'||u.sourceGrain!=='explicit_station_village_mapping'||Object.keys(u.statistics).length!==4||!Object.values(u.statistics).every(v=>v===0)||u.votes.length!==1||u.votes[0][1]!==0||JSON.stringify(u.sourceCodeEvidence)!==JSON.stringify(p.identity))return u;
+ seen.add(u.id);const old={...u,sourceCode:null,sourceCodeStatus:'not_in_source_pending'};delete old.sourceCodeEvidence;return old;});
+ if(seen.size!==9||taoyuan2005SHA(JSON.stringify(t)+'\n')!==p.old)return null;return t;
+}
+
 function chiayi2026OfficialCodesPrior(s){
+ const zeroPrior=chiayi2026NineZeroOfficialCodesPrior(s);if(zeroPrior)return chiayi2026OfficialCodesPrior(zeroPrior);
  if(s?.countyCode!=='10010'||s.year!==2026||s.nature!=='regular'||s.office!=='council'||s.ballot!=='mountain'||s.electionDate!=='2026-11-28'||!Array.isArray(s.units))return null;
  const t={...s};if(Object.hasOwn(t,'file')){if(t.file!==cy2026MountainCode32Pin.dataFile)return null;delete t.file;}
  const pin=cy2026MountainCode32Pin.variants.find(x=>x.units===t.units.length&&taoyuan2005SHA(JSON.stringify(t)+'\n')===x.current);if(!pin)return null;
@@ -3761,6 +3787,8 @@ function tn0421Plan(registry,s){const o=shardGeometrySelection(registry,tn0421Pr
 function tn0421Matches(s,features){const old=tn0421Prior(s),f=tn0421OldFeatures(features),base=shardReferenceMatches(old,f),r=tn0421Pin;if(!checkedTN0421(s)||base.size!==142||features.length!==223||taoyuan2005SHA(JSON.stringify(f)+'\n')!==r.geometrySHA256s[0]||taoyuan2005SHA(JSON.stringify(features.slice(182))+'\n')!==r.geometrySHA256s[1])return base;const added=[],used=new Set([...base.values()].map(x=>x.id));for(const[id,mapId]of Object.entries(r.unitCodes)){const u=s.units.find(x=>x.id===id),g=features.filter(x=>x.id===mapId);if(!u||g.length!==1||used.has(mapId)||base.has(id)||u.sourceCode!==null||u.boundaryStatus!=='missing'||u.unitType!=='village'||!['東區','南區'].includes(u.townOfficial)||g[0].townId!==u.townCode||g[0].nameOfficial!==u.nameOfficial||g[0].county!==s.county||!g[0].d||g[0].wholeGroupOnly)return base;used.add(mapId);added.push([id,{...g[0],name:u.name,nameOfficial:u.nameOfficial,sourceReportingKey:u.originalReportingKey,exactElectionDayBoundary:false}]);}return new Map([...base,...added]);}
 function shardGeometrySelection(registry,s){
  const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardGeometrySelection(registry,tyPrior);
+ const mlPrior=miaoli2026IndigenousOfficialCodesPrior(s);if(mlPrior)return shardGeometrySelection(registry,mlPrior);
+ const ylPrior=yunlin2026IndigenousOfficialCodesPrior(s);if(ylPrior)return shardGeometrySelection(registry,ylPrior);
  if(keelung2004Stable59Target(s)&&s.keelung2004Stable59Reference)return shardGeometrySelection(registry,keelung2004Stable59Prior(s));
  if(tn0421Target(s)&&s.tainanCity2004Stable78Reference)return tn0421Plan(registry,s);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return shardGeometrySelection(registry,xinying2004Stable26Prior(s));}
@@ -3992,6 +4020,8 @@ function wholeGroups20270101ChYlCombined(s,features,p){
 
 function shardCombinedReferences(s,features){
  const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardCombinedReferences(tyPrior,features);
+ const mlPrior=miaoli2026IndigenousOfficialCodesPrior(s);if(mlPrior)return shardCombinedReferences(mlPrior,features);
+ const ylPrior=yunlin2026IndigenousOfficialCodesPrior(s);if(ylPrior)return shardCombinedReferences(ylPrior,features);
  if(keelung2004Stable59Target(s)&&s.keelung2004Stable59Reference)return shardCombinedReferences(keelung2004Stable59Prior(s),features);
  if(tn0421Target(s)&&s.tainanCity2004Stable78Reference)return shardCombinedReferences(tn0421Prior(s),tn0421OldFeatures(features));
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return shardCombinedReferences(xinying2004Stable26Prior(s),features);}
@@ -4651,6 +4681,8 @@ function kaohsiungMountain862Matches(s,features){
 }
 function shardReferenceMatches(s,features){
  const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardReferenceMatches(tyPrior,features);
+ const mlPrior=miaoli2026IndigenousOfficialCodesPrior(s);if(mlPrior)return shardReferenceMatches(mlPrior,features);
+ const ylPrior=yunlin2026IndigenousOfficialCodesPrior(s);if(ylPrior)return shardReferenceMatches(ylPrior,features);
  if(keelung2004Stable59Target(s)&&s.keelung2004Stable59Reference)return keelung2004Stable59Matches(s,features);
  if(tn0421Target(s)&&s.tainanCity2004Stable78Reference)return tn0421Matches(s,features);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return xinying2004Stable26Matches(s,features);}
@@ -5040,7 +5072,10 @@ function geometryLabel(g){return g?.status==='archived_reference'?'历史典藏�
 // Display-only locations. These do not establish historical equivalence,
 // allocate votes, or become part of the verified cross-year lookup.
 function displayLocations(s,plan,features,singles,groups,registry){
+ const cyZeroPrior=chiayi2026NineZeroOfficialCodesPrior(s);if(cyZeroPrior)return displayLocations(cyZeroPrior,plan,features,singles,groups,registry);
  const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return displayLocations(tyPrior,plan,features,singles,groups,registry);
+ const mlPrior=miaoli2026IndigenousOfficialCodesPrior(s);if(mlPrior)return displayLocations(mlPrior,plan,features,singles,groups,registry);
+ const ylPrior=yunlin2026IndigenousOfficialCodesPrior(s);if(ylPrior)return displayLocations(ylPrior,plan,features,singles,groups,registry);
  if(keelung2004Stable59Target(s)&&s.keelung2004Stable59Reference){const old=keelung2004Stable59Prior(s),base=shardReferenceMatches(old,features),out=displayLocations(old,plan,features,base,groups,registry);if(checkedKeelung2004Stable59(s))for(const[id,mapId]of Object.entries(keelung2004Stable59Pin.unitCodes))if(singles.get(id)?.id===mapId)out.delete(id);return out;}
  if(tn0421Target(s)&&s.tainanCity2004Stable78Reference){const old=tn0421Prior(s),f=tn0421OldFeatures(features),base=shardReferenceMatches(old,f),out=displayLocations(old,shardGeometrySelection(registry,old),f,base,groups,registry);if(checkedTN0421(s))for(const[id,mapId]of Object.entries(tn0421Pin.unitCodes))if(singles.get(id)?.id===mapId)out.delete(id);return out;}
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){const old=xinying2004Stable26Prior(s),base=shardReferenceMatches(old,features),out=displayLocations(old,plan,features,base,groups,registry);if(checkedXinying2004Stable26(s))for(const[id,mapId]of Object.entries(xinying2004Stable26Pin.unitCodes))if(singles.get(id)?.id===mapId)out.delete(id);return out;}
@@ -5232,5 +5267,5 @@ function overviewMetrics(rs){
 function reportingUnits(s){
  return chiayi2024Totals(s)?s.units.filter(u=>u.unitType==='combined'):s.units;
 }
-return{taoyuan2026IndigenousOfficialCodesPrior,taichung2026OfficialCodesPrior,chiayi2026SixtyFourPrior,checkedChiayi2026SixtyFour,chiayi2026OfficialCodesPrior,changhua2026OfficialCodesPrior,newTaipei2026IndigenousCodesPrior,kaohsiung2026OfficialCodesPrior,pingtung2026OfficialCodesPrior,tainan2026OfficialCodesPrior,reportingUnits,supplementalPlan,supplementalMatches,displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{chiayi2026NineZeroOfficialCodesPrior,miaoli2026IndigenousOfficialCodesPrior,yunlin2026IndigenousOfficialCodesPrior,taoyuan2026IndigenousOfficialCodesPrior,taichung2026OfficialCodesPrior,chiayi2026SixtyFourPrior,checkedChiayi2026SixtyFour,chiayi2026OfficialCodesPrior,changhua2026OfficialCodesPrior,newTaipei2026IndigenousCodesPrior,kaohsiung2026OfficialCodesPrior,pingtung2026OfficialCodesPrior,tainan2026OfficialCodesPrior,reportingUnits,supplementalPlan,supplementalMatches,displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

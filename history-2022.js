@@ -86,9 +86,10 @@
  const tone=(color,value,range)=>!voteMetric()&&metric!=='seats'?color:ElectionCore.shade(color,value,range.min,range.max,metric);
  const electionKey=r=>[r.type,r.electorate,r.level,r.county,r.town,r.village,r.district,r.number,r.name].join('|');
  const dbIds=new Set();
- const addRows=rows=>{let added=0;for(const src of rows){
+ const addRows=(rows,sourceYear=null)=>{let added=0;for(const src of rows){
   if(!['mayor','council','township','legislative'].includes(src.type))continue;
-  const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true||src.elected==='true'};
+  const originalName=sourceYear===2026&&src.candidateId==='council:10018:07:001'&&src.type==='council'&&src.county==='新竹市'&&src.district==='新竹市第7选举区'?window.CandidateNameNormalization?.scopedHsinchu2026Name({year:sourceYear,office:src.type,ballot:src.electorate,countyCode:'10018'},src):undefined;
+  const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:originalName==='林夏陞'?originalName:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true||src.elected==='true'};
   if(src.tally_basis)r.tally_basis=src.tally_basis;
   // Preserve one proven partial judicial scope without treating unverified totals or winner status as known.
   if(src.judicial_result_pending===true&&src.tally_basis==='judicial_final_partial'&&src.type==='township'&&src.county==='新竹县'&&src.town==='尖石乡'&&src.level==='town'){
@@ -247,7 +248,7 @@
   if(!['district','town','county'].includes(scale))scale='district';
   for(const type of ['mayor','council','township'])db[type].length=0;
   if(localYear===2026)shard=window.HistoryCEC2026Recount?.applyPublished(shard)||shard;
-  dbIds.clear();addRows(shard.rows);
+  dbIds.clear();addRows(shard.rows,localYear);
   snapshotData=shard;
   const districts=geometry?HistoryLocal.councilMap(shard,geometry,HistoryCore.mergePaths):null;
   districtMetadata=districts?.districts||(localYear===2026?year2026DistrictMetadata():original2022DistrictMetadata.slice());

@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Nine explicit zero single-village units: official code only, no vote/statistic/map/geometry change; no historical receipt closure.",
+  "parentMain": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
+  "researchPR": 823,
+  "dataFile": "assets/village-elections/2026-council-mountain/10010.json",
+  "oldSHA256": "6fa41a144c1bdb5b41343087e635a15e34b62eff2ea19e1e2331031e144a9212",
+  "newSHA256": "e1b2b7c1ba36eae8cb37d584440cc9fdfbf64e7fd3e5243a205a129a9a7bc64a",
+  "scopeOfficialURL": "https://info.cec.gov.tw/vote2026/static/json/tbox/10010/0210010.json",
+  "workbookArchiveURL": "https://vote.cec.gov.tw/home/assets/all.zip",
+  "workbookArchiveSHA256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "workbookSHA256": "525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a",
+  "sheet": "第7選舉區",
+  "paperOfficialURL": "https://web.cec.gov.tw/api/file/1b089ce2-9bb9-4887-a2e1-6eaa7c23dcab.pdf",
+  "paperSHA256": "87925670e1e0a9a71b74b03be36e556a51ec680e949592f7124b6ba4aaab2aac",
+  "paperFreshReplayAll540DeepEqual": true,
+  "paperLimit": "Paper only corroborates plains labels; absence of mountain is consistent with zero, NOT independent mountain whole-village assignment. Direct mountain CEC scope JSON exact singleton and mountain XLS zero rows are ballot-specific evidence; RIS and ordinary scopes corroborate administrative code, not legal boundary.",
+  "sourceSHA256": {
+    "reports/research-handoffs/20261223-chiayi-823-direct/scope.json": "07bcbc20676613dd1f8f14b951a27aae078b4cd2f82d6fe86e0b8ea7d3b18759",
+    "sources/history-expansion/research/2026-chiayi-county-ris-cec-official-village-code-1074/evidence.json": "51385ded334f670bbd3c7eba07e8ee2798ed04ba6f3a1c8592112b10529061e6",
+    "assets/village-precincts/2026-council-mountain-10010.json": "6a4b6e72e7dae80e5ea1932c7984efef3ad55cd19f6e30c684004a350e874a6c",
+    "assets/village-precincts/2026-council-reporting-10010-mountain.json": "c406db75adef8f7b33efc9b9cc929c7f8ea7bd5e69811aaec179bb69e4b55bc9",
+    "assets/village-elections/2026-mayor-regional/10010.json": "ce311f98966e074f16c56207bc2e3c5b71be9b0240690db883797a77ed42f89e",
+    "assets/village-elections/2026-council-regional/10010.json": "f8850f8cd387e81986d4a0765b3d58090341a18bd9121590981432afcc7a012e",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11509.gz": "133aca38dd84baaf9217974102fb8b21aac9e2f225628af35f1120e93a40b9c6",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-1.gz": "782f069de2a4c5668c72151d3010981f7d2a1b27cab497401598e0e26b57cb56",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-2.gz": "663f01e301b5b3f507cc8a355f84d689b973588a23fb50fad811f52fa6ce4629",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-3.gz": "0659fab38f37e6dd77b8455287f71c98b9c1a82ab5ef09f6f139474ec75c98cb",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-4.gz": "71d8596e06c26bee5b0a4070fe859414bc5f7aab418c35da6348e94ccd52604f",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-1.gz": "397b950e5c8a58f4d79bcb6b6dce7b36d5d6fc6c111917284fc21cbb484884f5",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-2.gz": "a366d493d8bc14943935162916c714f9d7711cd9572648366452d056b3cf6a59",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-3.gz": "638b7fd8ac1fc08b3f655145a851e0a3c89875e4119eff10cf89ea221e63455a",
+    "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-4.gz": "50d0ac93052caef13ad572fa9f7dba19f60d5300b2c79a32a90ca217e569c39c"
+  },
+  "accepted": [
+    {
+      "id": "2026-11-28:council:10010:07:中埔鄉:裕民村",
+      "officialVillage": "裕民村",
+      "officialTown": "中埔鄉",
+      "risCode": "10010130004",
+      "stationProof": [
+        {
+          "station": "0451",
+          "workbookRow": 521,
+          "mountainScope": [
+            "130",
+            "004",
+            "裕民村",
+            "裕民村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 1181.1,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "全村",
+                "villageRaw": "裕民村"
+              }
+            ],
+            "stationY": 1181.148,
+            "tableColumn": 3,
+            "tableRowBottom": 1183.3,
+            "tableRowTop": 1174.47
+          },
+          "ordinaryScope": {
+            "town": "中埔鄉",
+            "village": "裕民村",
+            "cecDept": "130",
+            "cecLi": "004",
+            "neighbor": "裕民村"
+          },
+          "reportingKey": "938f0156bbc658adc0135b36"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:中埔鄉:裕民村",
+        "2026-11-28:council:10010:06:中埔鄉:裕民村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:布袋鎮:西安里",
+      "officialVillage": "西安里",
+      "officialTown": "布袋鎮",
+      "risCode": "10010030019",
+      "stationProof": [
+        {
+          "station": "0375",
+          "workbookRow": 433,
+          "mountainScope": [
+            "030",
+            "019",
+            "西安里",
+            "西安里"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 394.809,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "全里",
+                "villageRaw": "西安里"
+              }
+            ],
+            "stationY": 394.781,
+            "tableColumn": 3,
+            "tableRowBottom": 396.92,
+            "tableRowTop": 388.09
+          },
+          "ordinaryScope": {
+            "town": "布袋鎮",
+            "village": "西安里",
+            "cecDept": "030",
+            "cecLi": "019",
+            "neighbor": "西安里"
+          },
+          "reportingKey": "4e5bf73d2ea87cc4e41aa18b"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:布袋鎮:西安里",
+        "2026-11-28:council:10010:05:布袋鎮:西安里"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:新港鄉:共和村",
+      "officialVillage": "共和村",
+      "officialTown": "新港鄉",
+      "risCode": "10010070023",
+      "stationProof": [
+        {
+          "station": "0199",
+          "workbookRow": 227,
+          "mountainScope": [
+            "070",
+            "023",
+            "共和村",
+            "共和村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 456.651,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "1-13",
+                "villageRaw": "共和村"
+              }
+            ],
+            "stationY": 456.569,
+            "tableColumn": 2,
+            "tableRowBottom": 458.77,
+            "tableRowTop": 449.93
+          },
+          "ordinaryScope": {
+            "town": "新港鄉",
+            "village": "共和村",
+            "cecDept": "070",
+            "cecLi": "023",
+            "neighbor": "1-13"
+          },
+          "reportingKey": "037700a7c5550ae292e35dcf"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:新港鄉:共和村",
+        "2026-11-28:council:10010:02:新港鄉:共和村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:東石鄉:蔦松村",
+      "officialVillage": "蔦松村",
+      "officialTown": "東石鄉",
+      "risCode": "10010090014",
+      "stationProof": [
+        {
+          "station": "0354",
+          "workbookRow": 406,
+          "mountainScope": [
+            "090",
+            "014",
+            "蔦松村",
+            "蔦松村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 2082.221,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "1-15",
+                "villageRaw": "蔦松村"
+              }
+            ],
+            "stationY": 2082.136,
+            "tableColumn": 2,
+            "tableRowBottom": 2084.32,
+            "tableRowTop": 2075.48
+          },
+          "ordinaryScope": {
+            "town": "東石鄉",
+            "village": "蔦松村",
+            "cecDept": "090",
+            "cecLi": "014",
+            "neighbor": "1-15"
+          },
+          "reportingKey": "f365e8980c31504e33df01f7"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:東石鄉:蔦松村",
+        "2026-11-28:council:10010:04:東石鄉:蔦松村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:民雄鄉:福權村",
+      "officialVillage": "福權村",
+      "officialTown": "民雄鄉",
+      "risCode": "10010050005",
+      "stationProof": [
+        {
+          "station": "0120",
+          "workbookRow": 141,
+          "mountainScope": [
+            "050",
+            "005",
+            "福權村",
+            "福權村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 1587.494,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "1-15",
+                "villageRaw": "福權村"
+              }
+            ],
+            "stationY": 1587.483,
+            "tableColumn": 1,
+            "tableRowBottom": 1589.65,
+            "tableRowTop": 1580.81
+          },
+          "ordinaryScope": {
+            "town": "民雄鄉",
+            "village": "福權村",
+            "cecDept": "050",
+            "cecLi": "005",
+            "neighbor": "1-15"
+          },
+          "reportingKey": "bd34333e207a1815872698b9"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:民雄鄉:福權村",
+        "2026-11-28:council:10010:02:民雄鄉:福權村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:民雄鄉:豊收村",
+      "officialVillage": "豊收村",
+      "officialTown": "民雄鄉",
+      "risCode": "10010050012",
+      "stationProof": [
+        {
+          "station": "0129",
+          "workbookRow": 152,
+          "mountainScope": [
+            "050",
+            "012",
+            "豊收村",
+            "豊收村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 1684.67,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "9-16",
+                "villageRaw": "豊收村"
+              }
+            ],
+            "stationY": 1684.635,
+            "tableColumn": 1,
+            "tableRowBottom": 1686.82,
+            "tableRowTop": 1677.98
+          },
+          "ordinaryScope": {
+            "town": "民雄鄉",
+            "village": "豊收村",
+            "cecDept": "050",
+            "cecLi": "012",
+            "neighbor": "9-16"
+          },
+          "reportingKey": "3420d2c42eb7a4f0369fe907"
+        },
+        {
+          "station": "0130",
+          "workbookRow": 153,
+          "mountainScope": [
+            "050",
+            "012",
+            "豊收村",
+            "豊收村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 1693.502,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "1-8",
+                "villageRaw": "豊收村"
+              }
+            ],
+            "stationY": 1693.467,
+            "tableColumn": 1,
+            "tableRowBottom": 1695.65,
+            "tableRowTop": 1686.82
+          },
+          "ordinaryScope": {
+            "town": "民雄鄉",
+            "village": "豊收村",
+            "cecDept": "050",
+            "cecLi": "012",
+            "neighbor": "1-8"
+          },
+          "reportingKey": "3420d2c42eb7a4f0369fe907"
+        },
+        {
+          "station": "0131",
+          "workbookRow": 154,
+          "mountainScope": [
+            "050",
+            "012",
+            "豊收村",
+            "豊收村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 1702.334,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "17-23",
+                "villageRaw": "豊收村"
+              }
+            ],
+            "stationY": 1702.299,
+            "tableColumn": 1,
+            "tableRowBottom": 1704.49,
+            "tableRowTop": 1695.65
+          },
+          "ordinaryScope": {
+            "town": "民雄鄉",
+            "village": "豊收村",
+            "cecDept": "050",
+            "cecLi": "012",
+            "neighbor": "17-23"
+          },
+          "reportingKey": "3420d2c42eb7a4f0369fe907"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:民雄鄉:豊收村",
+        "2026-11-28:council:10010:02:民雄鄉:豊收村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:溪口鄉:溪東村",
+      "officialVillage": "溪東村",
+      "officialTown": "溪口鄉",
+      "risCode": "10010060001",
+      "stationProof": [
+        {
+          "station": "0228",
+          "workbookRow": 262,
+          "mountainScope": [
+            "060",
+            "001",
+            "溪東村",
+            "溪東村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 765.872,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "1-22",
+                "villageRaw": "溪東村"
+              }
+            ],
+            "stationY": 765.86,
+            "tableColumn": 2,
+            "tableRowBottom": 768.0,
+            "tableRowTop": 759.17
+          },
+          "ordinaryScope": {
+            "town": "溪口鄉",
+            "village": "溪東村",
+            "cecDept": "060",
+            "cecLi": "001",
+            "neighbor": "1-22"
+          },
+          "reportingKey": "5fbb0ef0e9d6f8d8dd292101"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:溪口鄉:溪東村",
+        "2026-11-28:council:10010:03:溪口鄉:溪東村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:義竹鄉:仁里村",
+      "officialVillage": "仁里村",
+      "officialTown": "義竹鄉",
+      "risCode": "10010100004",
+      "stationProof": [
+        {
+          "station": "0398",
+          "workbookRow": 465,
+          "mountainScope": [
+            "100",
+            "004",
+            "仁里村",
+            "仁里村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 668.683,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "全村",
+                "villageRaw": "仁里村"
+              }
+            ],
+            "stationY": 668.717,
+            "tableColumn": 3,
+            "tableRowBottom": 670.89,
+            "tableRowTop": 662.06
+          },
+          "ordinaryScope": {
+            "town": "義竹鄉",
+            "village": "仁里村",
+            "cecDept": "100",
+            "cecLi": "004",
+            "neighbor": "仁里村"
+          },
+          "reportingKey": "349284f6e5d6e148b530c1b5"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:義竹鄉:仁里村",
+        "2026-11-28:council:10010:05:義竹鄉:仁里村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-28:council:10010:07:義竹鄉:北華村",
+      "officialVillage": "北華村",
+      "officialTown": "義竹鄉",
+      "risCode": "10010100012",
+      "stationProof": [
+        {
+          "station": "0407",
+          "workbookRow": 474,
+          "mountainScope": [
+            "100",
+            "012",
+            "北華村",
+            "北華村"
+          ],
+          "paperPlainsOnly": {
+            "page": 2,
+            "rows": [
+              {
+                "baseline": 748.197,
+                "electorateRaw": "平地原住民",
+                "neighborRaw": "全村",
+                "villageRaw": "北華村"
+              }
+            ],
+            "stationY": 748.206,
+            "tableColumn": 3,
+            "tableRowBottom": 750.4,
+            "tableRowTop": 741.57
+          },
+          "ordinaryScope": {
+            "town": "義竹鄉",
+            "village": "北華村",
+            "cecDept": "100",
+            "cecLi": "012",
+            "neighbor": "北華村"
+          },
+          "reportingKey": "821bbe6f7be2e6843dce8846"
+        }
+      ],
+      "ordinaryExistingUnitIds": [
+        "2026-11-28:mayor:10010:義竹鄉:北華村",
+        "2026-11-28:council:10010:05:義竹鄉:北華村"
+      ],
+      "statistics": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          0
+        ]
+      ]
+    }
+  ],
+  "held": [
+    {
+      "id": "2026-11-28:council:10010:07:阿里山鄉:中山村",
+      "reason": "positive original 0529 mountain label conflicts with paper 0531 whole-village mountain and combined original scope; no allocation",
+      "paper0529": {
+        "page": 2,
+        "rows": [
+          {
+            "baseline": 1967.384,
+            "electorateRaw": "平地原住民",
+            "neighborRaw": "全村",
+            "villageRaw": "中山村"
+          }
+        ],
+        "stationY": 1967.381,
+        "tableColumn": 3,
+        "tableRowBottom": 1969.54,
+        "tableRowTop": 1960.7
+      },
+      "paper0531": {
+        "page": 2,
+        "rows": [
+          {
+            "baseline": 1985.048,
+            "electorateRaw": "平地/山地原住民",
+            "neighborRaw": "全村",
+            "villageRaw": "香林村"
+          },
+          {
+            "baseline": 1993.888,
+            "electorateRaw": "山地原住民",
+            "neighborRaw": "全村",
+            "villageRaw": "中山村"
+          },
+          {
+            "baseline": 2002.72,
+            "electorateRaw": "山地原住民",
+            "neighborRaw": "全村",
+            "villageRaw": "中正村"
+          }
+        ],
+        "stationY": 1993.871,
+        "tableColumn": 3,
+        "tableRowBottom": 2004.85,
+        "tableRowTop": 1978.37
+      },
+      "originalUnitUnchanged": {
+        "county": "嘉义县",
+        "countyOfficial": "嘉義縣",
+        "countyCode": "10010",
+        "town": "阿里山乡",
+        "townOfficial": "阿里山鄉",
+        "townCode": "source:2026-mayor:10010:阿里山鄉",
+        "townCodeStatus": "internal_source_key_not_official_code",
+        "name": "中山村",
+        "nameOfficial": "中山村",
+        "sourceCode": null,
+        "sourceCodeStatus": "not_in_source_pending",
+        "cecTownId": "180",
+        "cecVillageId": "001",
+        "unitType": "village",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "id": "2026-11-28:council:10010:07:阿里山鄉:中山村",
+        "contestId": "council:10010:07",
+        "districtCode": "07",
+        "statistics": {
+          "ballots_cast": 2,
+          "invalid_votes": 0,
+          "registered_voters": 6,
+          "valid_votes": 2
+        },
+        "votes": [
+          [
+            "council:10010:07:001",
+            2
+          ]
+        ],
+        "stationIds": [
+          "0529"
+        ],
+        "sourceRows": [
+          611
+        ],
+        "sourceId": "823-direct-20261223",
+        "sourceGrain": "explicit_station_village_mapping",
+        "verification": "source_and_parent_reconciled",
+        "printedVillageLabels": [
+          "中山村"
+        ],
+        "stationEvidence": [
+          {
+            "id": "0529",
+            "sourcePR": 823,
+            "sourceLocator": {
+              "sheet": "第7選舉區",
+              "row": 611,
+              "continuationRows": []
+            },
+            "scopeFile": "reports/research-handoffs/20261223-chiayi-823-direct/scope.json",
+            "reportingKey": "7b0db551dfc6f968bbacc250"
+          }
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "officialCodes": 9,
+    "newVotes": 0,
+    "newStatistics": 0,
+    "newMapReferences": 0,
+    "oldUnits": 106,
+    "newUnits": 106,
+    "stationRows": 11,
+    "heldCodes": 1
+  }
+}

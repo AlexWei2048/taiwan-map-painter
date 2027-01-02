@@ -113,6 +113,16 @@ for(const [name,display] of Object.entries({...aliases,...cachedAliases}))spelli
 const pattern=new RegExp('('+[...spellings.keys()].sort((a,b)=>b.length-a.length).join('|')+')','g');
 function convert(value,rawConvert){return String(value??'').split(pattern).map(part=>spellings.get(part)??rawConvert(part)).join('')}
 const correct=value=>String(value??'').split(pattern).map(part=>spellings.get(part)??part).join('');
-const api={convert,correct,pairs,aliases,cachedAliases};
+// CEC 2026 Hsinchu City council mountain D7, ballot 1. Original result XLS
+// and signed winner list No. 1153150417 p.33 both print 林夏陞 (423 votes).
+// Scope by exact candidacy, never by a global character or same-name alias.
+function scopedHsinchu2026Name(context,c){
+ const name=c?.nameSimplified??c?.name;
+ if(context?.year!==2026||context.office!=='council'||context.ballot!=='mountain'||context.countyCode!=='10018')return name;
+ if((c?.id??c?.candidateId)!=='council:10018:07:001'||String(c.number)!=='1'||c.party!=='中国国民党'||!['林夏升','林夏陞'].includes(name))return name;
+ if(c.contestId!==undefined&&c.contestId!=='council:10018:07'||c.districtId!==undefined&&c.districtId!=='council:10018:07'||c.nameOriginal!==undefined&&c.nameOriginal!=='林夏陞')return name;
+ return '林夏陞';
+}
+const api={convert,correct,pairs,aliases,cachedAliases,scopedHsinchu2026Name};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.CandidateNameNormalization=api;
 })(typeof window==='undefined'?{}:window);

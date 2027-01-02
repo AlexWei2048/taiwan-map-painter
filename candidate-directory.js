@@ -31,7 +31,13 @@ function shortDirectoryName(d){return d.name!==d.county&&d.name.startsWith(d.cou
 function candidateBallotNumber(c){const value=String(c.number??'').trim().replace(/[０-９]/g,ch=>String(ch.charCodeAt(0)-0xff10));const n=Number(value);return /^\d+$/.test(value)&&Number.isSafeInteger(n)&&n>0?n:Infinity}
 function compareCandidateBallots(a,b){const x=candidateBallotNumber(a),y=candidateBallotNumber(b);return x===y?0:x-y}
 function directoryCandidates(d){return d.candidateIds.map(id=>candidateById.get(id)).filter(Boolean).sort(compareCandidateBallots)}
-function candidateDisplayName(c){return c.nameSimplified||c.name}
+function candidateDisplayName(c){
+ const name=c.nameSimplified||c.name;
+ if(c.id!=='council:10018:07:001'||c.nameOriginal!=='林夏陞'||c.county!=='新竹市'||c.districtId!=='council:10018:07'||c.type!=='council')return name;
+ const district=candidateDatabase?.districts?.find(d=>d.id===c.districtId);
+ if(district?.electorate!=='mountainIndigenous'||district.county!=='新竹市'||!district.candidateIds?.includes(c.id))return name;
+ return window.CandidateNameNormalization?.scopedHsinchu2026Name({year:2026,office:'council',ballot:'mountain',countyCode:'10018'},c)??name;
+}
 function directoryIncumbencyLabel(c){return c.incumbent===true?'现任':c.incumbentStatus==='acting'?'代理':''}
 function orderedDistricts(){
  if(!candidateDatabase)return [];

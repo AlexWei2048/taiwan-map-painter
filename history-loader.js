@@ -90,7 +90,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-villages.css','history-early-workspace.js','history-coverage.js','history-compare.js','history-observation-ui.js','history-by-election-ui.js','history-export-core.js'])versions[file]='20261212-bands-audit1';
  Object.assign(versions,{'history-villages.js':'20261212-historical2','history-village-core.js':'20261212-historical1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
  // The semantic history remains in versions; use the exact content revision for this growing asset URL.
- const coverageContentRevision='coverage-a0cbe25cb61bad898c3c0ed362e9a41d2b492640';
+ const coverageContentRevision='coverage-0fbd1450be65b7bee2a3e24bd29fc4f5fbb49b70';
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(path==='history-coverage.js'?coverageContentRevision:(versions[path]||'20261126-merged-layout-v97'));
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -197,6 +197,7 @@
  versions['history-coverage.js']+='-yunlin2022-source-replay-v1-kinmen2018-source-replay-v1-taipei1989-tenure5-v1';
  versions['history-coverage.js']+='-kinmen2018-complete-council-source-v1';
  versions['history-coverage.js']+='-lienchiang2018-complete-council-source-v1';
+ versions['history-coverage.js']+='-council2014-chiayi-city-complete-source-v1-council2014-hsinchu-city-complete-source-v1-council2014-keelung-complete-source-v1-council2014-yunlin-complete-source-v1';
  versions['history-early-local-archive.js']+='-taipei1989-tenure5-v1';
  versions['history-coverage.js']+='-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1';
  versions['history-workspace.js']+='-township1994-overview-scope-v1';
@@ -319,6 +320,10 @@
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-keelung2004-stable59-v1';
  versions['history-villages.js']+='-20270102-ntpc2026-partial-transfer-notice-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-tn2004-stable78-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-miaoli-indigenous424-ris-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-yunlin-indigenous281-ris-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-cy2026-mountain-zero9-ris-code-v1';
+ for(const file of ['history-2022.js','history-villages.js'])versions[file]+='-20270102-hsinchu2026-linxia-original-name-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

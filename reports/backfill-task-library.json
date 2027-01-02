@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "638ab0655e2051e69b3dfa23e9fbb2b1fcf82f08",
+  "revision": "6e9736b348ae22fee0b9cfb59cb1e8b2e9c4d6da",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4664,
+  "taskCount": 4660,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3333,
+    "P3": 3329,
     "P4": 341
   },
   "byYear": {
@@ -33,7 +33,7 @@
     "2009": 30,
     "2010": 89,
     "2012": 70,
-    "2014": 158,
+    "2014": 154,
     "2016": 70,
     "2018": 150,
     "2020": 68,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1040,
     "provincial-council": 252,
-    "council": 1281,
+    "council": 1277,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3749,
+    "unverified": 3745,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -91959,30 +91959,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0efe9a55938a0690528cd736",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "13c64f31f02ede9937d8a5e6",
       "year": 2014,
       "office": "council",
@@ -92041,30 +92017,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1d907169069beed293ca8854",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -92469,30 +92421,6 @@
       "electorate": "",
       "level": "county",
       "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6bf7ce2d66cf9420fd736590",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
       "district": "",
       "recordId": "",
       "name": "",
@@ -93001,30 +92929,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ababa6eaf71bc2078af2ac27",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
