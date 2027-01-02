@@ -3524,6 +3524,19 @@ function taichung2026OfficialCodesPrior(s){
  return t;
 }
 
+// Code-only Taoyuan #790 / later direct-scope intake; exact original inverse preserves all map proofs and tally fields.
+const ty2026IndigenousCodePins=Object.freeze({"plains":{"old":"09dd2f19fada06d89b8983353885ba5d94164f35b33c0b0148c1d491c3fc038d","current":"16522a417b6d227a68a2038d9764a3be019f1a6a99544fa3a7b51f96d3af7932","file":"assets/village-elections/2026-council-plains/68000.json","accepted":527},"mountain":{"old":"7152da1f1190dd23e2dd340fea797d17f3a7d395d654577706bcf501b92db4d1","current":"5471054477df0ead5ade66da07edb71b31c2afb0c889f56c9044e4b94002733d","file":"assets/village-elections/2026-council-mountain/68000.json","accepted":515}});
+function taoyuan2026IndigenousOfficialCodesPrior(s){
+ const pin=ty2026IndigenousCodePins[s?.ballot];if(!pin||s.countyCode!=='68000'||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.nature!=='regular'||!Array.isArray(s.units))return null;
+ const t={...s};if(Object.hasOwn(t,'file')){if(t.file!==pin.file)return null;delete t.file;}
+ if(taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.current)return null;
+ const identity={kind:'official_ris_cec_election_period',proofFile:'sources/history-expansion/research/2026-taoyuan-indigenous-ris-cec-official-code-1042/evidence.json',risMonths:['11509','11510','11511'],electionDate:'2026-11-28'};
+ let n=0;t.units=t.units.map(u=>{if(u.sourceCode===null&&!Object.hasOwn(u,'sourceCodeEvidence'))return u;
+ if(u.unitType!=='village'||u.sourceCodeStatus!=='official_ris_election_period_corroborated'||!/^68000[0-9]{6}$/.test(u.sourceCode)||JSON.stringify(u.sourceCodeEvidence)!==JSON.stringify(identity))return u;
+ ++n;const old={...u,sourceCode:null,sourceCodeStatus:'not_in_source_pending'};delete old.sourceCodeEvidence;return old;});
+ if(n!==pin.accepted||taoyuan2005SHA(JSON.stringify(t)+'\n')!==pin.old)return null;return t;
+}
+
 // Exact code-only Pingtung #869 post-admission shards: preserve legacy maps and source audit.
 const pt2026RisCodePins=Object.freeze({"plains":{"old":"f9c0c108aa47f96350d1a19a21d6320c7edef4071ea74b9a07db3a23ac7d6114","current":"9ac9bca972090d0fef13912ff52e5a706c38a6b812ef45ce02304f56a7e67067","file":"assets/village-elections/2026-council-plains/10013.json","accepted":220},"mountain":{"old":"768c22d8c4782ce12e0dcd49c88ee92f8d276cfa4b48c824091a046aaa12f7cd","current":"3f3db14e9ed5e755007d8ec9bf707d22123176d56783bfdeb921517adc2c1049","file":"assets/village-elections/2026-council-mountain/10013.json","accepted":289}});
 function pingtung2026OfficialCodesPrior(s){
@@ -3734,6 +3747,7 @@ function taoyuan2005IndigenousStableMatches(s,features){const old=taoyuan2005Ind
 function taoyuan2005IndigenousStablePlan(registry,s){const old=shardGeometrySelection(registry,taoyuan2005IndigenousStablePrior(s)),r=taoyuan2005IndigenousStablePin(s);return checkedTaoyuan2005IndigenousStable(s)&&old.status==='historical_reference'&&old.date==='2011-01-01'&&old.exactElectionDayBoundary===false&&JSON.stringify(old.files)===JSON.stringify(r.geometryFiles.slice(0,1))?{...old,files:r.geometryFiles,taoyuan2005IndigenousReferenceSHA256:r.proofSHA256}:old;}
 
 function shardGeometrySelection(registry,s){
+ const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardGeometrySelection(registry,tyPrior);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return shardGeometrySelection(registry,xinying2004Stable26Prior(s));}
  const tcPrior=taichung2026OfficialCodesPrior(s);if(tcPrior)return shardGeometrySelection(registry,tcPrior);
  const khPrior=kaohsiung2026OfficialCodesPrior(s);if(khPrior)return shardGeometrySelection(registry,khPrior);
@@ -3962,6 +3976,7 @@ function wholeGroups20270101ChYlCombined(s,features,p){
 }
 
 function shardCombinedReferences(s,features){
+ const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardCombinedReferences(tyPrior,features);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return shardCombinedReferences(xinying2004Stable26Prior(s),features);}
  const tcPrior=taichung2026OfficialCodesPrior(s);if(tcPrior)return shardCombinedReferences(tcPrior,features);
  const khPrior=kaohsiung2026OfficialCodesPrior(s);if(khPrior)return shardCombinedReferences(khPrior,features);
@@ -4618,6 +4633,7 @@ function kaohsiungMountain862Matches(s,features){
  return new Map([...old,[kaohsiungMountain862Id,f]]);
 }
 function shardReferenceMatches(s,features){
+ const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return shardReferenceMatches(tyPrior,features);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){return xinying2004Stable26Matches(s,features);}
  const tcPrior=taichung2026OfficialCodesPrior(s);if(tcPrior)return shardReferenceMatches(tcPrior,features);
  const khPrior=kaohsiung2026OfficialCodesPrior(s);if(khPrior)return shardReferenceMatches(khPrior,features);
@@ -5005,6 +5021,7 @@ function geometryLabel(g){return g?.status==='archived_reference'?'历史典藏�
 // Display-only locations. These do not establish historical equivalence,
 // allocate votes, or become part of the verified cross-year lookup.
 function displayLocations(s,plan,features,singles,groups,registry){
+ const tyPrior=taoyuan2026IndigenousOfficialCodesPrior(s);if(tyPrior)return displayLocations(tyPrior,plan,features,singles,groups,registry);
  if(xinying2004Stable26Target(s)&&s.xinying2004Stable26Reference){const old=xinying2004Stable26Prior(s),base=shardReferenceMatches(old,features),out=displayLocations(old,plan,features,base,groups,registry);if(checkedXinying2004Stable26(s))for(const[id,mapId]of Object.entries(xinying2004Stable26Pin.unitCodes))if(singles.get(id)?.id===mapId)out.delete(id);return out;}
  const tcPrior=taichung2026OfficialCodesPrior(s);if(tcPrior)return displayLocations(tcPrior,plan,features,singles,groups,registry);
  if(taoyuan2005IndigenousStableTarget(s)&&s.taoyuan2005IndigenousStable262Reference){const old=taoyuan2005IndigenousStablePrior(s),f=features.slice(0,149),base=shardReferenceMatches(old,f),out=displayLocations(old,shardGeometrySelection(registry,old),f,base,groups,registry);if(checkedTaoyuan2005IndigenousStable(s))for(const[id,mapId]of Object.entries(taoyuan2005IndigenousStablePin(s).unitCodes))if(singles.get(id)?.id===mapId)out.delete(id);return out;}
@@ -5194,5 +5211,5 @@ function overviewMetrics(rs){
 function reportingUnits(s){
  return chiayi2024Totals(s)?s.units.filter(u=>u.unitType==='combined'):s.units;
 }
-return{taichung2026OfficialCodesPrior,chiayi2026SixtyFourPrior,checkedChiayi2026SixtyFour,chiayi2026OfficialCodesPrior,changhua2026OfficialCodesPrior,newTaipei2026IndigenousCodesPrior,kaohsiung2026OfficialCodesPrior,pingtung2026OfficialCodesPrior,tainan2026OfficialCodesPrior,reportingUnits,supplementalPlan,supplementalMatches,displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{taoyuan2026IndigenousOfficialCodesPrior,taichung2026OfficialCodesPrior,chiayi2026SixtyFourPrior,checkedChiayi2026SixtyFour,chiayi2026OfficialCodesPrior,changhua2026OfficialCodesPrior,newTaipei2026IndigenousCodesPrior,kaohsiung2026OfficialCodesPrior,pingtung2026OfficialCodesPrior,tainan2026OfficialCodesPrior,reportingUnits,supplementalPlan,supplementalMatches,displayLocations,reconstructedReferences,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

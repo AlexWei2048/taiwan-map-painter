@@ -1,0 +1,3803 @@
+{
+  "schemaVersion": 1,
+  "stageOnly": true,
+  "candidateHead": "eba9662eceadb513819810bd18bb513c3184b4dd",
+  "candidateTree": "653c0ae3741a55c3753daf4d0ab5691e1d00045a",
+  "generatedHead": "9daac30a5b2aae9544631361e7368a61e7a38339",
+  "currentActualPublishedMain": "2d00c07d10f6b3d7ec4543cf81596c920cb83b7d",
+  "priorFreshOriginalProof": {
+    "commit": "114cd33ee28789c4ec52c36938bf14db49745886",
+    "path": "reports/research-handoffs/20270102-revalidate-820-822-824-825-831-proof.json",
+    "blob": "8e563268aab51074b1af40ff3765ae15c0fc0710"
+  },
+  "verifiedAtUTC": "2027-01-02T10:52:36.335264+00:00",
+  "actualFinalUIOverlayDelta": {
+    "history-2022.js": {
+      "generated": "7dd0084733ff22d1832065162cec8711a1d58091",
+      "final": "dde0f197983214efe0eeea153852a7e40ef90c09"
+    },
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+      "generated": "30dece0d1214927e68dd50662a2028e50f140d08",
+      "final": "e2df731173a4c9f5114347bb1feee3511dd85307"
+    },
+    "tests/history-combined-dialog-scope.test.cjs": {
+      "generated": null,
+      "final": "29d9573e1e2d1f00da5e23958ca9bd314f9ad8f9"
+    },
+    "index.html": {
+      "generated": "1c8082d943b425c30e4b648b3af1a0c7f6b1d440",
+      "final": "5900ddd42ade04f053d57f7e7575540f338c7d56"
+    },
+    "history-loader.js": {
+      "generated": "a1d0adee70688555cd7eabca06cc4a367ef2f4c8",
+      "final": "e96d2fc738606a3ca25533e8a27ecc7a7d5db272"
+    },
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+      "generated": "f1f4d6f0385918e4064ce98fb35d30924c2dc590",
+      "final": "54a7bfe6604c9591a39d9a2a2be1f525b810a8fe"
+    },
+    "map-v60.html": {
+      "generated": "1c8082d943b425c30e4b648b3af1a0c7f6b1d440",
+      "final": "5900ddd42ade04f053d57f7e7575540f338c7d56"
+    }
+  },
+  "actualFinalPreservedDataPins": [
+    {
+      "path": "assets/village-geography.json",
+      "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+      "sha256": "f34c62a408b906fdd5b9eb2f5b77788703911611cee861faca61c73168648220",
+      "bytes": 344703
+    },
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10004.json",
+      "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f",
+      "sha256": "b979c2f690b0c8fa47ed870b5aa647fb4c086a65d900040c6995fd49a5545244",
+      "bytes": 283060
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+      "blob": "ef050366484838dadb8f8d452eea4c858938b2ea",
+      "sha256": "40c8ad2ed2e97fa8148ef6eff8bfcf3291651c42350e08ad1cd87a29b1f66dea",
+      "bytes": 27059
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+      "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53",
+      "sha256": "95f8a62f3d5dcad7ffd0b62800b9ae7da61dbfa180b9e5dc4a31f9be245203e1",
+      "bytes": 8612
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+      "blob": "f3a25c6722b3ee859de3001208d909b50caf29be",
+      "sha256": "733a5725fbadbbd708de93c4143fe9f8c6f2a5acb326b376cb24ce84f3e40ac4",
+      "bytes": 122707
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+      "blob": "56e9f3637494b688b8e236b8d840188730e70c34",
+      "sha256": "2ea13d49be57494105772173119751dc00979cbbc7a9e61f9ac38cae04bef23e",
+      "bytes": 8356
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+      "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb",
+      "sha256": "b0b9b18434add5ac800b6b27d065c36297a61e4749dc6d809df87d67ff63898f",
+      "bytes": 231366
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+      "blob": "bf21c202c86a0c50d115df27a744c5a490f01ebd",
+      "sha256": "7e60c43c3212282a7e8af54eb7cc03e364521f6d78192ecbbdd850efe4d340da",
+      "bytes": 330171
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10008-plains.json",
+      "blob": "8dc0bab40662f4d753211130284c20d457463fe0",
+      "sha256": "f8600a827f1cc41d9e5d1b5a598cd5bd977898e5ffb6cb9d20b6d1497a030ff1",
+      "bytes": 85853
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+      "blob": "147b0308ba003c949d0ab53e964bf2902f9075e8",
+      "sha256": "723c179bd24ec08fe0dff1342470422407fb1add50354534cc13824ac1f8951d",
+      "bytes": 78659
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+      "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86",
+      "sha256": "b908e85390e121c1854246f071e0c3f787bc07b3e37c38a7b48f41549c26f339",
+      "bytes": 22428
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10017-plains.json",
+      "blob": "bae6b0e74dc47dc858e2491b254b6223cf54d735",
+      "sha256": "82180b5ba62fc30a52af60e394424b11a759f2b7cdb4f753d732391dd334487e",
+      "bytes": 90730
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+      "blob": "bbbe436740e26b62d6b92bb21df44c1f866a6764",
+      "sha256": "2e5e5c5444622639c9864b470b16954258dc7d66c3ffb9e75717f709cf2b8fbf",
+      "bytes": 213429
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+      "blob": "2014320f7c733e0e37908271de71ca5cb3247b42",
+      "sha256": "ed58346d7ae3e5a1c0d952b294b31c5470e2db12dbb09d6ecc1974dc601fce5e",
+      "bytes": 2082
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+      "blob": "70bd726dfc008687e4278b04df285dfffab91ea1",
+      "sha256": "01709b1532ece4069aa724d3be7ebc06ac12e98628d50386e7f54b190c7e37e4",
+      "bytes": 95600
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+      "blob": "78f4a080b0bd165b387a090253ac2851fb0b99e7",
+      "sha256": "4e5af2b37294c86692e6012f4449ca7f20ef836e65fc6f837675b05d44cbf2d3",
+      "bytes": 139068
+    },
+    {
+      "path": "assets/village-precincts/2026-council-plains-10017.json",
+      "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634",
+      "sha256": "132f6440c6cb512dbe4689b426be0440b08ba6c92f983cb1f80fc0cc4efb53d6",
+      "bytes": 142978
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10004-plains-expanded.json",
+      "blob": "3d4a009b1c9927e923484a2bffe37a8651fd6ad5",
+      "sha256": "bb01b659373eca7f2a2c25f27a22c6158fd84de6983f06afadc930de6b407f71",
+      "bytes": 347980
+    },
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10008.json",
+      "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae",
+      "sha256": "34ed4f80d31f1348f05c1952d01c3c859e5371384cfccb0ba40e9046ef654add",
+      "bytes": 245818
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+      "blob": "33a9b2f773bcb3d198b438632ce1c4aefa68c587",
+      "sha256": "a7d30e844b8df6d7eb404dd0aedd4d9d6ef523a51a5a7b63643eabcdcf4191ad",
+      "bytes": 304183
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+      "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096",
+      "sha256": "626616f32947d3a1ce979249cfe44d6179394828acbd203543e727c3dc5d74d0",
+      "bytes": 228654
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+      "blob": "5ff5b8c6d1592187f30619d2d9961cdc865ea62d",
+      "sha256": "20e5713ab609c4fa992467d7db65c32a1e3482e7d6b8f736a3bad64205bb19df",
+      "bytes": 291058
+    },
+    {
+      "path": "assets/village-precincts/2026-council-plains-10008.json",
+      "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f",
+      "sha256": "2eed4e086a86661b491c659f43a920fb197d51d06ac9ed18a72f73a22d0d5125",
+      "bytes": 245394
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+      "blob": "50d91e460b383ba43574598f44572fe7d722251f",
+      "sha256": "ea8b008613697e4bd6f53798dd275da172ea345e548329fb2e7422f8e11b9f9c",
+      "bytes": 332214
+    },
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10017.json",
+      "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3",
+      "sha256": "87220bd660a9029460f69fa2c2bf817410e3c53fa6fe999d90f15808dbeb0a05",
+      "bytes": 161686
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+      "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+      "sha256": "df8c7fe4303b796450bde4b9d354ad601fba500966131058b641d0a350837d73",
+      "bytes": 3553
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+      "blob": "315a1b5bce20a6465b7a4fd3689d36502bf6c531",
+      "sha256": "137c32cb0d667ec576711afe158d257fbf573e717315b3dedc5866ac7c629ba2",
+      "bytes": 202405
+    },
+    {
+      "path": "assets/village-precincts/2026-council-plains-10004.json",
+      "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58",
+      "sha256": "e24b24d0461efe1cdb570247276699547aebbb312c068f566dbb0b49dfa20e07",
+      "bytes": 243330
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+      "blob": "0073b274d6710383a497ac53836422daa6a743d2",
+      "sha256": "4c2d9ed29150e03350f2a089107c2e04fd847285ef9e9e1ac083177df5785929",
+      "bytes": 172544
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+      "blob": "2b1aa04f930928ab1d713626b487c960e3c43edb",
+      "sha256": "5ada98da91641151be74b54242ddc63e15650d07d2462ee6faaa5a0e8c6b0e6b",
+      "bytes": 2684
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+      "blob": "0f2002f87d5ee6127449a720db05f6515b8e8028",
+      "sha256": "046277440ce7cfdff95ca894b11b90656e14c48c1aefd2c591da6b76e9afcb22",
+      "bytes": 39608
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+      "blob": "8a67dddf731bd80a30cf625c7cbb8014a3ba6f4f",
+      "sha256": "f5e78886e1ccc275fa2cdc30c342d7c18c6f49f427f956cafd40546d05bc062d",
+      "bytes": 344048
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-extension-831.json",
+      "blob": "72b1515f9eedd7e37ec2f52a05406db0f472b4de",
+      "sha256": "119ada63797d9b7518387cc9459cff183d0e739f8063944da5c0a65ffbfdc98f",
+      "bytes": 2079
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/63000.json",
+      "blob": "d79d4fb3081b8bc5eab1890de4fd1c39a7cf8b33",
+      "sha256": "64c54cfa812b3f0fee37a15bf47ff1b4bbd7ea32c17d7fc984d711a4960c26b1",
+      "bytes": 437747
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10004.json",
+      "blob": "4b4d4a2575921d11c0b06b982107a53ed9ffae87",
+      "sha256": "884b70920083b8dc5752571234dbe019cdf521d4508fd6d96b979ede698308e8",
+      "bytes": 405729
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10008.json",
+      "blob": "f177638d8e482d0143835ccd27fd7ef960388b12",
+      "sha256": "b4f99fc0bd9677024cd5053063fd91da0eda97c40bb97ab780bdec4686c36740",
+      "bytes": 309908
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10014.json",
+      "blob": "0f946ae9e7b9060eab7b3692316c63c7695ad0b2",
+      "sha256": "ac4d97117fd5d770d27aa608451986accce6cb4f3e2580244f78d5c9652bb93d",
+      "bytes": 159629
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10002.json",
+      "blob": "82e121bc2c0c311e305687e9ba64aa5d174cc41e",
+      "sha256": "d34d4aef738dd77d941a7d57b50691cf8e434150ebac2d12e1473bff81501f22",
+      "bytes": 257262
+    },
+    {
+      "path": "assets/village-elections/2026-council-plains/10017.json",
+      "blob": "377cbdd3cb5010fa65e966cf478fc44e0b523b7b",
+      "sha256": "399d07cfb80348e4697a03160ac995b5474280c2c1ccc36258685ab361f6224e",
+      "bytes": 116227
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/63000.json",
+      "blob": "f2665a568b79c4cce5d63d4f0aeb25259b309606",
+      "sha256": "73e0b1fe4bacbff8f820160d17b7284e17cca0373f1e6c9526f22a93825b9cfb",
+      "bytes": 459096
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10004.json",
+      "blob": "393f2bb24a9c2f568e407bf6b3cc125d32bb5cb9",
+      "sha256": "656779494ffa9f28e9f00c9e4b6bcf92bb1985cc2b505666f14c4d2feb2607a5",
+      "bytes": 456737
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10008.json",
+      "blob": "9b6d116e46e8ee392cf5bc9c5e4fdd37b9ecf27b",
+      "sha256": "152955de197a171c5c824be72e7f7fbb26fd86d4fd6305c3296a6c559196bc76",
+      "bytes": 373125
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10014.json",
+      "blob": "0b059c062b969197713a9368ca439a799c164cef",
+      "sha256": "ed2a50815225b429de7a0f6ce91211b43e28b2dc60dcbbc22686367d4921149e",
+      "bytes": 152461
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10002.json",
+      "blob": "dae519edaffc7487d435d243612b69723373df9d",
+      "sha256": "dfb5145bad2286f17dbda2792846b8c3d5a142f0c108aa76899f2fef166925d3",
+      "bytes": 391208
+    },
+    {
+      "path": "assets/village-elections/2026-council-mountain/10017.json",
+      "blob": "17fe505696fb09810def5a8cce9999e81f108c27",
+      "sha256": "d57b753843971dd5dcbc780ee050f5799fe428a24db1c4edfba70216847ce550",
+      "bytes": 94610
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/63000.json",
+      "blob": "2940eac77d6cd523937f156fd0a8bcc36e06d05b",
+      "sha256": "961d451b1ee52348ca0ccbfab5bb4464bf27e89790529ab47e405836526d6d3c",
+      "bytes": 1151257
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10004.json",
+      "blob": "2542c59048fa93429b7e2e0d96ff979abd21f156",
+      "sha256": "3d3879a6bf43a6300c26a45478c41883fea994cd8807d50fae422579367dd1f4",
+      "bytes": 1815492
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10008.json",
+      "blob": "d16b765bf570fc0623354dc89907b4e9fb87bb42",
+      "sha256": "22fa6ea4810a0090c518826685259dd73e65f46b751397bcf91cb8393a06b5e7",
+      "bytes": 2765213
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10014.json",
+      "blob": "1d59dcbdbef5ba5a994302f6a1378ad07c8715cb",
+      "sha256": "370de560cd9d43e8f3b9c199104d7ee8d12bb3b39cc4e40ecd879f48113602eb",
+      "bytes": 1571017
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10002.json",
+      "blob": "2db5360a3fac83f35b4dad79f4bd71eb0804fcce",
+      "sha256": "61ad68115272dfc9e3857529f4d1635d0e182a01c3bd6e707a92eb087a1adc74",
+      "bytes": 1986382
+    },
+    {
+      "path": "assets/village-history/2026-11-26-council-canonical/10017.json",
+      "blob": "e376db1601fc16b4e4009c7820327f3bf5c879d0",
+      "sha256": "5bd884d8853e06f3c9e5aec43639273549d25f1104d1cde62378f06bca3f24fd",
+      "bytes": 479347
+    }
+  ],
+  "actualNativeOldPublishedVersusFinalDeepEqual": [
+    {
+      "file": "assets/village-elections/2026-council-plains/10004.json",
+      "strict": 168,
+      "whole": 9,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "c844b23bb6d360df076e8f0035aaeb1b86b3383d129ad58c2af6a50933004dd8",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10004.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/10004.json",
+      "strict": 179,
+      "whole": 7,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "5ae0c61c671fd1774616c8d3a7bd83db44f0462f3843b3e4bdcb8ed77a78cc3b",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10004.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-plains/10008.json",
+      "strict": 104,
+      "whole": 27,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "2c4ee6bb00d1fb620dd64b123d33388f178c1364f80d3e8f32bf45242bfdb6bf",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false,
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10008.json"
+        ]
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/10008.json",
+      "strict": 132,
+      "whole": 12,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "b899fb99da9a687e55d6013920c55ce40afe88c1eb048b46386b9116c526d31f",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false,
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10008.json"
+        ]
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-plains/10017.json",
+      "strict": 73,
+      "whole": 3,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "4104a2b65eee023e1f43fe8ee56060da1b1a10a0f9fa121203f7030bf6079a40",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10017.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/10017.json",
+      "strict": 59,
+      "whole": 5,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "4fe6ed86e981bc907c39790ed71088759a8d1e4c62dde7674cbad87afe4bc6ea",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10017.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-plains/10002.json",
+      "strict": 218,
+      "whole": 4,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "178d77aa6aea3418b7c299c29b4e1138f38e580ed35d21ddd137e1d1de5a4938",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10002.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/10002.json",
+      "strict": 199,
+      "whole": 13,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "4d178b5236f4201ae4f25698d814c4ac4681cea9e94dfbfde8783d1348ed30d4",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10002.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-plains/10014.json",
+      "strict": 139,
+      "whole": 0,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "cd7c613e3253f5bd7017e1183d9ce8ba5fae86a09878b75c51a68f5f85c8077b",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10014.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/10014.json",
+      "strict": 139,
+      "whole": 0,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "853994d8918cfc33c4b2f12fcd2df3c640b790044cf7e9977da2df22874a5321",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/10014.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-plains/63000.json",
+      "strict": 440,
+      "whole": 8,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "5c80309327ded3556121ca7a7c3ac7bc1e7f30f6f8248fa2e9120810614431b3",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/63000.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    },
+    {
+      "file": "assets/village-elections/2026-council-mountain/63000.json",
+      "strict": 434,
+      "whole": 11,
+      "locator": 0,
+      "validation": [],
+      "outputSHA256": "5c9d181937a7f124b42734f62b952f29d2222061d518f71ccba41be942e55aa5",
+      "plan": {
+        "status": "current_reference",
+        "version": "nlsc-2026-11-26",
+        "date": "2026-11-26",
+        "files": [
+          "assets/village-history/2026-11-26-council-canonical/63000.json"
+        ],
+        "source": "assets/map-villages-current.json",
+        "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+        "exactElectionDayBoundary": false
+      }
+    }
+  ],
+  "nativeExactRuntimePins": {
+    "history-village-core.js": {
+      "current": "3776418ea34689d6633d98617621037300788600",
+      "final": "7de1a2d1866841539689424aa7a7b4238615d320"
+    },
+    "history-villages.js": {
+      "current": "83c3ee3fcb8685ac88886afdc9eaa4c838e0dff1",
+      "final": "7a63cc8311601bdbf4a915a13d13a1e638a5c1c1"
+    },
+    "history-loader.js": {
+      "current": "99e8e89db2dcab1f733d89a5814e67d047eabc23",
+      "final": "e96d2fc738606a3ca25533e8a27ecc7a7d5db272"
+    }
+  },
+  "actualOriginalMainPublicBrowser": {
+    "main": "2d00c07d10f6b3d7ec4543cf81596c920cb83b7d",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/?verify=2d00c07d-printed-five",
+    "loader": "99e8e89db2dcab1f733d89a5814e67d047eabc23",
+    "footer": "2027年1月2日 18:31 北京时间",
+    "actualMaps": [
+      {
+        "county": "新竹县",
+        "plains": 177,
+        "mountain": 186
+      },
+      {
+        "county": "南投县",
+        "plains": 131,
+        "mountain": 144
+      },
+      {
+        "county": "基隆市",
+        "plains": 76,
+        "mountain": 64
+      },
+      {
+        "county": "宜兰县",
+        "plains": 222,
+        "mountain": 212
+      },
+      {
+        "county": "台东县",
+        "plains": 139,
+        "mountain": 139
+      },
+      {
+        "county": "台北市",
+        "plains": 448,
+        "mountain": 445
+      }
+    ],
+    "nantouHeld": [
+      "plains50 uncertain and five combined not rendered",
+      "mountain73 uncertain and five combined not rendered"
+    ],
+    "actualMapDialogs": [
+      {
+        "county": "台北市",
+        "town": "万华区",
+        "unit": "糖廍里",
+        "ballot": "mountain",
+        "votes": [
+          1,
+          0,
+          0
+        ],
+        "source": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "printedDistrict": 8,
+        "excelRow": 1354
+      },
+      {
+        "county": "台北市",
+        "town": "万华区",
+        "unit": "糖廍里",
+        "ballot": "plains",
+        "votes": [
+          5,
+          5
+        ],
+        "source": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "printedDistrict": 7,
+        "excelRow": 1351
+      },
+      {
+        "county": "宜兰县",
+        "town": "冬山乡",
+        "unit": "得安村、大进村",
+        "ballot": "mountain",
+        "votes": [
+          5,
+          1
+        ],
+        "source": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "printedDistrict": 13,
+        "excelRow": 154,
+        "warning": "合并统计单元，整组显示、不拆票"
+      }
+    ],
+    "applicationErrors": 0,
+    "limitation": "Browser observed already published existing village scope, not every interim reporting group as a mapped village. Candidate eba not deployed; final cold gate still required."
+  },
+  "actualOriginalReplayRetained": {
+    "freshAllZipSHA256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "freshPaperSHA256": "ba168a2d79cdb165ade49f8ce2dc153bd1209c110d64cf291674da26073b7f9b",
+    "existingNativeReplayedAgain": {
+      "822": [
+        358,
+        908,
+        1432
+      ],
+      "825": [
+        130,
+        234,
+        520
+      ]
+    },
+    "paperReplayedAgain": {
+      "wholeGroups": 19,
+      "alias": 2,
+      "heldNotWholeVillageZero": 37
+    },
+    "initialOriginalExactFiveEvidenceAndControls": "Prior proof all1203 original printed reporting groups/four stats4812, no data increment. All raw/source pins remain exact."
+  },
+  "actualLedgerPin": "c45f922e5d4b2381cc1dd80e833028c924a40390",
+  "actualCoreQueuePin": "a8f65df86ed6552f05385b36e739acade5ea3a13",
+  "actualVillageQueuePin": "5105f30d6d47b68e0d8541337ee5e366aaa4647b",
+  "zeroIncrement": {
+    "votes": 0,
+    "statistics": 0,
+    "rawUnits": 0,
+    "maps": 0,
+    "codes": 0,
+    "coreGapReduction": 0,
+    "villageGapReduction": 0,
+    "closedPRs": 0
+  },
+  "scopes": [
+    {
+      "number": 820,
+      "head": "f5113513a9ceed77a55081fd8029991249862925",
+      "originalReceipt": {
+        "number": 820,
+        "head": "f5113513a9ceed77a55081fd8029991249862925",
+        "scope": "data",
+        "disposition": "verified",
+        "reviewActor": "main-chat",
+        "reviewedBy": "eggroll-sole-release-executor",
+        "reviewId": "20261218-820-original-reporting-delivered",
+        "reviewedAtMain": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+        "remaining": [],
+        "taskKeys": [
+          "village:2026-council-plains:10002",
+          "village:2026-council-mountain:10002",
+          "village:2026-council-plains:10014",
+          "village:2026-council-mountain:10014"
+        ],
+        "dependencies": [
+          {
+            "kind": "rule",
+            "path": "AGENTS.md",
+            "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+          },
+          {
+            "kind": "rule",
+            "path": "config/election-data-requirements.json",
+            "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/collaboration-v2.md",
+            "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/election-data-standard.md",
+            "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/release-process.md",
+            "blob": "5c25a32088775c46af8451c880e0115337442b66"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/village-elections.md",
+            "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+          },
+          {
+            "kind": "rule",
+            "path": "scripts/pr_review_cache.py",
+            "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+          },
+          {
+            "kind": "audit",
+            "path": "reports/research-handoffs/2026-taitung-yilan-indigenous-council-official-reported-village-statistics.md",
+            "blob": "2c9fb3f1b8e3dac9249da01a95da505e15093503"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-metrics-and-sources.json",
+            "blob": "d9b3d6475ed07ce83c300696ce89e6aa838e5351"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-new-report-unit-statistics.json.gz",
+            "blob": "827d1f9a93283851a69f5865505d498b22145484"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-retain-coverage-differences.json.gz",
+            "blob": "e9a081f45db6434783e8c281561d104d866456e7"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-metrics-and-sources.json",
+            "blob": "ef224bd27b8e899c3c4e9c9399bca755cb266978"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-new-report-unit-statistics.json.gz",
+            "blob": "794e78a2a1b5e03b3472aa5e3d4f44dca2b69496"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-retain-coverage-differences.json.gz",
+            "blob": "49fa58108743b343dae08e778986dc271370cb15"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/INTAKE.md",
+            "blob": "a49f0d3728c6e49a4308af9a6bbb9b7adc150cf4"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-mountain-reporting.json.gz",
+            "blob": "a3c0d93f8ef35d243dff4f53ec0db84a508217de"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-plains-reporting.json.gz",
+            "blob": "e931c8a9ec0570e1a31fe42e42654ebd4cb63a42"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-mountain-reporting.json.gz",
+            "blob": "19a135025f24dbfea9749c38e752d74b3ac268fd"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-plains-reporting.json.gz",
+            "blob": "ccaff15c24459bacf640ec575586bf269f3d96c6"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10002-table-3-2.xls.gz",
+            "blob": "4be7e33e0c682b6f4e0e42d73e911ff369a05b70"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+            "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-intake-reconciliation.json",
+            "blob": "fa77f61ce94428a544b55834a722a6bcf377a1ee"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-reconcile.py",
+            "blob": "76846adf4c483689acc8559fa4d316f12dbbbe1b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/fetch-inputs.sh",
+            "blob": "f281ed5d93c5dce7b945d57a2e35a7648e188965"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/prepare-intake.py",
+            "blob": "93c9e637df8d4f4262f7ccfc72fd99b41367dc19"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/reference-inputs.tsv",
+            "blob": "a911d73ab5f467a3bac727dedd3edb8485c7818b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/replay-yilan-six-original-scope.py",
+            "blob": "89cd5f1b0d1babe2ede672cca8baa18e1a99e13a"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/research-package.json",
+            "blob": "ac33e3c202fd3f136bc47e5375c5b2f8e1072483"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/verify-county-scratch.py",
+            "blob": "214b54ab573c49210c59ce45f3738a88e4f1ed48"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/yilan-six-original-label-scope.json",
+            "blob": "d295009b35602192385e849fcf18a1bb6f259230"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+            "blob": "33a9b2f773bcb3d198b438632ce1c4aefa68c587"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+            "blob": "5ff5b8c6d1592187f30619d2d9961cdc865ea62d"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+            "blob": "2014320f7c733e0e37908271de71ca5cb3247b42"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+            "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+            "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+            "blob": "bbbe436740e26b62d6b92bb21df44c1f866a6764"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+            "blob": "315a1b5bce20a6465b7a4fd3689d36502bf6c531"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/council-reporting-multicontest-audit.cjs",
+            "blob": "e9769bbb642d1eb25fc371866e3e25cdd6fb51e1"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/council-reporting-yilan-820-audit.cjs",
+            "blob": "f8f9f1d0869056bf51f3c3c7e618aa66e686ca6e"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/village-evaluation.cjs",
+            "blob": "add18c20734e861b9d25c9788db47fc544ef0617"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/villages/2026-yilan-original-scope-820/independent-scope-check.json",
+            "blob": "df48232bfc248d813d2252ee2fa2792add2a3519"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/villages/2026-council-reporting-control-919-920.json",
+            "blob": "69253c3db023b7a22ff8eab48407fd689f7dca68"
+          },
+          {
+            "kind": "audit",
+            "path": "reports/research-handoffs/20261218-820-scoped-closure.json",
+            "blob": "13ee70feebe1592972dbb38f460548ce5c57e911"
+          }
+        ],
+        "exclusions": [
+          "29个仅所级的零行不是整村真零；固定原件继续保留。",
+          "任何村里ID、票数拆分、法定映射或投票日边界均不在本PR验收范围；剩余地图及地理任务仍在四个村里队列键。",
+          "18有效票仅对账，不重复计；本批只归档、无新增线上统计。"
+        ],
+        "release": {
+          "releasePR": 1037,
+          "releaseHead": "38d77dc6d2859c224ea4e6a5418e28d449a3b9c3",
+          "mergeSha": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+          "regressionRun": 50198318989,
+          "visualRun": 50198319003,
+          "pagesRun": 50199574020,
+          "verifyLiveRun": 50199576164
+        },
+        "initialRelease": {
+          "releasePR": 921,
+          "releaseHead": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+          "mergeSha": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+          "regressionRun": 49233409662,
+          "visualRun": 49233409609,
+          "pagesRun": 49234906626,
+          "verifyLiveRun": 49234908469
+        },
+        "closureApproved": true,
+        "freezeApproved": true,
+        "review": {
+          "scopeProof": "reports/research-handoffs/20261218-820-scoped-closure.json",
+          "netNew": 0,
+          "closedScope": "533 + 6 原印组已上线；29零标签均有同票种正数合报，明确排除；未声称地图完成。"
+        }
+      },
+      "originalReviewId": "20261218-820-original-reporting-delivered",
+      "replacementReviewId": "20270102-pr820-revalidated-bounded-original-printed-adoption",
+      "candidateDependencyPins": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "791f5c2e9635a2fab1040aa30b262e3a46a614ab"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taitung-yilan-indigenous-council-official-reported-village-statistics.md",
+          "blob": "2c9fb3f1b8e3dac9249da01a95da505e15093503"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-metrics-and-sources.json",
+          "blob": "d9b3d6475ed07ce83c300696ce89e6aa838e5351"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-new-report-unit-statistics.json.gz",
+          "blob": "827d1f9a93283851a69f5865505d498b22145484"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-retain-coverage-differences.json.gz",
+          "blob": "e9a081f45db6434783e8c281561d104d866456e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-metrics-and-sources.json",
+          "blob": "ef224bd27b8e899c3c4e9c9399bca755cb266978"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-new-report-unit-statistics.json.gz",
+          "blob": "794e78a2a1b5e03b3472aa5e3d4f44dca2b69496"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-retain-coverage-differences.json.gz",
+          "blob": "49fa58108743b343dae08e778986dc271370cb15"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/INTAKE.md",
+          "blob": "a49f0d3728c6e49a4308af9a6bbb9b7adc150cf4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-mountain-reporting.json.gz",
+          "blob": "a3c0d93f8ef35d243dff4f53ec0db84a508217de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-plains-reporting.json.gz",
+          "blob": "e931c8a9ec0570e1a31fe42e42654ebd4cb63a42"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-mountain-reporting.json.gz",
+          "blob": "19a135025f24dbfea9749c38e752d74b3ac268fd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-plains-reporting.json.gz",
+          "blob": "ccaff15c24459bacf640ec575586bf269f3d96c6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10002-table-3-2.xls.gz",
+          "blob": "4be7e33e0c682b6f4e0e42d73e911ff369a05b70"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+          "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-intake-reconciliation.json",
+          "blob": "fa77f61ce94428a544b55834a722a6bcf377a1ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-reconcile.py",
+          "blob": "76846adf4c483689acc8559fa4d316f12dbbbe1b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/fetch-inputs.sh",
+          "blob": "f281ed5d93c5dce7b945d57a2e35a7648e188965"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/prepare-intake.py",
+          "blob": "93c9e637df8d4f4262f7ccfc72fd99b41367dc19"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/reference-inputs.tsv",
+          "blob": "a911d73ab5f467a3bac727dedd3edb8485c7818b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/replay-yilan-six-original-scope.py",
+          "blob": "89cd5f1b0d1babe2ede672cca8baa18e1a99e13a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/research-package.json",
+          "blob": "ac33e3c202fd3f136bc47e5375c5b2f8e1072483"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/verify-county-scratch.py",
+          "blob": "214b54ab573c49210c59ce45f3738a88e4f1ed48"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/yilan-six-original-label-scope.json",
+          "blob": "d295009b35602192385e849fcf18a1bb6f259230"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+          "blob": "33a9b2f773bcb3d198b438632ce1c4aefa68c587"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+          "blob": "5ff5b8c6d1592187f30619d2d9961cdc865ea62d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+          "blob": "2014320f7c733e0e37908271de71ca5cb3247b42"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+          "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+          "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+          "blob": "bbbe436740e26b62d6b92bb21df44c1f866a6764"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+          "blob": "315a1b5bce20a6465b7a4fd3689d36502bf6c531"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-multicontest-audit.cjs",
+          "blob": "618b7dc329d1cb7507253fcff4d1db1646f45784"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-yilan-820-audit.cjs",
+          "blob": "f8f9f1d0869056bf51f3c3c7e618aa66e686ca6e"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ac379f0a91c5b0aa66fc24e36587686c5e769148"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-yilan-original-scope-820/independent-scope-check.json",
+          "blob": "df48232bfc248d813d2252ee2fa2792add2a3519"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-council-reporting-control-919-920.json",
+          "blob": "69253c3db023b7a22ff8eab48407fd689f7dca68"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-820-scoped-closure.json",
+          "blob": "13ee70feebe1592972dbb38f460548ce5c57e911"
+        }
+      ],
+      "actualRetainedVillageParents": [
+        "village:2026-council-mountain:10002:10002060",
+        "village:2026-council-mountain:10002:10002110",
+        "village:2026-council-mountain:10002:10002010",
+        "village:2026-council-mountain:10002:10002050",
+        "village:2026-council-mountain:10002:10002040",
+        "village:2026-council-mountain:10002:10002080",
+        "village:2026-council-mountain:10002:10002030",
+        "village:2026-council-mountain:10002:10002100",
+        "village:2026-council-mountain:10002:10002070",
+        "village:2026-council-mountain:10002:10002090",
+        "village:2026-council-mountain:10002:10002020",
+        "village:2026-council-mountain:10002:10002120",
+        "village:2026-council-mountain:10014:10014040",
+        "village:2026-council-mountain:10014:10014130",
+        "village:2026-council-mountain:10014:10014020",
+        "village:2026-council-mountain:10014:10014070",
+        "village:2026-council-mountain:10014:10014080",
+        "village:2026-council-mountain:10014:10014060",
+        "village:2026-council-mountain:10014:10014120",
+        "village:2026-council-mountain:10014:10014030",
+        "village:2026-council-mountain:10014:10014050",
+        "village:2026-council-mountain:10014:10014090",
+        "village:2026-council-mountain:10014:10014110",
+        "village:2026-council-mountain:10014:10014010",
+        "village:2026-council-mountain:10014:10014140",
+        "village:2026-council-mountain:10014:10014100",
+        "village:2026-council-mountain:10014:10014150",
+        "village:2026-council-mountain:10014:10014160",
+        "village:2026-council-plains:10002:10002100",
+        "village:2026-council-plains:10002:10002080",
+        "village:2026-council-plains:10002:10002070",
+        "village:2026-council-plains:10002:10002060",
+        "village:2026-council-plains:10002:10002110",
+        "village:2026-council-plains:10002:10002010",
+        "village:2026-council-plains:10002:10002020",
+        "village:2026-council-plains:10002:10002030",
+        "village:2026-council-plains:10002:10002040",
+        "village:2026-council-plains:10002:10002090",
+        "village:2026-council-plains:10002:10002050",
+        "village:2026-council-plains:10002:10002120",
+        "village:2026-council-plains:10014:10014010",
+        "village:2026-council-plains:10014:10014040",
+        "village:2026-council-plains:10014:10014160",
+        "village:2026-council-plains:10014:10014100",
+        "village:2026-council-plains:10014:10014090",
+        "village:2026-council-plains:10014:10014150",
+        "village:2026-council-plains:10014:10014140",
+        "village:2026-council-plains:10014:10014130",
+        "village:2026-council-plains:10014:10014060",
+        "village:2026-council-plains:10014:10014120",
+        "village:2026-council-plains:10014:10014030",
+        "village:2026-council-plains:10014:10014050",
+        "village:2026-council-plains:10014:10014020",
+        "village:2026-council-plains:10014:10014070",
+        "village:2026-council-plains:10014:10014110",
+        "village:2026-council-plains:10014:10014080",
+        "village:2026-council-mountain:10002:remaining-print-scope",
+        "village:2026-council-plains:10002:remaining-print-scope"
+      ],
+      "actualRetainedCore": [
+        "906ad78547be97a6cefc3d1f",
+        "957e81961982ac70bf0f3915",
+        "a09137499c6112ebfa085fe8",
+        "bef7a43dd43521a918dd8917"
+      ],
+      "allExactScopedTaskObjectsDeepEqual": true,
+      "oldClosureApprovalHistoricalPreserved": true,
+      "oldFreezeApprovalHistoricalPreserved": true,
+      "replacementClosureApproved": false,
+      "replacementFreezeApproved": false,
+      "zeroIncrement": true
+    },
+    {
+      "number": 822,
+      "head": "19587213c18d345f0facec892ecb34bec49c5a3d",
+      "originalReceipt": {
+        "number": 822,
+        "head": "19587213c18d345f0facec892ecb34bec49c5a3d",
+        "reviewActor": "main-chat",
+        "reviewId": "printed-batch2-822",
+        "reviewedAtMain": "e79eeb9770f6e3192d8bb78b3554d39c2560d6d5",
+        "scope": "data",
+        "disposition": "verified",
+        "closureApproved": true,
+        "taskKeys": [
+          "2026-council:10004:printed:01863060130855c831e63c46",
+          "2026-council:10004:printed:01a6c314275f70fbad7fa1a6",
+          "2026-council:10004:printed:01e19132a691ce1dea339dee",
+          "2026-council:10004:printed:032817aaeee01ba3da36e66a",
+          "2026-council:10004:printed:03464d17e381d2c530d1f2cd",
+          "2026-council:10004:printed:03dd3d79756f092189fdeb72",
+          "2026-council:10004:printed:0401b2632a263484ea622b94",
+          "2026-council:10004:printed:0448df4e884862431417c2c8",
+          "2026-council:10004:printed:0583fe6c12e91077d8aae0b1",
+          "2026-council:10004:printed:058faeb4f9a0438c0ebc3863",
+          "2026-council:10004:printed:060fd44d1f1f8ea681b8a82d",
+          "2026-council:10004:printed:086bcc28b884782a8e7fe567",
+          "2026-council:10004:printed:08a6d499dce0961f413caf22",
+          "2026-council:10004:printed:08cd4b478ae15b2f31b6a6b3",
+          "2026-council:10004:printed:093fa035e2bb2b1a5b117367",
+          "2026-council:10004:printed:0af1644911fe2e50a8193e95",
+          "2026-council:10004:printed:0cc9358b10ba6fc90858e27c",
+          "2026-council:10004:printed:0d76802d7f77a59c2ba0b827",
+          "2026-council:10004:printed:0de11a98dffa87489945149d",
+          "2026-council:10004:printed:0e779d335b361d8398ef9774",
+          "2026-council:10004:printed:0e8098d8e7583dea9ba9ddf7",
+          "2026-council:10004:printed:10cc1bf2cd5092c9a36e974f",
+          "2026-council:10004:printed:10deb9cf6bf4ede3184882bb",
+          "2026-council:10004:printed:123d58cccdf17f6ad689e9af",
+          "2026-council:10004:printed:1320d18ed176b8383fe90d71",
+          "2026-council:10004:printed:149864b91714113c399b1439",
+          "2026-council:10004:printed:15498ecbc35d9fc55a983795",
+          "2026-council:10004:printed:155fddb41c3c4333d6669b58",
+          "2026-council:10004:printed:16534523071c79ad0147176b",
+          "2026-council:10004:printed:18440ac0f62d645a7e1f738d",
+          "2026-council:10004:printed:184903837696116acb460c77",
+          "2026-council:10004:printed:185313647c1e910a658e36f3",
+          "2026-council:10004:printed:18a5bd4ae3029502456878f4",
+          "2026-council:10004:printed:19d3b78eb230d029fef135cb",
+          "2026-council:10004:printed:19ddd16cb1de38a4f726ff9a",
+          "2026-council:10004:printed:1a2bb9ad934eb805c9cc7fa1",
+          "2026-council:10004:printed:1b39c73366744f436587569d",
+          "2026-council:10004:printed:1b99ccdde10680681b562957",
+          "2026-council:10004:printed:1cc7db585a5097dee73e38a2",
+          "2026-council:10004:printed:1d7ca77678b5946bbd4765b7",
+          "2026-council:10004:printed:1dcb891b08851390cf4dc6f1",
+          "2026-council:10004:printed:1dd7503653f9c65baaae8994",
+          "2026-council:10004:printed:1f53c48a97f1ce7b8e18d58e",
+          "2026-council:10004:printed:21cf563e723f8d8324298b04",
+          "2026-council:10004:printed:252a494b3228c205ac5082f7",
+          "2026-council:10004:printed:254ab2e99bd4472c704c142c",
+          "2026-council:10004:printed:255516dfdf8ab11a0cd1f6f6",
+          "2026-council:10004:printed:263270f7ced6cec0f8629527",
+          "2026-council:10004:printed:276ec9e63b1befb0acee9c78",
+          "2026-council:10004:printed:29f0bd6ba0cf742fbd7f446d",
+          "2026-council:10004:printed:29fa0c2abcfa0d33629704aa",
+          "2026-council:10004:printed:2c8fb5a3af8e164ac99fe904",
+          "2026-council:10004:printed:2cb435856b1386bc93a6bdbd",
+          "2026-council:10004:printed:2e3072b63b3124f50aa2d6ec",
+          "2026-council:10004:printed:2e77680f02940beb26e97046",
+          "2026-council:10004:printed:2ed3185cbda9027c14d21299",
+          "2026-council:10004:printed:2ed3796df82862bb93ed5541",
+          "2026-council:10004:printed:2f1b61152920edf7cb3eab3e",
+          "2026-council:10004:printed:30731e0db7e501c743240e4d",
+          "2026-council:10004:printed:30965e854eb2d2f64a4cd86f",
+          "2026-council:10004:printed:31719222320738185caebd96",
+          "2026-council:10004:printed:321023fe59a36b6a03a16781",
+          "2026-council:10004:printed:32284579d7dad89a4e2d23a2",
+          "2026-council:10004:printed:3369f1241bbf3bdb9f6a25e5",
+          "2026-council:10004:printed:3385ca72878cd3b4eeac7d91",
+          "2026-council:10004:printed:349f7627c340f4b0844c89f7",
+          "2026-council:10004:printed:35da6ed3cca3e64a75bec39b",
+          "2026-council:10004:printed:365f157e155cfb3c792d0415",
+          "2026-council:10004:printed:368362311add15b42b310e0b",
+          "2026-council:10004:printed:36eadd9432aec8349fe0637b",
+          "2026-council:10004:printed:3805cf0eabbefd022e69da6a",
+          "2026-council:10004:printed:3b31c54749b209f9196a96e8",
+          "2026-council:10004:printed:3b6ebc197297eeffb06d132e",
+          "2026-council:10004:printed:3c3205c2bd0510dd4130a8ad",
+          "2026-council:10004:printed:3ca43fed513b5a8a55a4cb59",
+          "2026-council:10004:printed:3cf9b3caecd1f8d3196b5e8d",
+          "2026-council:10004:printed:3db72fdade8c537a813a55d0",
+          "2026-council:10004:printed:3db908bfa270bcb2183aa166",
+          "2026-council:10004:printed:3df9b762e7e816efa4c7b18f",
+          "2026-council:10004:printed:3fc0043b47cd9d201b0eb857",
+          "2026-council:10004:printed:41915019c4f8ffa39272cf6b",
+          "2026-council:10004:printed:425cf8ca3c9e5b60518032a3",
+          "2026-council:10004:printed:42a18a84b927b5f8d92b0fca",
+          "2026-council:10004:printed:42b81c483f66877d09971d55",
+          "2026-council:10004:printed:42b881d98b739a721b4c3047",
+          "2026-council:10004:printed:43d07e52087ebeb94d2e5f54",
+          "2026-council:10004:printed:448d88a7b771fae00e483c74",
+          "2026-council:10004:printed:44d598fe21a417a9bb7da822",
+          "2026-council:10004:printed:460dbce39699fc224a9b154e",
+          "2026-council:10004:printed:463dd411e8b4efdcb9588de4",
+          "2026-council:10004:printed:47584e321eaf88acee53d6ae",
+          "2026-council:10004:printed:47dac00a4d3845a4512f6706",
+          "2026-council:10004:printed:488234a5f07d1078f1b21fbb",
+          "2026-council:10004:printed:48efa42af3c6f8782729ce93",
+          "2026-council:10004:printed:4aa945b97234f953c2c58ff6",
+          "2026-council:10004:printed:4b09aff30ae1bcad57efc14e",
+          "2026-council:10004:printed:4b36aa08a7e92c23fc0668e8",
+          "2026-council:10004:printed:4bceb2dceb56013f755ccbb3",
+          "2026-council:10004:printed:4c0740b4049c464c6317896e",
+          "2026-council:10004:printed:4c6866d926d5b7a0f4b09b7c",
+          "2026-council:10004:printed:4e3731023be329f9be942f6d",
+          "2026-council:10004:printed:4e6c1d8a6122f8af3af4a798",
+          "2026-council:10004:printed:4fa3ec5ad9af59d488beb3e0",
+          "2026-council:10004:printed:50ec61c2da9b8c10d56776f5",
+          "2026-council:10004:printed:528c34938b6e57065ecc377d",
+          "2026-council:10004:printed:537ef5a23f1fdba4f194b775",
+          "2026-council:10004:printed:539dff30bbd1514958f60c67",
+          "2026-council:10004:printed:53f343edac6541b17e2948e1",
+          "2026-council:10004:printed:54c467bbd80a36c39e2ee0ec",
+          "2026-council:10004:printed:550e8ca5d772dc95cc178e28",
+          "2026-council:10004:printed:55404c6c78983bbb19b08f19",
+          "2026-council:10004:printed:55a3b160694e7cba4ab87c70",
+          "2026-council:10004:printed:562f6e1a0aabf71c11b9a8ee",
+          "2026-council:10004:printed:565be7299553549ffe6ff0be",
+          "2026-council:10004:printed:5687e71ac9151e41bae292aa",
+          "2026-council:10004:printed:568a53beee5d1bcc87d01db3",
+          "2026-council:10004:printed:568eaa2b8a7fad08c283da6d",
+          "2026-council:10004:printed:56df638f8fee99d48c2dbfd1",
+          "2026-council:10004:printed:570ad923b4503c2bb28850f5",
+          "2026-council:10004:printed:578322197416279e07819819",
+          "2026-council:10004:printed:58e362b65597535d268cda86",
+          "2026-council:10004:printed:5a0b27fc82a2d1db9d43d2b6",
+          "2026-council:10004:printed:5bbcd706d44d1da3784628d7",
+          "2026-council:10004:printed:5cf04db2afbb84c5b340ed5b",
+          "2026-council:10004:printed:5d4a57c179d65610167ee5e3",
+          "2026-council:10004:printed:5e27a0338e6f74be013195e3",
+          "2026-council:10004:printed:5f518b2e20682a2a1baa0645",
+          "2026-council:10004:printed:5f6c3dc4b83c9c8f94a5378c",
+          "2026-council:10004:printed:5f7c367f24b550bf23f25d6b",
+          "2026-council:10004:printed:5fd1a878f52ce799ba5feba0",
+          "2026-council:10004:printed:6031c448709f91596fa01a61",
+          "2026-council:10004:printed:61acd1615a6cf9e6217df5ae",
+          "2026-council:10004:printed:61f5e9fa30476967bc9001ec",
+          "2026-council:10004:printed:658d4907288eeac702505c1b",
+          "2026-council:10004:printed:66565014233ff89b696e675f",
+          "2026-council:10004:printed:67d96f759fde9568a3995620",
+          "2026-council:10004:printed:67f158dd381c59cbadbbce71",
+          "2026-council:10004:printed:685565a59515b38253bb7dad",
+          "2026-council:10004:printed:68feabc149d40a4d2e2cd00b",
+          "2026-council:10004:printed:698cbbdb3bda4bf9fc88e22d",
+          "2026-council:10004:printed:6a3bdbe7f672b3b057e67930",
+          "2026-council:10004:printed:6aa1bede7587aaf923144e2a",
+          "2026-council:10004:printed:6cb2eda08aa436e6f4d4d134",
+          "2026-council:10004:printed:6d019b94d53ef9f401654797",
+          "2026-council:10004:printed:6d53051738ce2934a751ef16",
+          "2026-council:10004:printed:6e2e57f13e784b129b9b54c0",
+          "2026-council:10004:printed:6ea7c5d47665e652b4ac0da7",
+          "2026-council:10004:printed:6eedaef4d12519515775455a",
+          "2026-council:10004:printed:6f298c2f40f05898978422d1",
+          "2026-council:10004:printed:700b5e01c121265da5c2e2dd",
+          "2026-council:10004:printed:714168e0941b728768183a9d",
+          "2026-council:10004:printed:71a09e1257030b31fd371193",
+          "2026-council:10004:printed:724857e938138951936b06a0",
+          "2026-council:10004:printed:72b3e6f4c8b7452321420cf1",
+          "2026-council:10004:printed:730d10160aa5de4bb0596ec5",
+          "2026-council:10004:printed:73218db7ae9438519524d3bd",
+          "2026-council:10004:printed:757ead10a3dab2f1d7bff412",
+          "2026-council:10004:printed:75ce98dfc1182984d892815c",
+          "2026-council:10004:printed:763ce2a6c95f3ef5e145a67f",
+          "2026-council:10004:printed:77ef2e060ec84be45ba523eb",
+          "2026-council:10004:printed:7884c48878d3877216a86c59",
+          "2026-council:10004:printed:7aa065dbb5117736f13e6012",
+          "2026-council:10004:printed:7ad2f76963b69e6735514ac9",
+          "2026-council:10004:printed:7b8f14154087f87632ff6614",
+          "2026-council:10004:printed:7bacf1354a2a9762f9342172",
+          "2026-council:10004:printed:7c3486dc8e92be268a15a317",
+          "2026-council:10004:printed:7e764df2fdf25c58ed34b090",
+          "2026-council:10004:printed:7f401f31280330a6785b5c47",
+          "2026-council:10004:printed:7fe0e0400cccc69ca2ebb832",
+          "2026-council:10004:printed:804a4e8b6b23c84f028e1659",
+          "2026-council:10004:printed:805e246ea8051fbd5644edc7",
+          "2026-council:10004:printed:80717b0553de384a3c929962",
+          "2026-council:10004:printed:80f4c108941a8711df1d28b3",
+          "2026-council:10004:printed:81144660aeb8d4d1945d33af",
+          "2026-council:10004:printed:813a6e6076dffb168e7c12cd",
+          "2026-council:10004:printed:8232d020492fdbd2bd9f6b41",
+          "2026-council:10004:printed:826555d1192718cd7491d55d",
+          "2026-council:10004:printed:84acb7f2d1428daa03151f34",
+          "2026-council:10004:printed:8553dd8b68b006be7c7c2744",
+          "2026-council:10004:printed:85aae676f8db332171b57b74",
+          "2026-council:10004:printed:85cfdc70655e2fa0f275ca71",
+          "2026-council:10004:printed:8689dc909976b02f587c3fc6",
+          "2026-council:10004:printed:86c6d2b2fbb9248bfade0379",
+          "2026-council:10004:printed:87a7daf47aa5ce26ca1cf68b",
+          "2026-council:10004:printed:87f20a95911ac2cc146be0cb",
+          "2026-council:10004:printed:88b202231dfe9412f3b00aaa",
+          "2026-council:10004:printed:893799e8e7f6aed4d40c29b9",
+          "2026-council:10004:printed:8a241162f907ff6c63529136",
+          "2026-council:10004:printed:8d03f75ce904b53dc08302a7",
+          "2026-council:10004:printed:8d78a800391470b99c882c4b",
+          "2026-council:10004:printed:8e9ca91d333700b520426387",
+          "2026-council:10004:printed:8f62bb60b1760849648ce0a5",
+          "2026-council:10004:printed:8f953a5f289d6d6c1cf562fd",
+          "2026-council:10004:printed:90004b309fd09b99cf0d6673",
+          "2026-council:10004:printed:90e1f8598eb78ce4e1cc8ddb",
+          "2026-council:10004:printed:90f73d86b0be4872369852b8",
+          "2026-council:10004:printed:9174cf766fa58ced71e4efb2",
+          "2026-council:10004:printed:9237cd5a73ebe718f8bca8dc",
+          "2026-council:10004:printed:92943358ec776913179caad1",
+          "2026-council:10004:printed:92cb83f264991777b7664619",
+          "2026-council:10004:printed:93061baba9497f8ab24029eb",
+          "2026-council:10004:printed:93a7c2f6345eaeeb252d24ea",
+          "2026-council:10004:printed:93c6e485fef9c1416b9d60a1",
+          "2026-council:10004:printed:94d04be7ea88ec08477fa5cc",
+          "2026-council:10004:printed:956209899235b32535a913bb",
+          "2026-council:10004:printed:961f1578d54b1785b7e42307",
+          "2026-council:10004:printed:96948e2eb2b8ccd2233f1c77",
+          "2026-council:10004:printed:96e9621f87d69c77d7242204",
+          "2026-council:10004:printed:972eaf139d1198858cd543cc",
+          "2026-council:10004:printed:981073a1d3945761dc3d2007",
+          "2026-council:10004:printed:9963c5aeb39968839cd00205",
+          "2026-council:10004:printed:99b31e709343075045a5d010",
+          "2026-council:10004:printed:9a655700c4631988dd005399",
+          "2026-council:10004:printed:9b5c80148203503f2c1838cd",
+          "2026-council:10004:printed:9bd043cce957228783a9ea6c",
+          "2026-council:10004:printed:9c1f09dfc3a576fd352ae3c9",
+          "2026-council:10004:printed:9c520366a24140ddf11e08a3",
+          "2026-council:10004:printed:9c753b9aa66430117f149a8a",
+          "2026-council:10004:printed:9cbe56888c6ee8e725d2a621",
+          "2026-council:10004:printed:9dabfeba2143d7ab07849702",
+          "2026-council:10004:printed:9db9cb952bd93e559ac8909a",
+          "2026-council:10004:printed:9e23224afe3132860bedb348",
+          "2026-council:10004:printed:9e6aa08907f6f7473674999e",
+          "2026-council:10004:printed:9ef415124d277755ebaaad9b",
+          "2026-council:10004:printed:a0482ed107c539a564a3a2d4",
+          "2026-council:10004:printed:a04b241970e89e070ff55e87",
+          "2026-council:10004:printed:a29a38d63c94b00935be9307",
+          "2026-council:10004:printed:a2ae2496ca1e96e6fc054df8",
+          "2026-council:10004:printed:a40363292db045ac26d4923c",
+          "2026-council:10004:printed:a44a7dd5966122d1574dff0b",
+          "2026-council:10004:printed:a4d4a56537d6527cdec8cc6c",
+          "2026-council:10004:printed:a511c20e86470812bbbe008e",
+          "2026-council:10004:printed:a5551a84566e967885d3ef84",
+          "2026-council:10004:printed:a66a7510d2ad5d77887f1f5f",
+          "2026-council:10004:printed:a8e3eaef5548198ea0b1cc3a",
+          "2026-council:10004:printed:aa154111b29807034ce7c68c",
+          "2026-council:10004:printed:aa1ce9b424d8363732498c2b",
+          "2026-council:10004:printed:aa54e87ab57ef2968d28781b",
+          "2026-council:10004:printed:aa8e55222b48e160d2adf4e2",
+          "2026-council:10004:printed:aab3c43536610d29f940e20c",
+          "2026-council:10004:printed:aadacdfa2e984e318d2caeca",
+          "2026-council:10004:printed:ab813e72d49570c11b9d0799",
+          "2026-council:10004:printed:ad0cd3196ebac67b212fcbe5",
+          "2026-council:10004:printed:ad4a292774888a8e3c661863",
+          "2026-council:10004:printed:b0a3545c233ae48fa8ca17d5",
+          "2026-council:10004:printed:b0ee6dffe00b2a7280e72f14",
+          "2026-council:10004:printed:b1675b3dbe35a007ae0295b7",
+          "2026-council:10004:printed:b1c893e9ac58763eaa7d7571",
+          "2026-council:10004:printed:b46d9d53c1c03b94bd08425f",
+          "2026-council:10004:printed:b5285ed5674f5416a5dabf90",
+          "2026-council:10004:printed:b590a18250f22c717b479013",
+          "2026-council:10004:printed:b635b873c31bd8153cbf21f0",
+          "2026-council:10004:printed:b77c226927f4aa2e7479a165",
+          "2026-council:10004:printed:b7ad8e87c058012078997500",
+          "2026-council:10004:printed:b7d2aab335db5c72f428ef70",
+          "2026-council:10004:printed:b8099d20690ae9aeced46ce4",
+          "2026-council:10004:printed:b83ae105edf8818df9cd3e7e",
+          "2026-council:10004:printed:b97ccc91a902e3b7553e1582",
+          "2026-council:10004:printed:ba168762ef5aa54121dab152",
+          "2026-council:10004:printed:badb0cf58160f905ecff019c",
+          "2026-council:10004:printed:bafdb6d7d21c8f0d251e76ce",
+          "2026-council:10004:printed:bbc47c7dd48a27ce1652db6e",
+          "2026-council:10004:printed:be71960c15caed0eff2d0831",
+          "2026-council:10004:printed:bea0e79f6895e092040196f4",
+          "2026-council:10004:printed:bef5e07a670ccaa4df890d6f",
+          "2026-council:10004:printed:c06ef4a688a704bcb8bf9795",
+          "2026-council:10004:printed:c276e7f3369bafd7af6024f6",
+          "2026-council:10004:printed:c27d0f2d4c16edc6ec758776",
+          "2026-council:10004:printed:c365d3e4e7767c2d5f99a533",
+          "2026-council:10004:printed:c37ff744cb89491eee9b9ac8",
+          "2026-council:10004:printed:c3b88e77fbcd37371f69370c",
+          "2026-council:10004:printed:c4204af4721e6157edb8c681",
+          "2026-council:10004:printed:c50e82e1f41c9414de3840c4",
+          "2026-council:10004:printed:c5ddb1abd687a098f227ad42",
+          "2026-council:10004:printed:c6429017c58e2f3da4dfeb30",
+          "2026-council:10004:printed:c6537373d7facaeeb07de3f9",
+          "2026-council:10004:printed:c6dfe63375bcc129ecf02d78",
+          "2026-council:10004:printed:c75e2fdeafad14829a7bfeb6",
+          "2026-council:10004:printed:c7ecc61ef294413bd52d21be",
+          "2026-council:10004:printed:c86e13e178473016d8495e80",
+          "2026-council:10004:printed:c8acc60fccd92a215d585cbc",
+          "2026-council:10004:printed:c8f6cbf983c55f881a95f94d",
+          "2026-council:10004:printed:c9cb6b8e2116e0a81e1a00ae",
+          "2026-council:10004:printed:c9f0046915fda485777a1817",
+          "2026-council:10004:printed:cb1e10c4ad50e291aa7a7e9b",
+          "2026-council:10004:printed:cb98cc575f9b4366b3d62355",
+          "2026-council:10004:printed:cba77d0e6b5509934fc5b2c6",
+          "2026-council:10004:printed:cd2f742bc0abd83dc45cb613",
+          "2026-council:10004:printed:ce2c6c6d9378d681a013fb29",
+          "2026-council:10004:printed:ced8b3769021c26ed2fcd99b",
+          "2026-council:10004:printed:cf6437a7f8cb764f77c2c1e9",
+          "2026-council:10004:printed:d086d79f67361f0089e8fcfd",
+          "2026-council:10004:printed:d089f54362ab8ac43ada81bb",
+          "2026-council:10004:printed:d09dd3e3ee654587b2b376f1",
+          "2026-council:10004:printed:d110c401dd921fd87533116a",
+          "2026-council:10004:printed:d1498120eb7f858b0aa10ffb",
+          "2026-council:10004:printed:d201f84ddd6b53970377f42f",
+          "2026-council:10004:printed:d337df9ff621fcc874d2e8f9",
+          "2026-council:10004:printed:d358add90913cde324cabc0a",
+          "2026-council:10004:printed:d3a06fbde923c76d0c8001ed",
+          "2026-council:10004:printed:d478aec90507866437cc8894",
+          "2026-council:10004:printed:d4a9aee611b71f84b381ff93",
+          "2026-council:10004:printed:d5597d5a5ac6bfb46b5651ef",
+          "2026-council:10004:printed:d5ce54d35c926387a90608cf",
+          "2026-council:10004:printed:d653d8b364c17866e6865e37",
+          "2026-council:10004:printed:d77758f31efa774b56feabe9",
+          "2026-council:10004:printed:da5bd850f57a2d68fa11fb61",
+          "2026-council:10004:printed:daf8a5385005b43ef72c1ec5",
+          "2026-council:10004:printed:db43d72584d9a9f19cff01d3",
+          "2026-council:10004:printed:db55533427f671e53bb08e29",
+          "2026-council:10004:printed:dc300a1ca69aed272628e5b0",
+          "2026-council:10004:printed:dcf47eae788842f1b54b7669",
+          "2026-council:10004:printed:de29802f771e7a2233eccd8c",
+          "2026-council:10004:printed:dee10282f73f777360c91ba7",
+          "2026-council:10004:printed:df0a39746c5ab1849cff1f9f",
+          "2026-council:10004:printed:e01ab88a4fcf0114709ee6a5",
+          "2026-council:10004:printed:e14239b8340508bc7b037bd7",
+          "2026-council:10004:printed:e189fc8befd13fd3b31fd65e",
+          "2026-council:10004:printed:e25b199d8e7cbf8fe73282e0",
+          "2026-council:10004:printed:e356c020fe6c39642fbc5476",
+          "2026-council:10004:printed:e360717a2b770e07574eef13",
+          "2026-council:10004:printed:e42a5bb13101f876f459c04e",
+          "2026-council:10004:printed:e43643e9782be610abd1d542",
+          "2026-council:10004:printed:e47c3ee6c903a4ad750d7a05",
+          "2026-council:10004:printed:e4fa03a4169ceda932ae0744",
+          "2026-council:10004:printed:e584872fb8fbf85d08e59927",
+          "2026-council:10004:printed:e70c64329df68d1f86ac3110",
+          "2026-council:10004:printed:e7f43a611aef40bf54d9d6f6",
+          "2026-council:10004:printed:e8dd57a259d9e4dffc878d2f",
+          "2026-council:10004:printed:e9f5df961c672042e679f9ab",
+          "2026-council:10004:printed:ebdd92150c6dcc58124ff3b7",
+          "2026-council:10004:printed:ebe5ba68eabf76d2d8d28f5c",
+          "2026-council:10004:printed:ec1e5798a77ab9bd934dee5e",
+          "2026-council:10004:printed:ed453c75531fcc236c56bb14",
+          "2026-council:10004:printed:edf7752760b7cff42b6decb9",
+          "2026-council:10004:printed:efb1b2c2430e5f692c554dda",
+          "2026-council:10004:printed:f02deb66c6705d39625500e6",
+          "2026-council:10004:printed:f07b36379e9da6e5c0aea9cd",
+          "2026-council:10004:printed:f093fd6290b1409032f73e1c",
+          "2026-council:10004:printed:f0e8bcbb9ab6d90e8e36a2a9",
+          "2026-council:10004:printed:f34ec7db0fd8e902d8b412c3",
+          "2026-council:10004:printed:f489078f82521efc64541746",
+          "2026-council:10004:printed:f539bbb9d2e8de5362ee0b5f",
+          "2026-council:10004:printed:f6182e8d262d7161a413e67e",
+          "2026-council:10004:printed:f75f125b0d568bec32a10f8e",
+          "2026-council:10004:printed:fa5ebee5aa59ab193469fde3",
+          "2026-council:10004:printed:fb1efb615d999d2030190d40",
+          "2026-council:10004:printed:fb68ac91f75c10787de946b3",
+          "2026-council:10004:printed:fb732b8dcd0ca59eeb8ef668",
+          "2026-council:10004:printed:fc5fa157105b211d646c502b",
+          "2026-council:10004:printed:fca46151ff20d5ca842dc33e",
+          "2026-council:10004:printed:fcaefe71d02c4e5a1c03475d",
+          "2026-council:10004:printed:fd2c4af9af266f92d24ac000",
+          "2026-council:10004:printed:fd8ef9246074c11e2c11531a",
+          "2026-council:10004:printed:fe2e82fb6cad751cf2a5b92e",
+          "2026-council:10004:printed:fea62e75bbfaa634c6467fdc",
+          "2026-council:10004:printed:ff3715a55060474a037108c5",
+          "2026-council:10004:printed:ffb2b0b4033be4387afb3a2c"
+        ],
+        "remaining": [],
+        "dependencies": [
+          {
+            "path": "AGENTS.md",
+            "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/election-data-standard.md",
+            "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+            "kind": "rule"
+          },
+          {
+            "path": "config/election-data-requirements.json",
+            "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/collaboration-v2.md",
+            "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/release-process.md",
+            "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/village-elections.md",
+            "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+            "kind": "rule"
+          },
+          {
+            "path": "scripts/pr_review_cache.py",
+            "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+            "kind": "rule"
+          },
+          {
+            "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+            "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+            "kind": "evidence"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+            "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+            "kind": "production"
+          },
+          {
+            "path": "scripts/village-evaluation.cjs",
+            "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+            "kind": "runtime"
+          },
+          {
+            "path": "reports/village-completeness.json",
+            "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+            "kind": "audit"
+          },
+          {
+            "path": "scripts/council-reporting-supplement-audit.cjs",
+            "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+            "kind": "runtime"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10004-plains-expanded.json",
+            "blob": "3d4a009b1c9927e923484a2bffe37a8651fd6ad5",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+            "blob": "bf21c202c86a0c50d115df27a744c5a490f01ebd",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+            "blob": "8a67dddf731bd80a30cf625c7cbb8014a3ba6f4f",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+            "blob": "50d91e460b383ba43574598f44572fe7d722251f",
+            "kind": "production"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/INTAKE.md",
+            "blob": "f014154815f73d52b698c5c3800531d4ab44a414"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/candidate-hsinchu-mountain-reporting.json.gz",
+            "blob": "58c0e3ea362bd7fba7ab8fde935d54277643b3b5"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/REMAINING-PRINTED-ZERO.md",
+            "blob": "1c49cb1854fc1287dd570aa142afe8be50af45e7"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/2026-hsinchu-county-indigenous-official-report-unit-statistics.md",
+            "blob": "0404c9b9ae9edcc67ebf8c67b1eaf377e4e3dc9a"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/candidate-hsinchu-plains-reporting.json.gz",
+            "blob": "fa14fae38eaa5ea77217c333c0ba89875392d583"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/held-scope-and-group-differences.json.gz",
+            "blob": "a1ca0a6da854373b56e12914808d57b829c7df69"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/fetch-inputs.sh",
+            "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/cec-hsinchu-county-table-3-2.xls.gz",
+            "blob": "c6fe730f174feeeeb1c2ba4f6e4db607ea7b38d1"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/hsinchu-intake-reconciliation.json",
+            "blob": "8112e9fac271912f120f6649f9e97897dba42c52"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/hsinchu.py",
+            "blob": "46285b930a2e2f180cb6abd4a9bb0ffb5b45c2ad"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/new-reporting-unit-statistics.json.gz",
+            "blob": "438bdf4f25cd7bb2cd5d4c65d6497e01c755e0ee"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/metrics-and-source.json",
+            "blob": "ea33acc1d3b94bb8ed1fb9ef6f90cbdd45d3a72e"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/prepare-intake.py",
+            "blob": "3a01250d94758ad0e400cc6e5b0292a368af09ae"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/reconcile-remaining.py",
+            "blob": "c19789b8d69b385485bb794f1c7046bc36a702f0"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/prior-811-recheck.json.gz",
+            "blob": "9a22433bba835c9a52166c90967a2a1b5760c85e"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/outcome.json.gz",
+            "blob": "982e5c4990e422ffb7aa2ac4b0d769dc44f90a11"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/reference-inputs.tsv",
+            "blob": "d94a9aaf47f49c97cfb5c5d7b69c6a0f61f12822"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/research-package.json",
+            "blob": "f770281a2e281385216cebc56a7c440a70b35a0b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/822/verify-county-scratch.py",
+            "blob": "c3e323fb5f9cc6fafed7a5a7088371537e58034b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/index.json",
+            "blob": "7be9e1488fd43374c88f425ab5fa442f69da0405"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/replay_printed_closure.py",
+            "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-plains-10004.json",
+            "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-mountain-10004.json",
+            "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+          }
+        ],
+        "release": {
+          "releasePR": 983,
+          "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+          "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+          "regressionRun": 49604682572,
+          "visualRun": 49604682509,
+          "pagesRun": 49698662175,
+          "verifyLiveRun": 49698664245
+        },
+        "review": {
+          "sourceReplay": 49598252047,
+          "candidateGroups": 18,
+          "candidateFields": 72,
+          "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。",
+          "batch2": {
+            "replayedGroups": 358,
+            "replayedStationBallots": 908,
+            "netNewFields": 0,
+            "script": "scripts/replay_printed_closure.py",
+            "priorRemaining": [
+              "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+            ]
+          }
+        },
+        "initialRelease": {
+          "releasePR": 921,
+          "releaseHead": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+          "mergeSha": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+          "pagesRun": 49234906626,
+          "visualRun": 49233409609,
+          "regressionRun": 49233409662,
+          "verifyLiveRun": 49234908469
+        },
+        "exclusions": [
+          "仅原印统计层。禁止拆分合报、推定映射或重复计票。",
+          "原研究明确隔离的5组非零及5组合报差异继续保留，#811既有23组和#873重叠的5项不重复计量。"
+        ],
+        "freezeApproved": true
+      },
+      "originalReviewId": "printed-batch2-822",
+      "replacementReviewId": "20270102-pr822-revalidated-bounded-original-printed-adoption",
+      "candidateDependencyPins": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ac379f0a91c5b0aa66fc24e36587686c5e769148",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "ae9730be653f0160c57defbad37b90575e95d154",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-plains-expanded.json",
+          "blob": "3d4a009b1c9927e923484a2bffe37a8651fd6ad5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+          "blob": "bf21c202c86a0c50d115df27a744c5a490f01ebd",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+          "blob": "8a67dddf731bd80a30cf625c7cbb8014a3ba6f4f",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+          "blob": "50d91e460b383ba43574598f44572fe7d722251f",
+          "kind": "production"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/INTAKE.md",
+          "blob": "f014154815f73d52b698c5c3800531d4ab44a414"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/candidate-hsinchu-mountain-reporting.json.gz",
+          "blob": "58c0e3ea362bd7fba7ab8fde935d54277643b3b5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/REMAINING-PRINTED-ZERO.md",
+          "blob": "1c49cb1854fc1287dd570aa142afe8be50af45e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/2026-hsinchu-county-indigenous-official-report-unit-statistics.md",
+          "blob": "0404c9b9ae9edcc67ebf8c67b1eaf377e4e3dc9a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/candidate-hsinchu-plains-reporting.json.gz",
+          "blob": "fa14fae38eaa5ea77217c333c0ba89875392d583"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/held-scope-and-group-differences.json.gz",
+          "blob": "a1ca0a6da854373b56e12914808d57b829c7df69"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/cec-hsinchu-county-table-3-2.xls.gz",
+          "blob": "c6fe730f174feeeeb1c2ba4f6e4db607ea7b38d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/hsinchu-intake-reconciliation.json",
+          "blob": "8112e9fac271912f120f6649f9e97897dba42c52"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/hsinchu.py",
+          "blob": "46285b930a2e2f180cb6abd4a9bb0ffb5b45c2ad"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/new-reporting-unit-statistics.json.gz",
+          "blob": "438bdf4f25cd7bb2cd5d4c65d6497e01c755e0ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/metrics-and-source.json",
+          "blob": "ea33acc1d3b94bb8ed1fb9ef6f90cbdd45d3a72e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/prepare-intake.py",
+          "blob": "3a01250d94758ad0e400cc6e5b0292a368af09ae"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/reconcile-remaining.py",
+          "blob": "c19789b8d69b385485bb794f1c7046bc36a702f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/prior-811-recheck.json.gz",
+          "blob": "9a22433bba835c9a52166c90967a2a1b5760c85e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/outcome.json.gz",
+          "blob": "982e5c4990e422ffb7aa2ac4b0d769dc44f90a11"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/reference-inputs.tsv",
+          "blob": "d94a9aaf47f49c97cfb5c5d7b69c6a0f61f12822"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/research-package.json",
+          "blob": "f770281a2e281385216cebc56a7c440a70b35a0b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/822/verify-county-scratch.py",
+          "blob": "c3e323fb5f9cc6fafed7a5a7088371537e58034b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/index.json",
+          "blob": "7be9e1488fd43374c88f425ab5fa442f69da0405"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/replay_printed_closure.py",
+          "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10004.json",
+          "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10004.json",
+          "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+        }
+      ],
+      "actualRetainedVillageParents": [
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:尖石鄉",
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:五峰鄉",
+        "village:2026-council-mountain:10004:10004120",
+        "village:2026-council-mountain:10004:10004130",
+        "village:2026-council-mountain:10004:10004100",
+        "village:2026-council-mountain:10004:10004030",
+        "village:2026-council-mountain:10004:10004040",
+        "village:2026-council-mountain:10004:10004050",
+        "village:2026-council-mountain:10004:10004060",
+        "village:2026-council-mountain:10004:10004080",
+        "village:2026-council-mountain:10004:10004020",
+        "village:2026-council-mountain:10004:10004070",
+        "village:2026-council-mountain:10004:10004090",
+        "village:2026-council-mountain:10004:10004110",
+        "village:2026-council-mountain:10004:10004010",
+        "village:2026-council-plains:10004:10004110",
+        "village:2026-council-plains:10004:10004030",
+        "village:2026-council-plains:10004:10004020",
+        "village:2026-council-plains:10004:10004040",
+        "village:2026-council-plains:10004:10004050",
+        "village:2026-council-plains:10004:10004060",
+        "village:2026-council-plains:10004:10004070",
+        "village:2026-council-plains:10004:10004080",
+        "village:2026-council-plains:10004:10004090",
+        "village:2026-council-plains:10004:10004100",
+        "village:2026-council-plains:10004:10004130",
+        "village:2026-council-plains:10004:10004120",
+        "village:2026-council-plains:10004:10004010",
+        "village:2026-council-mountain:10004:remaining-print-scope",
+        "village:2026-council-plains:10004:remaining-print-scope"
+      ],
+      "actualRetainedCore": [
+        "d593b3610105b8dd51a2ffc5",
+        "f9fcee0c84929657f5bdc1ae"
+      ],
+      "allExactScopedTaskObjectsDeepEqual": true,
+      "oldClosureApprovalHistoricalPreserved": true,
+      "oldFreezeApprovalHistoricalPreserved": true,
+      "replacementClosureApproved": false,
+      "replacementFreezeApproved": false,
+      "zeroIncrement": true
+    },
+    {
+      "number": 824,
+      "head": "1ba18f9161c1d79fe415b3804a513593e1bc8fe4",
+      "originalReceipt": {
+        "number": 824,
+        "head": "1ba18f9161c1d79fe415b3804a513593e1bc8fe4",
+        "reviewActor": "main-chat",
+        "reviewId": "printed-batch3-824",
+        "reviewedAtMain": "8c4873a129ab2d4f53fe09a272ab58299341b82e",
+        "scope": "data",
+        "disposition": "verified",
+        "closureApproved": true,
+        "taskKeys": [
+          "2026-council:10008:printed:016d0741cb18a9ec68e13a5b",
+          "2026-council:10008:printed:063f7d17d75a13e07dea2fb8",
+          "2026-council:10008:printed:0738c51f713317636bdbfd41",
+          "2026-council:10008:printed:0908907ac10eda435c2c4e77",
+          "2026-council:10008:printed:09b6b9d85f2890c017cf3ed8",
+          "2026-council:10008:printed:0a1003292caf6c7eefd68f98",
+          "2026-council:10008:printed:0a2ad46714573bf4b8e3f51d",
+          "2026-council:10008:printed:0b585425b14d6c4c0b668dd1",
+          "2026-council:10008:printed:0d32cb7511c4e325227615b1",
+          "2026-council:10008:printed:0e6593e47790b20ee7a58134",
+          "2026-council:10008:printed:102b8bb6d92fbefc9eecc0e1",
+          "2026-council:10008:printed:1597dc0163767e2f7097c32b",
+          "2026-council:10008:printed:19c381b1b370f9d0c24be3ab",
+          "2026-council:10008:printed:1ae08034fcbd0e5c32e2e5f9",
+          "2026-council:10008:printed:1d20cb1fcf38f1a29a34aa7e",
+          "2026-council:10008:printed:1dcf0955387062396cf9cc63",
+          "2026-council:10008:printed:209a6a9d763586bebc96ee89",
+          "2026-council:10008:printed:24e270f5f58736172bc1a08e",
+          "2026-council:10008:printed:25f1af2f077cef3c884d562a",
+          "2026-council:10008:printed:299417f9743a2f65c3f1a549",
+          "2026-council:10008:printed:2bee80146464170ee194ff9d",
+          "2026-council:10008:printed:2d29a8eac76aed4bd9745c79",
+          "2026-council:10008:printed:2d6430ac4f25f0ebb0e3ca53",
+          "2026-council:10008:printed:2da03355171d2123c3528ba5",
+          "2026-council:10008:printed:2dc60cdc27bf4ee2d8d63358",
+          "2026-council:10008:printed:305ad62197c22349c00fba8b",
+          "2026-council:10008:printed:31435705d7d35afd79c0c78d",
+          "2026-council:10008:printed:3426fa48f15e3d45be3f6714",
+          "2026-council:10008:printed:35a4e6d52fe81f8e7d38ede9",
+          "2026-council:10008:printed:35c9f09f42b7204e0300b5d9",
+          "2026-council:10008:printed:363b0d0dc7a5f7d2c586fba0",
+          "2026-council:10008:printed:36a20c1a76d00f09df673971",
+          "2026-council:10008:printed:38d62a0dc3df393d084d2e1c",
+          "2026-council:10008:printed:3b861350deebf90bcbf90872",
+          "2026-council:10008:printed:3bccffe99646418743e2e21c",
+          "2026-council:10008:printed:3c93c753176613a4a54c2057",
+          "2026-council:10008:printed:3d6100df6f522859c6c8c0c4",
+          "2026-council:10008:printed:3e035a6621f1d6830e565324",
+          "2026-council:10008:printed:3ecbe33f97f94ba3b4d8a598",
+          "2026-council:10008:printed:403efa1bebcad4e5aa356630",
+          "2026-council:10008:printed:4105de10fb6e13447a30b55a",
+          "2026-council:10008:printed:41b1c60ab8e0c8bce7b5acf4",
+          "2026-council:10008:printed:42becfb926c5831f051f94c8",
+          "2026-council:10008:printed:42e9aec4e54e93c7104f6683",
+          "2026-council:10008:printed:4493cfa1c7184b0214adbf82",
+          "2026-council:10008:printed:4a9cfbec1ee7ff8ce7074976",
+          "2026-council:10008:printed:4af2424b649777d7679e5696",
+          "2026-council:10008:printed:4b5ec6027befbc6d35b5a39e",
+          "2026-council:10008:printed:4c435b7fe1312b22e3ea0e52",
+          "2026-council:10008:printed:4db8c53c647a272d73e7aa29",
+          "2026-council:10008:printed:4ffd55e6487d7b2b6ec45416",
+          "2026-council:10008:printed:52bb423d08e3eabe0192ca24",
+          "2026-council:10008:printed:53c3c769caf3cf1bec497ca1",
+          "2026-council:10008:printed:54311966fefa479b1adea2f9",
+          "2026-council:10008:printed:558bd4515c6391d207c7795e",
+          "2026-council:10008:printed:56438b88a82208991a9594c9",
+          "2026-council:10008:printed:5838191c3e94b2fa44501b3f",
+          "2026-council:10008:printed:5882ee9e4edb028785bc84c2",
+          "2026-council:10008:printed:58c3bcb095df70c511b88fb6",
+          "2026-council:10008:printed:5d72fa5be09d28afd01c8034",
+          "2026-council:10008:printed:63f5c4035aeb287c242e740a",
+          "2026-council:10008:printed:6603e73b6fcb3fb14d9f630c",
+          "2026-council:10008:printed:679552f0847e67e74188f94c",
+          "2026-council:10008:printed:68da445b8b9a1b12d12cfe4b",
+          "2026-council:10008:printed:6aa2609caea24e2b25c77e77",
+          "2026-council:10008:printed:6c0eb32b2456d5183b8dee08",
+          "2026-council:10008:printed:6deb779a7d4041a1a16d348d",
+          "2026-council:10008:printed:6e8038d17cf3605d9df152a0",
+          "2026-council:10008:printed:717f2272afb5e46f2c835d5c",
+          "2026-council:10008:printed:73d8b27fc5a44785a2df9c2b",
+          "2026-council:10008:printed:73f44a7119a97423775972b8",
+          "2026-council:10008:printed:752a0d8b5c2d9e4672ceb0e2",
+          "2026-council:10008:printed:76a489db61ee8280c9e0f99f",
+          "2026-council:10008:printed:787fce2e6b35d3bbad9d3647",
+          "2026-council:10008:printed:79bc5cbe096a3fb285b80e52",
+          "2026-council:10008:printed:79e1e88dfbd042655b2c54ab",
+          "2026-council:10008:printed:7efde81b685f17d83138e9e8",
+          "2026-council:10008:printed:7f59c831f53a3921e39a2f8a",
+          "2026-council:10008:printed:7fa8aaa560b952e6953df5f4",
+          "2026-council:10008:printed:809be246b2f62404f8896086",
+          "2026-council:10008:printed:83e9e12f48ae92a9a91583b5",
+          "2026-council:10008:printed:86c45ad19bead6f7a8c33c7d",
+          "2026-council:10008:printed:88a1ab10a08044db2ec2fb8d",
+          "2026-council:10008:printed:8c52d92ad70037bc92eae2ab",
+          "2026-council:10008:printed:8cf2d34a2c485f4cce9d7bc5",
+          "2026-council:10008:printed:8d293a05463412193a3ea16c",
+          "2026-council:10008:printed:8d293b445ef9636e92244fe0",
+          "2026-council:10008:printed:8d6c819405495c0ae215f41d",
+          "2026-council:10008:printed:8e38c68084746d29a6399d89",
+          "2026-council:10008:printed:8f58807feb91ecb4d604931a",
+          "2026-council:10008:printed:8feb9ee49116f46a70b4a617",
+          "2026-council:10008:printed:9057c7d7222eb47f3558a8f3",
+          "2026-council:10008:printed:934eed82944286d1bd82a029",
+          "2026-council:10008:printed:93ee70300ed34eaabb6a7dcb",
+          "2026-council:10008:printed:96b3bdf3bddaf71bcdf4991d",
+          "2026-council:10008:printed:9730c193512135204ffffb51",
+          "2026-council:10008:printed:992903f8fe3b09ccecb2f631",
+          "2026-council:10008:printed:9a19f1e984f5d574c7719fa3",
+          "2026-council:10008:printed:9e8625812deae2a6b5d18ef4",
+          "2026-council:10008:printed:9f9acae9f53e59b3a2b3dcfa",
+          "2026-council:10008:printed:a0362cdb3a9d626f83693425",
+          "2026-council:10008:printed:a19a692f5f7f1b4920ac9345",
+          "2026-council:10008:printed:a34eadc915ac79b254e66d86",
+          "2026-council:10008:printed:a3a933c98277527fc1a33e1b",
+          "2026-council:10008:printed:a53e1ac0eeca71c8db14ec54",
+          "2026-council:10008:printed:a5f03136fdbb2e7b237f4422",
+          "2026-council:10008:printed:a6baec879dd9241f9af5aa7b",
+          "2026-council:10008:printed:a794c74ec3f23522010b87b2",
+          "2026-council:10008:printed:a87cb82a57b22e97d93bd93b",
+          "2026-council:10008:printed:a92952c81a15acc2431e6bce",
+          "2026-council:10008:printed:aeb2f7e859cd32304e1318b4",
+          "2026-council:10008:printed:b08c97e1bba46397141976be",
+          "2026-council:10008:printed:b0afb7550697eb77149cb3f5",
+          "2026-council:10008:printed:b44a5495a61103c1c2b8cb83",
+          "2026-council:10008:printed:b4e7d8cef5643f10952d6430",
+          "2026-council:10008:printed:b66d74c3ab1d591990008b99",
+          "2026-council:10008:printed:b9559451c713400b39ffef30",
+          "2026-council:10008:printed:bafec935c01f76ae8e86c252",
+          "2026-council:10008:printed:bb4d8834d6b0af8e04c24d9e",
+          "2026-council:10008:printed:bdb9b10fe52b1186171d83aa",
+          "2026-council:10008:printed:bffee4b790360664260df17f",
+          "2026-council:10008:printed:c22b1f7a976a78daea993faf",
+          "2026-council:10008:printed:c2c714db380c32ecc5e52f80",
+          "2026-council:10008:printed:c5cc168bfce0df32ae24d0db",
+          "2026-council:10008:printed:c6d49f32d102b86b599fe9d9",
+          "2026-council:10008:printed:c781e6184842cf6a7d893c7b",
+          "2026-council:10008:printed:d28fb2e274b1b9bcbe4e8b15",
+          "2026-council:10008:printed:d39a8f7ae1b17d45c7a7f4e2",
+          "2026-council:10008:printed:d435fe76b80ed2aa0fc4da85",
+          "2026-council:10008:printed:d50f7e55fbf243d783530e7a",
+          "2026-council:10008:printed:d77e182e85c71b85916e6864",
+          "2026-council:10008:printed:db6cef595ead8fa9e5531b2d",
+          "2026-council:10008:printed:dcf6c83f5ac431bd169c99b1",
+          "2026-council:10008:printed:df74680a296f34a8b5016ee5",
+          "2026-council:10008:printed:e0dd7b767a20d5a210b089ac",
+          "2026-council:10008:printed:e15c64ac2f83cef5494cdaed",
+          "2026-council:10008:printed:ebbe33fa079586f63b0b9e4a",
+          "2026-council:10008:printed:ebd0f63a1e5e6afcb77095f7",
+          "2026-council:10008:printed:f3afbccaa87a491749d41cb0",
+          "2026-council:10008:printed:f4393d18841eceb97feda130",
+          "2026-council:10008:printed:f7357edc49511eb3c7b1e3a8",
+          "2026-council:10008:printed:f9e556caf7032d14f106efcc",
+          "2026-council:10008:printed:fa5e304d488659c8184058d4",
+          "2026-council:10008:printed:fcaa990709bfa0c2c1619ad4",
+          "2026-council:10008:printed:fdd1a6adfcccbc57c8b46d00",
+          "2026-council:10008:printed:fe18ac6f9e48b6d372646501",
+          "2026-council:10008:printed:fe5641b3d330fbedeab49505"
+        ],
+        "remaining": [],
+        "dependencies": [
+          {
+            "path": "AGENTS.md",
+            "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/election-data-standard.md",
+            "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+            "kind": "rule"
+          },
+          {
+            "path": "config/election-data-requirements.json",
+            "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/collaboration-v2.md",
+            "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/release-process.md",
+            "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/village-elections.md",
+            "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+            "kind": "rule"
+          },
+          {
+            "path": "scripts/pr_review_cache.py",
+            "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+            "kind": "rule"
+          },
+          {
+            "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+            "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+            "kind": "evidence"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+            "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+            "kind": "production"
+          },
+          {
+            "path": "scripts/village-evaluation.cjs",
+            "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+            "kind": "runtime"
+          },
+          {
+            "path": "reports/village-completeness.json",
+            "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+            "kind": "audit"
+          },
+          {
+            "path": "scripts/council-reporting-supplement-audit.cjs",
+            "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+            "kind": "runtime"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+            "blob": "0073b274d6710383a497ac53836422daa6a743d2",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10008-plains.json",
+            "blob": "8dc0bab40662f4d753211130284c20d457463fe0",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+            "blob": "147b0308ba003c949d0ab53e964bf2902f9075e8",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+            "blob": "0f2002f87d5ee6127449a720db05f6515b8e8028",
+            "kind": "production"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/2026-nantou-indigenous-official-report-unit-statistics.md",
+            "blob": "0ef87f0abd05081988ee1201126a52a5827b72c0",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/INTAKE.md",
+            "blob": "6eedf93744fb76c85c5894379821c3b3f1e29395",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/LABEL-CHECKSUMS.sha256",
+            "blob": "6a4ef103e6ee337406b98723d8be5d33a1a1f2e3",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/SUPPLEMENTAL-PRINTED-ZEROS.md",
+            "blob": "c67cc08bcd6f5cf5738273acebd008dae1ba9f76",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/VILLAGE-LABEL-REVIEW.md",
+            "blob": "64ce5b08f3f5c62c76c626a8f1ea6f2be5fde3a5",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/candidate-nantou-mountain-reporting.json.gz",
+            "blob": "f8e55db2572a3752226d06cadff880e066a72b43",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/candidate-nantou-plains-reporting.json.gz",
+            "blob": "284531b06f0162f68a8ccd3cf4d458535cfc1f39",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/cec-nantou-table-3-2.xls.gz",
+            "blob": "669f140d16924015eed88f4e0ca967b1726f4ef0",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/current-main-overlaps.json",
+            "blob": "95a7daf29953429a05416715cd7fd031f1661196",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/fetch-inputs.sh",
+            "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/held-scope-and-group-differences.json.gz",
+            "blob": "4d06a4e901d108e45ad4c3872c8ccb3d6b3aa1fe",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/label-sources.json",
+            "blob": "189115be844b03210f31c7e9eae15ce41cc66132",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/metrics-and-source.json",
+            "blob": "f5339f000eff1aa14270d404baa2d5e3fcff6e1e",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/nantou-intake-reconciliation.json",
+            "blob": "b8b9c47af6cb7bf8376f9bdfd36bae9e1d255316",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/new-report-unit-statistics.json.gz",
+            "blob": "53907ab4cc4b67897e61a16dc7600126b8bbe9bb",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/partial-unit-replacements.json.gz",
+            "blob": "d24a2545852d682a1c4c47880e297c2b47eba195",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/prepare-intake.py",
+            "blob": "a9c0188b70e54a7566eea66235a888a382285674",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/reconcile-nantou.py",
+            "blob": "96a0cb528eb38ca906bd12b67ab7a788d64e127c",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/reference-inputs.tsv",
+            "blob": "887b68879b7bd1829a29c4475173002aa3bc669e",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/replay-unpublished-zero.py",
+            "blob": "fe98db6e6e178c0813da89184c6d8a3652b5c8dd",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/research-package.json",
+            "blob": "2368ebd9fbffe33baaa4109c3d31a160ff08658e",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/supplemental.json.gz",
+            "blob": "d49597d76d165a9a73e9912e214e2a1718904026",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/verify-county.py",
+            "blob": "ec2e5a423874b3c15f23781506cabf578d3ff6f9",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/verify-village-labels.py",
+            "blob": "70a927177fb37d9eb8c41600395723dea767469e",
+            "kind": "evidence"
+          },
+          {
+            "path": "sources/pr-archive/printed-batch3/824/village-label-reconciliation.json",
+            "blob": "de2e68e1932114ac199f255ea425dc59506efedc",
+            "kind": "evidence"
+          },
+          {
+            "path": "reports/pr-backlog/20261217-nantou-printed-review.json",
+            "blob": "064dfab8b741766ef24f536ebb538e06fdf6e23d",
+            "kind": "audit"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-plains-10008.json",
+            "kind": "production",
+            "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-mountain-10008.json",
+            "kind": "production",
+            "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
+          },
+          {
+            "path": "scripts/replay_printed_closure.py",
+            "kind": "runtime",
+            "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+          }
+        ],
+        "release": {
+          "releasePR": 983,
+          "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+          "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+          "regressionRun": 49604682572,
+          "visualRun": 49604682509,
+          "pagesRun": 49698662175,
+          "verifyLiveRun": 49698664245
+        },
+        "review": {
+          "sourceReplay": 49598252047,
+          "candidateGroups": 74,
+          "candidateFields": 296,
+          "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。",
+          "batch3": {
+            "priorRemaining": [
+              "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+            ],
+            "report": "reports/pr-backlog/20261217-nantou-printed-review.json",
+            "printedGroups": 147,
+            "netNewFields": 0
+          }
+        },
+        "exclusions": [
+          "旧94组的21项命中保留原记录，明德、鱼池两组的24张有效票已计，拒绝重复导入。",
+          "96项隔离范围只接收已发布74组。另6项重合、2项口径存疑、5项非零、9项无对应原表行保留原件，禁止推断或补零。",
+          "造字仅存档。0353、合报、法定辖区、历史边界和同粒度跨源核验继续由村里任务跟踪，未据此拆票或认定映射。"
+        ],
+        "initialRelease": {
+          "releasePR": 921,
+          "releaseHead": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+          "mergeSha": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+          "pagesRun": 49234906626,
+          "visualRun": 49233409609,
+          "regressionRun": 49233409662,
+          "verifyLiveRun": 49234908469
+        },
+        "freezeApproved": true
+      },
+      "originalReviewId": "printed-batch3-824",
+      "replacementReviewId": "20270102-pr824-revalidated-bounded-original-printed-adoption",
+      "candidateDependencyPins": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ac379f0a91c5b0aa66fc24e36587686c5e769148",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "ae9730be653f0160c57defbad37b90575e95d154",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+          "blob": "0073b274d6710383a497ac53836422daa6a743d2",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-plains.json",
+          "blob": "8dc0bab40662f4d753211130284c20d457463fe0",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+          "blob": "147b0308ba003c949d0ab53e964bf2902f9075e8",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+          "blob": "0f2002f87d5ee6127449a720db05f6515b8e8028",
+          "kind": "production"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/2026-nantou-indigenous-official-report-unit-statistics.md",
+          "blob": "0ef87f0abd05081988ee1201126a52a5827b72c0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/INTAKE.md",
+          "blob": "6eedf93744fb76c85c5894379821c3b3f1e29395",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/LABEL-CHECKSUMS.sha256",
+          "blob": "6a4ef103e6ee337406b98723d8be5d33a1a1f2e3",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/SUPPLEMENTAL-PRINTED-ZEROS.md",
+          "blob": "c67cc08bcd6f5cf5738273acebd008dae1ba9f76",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/VILLAGE-LABEL-REVIEW.md",
+          "blob": "64ce5b08f3f5c62c76c626a8f1ea6f2be5fde3a5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/candidate-nantou-mountain-reporting.json.gz",
+          "blob": "f8e55db2572a3752226d06cadff880e066a72b43",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/candidate-nantou-plains-reporting.json.gz",
+          "blob": "284531b06f0162f68a8ccd3cf4d458535cfc1f39",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/cec-nantou-table-3-2.xls.gz",
+          "blob": "669f140d16924015eed88f4e0ca967b1726f4ef0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/current-main-overlaps.json",
+          "blob": "95a7daf29953429a05416715cd7fd031f1661196",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/held-scope-and-group-differences.json.gz",
+          "blob": "4d06a4e901d108e45ad4c3872c8ccb3d6b3aa1fe",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/label-sources.json",
+          "blob": "189115be844b03210f31c7e9eae15ce41cc66132",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/metrics-and-source.json",
+          "blob": "f5339f000eff1aa14270d404baa2d5e3fcff6e1e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/nantou-intake-reconciliation.json",
+          "blob": "b8b9c47af6cb7bf8376f9bdfd36bae9e1d255316",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/new-report-unit-statistics.json.gz",
+          "blob": "53907ab4cc4b67897e61a16dc7600126b8bbe9bb",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/partial-unit-replacements.json.gz",
+          "blob": "d24a2545852d682a1c4c47880e297c2b47eba195",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/prepare-intake.py",
+          "blob": "a9c0188b70e54a7566eea66235a888a382285674",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/reconcile-nantou.py",
+          "blob": "96a0cb528eb38ca906bd12b67ab7a788d64e127c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/reference-inputs.tsv",
+          "blob": "887b68879b7bd1829a29c4475173002aa3bc669e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/replay-unpublished-zero.py",
+          "blob": "fe98db6e6e178c0813da89184c6d8a3652b5c8dd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/research-package.json",
+          "blob": "2368ebd9fbffe33baaa4109c3d31a160ff08658e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/supplemental.json.gz",
+          "blob": "d49597d76d165a9a73e9912e214e2a1718904026",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/verify-county.py",
+          "blob": "ec2e5a423874b3c15f23781506cabf578d3ff6f9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/verify-village-labels.py",
+          "blob": "70a927177fb37d9eb8c41600395723dea767469e",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/pr-archive/printed-batch3/824/village-label-reconciliation.json",
+          "blob": "de2e68e1932114ac199f255ea425dc59506efedc",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/pr-backlog/20261217-nantou-printed-review.json",
+          "blob": "064dfab8b741766ef24f536ebb538e06fdf6e23d",
+          "kind": "audit"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-plains-10008.json",
+          "kind": "production",
+          "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-mountain-10008.json",
+          "kind": "production",
+          "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
+        },
+        {
+          "path": "scripts/replay_printed_closure.py",
+          "kind": "runtime",
+          "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+        }
+      ],
+      "actualRetainedVillageParents": [
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:南投市",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:竹山鎮",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:集集鎮",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:名間鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:鹿谷鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:水里鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:信義鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:埔里鎮",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:草屯鎮",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:中寮鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:魚池鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:國姓鄉",
+        "village:2026-council-mountain:10008:source:2026-mayor:10008:仁愛鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:南投市",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:埔里鎮",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:草屯鎮",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:竹山鎮",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:集集鎮",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:名間鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:鹿谷鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:中寮鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:魚池鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:國姓鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:水里鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:信義鄉",
+        "village:2026-council-plains:10008:source:2026-mayor:10008:仁愛鄉"
+      ],
+      "actualRetainedCore": [
+        "bd4171b5d2468803a9541e0b",
+        "da0570bf9ed7a0f9577fbf95"
+      ],
+      "allExactScopedTaskObjectsDeepEqual": true,
+      "oldClosureApprovalHistoricalPreserved": true,
+      "oldFreezeApprovalHistoricalPreserved": true,
+      "replacementClosureApproved": false,
+      "replacementFreezeApproved": false,
+      "zeroIncrement": true
+    },
+    {
+      "number": 825,
+      "head": "3fe0759223a18fc639f700c7ea6c5619941a24de",
+      "originalReceipt": {
+        "number": 825,
+        "head": "3fe0759223a18fc639f700c7ea6c5619941a24de",
+        "reviewActor": "main-chat",
+        "reviewId": "printed-batch2-825",
+        "reviewedAtMain": "e79eeb9770f6e3192d8bb78b3554d39c2560d6d5",
+        "scope": "data",
+        "disposition": "verified",
+        "closureApproved": true,
+        "taskKeys": [
+          "2026-council:10017:printed:015c912e4c41d43f4eb1e41f",
+          "2026-council:10017:printed:022ddb3432fa6e21ff390bf2",
+          "2026-council:10017:printed:0310e6623cce186887898665",
+          "2026-council:10017:printed:039bd45c1c6d9ebb0c5ae847",
+          "2026-council:10017:printed:05c3eff64ba0cdc50046385b",
+          "2026-council:10017:printed:0a5290dce1c03b2877a06903",
+          "2026-council:10017:printed:0df17bf60b6414ac17599f50",
+          "2026-council:10017:printed:0f0c908b918a400909f2c0dc",
+          "2026-council:10017:printed:0fa5525b5ceae029139d96da",
+          "2026-council:10017:printed:0faadb9621026ed60a8f0793",
+          "2026-council:10017:printed:110625655f58586071a5762a",
+          "2026-council:10017:printed:1367d7265323ff17b9fe899e",
+          "2026-council:10017:printed:152ecc9702ce78a33f3833af",
+          "2026-council:10017:printed:1728d0d986fa4f73fceaba9b",
+          "2026-council:10017:printed:180c8efdd9e10a673212e13a",
+          "2026-council:10017:printed:18724c8c583298cae5cd594f",
+          "2026-council:10017:printed:1ab5365c07fdc2cf5c76381b",
+          "2026-council:10017:printed:1b2bc972b5978de66dfa1fc3",
+          "2026-council:10017:printed:1bc956956c1e2f2fe8a53ff5",
+          "2026-council:10017:printed:2020ffa6cd5d9b49cc8530ca",
+          "2026-council:10017:printed:20448d66bb365e8df135fc2b",
+          "2026-council:10017:printed:20f83f00bf2dca0f2b5df937",
+          "2026-council:10017:printed:21559c7516c611303c99162e",
+          "2026-council:10017:printed:215e111f97c08a986d739f8d",
+          "2026-council:10017:printed:2257fc849468d92543612690",
+          "2026-council:10017:printed:2284e1b06bfa992842600c1e",
+          "2026-council:10017:printed:2393ddd0009eb712dfcbf235",
+          "2026-council:10017:printed:24190ea4d614a848d2421618",
+          "2026-council:10017:printed:2740a3a930f0cc066e67993d",
+          "2026-council:10017:printed:2873ad2a4acaecdd288f053a",
+          "2026-council:10017:printed:28b254fb85e3b6a10bf2d45d",
+          "2026-council:10017:printed:2a1b8933c0339ec386d3bf36",
+          "2026-council:10017:printed:2b554161aff98afec85e82fb",
+          "2026-council:10017:printed:305e04fe105b85497d7a64cb",
+          "2026-council:10017:printed:37d1dadaa5337615ff18b173",
+          "2026-council:10017:printed:3a550e452ade79447c99d95e",
+          "2026-council:10017:printed:3b8b14847424fc729c00856d",
+          "2026-council:10017:printed:3d9e7da055e91b547dc1c940",
+          "2026-council:10017:printed:433a4325486090ff2cc3805f",
+          "2026-council:10017:printed:434eecd02a24516b7a9bf42c",
+          "2026-council:10017:printed:4770024408264ac9e4f53be6",
+          "2026-council:10017:printed:497fa371297e737b1d176885",
+          "2026-council:10017:printed:49ccaa65ba87f905ef209733",
+          "2026-council:10017:printed:560d44f6b5a6592b39d20b20",
+          "2026-council:10017:printed:580a9b9e094b9a3f4df3e7dc",
+          "2026-council:10017:printed:597f55fbc9c5fbdec77fc803",
+          "2026-council:10017:printed:59ce01022e129299ca440555",
+          "2026-council:10017:printed:5a2f245519e9344b3a710a57",
+          "2026-council:10017:printed:5ad0bebad2a81a86a3bcb329",
+          "2026-council:10017:printed:5bbdcb3fb59e7874d5912ef8",
+          "2026-council:10017:printed:5c2d5f84213bd1fe6ab3d66d",
+          "2026-council:10017:printed:5e38dcddf156166f2a038b86",
+          "2026-council:10017:printed:5faf285b988eb15d84a44715",
+          "2026-council:10017:printed:60536af6534943bbf64326c1",
+          "2026-council:10017:printed:65d38d1daa4d36b5e7b8e7b0",
+          "2026-council:10017:printed:681ac4c48f9a2b5bdad38d3b",
+          "2026-council:10017:printed:6877025bd0be40ab0a349fce",
+          "2026-council:10017:printed:696f0ba4f6e0d12befb6d73f",
+          "2026-council:10017:printed:6c9bb55c1858f26a11c68b12",
+          "2026-council:10017:printed:7255f9c09e8d1e3254a25ae9",
+          "2026-council:10017:printed:72dfb479359ddde88183c58b",
+          "2026-council:10017:printed:77bc7953533f33312747a5ca",
+          "2026-council:10017:printed:7b15c35aa1396aa0411c5115",
+          "2026-council:10017:printed:7b2cefba26f7ff9b37a570ad",
+          "2026-council:10017:printed:7c13d3666ee323bc0f8203bb",
+          "2026-council:10017:printed:7e5a4088e37a24754eb27376",
+          "2026-council:10017:printed:7fadfdd5317c9715b2de6bdf",
+          "2026-council:10017:printed:852697b415e217e03a63f8c5",
+          "2026-council:10017:printed:87383fdcf5e2f47a0c43e489",
+          "2026-council:10017:printed:87d69e586c2c1fc91a24084c",
+          "2026-council:10017:printed:894fdf565b651b96f73c117c",
+          "2026-council:10017:printed:8ad971bebb38bdc9a8b4ff50",
+          "2026-council:10017:printed:924de423306377794e5da8ef",
+          "2026-council:10017:printed:933c89d7c75e1a1c0056a892",
+          "2026-council:10017:printed:959191c145de1131da914852",
+          "2026-council:10017:printed:97ed42e14b6f65cbb8ac6912",
+          "2026-council:10017:printed:9ad433bd683044e74ba99573",
+          "2026-council:10017:printed:9cb4cb6e2bfb44c727cc10da",
+          "2026-council:10017:printed:9efefa7c9df5b0248e334921",
+          "2026-council:10017:printed:a2683b81b7478a5578fefb85",
+          "2026-council:10017:printed:a27ff8297bcc6ff474610cf7",
+          "2026-council:10017:printed:a34cdceb1716f620b4223ff1",
+          "2026-council:10017:printed:a4c493b70d39d1bc881c2069",
+          "2026-council:10017:printed:a685425da53fa2940bbdc7eb",
+          "2026-council:10017:printed:a79b6ed43a2aa7254d9c9206",
+          "2026-council:10017:printed:a7df5a42cc5497717e4945b4",
+          "2026-council:10017:printed:a8377892224bc05c2f867559",
+          "2026-council:10017:printed:a9a8b72b6ec412e0eaab7521",
+          "2026-council:10017:printed:ab7ba895828f40597adbff64",
+          "2026-council:10017:printed:ad3b92d0b9385f3b591dae2d",
+          "2026-council:10017:printed:ae35ce9d8c2bf591c416bfbc",
+          "2026-council:10017:printed:aeeb90ef015a0e0243aef2e8",
+          "2026-council:10017:printed:afed184cea760fd546cf7965",
+          "2026-council:10017:printed:b06d2b92c889b42101f03936",
+          "2026-council:10017:printed:b1366a8c82ac9ff89526009e",
+          "2026-council:10017:printed:b1832ed288f6c584e54f15a4",
+          "2026-council:10017:printed:b1b65507b4ca3b33cb73f81c",
+          "2026-council:10017:printed:b341ecb2a02283f8604e6325",
+          "2026-council:10017:printed:b3d9a7e8dbe16447683203dc",
+          "2026-council:10017:printed:b4f1cdecf159f6aed93afaeb",
+          "2026-council:10017:printed:b711968ddfa3a0c9a179c99e",
+          "2026-council:10017:printed:b87a04a91a3a67a1a532028a",
+          "2026-council:10017:printed:bd868bd248cf820c425f8dc2",
+          "2026-council:10017:printed:c7ccba2380009c944255c3d3",
+          "2026-council:10017:printed:c8192c875aabdaecbf25101e",
+          "2026-council:10017:printed:c92a4fc85b9bcfea647fb961",
+          "2026-council:10017:printed:ca8a461b519014752bb33fa5",
+          "2026-council:10017:printed:cc089835b65e344c45174bd5",
+          "2026-council:10017:printed:ccbfc9cf64f2985a3f984437",
+          "2026-council:10017:printed:d2d6cc489960cac45cdb0f9b",
+          "2026-council:10017:printed:d33688b044dac3fc91826f26",
+          "2026-council:10017:printed:d8942a122d48fb95aad40661",
+          "2026-council:10017:printed:da447de4ec791fe65e7fa3f0",
+          "2026-council:10017:printed:da6e9c3a80e48a8c034a0686",
+          "2026-council:10017:printed:dbd5ea52a583c957be571025",
+          "2026-council:10017:printed:df06bbe08306318b9dd7806b",
+          "2026-council:10017:printed:e0b5cac189e00d55af045df2",
+          "2026-council:10017:printed:e244bdda935e83000c1035f5",
+          "2026-council:10017:printed:e259cfc16d045f8e5946b884",
+          "2026-council:10017:printed:e4d598f0e17e3a374dedea80",
+          "2026-council:10017:printed:e6c259c8648d737d63bd5509",
+          "2026-council:10017:printed:e7770fb7f3e01dc27e8cb88d",
+          "2026-council:10017:printed:e88f21460decd774369df724",
+          "2026-council:10017:printed:eab2b4021e573cf4d1a1226a",
+          "2026-council:10017:printed:ec65196addce218659591fd1",
+          "2026-council:10017:printed:f21065c3b88627038b5817cc",
+          "2026-council:10017:printed:f308769c57b68bd256aca37d",
+          "2026-council:10017:printed:f6146661e56dcdfe37ac47db",
+          "2026-council:10017:printed:f83240d57e8684b506f714dd",
+          "2026-council:10017:printed:fa0575fafdc9799f8b3593cd"
+        ],
+        "remaining": [],
+        "dependencies": [
+          {
+            "path": "AGENTS.md",
+            "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/election-data-standard.md",
+            "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+            "kind": "rule"
+          },
+          {
+            "path": "config/election-data-requirements.json",
+            "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/collaboration-v2.md",
+            "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/release-process.md",
+            "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+            "kind": "rule"
+          },
+          {
+            "path": "docs/village-elections.md",
+            "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+            "kind": "rule"
+          },
+          {
+            "path": "scripts/pr_review_cache.py",
+            "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+            "kind": "rule"
+          },
+          {
+            "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+            "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+            "kind": "evidence"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+            "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+            "kind": "production"
+          },
+          {
+            "path": "scripts/village-evaluation.cjs",
+            "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+            "kind": "runtime"
+          },
+          {
+            "path": "reports/village-completeness.json",
+            "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+            "kind": "audit"
+          },
+          {
+            "path": "scripts/council-reporting-supplement-audit.cjs",
+            "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+            "kind": "runtime"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+            "blob": "70bd726dfc008687e4278b04df285dfffab91ea1",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10017-plains.json",
+            "blob": "bae6b0e74dc47dc858e2491b254b6223cf54d735",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+            "blob": "78f4a080b0bd165b387a090253ac2851fb0b99e7",
+            "kind": "production"
+          },
+          {
+            "path": "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+            "blob": "f3a25c6722b3ee859de3001208d909b50caf29be",
+            "kind": "production"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/INTAKE.md",
+            "blob": "9f581f1f80883a22a3471403c919e0f79857ca5f"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/2026-keelung-indigenous-official-report-unit-statistics.md",
+            "blob": "1e6ae3574fe86b6c98657f27179805198f1f8954"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/SUPPLEMENT.md",
+            "blob": "2dbef4e92f8d5a3b5deb381b2dac594b1c04a3fc"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/candidate-keelung-mountain-reporting.json.gz",
+            "blob": "a3a3a31d784332c7969c49f96d28c4b413303adb"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/fetch-inputs.sh",
+            "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/candidate-keelung-plains-reporting.json.gz",
+            "blob": "8518ccdefe2d9ae91be2344e11b95073429a8151"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/held-scope-and-group-differences.json.gz",
+            "blob": "757e338a739c4dcf937542ead72a7b313019853e"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/cec-keelung-table-3-2.xls.gz",
+            "blob": "3a6ebdcf3e4289802a9f2ccffad50f54a3d901ea"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/metrics-and-source.json",
+            "blob": "5491a935374b5aa29757d3e7c0c65df04c52c50d"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/partial-unit-replacements.json.gz",
+            "blob": "1afb103245b3bb242f7d3281e257a8e3229aa8a2"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/keelung-intake-reconciliation.json",
+            "blob": "395941e67cd28124856ded6c8a53e214b87ce32b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/new-report-unit-statistics.json.gz",
+            "blob": "06040d775bdac6c1a7e34388ee8a03b97e97593f"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/reference-inputs.tsv",
+            "blob": "d06f0aa23263ce0aa9faf38e03afa249d5ecff11"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/prepare-supplement.py",
+            "blob": "20b7ec5ba0dc279ec796fe685f9d1e78253d6b96"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/prepare-intake.py",
+            "blob": "480e20df529748db27abec1a384087665fcd80d5"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/reconcile-north.py",
+            "blob": "d9e89c7161f1f5072f4335eff7b44008a384c8d9"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/verify-county.py",
+            "blob": "05e4186f8625c2ed3802a284d1d3db47d0219e8a"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/research-package.json",
+            "blob": "123aaf4dea394b02a92f72516755080d98d8a37d"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/825/supplement.json",
+            "blob": "f8ce45df6a15939e1ebee780060da6077c26e0f7"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/pr-archive/printed-batch2/index.json",
+            "blob": "7be9e1488fd43374c88f425ab5fa442f69da0405"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/replay_printed_closure.py",
+            "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-plains-10017.json",
+            "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-mountain-10017.json",
+            "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+          }
+        ],
+        "release": {
+          "releasePR": 983,
+          "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+          "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+          "regressionRun": 49604682572,
+          "visualRun": 49604682509,
+          "pagesRun": 49698662175,
+          "verifyLiveRun": 49698664245
+        },
+        "review": {
+          "sourceReplay": 49598252047,
+          "candidateGroups": 9,
+          "candidateFields": 36,
+          "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。",
+          "batch2": {
+            "replayedGroups": 130,
+            "replayedStationBallots": 234,
+            "netNewFields": 0,
+            "script": "scripts/replay_printed_closure.py",
+            "priorRemaining": [
+              "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+            ]
+          }
+        },
+        "initialRelease": {
+          "releasePR": 918,
+          "releaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+          "mergeSha": "ad1ac57caa3a9877a40de9879db285865a65a863",
+          "pagesRun": 49232449081,
+          "visualRun": 49230796388,
+          "regressionRun": 49230796470,
+          "verifyLiveRun": 49232450549
+        },
+        "exclusions": [
+          "仅原印统计层。禁止拆分合报、推定映射或重复计票。",
+          "32项对照差异继续隔离。补件9组按独立原印口径核实，不替换#762部分范围，不叠加。"
+        ],
+        "freezeApproved": true
+      },
+      "originalReviewId": "printed-batch2-825",
+      "replacementReviewId": "20270102-pr825-revalidated-bounded-original-printed-adoption",
+      "candidateDependencyPins": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ac379f0a91c5b0aa66fc24e36587686c5e769148",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "ae9730be653f0160c57defbad37b90575e95d154",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+          "blob": "70bd726dfc008687e4278b04df285dfffab91ea1",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-plains.json",
+          "blob": "bae6b0e74dc47dc858e2491b254b6223cf54d735",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+          "blob": "78f4a080b0bd165b387a090253ac2851fb0b99e7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+          "blob": "f3a25c6722b3ee859de3001208d909b50caf29be",
+          "kind": "production"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/INTAKE.md",
+          "blob": "9f581f1f80883a22a3471403c919e0f79857ca5f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/2026-keelung-indigenous-official-report-unit-statistics.md",
+          "blob": "1e6ae3574fe86b6c98657f27179805198f1f8954"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/SUPPLEMENT.md",
+          "blob": "2dbef4e92f8d5a3b5deb381b2dac594b1c04a3fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/candidate-keelung-mountain-reporting.json.gz",
+          "blob": "a3a3a31d784332c7969c49f96d28c4b413303adb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/candidate-keelung-plains-reporting.json.gz",
+          "blob": "8518ccdefe2d9ae91be2344e11b95073429a8151"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/held-scope-and-group-differences.json.gz",
+          "blob": "757e338a739c4dcf937542ead72a7b313019853e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/cec-keelung-table-3-2.xls.gz",
+          "blob": "3a6ebdcf3e4289802a9f2ccffad50f54a3d901ea"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/metrics-and-source.json",
+          "blob": "5491a935374b5aa29757d3e7c0c65df04c52c50d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/partial-unit-replacements.json.gz",
+          "blob": "1afb103245b3bb242f7d3281e257a8e3229aa8a2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/keelung-intake-reconciliation.json",
+          "blob": "395941e67cd28124856ded6c8a53e214b87ce32b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/new-report-unit-statistics.json.gz",
+          "blob": "06040d775bdac6c1a7e34388ee8a03b97e97593f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/reference-inputs.tsv",
+          "blob": "d06f0aa23263ce0aa9faf38e03afa249d5ecff11"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/prepare-supplement.py",
+          "blob": "20b7ec5ba0dc279ec796fe685f9d1e78253d6b96"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/prepare-intake.py",
+          "blob": "480e20df529748db27abec1a384087665fcd80d5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/reconcile-north.py",
+          "blob": "d9e89c7161f1f5072f4335eff7b44008a384c8d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/verify-county.py",
+          "blob": "05e4186f8625c2ed3802a284d1d3db47d0219e8a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/research-package.json",
+          "blob": "123aaf4dea394b02a92f72516755080d98d8a37d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/825/supplement.json",
+          "blob": "f8ce45df6a15939e1ebee780060da6077c26e0f7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-batch2/index.json",
+          "blob": "7be9e1488fd43374c88f425ab5fa442f69da0405"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/replay_printed_closure.py",
+          "blob": "b3621d7cb68b77c076ecb6838faba300e7c085de"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10017.json",
+          "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10017.json",
+          "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+        }
+      ],
+      "actualRetainedVillageParents": [
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:信義區",
+        "village:2026-council-mountain:10017:source:2026-mayor:10017:安樂區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:七堵區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:暖暖區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中山區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:中正區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:仁愛區",
+        "village:2026-council-plains:10017:source:2026-mayor:10017:信義區"
+      ],
+      "actualRetainedCore": [
+        "7697b0fa4bdb3affc4146f32",
+        "b2f39f19a2a4d0200a30ef4d"
+      ],
+      "allExactScopedTaskObjectsDeepEqual": true,
+      "oldClosureApprovalHistoricalPreserved": true,
+      "oldFreezeApprovalHistoricalPreserved": true,
+      "replacementClosureApproved": false,
+      "replacementFreezeApproved": false,
+      "zeroIncrement": true
+    },
+    {
+      "number": 831,
+      "head": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+      "originalReceipt": {
+        "number": 831,
+        "head": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+        "reviewActor": "main-chat",
+        "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+        "reviewId": "20261218-831-original-reporting-delivered",
+        "reviewedAtMain": "51050429b03840efec8cffebbf26cc850dcbfadb",
+        "scope": "data",
+        "disposition": "verified",
+        "closureApproved": true,
+        "freezeApproved": true,
+        "taskKeys": [
+          "village:2026-council-plains:63000:original-reporting",
+          "village:2026-council-mountain:63000:original-reporting"
+        ],
+        "remaining": [],
+        "dependencies": [
+          {
+            "kind": "rule",
+            "path": "AGENTS.md",
+            "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/election-data-standard.md",
+            "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+          },
+          {
+            "kind": "rule",
+            "path": "config/election-data-requirements.json",
+            "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/collaboration-v2.md",
+            "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/release-process.md",
+            "blob": "5c25a32088775c46af8451c880e0115337442b66"
+          },
+          {
+            "kind": "rule",
+            "path": "docs/village-elections.md",
+            "blob": "c7fa67c9f7423598513e6674102add7b40fa1e3b"
+          },
+          {
+            "kind": "rule",
+            "path": "scripts/pr_review_cache.py",
+            "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+          },
+          {
+            "kind": "audit",
+            "path": "reports/research-handoffs/2026-taipei-indigenous-official-report-unit-statistics.md",
+            "blob": "a0a73f0f4759103ae7eae24110c7e97e19b5d6da"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+            "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+            "blob": "0903ddb3f9d888c97ab63233f37820090d4d351d"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+            "blob": "ba135488d5b5d2af998de1a2298365529d5fef94"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/positive-original-reporting-candidate.json",
+            "blob": "ca7ab7f7f016ba5f4afb674d3612176d68e80ceb"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/prepare-831-positive-groups.py",
+            "blob": "6ce2b4c11eca4245a37c612f281950887368a41f"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reconcile-cities.py",
+            "blob": "919febe93394503de3f884240a3a3c1ed2e0bd70"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+            "blob": "9961fd5dd95901d6ed3707bac2011917b345b1d5"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+            "blob": "9eb2485dbdd5b6a90a86cc3d994fc5918dc408a8"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verified-scope-addendum.json",
+            "blob": "d3c24b31949b9bf0887e08b207cae2347971dc7d"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-831-scope.py",
+            "blob": "1320274b4cbd3f72773f121b50b5a7a251de7a1b"
+          },
+          {
+            "kind": "evidence",
+            "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-county.py",
+            "blob": "c46f30a3934cfce7c20310a8a758d355d54b39f2"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+            "blob": "2b1aa04f930928ab1d713626b487c960e3c43edb"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+            "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+            "blob": "ef050366484838dadb8f8d452eea4c858938b2ea"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+            "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+            "blob": "56e9f3637494b688b8e236b8d840188730e70c34"
+          },
+          {
+            "kind": "production",
+            "path": "assets/village-precincts/2026-council-reporting-extension-831.json",
+            "blob": "72b1515f9eedd7e37ec2f52a05406db0f472b4de"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/council-reporting-taipei-831-audit.cjs",
+            "blob": "00af17b0f2599e39ac260bed058957581d97183b"
+          },
+          {
+            "kind": "runtime",
+            "path": "scripts/council-reporting-taipei-831-positive-audit.cjs",
+            "blob": "a7b1d47940c3de4814e44a6eece2b182abe57eb2"
+          },
+          {
+            "kind": "audit",
+            "path": "reports/research-handoffs/20261218-831-scoped-closure.json",
+            "blob": "5bb6d67ca304e69a955c1c6d527d66a320141069"
+          }
+        ],
+        "initialRelease": {
+          "releasePR": 998,
+          "releaseHead": "0a8391a4510a16e642b887b7014a962666f46d4c",
+          "mergeSha": "b3ee40a1d51cfb732abb640c73458054878e6874",
+          "regressionRun": 49982344604,
+          "visualRun": 49982344512,
+          "pagesRun": 49984117602,
+          "verifyLiveRun": 49984119479
+        },
+        "release": {
+          "releasePR": 1034,
+          "releaseHead": "32e84546b8a02a3ae2d1e4a51cb513f9f573a47d",
+          "mergeSha": "51050429b03840efec8cffebbf26cc850dcbfadb",
+          "regressionRun": 50184410620,
+          "visualRun": 50184410338,
+          "pagesRun": 50186169752,
+          "verifyLiveRun": 50186171340
+        },
+        "review": {
+          "scopeProof": "reports/research-handoffs/20261218-831-scoped-closure.json",
+          "netNew": 0,
+          "closedScope": "旧8组32项及新21组84项已发布，其他已覆盖或不适用仅作对账不入库。"
+        },
+        "exclusions": [
+          "不填地理ID、边界和当届法定几何、不把整组判给任何单里。",
+          "本次无新票数；释放的是经证明的原印统计粒度，不称全台村里地图完整。"
+        ]
+      },
+      "originalReviewId": "20261218-831-original-reporting-delivered",
+      "replacementReviewId": "20270102-pr831-revalidated-bounded-original-printed-adoption",
+      "candidateDependencyPins": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "791f5c2e9635a2fab1040aa30b262e3a46a614ab"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taipei-indigenous-official-report-unit-statistics.md",
+          "blob": "a0a73f0f4759103ae7eae24110c7e97e19b5d6da"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "0903ddb3f9d888c97ab63233f37820090d4d351d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "ba135488d5b5d2af998de1a2298365529d5fef94"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/positive-original-reporting-candidate.json",
+          "blob": "ca7ab7f7f016ba5f4afb674d3612176d68e80ceb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/prepare-831-positive-groups.py",
+          "blob": "6ce2b4c11eca4245a37c612f281950887368a41f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reconcile-cities.py",
+          "blob": "919febe93394503de3f884240a3a3c1ed2e0bd70"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "9961fd5dd95901d6ed3707bac2011917b345b1d5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "9eb2485dbdd5b6a90a86cc3d994fc5918dc408a8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verified-scope-addendum.json",
+          "blob": "d3c24b31949b9bf0887e08b207cae2347971dc7d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-831-scope.py",
+          "blob": "1320274b4cbd3f72773f121b50b5a7a251de7a1b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "c46f30a3934cfce7c20310a8a758d355d54b39f2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+          "blob": "2b1aa04f930928ab1d713626b487c960e3c43edb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+          "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+          "blob": "ef050366484838dadb8f8d452eea4c858938b2ea"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+          "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+          "blob": "56e9f3637494b688b8e236b8d840188730e70c34"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-831.json",
+          "blob": "72b1515f9eedd7e37ec2f52a05406db0f472b4de"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-taipei-831-audit.cjs",
+          "blob": "00af17b0f2599e39ac260bed058957581d97183b"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-taipei-831-positive-audit.cjs",
+          "blob": "a7b1d47940c3de4814e44a6eece2b182abe57eb2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-831-scoped-closure.json",
+          "blob": "5bb6d67ca304e69a955c1c6d527d66a320141069"
+        }
+      ],
+      "actualRetainedVillageParents": [
+        "village:2026-council-mountain:63000:source:2026-council:63000:中山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:中正區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:信義區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:北投區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:南港區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:士林區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大同區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大安區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:文山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:松山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:萬華區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中正區",
+        "village:2026-council-plains:63000:source:2026-council:63000:信義區",
+        "village:2026-council-plains:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-plains:63000:source:2026-council:63000:北投區",
+        "village:2026-council-plains:63000:source:2026-council:63000:南港區",
+        "village:2026-council-plains:63000:source:2026-council:63000:士林區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大同區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大安區",
+        "village:2026-council-plains:63000:source:2026-council:63000:文山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:松山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:萬華區"
+      ],
+      "actualRetainedCore": [
+        "20f544c62f4a9988a8563c0a",
+        "c743283ea5bcf07c386ae3db"
+      ],
+      "allExactScopedTaskObjectsDeepEqual": true,
+      "oldClosureApprovalHistoricalPreserved": true,
+      "oldFreezeApprovalHistoricalPreserved": true,
+      "replacementClosureApproved": false,
+      "replacementFreezeApproved": false,
+      "zeroIncrement": true
+    }
+  ]
+}

@@ -90,7 +90,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-villages.css','history-early-workspace.js','history-coverage.js','history-compare.js','history-observation-ui.js','history-by-election-ui.js','history-export-core.js'])versions[file]='20261212-bands-audit1';
  Object.assign(versions,{'history-villages.js':'20261212-historical2','history-village-core.js':'20261212-historical1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
  // The semantic history remains in versions; use the exact content revision for this growing asset URL.
- const coverageContentRevision='coverage-d9be9f103b1964a31ae870d487f9c6623ee8fc9d';
+ const coverageContentRevision='coverage-402956d2adc97b8611ccc4473ccfd9a389253136';
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(path==='history-coverage.js'?coverageContentRevision:(versions[path]||'20261126-merged-layout-v97'));
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -255,6 +255,7 @@
  versions['history-village-core.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';versions['history-villages.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';
  for(const file of ['history-villages.js','history-observation-ui.js','history-early-workspace.js','history-compare.js'])versions[file]+='-spectrum-detail2';
  versions['history-2022.js']+='-jianshi1998-dialog-denominator-v1';
+ versions['history-2022.js']+='-combined-dialog-scope-ballot-v1';
  versions['history-village-core.js']+='-mc2005-council61-v1';versions['history-villages.js']+='-mc2005-council61-v1';
  versions['history-village-core.js']+='-hsinchu2005-council22-v1';versions['history-villages.js']+='-hsinchu2005-council22-v1';
  for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-assembly96-nantou-wu-two-terms-v1';
@@ -302,14 +303,17 @@
  versions['history-coverage.js']='20261230-ph90roll-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-legislative2016-islands-four-ballots-source-v1-legislative2016-east-chiayi-four-ballots-source-v1-legislative2016-north-three-four-ballots-source-v1-legislative2016-hsinchu-county-four-ballots-source-v1-legislative2016-nantou-county-four-ballots-source-v1-legislative2016-miaoli-county-four-ballots-source-v1-legislative2016-yunlin-county-four-ballots-source-v1';
  versions['history-coverage.js']+='-legislative2016-chiayi-county-four-ballots-source-v1-legislative2016-pingtung-county-four-ballots-source-v1-legislative2016-changhua-county-four-ballots-source-v1-legislative2016-tainan-city-four-ballots-source-v1';
+ versions['history-coverage.js']+='-legislative2016-taipei-city-four-ballots-source-v1-legislative2016-new-taipei-city-four-ballots-source-v1-legislative2016-taichung-city-four-ballots-source-v1-legislative2016-kaohsiung-city-four-ballots-source-v1';
  versions['history-coverage.js']+='-legislative2012-islands-four-ballots-source-v1-legislative2012-seven-four-ballots-source-v1-legislative2012-central-three-four-ballots-source-v1';
  versions['history-coverage.js']+='-legislative2012-southcentral-three-four-ballots-source-v1-legislative2012-tainan-city-four-ballots-source-v1-legislative2012-taichung-city-four-ballots-source-v1-legislative2012-kaohsiung-city-four-ballots-source-v1-legislative2012-taipei-city-four-ballots-source-v1-legislative2012-new-taipei-city-four-ballots-source-v1';
  versions['history-coverage.js']='20270101-gov94check-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-nantou-county2020-four-ballots-source-v1-yunlin-county2020-four-ballots-source-v1-pingtung-county2020-four-ballots-source-v1-changhua-county2020-four-ballots-source-v1-chiayi-county2020-four-ballots-source-v1-hsinchu-county2020-four-ballots-source-v1';
+ versions['history-coverage.js']+='-taipei-city2020-four-ballots-source-v1-new-taipei-city2020-four-ballots-source-v1-taoyuan-city2020-four-ballots-source-v1-taichung-city2020-four-ballots-source-v1-tainan-city2020-four-ballots-source-v1-kaohsiung-city2020-four-ballots-source-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-mc2005-mayor61-v1-mc2004-legislative61-v2-tc2026-indigenous-ris-code-v1';
  versions['history-villages.js']+='-20270102-mc122-original-vote-links-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-hsinchu2004-east44-v1-20270102-taitung2004-city46-v1-20270102-xinying2004-stable26-v1';
  versions['history-villages.js']+='-20270102-legislative2004-116-original-vote-links-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-ty2026-indigenous-ris-code-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

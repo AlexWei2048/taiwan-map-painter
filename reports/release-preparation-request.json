@@ -1,22 +1,31 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-2012-eight-sources-2004-map116-after-1482-li-qianlong-audit-retry2",
-  "release": "release/20270102-2012-eight-sources-2004-map116-after-1482",
-  "base": "bea12d6e35ca9891b4d7fb398ebaa9e4e5374e8b",
+  "reviewRevision": "20270102-2016-2020-ten-metro-source-taoyuan1042-codes-after-1483",
+  "release": "release/20270102-2016-2020-ten-metro-source-taoyuan1042-codes-after-1483",
+  "base": "2d00c07d10f6b3d7ec4543cf81596c920cb83b7d",
   "acceptedCandidates": [
-    "5b2fdbdfe80ba043505d0e9bb268a2ca7446f239",
-    "5d72f1a83480088f355a01998e48ddffa49461b3",
-    "2af978a5cff3b6054dff7b85fd8dd8eb1b45246e",
-    "ffd8c4d07edebf80ef724167f2309c7bb72179b0"
+    "45cf8e8562e2dfd2b256a30ba44e423672022d49",
+    "f3fecd5ddfe781f9c6ed69a1bd3a07350648ee6f",
+    "ea00f375330625582e836ca1b584d39279681970",
+    "7132ad411c716bf64c2135031d7bb26a3ca008fc",
+    "0bf5734dee28d696c00ecda9310169bc9f5d23ef",
+    "e2a01bf3396b4343c262cdd4c6cbb97ae0f9cd6f",
+    "a40b1e6798358a20d2d12d3df511062e73926127",
+    "66d1d241878c98f375d458f4c6fce51fc1aac678",
+    "38fca1509497c6771d2159ba4676f6b9c2e5cb58",
+    "cb3cf6c7a392a3d3335f673cbb2988caf08c3e0f",
+    "826147a852685483e6ca538655b0fd138f452a69",
+    "c1ebc4c6679cfec33f8641b36752b69ab4d60f7e",
+    "b6bd57d81def05267ed8f272ffee64a1ed5876f3",
+    "10795c2a310f10242a18223ac973fbd4905d3dd8"
   ],
   "remaining": [
-    "2012区域民代/不分区政党票/平地及山地四票种，仅新增八县市核心source核验：彰化、嘉义县、屏东、台南、台中、高雄、台北、新北。原13+新8县市全部独立正负桩，原候选人、票数、名册、四项统计、原始范围与法定边界均不改变；桃园与全国独立source未纳。预期核心4684→4676，仅删除精确8个source任务，正式生成后按实际全四库逐键复核。",
-    "2004区域民代新竹市东区44、台东市46、原台南县新营市26，真实116严格历史参考关联：70既有定位升级，46首次实际参考着色。原票、源编码、整组、原法界及所有冻结旧proof保持，法定当届边界仍未证。预期村里历史参考字段仅116净减，其他字段不得变化。116原票链接按实际同场原CEC来源、原SHA、匹配证据核验；旧122链接保持，旧两sourceInfo原测试保留。",
-    "严格隔离reviewed map stage、全72 map/118 source pins及两原sourceInfo tests，受控物化仅coverage/loader/双HTML四输出，原运行C/UI/地图和所有现行历史台账/队列必保留。专项17+3及历史map 13原生已实测；仍必须按正式生成、保护CI、真实地图交互/上线与看板完整验收。",
-    "原始2012新北第03选区1号李乾龍（正式李乾龙，94,634票）仅保护原audit OpenCC指纹，原票、人名、ID、显示和全部其他核验不变；实际完整46候选记录及八负例原生1/1通过，严格按实际生成门核验冲突不得新增。"
+    "2016四都会与2020六都会共10个区域民代/不分区政党票/平地及山地四票种完整source范围；旧2012/2016/2020所有正式源保持。原候选人、正式ID、得票、四统计、名册、选区边界及所有原地图不变。三条原字形护字仅限对应新source report、年份/县市/原号次/原ID/票数；实际10范围裸OpenCC审计及24负例通过。预期核心缺口只净减10，完整实际四库逐键比对。",
+    "桃园2026原民两票种官方同期RIS/CEC村里码1042（平地527、山地515），原始票格/四统计/地图及原山地唯一合报整组不拆不改；无新原单元、无新历史参考或当届法界声称；预期村里官方code字段仅1042净减，实际父聚合字段按生成器严格逐键核对，其他三库及真实缺口保持。",
+    "受控map stage12固定路径、source188 reviewed及62 integration pins，三原source harness、5现行冻结地图修复及历史台账透传。已真实合体native缓存6/6、1619加载路径仅两目标变化、83旧源UI/Map尾校验；仍须按正式生成/全部保护CI、浏览器、线上及看板实际核验，不能提前认定上线。"
   ],
-  "apply2012EightLaterLegislativeComposite": true,
-  "reviewed2012EightLaterCompositeEvidence": "6aa7fe02750111ba47801cee6e226722f40d638f",
-  "reviewed2012EightLaterCompositeStage": "ffd8c4d07edebf80ef724167f2309c7bb72179b0",
-  "reviewedHistorical116MapStage": "2af978a5cff3b6054dff7b85fd8dd8eb1b45246e"
+  "apply20162020TenMetroLegislativeComposite": true,
+  "reviewed20162020TenMetroCompositeEvidence": "0814156a7ac71291b5e640567b02b09014c16757",
+  "reviewed20162020TenMetroCompositeStage": "7132ad411c716bf64c2135031d7bb26a3ca008fc",
+  "reviewedTaoyuan1042MapStage": "ea00f375330625582e836ca1b584d39279681970"
 }
