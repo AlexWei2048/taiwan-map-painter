@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "batchId": "1989-hsinchu-mountain-local-candidate-returns",
+  "owner": "eggroll",
+  "status": "ready",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "136f4fa78d6e869fa24b867d",
+      "scope": "1989-12-02 新竹市山地少数民族地方六人票，据市志表3-5",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/hsinchu-chronicle-p820.jpg",
+      "role": "raw",
+      "sha256": "0caf5123b654800ba6df97bd8fb8fb81a70e2df259ab2fd521795c79622ead8a"
+    },
+    {
+      "path": "candidate-evidence.csv",
+      "role": "structured",
+      "sha256": "7d0282fd3582bc608748f191a258018f7e6aa49dc46c4efd6c24ecbc4cae2f28"
+    },
+    {
+      "path": "mountain-local-intake-candidate.json",
+      "role": "candidate",
+      "sha256": "b374eefcddf53fedc3d2bbfedce5e06eade73a35672241aefdcf65a5984ca3cd"
+    },
+    {
+      "path": "local-mountain-source-control.json",
+      "role": "evidence",
+      "sha256": "5ecc40289d9e00d48d372243f59943750aeb0d75aeda080a450065d15daf397e"
+    },
+    {
+      "path": "replay-mountain-local-intake.py",
+      "role": "replay",
+      "sha256": "43be1d56057b92d82e8bf7d6bfca24d4a3d2273942ae52107e0671bc90c5ba3b"
+    },
+    {
+      "path": "mountain-local-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "283c1d9ba0812253a40e6efc0eca37dfc5863b5675473df190f88eb1dd919b27"
+    },
+    {
+      "path": "mountain-local-remaining.json",
+      "role": "remaining",
+      "sha256": "c1b1d8570414ea3685741ab0b7080e4d45070c145aa3981b40af02362664ec16"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "hsinchu-820-table-3-5",
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/a5052ec1-0a3f-4342-a3fa-e79ea643f2e1/99ac1b5d-d062-43ff-85d0-6e9da9b1ac00.jpg",
+      "locator": "续修新竹市志印刷820页；表3-5右半部",
+      "rawPath": "raw/hsinchu-chronicle-p820.jpg",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "published-hsinchu-mountain-turnout",
+      "kind": "turnout",
+      "electorate": 165,
+      "cast": 93,
+      "valid": 88,
+      "invalid": 5
+    },
+    {
+      "id": "six-mountain-votes",
+      "kind": "sum",
+      "parts": [
+        2,
+        68,
+        1,
+        7,
+        7,
+        3
+      ],
+      "total": 88
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "mountain-local-intake-candidate.json",
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "平地原表五人48票与既有地方有效57差9；不填不拆。",
+    "区域两处异值不覆写，未得签章原实录；推荐及现任另案。",
+    "不生成新地理选区，不加席次，不改全国票。"
+  ]
+}
