@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "9449f7ab8926bd5456215be11b43000624ca16e5",
+  "revision": "718331dba1ab3fe38ab05acb7fa71054f1d1312e",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4677,
+  "taskCount": 4684,
   "byPriority": {
-    "P0": 486,
+    "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3345,
+    "P3": 3353,
     "P4": 341
   },
   "byYear": {
@@ -32,7 +32,7 @@
     "2008": 103,
     "2009": 30,
     "2010": 89,
-    "2012": 71,
+    "2012": 78,
     "2014": 158,
     "2016": 74,
     "2018": 152,
@@ -42,7 +42,7 @@
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1051,
+    "legislative": 1058,
     "provincial-council": 252,
     "council": 1283,
     "township": 789,
@@ -52,13 +52,13 @@
     "president": 240
   },
   "byAuditStatus": {
-    "conflict": 48,
+    "conflict": 47,
     "missing": 629,
-    "unverified": 3761,
+    "unverified": 3769,
     "partial": 239
   },
   "conflictBreakdown": {
-    "core": 35,
+    "core": 34,
     "ancillary": 13
   },
   "records": [
@@ -11695,31 +11695,6 @@
         "decision": "第278次中选会会议记录已独立核实司法勘验票数为江瑞乾1423、曾効忠1422，并要求依法重行审定、重行公告；2005年候选人公报的「尖石乡二届乡长」只能证明曾任两届，不能单独确定1998年最终任期。尚未取得尖石乡地方正式重行公告及日期，继续保留P0来源冲突，不改原公告票数、不新增补选。",
         "acceptance": "取得正式重行公告及日期、正式修订统计；在此之前保留冲突，不升格核心完整。"
       },
-      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
-    },
-    {
-      "taskId": "fdca464ee29b9343327f15f6",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "regional",
-      "level": "evidence",
-      "county": "新北市",
-      "district": "",
-      "recordId": "candidate_records",
-      "name": "2012新北十二区域选区候选人正式来源复验",
-      "field": "external_evidence",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J%3A89%3AI8888888888iii%28%28；https://vote.nccu.edu.tw/cec/vote421.asp?pass1=J%3A89%3AI8888888888；https://web.cec.gov.tw/api/file/5f9e141a-5b9e-459c-99c7-104cef7177c8.pdf；https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E7%AB%8B%E5%A7%94%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8%E7%A5%A8_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123；https://www.taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%AB%8B%E5%A7%94_2012_%E6%96%B0%E5%8C%97%E5%B8%82.csv?v=20261222132123"
-      ],
-      "notes": [
-        "外部依据 [[\"legislative:2012:regional:新北市:新北市第01选区:1:何博文\",\"何博文\",\"1\",\"民主进步党\",\"男\",false,false,90125],[\"legislative:2012:regional:新北市:新北市第01选区:2:余宗珮\",\"余宗珮\",\"2\",\"亲民党\",\"女\",false,false,9359],[\"legislative:2012:regional:新北市:新北市第01选区:3:王钟铭\",\"王钟铭\",\"3\",\"绿党\",\"男\",false,false,5038],[\"legislative:2012:regional:新北市:新北市第01选区:4:吴育升\",\"吴育升\",\"4\",\"中国国民党\",\"男\",true,true,107821],[\"legislative:2012:regional:新北市:新北市第02选区:1:王安娜\",\"王安娜\",\"1\",\"台湾国民会议\",\"女\",false,false,1292],[\"legislative:2012:regional:新北市:新北市第02选区:2:钱薇娟\",\"钱薇娟\",\"2\",\"中国国民党\",\"女\",false,false,76768],[\"legislative:2012:regional:新北市:新北市第02选区:3:林淑芬\",\"林淑芬\",\"3\",\"民主进步党\",\"女\",true,true,114091],[\"legislative:2012:regional:新北市:新北市第02选区:4:龚尤倩\",\"龚尤倩\",\"4\",\"人民民主阵线\",\"女\",false,false,1428],[\"legislative:2012:regional:新北市:新北市第02选区:5:计京生\",\"计京生\",\"5\",\"中华民国台湾基本法连线\",\"男\",false,false,700],[\"legislative:2012:regional:新北市:新北市第03选区:1:李乾龙\",\"李乾龙\",\"1\",\"中国国民党\",\"男\",false,false,94634],[\"legislative:2012:regional:新北市:新北市第03选区:2:吴清\",\"吴清\",\"2\",\"中华民国台湾基本法连线\",\"男\",false,false,1059],[\"legislative:2012:regional:新北市:新北市第03选区:3:高志鹏\",\"高志鹏\",\"3\",\"民主进步党\",\"男\",true,true,95649],[\"legislative:2012:regional:新北市:新北市第03选区:4:萧炳贤\",\"萧炳贤\",\"4\",\"健保免费连线\",\"男\",false,false,2836],[\"legislative:2012:regional:新北市:新北市第04选区:1:郑余镇\",\"郑余镇\",\"1\",\"健保免费连线\",\"男\",false,false,2831],[\"legislative:2012:regional:新北市:新北市第04选区:2:林浊水\",\"林浊水\",\"2\",\"民主进步党\",\"男\",false,false,94126],[\"legislative:2012:regional:新北市:新北市第04选区:3:李鸿钧\",\"李鸿钧\",\"3\",\"中国国民党\",\"男\",true,true,103165],[\"legislative:2012:regional:新北市:新北市第04选区:4:林丽容\",\"林丽容\",\"4\",\"正党\",\"女\",false,false,1852],[\"legislative:2012:regional:新北市:新北市第05选区:1:黄志雄\",\"黄志雄\",\"1\",\"中国国民党\",\"男\",true,true,90856],[\"legislative:2012:regional:新北市:新北市第05选区:2:黄茂\",\"黄茂\",\"2\",\"中华民国台湾基本法连线\",\"男\",false,false,543],[\"legislative:2012:regional:新北市:新北市第05选区:3:廖本烟\",\"廖本烟\",\"3\",\"民主进步党\",\"男\",false,false,78651],[\"legislative:2012:regional:新北市:新北市第05选区:4:江定谦\",\"江定谦\",\"4\",\"健保免费连线\",\"男\",false,false,2101],[\"legislative:2012:regional:新北市:新北市第06选区:1:林鸿池\",\"林鸿池\",\"1\",\"中国国民党\",\"男\",true,true,86119],[\"legislative:2012:regional:新北市:新北市第06选区:2:周雅淑\",\"周雅淑\",\"2\",\"民主进步党\",\"女\",false,false,73950],[\"legislative:2012:regional:新北市:新北市第06选区:3:杨程钦\",\"杨程钦\",\"3\",\"台湾国民会议\",\"男\",false,false,1229],[\"legislative:2012:regional:新北市:新北市第07选区:1:江惠贞\",\"江惠贞\",\"1\",\"中国国民党\",\"女\",false,true,73686],[\"legislative:2012:regional:新北市:新北市第07选区:2:罗致政\",\"罗致政\",\"2\",\"民主进步党\",\"男\",false,false,71207],[\"legislative:2012:regional:新北市:新北市第07选区:3:曾文振\",\"曾文振\",\"3\",\"无党籍\",\"男\",false,false,21411],[\"legislative:2012:regional:新北市:新北市第08选区:1:陈冠腾\",\"陈冠腾\",\"1\",\"无党籍\",\"男\",false,false,2147],[\"legislative:2012:regional:新北市:新北市第08选区:2:张庆忠\",\"张庆忠\",\"2\",\"中国国民党\",\"男\",true,true,101161],[\"legislative:2012:regional:新北市:新北市第08选区:3:邱珮琳\",\"邱珮琳\",\"3\",\"无党籍\",\"女\",false,false,23023],[\"legislative:2012:regional:新北市:新北市第08选区:4:江永昌\",\"江永昌\",\"4\",\"民主进步党\",\"男\",false,false,83468],[\"legislative:2012:regional:新北市:新北市第09选区:1:许又铭\",\"许又铭\",\"1\",\"民主进步党\",\"男\",false,false,50656],[\"legislative:2012:regional:新北市:新北市第09选区:2:雷倩\",\"雷倩\",\"2\",\"无党籍\",\"女\",false,false,42832],[\"legislative:2012:regional:新北市:新北市第09选区:3:林德福\",\"林德福\",\"3\",\"中国国民党\",\"男\",true,true,89767],[\"legislative:2012:regional:新北市:新北市第09选区:4:曾文圣\",\"曾文圣\",\"4\",\"中华民国台湾基本法连线\",\"男\",false,false,561],[\"legislative:2012:regional:新北市:新北市第10选区:1:杨木万\",\"杨木万\",\"1\",\"绿党\",\"男\",false,false,8598],[\"legislative:2012:regional:新北市:新北市第10选区:2:庄硕汉\",\"庄硕汉\",\"2\",\"民主进步党\",\"男\",false,false,81520],[\"legislative:2012:regional:新北市:新北市第10选区:3:卢嘉辰\",\"卢嘉辰\",\"3\",\"中国国民党\",\"男\",true,true,89570],[\"legislative:2012:regional:新北市:新北市第10选区:4:游俊文\",\"游俊文\",\"4\",\"台湾主义党\",\"男\",false,false,1324],[\"legislative:2012:regional:新北市:新北市第10选区:5:王金芬\",\"王金芬\",\"5\",\"无党籍\",\"女\",false,false,6873],[\"legislative:2012:regional:新北市:新北市第11选区:1:高建智\",\"高建智\",\"1\",\"民主进步党\",\"男\",false,false,66506],[\"legislative:2012:regional:新北市:新北市第11选区:2:罗明才\",\"罗明才\",\"2\",\"中国国民党\",\"男\",true,true,132426],[\"legislative:2012:regional:新北市:新北市第12选区:1:李庆华\",\"李庆华\",\"1\",\"中国国民党\",\"男\",true,true,73953],[\"legislative:2012:regional:新北市:新北市第12选区:2:沈发惠\",\"沈发惠\",\"2\",\"民主进步党\",\"男\",false,false,63122],[\"legislative:2012:regional:新北市:新北市第12选区:3:石翊靖\",\"石翊靖\",\"3\",\"人民最大党\",\"男\",false,false,1577],[\"legislative:2012:regional:新北市:新北市第12选区:4:罗福助\",\"罗福助\",\"4\",\"无党籍\",\"男\",false,false,37109]]；站内 [[\"legislative:2012:regional:新北市:新北市第01选区:1:何博文\",\"何博文\",\"1\",\"民主进步党\",\"男\",false,false,90125],[\"legislative:2012:regional:新北市:新北市第01选区:2:余宗珮\",\"余宗珮\",\"2\",\"亲民党\",\"女\",false,false,9359],[\"legislative:2012:regional:新北市:新北市第01选区:3:王钟铭\",\"王钟铭\",\"3\",\"绿党\",\"男\",false,false,5038],[\"legislative:2012:regional:新北市:新北市第01选区:4:吴育升\",\"吴育升\",\"4\",\"中国国民党\",\"男\",true,true,107821],[\"legislative:2012:regional:新北市:新北市第02选区:1:王安娜\",\"王安娜\",\"1\",\"台湾国民会议\",\"女\",false,false,1292],[\"legislative:2012:regional:新北市:新北市第02选区:2:钱薇娟\",\"钱薇娟\",\"2\",\"中国国民党\",\"女\",false,false,76768],[\"legislative:2012:regional:新北市:新北市第02选区:3:林淑芬\",\"林淑芬\",\"3\",\"民主进步党\",\"女\",true,true,114091],[\"legislative:2012:regional:新北市:新北市第02选区:4:龚尤倩\",\"龚尤倩\",\"4\",\"人民民主阵线\",\"女\",false,false,1428],[\"legislative:2012:regional:新北市:新北市第02选区:5:计京生\",\"计京生\",\"5\",\"中华民国台湾基本法连线\",\"男\",false,false,700],[\"legislative:2012:regional:新北市:新北市第03选区:1:李乾龙\",\"李干龙\",\"1\",\"中国国民党\",\"男\",false,false,94634],[\"legislative:2012:regional:新北市:新北市第03选区:2:吴清\",\"吴清\",\"2\",\"中华民国台湾基本法连线\",\"男\",false,false,1059],[\"legislative:2012:regional:新北市:新北市第03选区:3:高志鹏\",\"高志鹏\",\"3\",\"民主进步党\",\"男\",true,true,95649],[\"legislative:2012:regional:新北市:新北市第03选区:4:萧炳贤\",\"萧炳贤\",\"4\",\"健保免费连线\",\"男\",false,false,2836],[\"legislative:2012:regional:新北市:新北市第04选区:1:郑余镇\",\"郑余镇\",\"1\",\"健保免费连线\",\"男\",false,false,2831],[\"legislative:2012:regional:新北市:新北市第04选区:2:林浊水\",\"林浊水\",\"2\",\"民主进步党\",\"男\",false,false,94126],[\"legislative:2012:regional:新北市:新北市第04选区:3:李鸿钧\",\"李鸿钧\",\"3\",\"中国国民党\",\"男\",true,true,103165],[\"legislative:2012:regional:新北市:新北市第04选区:4:林丽容\",\"林丽容\",\"4\",\"正党\",\"女\",false,false,1852],[\"legislative:2012:regional:新北市:新北市第05选区:1:黄志雄\",\"黄志雄\",\"1\",\"中国国民党\",\"男\",true,true,90856],[\"legislative:2012:regional:新北市:新北市第05选区:2:黄茂\",\"黄茂\",\"2\",\"中华民国台湾基本法连线\",\"男\",false,false,543],[\"legislative:2012:regional:新北市:新北市第05选区:3:廖本烟\",\"廖本烟\",\"3\",\"民主进步党\",\"男\",false,false,78651],[\"legislative:2012:regional:新北市:新北市第05选区:4:江定谦\",\"江定谦\",\"4\",\"健保免费连线\",\"男\",false,false,2101],[\"legislative:2012:regional:新北市:新北市第06选区:1:林鸿池\",\"林鸿池\",\"1\",\"中国国民党\",\"男\",true,true,86119],[\"legislative:2012:regional:新北市:新北市第06选区:2:周雅淑\",\"周雅淑\",\"2\",\"民主进步党\",\"女\",false,false,73950],[\"legislative:2012:regional:新北市:新北市第06选区:3:杨程钦\",\"杨程钦\",\"3\",\"台湾国民会议\",\"男\",false,false,1229],[\"legislative:2012:regional:新北市:新北市第07选区:1:江惠贞\",\"江惠贞\",\"1\",\"中国国民党\",\"女\",false,true,73686],[\"legislative:2012:regional:新北市:新北市第07选区:2:罗致政\",\"罗致政\",\"2\",\"民主进步党\",\"男\",false,false,71207],[\"legislative:2012:regional:新北市:新北市第07选区:3:曾文振\",\"曾文振\",\"3\",\"无党籍\",\"男\",false,false,21411],[\"legislative:2012:regional:新北市:新北市第08选区:1:陈冠腾\",\"陈冠腾\",\"1\",\"无党籍\",\"男\",false,false,2147],[\"legislative:2012:regional:新北市:新北市第08选区:2:张庆忠\",\"张庆忠\",\"2\",\"中国国民党\",\"男\",true,true,101161],[\"legislative:2012:regional:新北市:新北市第08选区:3:邱珮琳\",\"邱珮琳\",\"3\",\"无党籍\",\"女\",false,false,23023],[\"legislative:2012:regional:新北市:新北市第08选区:4:江永昌\",\"江永昌\",\"4\",\"民主进步党\",\"男\",false,false,83468],[\"legislative:2012:regional:新北市:新北市第09选区:1:许又铭\",\"许又铭\",\"1\",\"民主进步党\",\"男\",false,false,50656],[\"legislative:2012:regional:新北市:新北市第09选区:2:雷倩\",\"雷倩\",\"2\",\"无党籍\",\"女\",false,false,42832],[\"legislative:2012:regional:新北市:新北市第09选区:3:林德福\",\"林德福\",\"3\",\"中国国民党\",\"男\",true,true,89767],[\"legislative:2012:regional:新北市:新北市第09选区:4:曾文圣\",\"曾文圣\",\"4\",\"中华民国台湾基本法连线\",\"男\",false,false,561],[\"legislative:2012:regional:新北市:新北市第10选区:1:杨木万\",\"杨木万\",\"1\",\"绿党\",\"男\",false,false,8598],[\"legislative:2012:regional:新北市:新北市第10选区:2:庄硕汉\",\"庄硕汉\",\"2\",\"民主进步党\",\"男\",false,false,81520],[\"legislative:2012:regional:新北市:新北市第10选区:3:卢嘉辰\",\"卢嘉辰\",\"3\",\"中国国民党\",\"男\",true,true,89570],[\"legislative:2012:regional:新北市:新北市第10选区:4:游俊文\",\"游俊文\",\"4\",\"台湾主义党\",\"男\",false,false,1324],[\"legislative:2012:regional:新北市:新北市第10选区:5:王金芬\",\"王金芬\",\"5\",\"无党籍\",\"女\",false,false,6873],[\"legislative:2012:regional:新北市:新北市第11选区:1:高建智\",\"高建智\",\"1\",\"民主进步党\",\"男\",false,false,66506],[\"legislative:2012:regional:新北市:新北市第11选区:2:罗明才\",\"罗明才\",\"2\",\"中国国民党\",\"男\",true,true,132426],[\"legislative:2012:regional:新北市:新北市第12选区:1:李庆华\",\"李庆华\",\"1\",\"中国国民党\",\"男\",true,true,73953],[\"legislative:2012:regional:新北市:新北市第12选区:2:沈发惠\",\"沈发惠\",\"2\",\"民主进步党\",\"男\",false,false,63122],[\"legislative:2012:regional:新北市:新北市第12选区:3:石翊靖\",\"石翊靖\",\"3\",\"人民最大党\",\"男\",false,false,1577],[\"legislative:2012:regional:新北市:新北市第12选区:4:罗福助\",\"罗福助\",\"4\",\"无党籍\",\"男\",false,false,37109]]；2012新北12区域29乡，三重D02/D03、新庄D04/D05、板桥D06/D07、中和D08/D09的原逐区票及原四统计与正式逐区票、全乡四统计严格对账；不估算、新造分区统计或改变地图。46候选及CEC正式公告1013150027 PDF1-2十二当选人；NCCU計京生、吳清、黃茂、曾文聖党称末字截断，原行保留CEC/TV全称仅作对照。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
       "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
     },
     {
@@ -90472,6 +90447,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "4e77b6b1aa2b18af8ccf7c07",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "4fe0adf45543ae3a1e8f735f",
       "year": 2012,
       "office": "legislative",
@@ -90482,6 +90481,30 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "56eb251ff7024e4e99b0b15a",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90640,6 +90663,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "757405c8a2788e4966889e02",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "7bc6b5462e186fdec561b833",
       "year": 2012,
       "office": "legislative",
@@ -90682,6 +90729,30 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "836ff36c324187a9010a82f7",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -91000,6 +91071,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "b7863596499e577112fe1c47",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "b7c85c18e151482c4f548c1a",
       "year": 2012,
       "office": "legislative",
@@ -91010,6 +91105,30 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b92830229a33173da3c144d9",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台南市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -91130,6 +91249,54 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d968f95c871021c337b4119c",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "dad805f22daa4d8c4aa49948",
+      "year": 2012,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台中市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

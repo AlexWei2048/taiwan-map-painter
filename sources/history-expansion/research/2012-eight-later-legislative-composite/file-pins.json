@@ -8,10 +8,10 @@
     "map-v60.html": "47361ffbefaaf57d53e0667757649b3648c49d21"
   },
   "outputRuntime": {
-    "history-coverage.js": "f996f9764568cd1ae30778a4844124b4b4574e9b",
-    "history-loader.js": "40982dd31e39437eba8f9a5c89a13d794b0750c9",
-    "index.html": "f43722a98d1a0dc7e5a6dee86aa98bc9b2efe3b3",
-    "map-v60.html": "f43722a98d1a0dc7e5a6dee86aa98bc9b2efe3b3"
+    "history-coverage.js": "d9be9f103b1964a31ae870d487f9c6623ee8fc9d",
+    "history-loader.js": "99e8e89db2dcab1f733d89a5814e67d047eabc23",
+    "index.html": "711701004d9faf849f36e6b6b80f9a3146a2791c",
+    "map-v60.html": "711701004d9faf849f36e6b6b80f9a3146a2791c"
   },
   "unchangedRuntime": {
     "history-village-core.js": "3776418ea34689d6633d98617621037300788600",
@@ -142,8 +142,9 @@
     "tests/history-yunlin2026-complete-original-source.test.cjs": "337f73e11cb4d90b5d1a6ea9eb15d632b9ca3976",
     "tests/yunlin-village-assets-version.test.cjs": "4a3d1f8423f9d8611cde061f431e4752ac34fda7",
     "tests/history-coverage-2012-thirteen-short-entry.test.cjs": "a622d8a28b89b0661f15a881f152d37e9c93f4de",
-    "sources/history-expansion/research/2012-eight-later-legislative-composite/replay.py": "413e2b38542572a68e82e9d0133714b0ffc10b07",
-    "tests/history-coverage-2012-twenty-one-legislative-composite.test.js": "c822a3b2fa90d2c02b42b7f13d7ff97c5eeb9459"
+    "sources/history-expansion/research/2012-eight-later-legislative-composite/replay.py": "4adc970aa6f3f1884dd605fb16eeab3a574fd390",
+    "tests/history-coverage-2012-twenty-one-legislative-composite.test.js": "c822a3b2fa90d2c02b42b7f13d7ff97c5eeb9459",
+    "tests/history-coverage-2012-new-taipei-li-qianlong-audit-glyph.test.cjs": "0d599f19124c5838635b1d8300f766c50bd29c5b"
   },
   "integrationTestFiles": {
     "tests/history-1990-nantou-township-yearbook-gender-summary.test.cjs": "7c0357aacd32bd4e8e3841899c098a9909590b28",
@@ -175,7 +176,8 @@
     "tests/history-coverage-2012-taichung-city-legislative-source.test.js": "8774f6c64804ca9cdc106c8d59bf5f3a218529e7",
     "tests/history-coverage-2012-kaohsiung-city-legislative-source.test.js": "170aad616c68ef3e33421c1953fa42a36043522d",
     "tests/history-coverage-2012-taipei-city-legislative-source.test.js": "ff26dfc799b165906b750cb31e6044e1fba8d310",
-    "tests/history-coverage-2012-new-taipei-city-legislative-source.test.js": "d58baa1cf1ce803a45d3fd719094865ed0e20d08"
+    "tests/history-coverage-2012-new-taipei-city-legislative-source.test.js": "d58baa1cf1ce803a45d3fd719094865ed0e20d08",
+    "tests/history-coverage-2012-new-taipei-li-qianlong-audit-glyph.test.cjs": "0d599f19124c5838635b1d8300f766c50bd29c5b"
   },
   "semanticMarker": "-legislative2012-southcentral-three-four-ballots-source-v1-legislative2012-tainan-city-four-ballots-source-v1-legislative2012-taichung-city-four-ballots-source-v1-legislative2012-kaohsiung-city-four-ballots-source-v1-legislative2012-taipei-city-four-ballots-source-v1-legislative2012-new-taipei-city-four-ballots-source-v1",
   "coveredSourceKeys": 8,
@@ -266,5 +268,12 @@
   "retainedSourceHarnessFiles": {
     "tests/2022-town13-council52-source.test.cjs": "3c2bcf4ee4077fb5e768cd22b106f02410bdaec1",
     "tests/2026-council-workbook-rows.test.cjs": "b0c4115baf6aae6d72b44a40d39c241f6ce24739"
+  },
+  "auditGlyphRepair": {
+    "scope": "2012 legislative regional New Taipei D03 ballot 1",
+    "candidateId": "legislative:2012:regional:新北市:新北市第03选区:1:李乾龙",
+    "priorCoverage": "f996f9764568cd1ae30778a4844124b4b4574e9b",
+    "originalProof": "483d3f7ff5bfe909825a1e986d7293326340158c",
+    "originalVotes": 94634
   }
 }

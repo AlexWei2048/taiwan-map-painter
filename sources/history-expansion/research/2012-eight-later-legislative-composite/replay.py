@@ -15,4 +15,12 @@ for directory,upper,lower,hsha,esha in groups:
 assert len(counties)==8
 new=s.replace(anchor,''.join(helpers)+anchor,1).replace(line,line+''.join(lines),1).replace(token,token+''.join(exports),1)
 assert new.replace(''.join(helpers),'',1).replace(''.join(lines),'',1).replace(token+''.join(exports),token,1)==s
+# Authenticate the unchanged reviewed eight-source replay before the one exact audit glyph guard.
+assert gh(new.encode())=='f996f9764568cd1ae30778a4844124b4b4574e9b'
+old_coverage=new
+glyph_anchor="     if(year===2024&&office==='legislative'&&c.candidacy_id==='legislative:2024:regional:台南市:台南市第01选区:1:魏耀乾'){"
+glyph_guard="     // 2012 New Taipei D03 ballot 1: the archived CEC roster, NCCU row and\n     // TaiwanVotes original all print 李乾龍; the formal snapshot already keeps\n     // 李乾龙 and the immutable candidate ID. Bare OpenCC would erase 乾.\n     if(year===2012&&office==='legislative'&&county==='新北市／台北县'&&kind==='candidate_records'&&e.report===newTaipeiCity2012LegislativeSourcePath&&c.candidacy_id==='legislative:2012:regional:新北市:新北市第03选区:1:李乾龙'){\n      const names=root.CandidateNameNormalization||(typeof module!=='undefined'&&module.exports?require('./candidate-name-normalization.js'):null);\n      return c.contest_id==='legislative:2012:regional:新北市:新北市第03选区'&&Number(c.ballot_number)===1&&c.candidate_name==='李乾龙'&&(c.candidate_name_official==null||c.candidate_name_official==='李乾龍')&&c.votes===94634&&names?.convert('李乾龍',norm)==='李乾龙'&&names?.correct(sourceText(c.candidate_name))==='李乾龙'?'李乾龙':null;\n     }\n"
+assert new.count(glyph_anchor)==1 and glyph_guard not in new
+new=new.replace(glyph_anchor,glyph_guard+glyph_anchor,1)
+assert new.replace(glyph_guard,'',1)==old_coverage
 result=gh(new.encode());print('input',gh(raw),'output',result,'counties',len(counties));assert result==sys.argv[4],'unexpected output; no write';out.write_bytes(new.encode())
