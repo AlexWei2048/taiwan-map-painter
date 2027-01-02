@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": 1,
+  "kind": "two_exact_original_single_ballot_villages_candidate_not_published",
+  "baseMain": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
+  "baseTree": "d6c003c0b3fbcc778c2f5beb5ff91adaeee49452",
+  "scope": {
+    "year": 2026,
+    "electionDate": "2026-11-28",
+    "office": "council",
+    "county": "彰化縣",
+    "town": "彰化市",
+    "villageOfficial": "下廍里",
+    "rawWorkbookVillage": "下里",
+    "officialVillageCode": "10007010002",
+    "notGlobalGlyphAlias": true,
+    "noLegalElectionDayGeometryClaim": true
+  },
+  "originalRecords": {
+    "zip": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    "member": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+    "signedODS": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.ods",
+      "blob": "70e0541fbf9f789da13d41b5e80b8a4d85929988",
+      "sha256": "4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7",
+      "source": "https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods",
+      "signedRows": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ]
+    },
+    "signedPDF": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.pdf",
+      "blob": "23d864f2edbfaa8ae351333a116b03d060114a37",
+      "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5",
+      "source": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+      "physicalPage": 10,
+      "visualOrPrintedHeadingEvidence": "同版文档第10页清楚印列0129双票种、0130平地、0131/0132山地、0133无"
+    },
+    "tvOriginal": {
+      "path": "sources/history-expansion/research/2026-changhua-special-council-village-returns/original-village-units.json.gz",
+      "blob": "1964abb9c2b0af7ce47fa4dd70ad55e9adc6f1dd",
+      "sha256": "0a92c9bb9a0a09ff525185bd1b7c481f3a56cb65ee7e9004b8be92edf58043aa",
+      "limitation": "TV plains mappedPrecinctStatistics exact, prior mappingStatus partial; signed original independently shows 0129,0130 only, all original other ballot stations zero; mountain direct original listed three."
+    },
+    "cecDirectory": {
+      "path": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/official-directory.json",
+      "blob": "7d9ae5140c025791cd74d2c7900c71c269373d55",
+      "sha256": "91a41f09b3512733b608f984f1c841a755f6a96122f004c7b628e04b582e5228",
+      "source": "https://info.cec.gov.tw/vote2026/static/json/dist/10007_deptLi.json",
+      "uniqueExactTownVillage": [
+        "彰化市",
+        "002",
+        "下廍里"
+      ]
+    },
+    "ris": {
+      "archives": [
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11509.gz",
+          "git": "b6975f1af41ba88eb9f3bc529f0c05cadd47f335",
+          "sha256": "133aca38dd84baaf9217974102fb8b21aac9e2f225628af35f1120e93a40b9c6"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-1.gz",
+          "git": "716a0e77478a5efdaddd9725ad11252660556439",
+          "sha256": "782f069de2a4c5668c72151d3010981f7d2a1b27cab497401598e0e26b57cb56"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-2.gz",
+          "git": "eaa16d550a4a758a6a646432d7da97523098febf",
+          "sha256": "663f01e301b5b3f507cc8a355f84d689b973588a23fb50fad811f52fa6ce4629"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-3.gz",
+          "git": "c88948bbf2d94df878cdccb1401625767e7ecca7",
+          "sha256": "0659fab38f37e6dd77b8455287f71c98b9c1a82ab5ef09f6f139474ec75c98cb"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-4.gz",
+          "git": "75adf7f20c4db98642e1484a55d52b037f256152",
+          "sha256": "71d8596e06c26bee5b0a4070fe859414bc5f7aab418c35da6348e94ccd52604f"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-1.gz",
+          "git": "fdfd9b6502dd2e2ef8b25de5f96e0dc10ed806f2",
+          "sha256": "397b950e5c8a58f4d79bcb6b6dce7b36d5d6fc6c111917284fc21cbb484884f5"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-2.gz",
+          "git": "7bbcfa138aa6ecc5b7ea86ff094647f3eef3ff90",
+          "sha256": "a366d493d8bc14943935162916c714f9d7711cd9572648366452d056b3cf6a59"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-3.gz",
+          "git": "793dbc64f1f56d9115968b917c17462132c61712",
+          "sha256": "638b7fd8ac1fc08b3f655145a851e0a3c89875e4119eff10cf89ea221e63455a"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-4.gz",
+          "git": "b5e222b4c059ba8520f048b123da2436adc684e2",
+          "sha256": "50d0ac93052caef13ad572fa9f7dba19f60d5300b2c79a32a90ca217e569c39c"
+        }
+      ],
+      "uniqueExactPeriods": [
+        {
+          "month": "11509",
+          "code": "10007010002",
+          "townCode": "10007010",
+          "village": "下廍里"
+        },
+        {
+          "month": "11510",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        },
+        {
+          "month": "11511",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        }
+      ]
+    }
+  },
+  "actualPriorReferenceGeometryFile": {
+    "path": "assets/village-history/2026-11-26-council-canonical/10007.json",
+    "blob": "6ec3a9b4358757e3f24203b260f7c9de1c4b5b23",
+    "sha256": "c5a520b1d2824f476a5b3a6b493b48931c8f28c01a005fc656a620f2fb70e3ca",
+    "date": "2026-11-26"
+  },
+  "referenceMap": {
+    "count": 591,
+    "aggregateSha256": "9b45b4fe2989b203dd2553e9671243b54274dfecc603d95d2835ba8f4abc7211",
+    "featureSha256": "8ce7b7dea932f7d44582d8e81220e479f6e84c7bc1e1f780f9728deb42d2760f",
+    "name": "下廍里",
+    "town": "彰化市",
+    "townId": "10007010",
+    "id": "10007010002",
+    "nonLegal": true
+  },
+  "shards": {
+    "plains": {
+      "unit": {
+        "id": "2026-11-28:council:10007:09:彰化市:下廍里",
+        "county": "彰化县",
+        "countyOfficial": "彰化縣",
+        "countyCode": "10007",
+        "town": "彰化市",
+        "townOfficial": "彰化市",
+        "townCode": "source:2026-council:10007:彰化市",
+        "townCodeStatus": "internal_source_key_not_official_code",
+        "name": "下廍里",
+        "nameOfficial": "下廍里",
+        "sourceCode": "10007010002",
+        "sourceCodeStatus": "official_ris_election_period_corroborated",
+        "cecTownId": "010",
+        "districtCode": "09",
+        "contestId": "council:10007:09",
+        "unitType": "village",
+        "statistics": {
+          "registered_voters": 8,
+          "ballots_cast": 5,
+          "valid_votes": 5,
+          "invalid_votes": 0
+        },
+        "votes": [
+          [
+            "council:10007:09:001",
+            1
+          ],
+          [
+            "council:10007:09:002",
+            4
+          ]
+        ],
+        "stationIds": [
+          "0129",
+          "0130"
+        ],
+        "sourceRows": [
+          142,
+          143
+        ],
+        "stationEvidence": [
+          {
+            "id": "0129",
+            "sourcePR": 871,
+            "sourceFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+            "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+            "worksheet": "第9選舉區",
+            "workbookRows": [
+              142
+            ],
+            "signedScopeRows": [
+              {
+                "worksheet": "01彰化市投開票所",
+                "row": 180,
+                "ballot": "plains",
+                "village": "下廍里"
+              }
+            ]
+          },
+          {
+            "id": "0130",
+            "sourcePR": 871,
+            "sourceFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+            "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+            "worksheet": "第9選舉區",
+            "workbookRows": [
+              143
+            ],
+            "signedScopeRows": [
+              {
+                "worksheet": "01彰化市投開票所",
+                "row": 181,
+                "ballot": "plains",
+                "village": "下廍里"
+              }
+            ]
+          }
+        ],
+        "sourceId": "20270102-changhua-xiabu-two-ballots",
+        "printedVillageLabels": [
+          "下里"
+        ],
+        "sourceGrain": "original_single_village_reporting_unit",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceCodeEvidence": {
+          "kind": "official_ris_cec_election_period",
+          "proofFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+          "risMonths": [
+            "11509",
+            "11510",
+            "11511"
+          ],
+          "electionDate": "2026-11-28"
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-xiabu-two-ballots",
+        "file": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "第9選舉區 第142、143行 · 下廍里当届同票种明确辖里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "nonApplicableOriginalZeroStations": [
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:09",
+          "station": "0131",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第9選舉區",
+          "sourceRow": 144,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": [
+            [
+              "council:10007:09:002",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:09:001",
+              2,
+              0,
+              "E"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:09",
+          "station": "0132",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第9選舉區",
+          "sourceRow": 145,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": [
+            [
+              "council:10007:09:002",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:09:001",
+              2,
+              0,
+              "E"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:09",
+          "station": "0133",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第9選舉區",
+          "sourceRow": 146,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": [
+            [
+              "council:10007:09:002",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:09:001",
+              2,
+              0,
+              "E"
+            ]
+          ]
+        }
+      ],
+      "parentControlRows": [
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:09",
+          "station": "0129",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第9選舉區",
+          "sourceRow": 142,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          },
+          "votes": [
+            [
+              "council:10007:09:002",
+              1,
+              4,
+              "D"
+            ],
+            [
+              "council:10007:09:001",
+              2,
+              0,
+              "E"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:09",
+          "station": "0130",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第9選舉區",
+          "sourceRow": 143,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 3
+          },
+          "votes": [
+            [
+              "council:10007:09:002",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:09:001",
+              2,
+              1,
+              "E"
+            ]
+          ]
+        }
+      ],
+      "countOld": {
+        "entry": 439,
+        "dataset": 6064,
+        "candidateCells": 20532,
+        "parentChecks": 10069
+      },
+      "countNew": {
+        "entry": 440,
+        "dataset": 6065,
+        "candidateCells": 20534,
+        "parentChecks": 10069
+      },
+      "archivedTaiwanVotesRaw": {
+        "electionDate": "2026-11-28",
+        "office": "council",
+        "electorate": "plains",
+        "countyCode": "10007",
+        "contestId": "council:10007:09",
+        "town": "彰化市",
+        "unit": "village",
+        "rawVillageLabel": "下廍里",
+        "memberVillages": [
+          "下廍里"
+        ],
+        "referenceMapIds": [
+          "10007010002"
+        ],
+        "candidateVotes": {
+          "council:10007:09:002": 4,
+          "council:10007:09:001": 1
+        },
+        "candidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:002": 4,
+            "council:10007:09:001": 5
+          }
+        },
+        "mappedStationNumbers": [
+          "0129",
+          "0130"
+        ],
+        "mappedPrecinctStatistics": {
+          "registered_voters": 8,
+          "ballots_cast": 5,
+          "valid_votes": 5,
+          "invalid_votes": 0
+        },
+        "mappingStatus": "partial_or_unresolved_mapping",
+        "sourceValidVotes": 5,
+        "fullyMappedStatistics": null
+      },
+      "parentControl": {
+        "officialWorkbookPrintedTown": "彰化市",
+        "officialVotes": {
+          "council:10007:09:002": 98,
+          "council:10007:09:001": 152
+        },
+        "officialStatistics": {
+          "valid_votes": 250,
+          "invalid_votes": 12,
+          "ballots_cast": 262,
+          "registered_voters": 518
+        },
+        "oldUnassignedRemainder": {
+          "candidateVotes": {
+            "council:10007:09:002": 20,
+            "council:10007:09:001": 27
+          },
+          "statistics": {
+            "valid_votes": 47,
+            "invalid_votes": 1,
+            "ballots_cast": 48,
+            "registered_voters": 96
+          }
+        },
+        "newUnassignedRemainder": {
+          "candidateVotes": {
+            "council:10007:09:002": 16,
+            "council:10007:09:001": 26
+          },
+          "statistics": {
+            "valid_votes": 42,
+            "invalid_votes": 1,
+            "ballots_cast": 43,
+            "registered_voters": 88
+          }
+        }
+      }
+    },
+    "mountain": {
+      "unit": {
+        "id": "2026-11-28:council:10007:10:彰化市:下廍里",
+        "county": "彰化县",
+        "countyOfficial": "彰化縣",
+        "countyCode": "10007",
+        "town": "彰化市",
+        "townOfficial": "彰化市",
+        "townCode": "source:2026-council:10007:彰化市",
+        "townCodeStatus": "internal_source_key_not_official_code",
+        "name": "下廍里",
+        "nameOfficial": "下廍里",
+        "sourceCode": "10007010002",
+        "sourceCodeStatus": "official_ris_election_period_corroborated",
+        "cecTownId": "010",
+        "districtCode": "10",
+        "contestId": "council:10007:10",
+        "unitType": "village",
+        "statistics": {
+          "registered_voters": 13,
+          "ballots_cast": 6,
+          "valid_votes": 5,
+          "invalid_votes": 1
+        },
+        "votes": [
+          [
+            "council:10007:10:001",
+            0
+          ],
+          [
+            "council:10007:10:002",
+            0
+          ],
+          [
+            "council:10007:10:003",
+            2
+          ],
+          [
+            "council:10007:10:004",
+            1
+          ],
+          [
+            "council:10007:10:005",
+            0
+          ],
+          [
+            "council:10007:10:006",
+            0
+          ],
+          [
+            "council:10007:10:007",
+            1
+          ],
+          [
+            "council:10007:10:008",
+            1
+          ]
+        ],
+        "stationIds": [
+          "0129",
+          "0131",
+          "0132"
+        ],
+        "sourceRows": [
+          139,
+          141,
+          142
+        ],
+        "stationEvidence": [
+          {
+            "id": "0129",
+            "sourcePR": 871,
+            "sourceFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+            "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+            "worksheet": "第10選舉區",
+            "workbookRows": [
+              139
+            ],
+            "signedScopeRows": [
+              {
+                "worksheet": "01彰化市投開票所",
+                "row": 179,
+                "ballot": "mountain",
+                "village": "下廍里"
+              }
+            ]
+          },
+          {
+            "id": "0131",
+            "sourcePR": 871,
+            "sourceFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+            "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+            "worksheet": "第10選舉區",
+            "workbookRows": [
+              141
+            ],
+            "signedScopeRows": [
+              {
+                "worksheet": "01彰化市投開票所",
+                "row": 182,
+                "ballot": "mountain",
+                "village": "下廍里"
+              }
+            ]
+          },
+          {
+            "id": "0132",
+            "sourcePR": 871,
+            "sourceFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+            "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+            "worksheet": "第10選舉區",
+            "workbookRows": [
+              142
+            ],
+            "signedScopeRows": [
+              {
+                "worksheet": "01彰化市投開票所",
+                "row": 183,
+                "ballot": "mountain",
+                "village": "下廍里"
+              }
+            ]
+          }
+        ],
+        "sourceId": "20270102-changhua-xiabu-two-ballots",
+        "printedVillageLabels": [
+          "下里"
+        ],
+        "sourceGrain": "original_single_village_reporting_unit",
+        "verification": "source_and_parent_reconciled",
+        "boundaryStatus": "missing",
+        "comparability": "unverified",
+        "sourceCodeEvidence": {
+          "kind": "official_ris_cec_election_period",
+          "proofFile": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+          "risMonths": [
+            "11509",
+            "11510",
+            "11511"
+          ],
+          "electionDate": "2026-11-28"
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-xiabu-two-ballots",
+        "file": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "第10選舉區 第139、141、142行 · 下廍里当届同票种明确辖里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "nonApplicableOriginalZeroStations": [
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:10",
+          "station": "0130",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第10選舉區",
+          "sourceRow": 140,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": [
+            [
+              "council:10007:10:007",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:10:003",
+              2,
+              0,
+              "E"
+            ],
+            [
+              "council:10007:10:004",
+              3,
+              0,
+              "F"
+            ],
+            [
+              "council:10007:10:008",
+              4,
+              0,
+              "G"
+            ],
+            [
+              "council:10007:10:006",
+              5,
+              0,
+              "H"
+            ],
+            [
+              "council:10007:10:005",
+              6,
+              0,
+              "I"
+            ],
+            [
+              "council:10007:10:001",
+              7,
+              0,
+              "J"
+            ],
+            [
+              "council:10007:10:002",
+              8,
+              0,
+              "K"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:10",
+          "station": "0133",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第10選舉區",
+          "sourceRow": 143,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 0
+          },
+          "votes": [
+            [
+              "council:10007:10:007",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:10:003",
+              2,
+              0,
+              "E"
+            ],
+            [
+              "council:10007:10:004",
+              3,
+              0,
+              "F"
+            ],
+            [
+              "council:10007:10:008",
+              4,
+              0,
+              "G"
+            ],
+            [
+              "council:10007:10:006",
+              5,
+              0,
+              "H"
+            ],
+            [
+              "council:10007:10:005",
+              6,
+              0,
+              "I"
+            ],
+            [
+              "council:10007:10:001",
+              7,
+              0,
+              "J"
+            ],
+            [
+              "council:10007:10:002",
+              8,
+              0,
+              "K"
+            ]
+          ]
+        }
+      ],
+      "parentControlRows": [
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:10",
+          "station": "0129",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第10選舉區",
+          "sourceRow": 139,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 8
+          },
+          "votes": [
+            [
+              "council:10007:10:007",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:10:003",
+              2,
+              2,
+              "E"
+            ],
+            [
+              "council:10007:10:004",
+              3,
+              1,
+              "F"
+            ],
+            [
+              "council:10007:10:008",
+              4,
+              0,
+              "G"
+            ],
+            [
+              "council:10007:10:006",
+              5,
+              0,
+              "H"
+            ],
+            [
+              "council:10007:10:005",
+              6,
+              0,
+              "I"
+            ],
+            [
+              "council:10007:10:001",
+              7,
+              0,
+              "J"
+            ],
+            [
+              "council:10007:10:002",
+              8,
+              0,
+              "K"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:10",
+          "station": "0131",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第10選舉區",
+          "sourceRow": 141,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 0,
+            "invalid_votes": 1,
+            "ballots_cast": 1,
+            "registered_voters": 2
+          },
+          "votes": [
+            [
+              "council:10007:10:007",
+              1,
+              0,
+              "D"
+            ],
+            [
+              "council:10007:10:003",
+              2,
+              0,
+              "E"
+            ],
+            [
+              "council:10007:10:004",
+              3,
+              0,
+              "F"
+            ],
+            [
+              "council:10007:10:008",
+              4,
+              0,
+              "G"
+            ],
+            [
+              "council:10007:10:006",
+              5,
+              0,
+              "H"
+            ],
+            [
+              "council:10007:10:005",
+              6,
+              0,
+              "I"
+            ],
+            [
+              "council:10007:10:001",
+              7,
+              0,
+              "J"
+            ],
+            [
+              "council:10007:10:002",
+              8,
+              0,
+              "K"
+            ]
+          ]
+        },
+        {
+          "countyCode": "10007",
+          "contestId": "council:10007:10",
+          "station": "0132",
+          "townOfficial": "彰化市",
+          "unitId": null,
+          "scopeStatus": "raw_scope_only_no_village_allocation",
+          "originalVillageLabel": "下里",
+          "sourceSheet": "第10選舉區",
+          "sourceRow": 142,
+          "continuationRows": [],
+          "statistics": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 3
+          },
+          "votes": [
+            [
+              "council:10007:10:007",
+              1,
+              1,
+              "D"
+            ],
+            [
+              "council:10007:10:003",
+              2,
+              0,
+              "E"
+            ],
+            [
+              "council:10007:10:004",
+              3,
+              0,
+              "F"
+            ],
+            [
+              "council:10007:10:008",
+              4,
+              1,
+              "G"
+            ],
+            [
+              "council:10007:10:006",
+              5,
+              0,
+              "H"
+            ],
+            [
+              "council:10007:10:005",
+              6,
+              0,
+              "I"
+            ],
+            [
+              "council:10007:10:001",
+              7,
+              0,
+              "J"
+            ],
+            [
+              "council:10007:10:002",
+              8,
+              0,
+              "K"
+            ]
+          ]
+        }
+      ],
+      "countOld": {
+        "entry": 460,
+        "dataset": 6282,
+        "candidateCells": 25440,
+        "parentChecks": 13974
+      },
+      "countNew": {
+        "entry": 461,
+        "dataset": 6283,
+        "candidateCells": 25448,
+        "parentChecks": 13974
+      },
+      "archivedTaiwanVotesRaw": {
+        "electionDate": "2026-11-28",
+        "office": "council",
+        "electorate": "mountain",
+        "countyCode": "10007",
+        "contestId": "council:10007:10",
+        "town": "彰化市",
+        "unit": "village",
+        "rawVillageLabel": "下廍里",
+        "memberVillages": [
+          "下廍里"
+        ],
+        "referenceMapIds": [
+          "10007010002"
+        ],
+        "candidateVotes": {
+          "council:10007:10:007": 1,
+          "council:10007:10:003": 2,
+          "council:10007:10:004": 1,
+          "council:10007:10:008": 1,
+          "council:10007:10:006": 0,
+          "council:10007:10:005": 0,
+          "council:10007:10:001": 0,
+          "council:10007:10:002": 0
+        },
+        "candidateSource": {
+          "file": "raw/山地.csv",
+          "rows": {
+            "council:10007:10:007": 10,
+            "council:10007:10:003": 11,
+            "council:10007:10:004": 12,
+            "council:10007:10:008": 13,
+            "council:10007:10:006": 14,
+            "council:10007:10:005": 15,
+            "council:10007:10:001": 16,
+            "council:10007:10:002": 17
+          }
+        },
+        "mappedStationNumbers": [
+          "0129",
+          "0131",
+          "0132"
+        ],
+        "mappedPrecinctStatistics": {
+          "registered_voters": 13,
+          "ballots_cast": 6,
+          "valid_votes": 5,
+          "invalid_votes": 1
+        },
+        "mappingStatus": "mapped_statistics_reconciled",
+        "sourceValidVotes": 5,
+        "fullyMappedStatistics": {
+          "registered_voters": 13,
+          "ballots_cast": 6,
+          "valid_votes": 5,
+          "invalid_votes": 1
+        }
+      },
+      "parentControl": {
+        "officialWorkbookPrintedTown": "彰化市",
+        "officialVotes": {
+          "council:10007:10:007": 15,
+          "council:10007:10:003": 107,
+          "council:10007:10:004": 17,
+          "council:10007:10:008": 53,
+          "council:10007:10:006": 1,
+          "council:10007:10:005": 63,
+          "council:10007:10:001": 32,
+          "council:10007:10:002": 34
+        },
+        "officialStatistics": {
+          "valid_votes": 322,
+          "invalid_votes": 8,
+          "ballots_cast": 330,
+          "registered_voters": 546
+        },
+        "oldUnassignedRemainder": {
+          "candidateVotes": {
+            "council:10007:10:007": 1,
+            "council:10007:10:003": 4,
+            "council:10007:10:004": 2,
+            "council:10007:10:008": 3,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 2
+          },
+          "statistics": {
+            "valid_votes": 13,
+            "invalid_votes": 1,
+            "ballots_cast": 14,
+            "registered_voters": 31
+          }
+        },
+        "newUnassignedRemainder": {
+          "candidateVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 2,
+            "council:10007:10:004": 1,
+            "council:10007:10:008": 2,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 2
+          },
+          "statistics": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 18
+          }
+        }
+      }
+    }
+  },
+  "markers": {
+    "plains": {
+      "file": "assets/village-elections/2026-council-plains/10007.json",
+      "old": "b84554d598d2c3da3d46e34a5865a1a1c031360168f8b0e9a914baabddcdbd23",
+      "current": "c16942c010d58fc20bd93b40aabfca6070f2f7dde5a3c21a282f7804dae8cba0",
+      "oldRaw": "00ff3f4d4ae117f2cd8626b855188b817484f9e1ea5a76987bef56bfb8c73fd7",
+      "oldBlob": "ce03fbed2582b0bf92d4fdd60d2814f0468a2ff2",
+      "newRaw": "a8345f8945fc2b766983c4a42b045bc75498ee2f5cb7fa2631b6d6dbfbd03227",
+      "newBlob": "5af5e5079f40322a7b805dc39f4a5c713816b3c8",
+      "suffix": "\n",
+      "id": "2026-11-28:council:10007:09:彰化市:下廍里",
+      "oldMap": 408,
+      "oldGroup": 31,
+      "oldCount": 439,
+      "oldProvenanceCount": 4
+    },
+    "mountain": {
+      "file": "assets/village-elections/2026-council-mountain/10007.json",
+      "old": "dc5062893bc96f052ab44a6f0916a951c0788973382c588f55d2a039becd64a9",
+      "current": "f57184f6ab8967c8e721803cfe2d326852d32f2f7cab522307eac8c15fa99826",
+      "oldRaw": "fd96cc42faedc9a26b4576cc420dfded463a17413b4cb02a7bcd951c9f24a973",
+      "oldBlob": "f80d5f7025246bbe96c0ce959a29521614586529",
+      "newRaw": "521d0f390f363f177a9778e31a24cb4548a5298877319ca01775dc494910e982",
+      "newBlob": "33ebe738d1e10010466ca49f45c3d43016a431a8",
+      "suffix": "\n",
+      "id": "2026-11-28:council:10007:10:彰化市:下廍里",
+      "oldMap": 425,
+      "oldGroup": 35,
+      "oldCount": 460,
+      "oldProvenanceCount": 4
+    }
+  },
+  "actualNative": {
+    "plainsStrictBeforeAfter": [
+      408,
+      409
+    ],
+    "mountainStrictBeforeAfter": [
+      425,
+      426
+    ],
+    "plainsOldWholeUnchanged": 31,
+    "mountainOldWholeUnchanged": 35,
+    "oldLocationOnlyUnchanged": 0,
+    "oldAllMapObjectsAndCombinedDeepEqual": true,
+    "oldGeometryPlanDeepEqual": true,
+    "actualOldResolverCodeInverseWorks": true,
+    "wrappedUnwrappedExactOldRaw": true,
+    "candidateRawOrGeometryTamperFailsClosed": true,
+    "validateBothShards": 0
+  },
+  "expectedNewFormal": {
+    "units": 2,
+    "candidateVoteCells": 10,
+    "fourStatFields": 8,
+    "officialVillageCodes": 2,
+    "referenceMaps": 2,
+    "legalBoundaries": 0
+  },
+  "remainingParentTasksPreserved": true,
+  "noSharedRef": true,
+  "verifiedAtUTC": "2027-01-02T12:11:05.334072+00:00"
+}

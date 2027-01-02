@@ -21,10 +21,10 @@ function assertHsinchuManifestDelta(m,oldTotals){
  const add=(s,prior,rows,verifiedChecks,expected)=>{
   A.deepEqual([rows.length,rows.reduce((n,u)=>n+u.votes.length,0),verifiedChecks],expected);
   A.equal(s.units.length-prior.units.length,expected[0]);A.equal(s.units.reduce((n,u)=>n+u.votes.length,0)-prior.units.reduce((n,u)=>n+u.votes.length,0),expected[1]);
-  A.equal(R.reconcile(s).checks-R.reconcile(prior).checks,expected[2]);A.equal(county(s.countyCode).units,s.units.length);
+  A.equal(R.reconcile(s).checks-R.reconcile(prior).checks,expected[2]);A.equal(county(s.countyCode).units,s.units.length+(s.countyCode==='10007'?sixteen.rows.length:0));
   for(let i=0;i<3;i++)delta[i]+=expected[i];
  };
- const ch=shard('10007');
+ const chLive=shard('10007'),sixteen=require('../../scripts/council-reporting-changhua-20270102-sixteen.cjs').check(read,chLive,read('assets/history-2026.json')),ch=sixteen.base;
  if(ch.acceptance?.fifteenWholeGroupEvidence){
   const q=require('../../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,ch,read('assets/history-2026.json'));
   add(ch,q.base,q.rows,q.checks,plain?[5,10,180]:[10,80,636]);
@@ -42,6 +42,9 @@ function assertHsinchuManifestDelta(m,oldTotals){
   }
  }
  A.deepEqual(delta,plain?[5,10,180]:[77,150,1034]);
+ A.deepEqual([sixteen.rows.length,sixteen.rows.reduce((n,u)=>n+u.votes.length,0)],plain?[9,18]:[7,56]);
+ A.equal(R.reconcile(chLive).checks-R.reconcile(ch).checks,sixteen.checks);A.equal(county('10007').units,chLive.units.length);
+ delta[0]+=sixteen.rows.length;delta[1]+=sixteen.rows.reduce((n,u)=>n+u.votes.length,0);
  A.deepEqual([m.unitCount,m.candidateVoteCells,m.parentChecks],oldTotals.map((n,i)=>n+[added.length,cells,checks][i]+delta[i]));
 }
 module.exports={assertHsinchuManifestDelta};

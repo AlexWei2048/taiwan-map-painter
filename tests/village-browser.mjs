@@ -958,7 +958,7 @@ test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{ti
 
 async function assertOriginalPartialAndNewReferences(p,county,ballot,oldCounts,newCounts){
  const C=require('../history-village-core.js'),H=require('../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs'),fs=require('node:fs');
- const read=f=>JSON.parse(fs.readFileSync(f)),path='assets/village-elections/2026-council-'+ballot+'/'+county+'.json',raw=read(path),old=county==='10010'?C.chiayi2026SixtyFourPrior(C.chiayi2026OfficialCodesPrior(raw)||raw):H.check(read,raw,read('assets/history-2026.json')).base;
+ const read=f=>JSON.parse(fs.readFileSync(f)),path='assets/village-elections/2026-council-'+ballot+'/'+county+'.json',raw=read(path),pre16=county==='10007'?C.changhua2026XiabuPrior(C.changhua2026EightPrior(C.changhua2026SixWholePrior(raw))):raw,old=county==='10010'?C.chiayi2026SixtyFourPrior(C.chiayi2026OfficialCodesPrior(raw)||raw):H.check(read,pre16,read('assets/history-2026.json')).base;
  assert.ok(old,'exact original raw inverse');
  const g=read(county==='10010'?'assets/map-villages-current-2.json':'assets/village-history/2026-11-26-council-canonical/'+county+'.json').filter(f=>f.county===raw.county);
  const priorSingles=C.shardReferenceMatches(old,g),priorGroups=C.shardCombinedReferences(old,g),currentSingles=C.shardReferenceMatches(raw,g),currentGroups=C.shardCombinedReferences(raw,g);
@@ -966,6 +966,13 @@ async function assertOriginalPartialAndNewReferences(p,county,ballot,oldCounts,n
  assert.deepEqual(counts(old.units,priorSingles,priorGroups),oldCounts);assert.deepEqual(counts(raw.units,currentSingles,currentGroups),newCounts);
  for(const [id,f] of priorSingles)assert.deepEqual(currentSingles.get(id),f);
  for(const [id,f] of priorGroups)assert.deepEqual(currentGroups.get(id),f);
+ if(county==='10007'){
+  assert.ok(pre16&&C.changhua2026OfficialCodesPrior(pre16),'exact sixteen-scope inverse before old #783 proof');
+  const prior16Singles=C.shardReferenceMatches(pre16,g),prior16Groups=C.shardCombinedReferences(pre16,g);
+  assert.deepEqual(counts(pre16.units,prior16Singles,prior16Groups),ballot==='plains'?[439,408,31,1088]:[460,425,35,1382]);
+  for(const [id,f] of prior16Singles)assert.deepEqual(currentSingles.get(id),f);
+  for(const [id,f] of prior16Groups)assert.deepEqual(currentGroups.get(id),f);
+ }
  await p.waitForFunction(n=>document.querySelectorAll('#villageMap path[data-unit]').length===n,newCounts[1]+newCounts[2]);
  const observed=await p.evaluate(()=>{const d=HistoryVillages.getData();return {raw:d.shards[0],single:[...d.matches],combined:[...d.combined],pathIds:[...document.querySelectorAll('#villageMap path[data-unit]')].map(x=>x.dataset.unit)}});
  assert.deepEqual(observed.raw,raw);assert.deepEqual(new Map(observed.single),currentSingles);assert.deepEqual(new Map(observed.combined),currentGroups);
@@ -1100,11 +1107,11 @@ test('Changhua verified plains and mountain villages appear on the reference map
    assert.deepEqual(actual.ids,expected);
    assert.deepEqual(actual.optionLabels.slice().sort(),actual.expectedLabels,'one selector option for every actual original town');
  };
- for(const [ballot,count,valid,singles,whole,old] of [['plains',439,1088,408,31,[434,408,26,1055]],['mountain',460,1382,425,35,[450,425,25,1290]]]){
+ for(const [ballot,count,valid,singles,whole,old] of [['plains',448,1138,411,37,[434,408,26,1055]],['mountain',467,1400,430,37,[450,425,25,1290]]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor({state:'attached'});
-   assert.match(await note.textContent(),new RegExp((ballot==='plains'?'平地408个单村里及31组合报':'山地425个单村里及35组合报')+'.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界.*合报整组显示，不拆票'));
+   assert.match(await note.textContent(),new RegExp((ballot==='plains'?'平地411个单村里及37组合报':'山地430个单村里及37组合报')+'.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界.*合报整组显示，不拆票'));
    if(ballot==='mountain'){
     await assertLugang('mountain',25);
     const group=p.locator('#villageMap path[data-unit*="順興里、埔崙里"][data-combined-members="2"]');
@@ -1134,6 +1141,72 @@ test('Changhua verified plains and mountain villages appear on the reference map
  // Both historical route keys are valid aliases to the same official town scope.
  for(const alias of ['source:2026-council:10007:鹿港鎮','source:2026-mayor:10007:鹿港鎮']){
   const q=await page(t,route('council',2026,'彰化县','all')+'&villageTown='+encodeURIComponent(alias));await assertAllLugang(q);
+ }
+});
+
+
+test('Changhua sixteen newly verified original scopes use exact source links, unsplit maps and eight official display-only parent aliases',{timeout:180000},async t=>{
+ const C=require('../history-village-core.js'),fs=require('node:fs'),read=f=>JSON.parse(fs.readFileSync(f)),files=['20270102-changhua-xiabu-two-ballots','20270102-changhua-871-eight-original-scopes','20270102-changhua-783-six-whole-original-scopes'].map(x=>read('reports/research-handoffs/'+x+'/proof.json')),code='10007010',zip='https://vote.cec.gov.tw/home/assets/all.zip';
+ const data={};
+ for(const b of ['plains','mountain']){
+  const raw=read('assets/village-elections/2026-council-'+b+'/10007.json'),prior=C.changhua2026XiabuPrior(C.changhua2026EightPrior(C.changhua2026SixWholePrior(raw))),newRows=[files[0].shards[b].unit,...files[1].scope[b].rows.map(r=>r.unit),...files[2].scope[b].rows.map(r=>r.unit)];
+  assert.deepEqual(raw.units.slice(0,prior.units.length),prior.units);assert.deepEqual(raw.units.slice(prior.units.length),newRows);
+  assert.equal(newRows.length,b==='plains'?9:7);
+  const members=Object.fromEntries([...files[1].scope[b].rows,...files[2].scope[b].rows].filter(r=>r.unit.unitType==='combined').map(r=>[r.unit.id,r.geometryMembers.map(m=>m.id)]));
+  data[b]={raw,newRows,members};
+ }
+ const p=await page(t,route('council',2026,'彰化县','plains'));
+ for(const [b,n,singles,groups,valid,aliases] of [['plains',448,411,37,1138,5],['mountain',467,430,37,1400,3]]){
+  const {raw,newRows,members}=data[b],ids=newRows.map(u=>u.id);
+  if(b==='mountain')await p.selectOption('#villageBallot',b);
+  await p.waitForFunction(({b,n})=>HistoryVillages.getData()?.d?.ballot===b&&document.querySelectorAll('#villageMap path[data-unit]').length===n,{b,n});
+  const observed=await p.evaluate(({ids})=>{const d=HistoryVillages.getData(),set=new Set(ids);return {raw:d.shards[0],fresh:d.units.filter(u=>set.has(u.id)),counts:[d.units.length,d.matches.size,d.combined.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)],paths:[...document.querySelectorAll('#villageMap path[data-unit]')].filter(e=>set.has(e.dataset.unit)).map(e=>({id:e.dataset.unit,label:e.getAttribute('aria-label'),fill:e.getAttribute('fill'),locationOnly:e.dataset.locationOnly==='true',members:e.dataset.combinedMembers??null})),whole:[...d.combined].filter(([id])=>set.has(id)),singleFeatureIds:[...d.matches.values()].map(f=>f.id)}},{ids});
+  assert.deepEqual(observed.raw,raw);assert.deepEqual(observed.counts,[n,singles,groups,valid]);assert.equal(observed.fresh.length,newRows.length);assert.equal(observed.paths.length,newRows.length);
+  const mapped=new Map(observed.fresh.map(u=>[u.id,u])),paths=new Map(observed.paths.map(x=>[x.id,x])),whole=new Map(observed.whole);
+  assert.equal(newRows.filter(u=>u.townOfficial==='彰化市').length,aliases);
+  for(const u of newRows){
+   const v=mapped.get(u.id),e=paths.get(u.id);assert.ok(v&&e);assert.deepEqual(v,u.townOfficial==='彰化市'?{...u,townCode:code}:u);assert.equal(u.townCode,'source:2026-council:10007:'+u.townOfficial,'raw code must stay internal source key');
+   assert.notEqual(e.locationOnly,true);assert.ok(e.fill&&e.fill!=='none');assert.ok(e.label?.includes(u.name),'actual map accessible label preserves complete original display name');
+   if(u.unitType==='combined'){
+    assert.equal(u.sourceCode,null);assert.equal(e.members,'2');assert.deepEqual(whole.get(u.id)?.memberIds,members[u.id]);assert.equal(whole.get(u.id)?.wholeGroupOnly,true);
+    assert.ok(members[u.id].every(id=>!observed.singleFeatureIds.includes(id)),'whole members never separately coloured as candidate totals');
+   }else{assert.equal(e.members,null);assert.ok(u.sourceCode&&u.sourceCodeEvidence);}
+  }
+  const townIds=raw.units.filter(u=>u.townOfficial==='彰化市').map(u=>u.id).sort();
+  assert.equal(townIds.length,b==='plains'?59:64);
+  await p.selectOption('#villageTownFilter',code);
+  await p.waitForFunction(({code,townIds})=>document.querySelector('#villageTownFilter').value===code&&JSON.stringify([...document.querySelectorAll('#villageMap path[data-unit]')].map(x=>x.dataset.unit).sort())===JSON.stringify(townIds),{code,townIds});
+  assert.deepEqual(await p.locator('#villageTownFilter option').evaluateAll(o=>o.filter(x=>x.textContent==='彰化市').map(x=>x.value)),[code],'no duplicated official/synthetic town choices');
+  const samples=b==='plains'?['下廍里','寶廍里、古夷里']:['下廍里','寶廍里','和平里、三信里'];
+  for(const name of samples){
+   const u=newRows.find(x=>x.nameOfficial===name);assert.ok(u);const viewCode=u.townOfficial==='彰化市'?code:u.townCode;
+   if(await p.locator('#villageTownFilter').evaluate(e=>e.value)!==viewCode)await p.selectOption('#villageTownFilter',viewCode);
+   const shape=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+   assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+   const msg=await p.locator('#historyDialogMessage').innerText();assert.match(msg,/参考|边界/);assert.equal(await p.locator('#historyDialogMessage a[href="'+zip+'"]').count(),1,'popup keeps original CEC ZIP source link');
+   if(u.unitType==='combined')assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计|不拆票/);
+   const votes=await p.locator('#historyDialogRows tr').evaluateAll(rs=>rs.map(r=>[Number(r.cells[0].textContent.trim()),Number(r.cells[5].textContent.replace(/,/g,'').trim())]).sort((a,b)=>a[0]-b[0]));
+   assert.deepEqual(votes,u.votes.map(([id,v])=>[Number(raw.candidates.find(c=>c.id===id).number),v]).sort((a,b)=>a[0]-b[0]));
+   await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});
+   const detail=p.locator('#villageDetail');assert.ok((await detail.locator('h3').innerText()).includes(u.name));
+   assert.deepEqual(await detail.locator('table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
+   const link=detail.locator('a[href="'+zip+'"]');await link.waitFor();assert.match(await link.innerText(),/中选会原表（ZIP）/);
+   if(u.unitType==='village'){const codeLink=detail.locator('a[href="'+u.sourceCodeEvidence.proofFile+'"]');await codeLink.waitFor();assert.match(await detail.innerText(),new RegExp(u.sourceCode));}
+   else{assert.equal(await detail.getByText('官方编码核验证据', {exact:false}).count(),0);assert.match(await detail.innerText(),/合并统计|整组显示|不拆票/);}
+  }
+  await p.selectOption('#villageTownFilter','');
+  await p.waitForFunction(n=>document.querySelectorAll('#villageMap path[data-unit]').length===n,n);
+ }
+ const assertAllCity=async pg=>{
+  await pg.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
+  const expected=await pg.evaluate(()=>Object.fromEntries(HistoryVillages.getData().panels.map(({ballot,data})=>[ballot,data.shards[0].units.filter(u=>u.townOfficial==='彰化市').map(u=>u.id).sort()])));
+  assert.deepEqual(Object.fromEntries(Object.entries(expected).map(([b,ids])=>[b,ids.length])),{regional:73,plains:59,mountain:64});
+  await pg.waitForFunction(({code,expected})=>document.querySelector('#villageTownFilter')?.value===code&&Object.entries(expected).every(([b,ids])=>JSON.stringify([...document.querySelectorAll('[data-village-ballot-map="'+b+'"] path[data-unit]')].map(e=>e.dataset.unit).sort())===JSON.stringify(ids)),{code,expected});
+  assert.deepEqual(await pg.locator('#villageTownFilter option').evaluateAll(o=>o.filter(x=>x.textContent==='彰化市').map(x=>x.value)),[code]);
+ };
+ await p.selectOption('#villageTownFilter',code);await p.selectOption('#villageBallot','all');await assertAllCity(p);
+ for(const alias of ['source:2026-council:10007:彰化市','source:2026-mayor:10007:彰化市']){
+  const q=await page(t,route('council',2026,'彰化县','all')+'&villageTown='+encodeURIComponent(alias));await assertAllCity(q);
  }
 });
 
@@ -1982,5 +2055,34 @@ test('Yunlin 2026 Indigenous official village codes retain source-specific parti
   const votes=await p.locator('#historyDialogRows tr').evaluateAll(rs=>rs.map(r=>[Number(r.cells[0].textContent.trim()),Number(r.cells[5].textContent.replace(/,/g,'').trim())]).sort((a,b)=>a[0]-b[0]));assert.deepEqual(votes,u.votes.map(([id,v])=>[Number(s.candidates.find(c=>c.id===id).number),v]).sort((a,b)=>a[0]-b[0]));await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});assert.deepEqual(await p.locator('#villageDetail table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
   const hold=s.units.find(x=>q.held.some(y=>y.id===x.id)&&x.unitType==='village'&&m.has(x.id));assert.equal(hold.sourceCode,null);
   await p.selectOption('#villageTownFilter',hold.townCode);const hs=p.locator('#villageMap path[data-unit="'+hold.id+'"][tabindex="0"]');await hs.waitFor();await hs.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.equal(await p.locator('#historyDialogMessage a[href="'+proof+'"]').count(),0);await p.locator('#closeHistoryResult').click();await p.close();
+ }
+});
+
+
+test('Taitung 2005 Indigenous same-day city references 84 original villages, no unknown votes or boundaries filled',{timeout:120000},async t=>{
+ const C=require('../history-village-core.js'),G=require('../assets/village-geography.json'),proof='reports/research-handoffs/20270102-2005-taitung-city-indigenous84/proof.json',P=JSON.parse(await readFile(proof,'utf8'));
+ for(const [b,n,oldN,loc] of [['plains',46,90,6],['mountain',38,80,7]]){
+  const q=P.ballots[b],s=JSON.parse(await readFile(q.sourceFile,'utf8')),old=require('./helpers/taitung2005-dual-reference-proof.cjs').projectTt2005(s,C),plan=C.shardGeometrySelection(G,s),f=plan.files.flatMap(x=>require('../'+x)),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f),l=C.displayLocations(s,plan,f,m,g,G);assert.deepEqual([m.size,l.size],[oldN+n+6,loc-6]);assert.equal(C.shardReferenceMatches(old,f).size,oldN);
+  const p=await page(t,route('council',2006,'台东县',b));await p.waitForFunction(([b,count,loc])=>HistoryVillages.getData()?.shards?.[0]?.year===2005&&HistoryVillages.getData()?.shards?.[0]?.ballot===b&&HistoryVillages.getData()?.matches.size===count&&HistoryVillages.getData()?.displayOnly.size===loc&&document.querySelectorAll('#villageMap path[data-unit]:not([data-location-only=true])').length===count,[b,oldN+n+6,loc-6]);
+  const actual=await p.evaluate(()=>[...document.querySelectorAll('#villageMap path[data-unit]:not([data-location-only=true])')].map(x=>x.dataset.unit).sort());assert.deepEqual(actual,[...m.keys()].sort());
+  assert.deepEqual(await p.evaluate(rows=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10014');return [g?.exactElectionDayBoundary,rows.map(([id,c])=>[id,d.matches.get(id)?.id,d.matches.get(id)?.exactElectionDayBoundary])]},Object.entries(q.unitCodes)),[false,Object.entries(q.unitCodes).map(([id,c])=>[id,c,false])]);
+  const u=s.units.find(x=>Object.hasOwn(q.unitCodes,x.id)&&x.statistics.valid_votes>0);await p.selectOption('#villageTownFilter',u.townCode);const shape=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));assert.deepEqual(await p.locator('#historyDialogRows tr').evaluateAll(rs=>rs.map(r=>[Number(r.cells[0].textContent.trim()),Number(r.cells[5].textContent.replace(/,/g,'').trim())]).sort((a,b)=>a[0]-b[0])),u.votes.map(([id,v])=>[Number(s.candidates.find(c=>c.id===id).number),v]).sort((a,b)=>a[0]-b[0]));const src=s.provenance.find(x=>x.id==='nccu-votes').url;assert.equal(await p.locator('#historyDialogMessage a[href="'+src+'"]').count(),1);await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});assert.deepEqual(await p.locator('#villageDetail table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
+  for(const h of P.ballotEvidence[b].hold){assert.equal(await p.locator('#villageMap path[data-unit="'+h.id+'"]').count(),0);}await p.close();
+ }
+});
+
+test('Taitung 2005 Guanshan five independent ballot scopes promote six exact old outlines with original sources and retain held alias',{timeout:180000},async t=>{
+ const C=require('../history-village-core.js'),G=require('../assets/village-geography.json'),P=JSON.parse(await readFile('reports/research-handoffs/20270102-2005-taitung-guanshan-stable30/proof.json','utf8'));
+ for(const [key,q]of Object.entries(P.ballots)){
+  const s=JSON.parse(await readFile(q.sourceFile,'utf8')),prior=require('./helpers/taitung2005-dual-reference-proof.cjs').projectTt2005(s,C),p0=C.shardGeometrySelection(G,prior),f=p0.files.flatMap(x=>require('../'+x)),m=C.shardReferenceMatches(s,f),g=C.shardCombinedReferences(s,f),l=C.displayLocations(s,p0,f,m,g,G),oldM=C.shardReferenceMatches(prior,f),oldL=C.displayLocations(prior,p0,f,oldM,C.shardCombinedReferences(prior,f),G);
+  assert.equal(m.size,oldM.size+6+(s.taitungCity2005IndigenousStable84Reference?Object.keys(s.taitungCity2005IndigenousStable84Reference.unitCodes).length:0));assert.equal(l.size,oldL.size-6);
+  const y=s.office==='mayor'||s.office==='council'?2006:2005,p=await page(t,route(s.office,y,'台东县',s.ballot));await p.waitForFunction(({office,ballot,n,loc})=>HistoryVillages.getData()?.shards?.[0]?.year===2005&&HistoryVillages.getData()?.shards?.[0]?.office===office&&HistoryVillages.getData()?.shards?.[0]?.ballot===ballot&&HistoryVillages.getData()?.matches.size===n&&HistoryVillages.getData()?.displayOnly.size===loc,{office:s.office,ballot:s.ballot,n:m.size,loc:l.size});
+  assert.deepEqual(await p.evaluate(()=>[...document.querySelectorAll('#villageMap path[data-unit]:not([data-location-only=true])')].map(n=>n.dataset.unit).sort()),[...m.keys()].sort());
+  const rows=q.rows.map(r=>[r.id,r.mapId,r.votes,r.statistics]);assert.deepEqual(await p.evaluate(rows=>{const d=HistoryVillages.getData(),a=d.shards[0];return rows.map(([id])=>{const u=a.units.find(v=>v.id===id),f=d.matches.get(id);return [id,f?.id,u?.votes,u?.statistics,f?.exactElectionDayBoundary,d.displayOnly.has(id)]});},rows),rows.map(r=>[...r,false,false]));
+  const u=s.units.find(v=>v.id===q.rows[0].id);await p.selectOption('#villageTownFilter',u.townCode);const shape=p.locator('#villageMap path[data-unit="'+u.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+  const src=s.provenance.find(z=>['mayor','township'].includes(s.office)?z.url?.includes('/tickets/')&&z.url.includes('/L/'):s.office==='national-assembly'?z.id==='direct-votes':z.id==='nccu-votes');assert.ok(src?.url);assert.equal(await p.locator('#historyDialogMessage a[href="'+src.url+'"]').count(),1);
+  await p.locator('#closeHistoryResult').click();await p.locator('#historyResultDialog[open]').waitFor({state:'hidden'});assert.deepEqual(await p.locator('#villageDetail table').nth(1).locator('tbody tr td').evaluateAll(cs=>cs.map(c=>Number(c.textContent.replace(/,/g,'').trim()))),['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>u.statistics[k]));
+  const held=s.units.find(v=>v.townOfficial==='關山鎮'&&v.nameOfficial==='里壟里');assert.ok(held);assert.equal(await p.locator('#villageMap path[data-unit="'+held.id+'"]').count(),0);
+  assert.ok(await p.evaluate(file=>performance.getEntriesByType('resource').some(e=>e.name.includes(file+'?v=')&&e.name.endsWith('-20270102-taitung-guanshan-stable30-v1')),q.sourceFile));await p.close();
  }
 });

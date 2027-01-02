@@ -5,7 +5,7 @@ const proofPath='reports/research-handoffs/20261224-2005-indigenous-same-day-map
 test('2005 indigenous same-day roster adds only 111 audited historical references',()=>{
  let added=0,newDisplay=0,upgraded=0,voteCells=0;
  for(const r of Object.values(proof.files)){
-  const s=read(r.path),original=structuredClone(s);delete original.council2005IndRosterReference;
+  const s=require('./helpers/taitung2005-dual-reference-proof.cjs').projectTt2005(read(r.path),C),original=structuredClone(s);delete original.council2005IndRosterReference;
   assert.equal(hash(JSON.stringify(original)+'\n'),r.sourceSha256);
   assert.equal(hash(fs.readFileSync(path.join(__dirname,'..',r.geometryPath))),r.geometrySha256);
   assert.equal(s.council2005IndRosterReference.proofSHA256,hash(fs.readFileSync(path.join(__dirname,'..',proofPath))));

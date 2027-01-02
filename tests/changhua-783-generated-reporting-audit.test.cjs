@@ -12,8 +12,14 @@ for(const [b,n,s,linked,single,whole] of [['plains',489,1956,439,408,31],['mount
  A.ok(x.reportingArchiveOnlyRows>0);
  A.equal(x.status.boundary,'unknown');
  A.equal(x.file,'assets/village-elections/2026-council-'+b+'/10007.json');
- A.deepEqual([x.reportingArchiveRowsIncludedInFormal,x.reportingArchiveOnlyRows,x.reportingArchiveStatisticsAlreadyPublished],[linked,n-linked,linked*4]);
- A.deepEqual([x.units,x.matched,x.combinedReferences,x.exactBoundaries],[linked,single,whole,0]);
+ const read=f=>JSON.parse(require('node:fs').readFileSync(f)),live=read(x.file),newer=require('../scripts/council-reporting-changhua-20270102-sixteen.cjs').check(read,live,read('assets/history-2026.json'));
+ const add=b==='plains'?[9,2,7,3,6]:[7,5,2,5,2];
+ A.deepEqual([newer.rows.length,newer.archiveRows,newer.freshRows],add.slice(0,3));
+ A.equal(newer.base.units.length,linked);
+ A.deepEqual([x.newFormalOriginalRows,x.newlyPromotedOriginalArchiveRows,x.newIndependentOriginalRows],add.slice(0,3));
+ A.deepEqual([x.reportingArchiveRowsIncludedInFormal-newer.archiveRows,x.reportingArchiveOnlyRows+newer.archiveRows,x.reportingArchiveStatisticsAlreadyPublished-newer.archiveRows*4],[linked,n-linked,linked*4]);
+ A.deepEqual([x.units-newer.rows.length,x.matched-add[3],x.combinedReferences-add[4],x.exactBoundaries],[linked,single,whole,0]);
+ A.deepEqual([x.units,x.matched,x.combinedReferences,x.exactBoundaries],b==='plains'?[448,411,37,0]:[467,430,37,0]);
  A.equal(r.summary.errors,0);
 });
 test('Fen Yuan 0247 discrepancy cannot migrate into the annex',()=>{

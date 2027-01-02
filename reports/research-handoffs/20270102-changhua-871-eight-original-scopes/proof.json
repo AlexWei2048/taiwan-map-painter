@@ -1,0 +1,2934 @@
+{
+  "schemaVersion": 1,
+  "baseCandidate": "fc9485be1b77b1625c6991903492dc975f5dd0cf",
+  "priorPublishedMain": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
+  "scope": {
+    "plains": {
+      "rows": [
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:埔鹽鄉:廍子村",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔盐乡",
+            "townOfficial": "埔鹽鄉",
+            "townCode": "source:2026-council:10007:埔鹽鄉",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "廍子村",
+            "nameOfficial": "廍子村",
+            "sourceCode": "10007140003",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "140",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 8,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                2
+              ],
+              [
+                "council:10007:09:002",
+                1
+              ]
+            ],
+            "stationIds": [
+              "0719"
+            ],
+            "sourceRows": [
+              776
+            ],
+            "stationEvidence": [
+              {
+                "id": "0719",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  776
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "14埔鹽鄉投開票所",
+                    "row": 9,
+                    "village": "廍子村",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "子村"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "埔鹽鄉",
+            "unit": "village",
+            "rawVillageLabel": "廍子村",
+            "memberVillages": [
+              "廍子村"
+            ],
+            "referenceMapIds": [
+              "10007140003"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 1,
+              "council:10007:09:001": 2
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 590,
+                "council:10007:09:001": 591
+              }
+            },
+            "mappedStationNumbers": [
+              "0719"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 8,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 3,
+            "fullyMappedStatistics": {
+              "registered_voters": 8,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0719",
+              "townOfficial": "埔鹽鄉",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "子村",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 776,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 8
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007140003",
+              "name": "廍子村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "廍子村",
+              "sha": "481901f4d04a27815281e29b26eddfb8cc334e91b6666dcefde583b4604d98ea"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:埔鹽鄉:瓦磘村",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔盐乡",
+            "townOfficial": "埔鹽鄉",
+            "townCode": "source:2026-council:10007:埔鹽鄉",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦磘村",
+            "sourceCode": "10007140010",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "140",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 10,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                5
+              ],
+              [
+                "council:10007:09:002",
+                1
+              ]
+            ],
+            "stationIds": [
+              "0727"
+            ],
+            "sourceRows": [
+              785
+            ],
+            "stationEvidence": [
+              {
+                "id": "0727",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  785
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "14埔鹽鄉投開票所",
+                    "row": 22,
+                    "village": "瓦磘村",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "瓦村"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "埔鹽鄉",
+            "unit": "village",
+            "rawVillageLabel": "瓦磘村",
+            "memberVillages": [
+              "瓦磘村"
+            ],
+            "referenceMapIds": [
+              "10007140010"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 1,
+              "council:10007:09:001": 5
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 598,
+                "council:10007:09:001": 599
+              }
+            },
+            "mappedStationNumbers": [
+              "0727"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 10,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 6,
+            "fullyMappedStatistics": {
+              "registered_voters": 10,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0727",
+              "townOfficial": "埔鹽鄉",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "瓦村",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 785,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 6,
+                "invalid_votes": 0,
+                "ballots_cast": 6,
+                "registered_voters": 10
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  5,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007140010",
+              "name": "瓦[磘]村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "瓦磘村",
+              "sha": "545b477c1745377142279cb3b0266199e606a2ff0b5a199b550129bfa3cd2699"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:彰化市:寶廍里、古夷里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "宝廍里、古夷里",
+            "nameOfficial": "寶廍里、古夷里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "010",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 11,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                3
+              ],
+              [
+                "council:10007:09:002",
+                3
+              ]
+            ],
+            "stationIds": [
+              "0139",
+              "0140"
+            ],
+            "sourceRows": [
+              153,
+              154,
+              155
+            ],
+            "stationEvidence": [
+              {
+                "id": "0139",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  153,
+                  154
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 195,
+                    "village": "古夷里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 196,
+                    "village": "寶廍里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0140",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  155
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 197,
+                    "village": "古夷里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "寶里",
+              "古夷里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "彰化市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "寶廍里、古夷里",
+            "memberVillages": [
+              "寶廍里",
+              "古夷里"
+            ],
+            "referenceMapIds": [
+              "10007010059",
+              "10007010063"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 3,
+              "council:10007:09:001": 3
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 128,
+                "council:10007:09:001": 129
+              }
+            },
+            "mappedStationNumbers": [
+              "0139",
+              "0140"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 11,
+              "ballots_cast": 6,
+              "valid_votes": 6,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 6,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0139",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "寶里、古夷里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 153,
+              "continuationRows": [
+                154
+              ],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 4
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0140",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "古夷里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 155,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 7
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  2,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0138",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "寶里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 152,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007010059",
+              "name": "宝廍里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "寶廍里",
+              "sha": "4f530fbfbb3df73c0971b46eb4f69f4d0adb639aeb8a95415503460e4b3f4a86"
+            },
+            {
+              "id": "10007010063",
+              "name": "古夷里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "古夷里",
+              "sha": "f9bbe4ade359b0d93de71f51fe66391945ae49273504a772f144558a3a625d92"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:彰化市:東芳里、磚磘里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "东芳里、砖磘里",
+            "nameOfficial": "東芳里、磚磘里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "010",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 27,
+              "ballots_cast": 15,
+              "valid_votes": 14,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                6
+              ],
+              [
+                "council:10007:09:002",
+                8
+              ]
+            ],
+            "stationIds": [
+              "0093",
+              "0094",
+              "0095"
+            ],
+            "sourceRows": [
+              101,
+              102,
+              103,
+              104
+            ],
+            "stationEvidence": [
+              {
+                "id": "0093",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  103
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 129,
+                    "village": "東芳里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0094",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  101,
+                  102
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 131,
+                    "village": "東芳里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 132,
+                    "village": "磚磘里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0095",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  104
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 134,
+                    "village": "東芳里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "東芳里",
+              "磚里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "彰化市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "東芳里、磚磘里",
+            "memberVillages": [
+              "東芳里",
+              "磚磘里"
+            ],
+            "referenceMapIds": [
+              "10007010026",
+              "10007010030"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 8,
+              "council:10007:09:001": 6
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 118,
+                "council:10007:09:001": 119
+              }
+            },
+            "mappedStationNumbers": [
+              "0093",
+              "0094",
+              "0095"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 27,
+              "ballots_cast": 15,
+              "valid_votes": 14,
+              "invalid_votes": 1
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 14,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0093",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "東芳里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 103,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 1,
+                "ballots_cast": 4,
+                "registered_voters": 7
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  2,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0094",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "東芳里、磚里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 101,
+              "continuationRows": [
+                102
+              ],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 4
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0095",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "東芳里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 104,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 8,
+                "invalid_votes": 0,
+                "ballots_cast": 8,
+                "registered_voters": 16
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  5,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  3,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0096",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "磚里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 105,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0097",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "磚里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 106,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007010026",
+              "name": "东芳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "東芳里",
+              "sha": "088ed080cfc96ef53af02425d06140d9f7403118f5b6449b03e7bd29c11477f1"
+            },
+            {
+              "id": "10007010030",
+              "name": "砖[磘]里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "磚磘里",
+              "sha": "41d2034e95f07365c9dbc5ed6776b5667f4dc6223d0ba52e62934df3b00c0e1d"
+            }
+          ]
+        }
+      ],
+      "parents": {
+        "埔鹽鄉": {
+          "originalStatistics": {
+            "registered_voters": 57,
+            "ballots_cast": 38,
+            "valid_votes": 38,
+            "invalid_votes": 0
+          },
+          "originalCandidateVotes": {
+            "council:10007:09:002": 11,
+            "council:10007:09:001": 27
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 23,
+            "ballots_cast": 12,
+            "valid_votes": 12,
+            "invalid_votes": 0
+          },
+          "oldResidualVotes": {
+            "council:10007:09:002": 4,
+            "council:10007:09:001": 8
+          },
+          "newResidualStatistics": {
+            "registered_voters": 5,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          },
+          "newResidualVotes": {
+            "council:10007:09:002": 2,
+            "council:10007:09:001": 1
+          },
+          "sourceStationCount": 31
+        },
+        "彰化市": {
+          "originalStatistics": {
+            "registered_voters": 518,
+            "ballots_cast": 262,
+            "valid_votes": 250,
+            "invalid_votes": 12
+          },
+          "originalCandidateVotes": {
+            "council:10007:09:002": 98,
+            "council:10007:09:001": 152
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 88,
+            "ballots_cast": 43,
+            "valid_votes": 42,
+            "invalid_votes": 1
+          },
+          "oldResidualVotes": {
+            "council:10007:09:002": 16,
+            "council:10007:09:001": 26
+          },
+          "newResidualStatistics": {
+            "registered_voters": 50,
+            "ballots_cast": 22,
+            "valid_votes": 22,
+            "invalid_votes": 0
+          },
+          "newResidualVotes": {
+            "council:10007:09:002": 5,
+            "council:10007:09:001": 17
+          },
+          "sourceStationCount": 189
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-871-eight-original-scopes",
+        "file": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "彰化縣第9選舉區・原印統計與公告轄里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "countOld": {
+        "unitCount": 6065,
+        "units": 440,
+        "candidateVoteCells": 20534,
+        "parentChecks": 10069
+      },
+      "countNew": {
+        "unitCount": 6069,
+        "units": 444,
+        "candidateVoteCells": 20542,
+        "parentChecks": 10069
+      }
+    },
+    "mountain": {
+      "rows": [
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:埔鹽鄉:廍子村",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔盐乡",
+            "townOfficial": "埔鹽鄉",
+            "townCode": "source:2026-council:10007:埔鹽鄉",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "廍子村",
+            "nameOfficial": "廍子村",
+            "sourceCode": "10007140003",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "140",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                0
+              ],
+              [
+                "council:10007:10:002",
+                0
+              ],
+              [
+                "council:10007:10:003",
+                1
+              ],
+              [
+                "council:10007:10:004",
+                0
+              ],
+              [
+                "council:10007:10:005",
+                0
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                0
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0719"
+            ],
+            "sourceRows": [
+              778
+            ],
+            "stationEvidence": [
+              {
+                "id": "0719",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  778
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "14埔鹽鄉投開票所",
+                    "row": 10,
+                    "village": "廍子村",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "子村"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "埔鹽鄉",
+            "unit": "village",
+            "rawVillageLabel": "廍子村",
+            "memberVillages": [
+              "廍子村"
+            ],
+            "referenceMapIds": [
+              "10007140003"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 0,
+              "council:10007:10:003": 1,
+              "council:10007:10:004": 0,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 0,
+              "council:10007:10:001": 0,
+              "council:10007:10:002": 0
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 2354,
+                "council:10007:10:003": 2355,
+                "council:10007:10:004": 2356,
+                "council:10007:10:008": 2357,
+                "council:10007:10:006": 2358,
+                "council:10007:10:005": 2359,
+                "council:10007:10:001": 2360,
+                "council:10007:10:002": 2361
+              }
+            },
+            "mappedStationNumbers": [
+              "0719"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 1,
+            "fullyMappedStatistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0719",
+              "townOfficial": "埔鹽鄉",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "子村",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 778,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  1,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007140003",
+              "name": "廍子村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "廍子村",
+              "sha": "481901f4d04a27815281e29b26eddfb8cc334e91b6666dcefde583b4604d98ea"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:埔鹽鄉:瓦磘村",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "埔盐乡",
+            "townOfficial": "埔鹽鄉",
+            "townCode": "source:2026-council:10007:埔鹽鄉",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "瓦磘村",
+            "nameOfficial": "瓦磘村",
+            "sourceCode": "10007140010",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "140",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                1
+              ],
+              [
+                "council:10007:10:002",
+                0
+              ],
+              [
+                "council:10007:10:003",
+                0
+              ],
+              [
+                "council:10007:10:004",
+                0
+              ],
+              [
+                "council:10007:10:005",
+                0
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                0
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0727"
+            ],
+            "sourceRows": [
+              786
+            ],
+            "stationEvidence": [
+              {
+                "id": "0727",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  786
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "14埔鹽鄉投開票所",
+                    "row": 23,
+                    "village": "瓦磘村",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "瓦村"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "埔鹽鄉",
+            "unit": "village",
+            "rawVillageLabel": "瓦磘村",
+            "memberVillages": [
+              "瓦磘村"
+            ],
+            "referenceMapIds": [
+              "10007140010"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 0,
+              "council:10007:10:003": 0,
+              "council:10007:10:004": 0,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 0,
+              "council:10007:10:001": 1,
+              "council:10007:10:002": 0
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 2402,
+                "council:10007:10:003": 2403,
+                "council:10007:10:004": 2404,
+                "council:10007:10:008": 2405,
+                "council:10007:10:006": 2406,
+                "council:10007:10:005": 2407,
+                "council:10007:10:001": 2408,
+                "council:10007:10:002": 2409
+              }
+            },
+            "mappedStationNumbers": [
+              "0727"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 1,
+            "fullyMappedStatistics": {
+              "registered_voters": 3,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0727",
+              "townOfficial": "埔鹽鄉",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "瓦村",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 786,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  1,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007140010",
+              "name": "瓦[磘]村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "瓦磘村",
+              "sha": "545b477c1745377142279cb3b0266199e606a2ff0b5a199b550129bfa3cd2699"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:彰化市:寶廍里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "宝廍里",
+            "nameOfficial": "寶廍里",
+            "sourceCode": "10007010059",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "010",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 2,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                0
+              ],
+              [
+                "council:10007:10:002",
+                0
+              ],
+              [
+                "council:10007:10:003",
+                0
+              ],
+              [
+                "council:10007:10:004",
+                0
+              ],
+              [
+                "council:10007:10:005",
+                0
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                0
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0138"
+            ],
+            "sourceRows": [
+              149
+            ],
+            "stationEvidence": [
+              {
+                "id": "0138",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  149
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 193,
+                    "village": "寶廍里",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "寶里"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "彰化市",
+            "unit": "village",
+            "rawVillageLabel": "寶廍里",
+            "memberVillages": [
+              "寶廍里"
+            ],
+            "referenceMapIds": [
+              "10007010059"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 0,
+              "council:10007:10:003": 0,
+              "council:10007:10:004": 0,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 0,
+              "council:10007:10:001": 0,
+              "council:10007:10:002": 0
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 402,
+                "council:10007:10:003": 403,
+                "council:10007:10:004": 404,
+                "council:10007:10:008": 405,
+                "council:10007:10:006": 406,
+                "council:10007:10:005": 407,
+                "council:10007:10:001": 408,
+                "council:10007:10:002": 409
+              }
+            },
+            "mappedStationNumbers": [
+              "0138"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 2,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 0,
+            "fullyMappedStatistics": {
+              "registered_voters": 2,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0138",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "寶里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 149,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007010059",
+              "name": "宝廍里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "寶廍里",
+              "sha": "4f530fbfbb3df73c0971b46eb4f69f4d0adb639aeb8a95415503460e4b3f4a86"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:彰化市:磚磘里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "砖磘里",
+            "nameOfficial": "磚磘里",
+            "sourceCode": "10007010030",
+            "sourceCodeStatus": "official_ris_election_period_corroborated",
+            "cecTownId": "010",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "village",
+            "statistics": {
+              "registered_voters": 6,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                0
+              ],
+              [
+                "council:10007:10:002",
+                1
+              ],
+              [
+                "council:10007:10:003",
+                1
+              ],
+              [
+                "council:10007:10:004",
+                1
+              ],
+              [
+                "council:10007:10:005",
+                0
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                0
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0096",
+              "0097"
+            ],
+            "sourceRows": [
+              104,
+              105
+            ],
+            "stationEvidence": [
+              {
+                "id": "0096",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  104
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 135,
+                    "village": "磚磘里",
+                    "ballot": "mountain"
+                  }
+                ]
+              },
+              {
+                "id": "0097",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  105
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 136,
+                    "village": "磚磘里",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-871-eight-original-scopes",
+            "printedVillageLabels": [
+              "磚里"
+            ],
+            "sourceGrain": "original_single_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified",
+            "sourceCodeEvidence": {
+              "kind": "official_ris_cec_election_period",
+              "proofFile": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+              "risMonths": [
+                "11509",
+                "11510",
+                "11511"
+              ],
+              "electionDate": "2026-11-28",
+              "authoritativeVillageCodeCorroboration": "CDC and NLSC exact 11-digit identity"
+            }
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "彰化市",
+            "unit": "village",
+            "rawVillageLabel": "磚磘里",
+            "memberVillages": [
+              "磚磘里"
+            ],
+            "referenceMapIds": [
+              "10007010030"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 0,
+              "council:10007:10:003": 1,
+              "council:10007:10:004": 1,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 0,
+              "council:10007:10:001": 0,
+              "council:10007:10:002": 1
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 178,
+                "council:10007:10:003": 179,
+                "council:10007:10:004": 180,
+                "council:10007:10:008": 181,
+                "council:10007:10:006": 182,
+                "council:10007:10:005": 183,
+                "council:10007:10:001": 184,
+                "council:10007:10:002": 185
+              }
+            },
+            "mappedStationNumbers": [
+              "0096",
+              "0097"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 6,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "mapped_statistics_reconciled",
+            "sourceValidVotes": 3,
+            "fullyMappedStatistics": {
+              "registered_voters": 6,
+              "ballots_cast": 3,
+              "valid_votes": 3,
+              "invalid_votes": 0
+            }
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0096",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "磚里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 104,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 4
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  1,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  1,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  1,
+                  "K"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0097",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "磚里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 105,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007010030",
+              "name": "砖[磘]里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "磚磘里",
+              "sha": "41d2034e95f07365c9dbc5ed6776b5667f4dc6223d0ba52e62934df3b00c0e1d"
+            }
+          ]
+        }
+      ],
+      "parents": {
+        "埔鹽鄉": {
+          "originalStatistics": {
+            "registered_voters": 43,
+            "ballots_cast": 21,
+            "valid_votes": 19,
+            "invalid_votes": 2
+          },
+          "originalCandidateVotes": {
+            "council:10007:10:007": 1,
+            "council:10007:10:003": 1,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 1,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 1,
+            "council:10007:10:001": 13,
+            "council:10007:10:002": 2
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 11,
+            "ballots_cast": 7,
+            "valid_votes": 6,
+            "invalid_votes": 1
+          },
+          "oldResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 1,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 0,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 5,
+            "council:10007:10:002": 0
+          },
+          "newResidualStatistics": {
+            "registered_voters": 5,
+            "ballots_cast": 5,
+            "valid_votes": 4,
+            "invalid_votes": 1
+          },
+          "newResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 0,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 0,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 4,
+            "council:10007:10:002": 0
+          },
+          "sourceStationCount": 31
+        },
+        "彰化市": {
+          "originalStatistics": {
+            "registered_voters": 546,
+            "ballots_cast": 330,
+            "valid_votes": 322,
+            "invalid_votes": 8
+          },
+          "originalCandidateVotes": {
+            "council:10007:10:007": 15,
+            "council:10007:10:003": 107,
+            "council:10007:10:004": 17,
+            "council:10007:10:008": 53,
+            "council:10007:10:006": 1,
+            "council:10007:10:005": 63,
+            "council:10007:10:001": 32,
+            "council:10007:10:002": 34
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 18,
+            "ballots_cast": 8,
+            "valid_votes": 8,
+            "invalid_votes": 0
+          },
+          "oldResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 2,
+            "council:10007:10:004": 1,
+            "council:10007:10:008": 2,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 2
+          },
+          "newResidualStatistics": {
+            "registered_voters": 10,
+            "ballots_cast": 5,
+            "valid_votes": 5,
+            "invalid_votes": 0
+          },
+          "newResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 1,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 2,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 1
+          },
+          "sourceStationCount": 189
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-871-eight-original-scopes",
+        "file": "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "彰化縣第10選舉區・原印統計與公告轄里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "countOld": {
+        "unitCount": 6283,
+        "units": 461,
+        "candidateVoteCells": 25448,
+        "parentChecks": 13974
+      },
+      "countNew": {
+        "unitCount": 6287,
+        "units": 465,
+        "candidateVoteCells": 25480,
+        "parentChecks": 13974
+      }
+    }
+  },
+  "officialCodes": {
+    "cdc": {
+      "10007010026": [
+        {
+          "code": "10007010026",
+          "display": "東芳里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "東芳里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007140003": [
+        {
+          "code": "10007140003",
+          "display": "廍子村",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "廍子村"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "埔鹽鄉"
+            }
+          ]
+        }
+      ],
+      "10007010059": [
+        {
+          "code": "10007010059",
+          "display": "寶廍里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "寶廍里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007010063": [
+        {
+          "code": "10007010063",
+          "display": "古夷里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "古夷里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007140010": [
+        {
+          "code": "10007140010",
+          "display": "瓦磘村",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "瓦磘村"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "埔鹽鄉"
+            }
+          ]
+        }
+      ],
+      "10007010030": [
+        {
+          "code": "10007010030",
+          "display": "磚磘里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "磚磘里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ]
+    },
+    "nlsc": {
+      "10007010026": [
+        {
+          "name": "東芳里",
+          "blob": "1b606d52734f6ff10fbfae761ce1418155dee1c7",
+          "sha256": "fec4139ef3564488a9e8bbb70059c03e3189904a6240ac5e14f13081b6d06428",
+          "file": "nlsc-N01.xml"
+        }
+      ],
+      "10007010030": [
+        {
+          "name": "磚[磘]里",
+          "blob": "1b606d52734f6ff10fbfae761ce1418155dee1c7",
+          "sha256": "fec4139ef3564488a9e8bbb70059c03e3189904a6240ac5e14f13081b6d06428",
+          "file": "nlsc-N01.xml"
+        }
+      ],
+      "10007010059": [
+        {
+          "name": "寶廍里",
+          "blob": "1b606d52734f6ff10fbfae761ce1418155dee1c7",
+          "sha256": "fec4139ef3564488a9e8bbb70059c03e3189904a6240ac5e14f13081b6d06428",
+          "file": "nlsc-N01.xml"
+        }
+      ],
+      "10007010063": [
+        {
+          "name": "古夷里",
+          "blob": "1b606d52734f6ff10fbfae761ce1418155dee1c7",
+          "sha256": "fec4139ef3564488a9e8bbb70059c03e3189904a6240ac5e14f13081b6d06428",
+          "file": "nlsc-N01.xml"
+        }
+      ],
+      "10007140003": [
+        {
+          "name": "廍子村",
+          "blob": "381baa0827d35dd0a7f86e4b3604e513cf0711dc",
+          "sha256": "fd624ca9636ee88c7c604e2bf8d60937fec6e7e64b0dc6f547b41cc6d91bba53",
+          "file": "nlsc-N16.xml"
+        }
+      ],
+      "10007140010": [
+        {
+          "name": "瓦[磘]村",
+          "blob": "381baa0827d35dd0a7f86e4b3604e513cf0711dc",
+          "sha256": "fd624ca9636ee88c7c604e2bf8d60937fec6e7e64b0dc6f547b41cc6d91bba53",
+          "file": "nlsc-N16.xml"
+        }
+      ]
+    },
+    "ris": {
+      "10007010026": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010026",
+            "10007010",
+            "東芳里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010026",
+            "site_id": "彰化縣彰化市",
+            "village": "東芳里"
+          },
+          "nameFields": {
+            "village": "東芳里"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010026",
+            "site_id": "彰化縣彰化市",
+            "village": "東芳里"
+          },
+          "nameFields": {
+            "village": "東芳里"
+          }
+        }
+      ],
+      "10007140003": [
+        {
+          "month": "11509",
+          "row": [
+            "10007140003",
+            "10007140",
+            "廍子村"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007140003",
+            "site_id": "彰化縣埔鹽鄉",
+            "village": "廍子村"
+          },
+          "nameFields": {
+            "village": "廍子村"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007140003",
+            "site_id": "彰化縣埔鹽鄉",
+            "village": "廍子村"
+          },
+          "nameFields": {
+            "village": "廍子村"
+          }
+        }
+      ],
+      "10007010059": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010059",
+            "10007010",
+            "寶廍里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010059",
+            "site_id": "彰化縣彰化市",
+            "village": "寶廍里"
+          },
+          "nameFields": {
+            "village": "寶廍里"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010059",
+            "site_id": "彰化縣彰化市",
+            "village": "寶廍里"
+          },
+          "nameFields": {
+            "village": "寶廍里"
+          }
+        }
+      ],
+      "10007010063": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010063",
+            "10007010",
+            "古夷里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010063",
+            "site_id": "彰化縣彰化市",
+            "village": "古夷里"
+          },
+          "nameFields": {
+            "village": "古夷里"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010063",
+            "site_id": "彰化縣彰化市",
+            "village": "古夷里"
+          },
+          "nameFields": {
+            "village": "古夷里"
+          }
+        }
+      ],
+      "10007140010": [
+        {
+          "month": "11509",
+          "row": [
+            "10007140010",
+            "10007140",
+            "瓦󿾨村"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007140010",
+            "site_id": "彰化縣埔鹽鄉",
+            "village": "瓦󿾨村"
+          },
+          "nameFields": {
+            "village": "瓦󿾨村"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007140010",
+            "site_id": "彰化縣埔鹽鄉",
+            "village": "瓦󿾨村"
+          },
+          "nameFields": {
+            "village": "瓦󿾨村"
+          }
+        }
+      ],
+      "10007010030": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010030",
+            "10007010",
+            "磚󿾨里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010030",
+            "site_id": "彰化縣彰化市",
+            "village": "磚󿾨里"
+          },
+          "nameFields": {
+            "village": "磚󿾨里"
+          }
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010030",
+            "site_id": "彰化縣彰化市",
+            "village": "磚󿾨里"
+          },
+          "nameFields": {
+            "village": "磚󿾨里"
+          }
+        }
+      ]
+    }
+  },
+  "sourceOriginal": {
+    "zip": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    "member": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+    "signedODS": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.ods",
+      "blob": "70e0541fbf9f789da13d41b5e80b8a4d85929988",
+      "sha256": "4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7",
+      "source": "https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods",
+      "signedRows": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ]
+    },
+    "signedPDF": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.pdf",
+      "blob": "23d864f2edbfaa8ae351333a116b03d060114a37",
+      "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5",
+      "source": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+      "physicalPage": 10,
+      "visualOrPrintedHeadingEvidence": "同版文档第10页清楚印列0129双票种、0130平地、0131/0132山地、0133无"
+    },
+    "tvOriginal": {
+      "path": "sources/history-expansion/research/2026-changhua-special-council-village-returns/original-village-units.json.gz",
+      "blob": "1964abb9c2b0af7ce47fa4dd70ad55e9adc6f1dd",
+      "sha256": "0a92c9bb9a0a09ff525185bd1b7c481f3a56cb65ee7e9004b8be92edf58043aa",
+      "limitation": "TV plains mappedPrecinctStatistics exact, prior mappingStatus partial; signed original independently shows 0129,0130 only, all original other ballot stations zero; mountain direct original listed three."
+    },
+    "cecDirectory": {
+      "path": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/official-directory.json",
+      "blob": "7d9ae5140c025791cd74d2c7900c71c269373d55",
+      "sha256": "91a41f09b3512733b608f984f1c841a755f6a96122f004c7b628e04b582e5228",
+      "source": "https://info.cec.gov.tw/vote2026/static/json/dist/10007_deptLi.json",
+      "uniqueExactTownVillage": [
+        "彰化市",
+        "002",
+        "下廍里"
+      ]
+    },
+    "ris": {
+      "archives": [
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11509.gz",
+          "git": "b6975f1af41ba88eb9f3bc529f0c05cadd47f335",
+          "sha256": "133aca38dd84baaf9217974102fb8b21aac9e2f225628af35f1120e93a40b9c6"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-1.gz",
+          "git": "716a0e77478a5efdaddd9725ad11252660556439",
+          "sha256": "782f069de2a4c5668c72151d3010981f7d2a1b27cab497401598e0e26b57cb56"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-2.gz",
+          "git": "eaa16d550a4a758a6a646432d7da97523098febf",
+          "sha256": "663f01e301b5b3f507cc8a355f84d689b973588a23fb50fad811f52fa6ce4629"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-3.gz",
+          "git": "c88948bbf2d94df878cdccb1401625767e7ecca7",
+          "sha256": "0659fab38f37e6dd77b8455287f71c98b9c1a82ab5ef09f6f139474ec75c98cb"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-4.gz",
+          "git": "75adf7f20c4db98642e1484a55d52b037f256152",
+          "sha256": "71d8596e06c26bee5b0a4070fe859414bc5f7aab418c35da6348e94ccd52604f"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-1.gz",
+          "git": "fdfd9b6502dd2e2ef8b25de5f96e0dc10ed806f2",
+          "sha256": "397b950e5c8a58f4d79bcb6b6dce7b36d5d6fc6c111917284fc21cbb484884f5"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-2.gz",
+          "git": "7bbcfa138aa6ecc5b7ea86ff094647f3eef3ff90",
+          "sha256": "a366d493d8bc14943935162916c714f9d7711cd9572648366452d056b3cf6a59"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-3.gz",
+          "git": "793dbc64f1f56d9115968b917c17462132c61712",
+          "sha256": "638b7fd8ac1fc08b3f655145a851e0a3c89875e4119eff10cf89ea221e63455a"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-4.gz",
+          "git": "b5e222b4c059ba8520f048b123da2436adc684e2",
+          "sha256": "50d0ac93052caef13ad572fa9f7dba19f60d5300b2c79a32a90ca217e569c39c"
+        }
+      ],
+      "uniqueExactPeriods": [
+        {
+          "month": "11509",
+          "code": "10007010002",
+          "townCode": "10007010",
+          "village": "下廍里"
+        },
+        {
+          "month": "11510",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        },
+        {
+          "month": "11511",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        }
+      ]
+    }
+  },
+  "sourceExtra": {
+    "cdcBlob": "5ca910c8a475e01789b261df01d2387a53847114",
+    "cdcRawSha256": "2808e40862783128a3a362b9ae73a3b7aeacd196f93d0bf1a11c308ec7b79510",
+    "officialCodesScopeOnly": [
+      "10007010026",
+      "10007010030",
+      "10007010059",
+      "10007010063",
+      "10007140003",
+      "10007140010"
+    ]
+  },
+  "geometry": {
+    "count": 591,
+    "sha": "9b45b4fe2989b203dd2553e9671243b54274dfecc603d95d2835ba8f4abc7211",
+    "file": "assets/village-history/2026-11-26-council-canonical/10007.json"
+  },
+  "pins": {
+    "plains": {
+      "file": "assets/village-elections/2026-council-plains/10007.json",
+      "old": "c16942c010d58fc20bd93b40aabfca6070f2f7dde5a3c21a282f7804dae8cba0",
+      "current": "9d16789e4ac0be79d3d496ea66b9366eb8c60c79cd37764f841b665a30253675",
+      "oldBlob": "5af5e5079f40322a7b805dc39f4a5c713816b3c8",
+      "newBlob": "38555f4b78c6f635039ef8df55f3ef1ff783ca8a",
+      "oldCount": 440,
+      "oldProv": 5,
+      "oldSingles": 409,
+      "oldGroups": 31,
+      "units": [
+        {
+          "id": "2026-11-28:council:10007:09:埔鹽鄉:廍子村",
+          "geometryMembers": [
+            {
+              "id": "10007140003",
+              "name": "廍子村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "廍子村",
+              "sha": "481901f4d04a27815281e29b26eddfb8cc334e91b6666dcefde583b4604d98ea"
+            }
+          ],
+          "type": "village"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:埔鹽鄉:瓦磘村",
+          "geometryMembers": [
+            {
+              "id": "10007140010",
+              "name": "瓦[磘]村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "瓦磘村",
+              "sha": "545b477c1745377142279cb3b0266199e606a2ff0b5a199b550129bfa3cd2699"
+            }
+          ],
+          "type": "village"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:彰化市:寶廍里、古夷里",
+          "geometryMembers": [
+            {
+              "id": "10007010059",
+              "name": "宝廍里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "寶廍里",
+              "sha": "4f530fbfbb3df73c0971b46eb4f69f4d0adb639aeb8a95415503460e4b3f4a86"
+            },
+            {
+              "id": "10007010063",
+              "name": "古夷里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "古夷里",
+              "sha": "f9bbe4ade359b0d93de71f51fe66391945ae49273504a772f144558a3a625d92"
+            }
+          ],
+          "type": "combined"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:彰化市:東芳里、磚磘里",
+          "geometryMembers": [
+            {
+              "id": "10007010026",
+              "name": "东芳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "東芳里",
+              "sha": "088ed080cfc96ef53af02425d06140d9f7403118f5b6449b03e7bd29c11477f1"
+            },
+            {
+              "id": "10007010030",
+              "name": "砖[磘]里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "磚磘里",
+              "sha": "41d2034e95f07365c9dbc5ed6776b5667f4dc6223d0ba52e62934df3b00c0e1d"
+            }
+          ],
+          "type": "combined"
+        }
+      ]
+    },
+    "mountain": {
+      "file": "assets/village-elections/2026-council-mountain/10007.json",
+      "old": "f57184f6ab8967c8e721803cfe2d326852d32f2f7cab522307eac8c15fa99826",
+      "current": "7623d5626ee8861012ecd39ce5358a5befdd2509e05e5bcf8c53e1fc5e9862b0",
+      "oldBlob": "33ebe738d1e10010466ca49f45c3d43016a431a8",
+      "newBlob": "6f7139fec1e2fa3e9594ce527114d562d8e0a2b6",
+      "oldCount": 461,
+      "oldProv": 5,
+      "oldSingles": 426,
+      "oldGroups": 35,
+      "units": [
+        {
+          "id": "2026-11-28:council:10007:10:埔鹽鄉:廍子村",
+          "geometryMembers": [
+            {
+              "id": "10007140003",
+              "name": "廍子村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "廍子村",
+              "sha": "481901f4d04a27815281e29b26eddfb8cc334e91b6666dcefde583b4604d98ea"
+            }
+          ],
+          "type": "village"
+        },
+        {
+          "id": "2026-11-28:council:10007:10:埔鹽鄉:瓦磘村",
+          "geometryMembers": [
+            {
+              "id": "10007140010",
+              "name": "瓦[磘]村",
+              "town": "埔盐乡",
+              "townId": "10007140",
+              "nameOfficial": "瓦磘村",
+              "sha": "545b477c1745377142279cb3b0266199e606a2ff0b5a199b550129bfa3cd2699"
+            }
+          ],
+          "type": "village"
+        },
+        {
+          "id": "2026-11-28:council:10007:10:彰化市:寶廍里",
+          "geometryMembers": [
+            {
+              "id": "10007010059",
+              "name": "宝廍里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "寶廍里",
+              "sha": "4f530fbfbb3df73c0971b46eb4f69f4d0adb639aeb8a95415503460e4b3f4a86"
+            }
+          ],
+          "type": "village"
+        },
+        {
+          "id": "2026-11-28:council:10007:10:彰化市:磚磘里",
+          "geometryMembers": [
+            {
+              "id": "10007010030",
+              "name": "砖[磘]里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "磚磘里",
+              "sha": "41d2034e95f07365c9dbc5ed6776b5667f4dc6223d0ba52e62934df3b00c0e1d"
+            }
+          ],
+          "type": "village"
+        }
+      ]
+    }
+  },
+  "PDFphysicalPages": [
+    7,
+    10,
+    60
+  ],
+  "excluded": [
+    "方苑三村 group signed only 路上, original conflicting membership not split",
+    "old seven zero reporting scopes unchanged",
+    "nonapplicable opposite-ballot explicit zero stations excluded",
+    "historical reference 2026-11-26, no voting-day legal boundary"
+  ],
+  "expectedNewFormalOnly": {
+    "rawUnits": 8,
+    "voteCells": 40,
+    "statistics": 32,
+    "officialVillageCodes": 6,
+    "singleReference": 6,
+    "wholeReference": 2
+  },
+  "noRef": true
+}

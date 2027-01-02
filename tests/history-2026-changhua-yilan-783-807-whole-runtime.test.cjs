@@ -3,7 +3,7 @@ const test=require('node:test'),A=require('node:assert/strict'),fs=require('node
 const C=require('../history-village-core.js'),audit=require('../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs').check;
 const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p)));
 for(const [c,b,ns,no,nn,archive] of [['10007','plains',408,26,31,5],['10007','mountain',425,25,35,10],['10002','mountain',199,10,13,4]])test(c+' '+b+' strict new whole reporting groups preserve every old map and reject wrong new proof',()=>{
- const live=read('assets/village-elections/2026-council-'+b+'/'+c+'.json'),x=C.changhua2026OfficialCodesPrior(live)??live,g=read('assets/village-geography.json'),m=read('assets/village-history/2026-11-26-council-canonical/'+c+'.json'),h=read('assets/history-2026.json');
+ const live=require('./helpers/changhua-2026-original16-proof.cjs').verifyAndPriorChanghua16(read('assets/village-elections/2026-council-'+b+'/'+c+'.json')),x=C.changhua2026OfficialCodesPrior(live)??live,g=read('assets/village-geography.json'),m=read('assets/village-history/2026-11-26-council-canonical/'+c+'.json'),h=read('assets/history-2026.json');
  A.deepEqual(C.validate(x),[]);const delta=audit(read,x,h),prior=delta.base,rows=delta.rows;A.equal(delta.archiveRows,archive);A.equal(rows.length,nn-no);
  const old=C.shardCombinedReferences(prior,m),current=C.shardCombinedReferences(x,m);A.equal(old.size,no);A.equal(current.size,nn);
  const single=C.shardReferenceMatches(x,m);A.equal(single.size,ns);A.deepEqual(single,C.shardReferenceMatches(prior,m));for(const [id,v] of old)A.deepEqual(current.get(id),v);

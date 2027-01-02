@@ -324,6 +324,7 @@
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-yunlin-indigenous281-ris-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-cy2026-mountain-zero9-ris-code-v1';
  for(const file of ['history-2022.js','history-villages.js'])versions[file]+='-20270102-hsinchu2026-linxia-original-name-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-xiabu-single-v1-20270102-changhua-871-eight-v1-20270102-changhua-783-six-whole-v1-20270102-taitung-indigenous84-v1-20270102-taitung-guanshan-stable30-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

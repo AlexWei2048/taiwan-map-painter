@@ -674,6 +674,7 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveRowsIncludedInFormal=overlap.linked;
     r.reportingArchiveOnlyRows=overlap.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
+    if(overlap.newFormalOriginalRows){r.newlyPromotedOriginalArchiveRows=overlap.newlyPromotedArchiveRows;r.newIndependentOriginalRows=overlap.newIndependentOriginalRows;r.newFormalOriginalRows=overlap.newFormalOriginalRows;}
    }
    else if(r.countyCode==='10017'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-keelung-762-intake-audit.cjs');

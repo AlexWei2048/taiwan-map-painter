@@ -6,7 +6,13 @@ with tarfile.open(fileobj=io.BytesIO(raw),mode='r:gz') as z:
  for x in pin['raw']:
   raw=z.extractfile(x['file']).read();assert hashlib.sha256(raw).hexdigest()==x['sha256'] and len(raw)==x['bytes'];Path(x['file']).write_bytes(raw)
 for b,p in pin['ballots'].items():
- raw=(root/p['sourceFile']).read_bytes();u=json.loads(raw);u.pop('taitungCity2005Stable46Reference');raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==p['oldShardSHA256'];Path(b+'.json').write_bytes(raw)
+ raw=(root/p['sourceFile']).read_bytes();u=json.loads(raw)
+ if 'taitungGuanshan2005Stable30Reference' in u:
+  gp=(root/'reports/research-handoffs/20270102-2005-taitung-guanshan-stable30/proof.json').read_bytes();assert hashlib.sha256(gp).hexdigest()=='d3ae836f0bcb48032a704f59ceb234b48c596829651ef4c15f57efa3b2fa5297'
+  g=json.loads(gp)['ballots'][p['office']+'-'+p['ballot']];m=u.pop('taitungGuanshan2005Stable30Reference')
+  assert g['sourceFile']==p['sourceFile'] and m['sourceFile']==p['sourceFile'] and m['proofFile']=='reports/research-handoffs/20270102-2005-taitung-guanshan-stable30/proof.json' and m['proofSHA256']==hashlib.sha256(gp).hexdigest() and m['oldShardSHA256']==g['oldShardSHA256'] and m['exactElectionDayBoundary'] is False and m['unitCodes']=={r['id']:r['mapId'] for r in g['rows']} and len(g['rows'])==6
+  raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==g['oldShardSHA256']
+ u.pop('taitungCity2005Stable46Reference');raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==p['oldShardSHA256'];Path(b+'.json').write_bytes(raw)
 for name,k in [('geo.json',pin['geometry']),('leg2004.json',pin['ref2004']),('leg2008.json',pin['ref2008']),('ref2008.json',pin['pres2008']),('proof2008.json',pin['ref2008Proof'])]:
  raw=(root/k['file']).read_bytes()
  # Only this exact subsequent 2004 reference marker may be projected out.

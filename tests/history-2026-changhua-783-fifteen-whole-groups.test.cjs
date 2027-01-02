@@ -2,7 +2,7 @@ const test=require('node:test'),a=require('node:assert/strict'),fs=require('node
 const d='reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups',root=path.resolve(__dirname,'..');
 const read=n=>fs.readFileSync(path.join(root,n)),j=n=>JSON.parse(read(n)),h=b=>crypto.createHash('sha256').update(b).digest('hex');
 const p=j(d+'/proof.json'),K=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
-const C=require('../history-village-core.js'),view=f=>{const x=j(f);return C.changhua2026OfficialCodesPrior(x)??x};
+const C=require('../history-village-core.js'),view=f=>{const current=j(f),x=require('../scripts/council-reporting-changhua-20270102-sixteen.cjs').check(j,current).base;return C.changhua2026OfficialCodesPrior(x)??x};
 const v={plains:view('assets/village-elections/2026-council-plains/10007.json'),mountain:view('assets/village-elections/2026-council-mountain/10007.json')};
 function agg(rows){const m={};for(const r of rows)for(const [k,v] of [...K.map(k=>[k,r.statistics[k]]),...('candidateVotes' in r?Object.entries(r.candidateVotes):r.votes.map(z=>[z[0],z.length===4?z[2]:z[1]]))])m[k]=(m[k]??0)+v;return m}
 test('old complete production object reconstructed exactly in both ballots, no map or raw regression',()=>{

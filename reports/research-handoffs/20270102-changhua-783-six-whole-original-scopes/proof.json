@@ -1,0 +1,3116 @@
+{
+  "schemaVersion": 1,
+  "baseCandidate": "b69ab9039506540e20c14cb77d37b6800925df11",
+  "priorPublishedMain": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
+  "scope": {
+    "plains": {
+      "rows": [
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:員林市:和平里、三多里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "员林市",
+            "townOfficial": "員林市",
+            "townCode": "source:2026-council:10007:員林市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "和平里、三多里",
+            "nameOfficial": "和平里、三多里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "100",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 5,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                1
+              ],
+              [
+                "council:10007:09:002",
+                1
+              ]
+            ],
+            "stationIds": [
+              "0560",
+              "0583"
+            ],
+            "sourceRows": [
+              603,
+              604,
+              627
+            ],
+            "stationEvidence": [
+              {
+                "id": "0560",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  603,
+                  604
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 84,
+                    "village": "和平里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 85,
+                    "village": "三多里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0583",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  627
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 117,
+                    "village": "三多里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "和平里",
+              "三多里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "員林市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "和平里、三多里",
+            "memberVillages": [
+              "和平里",
+              "三多里"
+            ],
+            "referenceMapIds": [
+              "10007100006",
+              "10007100039"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 1,
+              "council:10007:09:001": 1
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 478,
+                "council:10007:09:001": 479
+              }
+            },
+            "mappedStationNumbers": [
+              "0560",
+              "0583"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 5,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 2,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0560",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "和平里、三多里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 603,
+              "continuationRows": [
+                604
+              ],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0583",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "三多里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 627,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0558",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "和平里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 601,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0582",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "三多里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 626,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007100006",
+              "name": "和平里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "和平里",
+              "sha": "4f15d1b8f1216e97db0b24c72b9583f1893e1bc299fadd24719b545daf2c5163"
+            },
+            {
+              "id": "10007100039",
+              "name": "三多里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "三多里",
+              "sha": "3170425b1c9b49ea681037345f59b6e58876ca4a1ffa5a176960b40f698cf37b"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:員林市:東和里、中正里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "员林市",
+            "townOfficial": "員林市",
+            "townCode": "source:2026-council:10007:員林市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "东和里、中正里",
+            "nameOfficial": "東和里、中正里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "100",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 4,
+              "ballots_cast": 4,
+              "valid_votes": 3,
+              "invalid_votes": 1
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                3
+              ],
+              [
+                "council:10007:09:002",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0552",
+              "0553"
+            ],
+            "sourceRows": [
+              593,
+              594,
+              596
+            ],
+            "stationEvidence": [
+              {
+                "id": "0552",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  593,
+                  594
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 72,
+                    "village": "東和里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 73,
+                    "village": "中正里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0553",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  596
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 74,
+                    "village": "中正里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "東和里",
+              "中正里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "員林市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "東和里、中正里",
+            "memberVillages": [
+              "東和里",
+              "中正里"
+            ],
+            "referenceMapIds": [
+              "10007100001",
+              "10007100003"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 0,
+              "council:10007:09:001": 3
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 472,
+                "council:10007:09:001": 473
+              }
+            },
+            "mappedStationNumbers": [
+              "0552",
+              "0553"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 4,
+              "ballots_cast": 4,
+              "valid_votes": 3,
+              "invalid_votes": 1
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 3,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0552",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "東和里、中正里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 593,
+              "continuationRows": [
+                594
+              ],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0553",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "中正里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 596,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 1,
+                "ballots_cast": 2,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0527",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "東和里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 567,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007100001",
+              "name": "东和里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "東和里",
+              "sha": "d8d5d5e4dbaad0d2475410f4f272e6f366d49008ca090dddab692f68d81abeab"
+            },
+            {
+              "id": "10007100003",
+              "name": "中正里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "中正里",
+              "sha": "15dbfc809729e58ebaa3e25b32ead774dc07454dc91190239d23eccd3702808e"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:彰化市:南美里、向陽里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "南美里、向阳里",
+            "nameOfficial": "南美里、向陽里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "010",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 16,
+              "ballots_cast": 9,
+              "valid_votes": 9,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                8
+              ],
+              [
+                "council:10007:09:002",
+                1
+              ]
+            ],
+            "stationIds": [
+              "0082",
+              "0083",
+              "0084",
+              "0085"
+            ],
+            "sourceRows": [
+              88,
+              89,
+              91,
+              92,
+              93
+            ],
+            "stationEvidence": [
+              {
+                "id": "0082",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  91
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 113,
+                    "village": "向陽里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0083",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  88,
+                  89
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 115,
+                    "village": "向陽里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 116,
+                    "village": "南美里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0084",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  92
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 117,
+                    "village": "向陽里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0085",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  93
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 119,
+                    "village": "向陽里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "向陽里",
+              "南美里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "彰化市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "南美里、向陽里",
+            "memberVillages": [
+              "南美里",
+              "向陽里"
+            ],
+            "referenceMapIds": [
+              "10007010028",
+              "10007010073"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 1,
+              "council:10007:09:001": 8
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 116,
+                "council:10007:09:001": 117
+              }
+            },
+            "mappedStationNumbers": [
+              "0082",
+              "0083",
+              "0084",
+              "0085"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 16,
+              "ballots_cast": 9,
+              "valid_votes": 9,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 9,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0082",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "向陽里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 91,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 4
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0083",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "南美里、向陽里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 88,
+              "continuationRows": [
+                89
+              ],
+              "statistics": {
+                "valid_votes": 3,
+                "invalid_votes": 0,
+                "ballots_cast": 3,
+                "registered_voters": 5
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  3,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0084",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "向陽里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 92,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  2,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0085",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "向陽里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 93,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 5
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0081",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "向陽里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 90,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0089",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "南美里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 97,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0090",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "南美里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 98,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007010028",
+              "name": "南美里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "南美里",
+              "sha": "4819d8e1e1cd2f0dc67dc78d2896c40cfa8159d45a8ceb83daa9cdb75bdf9183"
+            },
+            {
+              "id": "10007010073",
+              "name": "向阳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "向陽里",
+              "sha": "17cb342fb67f09d03aed4e4391f76522147b3e4935d4deb0f3a20153d99b76c0"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:09:彰化市:茄苳里、茄南里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "彰化市",
+            "townOfficial": "彰化市",
+            "townCode": "source:2026-council:10007:彰化市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "茄苳里、茄南里",
+            "nameOfficial": "茄苳里、茄南里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "010",
+            "districtCode": "09",
+            "contestId": "council:10007:09",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 5,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:09:001",
+                2
+              ],
+              [
+                "council:10007:09:002",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0135",
+              "0137"
+            ],
+            "sourceRows": [
+              148,
+              149,
+              151
+            ],
+            "stationEvidence": [
+              {
+                "id": "0135",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  148,
+                  149
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 188,
+                    "village": "茄苳里",
+                    "ballot": "plains"
+                  },
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 189,
+                    "village": "茄南里",
+                    "ballot": "plains"
+                  }
+                ]
+              },
+              {
+                "id": "0137",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第9選舉區",
+                "workbookRows": [
+                  151
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "01彰化市投開票所",
+                    "row": 192,
+                    "village": "茄南里",
+                    "ballot": "plains"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "茄苳里",
+              "茄南里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "plains",
+            "countyCode": "10007",
+            "contestId": "council:10007:09",
+            "town": "彰化市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "茄苳里、茄南里",
+            "memberVillages": [
+              "茄苳里",
+              "茄南里"
+            ],
+            "referenceMapIds": [
+              "10007010060",
+              "10007010061"
+            ],
+            "candidateVotes": {
+              "council:10007:09:002": 0,
+              "council:10007:09:001": 2
+            },
+            "candidateSource": {
+              "file": "raw/平地.csv",
+              "rows": {
+                "council:10007:09:002": 126,
+                "council:10007:09:001": 127
+              }
+            },
+            "mappedStationNumbers": [
+              "0135",
+              "0137"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 5,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 2,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0135",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "茄苳里、茄南里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 148,
+              "continuationRows": [
+                149
+              ],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0137",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "茄南里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 151,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 1,
+                "invalid_votes": 0,
+                "ballots_cast": 1,
+                "registered_voters": 2
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  1,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:09",
+              "station": "0136",
+              "townOfficial": "彰化市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "茄南里",
+              "sourceSheet": "第9選舉區",
+              "sourceRow": 150,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:09:002",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:09:001",
+                  2,
+                  0,
+                  "E"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007010060",
+              "name": "茄苳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "茄苳里",
+              "sha": "ae980eb701549ae8b1fd084ca3d5cd735b803572b864a01f450144692341c359"
+            },
+            {
+              "id": "10007010061",
+              "name": "茄南里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "茄南里",
+              "sha": "60b118187a4219994476c9b1c6841bf9b4432e621ace8517ae7be2069162d8bf"
+            }
+          ]
+        }
+      ],
+      "parents": {
+        "員林市": {
+          "originalStatistics": {
+            "registered_voters": 159,
+            "ballots_cast": 81,
+            "valid_votes": 78,
+            "invalid_votes": 3
+          },
+          "originalCandidateVotes": {
+            "council:10007:09:002": 25,
+            "council:10007:09:001": 53
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 43,
+            "ballots_cast": 25,
+            "valid_votes": 23,
+            "invalid_votes": 2
+          },
+          "oldResidualVotes": {
+            "council:10007:09:002": 11,
+            "council:10007:09:001": 12
+          },
+          "newResidualStatistics": {
+            "registered_voters": 34,
+            "ballots_cast": 19,
+            "valid_votes": 18,
+            "invalid_votes": 1
+          },
+          "newResidualVotes": {
+            "council:10007:09:002": 10,
+            "council:10007:09:001": 8
+          },
+          "sourceStationCount": 101
+        },
+        "彰化市": {
+          "originalStatistics": {
+            "registered_voters": 518,
+            "ballots_cast": 262,
+            "valid_votes": 250,
+            "invalid_votes": 12
+          },
+          "originalCandidateVotes": {
+            "council:10007:09:002": 98,
+            "council:10007:09:001": 152
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 50,
+            "ballots_cast": 22,
+            "valid_votes": 22,
+            "invalid_votes": 0
+          },
+          "oldResidualVotes": {
+            "council:10007:09:002": 5,
+            "council:10007:09:001": 17
+          },
+          "newResidualStatistics": {
+            "registered_voters": 29,
+            "ballots_cast": 11,
+            "valid_votes": 11,
+            "invalid_votes": 0
+          },
+          "newResidualVotes": {
+            "council:10007:09:002": 4,
+            "council:10007:09:001": 7
+          },
+          "sourceStationCount": 189
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-783-six-whole-original-scopes",
+        "file": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "彰化縣第9選舉區・原印統計與公告轄里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "countOld": {
+        "unitCount": 6069,
+        "units": 444,
+        "candidateVoteCells": 20542,
+        "parentChecks": 10069
+      },
+      "countNew": {
+        "unitCount": 6073,
+        "units": 448,
+        "candidateVoteCells": 20550,
+        "parentChecks": 10069
+      }
+    },
+    "mountain": {
+      "rows": [
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:北斗鎮:七星里、新生里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "北斗镇",
+            "townOfficial": "北斗鎮",
+            "townCode": "source:2026-council:10007:北斗鎮",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "七星里、新生里",
+            "nameOfficial": "七星里、新生里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "190",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 6,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                0
+              ],
+              [
+                "council:10007:10:002",
+                0
+              ],
+              [
+                "council:10007:10:003",
+                3
+              ],
+              [
+                "council:10007:10:004",
+                0
+              ],
+              [
+                "council:10007:10:005",
+                0
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                1
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0884",
+              "0885"
+            ],
+            "sourceRows": [
+              965,
+              966,
+              967
+            ],
+            "stationEvidence": [
+              {
+                "id": "0884",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  965,
+                  966
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "19北斗鎮投開票所",
+                    "row": 24,
+                    "village": "七星里",
+                    "ballot": "mountain"
+                  },
+                  {
+                    "sheet": "19北斗鎮投開票所",
+                    "row": 25,
+                    "village": "新生里",
+                    "ballot": "mountain"
+                  }
+                ]
+              },
+              {
+                "id": "0885",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  967
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "19北斗鎮投開票所",
+                    "row": 27,
+                    "village": "七星里",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "七星里",
+              "新生里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "北斗鎮",
+            "unit": "combined_villages",
+            "rawVillageLabel": "七星里、新生里",
+            "memberVillages": [
+              "七星里",
+              "新生里"
+            ],
+            "referenceMapIds": [
+              "10007190005",
+              "10007190014"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 1,
+              "council:10007:10:003": 3,
+              "council:10007:10:004": 0,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 0,
+              "council:10007:10:001": 0,
+              "council:10007:10:002": 0
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 3154,
+                "council:10007:10:003": 3155,
+                "council:10007:10:004": 3156,
+                "council:10007:10:008": 3157,
+                "council:10007:10:006": 3158,
+                "council:10007:10:005": 3159,
+                "council:10007:10:001": 3160,
+                "council:10007:10:002": 3161
+              }
+            },
+            "mappedStationNumbers": [
+              "0884",
+              "0885"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 6,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 4,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0884",
+              "townOfficial": "北斗鎮",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "七星里、新生里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 965,
+              "continuationRows": [
+                966
+              ],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  1,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  1,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0885",
+              "townOfficial": "北斗鎮",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "七星里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 967,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 3
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  2,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0894",
+              "townOfficial": "北斗鎮",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "新生里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 976,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 0,
+                "invalid_votes": 0,
+                "ballots_cast": 0,
+                "registered_voters": 0
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "geometryMembers": [
+            {
+              "id": "10007190005",
+              "name": "七星里",
+              "town": "北斗镇",
+              "townId": "10007190",
+              "nameOfficial": "七星里",
+              "sha": "e6fba97ef2674f83bc429220d982e771f2af0c3a74be6e25dd25e237bc26715f"
+            },
+            {
+              "id": "10007190014",
+              "name": "新生里",
+              "town": "北斗镇",
+              "townId": "10007190",
+              "nameOfficial": "新生里",
+              "sha": "d993aad41fffa83f05dd809a41db3c8c7d7a52573ed50247e6059e408eb1c2a3"
+            }
+          ]
+        },
+        {
+          "unit": {
+            "id": "2026-11-28:council:10007:10:員林市:和平里、三信里",
+            "county": "彰化县",
+            "countyOfficial": "彰化縣",
+            "countyCode": "10007",
+            "town": "员林市",
+            "townOfficial": "員林市",
+            "townCode": "source:2026-council:10007:員林市",
+            "townCodeStatus": "internal_source_key_not_official_code",
+            "name": "和平里、三信里",
+            "nameOfficial": "和平里、三信里",
+            "sourceCode": null,
+            "sourceCodeStatus": "not_in_source_pending",
+            "cecTownId": "100",
+            "districtCode": "10",
+            "contestId": "council:10007:10",
+            "unitType": "combined",
+            "statistics": {
+              "registered_voters": 11,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            },
+            "votes": [
+              [
+                "council:10007:10:001",
+                1
+              ],
+              [
+                "council:10007:10:002",
+                0
+              ],
+              [
+                "council:10007:10:003",
+                0
+              ],
+              [
+                "council:10007:10:004",
+                2
+              ],
+              [
+                "council:10007:10:005",
+                1
+              ],
+              [
+                "council:10007:10:006",
+                0
+              ],
+              [
+                "council:10007:10:007",
+                0
+              ],
+              [
+                "council:10007:10:008",
+                0
+              ]
+            ],
+            "stationIds": [
+              "0558",
+              "0560"
+            ],
+            "sourceRows": [
+              602,
+              604,
+              605
+            ],
+            "stationEvidence": [
+              {
+                "id": "0558",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  602
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 82,
+                    "village": "和平里",
+                    "ballot": "mountain"
+                  }
+                ]
+              },
+              {
+                "id": "0560",
+                "sourcePR": 871,
+                "sourceFile": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+                "originalWorkbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+                "worksheet": "第10選舉區",
+                "workbookRows": [
+                  604,
+                  605
+                ],
+                "signedScopeRows": [
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 86,
+                    "village": "和平里",
+                    "ballot": "mountain"
+                  },
+                  {
+                    "sheet": "10員林市投開票所",
+                    "row": 87,
+                    "village": "三信里",
+                    "ballot": "mountain"
+                  }
+                ]
+              }
+            ],
+            "sourceId": "20270102-changhua-783-six-whole-original-scopes",
+            "printedVillageLabels": [
+              "和平里",
+              "三信里"
+            ],
+            "sourceGrain": "original_combined_village_reporting_unit",
+            "verification": "source_and_parent_reconciled",
+            "boundaryStatus": "missing",
+            "comparability": "unverified"
+          },
+          "tv": {
+            "electionDate": "2026-11-28",
+            "office": "council",
+            "electorate": "mountain",
+            "countyCode": "10007",
+            "contestId": "council:10007:10",
+            "town": "員林市",
+            "unit": "combined_villages",
+            "rawVillageLabel": "和平里、三信里",
+            "memberVillages": [
+              "和平里",
+              "三信里"
+            ],
+            "referenceMapIds": [
+              "10007100006",
+              "10007100038"
+            ],
+            "candidateVotes": {
+              "council:10007:10:007": 0,
+              "council:10007:10:003": 0,
+              "council:10007:10:004": 2,
+              "council:10007:10:008": 0,
+              "council:10007:10:006": 0,
+              "council:10007:10:005": 1,
+              "council:10007:10:001": 1,
+              "council:10007:10:002": 0
+            },
+            "candidateSource": {
+              "file": "raw/山地.csv",
+              "rows": {
+                "council:10007:10:007": 1882,
+                "council:10007:10:003": 1883,
+                "council:10007:10:004": 1884,
+                "council:10007:10:008": 1885,
+                "council:10007:10:006": 1886,
+                "council:10007:10:005": 1887,
+                "council:10007:10:001": 1888,
+                "council:10007:10:002": 1889
+              }
+            },
+            "mappedStationNumbers": [
+              "0558",
+              "0560"
+            ],
+            "mappedPrecinctStatistics": {
+              "registered_voters": 11,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            },
+            "mappingStatus": "partial_or_unresolved_mapping",
+            "sourceValidVotes": 4,
+            "fullyMappedStatistics": null
+          },
+          "originalRows": [
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0558",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "和平里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 602,
+              "continuationRows": [],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 6
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  0,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  1,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  1,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            },
+            {
+              "countyCode": "10007",
+              "contestId": "council:10007:10",
+              "station": "0560",
+              "townOfficial": "員林市",
+              "unitId": null,
+              "scopeStatus": "raw_scope_only_no_village_allocation",
+              "originalVillageLabel": "和平里、三信里",
+              "sourceSheet": "第10選舉區",
+              "sourceRow": 604,
+              "continuationRows": [
+                605
+              ],
+              "statistics": {
+                "valid_votes": 2,
+                "invalid_votes": 0,
+                "ballots_cast": 2,
+                "registered_voters": 5
+              },
+              "votes": [
+                [
+                  "council:10007:10:007",
+                  1,
+                  0,
+                  "D"
+                ],
+                [
+                  "council:10007:10:003",
+                  2,
+                  0,
+                  "E"
+                ],
+                [
+                  "council:10007:10:004",
+                  3,
+                  2,
+                  "F"
+                ],
+                [
+                  "council:10007:10:008",
+                  4,
+                  0,
+                  "G"
+                ],
+                [
+                  "council:10007:10:006",
+                  5,
+                  0,
+                  "H"
+                ],
+                [
+                  "council:10007:10:005",
+                  6,
+                  0,
+                  "I"
+                ],
+                [
+                  "council:10007:10:001",
+                  7,
+                  0,
+                  "J"
+                ],
+                [
+                  "council:10007:10:002",
+                  8,
+                  0,
+                  "K"
+                ]
+              ]
+            }
+          ],
+          "nonApplicableZeroRows": [],
+          "geometryMembers": [
+            {
+              "id": "10007100006",
+              "name": "和平里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "和平里",
+              "sha": "4f15d1b8f1216e97db0b24c72b9583f1893e1bc299fadd24719b545daf2c5163"
+            },
+            {
+              "id": "10007100038",
+              "name": "三信里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "三信里",
+              "sha": "23b13908b7bf049ed2f88f19511bdd4c01cb3c428647f109bedcf9ceb43c4413"
+            }
+          ]
+        }
+      ],
+      "parents": {
+        "北斗鎮": {
+          "originalStatistics": {
+            "registered_voters": 71,
+            "ballots_cast": 42,
+            "valid_votes": 41,
+            "invalid_votes": 1
+          },
+          "originalCandidateVotes": {
+            "council:10007:10:007": 2,
+            "council:10007:10:003": 20,
+            "council:10007:10:004": 1,
+            "council:10007:10:008": 3,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 11,
+            "council:10007:10:002": 4
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 19,
+            "ballots_cast": 11,
+            "valid_votes": 11,
+            "invalid_votes": 0
+          },
+          "oldResidualVotes": {
+            "council:10007:10:007": 2,
+            "council:10007:10:003": 7,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 1,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 0
+          },
+          "newResidualStatistics": {
+            "registered_voters": 13,
+            "ballots_cast": 7,
+            "valid_votes": 7,
+            "invalid_votes": 0
+          },
+          "newResidualVotes": {
+            "council:10007:10:007": 1,
+            "council:10007:10:003": 4,
+            "council:10007:10:004": 0,
+            "council:10007:10:008": 1,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 0
+          },
+          "sourceStationCount": 30
+        },
+        "員林市": {
+          "originalStatistics": {
+            "registered_voters": 166,
+            "ballots_cast": 97,
+            "valid_votes": 93,
+            "invalid_votes": 4
+          },
+          "originalCandidateVotes": {
+            "council:10007:10:007": 17,
+            "council:10007:10:003": 20,
+            "council:10007:10:004": 9,
+            "council:10007:10:008": 12,
+            "council:10007:10:006": 1,
+            "council:10007:10:005": 2,
+            "council:10007:10:001": 22,
+            "council:10007:10:002": 10
+          },
+          "oldResidualStatistics": {
+            "registered_voters": 20,
+            "ballots_cast": 8,
+            "valid_votes": 7,
+            "invalid_votes": 1
+          },
+          "oldResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 1,
+            "council:10007:10:004": 3,
+            "council:10007:10:008": 1,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 1,
+            "council:10007:10:001": 1,
+            "council:10007:10:002": 0
+          },
+          "newResidualStatistics": {
+            "registered_voters": 9,
+            "ballots_cast": 4,
+            "valid_votes": 3,
+            "invalid_votes": 1
+          },
+          "newResidualVotes": {
+            "council:10007:10:007": 0,
+            "council:10007:10:003": 1,
+            "council:10007:10:004": 1,
+            "council:10007:10:008": 1,
+            "council:10007:10:006": 0,
+            "council:10007:10:005": 0,
+            "council:10007:10:001": 0,
+            "council:10007:10:002": 0
+          },
+          "sourceStationCount": 101
+        }
+      },
+      "provenance": {
+        "id": "20270102-changhua-783-six-whole-original-scopes",
+        "file": "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+        "locator": "彰化縣第10選舉區・原印統計與公告轄里",
+        "delivery": "verified_council_workbook",
+        "access": "record"
+      },
+      "countOld": {
+        "unitCount": 6287,
+        "units": 465,
+        "candidateVoteCells": 25480,
+        "parentChecks": 13974
+      },
+      "countNew": {
+        "unitCount": 6289,
+        "units": 467,
+        "candidateVoteCells": 25496,
+        "parentChecks": 13974
+      }
+    }
+  },
+  "officialCodes": {
+    "cdc": {
+      "10007100003": [
+        {
+          "code": "10007100003",
+          "display": "中正里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "中正里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "員林市"
+            }
+          ]
+        }
+      ],
+      "10007010060": [
+        {
+          "code": "10007010060",
+          "display": "茄苳里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "茄苳里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007010073": [
+        {
+          "code": "10007010073",
+          "display": "向陽里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "向陽里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007190005": [
+        {
+          "code": "10007190005",
+          "display": "七星里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "七星里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "北斗鎮"
+            }
+          ]
+        }
+      ],
+      "10007100006": [
+        {
+          "code": "10007100006",
+          "display": "和平里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "和平里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "員林市"
+            }
+          ]
+        }
+      ],
+      "10007190014": [
+        {
+          "code": "10007190014",
+          "display": "新生里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "新生里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "北斗鎮"
+            }
+          ]
+        }
+      ],
+      "10007100001": [
+        {
+          "code": "10007100001",
+          "display": "東和里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "東和里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "員林市"
+            }
+          ]
+        }
+      ],
+      "10007010061": [
+        {
+          "code": "10007010061",
+          "display": "茄南里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "茄南里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007100039": [
+        {
+          "code": "10007100039",
+          "display": "三多里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "三多里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "員林市"
+            }
+          ]
+        }
+      ],
+      "10007010028": [
+        {
+          "code": "10007010028",
+          "display": "南美里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "南美里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "彰化市"
+            }
+          ]
+        }
+      ],
+      "10007100038": [
+        {
+          "code": "10007100038",
+          "display": "三信里",
+          "designation": [
+            {
+              "language": "zh",
+              "value": "三信里"
+            }
+          ],
+          "property": [
+            {
+              "code": "district",
+              "valueString": "彰化縣"
+            },
+            {
+              "code": "city",
+              "valueString": "員林市"
+            }
+          ]
+        }
+      ]
+    },
+    "ris": {
+      "10007100003": [
+        {
+          "month": "11509",
+          "row": [
+            "10007100003",
+            "10007100",
+            "中正里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007100003",
+            "site_id": "彰化縣員林市",
+            "village": "中正里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007100003",
+            "site_id": "彰化縣員林市",
+            "village": "中正里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007010060": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010060",
+            "10007010",
+            "茄苳里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010060",
+            "site_id": "彰化縣彰化市",
+            "village": "茄苳里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010060",
+            "site_id": "彰化縣彰化市",
+            "village": "茄苳里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007010073": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010073",
+            "10007010",
+            "向陽里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010073",
+            "site_id": "彰化縣彰化市",
+            "village": "向陽里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010073",
+            "site_id": "彰化縣彰化市",
+            "village": "向陽里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007190005": [
+        {
+          "month": "11509",
+          "row": [
+            "10007190005",
+            "10007190",
+            "七星里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007190005",
+            "site_id": "彰化縣北斗鎮",
+            "village": "七星里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007190005",
+            "site_id": "彰化縣北斗鎮",
+            "village": "七星里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007100006": [
+        {
+          "month": "11509",
+          "row": [
+            "10007100006",
+            "10007100",
+            "和平里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007100006",
+            "site_id": "彰化縣員林市",
+            "village": "和平里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007100006",
+            "site_id": "彰化縣員林市",
+            "village": "和平里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007190014": [
+        {
+          "month": "11509",
+          "row": [
+            "10007190014",
+            "10007190",
+            "新生里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007190014",
+            "site_id": "彰化縣北斗鎮",
+            "village": "新生里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007190014",
+            "site_id": "彰化縣北斗鎮",
+            "village": "新生里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007100001": [
+        {
+          "month": "11509",
+          "row": [
+            "10007100001",
+            "10007100",
+            "東和里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007100001",
+            "site_id": "彰化縣員林市",
+            "village": "東和里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007100001",
+            "site_id": "彰化縣員林市",
+            "village": "東和里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007010061": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010061",
+            "10007010",
+            "茄南里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010061",
+            "site_id": "彰化縣彰化市",
+            "village": "茄南里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010061",
+            "site_id": "彰化縣彰化市",
+            "village": "茄南里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007100039": [
+        {
+          "month": "11509",
+          "row": [
+            "10007100039",
+            "10007100",
+            "三多里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007100039",
+            "site_id": "彰化縣員林市",
+            "village": "三多里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007100039",
+            "site_id": "彰化縣員林市",
+            "village": "三多里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007010028": [
+        {
+          "month": "11509",
+          "row": [
+            "10007010028",
+            "10007010",
+            "南美里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007010028",
+            "site_id": "彰化縣彰化市",
+            "village": "南美里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007010028",
+            "site_id": "彰化縣彰化市",
+            "village": "南美里"
+          },
+          "nameFields": {}
+        }
+      ],
+      "10007100038": [
+        {
+          "month": "11509",
+          "row": [
+            "10007100038",
+            "10007100",
+            "三信里"
+          ]
+        },
+        {
+          "month": "11511",
+          "row": {
+            "statistic_yyymm": "11511",
+            "district_code": "10007100038",
+            "site_id": "彰化縣員林市",
+            "village": "三信里"
+          },
+          "nameFields": {}
+        },
+        {
+          "month": "11510",
+          "row": {
+            "statistic_yyymm": "11510",
+            "district_code": "10007100038",
+            "site_id": "彰化縣員林市",
+            "village": "三信里"
+          },
+          "nameFields": {}
+        }
+      ]
+    }
+  },
+  "sourceOriginal": {
+    "zip": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    "member": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+    "signedODS": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.ods",
+      "blob": "70e0541fbf9f789da13d41b5e80b8a4d85929988",
+      "sha256": "4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7",
+      "source": "https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods",
+      "signedRows": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ]
+    },
+    "signedPDF": {
+      "path": "sources/villages/2026-changhua-indigenous-original-notice/official-notice.pdf",
+      "blob": "23d864f2edbfaa8ae351333a116b03d060114a37",
+      "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5",
+      "source": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+      "physicalPage": 10,
+      "visualOrPrintedHeadingEvidence": "同版文档第10页清楚印列0129双票种、0130平地、0131/0132山地、0133无"
+    },
+    "tvOriginal": {
+      "path": "sources/history-expansion/research/2026-changhua-special-council-village-returns/original-village-units.json.gz",
+      "blob": "1964abb9c2b0af7ce47fa4dd70ad55e9adc6f1dd",
+      "sha256": "0a92c9bb9a0a09ff525185bd1b7c481f3a56cb65ee7e9004b8be92edf58043aa",
+      "limitation": "TV plains mappedPrecinctStatistics exact, prior mappingStatus partial; signed original independently shows 0129,0130 only, all original other ballot stations zero; mountain direct original listed three."
+    },
+    "cecDirectory": {
+      "path": "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/official-directory.json",
+      "blob": "7d9ae5140c025791cd74d2c7900c71c269373d55",
+      "sha256": "91a41f09b3512733b608f984f1c841a755f6a96122f004c7b628e04b582e5228",
+      "source": "https://info.cec.gov.tw/vote2026/static/json/dist/10007_deptLi.json",
+      "uniqueExactTownVillage": [
+        "彰化市",
+        "002",
+        "下廍里"
+      ]
+    },
+    "ris": {
+      "archives": [
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11509.gz",
+          "git": "b6975f1af41ba88eb9f3bc529f0c05cadd47f335",
+          "sha256": "133aca38dd84baaf9217974102fb8b21aac9e2f225628af35f1120e93a40b9c6"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-1.gz",
+          "git": "716a0e77478a5efdaddd9725ad11252660556439",
+          "sha256": "782f069de2a4c5668c72151d3010981f7d2a1b27cab497401598e0e26b57cb56"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-2.gz",
+          "git": "eaa16d550a4a758a6a646432d7da97523098febf",
+          "sha256": "663f01e301b5b3f507cc8a355f84d689b973588a23fb50fad811f52fa6ce4629"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-3.gz",
+          "git": "c88948bbf2d94df878cdccb1401625767e7ecca7",
+          "sha256": "0659fab38f37e6dd77b8455287f71c98b9c1a82ab5ef09f6f139474ec75c98cb"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11510-4.gz",
+          "git": "75adf7f20c4db98642e1484a55d52b037f256152",
+          "sha256": "71d8596e06c26bee5b0a4070fe859414bc5f7aab418c35da6348e94ccd52604f"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-1.gz",
+          "git": "fdfd9b6502dd2e2ef8b25de5f96e0dc10ed806f2",
+          "sha256": "397b950e5c8a58f4d79bcb6b6dce7b36d5d6fc6c111917284fc21cbb484884f5"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-2.gz",
+          "git": "7bbcfa138aa6ecc5b7ea86ff094647f3eef3ff90",
+          "sha256": "a366d493d8bc14943935162916c714f9d7711cd9572648366452d056b3cf6a59"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-3.gz",
+          "git": "793dbc64f1f56d9115968b917c17462132c61712",
+          "sha256": "638b7fd8ac1fc08b3f655145a851e0a3c89875e4119eff10cf89ea221e63455a"
+        },
+        {
+          "file": "sources/history-expansion/research/2026-ris-cec-official-village-code-467/raw/11511-4.gz",
+          "git": "b5e222b4c059ba8520f048b123da2436adc684e2",
+          "sha256": "50d0ac93052caef13ad572fa9f7dba19f60d5300b2c79a32a90ca217e569c39c"
+        }
+      ],
+      "uniqueExactPeriods": [
+        {
+          "month": "11509",
+          "code": "10007010002",
+          "townCode": "10007010",
+          "village": "下廍里"
+        },
+        {
+          "month": "11510",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        },
+        {
+          "month": "11511",
+          "code": "10007010002",
+          "town": "彰化縣彰化市",
+          "village": "下廍里"
+        }
+      ]
+    }
+  },
+  "sourceExtra": {
+    "cdcBlob": "5ca910c8a475e01789b261df01d2387a53847114",
+    "cdcRawSha256": "2808e40862783128a3a362b9ae73a3b7aeacd196f93d0bf1a11c308ec7b79510",
+    "officialCodesScopeOnly": [
+      "10007010028",
+      "10007010060",
+      "10007010061",
+      "10007010073",
+      "10007100001",
+      "10007100003",
+      "10007100006",
+      "10007100038",
+      "10007100039",
+      "10007190005",
+      "10007190014"
+    ]
+  },
+  "geometry": {
+    "count": 591,
+    "sha": "9b45b4fe2989b203dd2553e9671243b54274dfecc603d95d2835ba8f4abc7211",
+    "file": "assets/village-history/2026-11-26-council-canonical/10007.json"
+  },
+  "pins": {
+    "plains": {
+      "file": "assets/village-elections/2026-council-plains/10007.json",
+      "old": "9d16789e4ac0be79d3d496ea66b9366eb8c60c79cd37764f841b665a30253675",
+      "current": "799af1b44c11d7fc2ac3b26f8f1a7dbeab389b0e848ea771e05b1f4659a556fb",
+      "oldBlob": "38555f4b78c6f635039ef8df55f3ef1ff783ca8a",
+      "newBlob": "00b85072c84c9c62faec0dfe86a6f54cc8e0bcb3",
+      "oldCount": 444,
+      "oldProv": 6,
+      "oldSingles": 411,
+      "oldGroups": 33,
+      "units": [
+        {
+          "id": "2026-11-28:council:10007:09:員林市:和平里、三多里",
+          "geometryMembers": [
+            {
+              "id": "10007100006",
+              "name": "和平里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "和平里",
+              "sha": "4f15d1b8f1216e97db0b24c72b9583f1893e1bc299fadd24719b545daf2c5163"
+            },
+            {
+              "id": "10007100039",
+              "name": "三多里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "三多里",
+              "sha": "3170425b1c9b49ea681037345f59b6e58876ca4a1ffa5a176960b40f698cf37b"
+            }
+          ],
+          "type": "combined"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:員林市:東和里、中正里",
+          "geometryMembers": [
+            {
+              "id": "10007100001",
+              "name": "东和里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "東和里",
+              "sha": "d8d5d5e4dbaad0d2475410f4f272e6f366d49008ca090dddab692f68d81abeab"
+            },
+            {
+              "id": "10007100003",
+              "name": "中正里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "中正里",
+              "sha": "15dbfc809729e58ebaa3e25b32ead774dc07454dc91190239d23eccd3702808e"
+            }
+          ],
+          "type": "combined"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:彰化市:南美里、向陽里",
+          "geometryMembers": [
+            {
+              "id": "10007010028",
+              "name": "南美里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "南美里",
+              "sha": "4819d8e1e1cd2f0dc67dc78d2896c40cfa8159d45a8ceb83daa9cdb75bdf9183"
+            },
+            {
+              "id": "10007010073",
+              "name": "向阳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "向陽里",
+              "sha": "17cb342fb67f09d03aed4e4391f76522147b3e4935d4deb0f3a20153d99b76c0"
+            }
+          ],
+          "type": "combined"
+        },
+        {
+          "id": "2026-11-28:council:10007:09:彰化市:茄苳里、茄南里",
+          "geometryMembers": [
+            {
+              "id": "10007010060",
+              "name": "茄苳里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "茄苳里",
+              "sha": "ae980eb701549ae8b1fd084ca3d5cd735b803572b864a01f450144692341c359"
+            },
+            {
+              "id": "10007010061",
+              "name": "茄南里",
+              "town": "彰化市",
+              "townId": "10007010",
+              "nameOfficial": "茄南里",
+              "sha": "60b118187a4219994476c9b1c6841bf9b4432e621ace8517ae7be2069162d8bf"
+            }
+          ],
+          "type": "combined"
+        }
+      ]
+    },
+    "mountain": {
+      "file": "assets/village-elections/2026-council-mountain/10007.json",
+      "old": "7623d5626ee8861012ecd39ce5358a5befdd2509e05e5bcf8c53e1fc5e9862b0",
+      "current": "70dc2d69e415ecdb7aaf4f48d82f0c96441b484958907cc18d4710de3fb6c8a6",
+      "oldBlob": "6f7139fec1e2fa3e9594ce527114d562d8e0a2b6",
+      "newBlob": "27fbe0f3f25e0ebc6a336c998076666f219fc5cb",
+      "oldCount": 465,
+      "oldProv": 6,
+      "oldSingles": 430,
+      "oldGroups": 35,
+      "units": [
+        {
+          "id": "2026-11-28:council:10007:10:北斗鎮:七星里、新生里",
+          "geometryMembers": [
+            {
+              "id": "10007190005",
+              "name": "七星里",
+              "town": "北斗镇",
+              "townId": "10007190",
+              "nameOfficial": "七星里",
+              "sha": "e6fba97ef2674f83bc429220d982e771f2af0c3a74be6e25dd25e237bc26715f"
+            },
+            {
+              "id": "10007190014",
+              "name": "新生里",
+              "town": "北斗镇",
+              "townId": "10007190",
+              "nameOfficial": "新生里",
+              "sha": "d993aad41fffa83f05dd809a41db3c8c7d7a52573ed50247e6059e408eb1c2a3"
+            }
+          ],
+          "type": "combined"
+        },
+        {
+          "id": "2026-11-28:council:10007:10:員林市:和平里、三信里",
+          "geometryMembers": [
+            {
+              "id": "10007100006",
+              "name": "和平里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "和平里",
+              "sha": "4f15d1b8f1216e97db0b24c72b9583f1893e1bc299fadd24719b545daf2c5163"
+            },
+            {
+              "id": "10007100038",
+              "name": "三信里",
+              "town": "员林市",
+              "townId": "10007100",
+              "nameOfficial": "三信里",
+              "sha": "23b13908b7bf049ed2f88f19511bdd4c01cb3c428647f109bedcf9ceb43c4413"
+            }
+          ],
+          "type": "combined"
+        }
+      ]
+    }
+  },
+  "PDFphysicalPages": [
+    6,
+    10,
+    45,
+    46,
+    48,
+    75
+  ],
+  "excluded": [
+    "方苑三村 group signed only 路上, original conflicting membership not split",
+    "彰化延和里 plains prior official reporting registered15 vs signed scope 10, explicit unresolved; preserve previous",
+    "old seven zero reporting scopes unchanged",
+    "nonapplicable opposite-ballot explicit zero stations excluded",
+    "historical reference 2026-11-26, no voting-day legal boundary"
+  ],
+  "expectedNewFormalOnly": {
+    "rawUnits": 6,
+    "voteCells": 24,
+    "statistics": 24,
+    "officialVillageCodes": 0,
+    "singleReference": 0,
+    "wholeReference": 6
+  },
+  "noRef": true
+}

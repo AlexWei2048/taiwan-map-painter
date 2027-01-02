@@ -80,6 +80,7 @@ function auditDirect(read,s,h){
 const noticeRoot='reports/research-handoffs/20261224-changhua-combined-notice/';
 const noticeSource='783-original-notice-covered-20261224';
 function audit(read,s,h){
+ const newer=require('./council-reporting-changhua-20270102-sixteen.cjs').check(read,s,h);if(newer.rows.length){const prior=audit(read,newer.base,h);return {checks:prior.checks+newer.checks,issues:prior.issues};}
  s=require("../history-village-core.js").changhua2026OfficialCodesPrior(s)??s;
  const additional=require('./council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,s,h);if(additional.rows.length){const old=audit(read,additional.base,h);return {checks:old.checks+additional.checks,issues:old.issues};}
  if(!s.acceptance?.noticeExtensionUnits)return auditDirect(read,s,h);
@@ -115,6 +116,7 @@ function audit(read,s,h){
 }
 
 function archiveOverlap(read,s,printedPath){
+ const newer=require('./council-reporting-changhua-20270102-sixteen.cjs').check(read,s);if(newer.rows.length){const prior=archiveOverlap(read,newer.base,printedPath);return {linked:prior.linked+newer.archiveRows,archiveOnly:prior.archiveOnly-newer.archiveRows,statisticsAlreadyPublished:prior.statisticsAlreadyPublished+newer.archiveRows*4,newlyPromotedArchiveRows:newer.archiveRows,newIndependentOriginalRows:newer.freshRows,newFormalOriginalRows:newer.rows.length};}
  const b=s.ballot;
  A.equal(printedPath,oldFile(b));
  const printed=read(printedPath).units,form=new Map(s.units.map(u=>[key(u.townOfficial,u.nameOfficial),u])),linked=new Set();

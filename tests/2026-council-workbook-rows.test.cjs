@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs');
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),C=require('../history-village-core.js');
-const ui=fs.readFileSync('history-villages.js','utf8'),source=s=>new Function('loaded',ui.slice(ui.indexOf('const mc122SourcePins='),ui.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]});
+const ui=fs.readFileSync('history-villages.js','utf8'),source=s=>new Function('loaded','C',ui.slice(ui.indexOf('const mc122SourcePins='),ui.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]},C);
 test('2026 council source rows are same-source, exact member locators and existing links retain priority',()=>{
  const manifest=read('assets/village-elections/manifest.json');let shards=0,units=0,cells=0,rowRefs=0,addedUnits=0,addedCells=0,addedRows=0;const counties=new Set();
  for(const d of manifest.datasets.filter(d=>d.year===2026&&d.office==='council'&&['plains','mountain'].includes(d.ballot)))for(const e of d.counties){
@@ -75,7 +75,7 @@ test('Changhua twelve exact parent aliases preserve both legacy routes across al
  function nullSafePresentation(s,u){return u}
  const proof=read('reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json'),computed=[];
  for(const [b,n,clones,lu] of [['regional',591,308,31],['plains',439,241,26],['mountain',460,240,25]]){
-  const raw=read('assets/village-elections/2026-council-'+b+'/10007.json'),before=JSON.stringify(raw),units=raw.units.map(u=>displayUnit(raw,u)),q=proof.rows[b]||[],by=new Map(q.map(x=>[x.unit.id,x.unit])),fn=source(raw);
+  const raw=require('./helpers/changhua-2026-original16-proof.cjs').verifyAndPriorChanghua16(read('assets/village-elections/2026-council-'+b+'/10007.json')),before=JSON.stringify(raw),units=raw.units.map(u=>displayUnit(raw,u)),q=proof.rows[b]||[],by=new Map(q.map(x=>[x.unit.id,x.unit])),fn=source(raw);
   A.equal(units.length,n);A.equal(units.filter((u,i)=>u!==raw.units[i]).length,clones);A.equal(units.filter(u=>u.townCode==='10007020').length,lu);
   for(const n of new Set(units.map(u=>u.townOfficial)))A.equal(new Set(units.filter(u=>u.townOfficial===n).map(u=>u.townCode)).size,1,n);
   for(const key of ['source:2026-mayor:10007:鹿港鎮','source:2026-council:10007:鹿港鎮','10007020'])A.equal(changhua2026TownRoute(key,[raw]),'10007020');
@@ -95,4 +95,13 @@ test('Changhua twelve exact parent aliases preserve both legacy routes across al
   computed.push(raw);
  }
  for(const key of ['source:2026-mayor:10007:鹿港鎮','source:2026-council:10007:鹿港鎮','10007020'])A.equal(changhua2026TownRoute(key,computed),'10007020');
+});
+
+
+test('Changhua sixteen new independently verified reporting rows have exact original links and only eight narrow city display aliases',()=>{
+ const block=ui.slice(ui.indexOf('const changhua2026TownScopePins'),ui.indexOf('let comparisonCache')),sourceBlock=ui.slice(ui.indexOf('const mc122SourcePins='),ui.indexOf('function sourceFor(u)'));
+ for(const [b,n,aliases]of [['plains',9,5],['mountain',7,3]]){const s=read('assets/village-elections/2026-council-'+b+'/10007.json'),proof=require('../scripts/council-reporting-changhua-20270102-sixteen.cjs').check(read,s,read('assets/history-2026.json')),before=JSON.stringify(s),{sourceInfo,displayUnit}=new Function('C','loaded','presentationUnit',block+'\n'+sourceBlock+';return {sourceInfo,displayUnit}')(C,{shards:[s]},(s,u)=>u);let clone=0;
+  A.equal(proof.rows.length,n);for(const u of proof.rows){const v=displayUnit(s,u),r=sourceInfo(v);if(v!==u){clone++;A.equal(v.townCode,'10007010');A.deepEqual(v,{...u,townCode:v.townCode});}A.equal(r?.id,u.sourceId);A.equal(r.url,'https://vote.cec.gov.tw/home/assets/all.zip');A.equal(r.sha256,'3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10');A.equal(r.delivery,'verified_council_workbook');A.equal(r.file,'reports/research-handoffs/'+u.sourceId+'/proof.json');for(const change of [x=>x.sourceId='wrong',x=>x.statistics.valid_votes++,x=>x.votes[0][1]++,x=>x.stationEvidence[0].sourceFile='wrong',x=>x.sourceCode='10007000000']){const wrong=structuredClone(v);change(wrong);A.equal(sourceInfo(wrong),null);}}
+  A.equal(clone,aliases);A.equal(JSON.stringify(s),before);
+ }
 });
