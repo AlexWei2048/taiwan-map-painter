@@ -19,7 +19,7 @@ function changed(){state.page=0;ballotPages.clear();draw();root.dispatchEvent(ne
 function setRange(town='',unit='',county=''){
  // A county shard already contains all its towns. Only a new county needs another load.
  if(context?.county!==county){state.candidate='';state.party='';state.district='';currentKey=''}
- state.town=town;state.unit=unit;selected=unit||null;if(!town)state.district='';state.query='';state.page=0;
+ state.town=changhua2026TownRoute(town,loaded?.shards||loaded?.panels?.flatMap(p=>p.data?.shards||[]));state.unit=unit;selected=unit||null;if(!town)state.district='';state.query='';state.page=0;
 }
 function chooseRange(county='',town='',unit=''){if(root.History2022View.setVillageRange({county,town,unit}))root.dispatchEvent(new Event('site-route-commit'))}
 function fullCountyCoverage(d){
@@ -81,6 +81,7 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  let units=entry?C.reportingUnits(await shard(entry)).filter(u=>u.town===town):[];
  if(!units.length&&office==='township'&&ballot==='regional'){const alt=m.datasets.find(x=>x.office===office&&x.year===Number(year)&&x.ballot==='mountain')?.counties.find(c=>c.name===county);if(alt){units=(await shard(alt)).units.filter(u=>u.town===town);if(units.length)ballot='mountain';}}
  if(!units.length)return null;
+ if(office==='council'&&Number(year)===2026&&county==='彰化县'&&['plains','mountain'].includes(ballot)&&entry){const raw=await shard(entry);units=units.map(u=>changhua2026DisplayTown(raw,u));}
  const codes=[...new Set(units.map(u=>u.townCode))];
  if(codes.length!==1)return null;
  let districtCode='';
@@ -133,7 +134,30 @@ function presentationUnit(s,u){
  return {...u,name:'槺榔里',villageDisplayNote:taoyuan2014KanglangDisplayNote};
 }
 function spectrumUnits(s){return C.reportingUnits(s).map(u=>displayUnit(s,u))}
+// Presentation-only aliases for the 15 admitted #783 whole groups. Each official parent is
+// corroborated by exact same-ballot old single-village RIS code prefixes and matching printed town.
+// Keep the old synthetic route key for compatibility, never rewrite the stored official directory code.
+const changhua2026TownScopePins=Object.freeze({"10007010":["彰化市",["2026-11-28:council:10007:10:彰化市:茄苳里、茄南里"]],"10007020":["鹿港鎮",["2026-11-28:council:10007:10:鹿港鎮:順興里、埔崙里"]],"10007030":["和美鎮",["2026-11-28:council:10007:10:和美鎮:竹園里、中圍里","2026-11-28:council:10007:10:和美鎮:竹營里、大霞里"]],"10007040":["線西鄉",["2026-11-28:council:10007:10:線西鄉:寓埔村、溝內村"]],"10007060":["福興鄉",["2026-11-28:council:10007:10:福興鄉:外埔村、大崙村"]],"10007070":["秀水鄉",["2026-11-28:council:10007:09:秀水鄉:安溪村、莊雅村"]],"10007080":["花壇鄉",["2026-11-28:council:10007:10:花壇鄉:永春村、長春村"]],"10007110":["溪湖鎮",["2026-11-28:council:10007:10:溪湖鎮:光平里、太平里"]],"10007120":["田中鎮",["2026-11-28:council:10007:10:田中鎮:復興里、平和里"]],"10007130":["大村鄉",["2026-11-28:council:10007:09:大村鄉:大村村、南勢村、茄苳村"]],"10007150":["埔心鄉",["2026-11-28:council:10007:10:埔心鄉:東門村、太平村"]],"10007200":["二林鎮",["2026-11-28:council:10007:09:二林鎮:北平里、中西里","2026-11-28:council:10007:09:二林鎮:東興里、後厝里","2026-11-28:council:10007:09:二林鎮:趙甲里、萬興里"]]});
+function changhua2026Scope(s){
+ return s?.year===2026&&s.electionDate==='2026-11-28'&&s.nature==='regular'&&s.office==='council'&&s.countyCode==='10007'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='ch783_'+s.ballot+'_verified_whole_villages_from_archive';
+}
+function changhua2026SameTown(s,code){
+ const pin=changhua2026TownScopePins[code];if(!pin||!changhua2026Scope(s))return '';
+ const key='source:2026-council:10007:'+pin[0];
+ return s.units.some(v=>v.countyCode==='10007'&&v.townOfficial===pin[0]&&v.townCode===key&&v.townCodeStatus==='internal_source_key_not_official_code'&&v.sourceCodeStatus==='official_ris_election_period_corroborated'&&/^10007[0-9]{6}$/.test(v.sourceCode)&&v.sourceCode.slice(0,8)===code&&v.sourceCodeEvidence?.proofFile==='sources/history-expansion/research/2026-changhua-indigenous-ris-cec-code/evidence.json')?key:'';
+}
+function changhua2026TownRoute(town,shards){
+ if(!Object.hasOwn(changhua2026TownScopePins,town))return town;
+ return (shards||[]).map(s=>changhua2026SameTown(s,town)).find(Boolean)||town;
+}
+function changhua2026DisplayTown(s,u){
+ const p=changhua2026TownScopePins[u.townCode];
+ if(!p||!changhua2026Scope(s)||u.countyCode!=='10007'||u.sourceId!=='20270101-changhua-783-fifteen-whole-groups'||u.townOfficial!==p[0]||!p[1].includes(u.id)||u.cecTownId!==u.townCode.slice(5)||u.townCodeStatus!=='same_election_cec_directory'||u.unitType!=='combined'||u.sourceCode!==null||u.sourceCodeStatus!=='combined_original_reporting_unit_no_member_allocation'||!u.stationEvidence?.length||!u.stationEvidence.every(e=>e.sourcePR===783&&e.sourceFile==='reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json'&&e.originalWorkbookSha256==='3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10'))return u;
+ const key=changhua2026SameTown(s,u.townCode);
+ return key?{...u,townCode:key}:u;
+}
 function displayUnit(s,u){
+ const ch=changhua2026DisplayTown(s,u);if(ch!==u)return ch;
  // Hsinchu 2026 legacy intake kept internal town keys while later verified rows use official directory codes. Normalize presentation only, not original stored unit identity.
  if(s.year===2026&&s.office==='council'&&s.countyCode==='10004'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages'&&/^source:2026-mayor:10004:/.test(u.townCode)&&/^\d{3}$/.test(u.cecTownId))return {...u,townCode:'10004'+u.cecTownId};
  return presentationUnit(s,u);
@@ -239,6 +263,7 @@ async function load(){const run=++request;pending=true;error='';allData=null;bal
   allData=panels;const units=allRangeUnits(panels);
   loaded={d,units,candidates:new Map(panels.flatMap(p=>p.data?[...p.data.candidates].map(([id,c])=>[p.ballot+'|'+id,c]):[])),panels};
   state.district='';state.candidate='';if(state.party&&![...loaded.candidates.values()].some(c=>c.party===state.party))state.party='';
+  state.town=changhua2026TownRoute(state.town,panels.flatMap(p=>p.data?.shards||[]));
   if(state.town&&!units.some(u=>u.townCode===state.town))state.town='';
   const unit=units.find(u=>u.id===state.unit&&(!state.town||state.town===u.townCode));if(unit)state.town=unit.townCode;else state.unit='';
   selected=state.unit||null;pending=false;draw();return;
@@ -249,6 +274,7 @@ async function load(){const run=++request;pending=true;error='';allData=null;bal
  if(state.party&&![...candidates.values()].some(c=>c.party===state.party))state.party='';
  if(state.district&&!units.some(u=>u.districtCode===state.district))state.district='';
  const eligible=units.filter(u=>!state.district||u.districtCode===state.district);
+ state.town=changhua2026TownRoute(state.town,loaded.shards);
  if(state.town&&!eligible.some(u=>u.townCode===state.town))state.town='';
  const unit=eligible.find(u=>u.id===state.unit&&(!state.town||state.town===u.townCode));
  if(unit)state.town=unit.townCode;else state.unit='';
@@ -377,7 +403,8 @@ function sourceInfo(u){
  const whole=wholePins[u.id];
  if(whole&&member&&shard.year===2026&&shard.electionDate==='2026-11-28'&&shard.office==='council'&&shard.nature==='regular'&&shard.ballot===whole[0]&&shard.coverageScope===whole[1]&&shard.countyCode===whole[2].countyCode){
   const expected=JSON.stringify(whole[2]);
-  if(JSON.stringify(original)===expected&&JSON.stringify(u)===expected&&whole[2].stationEvidence.every(e=>e.originalWorkbookSha256===member[1])){
+  const presentationAlias=whole[2].sourceId==='20270101-changhua-783-fifteen-whole-groups'?JSON.stringify({...whole[2],townCode:'source:2026-council:10007:'+whole[2].townOfficial}):expected;
+  if(JSON.stringify(original)===expected&&[expected,presentationAlias].includes(JSON.stringify(u))&&whole[2].stationEvidence.every(e=>e.originalWorkbookSha256===member[1])){
    const locator=original.county+' · 县表3-2 · 第'+Number(original.districtCode)+'选举区 · 第'+original.sourceRows.join('、')+'行';
    return {url:'https://vote.cec.gov.tw/home/assets/all.zip',file:member[0],sha256:member[1],delivery:'verified_council_workbook',locator};
   }
