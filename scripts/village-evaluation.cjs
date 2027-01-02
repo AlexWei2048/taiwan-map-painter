@@ -96,10 +96,16 @@ function evaluate(s,total,tasks,errors,review){
   for(const t of tasks)if(!t.fields.includes('remaining_village_scope'))t.fields.push('remaining_village_scope');
  }
  if(validation||conflict)errors.push({file:s.file,issues:parent.issues,reason:'data conflict'});
+ // The newly admitted Changhua whole groups can share the printed town name
+ // with an older source-coded parent. A gap belongs to its original unit's
+ // exact townCode, never every parent with that display name.
+ const exactChanghuaParents=s.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.nature==='regular'&&s.countyCode==='10007'&&['plains','mountain'].includes(s.ballot)&&s.acceptance?.fifteenWholeGroupEvidence==='reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json';
+ const townByUnit=exactChanghuaParents?new Map(s.units.map(u=>[u.id,u.townCode])):null;
+ if(townByUnit){const taskCodes=new Set(tasks.map(t=>t.townCode));if(townByUnit.size!==s.units.length||issues.some(i=>!townByUnit.has(i.unitId)||!taskCodes.has(townByUnit.get(i.unitId))))throw Error('Changhua exact village-gap parent identity mismatch');}
  for(const t of tasks){
   if(!t.fields.includes('election_date_roster'))t.fields.push('election_date_roster','historical_divisions','station_mapping_review');
   if(t.townCode.startsWith('source:'))t.fields.push('official_town_code');
-  const local=issues.filter(i=>i.town===t.town);
+  const local=issues.filter(i=>townByUnit?townByUnit.get(i.unitId)===t.townCode:i.town===t.town);
   if(local.length)t.unitGaps=local.map(i=>[i.unitId,i.name,i.fields]);
   const missing=[...new Set(s.units.filter(u=>u.townCode===t.townCode&&u.statisticsCoverage==='partial_original').flatMap(u=>u.missingStatisticsFields))];
   for(const k of missing)t.fields.push('village_statistics:'+k);

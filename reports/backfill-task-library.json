@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "6fa3aef2f785d0b0e34dbbb528be2e7296d1df46",
+  "revision": "e116822a510efa52ff8cf7384f69bd52b6574fcc",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4697,
+  "taskCount": 4701,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3366,
+    "P3": 3370,
     "P4": 341
   },
   "byYear": {
@@ -34,7 +34,7 @@
     "2010": 89,
     "2012": 91,
     "2014": 158,
-    "2016": 74,
+    "2016": 78,
     "2018": 152,
     "2020": 74,
     "2022": 132,
@@ -42,7 +42,7 @@
     "2026": 121
   },
   "byOffice": {
-    "legislative": 1071,
+    "legislative": 1075,
     "provincial-council": 252,
     "council": 1283,
     "township": 789,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3782,
+    "unverified": 3786,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -96672,6 +96672,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "4c88fa0717ef45b08cb51764",
+      "year": 2016,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "55b8ed598e8662e722e1bddc",
       "year": 2016,
       "office": "legislative",
@@ -96822,6 +96846,30 @@
       "electorate": "",
       "level": "county",
       "county": "高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "732b414f4c0c86781653cdf4",
+      "year": 2016,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -97032,6 +97080,30 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "a2cd97ead9e29ed6f54b7635",
+      "year": 2016,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "a8d3a2bccd1d690cb8a6c2d8",
       "year": 2016,
       "office": "legislative",
@@ -97146,6 +97218,30 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "c1be7d332e8604cd86b5eb0e",
+      "year": 2016,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台南市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
