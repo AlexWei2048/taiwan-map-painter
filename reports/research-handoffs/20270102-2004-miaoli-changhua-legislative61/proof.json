@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "base": "2bd491db33dd0be6a794342f80279157194e2698",
+  "date": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "priorProof": "reports/research-handoffs/20261230-2005-miaoli-changhua-township61/proof.json",
+  "priorProofSHA256": "9847d80140f934555a9d307086cce8083c1dec2a8680bff2ac87b0729a0f1eda",
+  "formalDataUnchanged": true,
+  "sourceCodesUnchanged": true,
+  "counties": {
+    "10005": {
+      "sourceFile": "assets/village-elections/2004-legislative-regional/10005.json",
+      "oldShardSHA256": "d9988d76235fc27a8072dc7db5abf730f25e1ab5a82b5261bd2053f36f142b24",
+      "unitCodes": {
+        "03:005:01:004:0076": "10005040001",
+        "03:005:01:004:0077": "10005040002",
+        "03:005:01:004:0078": "10005040003",
+        "03:005:01:004:0079": "10005040004",
+        "03:005:01:004:0080": "10005040005",
+        "03:005:01:004:0081": "10005040006",
+        "03:005:01:004:0082": "10005040007",
+        "03:005:01:004:0083": "10005040008",
+        "03:005:01:004:0085": "10005040010",
+        "03:005:01:004:0086": "10005040023",
+        "03:005:01:004:0087": "10005040011",
+        "03:005:01:004:0088": "10005040012",
+        "03:005:01:004:0089": "10005040013",
+        "03:005:01:004:0090": "10005040014",
+        "03:005:01:004:0091": "10005040015",
+        "03:005:01:004:0092": "10005040016",
+        "03:005:01:004:0093": "10005040017",
+        "03:005:01:004:0095": "10005040019",
+        "03:005:01:004:0096": "10005040020",
+        "03:005:01:004:0097": "10005040021",
+        "03:005:01:004:0098": "10005040022"
+      },
+      "held": [
+        {
+          "id": "03:005:01:004:0084",
+          "name": "龍鳳里"
+        },
+        {
+          "id": "03:005:01:004:0094",
+          "name": "公館里"
+        }
+      ],
+      "oldRuntime": {
+        "matched": 157,
+        "groups": 0,
+        "locations": 50
+      },
+      "originalRows": 23,
+      "originalVotes": 230,
+      "originalStats": 92,
+      "sourceFiles": [
+        {
+          "sha256": "a14884484d48cce3e298fb27ab01bfb70998835ded71e06bbe2c3194f6a833f4",
+          "bytes": 1354275,
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_005_00_000_0000.json"
+        },
+        {
+          "sha256": "ca4362147fe59090589917d7b840b65b42aeefef93b5d29665ae9888c49e728d",
+          "bytes": 146605,
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_005_00_000_0000.json"
+        },
+        {
+          "sha256": "99cf2aab6e9cde55105ac0367aefbdda26cecf1569f98ffe41d72e14acda5134",
+          "bytes": 9936,
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_005_00_000_0000.json"
+        },
+        {
+          "sha256": "2e87f4a8203c1b7504bee86e079388c8ad391ce8e85510a0fa8fcffd91ea9b3b",
+          "bytes": 91498,
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_005_00_000_0000.json"
+        }
+      ],
+      "totals": [
+        50747,
+        29626,
+        29370,
+        256
+      ],
+      "geometry": {
+        "file": "assets/village-history/2011-01-01/10005-2008-reference.json",
+        "SHA256": "fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf",
+        "selectedGeometrySHA256": "615f3a2c7b2389333beb3dfba508e9589ceef40a4569eb38757c0391172f1bda",
+        "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10005.json",
+        "rawAtlasSHA256": "cc9252dd9a7afa970e1e340a17746f332425b75e54886b7a77e45272d4e874e9",
+        "limitations": "Historical 2011 reference only; no legal election-day boundary or inferred official source code. Reuse exact existing same-day council asset (no duplication).",
+        "geometryFiles": [
+          "assets/village-history/2011-01-01/10005-2008-reference.json",
+          "assets/village-history/2011-01-01/10005-2005-council-stable-roster-reference.json"
+        ],
+        "geometryLengths": [
+          215,
+          21
+        ],
+        "geometrySHA256s": [
+          "fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf",
+          "615f3a2c7b2389333beb3dfba508e9589ceef40a4569eb38757c0391172f1bda"
+        ],
+        "parentOldCodedReference": "assets/village-history/2011-01-01/10005-2008-stable-roster-reference.json",
+        "parentOldCodedReferenceSHA256": "820cf76b937e3c119cc2db0ac0183df72f7bfd7658e78bef66f41e44d62a6287",
+        "priorReference": "assets/village-history/2011-01-01/10005-2012-stable-reference.json",
+        "priorReferenceSHA256": "24914689483f95abbd67d2099e815a1944a0de5cee33d2ddd008edfebfc3e93e",
+        "priorCouncilReference": "assets/village-history/2011-01-01/10005-2005-council-stable-roster-reference.json",
+        "priorCouncilReferenceSHA256": "615f3a2c7b2389333beb3dfba508e9589ceef40a4569eb38757c0391172f1bda",
+        "rawAtlasPropertyExactCount": 21,
+        "maxIntersectionArea": 0,
+        "subsetExactObjectCount": 21,
+        "sourceTopologyRawAndProjected": {
+          "exactProjectionPaths": 265,
+          "pairCount": 83,
+          "maxRawIntersectionArea": 0,
+          "maxProjectedIntersectionArea": 0,
+          "invalidPairs": []
+        }
+      },
+      "newRuntime": {
+        "matched": 178,
+        "groups": 0,
+        "locations": 50
+      }
+    },
+    "10007": {
+      "sourceFile": "assets/village-elections/2004-legislative-regional/10007.json",
+      "oldShardSHA256": "cf216f3e8b11b24405df8370abaebf69b226a417dabd6e1535c064006066b830",
+      "unitCodes": {
+        "03:007:01:010:0225": "10007100001",
+        "03:007:01:010:0226": "10007100002",
+        "03:007:01:010:0227": "10007100003",
+        "03:007:01:010:0228": "10007100004",
+        "03:007:01:010:0229": "10007100005",
+        "03:007:01:010:0230": "10007100006",
+        "03:007:01:010:0231": "10007100007",
+        "03:007:01:010:0232": "10007100008",
+        "03:007:01:010:0233": "10007100009",
+        "03:007:01:010:0234": "10007100010",
+        "03:007:01:010:0235": "10007100011",
+        "03:007:01:010:0236": "10007100012",
+        "03:007:01:010:0237": "10007100013",
+        "03:007:01:010:0238": "10007100014",
+        "03:007:01:010:0239": "10007100015",
+        "03:007:01:010:0240": "10007100016",
+        "03:007:01:010:0241": "10007100040",
+        "03:007:01:010:0242": "10007100041",
+        "03:007:01:010:0243": "10007100017",
+        "03:007:01:010:0244": "10007100018",
+        "03:007:01:010:0245": "10007100019",
+        "03:007:01:010:0246": "10007100037",
+        "03:007:01:010:0247": "10007100038",
+        "03:007:01:010:0248": "10007100039",
+        "03:007:01:010:0249": "10007100020",
+        "03:007:01:010:0250": "10007100021",
+        "03:007:01:010:0251": "10007100022",
+        "03:007:01:010:0252": "10007100023",
+        "03:007:01:010:0253": "10007100024",
+        "03:007:01:010:0254": "10007100025",
+        "03:007:01:010:0255": "10007100026",
+        "03:007:01:010:0256": "10007100027",
+        "03:007:01:010:0257": "10007100028",
+        "03:007:01:010:0258": "10007100029",
+        "03:007:01:010:0260": "10007100031",
+        "03:007:01:010:0261": "10007100032",
+        "03:007:01:010:0262": "10007100033",
+        "03:007:01:010:0263": "10007100034",
+        "03:007:01:010:0264": "10007100035",
+        "03:007:01:010:0265": "10007100036"
+      },
+      "held": [
+        {
+          "id": "03:007:01:010:0259",
+          "name": "大峰里"
+        }
+      ],
+      "oldRuntime": {
+        "matched": 487,
+        "groups": 0,
+        "locations": 31
+      },
+      "originalRows": 41,
+      "originalVotes": 779,
+      "originalStats": 164,
+      "sourceFiles": [
+        {
+          "sha256": "5ab4d6f268df5546654e1734dc087d35776b62c9eefd619cf2e88c8a4245ae80",
+          "bytes": 5644898,
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_007_00_000_0000.json"
+        },
+        {
+          "sha256": "f751520947c06d098ae9bf70ff9323ee5afe606190240f4f465c0a2d2a906126",
+          "bytes": 322318,
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/L/03_007_00_000_0000.json"
+        },
+        {
+          "sha256": "77ef5ba2190f38a83f394cadae7f6816e288ce26f3e0fe626d11d5ab1f06271a",
+          "bytes": 14397,
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_007_00_000_0000.json"
+        },
+        {
+          "sha256": "da7bcb977c2539161d15953cbdabeab5e4e4f66ddef895b4206597af26afeb55",
+          "bytes": 250265,
+          "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/d36526e5df9fd2ca60c91b0efba2cbf9/D/03_007_00_000_0000.json"
+        }
+      ],
+      "totals": [
+        89772,
+        58175,
+        57535,
+        640
+      ],
+      "geometry": {
+        "file": "assets/village-history/2011-01-01/10007-2008-reference.json",
+        "SHA256": "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+        "selectedGeometrySHA256": "50428048613644bf8e7df14698d914c0e375e3b8369c848702734620ed8e521e",
+        "rawAtlasURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10007.json",
+        "rawAtlasSHA256": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+        "limitations": "Historical 2011 reference only; no legal election-day boundary or inferred official source code. Reuse exact existing same-day council asset (no duplication).",
+        "geometryFiles": [
+          "assets/village-history/2011-01-01/10007-2008-reference.json",
+          "assets/village-history/2011-01-01/10007-1996-1998-glyph-reference-1.json",
+          "assets/village-history/2011-01-01/10007-2005-council-stable-roster-reference.json"
+        ],
+        "geometryLengths": [
+          545,
+          1,
+          40
+        ],
+        "geometrySHA256s": [
+          "763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b",
+          "6ea5e6410ac1a85b36c3bbb9e2626e49a9f00bb4ed9f6202d21617b5982a042e",
+          "50428048613644bf8e7df14698d914c0e375e3b8369c848702734620ed8e521e"
+        ],
+        "parentOldCodedReference": "assets/village-history/2011-01-01/10007-2008-stable-roster-reference.json",
+        "parentOldCodedReferenceSHA256": "62df78272468c912bbbf4f82f8a5e0dcaa3d212149924e6a99e4d43d7d98c757",
+        "priorReference": "assets/village-history/2011-01-01/10007-2012-stable-reference.json",
+        "priorReferenceSHA256": "369b53c1b3efa9bd063271c3fe786a47211b416f880f40e65d6cbfebe1cee9eb",
+        "priorCouncilReference": "assets/village-history/2011-01-01/10007-2005-council-stable-roster-reference.json",
+        "priorCouncilReferenceSHA256": "50428048613644bf8e7df14698d914c0e375e3b8369c848702734620ed8e521e",
+        "rawAtlasPropertyExactCount": 40,
+        "maxIntersectionArea": 0,
+        "subsetExactObjectCount": 40,
+        "sourceTopologyRawAndProjected": {
+          "exactProjectionPaths": 586,
+          "pairCount": 167,
+          "maxRawIntersectionArea": 0,
+          "maxProjectedIntersectionArea": 0,
+          "invalidPairs": []
+        }
+      },
+      "newRuntime": {
+        "matched": 527,
+        "groups": 0,
+        "locations": 31
+      }
+    }
+  },
+  "historicalRIS": {
+    "archive": "sources/history-expansion/research/2004-2005-taoyuan-stable515/originals.tar.gz",
+    "sha256": "f0b88f5414d13ac291260dfee5e36289bdc2e5106a0f68461fe62e38fbdb9f47",
+    "checks": [
+      {
+        "file": "ris0.zip",
+        "member": "vill9401b.b5",
+        "sha256": "efd1a6cafa06cb14d5a1f59134200c23c89082874a314c1ef9ad669c872fa5b8",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris1.zip",
+        "member": "vill9404b.txt",
+        "sha256": "b48f6520ff7335a0dd9d85a2c3a7630174d9064e6074c8a15a48fbaba2cfb400",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris2.zip",
+        "member": "vill9406b",
+        "sha256": "674b68647c17bc4185dcacd4edfecd57e5af7f9d19dec97d7af7ebbe1ee1d87e",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris3.zip",
+        "member": "vill9409b",
+        "sha256": "7080a1d527118f3044445aad4b6be45bb650bd8f9ec2b53089071b9120cc783d",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris4.zip",
+        "member": "vill9412b",
+        "sha256": "320e94f3074e9801f8765f5b0d467e5958a54c08ba0461ef0d55991acb2f57ac",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris5.zip",
+        "member": "vill9503b",
+        "sha256": "5fee1d87253098bd1484e5c81b55b320cd683badfab7eb8dd9fb8703c41b21b8",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris6.zip",
+        "member": "vill9506b",
+        "sha256": "566557825caf1c9144d1a4cfbc2e2ff74e6fcb6d0e7aa43e7e40b3639d8ec0a3",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris7.zip",
+        "member": "vill9512b",
+        "sha256": "c028347fcb76ea8662291e91c1b6586489fae3587bbbcbb458fbf6d1b20f0051",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris8.zip",
+        "member": "vill9612b",
+        "sha256": "58ffd6ada4d31b64e76bf311b00195d6b28e90ad25434a74d112cbbff4ecd8ae",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris9.zip",
+        "member": "vill9703b",
+        "sha256": "a080af0925c5cc98052ecdbfc655a9d84f339f78ed1cd56b6950084389fecc7b",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris10.zip",
+        "member": "vill9706b",
+        "sha256": "ee3428afbf86633758309c16cc0a23426c90ec7b78e04a903a6d60cf3d2eb1cf",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris11.zip",
+        "member": "vill9712b",
+        "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+        "exactSelectedRows": 61
+      },
+      {
+        "file": "ris9401add.txt",
+        "sha256": "ec70dd311257a37a00c430faa788e7bf2cecb9fb5415f7d964b9617d35e4e9bd",
+        "targetTownRows": 0
+      },
+      {
+        "file": "ris9401delete.txt",
+        "sha256": "422c8cf9da01e30b8d95b84670a5ad3728fa57d861b2a2db5d354191776fb27f",
+        "targetTownRows": 0
+      }
+    ],
+    "limitation": "Earliest 94.01, 20 days after 2004-12-11; both full 2004 CEC town rosters corroborate December original names, January addition/deletion has no relevant row, ongoing 12 period exact selected names. Not election-day legal geometry."
+  },
+  "rawArchive": {
+    "path": "sources/history-expansion/research/2004-miaoli-changhua-legislative61/originals.tar.gz",
+    "sha256": "357a1c3e6d2da7d7789535341e379c24a6572e3304fc91b63470aa988a93e70d",
+    "bytes": 227804
+  }
+}

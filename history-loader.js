@@ -305,6 +305,7 @@
  versions['history-coverage.js']+='-legislative2012-islands-four-ballots-source-v1-legislative2012-seven-four-ballots-source-v1-legislative2012-central-three-four-ballots-source-v1';
  versions['history-coverage.js']='20270101-gov94check-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-nantou-county2020-four-ballots-source-v1-yunlin-county2020-four-ballots-source-v1-pingtung-county2020-four-ballots-source-v1-changhua-county2020-four-ballots-source-v1-chiayi-county2020-four-ballots-source-v1-hsinchu-county2020-four-ballots-source-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-mc2005-mayor61-v1-mc2004-legislative61-v1-tc2026-indigenous-ris-code-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
