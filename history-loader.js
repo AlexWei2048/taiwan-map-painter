@@ -319,6 +319,10 @@
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-keelung2004-stable59-v1';
  versions['history-villages.js']+='-20270102-ntpc2026-partial-transfer-notice-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-tn2004-stable78-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-miaoli-indigenous424-ris-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-yunlin-indigenous281-ris-v1';
+ for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-cy2026-mountain-zero9-ris-code-v1';
+ for(const file of ['history-2022.js','history-villages.js'])versions[file]+='-20270102-hsinchu2026-linxia-original-name-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
