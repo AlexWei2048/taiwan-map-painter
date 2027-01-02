@@ -90,7 +90,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-villages.css','history-early-workspace.js','history-coverage.js','history-compare.js','history-observation-ui.js','history-by-election-ui.js','history-export-core.js'])versions[file]='20261212-bands-audit1';
  Object.assign(versions,{'history-villages.js':'20261212-historical2','history-village-core.js':'20261212-historical1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
  // The semantic history remains in versions; use the exact content revision for this growing asset URL.
- const coverageContentRevision='coverage-cbe37b06c84f302a841a2ef0a3c7049a6a434c72';
+ const coverageContentRevision='coverage-3b1502d21f305aebf6b3dd2ec004a903efe65fc5';
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(path==='history-coverage.js'?coverageContentRevision:(versions[path]||'20261126-merged-layout-v97'));
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -302,6 +302,7 @@
  versions['history-coverage.js']='20261230-ph90roll-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-legislative2016-islands-four-ballots-source-v1-legislative2016-east-chiayi-four-ballots-source-v1-legislative2016-north-three-four-ballots-source-v1-legislative2016-hsinchu-county-four-ballots-source-v1-legislative2016-nantou-county-four-ballots-source-v1-legislative2016-miaoli-county-four-ballots-source-v1-legislative2016-yunlin-county-four-ballots-source-v1';
  versions['history-coverage.js']+='-legislative2016-chiayi-county-four-ballots-source-v1-legislative2016-pingtung-county-four-ballots-source-v1-legislative2016-changhua-county-four-ballots-source-v1-legislative2016-tainan-city-four-ballots-source-v1';
+ versions['history-coverage.js']+='-legislative2012-islands-four-ballots-source-v1-legislative2012-seven-four-ballots-source-v1-legislative2012-central-three-four-ballots-source-v1';
  versions['history-coverage.js']='20270101-gov94check-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-nantou-county2020-four-ballots-source-v1-yunlin-county2020-four-ballots-source-v1-pingtung-county2020-four-ballots-source-v1-changhua-county2020-four-ballots-source-v1-chiayi-county2020-four-ballots-source-v1-hsinchu-county2020-four-ballots-source-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
