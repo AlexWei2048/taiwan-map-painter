@@ -1,26 +1,29 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-2018-islands-two-sources-2004-keelung-tainan137-reference-display-after-1484-strict-original-replay-and-cache-retry2",
-  "release": "release/20270102-2018-islands-two-sources-2004-keelung-tainan137-reference-display-after-1484",
-  "base": "9a9b3e45b73e68903659f9e091fc2b20a0b15969",
+  "reviewRevision": "20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485-strict-original-composite-v1",
+  "release": "release/20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485",
+  "base": "25ec0b5343e6e10dfb289cc926903b728278798b",
   "acceptedCandidates": [
-    "e87b8d52274937ef10a8ba4e89b2ff1672f68209",
-    "16ace96918689851a56a768de9b33b9ddd0ebf32",
-    "26bba3e1d6211ab9f527607906bd29c3197bbadc",
-    "ea76e3443d6d5d941ea7b8d4a3d51d6cb5d3a3d2",
-    "631b261d6879afb771083dd4ddc0efe2cf0d428f",
-    "33b18f37c704f0f182b3f32841904409adb13e87",
-    "da1fcfd2e025124bdee49a57fc9776fcf10719ae"
+    "e110f28e1e6c46627a001b1f17b127d0fa5557bd",
+    "a10ff0962e170839bac9760c155be04f3c1be314",
+    "739fe6580ed2c820e2da0971f96db4741d16e66f",
+    "1aa87f7e7924b4adae45f735241ea490e0e8ba6a",
+    "794a54f247c24290aa05596ad0595b46313a3828",
+    "dab9f73b787e34f11fe0648394c8e05a4b5824b0",
+    "a3cf9c4d384c5607cb3258064283110e57429d7e",
+    "27cb54610b4cbd219928ef107aeff762a330ef36",
+    "17c9b3e4831bf8f867094828f8bc82feb5a0b04a",
+    "205a53691e4dfa44816146d2199daa19abf469c2",
+    "d37e93bd265fad48c4ad525f7996d5bf12755ef7"
   ],
   "remaining": [
-    "2018金门、连江议员原始来源各一真实核心source键：实际完整裸OpenCC审计8/8与10/10，原候选人35/13、正式当选19/9、连江8原合报整组均保留；金门谢东龙NCCU原Y异文、1767票正式落选不改，签章原公告及原三源差异完整。预期核心净减少2，其他字段/县市实际生成逐键核验。",
-    "2004区域民代基隆及原台南市137精确历史参考，基隆59均原定位升级，原台南市78含41首次绘制与37定位升级，合计96定位升级、41实际新增。原票、原统计单元、正式sourceCodes、候选人、整组、法界及其他图层保持。仅新增137 reference_geometry_match，真实地图不把历史参考当投票日法律区界，旧2005台南85×3源/图精确保留。",
-    "新北2024/2026原件邻级局部调整：仅对应6/10村显示跨年范围不可直接比较，原票、匹配、geometry、合报与跨年计算不改，0数据/地图/任务新增。本批独立记录真实来源/显示，不把警示当缺口完成。",
-    "72 map/31 source固定路径及5保留harness，旧cache边界48文件精确更新、1619逐raw加载路线仅10017/10021变化；既有桃园1042、原122/116、原5冻结地图修正、原李乾龙审计护字、历史台账/四库均保留。正式物化四输出与两步覆盖精确Git pins，正式生成、全保护、线上及看板实际验收均必须通过。",
-    "第一次标准生成的三个真实失败：旧台南255原件重放仅精确逆剥新78原文件，旧历史aggregate严格取helper.shard，combined dialog只核同一真实loader标签与唯一独立marker；原四产物、原票地图及生成口径完全不变。"
+    "2014嘉义市、新竹市、基隆市及云林县县市议员四个精确独立来源：真实原始票表、候选人、签章公告及三源原字段，四县来源核验达到真实标准，其他原字段及未核范围严格保留。预期四个核心source键净减少，不改变原候选、得票、当选或地图。",
+    "2026苗栗原民424、云林原民281、嘉义山地议员9真零原单位同期官码，经原始选举公告、原始村里统计和RIS确切对应。合计714个official_village_code字段；原票及四统计、所有地图/整组/未核法界保持。没有新地图或原始单位，不重复计其他票种。",
+    "2026新竹市第7选区林夏陞原名及423票的显示专用护字，严格限定原候选号次与ID；原正式票表、归档及其他姓名转换规则保持。原始单位、票、统计、任务均0净增。",
+    "旧载入链、31/35原合报冻结范围、原桃园1042、原122/116及137地图、原李乾龙审计护字、原四队列/历史台账均保持；四来源物化精确前像/产物及逐证据固定，标准生成/全部正式保护/线上冷访/看板实际通过后才验收。历史#761/#826独立证据后续依真实生成单独重锚，不计新数据或重复采用。"
   ],
-  "apply2018IslandsCouncilNextComposite": true,
-  "reviewed2018IslandsCouncilCompositeEvidence": "f2aae6df73ad831a54649290a9808bb17888cb2d",
-  "reviewed2018IslandsCouncilCompositeStage": "16ace96918689851a56a768de9b33b9ddd0ebf32",
-  "reviewedKeelungTainan137MapStage": "e87b8d52274937ef10a8ba4e89b2ff1672f68209"
+  "apply2014FourCouncilSourceNext714Composite": true,
+  "reviewed2014FourCouncilSourceNext714Evidence": "99daff1fa5331b9228a31ad429ffc8882ea5c72a",
+  "reviewed2014FourCouncilSourceNext714Stage": "739fe6580ed2c820e2da0971f96db4741d16e66f",
+  "reviewed714CodeGlyphMapStage": "e110f28e1e6c46627a001b1f17b127d0fa5557bd"
 }
