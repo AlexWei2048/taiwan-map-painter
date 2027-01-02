@@ -5,9 +5,9 @@ import hashlib,json,os,subprocess,sys
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST='sources/history-expansion/research/2016-four-later-legislative-composite/file-pins.json'
 REPLAY='sources/history-expansion/research/2016-four-later-legislative-composite/replay.py'
-EXPECTED_MANIFEST='9c48233eb8fd41e02add6b1359f160599a399c4b'
-EXPECTED_REPLAY='0615b7ad2330f3a7c7cfe89f354d1e997300182c'
-EXPECTED_STAGED='2aa6eea12a8a00f88bea45a32819d440bbce2f97'
+EXPECTED_MANIFEST='1b4c682ebf64b0a18f51117b5f12b88a15981528'
+EXPECTED_REPLAY='14708e7cc5c9b36d3d2b96644f19462337b90f9f'
+EXPECTED_STAGED='6d9c7aaa448b970514e9d2172bee33cfb17bf5b9'
 EXPECTED_MAIN_TREE='d7622e10197ef77a2aa981855f2e4728faec67d6'
 EXPECTED_MAIN_RUNTIME={"history-coverage.js":"637adf02cf1f0c6a431e5af1473c8272fb047ae7","history-loader.js":"4c7a7ae1ef0e8b1d534079b691c9b69e7cfc68c2","history-villages.js":"4a37fd8f562a6df0df4c44a7600c5b5ad305f07f","index.html":"209d3ad95538f431d3fdfda084272ba9a4486304","map-v60.html":"209d3ad95538f431d3fdfda084272ba9a4486304"}
 RUNTIME={'history-coverage.js','history-loader.js','history-villages.js','index.html','map-v60.html'}
@@ -49,7 +49,7 @@ def materialize():
     assert pins['schemaVersion']==1 and set(pins['mainRuntime'])==set(pins['baseRuntime'])==set(pins['outputRuntime'])==RUNTIME
     assert pins['mainRuntime']==EXPECTED_MAIN_RUNTIME
     assert len(pins['stagedFiles'])==56 and len(pins['integrationTestFiles'])==49 and len(pins['exactShardRoutes'])==16
-    assert len(pins['reviewedCandidateFiles'])==226
+    assert len(pins['reviewedCandidateFiles'])==228
     for path,expected in pins['mainRuntime'].items():
         assert git('rev-parse',f'{base}:{path}')==expected,f'Actual main base runtime changed: {path}'
     verify_files(pins['stagedFiles']);verify_files(pins['integrationTestFiles']);verify_files(pins['reviewedCandidateFiles'])
