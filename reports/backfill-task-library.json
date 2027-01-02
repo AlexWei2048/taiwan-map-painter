@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "6e9736b348ae22fee0b9cfb59cb1e8b2e9c4d6da",
+  "revision": "c32a469527367b7d2665d0459fc3799a817f2e56",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4660,
+  "taskCount": 4657,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3329,
+    "P3": 3326,
     "P4": 341
   },
   "byYear": {
@@ -33,7 +33,7 @@
     "2009": 30,
     "2010": 89,
     "2012": 70,
-    "2014": 154,
+    "2014": 151,
     "2016": 70,
     "2018": 150,
     "2020": 68,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1040,
     "provincial-council": 252,
-    "council": 1277,
+    "council": 1274,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3745,
+    "unverified": 3742,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -92295,30 +92295,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "51157c713002c30d16cdd586",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5cf84e47a2c9714c61bce819",
       "year": 2014,
       "office": "council",
@@ -92703,30 +92679,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "8b2029caaa0c4eec0f96c727",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "904ec8a373e6f4c5effa6c8d",
       "year": 2014,
       "office": "council",
@@ -93001,30 +92953,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c7245d1e1fc273eaea222dc3",
-      "year": 2014,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

@@ -90,7 +90,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-villages.css','history-early-workspace.js','history-coverage.js','history-compare.js','history-observation-ui.js','history-by-election-ui.js','history-export-core.js'])versions[file]='20261212-bands-audit1';
  Object.assign(versions,{'history-villages.js':'20261212-historical2','history-village-core.js':'20261212-historical1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
  // The semantic history remains in versions; use the exact content revision for this growing asset URL.
- const coverageContentRevision='coverage-0fbd1450be65b7bee2a3e24bd29fc4f5fbb49b70';
+ const coverageContentRevision='coverage-d85f9d70dbe2ec9eb65b726c2f52394b9e4b49cf';
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(path==='history-coverage.js'?coverageContentRevision:(versions[path]||'20261126-merged-layout-v97'));
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -198,6 +198,7 @@
  versions['history-coverage.js']+='-kinmen2018-complete-council-source-v1';
  versions['history-coverage.js']+='-lienchiang2018-complete-council-source-v1';
  versions['history-coverage.js']+='-council2014-chiayi-city-complete-source-v1-council2014-hsinchu-city-complete-source-v1-council2014-keelung-complete-source-v1-council2014-yunlin-complete-source-v1';
+ versions['history-coverage.js']+='-council2014-chiayi-county-complete-source-v1-council2014-changhua-complete-source-v1-council2014-nantou-complete-source-v1';
  versions['history-early-local-archive.js']+='-taipei1989-tenure5-v1';
  versions['history-coverage.js']+='-taipei1989-tenure3-v1-lienchiang2022-council-town-replay-v1-council-town-count-display-v1-penghu2022-council-town-replay-v1-pingtung1998-2002-council-town-replay-v1';
  versions['history-workspace.js']+='-township1994-overview-scope-v1';
