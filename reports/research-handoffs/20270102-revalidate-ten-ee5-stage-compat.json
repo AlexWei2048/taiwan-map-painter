@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "base": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
+  "main": "bea12d6e35ca9891b4d7fb398ebaa9e4e5374e8b",
+  "head": "ee5e58a34b2d56eb0d0abd73caba00bec07ed553",
+  "tree": "42bea62ded6e7a644f67ca4ef8ae9b698a888150",
+  "provisionalOnly": true,
+  "publicationNotClaimed": true,
+  "sourceConflictRequiresNewCandidate": true,
+  "priorProofs": [
+    {
+      "commit": "fc244a43802277234b137868c03b4fa6c3593be3",
+      "path": "reports/research-handoffs/20270102-revalidate-786-806-811-833-864-proof.json",
+      "blob": "29df2dec4ec11b1fd77a544820081647dc4a9995",
+      "delta": "170f41236d98ff0d489bd1b92410e8d0b119afd3"
+    },
+    {
+      "commit": "8cdca5f216473c0d0dd9e96649897aa534780e8e",
+      "blob": "9d98ed82fa6b113d2f839f0a264357ee90f471ba",
+      "delta": "15df880438c7eada949577491d97cac4bc73bf9b"
+    },
+    {
+      "commit": "83e6ad8a5a8020da446b6c8dd5606ea2d655df4e",
+      "path": "reports/research-handoffs/20270102-revalidate-814-815-816-817-882-proof.json",
+      "blob": "8415ac5025cd10216ff704f7b34afebdbfd866b4",
+      "delta": "8edfa3d9ae21ccb4070ed000560d510673c2aa12"
+    }
+  ],
+  "zeroIncrement": {
+    "votes": 0,
+    "statistics": 0,
+    "maps": 0,
+    "codes": 0,
+    "rawUnits": 0,
+    "closedPRs": 0
+  },
+  "actualCompare": {
+    "first": {
+      "changedPaths": 111,
+      "head": "bea12d6e35ca9891b4d7fb398ebaa9e4e5374e8b"
+    },
+    "second": {
+      "changedPaths": 188,
+      "head": "ee5e58a34b2d56eb0d0abd73caba00bec07ed553"
+    }
+  },
+  "actualNativeResult": {
+    "count": 24,
+    "fullObjectsDeepEqual": true,
+    "checks": [
+      "geometrySelection",
+      "shardReferenceMatches exact feature object pairs",
+      "shardCombinedReferences complete group object pairs",
+      "displayLocations",
+      "divisionChanges",
+      "validation",
+      "reportingUnits count"
+    ],
+    "rows": [
+      {
+        "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+        "strict": 177,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-party/10015.json",
+        "strict": 177,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-plains/10015.json",
+        "strict": 177,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-regional/10015.json",
+        "strict": 177,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2024-president-regional/10015.json",
+        "strict": 177,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/10004.json",
+        "strict": 179,
+        "groups": 7,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/10005.json",
+        "strict": 216,
+        "groups": 14,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/10014.json",
+        "strict": 139,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/63000.json",
+        "strict": 434,
+        "groups": 11,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-mountain/64000.json",
+        "strict": 748,
+        "groups": 40,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/10004.json",
+        "strict": 168,
+        "groups": 9,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/10005.json",
+        "strict": 226,
+        "groups": 17,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/10014.json",
+        "strict": 139,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/63000.json",
+        "strict": 440,
+        "groups": 8,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-plains/64000.json",
+        "strict": 747,
+        "groups": 34,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-regional/10015.json",
+        "strict": 178,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-council-regional/64000.json",
+        "strict": 893,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/10015.json",
+        "strict": 178,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/63000.json",
+        "strict": 456,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/64000.json",
+        "strict": 893,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/66000.json",
+        "strict": 625,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/67000.json",
+        "strict": 650,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/68000.json",
+        "strict": 529,
+        "groups": 0,
+        "locations": 0
+      },
+      {
+        "path": "assets/village-elections/2026-township-regional/10015.json",
+        "strict": 178,
+        "groups": 0,
+        "locations": 0
+      }
+    ]
+  },
+  "actualReceiptAndTaskCheck": [
+    {
+      "number": 786,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 24,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 806,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 32,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 811,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 31,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 833,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 36,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 864,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 152,
+      "oldProtectedCoreObjectsDeepEqual": 4,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 814,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 12,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 815,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 13,
+      "oldProtectedCoreObjectsDeepEqual": 0,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 816,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 38,
+      "oldProtectedCoreObjectsDeepEqual": 2,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 817,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 104,
+      "oldProtectedCoreObjectsDeepEqual": 6,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    },
+    {
+      "number": 882,
+      "oldReceiptDeepEqual": true,
+      "oldProtectedVillageParentObjectsDeepEqual": 10,
+      "oldProtectedCoreObjectsDeepEqual": 9,
+      "priorTaskKeysAndExclusionsUnchanged": true,
+      "oldClosureAndFreezeHistoryPreserved": true,
+      "newClosureApproval": false,
+      "newFreezeApproval": false
+    }
+  ],
+  "scopeProofNext": "Revalidate final generated candidate against this exact head, and independently verify source and production scope and all protection task objects unchanged. Replace ten unique existing receipt IDs only; no appended entry; no ref or publication authorization. Original proofs retain full original source replay/online evidence. Interim output not sufficient to declare cee final.",
+  "localEvidenceLimitation": "Actual Node process exited success and outputs observed before computer disconnected. Full native machine output hashes could not be written to a local artifact when reconnect failed; count results recorded exactly from actual process."
+}

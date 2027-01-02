@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_stage_compatibility_only",
+  "baseActualPublishedMain": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
+  "stageHead": "e4d73e6433597da9d06d051d3de8825660104eaa",
+  "stageTree": "cc75cd4b04c31ef530c467e53249a39b921b510e",
+  "stageLedger": {
+    "blob": "6c3685d8b12d7d2176e9767d49b15e50d5524031",
+    "count": 487,
+    "expectedValid": 320,
+    "expectedStale": 167
+  },
+  "originalDetached": "fc244a43802277234b137868c03b4fa6c3593be3",
+  "originalProof": {
+    "path": "reports/research-handoffs/20270102-revalidate-786-806-811-833-864-proof.json",
+    "blob": "29df2dec4ec11b1fd77a544820081647dc4a9995"
+  },
+  "comparison": {
+    "changedPaths": 109,
+    "changedDependencyPins": {
+      "history-village-core.js": "1b854ee382934511fcd1b6586eb2d9d488c7373f",
+      "history-villages.js": "ae8b8f460880c02f5b2f4558a19d5302e0244b87",
+      "history-loader.js": "a36ade304cefb4948f0bc1d65b77bd07ab43fbd5",
+      "scripts/village-reconciliation.cjs": "40e9dc92def503adfad1b71f98598eb3489b8d70",
+      "reports/backfill-task-library.json": "6876edb9586552fa0287c966c7c653c8bf9a85ad",
+      "reports/village-backfill-queue.json": "aaa43d22e0716d091d1c5d3eebb16155934642d8"
+    },
+    "formalOriginalScopesUnchanged": true,
+    "sourceArchivePinsUnchanged": true,
+    "allFivePriorReceiptsDeepEqual": true,
+    "actualEightRuntimeMapScopesDeepEqual": true,
+    "actualRemainingVillageParentTaskObjectsDeepEqual": 275,
+    "actualRemainingCoreTaskObjectsDeepEqual": 12
+  },
+  "scopes": [
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewId": "20261223-pr786-complete-formal-and-live-verified",
+      "oldReceiptObjectStillExact": true,
+      "remainingVillage": 24,
+      "remainingCore": 2,
+      "sourceAndProductionScopeUnchanged": true,
+      "actualRuntimeScopeRecheckedWithoutPublicationClaim": true
+    },
+    {
+      "number": 806,
+      "head": "65c5692c3902049fa936c4e6ec173a6e0a34f4b8",
+      "reviewId": "20261224-pr806-complete-formal-and-live-verified",
+      "oldReceiptObjectStillExact": true,
+      "remainingVillage": 32,
+      "remainingCore": 2,
+      "sourceAndProductionScopeUnchanged": true,
+      "actualRuntimeScopeRecheckedWithoutPublicationClaim": true
+    },
+    {
+      "number": 811,
+      "head": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "reviewId": "20261223-pr811-four-town-research-delivery-closure",
+      "oldReceiptObjectStillExact": true,
+      "remainingVillage": 31,
+      "remainingCore": 2,
+      "sourceAndProductionScopeUnchanged": true,
+      "actualRuntimeScopeRecheckedWithoutPublicationClaim": true
+    },
+    {
+      "number": 833,
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "reviewId": "20261225-pr833-original-research-deliverable-closure",
+      "oldReceiptObjectStillExact": true,
+      "remainingVillage": 36,
+      "remainingCore": 2,
+      "sourceAndProductionScopeUnchanged": true,
+      "actualRuntimeScopeRecheckedWithoutPublicationClaim": true
+    },
+    {
+      "number": 864,
+      "head": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+      "reviewId": "20261222-pr864-independent-official-final-electorate-formal-replay",
+      "oldReceiptObjectStillExact": true,
+      "remainingVillage": 152,
+      "remainingCore": 4,
+      "sourceAndProductionScopeUnchanged": true,
+      "actualRuntimeScopeRecheckedWithoutPublicationClaim": true
+    }
+  ],
+  "rules": [
+    "Only replace five exact existing old receipt identities; never append duplicates or mutate PR closure state.",
+    "Preserve existing actual f6dd source+live evidence and exact read-only staged map check; e4d not actual publication yet.",
+    "Before future generation/sole release, check all old receipt identities exactly, all source/production/runtime dependencies and previous retained task objects; if any relevant content changed rerun original source and actual current scope, never merely update hashes.",
+    "After #1483 generation check exact report blobs/rows, old proof source keys, and current actual protected deployment+cold verification; do not count any restored receipt as new vote/stat/map/code/task.",
+    "Retain all five closure/freeze approvals false in replacement; preserve historical prior decisions separately."
+  ]
+}
