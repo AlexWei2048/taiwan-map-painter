@@ -8,17 +8,19 @@
     "b3d649594294bd030a962d86ba39c82770d1ae9b",
     "de3fb8199933d7c9c10ae85e53ed1a4487055295",
     "492d4e46a83fbdbb834e5e52b615d3c777edd85d",
-    "b437171350ad75d338331436f1b00ae20d177f3d"
+    "b437171350ad75d338331436f1b00ae20d177f3d",
+    "a982df5cfb4e54280789349b338fca5433eee38f"
   ],
   "apply2016FourLaterHistoricalRawCodeComposite": true,
-  "reviewedFourLaterCompositeEvidence": "3e5eaf02a42cc855e04b6ad2a1b38943b5003418",
-  "reviewedFourLaterCompositeStage": "2bb6373275dd67494336c3e7ceae0100293f0dbd",
+  "reviewedFourLaterCompositeEvidence": "9c48233eb8fd41e02add6b1359f160599a399c4b",
+  "reviewedFourLaterCompositeStage": "2aa6eea12a8a00f88bea45a32819d440bbce2f97",
   "remaining": [
     "历史参考地图1314：原台北县500（4票种各125）、原高雄县290（2票种各145，包括36既有定位升为严格参考）、桃园县2005原住民524（2票种各262）；1278真正首次着色、36定位升级。正式原票和已存图形保持、严格核对原历史档/RIS，绝不称当届法定边界。",
     "新增原统计单元82（嘉义山地64单村、彰化平地5/山地10+宜兰山地3原始整组），独立160项得票/328项四统计；3674官方村里码包括新64和既有3610（嘉义旧32、彰化457、新北1775、高雄1346），64单+18整组参考且不拆分原合报；既有投票/地图/未核区域全部保留。实际四库以生成后逐键逐字段比较为准，不以gross估算净缺口。",
     "四个2016核心source精确任务：嘉义县4c88fa0717ef45b08cb51764、屏东县732b414f4c0c86781653cdf4、彰化县a2cd97ead9e29ed6f54b7635、台南市c1be7d332e8604cd86b5eb0e。独立CEC原件、政大/TV及正式公告逐项既有数据，无重复计票。保留先前13县和其它源，核心仅预期移出四source keys。",
-    "受控新materialization仅在显式选项并且实际main tree d7622e10197ef77a2aa981855f2e4728faec67d6 和实际base一致、五main input+五stage input/output SHA exact，224固定候选路径/56原档/49严格兼容测试/16实际route pins，拒绝篡改、混合与重复；输出coverage cbe37b06c84f302a841a2ef0a3c7049a6a434c72 / loader380aac3a79e8f179af19ac5baa46153654aef3cf / UI323dc5990d7caa3d89dd5f15dcbe0e1dcbd66e8f / 双入口54b03412251e7ae76cc0d1034a6c677438803428。现有标准生成及所有保护实际完整执行，不更改权限。",
+    "受控新materialization仅在显式选项并且实际main tree d7622e10197ef77a2aa981855f2e4728faec67d6 和实际base一致、五main input+五stage input/output SHA exact，226固定候选路径/56原档/49严格兼容测试/16实际route pins，拒绝篡改、混合与重复；输出coverage cbe37b06c84f302a841a2ef0a3c7049a6a434c72 / loader380aac3a79e8f179af19ac5baa46153654aef3cf / UI323dc5990d7caa3d89dd5f15dcbe0e1dcbd66e8f / 双入口54b03412251e7ae76cc0d1034a6c677438803428。现有标准生成及所有保护实际完整执行，不更改权限。",
     "五独立已结案狭义成果采用（#713/#722村里统计、#715原票、#740/#701真实辖里关系），10 proof/delta；共1660已存四统计、1185既有原票、2422既有原站辖里关系，实际剩余各自保持不重复增量。#615/#619开放范围原证与现村聚合独立逐格新比较证据，13公开原件/两个新取原图；95同名/2未核异名、2差额明确保留，3核心8父97码3地图等不删，不关PR。生成后对所有旧有效ledger依赖和新proof逐条独立reanchor，167旧stale不动。通过唯一保护PR、正式Pages、独立线上冷验及看板同步以后才宣布。",
-    "正式首次标准预检仅旧新北原民别名基准对已证官方65000120027仍要求null，严格逆剥1775新码及原始站证据再保持旧12 null、4原alias负例并增加8篡改负例；标准generation仅台北/高雄原PDF重放缺pdftotext，精确复用已有Website依赖步骤安装poppler-utils，其余原验证/工作流权限/触发/保护不改。重新运行两套标准生成和迁移预检。"
+    "正式首次标准预检仅旧新北原民别名基准对已证官方65000120027仍要求null，严格逆剥1775新码及原始站证据再保持旧12 null、4原alias负例并增加8篡改负例；标准generation仅台北/高雄原PDF重放缺pdftotext，精确复用已有Website依赖步骤安装poppler-utils，其余原验证/工作流权限/触发/保护不改。重新运行两套标准生成和迁移预检。",
+    "第二次标准生成源和专项56项通过，但村里审计先读新2004高雄历史证据后，共享路径缓存返回当前12月乡镇raw，跳过旧71地图marker严格逆剥，导致旧2005原民审计真实same-day digest失败。仅将此旧逆向读取独立于同路径缓存，原hash、原证、未知值、所有门禁不变；加入真实两读取顺序及篡改负例。新北别名修正以全分片严格逆证为必要条件，单元独立仍拒绝。重新执行标准全量生成与迁移预检。"
   ]
 }
