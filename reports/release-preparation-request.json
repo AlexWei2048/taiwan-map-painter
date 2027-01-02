@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485-strict-original-composite-v1",
+  "reviewRevision": "20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485-strict-original-composite-v1-original-xls-dependency-retry1",
   "release": "release/20270102-2014-four-council-sources-714-ris-village-codes-linxia-display-after-1485",
   "base": "25ec0b5343e6e10dfb289cc926903b728278798b",
   "acceptedCandidates": [
@@ -20,7 +20,8 @@
     "2014嘉义市、新竹市、基隆市及云林县县市议员四个精确独立来源：真实原始票表、候选人、签章公告及三源原字段，四县来源核验达到真实标准，其他原字段及未核范围严格保留。预期四个核心source键净减少，不改变原候选、得票、当选或地图。",
     "2026苗栗原民424、云林原民281、嘉义山地议员9真零原单位同期官码，经原始选举公告、原始村里统计和RIS确切对应。合计714个official_village_code字段；原票及四统计、所有地图/整组/未核法界保持。没有新地图或原始单位，不重复计其他票种。",
     "2026新竹市第7选区林夏陞原名及423票的显示专用护字，严格限定原候选号次与ID；原正式票表、归档及其他姓名转换规则保持。原始单位、票、统计、任务均0净增。",
-    "旧载入链、31/35原合报冻结范围、原桃园1042、原122/116及137地图、原李乾龙审计护字、原四队列/历史台账均保持；四来源物化精确前像/产物及逐证据固定，标准生成/全部正式保护/线上冷访/看板实际通过后才验收。历史#761/#826独立证据后续依真实生成单独重锚，不计新数据或重复采用。"
+    "旧载入链、31/35原合报冻结范围、原桃园1042、原122/116及137地图、原李乾龙审计护字、原四队列/历史台账均保持；四来源物化精确前像/产物及逐证据固定，标准生成/全部正式保护/线上冷访/看板实际通过后才验收。历史#761/#826独立证据后续依真实生成单独重锚，不计新数据或重复采用。",
+    "首轮标准生成53300621444实际失败，唯一两个原件重放测试缺xlrd，迁移preflight53300621440通过。正式生成及完整原生验收的两原有runner步骤仅增加官方xlrd==2.0.2 universal wheel SHA256 ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9 的隔离安装与同一python3 import/version断言。原件、物化stage、审计门槛、原数据、权限和所有测试调用保持，标准保护必须实际完整运行。"
   ],
   "apply2014FourCouncilSourceNext714Composite": true,
   "reviewed2014FourCouncilSourceNext714Evidence": "99daff1fa5331b9228a31ad429ffc8882ea5c72a",
