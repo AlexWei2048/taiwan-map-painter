@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 const read=f=>JSON.parse(fs.readFileSync(f));
 const v=require(process.cwd()+'/scripts/village-evaluation.cjs'),C=require(process.cwd()+'/history-village-core.js');
 const src=fs.readFileSync('history-villages.js','utf8');
-const source=s=>new Function('loaded',src.slice(src.indexOf('function sourceInfo(u)'),src.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]});
+const source=s=>new Function('loaded',src.slice(src.indexOf('const mc122SourcePins='),src.indexOf('function sourceFor(u)'))+';return sourceInfo')({shards:[s]});
 const test=require('node:test');
 test('2022 exact source archive and derivative statuses preserve all previous audit states',()=>{
 const counts={council:0,township:0,links:0};
