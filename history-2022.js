@@ -1574,9 +1574,14 @@
   return HistoryCore.councilScope(d,districtMetadata,(d.scopeVillages?.length?d.scopeVillages:split?.scopeVillages||[]).map(norm));
  }
  let scopeIndexSnapshot=null,scopeIndex=null;
- function legislativeScopeText(f){
-  if(legislativeBallot==='party')return '';
-  if(legislativeBallot!=='regional')return '全部地区的'+(legislativeBallot==='plains'?'平地':'山地')+'少数民族选区；县市或乡镇市区仅为本地得票统计范围，并非独立选区。';
+ // A combined panel chooses its own ballot; the global selector "all" is not a ballot.
+ function legislativeDialogBallot(f){
+  return allLegislative()?(combinedIdentities().includes(f?.electorate)?f.electorate:''):legislativeBallot;
+ }
+ function legislativeScopeText(f,ballot=legislativeDialogBallot(f)){
+  if(ballot==='party'||!ballot)return '';
+  if(ballot==='plains'||ballot==='mountain')return '全部地区的'+(ballot==='plains'?'平地':'山地')+'少数民族选区；县市或乡镇市区仅为本地得票统计范围，并非独立选区。';
+  if(ballot!=='regional')return '';
   if(!f||!f.county)return '';
   if(regionalLegislativeTownView())return recordsInView().find(r=>r.county===f.county&&r.town===f.name)?.district||'';
   if(f.name===f.county&&scale==='county')return '本县市汇总，包含本县市各区域民代选区。';
@@ -1595,10 +1600,11 @@
  function renderDialogScope(f,d){
   let node=el('historyDialogScope');
   if(!node){node=document.createElement('p');node.id='historyDialogScope';node.className='data-help';el('historyDialogMessage').after(node)}
-  const value=provinceMode()?'法定选区为'+f.county+'；乡镇为分票范围。':assemblyMode()?'本地区名单票统计；不分配当地当选席次。':legislativeTownView()||councilTownView()?'本地区分票统计；当选依据原选区正式结果。':legislativeMode?legislativeScopeText(f):kind==='council'?councilScopeText(d):'';
+  const ballot=legislativeMode?legislativeDialogBallot(f):'';
+  const value=provinceMode()?'法定选区为'+f.county+'；乡镇为分票范围。':assemblyMode()?'本地区名单票统计；不分配当地当选席次。':legislativeTownView()&&ballot==='regional'||councilTownView()?'本地区分票统计；当选依据原选区正式结果。':legislativeMode?legislativeScopeText(f,ballot):kind==='council'?councilScopeText(d):'';
   node.replaceChildren();node.hidden=!value;if(!value)return;
   const label=document.createElement('strong');label.textContent='选区范围：';node.append(label,mainlandTerms(value));
-  if(legislativeMode&&legislativeYear===2020&&legislativeBallot==='regional'&&f.scopeEvidence?.documentNumber==='1083150480'&&value===f.scope){
+  if(legislativeMode&&legislativeYear===2020&&ballot==='regional'&&f.scopeEvidence?.documentNumber==='1083150480'&&value===f.scope){
    const source=document.createElement('a');source.href=f.scopeEvidence.source+'#page='+(Number.isInteger(f.scopeEvidence.pdfPage)?f.scopeEvidence.pdfPage:7);source.target='_blank';source.rel='noopener';
    source.textContent='2020年当届选区公告';node.append(' · ',source);
   }
@@ -1606,9 +1612,20 @@
    const link=document.createElement('a');link.href=d.scopeSource;link.target='_blank';link.rel='noopener';
    link.textContent='当届里别资料';node.append(' · ',link);
   }
-  if(legislativeMode&&legislativeYear===2024&&legislativeBallot==='regional'&&value.includes('部分里')){
+  if(legislativeMode&&legislativeYear===2024&&ballot==='regional'&&value.includes('部分里')){
    const link=document.createElement('a');link.href='https://2024.cec.gov.tw/data/file/03636e7bc6dc417f8f2293d27b690b25.pdf';link.target='_blank';link.rel='noopener';link.textContent='当届完整里别公告';node.append(' · ',link)
   }
+ }
+ // Combined overview controls offer county/town summaries only, not a regional district.
+ // Do not route a clicked district to an unrelated county or township summary.
+ function dialogOverviewLabel(f){
+  if(legislativeMode&&allLegislative()){
+   const ballot=legislativeDialogBallot(f);
+   if(!ballot||ballot==='regional'&&!legislativeTownView()&&f.name!==f.county)return '';
+   return '查看'+(f.county===f.name?'本县市':'本乡镇市区')+(legislativeBallot==='minority'?'少数民族票种':'全部票种')+'概况';
+  }
+  return kind==='council'&&!councilTownView()?'查看本议员选区概况':legislativeMode&&legislativeBallot==='regional'&&!regionalLegislativeTownView()&&f.name!==f.county?'查看本选区概况':
+   f.county===f.name?'查看本县市概况':'查看本乡镇市区概况';
  }
  function historicalDistrictFor(f){if(legislativeMode||kind!=='council'||councilTownView())return null;return districtMetadata.find(d=>d.id===f.historyId)||
   (localYear===2026?districtMetadata.find(d=>d.county===norm(f.county)&&d.electorate===HistoryCore.identity(f.electorate)&&String(d.number)===districtNumber(f.number??f.name)):null)}
@@ -2247,10 +2264,10 @@
   const dialog=el('historyResultDialog'),hint=el('historyDialogScroll');
   const overviewButton=el('historyDialogOverview');
   if(overviewButton){
-   overviewButton.hidden=!window.HistoryWorkspace?.openFeatureOverview;
-   overviewButton.textContent=kind==='council'&&!councilTownView()?'查看本议员选区概况':legislativeMode&&legislativeBallot==='regional'&&!regionalLegislativeTownView()&&f.name!==f.county?'查看本选区概况':
-    f.county===f.name?'查看本县市概况':'查看本乡镇市区概况';
-   overviewButton.onclick=()=>{dialog.close();window.HistoryWorkspace?.openFeatureOverview?.(f)};
+   const overviewLabel=dialogOverviewLabel(f);
+   overviewButton.hidden=!window.HistoryWorkspace?.openFeatureOverview||!overviewLabel;
+   overviewButton.textContent=overviewLabel;
+   overviewButton.onclick=overviewLabel?()=>{dialog.close();window.HistoryWorkspace?.openFeatureOverview?.(f)}:null;
   }
   const archiveButton=el('historyDialogArchive');if(archiveButton){archiveButton.hidden=governorMode()||assemblyOffice()||provinceMode()||!f.county;archiveButton.onclick=()=>{const r=routeSelection();dialog.close();window.HistoryDiscovery?.openRegion(f.county,{office:r.office,ballot:allLegislative()||allCouncil()?f.electorate:r.electorate,town:(r.level==='town'||r.office==='township')&&f.name!==f.county?f.name:''})}};
   hint.hidden=true;if(!dialog.open)dialog.showModal();window.dispatchEvent(new Event('site-route-change'));

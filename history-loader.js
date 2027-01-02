@@ -255,6 +255,7 @@
  versions['history-village-core.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';versions['history-villages.js']+='-kh862-tongde-v1-taoyuan2005-council195-v1';
  for(const file of ['history-villages.js','history-observation-ui.js','history-early-workspace.js','history-compare.js'])versions[file]+='-spectrum-detail2';
  versions['history-2022.js']+='-jianshi1998-dialog-denominator-v1';
+ versions['history-2022.js']+='-combined-dialog-scope-ballot-v1';
  versions['history-village-core.js']+='-mc2005-council61-v1';versions['history-villages.js']+='-mc2005-council61-v1';
  versions['history-village-core.js']+='-hsinchu2005-council22-v1';versions['history-villages.js']+='-hsinchu2005-council22-v1';
  for(const file of ['history-assembly-1996.js','history-coverage.js'])versions[file]+='-assembly96-nantou-wu-two-terms-v1';
