@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only-catalog-lead-unconfirmed-poll-date",
+  "taskId": "catalog-township-kaohsiung-niaosong-term14",
+  "baselineMain": "1c1ee7929d90500305cadbd9d60cb5cea7a44fbe",
+  "contest": {
+    "type": "township",
+    "nature": "by-election",
+    "historicCounty": "高雄縣",
+    "district": "鳥松鄉",
+    "term": 14,
+    "date": null
+  },
+  "observedOfficeholderName": "林榮宗",
+  "proposedWinner": null,
+  "verification": {
+    "pollAfter": "2002-01-26",
+    "officeholderDocumentedBy": "2004-03-04",
+    "note": "界限用于检索，不是投票日；2004-03-04是同期报道日期，报道描述前一日的活动。",
+    "checks": [
+      "No term-14 Niaosong by-election in main",
+      "2002 regular winner is 張美瑤",
+      "2005 regular winner 林榮宗 is flagged incumbent",
+      "2007 registered by-election is term 15 and distinct"
+    ]
+  },
+  "anchors": [
+    {
+      "id": "2002-township:高雄县:regional:鸟松乡:3",
+      "date": "2002-01-26"
+    },
+    {
+      "id": "2005-township:高雄县:regional:鸟松乡:2",
+      "date": "2005-12-03"
+    },
+    {
+      "id": "by:township:2007-11-10:高雄县:鳥松鄉",
+      "date": "2007-11-10"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://a2011.pori.hk/tw04/private/newsclips/20040304_307_TW.htm",
+      "locator": "2004-03-04 剪报，『與宋主席有約座談會』段",
+      "evidence": "报道明确称林榮宗为鸟松乡长，非投票报道。二次转载同篇不重复计。"
+    },
+    {
+      "url": "https://www.nsysu.edu.tw/p/404-1000-60940.php?Lang=zh-tw",
+      "locator": "台湾时报 2004-05-28，代表会质询",
+      "evidence": "同篇分别称林榮宗为乡长、張美瑤为前乡长。"
+    },
+    {
+      "url": "https://www.epochtimes.com/b5/news391_38988.htm",
+      "locator": "2007-10-14，鳥松鄉長補選 張美瑤總部成立王金平站台",
+      "evidence": "回述两人五年内第四度轮流参选，不给第14届补选日期或开票数字；单篇旧链接不可读。"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E9%B3%A5%E6%9D%BE%E5%8D%80",
+      "locator": "历任首长，第14届林榮宗一行",
+      "evidence": "次级目录称补选，仅作入手线索。"
+    }
+  ],
+  "sourceReview": {
+    "primary": {
+      "nccu": {
+        "status": "unchecked"
+      },
+      "taiwanVotes": {
+        "status": "unchecked"
+      },
+      "cec": {
+        "status": "unchecked"
+      }
+    },
+    "note": "TaiwanVotes和中选会定期结果仅用作两端锚点，未把目录未显示补选当作三源无记录。"
+  },
+  "notToImport": [
+    "exact polling day",
+    "candidate list",
+    "formal winner",
+    "votes",
+    "party",
+    "statistics",
+    "catalog denominator"
+  ],
+  "next": "以2004-03-04之前的高雄县选委会档案、乡公所交接公报及地方新闻查确切日期和当选票表。现高雄公开年会目录最早列94年度；不要用第15届补选文件替代第14届。"
+}
