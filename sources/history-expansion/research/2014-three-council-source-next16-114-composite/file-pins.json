@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "reviewedBaseMainTree": "3b24996a8c99e9d4d3b463c01d5ab5d023b87a4c",
+  "reviewedSourceStage": "989f442c99d66f1dde0e816518f222247d1547a8",
+  "reviewedSourceTree": "d11fc1bdc2278959df54485c29ac9ae2606dd6a2",
+  "reviewedSourceFiles": {
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/coverage-helper.txt": "49bad1f7bfeb617a74997a1d3e7f2b502a6c912e",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/coverage-patch.py": "f96daf9e6565f0a63e597a4313d8ca3513dccce1",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/gazette.pdf": "de1ad89466c18200adaf4421a021f696d2932a0a",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/mountain-A-profiles.json": "dafdc5befe1abb68f9665d627b3f5a47f91a546f",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/mountain-A-tickets.json": "2d272b15c4dff8dda66ffeb0169ec25ddd299eca",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/mountain-L-profiles.json": "b487590ee51f9b3a7d49d964e9780e0dc66d4d2a",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/mountain-L-tickets.json.gz": "88ea3af265bec9b3ca5ec8a0bafd4673b3982027",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/mountain-tv.csv": "dfc4aed6399faced2dea6afb3a80e7890e72cb14",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/nccu-archive-extract.json": "63faffeb0b3fd6d458c23465fff6fe7b2fca9bc9",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/nccu.pdf": "76d6026901914b97f46cb5d1a85e1ec6d560ed83",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/proof.json": "e15826176bb356ae9aa977ac84367edaca3d2e1f",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/regional-A-profiles.json": "3962465ef2b130d219d98fa187cf861cd37d5bc3",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/regional-A-tickets.json": "c44eaa7541eaf5983fea27ce46766192bf4c89e0",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/regional-L-profiles.json": "a5b23ac95eb7253f8194a3c7d958fc5cbb5ec36e",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/regional-L-tickets.json.gz": "6bb3b935b6d9aa61536e986bac6de924650bfe22",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/regional-tv.csv": "27826a4665e99cb1dd2335f93d91e240399d6e6a",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/replay.py": "7effbf667bcab9f3b6779602fe54598fe6c97213",
+    "sources/history-expansion/research/2014-chiayi-county-council-complete-source/urls.json": "3d967965482733c04771f06a712b2afdd0a650ac",
+    "tests/history-2014-chiayi-county-council-complete-source.test.cjs": "fd915c0b87b63ed6759e22dad4ac1548b1ac31ed",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/coverage-helper.txt": "d8071594198f96b35200ebcefc7b8932e4339fb3",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/coverage-patch.py": "4172656d8283fe82793c1b8330a5c00fd291b16f",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/gazette.pdf": "de1ad89466c18200adaf4421a021f696d2932a0a",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/nccu-archive-extract.json": "da4b200c21f4a47d0fa1bf7e87abbf53f8fde568",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/nccu.pdf": "76d6026901914b97f46cb5d1a85e1ec6d560ed83",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/plains-A-profiles.json": "0a1ac6848a2d0702a73df209a8e361fdef311f5f",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/plains-A-tickets.json": "c47541d8e33ec033f19078f3615ead3446f4eb12",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/plains-L-profiles.json.gz": "c3841d7f3d2abd97fa7e2a830de82df1f0fe194b",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/plains-L-tickets.json.gz": "2ac101571794da86c50e3c7d6a73c0989011068b",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/plains-tv.csv.gz": "4034a6b3ed9677e254dbbce3e5a054e88edf0ede",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/proof.json": "be9de4328e6e1f9efeea91470ddb67654ac5fdcf",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/regional-A-profiles.json": "c2641f61c96b14256ce61599bef3a873894b9cb8",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/regional-A-tickets.json": "534c4f055cce4749746fa07e6c266efae25bd93d",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/regional-L-profiles.json.gz": "4215e91a7c046364da21f0ffbe34e1366d2f7470",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/regional-L-tickets.json.gz": "3af0f4213d98048f39228ba7ead08b09fd57fc81",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/regional-tv.csv.gz": "d63342cd07bf9c4f4540b16fd229b78d78d4424b",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/replay.py": "130384507f4135e5296f8f794642baa07ea21f6e",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/subsequent-2015-notice.pdf": "e456957681be8f9d2c604e127e994d564276f5d8",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/subsequent-2016-meeting.pdf": "ccc08d0de9d42b71cdc8fb4df7172b1a3e42f99a",
+    "sources/history-expansion/research/2014-changhua-council-complete-source/urls.json": "6492c9d155b56d0d3733c790658789f57f5e2fc2",
+    "tests/history-2014-changhua-council-complete-source.test.cjs": "8a96227b89434b4933b6cc23095eb0423f51d184",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/coverage-helper.txt": "b64d522647efa0219358aed42925f5583415b3fe",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/coverage-patch.py": "1939a2777f9e819df42183da7d8cd7879bd1032a",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/gazette.pdf": "de1ad89466c18200adaf4421a021f696d2932a0a",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/mountain-A-profiles.json": "ab44d9b02dfbd66e753fb53b62700dc5f0818e2e",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/mountain-A-tickets.json": "a89b0c662cd79b4d63f8e15334cd891146ff5b09",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/mountain-L-profiles.json.gz": "fe0ac743e8d9910d70701d8c0d501e2387050dff",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/mountain-L-tickets.json.gz": "95cee01f8fdd190f0a5ee3575f3a2a0f18c9630f",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/mountain-tv.csv.gz": "40d65d1c5d3dc2d4a2eb0d08ff390e5bf9513935",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/nccu-archive-extract.json": "a086f7257e4eda8cd82504e1947009ceda0dc1c1",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/nccu.pdf": "76d6026901914b97f46cb5d1a85e1ec6d560ed83",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/plains-A-profiles.json": "1ab979ad0a5d7ab41251ab68bc9d3e90fc85c62c",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/plains-A-tickets.json": "2e84278b7b26991c82c071689e3e355c67e87b12",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/plains-L-profiles.json.gz": "ef49228b503c6fd3f07abe0f1bf8ababc7f57cd2",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/plains-L-tickets.json.gz": "6a52b4a007635d3fb872c14026e381b6167af571",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/plains-tv.csv.gz": "2e6c123eac452d5fcd000bd729dc2a24f22ae33c",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/proof.json": "df35fefa0931c1d9295d336385269a77419cb2b1",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/regional-A-profiles.json": "e03b65370007aa756828737f07b2c3a1341e6cca",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/regional-A-tickets.json": "335bc264e796aac3c05c905c20226627d20e595b",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/regional-L-profiles.json.gz": "062b927f420d955e3dc70afd87d34c7d753b6ba3",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/regional-L-tickets.json.gz": "703507cf015ea2642fb6ee6d316f965d6645bd65",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/regional-tv.csv.gz": "090620418487e46a964ee68b604f2cace8ac8e8f",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/replay.py": "5c9e4eacec6655283ba1f9ed550ee7036c60ddc0",
+    "sources/history-expansion/research/2014-nantou-council-complete-source/urls.json": "3664f47a2aba263dc12e405b48f05a5654b17c13",
+    "tests/history-2014-nantou-council-complete-source.test.cjs": "ce3db99a83308270a01c1965a7c828457bc222e4",
+    "tests/history-city-council-1989-incumbency.test.cjs": "3d1f7d229fa4d51ea17cfdbdd29c090f9a42f773",
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": "d290df63620fea9747242bd896921bebc7832c98",
+    "tests/yunlin-village-assets-version.test.cjs": "90d5f35af2305a8c93ffad65303edbd04c5c5ba2",
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": "e4e7c4959a640d599f9293178b16256cb35f4ed6",
+    "tests/history-2014-three-county-complete-source-composite.test.cjs": "6b922f61b367bae59b2d6fe838978637cfc50257"
+  },
+  "preimageRuntime": {
+    "history-coverage.js": "0fbd1450be65b7bee2a3e24bd29fc4f5fbb49b70",
+    "history-loader.js": "b2dc48a7986f1e0894dbdeba65712646ca752218",
+    "index.html": "2c9a3c5562860356c69b3c170f40610d88f5ce2b",
+    "map-v60.html": "2c9a3c5562860356c69b3c170f40610d88f5ce2b"
+  },
+  "outputRuntime": {
+    "history-coverage.js": "d85f9d70dbe2ec9eb65b726c2f52394b9e4b49cf",
+    "history-loader.js": "694b04153e8f2bef8a1ec88cb19bd9a4bc452566",
+    "index.html": "96186b3113a5cc7f0fe228febcbc6a6216d36b37",
+    "map-v60.html": "96186b3113a5cc7f0fe228febcbc6a6216d36b37"
+  },
+  "unchangedInputs": {
+    "assets/history-local-2014.json": "e6f1d273d46e6866decce523174726a0a6669430",
+    "assets/history-council-town-2014.json": "4f9683d0e7fc764f2ede0c335216e568dd25982b",
+    "sources/history-council-town-profiles-2014.json": "88a69d2e48d41d24297cc3085ea1037de3f5e29d",
+    "reports/coverage-evidence-v2.json": "c51392842c669cc166b4404f5a4eb692884adb51"
+  },
+  "replays": [
+    {
+      "scope": "chiayi-county",
+      "helper": "sources/history-expansion/research/2014-chiayi-county-council-complete-source/coverage-helper.txt",
+      "helperBlob": "49bad1f7bfeb617a74997a1d3e7f2b502a6c912e",
+      "originalPatch": "sources/history-expansion/research/2014-chiayi-county-council-complete-source/coverage-patch.py",
+      "originalPatchBlob": "f96daf9e6565f0a63e597a4313d8ca3513dccce1",
+      "fn": "appendChiayiCounty2014CompleteCouncilSource",
+      "variable": "chiayiCounty2014CompleteCouncilSourcePath",
+      "input": "0fbd1450be65b7bee2a3e24bd29fc4f5fbb49b70",
+      "output": "d0ac6d8b8aba9020511ab922a93beeeb67ca3b38"
+    },
+    {
+      "scope": "changhua",
+      "helper": "sources/history-expansion/research/2014-changhua-council-complete-source/coverage-helper.txt",
+      "helperBlob": "d8071594198f96b35200ebcefc7b8932e4339fb3",
+      "originalPatch": "sources/history-expansion/research/2014-changhua-council-complete-source/coverage-patch.py",
+      "originalPatchBlob": "4172656d8283fe82793c1b8330a5c00fd291b16f",
+      "fn": "appendChanghua2014CompleteCouncilSource",
+      "variable": "changhua2014CompleteCouncilSourcePath",
+      "input": "d0ac6d8b8aba9020511ab922a93beeeb67ca3b38",
+      "output": "d9db652b923c64c57fec9bc4987ee031c386e63b"
+    },
+    {
+      "scope": "nantou",
+      "helper": "sources/history-expansion/research/2014-nantou-council-complete-source/coverage-helper.txt",
+      "helperBlob": "b64d522647efa0219358aed42925f5583415b3fe",
+      "originalPatch": "sources/history-expansion/research/2014-nantou-council-complete-source/coverage-patch.py",
+      "originalPatchBlob": "1939a2777f9e819df42183da7d8cd7879bd1032a",
+      "fn": "appendNantou2014CompleteCouncilSource",
+      "variable": "nantou2014CompleteCouncilSourcePath",
+      "input": "d9db652b923c64c57fec9bc4987ee031c386e63b",
+      "output": "d85f9d70dbe2ec9eb65b726c2f52394b9e4b49cf"
+    }
+  ],
+  "expectedSourceKeys": [
+    "c7245d1e1fc273eaea222dc3",
+    "51157c713002c30d16cdd586",
+    "8b2029caaa0c4eec0f96c727"
+  ],
+  "actualNativeRuntime": {
+    "checks": [
+      16,
+      20,
+      18
+    ],
+    "oldFourExact": true,
+    "otherEntriesExact": true,
+    "allAnalyzeOutsideExact": true,
+    "negative": 15,
+    "actualCombinedOriginalInputsExact": true
+  },
+  "limits": [
+    "Production candidate only: actual16 raw units and114 Taitung references, 3 independent source-only keys. Distinguish whole-group maps and official codes; exact generated queue delta required.",
+    "Raw data and source candidate originals must not be overwritten. Current protected branch and actual main confirmation before formal activation. All formal standard generation/protected native/browser/cold/dashboard verification still mandatory."
+  ],
+  "reviewedMapStage": "371e477b759a3083a0b083eda1919b27cd6fca7a",
+  "reviewedMapTree": "de9eabae0db3f8fc97dd880bfac64c043b6825db",
+  "reviewedMapFiles": {
+    "assets/village-elections/2026-council-mountain/10007.json": "27fbe0f3f25e0ebc6a336c998076666f219fc5cb",
+    "assets/village-elections/2026-council-plains/10007.json": "00b85072c84c9c62faec0dfe86a6f54cc8e0bcb3",
+    "assets/village-elections/manifest.json": "f49d21eb6731662358d08d1df29809540f3f20f5",
+    "history-village-core.js": "3d9d24f64d9527617cf03c33abb548cee50f2e05",
+    "history-villages.js": "dd9fe1dfe751701fc17cfc8d908b1ea25b9ea62b",
+    "reports/research-handoffs/20270102-changhua-783-six-whole-original-scopes/proof.json": "0ffdc3db645815d0a2c2f4bbd778d326591938fc",
+    "reports/research-handoffs/20270102-changhua-871-eight-original-scopes/proof.json": "ca1a28d3a162e4b181c304993e1abc6e5767d2fe",
+    "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/official-directory.json": "7d9ae5140c025791cd74d2c7900c71c269373d55",
+    "reports/research-handoffs/20270102-changhua-xiabu-two-ballots/proof.json": "7f616aadf4d4a4b3d5d97bffb7411685ae414f46",
+    "scripts/council-reporting-changhua-20270102-sixteen.cjs": "4937191dc252eeb8191bdd51a634949936796d3a",
+    "scripts/council-reporting-changhua-783-intake-audit.cjs": "aa1b9111be0ab6bdff17395b658cd63f6ebd70fd",
+    "scripts/village-evaluation.cjs": "4d3f17ba84b6123ffbc2f08b69693ff16472cac3",
+    "sources/history-expansion/research/2026-changhua-783-sixteen-original-scopes/verify.py": "8ac0024bd8eaa00a30312aa8cf155460311b533f",
+    "tests/council-reporting-changhua-20270102-sixteen.test.cjs": "682e74989b5418f9e76965e8ffeb1ce85b2ce83a",
+    "tests/council-reporting-changhua-783-intake.test.cjs": "aa9eed1eb57110baa03464b17082c0baa93f5485",
+    "tests/history-2026-changhua-783-fifteen-whole-groups.test.cjs": "06c335ed0b3af81aef889c3d5f8d2bc612ad09ed",
+    "tests/history-village-changhua-783-six-whole-original-scopes.test.cjs": "a202ad48d41f906876255540427c70e7f4c39fe7",
+    "tests/history-village-changhua-871-eight-original-scopes.test.cjs": "32f44c99cfaf8683d1a27c105b1d9045bf1ac786",
+    "tests/history-village-changhua-xiabu-two-ballots.test.cjs": "9897920362f7db08f854d15f6aba2c66d2fcde0d",
+    "assets/village-elections/2005-council-mountain/10014.json": "cfd60e19e30b550357da8d42b6d1d4cb7d121b44",
+    "assets/village-elections/2005-council-plains/10014.json": "18b9606846bcb1210a59762e9841cdb8b57d793c",
+    "history-loader.js": "b2dc48a7986f1e0894dbdeba65712646ca752218",
+    "index.html": "2c9a3c5562860356c69b3c170f40610d88f5ce2b",
+    "map-v60.html": "2c9a3c5562860356c69b3c170f40610d88f5ce2b",
+    "reports/research-handoffs/20270102-2005-taitung-city-indigenous84/proof.json": "06d1da2eb51657012c12f920ff3fad29c69f42ed",
+    "scripts/village-reconciliation.cjs": "0f71602200ad5b46f1ced8d26ac5c33e5e65e036",
+    "sources/history-expansion/research/2005-taitung-city-indigenous84/mountain-profiles.json": "71d939dd4ec576dd7056038c33f1130b337e6100",
+    "sources/history-expansion/research/2005-taitung-city-indigenous84/mountain-tickets.json": "b6333f3deda1f32fc9d2a25145bbb1d754962353",
+    "sources/history-expansion/research/2005-taitung-city-indigenous84/plains-profiles.json": "c86ee668aeef6a0dcf8c74e112e665da3b96180c",
+    "sources/history-expansion/research/2005-taitung-city-indigenous84/plains-tickets.json": "5598ff5bb14041d63b0824c5ef6b3b62806ba80c",
+    "sources/history-expansion/research/2005-taitung-city-indigenous84/verify.py": "3ff527728b2d2ba2c69db77d4374519003f04c4d",
+    "tests/council-2005-indigenous-village-browser.mjs": "81842de141c7671a9e19acdd9ad7f0bfbb9d2c90",
+    "tests/helpers/taitung-city-indigenous84-proof.cjs": "7e5c0aa65beb3c1030332792ece1e0fcadf0238e",
+    "tests/history-2005-county-council-indigenous-villages.test.cjs": "694e5a757c8d196fc53b1f7f1809e4bbeafe7f75",
+    "tests/history-2005-indigenous-roster-map-supplement.test.cjs": "6c91598b7c270c9fbe9639b1dbace73b6708ae3a",
+    "tests/history-2005-taitung-city-indigenous84.test.cjs": "c1968b2c00a742a028695665ebac0d0b2373a55b",
+    "tests/history-dated-village-map.test.cjs": "923645ed4ab9814bcc3bbdebffdd61f22ee060d5",
+    "tests/village-browser.mjs": "dd8695b7b237d73ee9fc5b41cbd0e1d3ae3617a2",
+    "assets/village-elections/2005-mayor-regional/10014.json": "88f1520e216954f4a069db505b3ce7cca4f277ca",
+    "assets/village-elections/2005-national-assembly-party/10014.json": "e1b6bc57bfbaf86ee34aa1ecfd82d9813ff42fcf",
+    "assets/village-elections/2005-township-regional/10014.json": "0449023c06a8cb66bae3d67e0324f8aad91e35a9",
+    "reports/research-handoffs/20270102-2005-taitung-guanshan-stable30/proof.json": "438b2a713528e41e9596ad1bcbc9e849339f87fe",
+    "sources/history-expansion/research/2005-taitung-guanshan-stable30/mountain-profiles.json": "71d939dd4ec576dd7056038c33f1130b337e6100",
+    "sources/history-expansion/research/2005-taitung-guanshan-stable30/mountain-tickets.json": "b6333f3deda1f32fc9d2a25145bbb1d754962353",
+    "sources/history-expansion/research/2005-taitung-guanshan-stable30/plains-profiles.json": "c86ee668aeef6a0dcf8c74e112e665da3b96180c",
+    "sources/history-expansion/research/2005-taitung-guanshan-stable30/plains-tickets.json": "5598ff5bb14041d63b0824c5ef6b3b62806ba80c",
+    "sources/history-expansion/research/2005-taitung-guanshan-stable30/verify.py": "cd784db9bfd2e04fa625bbebf93931ffb6c75141",
+    "tests/history-2005-taitung-guanshan-stable30.test.cjs": "5d99eea5c197b2875cf77786ab7c9c27720627ed",
+    "tests/helpers/changhua-2026-original16-proof.cjs": "2f63968b22e90c153181b965a10afddf8566e6ab",
+    "tests/helpers/taitung2005-dual-reference-proof.cjs": "b4fa7a9d1aa5b536935df1e14d15f5ef4318c3f9",
+    "tests/history-2005-taitung-dual-reference.test.cjs": "c4cd57ae1e3a652d001bf8ac6c1c5c8f562a21a4",
+    "tests/changhua-2026-indigenous-ris-official-code.test.cjs": "007de319564efbb51bf46db7cb1e99c620083518",
+    "tests/history-2026-changhua-yilan-chiayi-combined-codes-whole.test.cjs": "757585df3ecac36b56c3462d9fbf69b43c269cfe",
+    "tests/history-2026-changhua-yilan-783-807-whole-runtime.test.cjs": "9373d8ec743acc6f4586e331d2bfc84ab720750d",
+    "tests/history-2026-changhua-gap-parent-identity.test.cjs": "4c886cf86fa9f98ca49e67f42f42608201788769",
+    "tests/changhua-783-generated-reporting-audit.test.cjs": "74fa0a061230be0444d03c2a5a0f478ca7c92873",
+    "tests/helpers/hsinchu-2026-manifest-delta.cjs": "8a99279e4b47feb3ee8cf24038c49ca1458553f1",
+    "tests/taoyuan-2026-bade-assets-version.test.cjs": "5a784ffbd7a2447efd4f281f74a5603594e6981a",
+    "tests/2026-council-workbook-rows.test.cjs": "79a417d13fbc6c813515e08d1eb19f05231c7408",
+    "tests/helpers/taitung-city-stable46-proof.cjs": "1a5bf355bf3bf656f87f8403e24e2adedb64bb29",
+    "tests/history-2005-taitung-city-stable46-four-ballots.test.cjs": "540eb9ea17b085d653ca634f2373746141ac7880",
+    "sources/history-expansion/research/2005-taitung-city-stable184/verify.py": "4200a3d42b9112c671b92e825572c204fd4746c5",
+    "tests/history-hsinchu777-baoshan-whole-group.test.cjs": "16f77f0af433f1d76a7739d274e3f751b652b91a",
+    "tests/history-2010-metro-glyph18.test.cjs": "02f3312705f0da9b06c3a258018e797da848ae99",
+    "tests/history-yunlin2026-complete-original-source.test.cjs": "91ff7c66154a48f60126d13f3fd8a59bde5283a9",
+    "tests/yunlin-village-assets-version.test.cjs": "74908a7ad845d6c8366adeac9fa7d9d4f219954b",
+    "tests/history-2022-council-penghu-cec-source.test.cjs": "f6385f57f66cde7daf627f4c5c1efe4be7d36ccc",
+    "tests/history-1990-nantou-township-yearbook-gender-summary.test.cjs": "1e0978527baee1c655cf44d4e1a18aa4137a8302",
+    "tests/history-2024-northern-split-counties-legislative-source.test.cjs": "9f773b47799f1ac0af944b9eb791eadf16d86fcc",
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs": "4cdda761f3b34695d429781020ffd973883a7c2b",
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": "a564674bae4af2218d011462f54e91acb3c9c938",
+    "tests/history-2022-council-three-cec-source.test.cjs": "c00a65a88f7a0288bc95321b343304a9e40c42bc",
+    "tests/history-by-election-legislative-original-notices.test.cjs": "9fa59525e21e04939c2f6cd12fa5481891b19dd6",
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": "68e443b9876cf567e77d34e0807d4270f0b62492",
+    "tests/history-2008-metro-stable-roster-reference.test.cjs": "ca133911bc8b005ca6a75982d51a1e6a34ac55e9",
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": "86229ef5aeb2ffee302ee8b6150d958bdf05200b",
+    "tests/history-city-council-1989-incumbency.test.cjs": "09327b27aa2bba96a420aa9c9c7e13ecf1d40907",
+    "tests/history-penghu2026-township-original-source.test.cjs": "c0343e817e04735dcf6eb14f17d3b89f8293633e",
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": "d618194f62225cd5b6041ec474b5c1d3d7385349",
+    "tests/history-2024-taoyuan-legislative-source.test.cjs": "1117266584cb9ba556221bcb122dd02483710ba8",
+    "tests/tainan-2026-eight-assets-version.test.cjs": "2e1a5041cfe4178564949aa0850bac23dd1f3964",
+    "tests/history-hsinchu-county2026-complete-original-source.test.cjs": "cddf31754ad52f52b2d3d1e294738abafc4aab38",
+    "tests/history-yilan2026-township-original-source.test.cjs": "80b32880b11e4da5211e2da71d3a6e33dcd48460",
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs": "a8cb1f5a8bc5313e94ab34d8fbb04084d54aecd6",
+    "tests/history-taitung2026-complete-original-source.test.cjs": "f78d1d6bc33ed422ec9a973015ff8dce6917d556",
+    "tests/history-kinmen2026-township-original-source.test.cjs": "e0c671d8f71c55bc67e510883e6c0e322324e92b",
+    "tests/history-2024-east-counties-legislative-source.test.cjs": "81fab4797387c1cf187ca24f43fbf28bd76c9fc8",
+    "tests/history-nantou1994-shueili-single-candidate-gender.test.cjs": "ff530bd3cbda55629103b62723e57bd7d2620423",
+    "tests/history-2024-taichung-legislative-source.test.cjs": "67cfccdd218abe02b6f2a60895f2f904ac32de24",
+    "tests/history-1994-taoyuan-dated-attendance.test.cjs": "cb72ca5040e4a1f1827270a3de57207e942a1e1b",
+    "tests/history-lienchiang1998-council-township-source.test.cjs": "2af73bdf9b0e627fd1a353e5ff8de3bfab7a183d",
+    "tests/history-2024-kaohsiung-legislative-source.test.cjs": "b5a466faaecbda26c64a19f80cca7fef612d22fd",
+    "tests/history-council-town-coverage-count.test.cjs": "6cdd68e0e4d9eb5e06f46f118bc5dd5433dffefc",
+    "tests/history-2024-tainan-legislative-source.test.cjs": "d27c13c806e6f8c8e5cc8b44bf6b917ce652432d",
+    "tests/history-2024-central-counties-legislative-source.test.cjs": "d1fd1d2191233f280c085d1379970c796757ef26",
+    "tests/history-assembly-1996-yunlin-cache.test.cjs": "e91da1c4c88c5f4f78ca7043460e58cdd3e3007b",
+    "tests/history-2024-western-counties-legislative-source.test.cjs": "b62bbb88562d05c2d22e03545c6d2b026525b714",
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs": "6793840248958f17d09d93e6120c312e31195455",
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs": "6ec6fb456a4b4667699e30a2859aacd33f1accf3",
+    "tests/history-taitung2026-township-original-source.test.cjs": "770841427936f76a84faf3c1dcac28909f05e5eb",
+    "tests/history-2024-keelung-president-source-verification.test.cjs": "194a1922deebe874e204d60ae16c10a5ab32359a",
+    "tests/taoyuan-2014-name-display.test.cjs": "9c4d7d7fce4b86094524e96bbd88b8d39c382a95",
+    "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": "f71070ce375e4a2629669a37a564a1336d29c738",
+    "tests/history-candidate-hsinchu-linxia2026-display.test.cjs": "9095a4f9c091a5648df9dea9017a45965573013a",
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs": "e422799cd0f6eb3c8903048792acf352f8fce4f5",
+    "tests/history-2024-newtaipei-legislative-source.test.cjs": "472343478404e63565473ed7595958995d965f53",
+    "tests/history-yilan1998-incumbency-note.test.cjs": "2b0ad1aa2013fed6eb7bfd53e351e01283a0e628",
+    "tests/history-pingtung2026-complete-original-source.test.cjs": "1ba9b3f3edc10a731950568ff89f9dd3b03ff1af",
+    "tests/history-1998-kinmen-township-source.test.cjs": "b5a279ef903c4bcd11d1cfda6609be38c20e2869",
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs": "0e0a1e2185aec82f41a62e1a8c9cde2c783ea04d",
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": "6d6cf8534d3daf3ab52cf14d3acfe6e64b1c0af9"
+  },
+  "sourceTestOverlap": [
+    "tests/yunlin-village-assets-version.test.cjs",
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs",
+    "tests/history-city-council-1989-incumbency.test.cjs",
+    "tests/history-2009-miaoli-penghu-cache.test.cjs"
+  ],
+  "expectedProductionScope": {
+    "newChanghuaUnits": 16,
+    "newOriginalCandidateCells": 74,
+    "newFourStatisticFields": 64,
+    "officialCodes": 8,
+    "newSingleMaps": 8,
+    "newWholeMaps": 8,
+    "taitungFirstStrictMaps": 84,
+    "taitungLocatorUpgrades": 30,
+    "coreSourceKeys": 3
+  },
+  "actualCombinedGate": {
+    "sourceNativeRuntime": {
+      "checks": [
+        16,
+        20,
+        18
+      ],
+      "oldFourExact": true,
+      "otherEntriesExact": true,
+      "allAnalyzeOutsideExact": true,
+      "negative": 15,
+      "actualCombinedOriginalInputsExact": true
+    },
+    "rawRouteExact": {
+      "n": 1619,
+      "changes": [
+        [
+          "assets/village-elections/2026-council-mountain/10007.json?v=20270101-changhua783-ten-whole-scope-v1-ch2026-indigenous-ris-code-v1",
+          "assets/village-elections/2026-council-mountain/10007.json?v=20270101-changhua783-ten-whole-scope-v1-ch2026-indigenous-ris-code-v1-20270102-xiabu-single-v1-20270102-changhua-871-eight-v1-20270102-changhua-783-six-whole-v1"
+        ],
+        [
+          "assets/village-elections/2026-council-plains/10007.json?v=20270101-changhua783-five-whole-scope-v1-ch2026-indigenous-ris-code-v1",
+          "assets/village-elections/2026-council-plains/10007.json?v=20270101-changhua783-five-whole-scope-v1-ch2026-indigenous-ris-code-v1-20270102-xiabu-single-v1-20270102-changhua-871-eight-v1-20270102-changhua-783-six-whole-v1"
+        ],
+        [
+          "assets/village-elections/2005-mayor-regional/10014.json?v=20270101-taitungcity2005-stable46-v1",
+          "assets/village-elections/2005-mayor-regional/10014.json?v=20270101-taitungcity2005-stable46-v1-20270102-taitung-guanshan-stable30-v1"
+        ],
+        [
+          "assets/village-elections/2005-national-assembly-party/10014.json?v=20270101-taitungcity2005-stable46-v1",
+          "assets/village-elections/2005-national-assembly-party/10014.json?v=20270101-taitungcity2005-stable46-v1-20270102-taitung-guanshan-stable30-v1"
+        ],
+        [
+          "assets/village-elections/2005-township-regional/10014.json?v=20270101-taitungcity2005-stable46-v1",
+          "assets/village-elections/2005-township-regional/10014.json?v=20270101-taitungcity2005-stable46-v1-20270102-taitung-guanshan-stable30-v1"
+        ],
+        [
+          "assets/village-elections/2005-council-plains/10014.json?v=20261224-taoyuan2009-yangmei-v1",
+          "assets/village-elections/2005-council-plains/10014.json?v=20270102-taitung-indigenous84-v1-20270102-taitung-guanshan-stable30-v1"
+        ],
+        [
+          "assets/village-elections/2005-council-mountain/10014.json?v=20261224-taoyuan2009-yangmei-v1",
+          "assets/village-elections/2005-council-mountain/10014.json?v=20270102-taitung-indigenous84-v1-20270102-taitung-guanshan-stable30-v1"
+        ]
+      ],
+      "tests": 105
+    },
+    "taitungMaps": [
+      {
+        "k": "mayor-regional",
+        "before": [
+          136,
+          7
+        ],
+        "city": [
+          136
+        ],
+        "gs": [
+          142
+        ],
+        "after": [
+          142,
+          1
+        ],
+        "newRefs": 6,
+        "priorExact": true
+      },
+      {
+        "k": "township-regional",
+        "before": [
+          136,
+          6
+        ],
+        "city": [
+          136
+        ],
+        "gs": [
+          142
+        ],
+        "after": [
+          142,
+          0
+        ],
+        "newRefs": 6,
+        "priorExact": true
+      },
+      {
+        "k": "national-assembly-party",
+        "before": [
+          136,
+          6
+        ],
+        "city": [
+          136
+        ],
+        "gs": [
+          142
+        ],
+        "after": [
+          142,
+          0
+        ],
+        "newRefs": 6,
+        "priorExact": true
+      },
+      {
+        "k": "council-plains",
+        "before": [
+          90,
+          6
+        ],
+        "city": [
+          136
+        ],
+        "gs": [
+          96
+        ],
+        "after": [
+          142,
+          0
+        ],
+        "newRefs": 52,
+        "priorExact": true
+      },
+      {
+        "k": "council-mountain",
+        "before": [
+          80,
+          7
+        ],
+        "city": [
+          118
+        ],
+        "gs": [
+          86
+        ],
+        "after": [
+          124,
+          1
+        ],
+        "newRefs": 44,
+        "priorExact": true
+      }
+    ],
+    "taitungRGuard": [
+      {
+        "k": "mayor-regional",
+        "exact": true,
+        "negative": 4
+      },
+      {
+        "k": "township-regional",
+        "exact": true,
+        "negative": 4
+      },
+      {
+        "k": "national-assembly-party",
+        "exact": true,
+        "negative": 4
+      },
+      {
+        "k": "council-plains",
+        "exact": true,
+        "negative": 4
+      },
+      {
+        "k": "council-mountain",
+        "exact": true,
+        "negative": 4
+      }
+    ],
+    "changhuaMaps": [
+      {
+        "b": "plains",
+        "raw": [
+          439,
+          448
+        ],
+        "map": [
+          408,
+          411,
+          31,
+          37,
+          0
+        ],
+        "oldExact": true
+      },
+      {
+        "b": "mountain",
+        "raw": [
+          460,
+          467
+        ],
+        "map": [
+          425,
+          430,
+          35,
+          37,
+          0
+        ],
+        "oldExact": true
+      }
+    ],
+    "changhuaSource": [
+      {
+        "b": "plains",
+        "rows": 9,
+        "clone": 5,
+        "negatives": 45
+      },
+      {
+        "b": "mountain",
+        "rows": 7,
+        "clone": 3,
+        "negatives": 35
+      }
+    ],
+    "guanshanSource": [
+      {
+        "k": "mayor-regional",
+        "passed": 6,
+        "negative": 18
+      },
+      {
+        "k": "township-regional",
+        "passed": 6,
+        "negative": 18
+      }
+    ]
+  },
+  "baseMainPins": {
+    "reports/backfill-task-library.json": "8b2695a182e18436073c0ea37c4f971406226177",
+    "reports/village-backfill-queue.json": "c8f99cf56ff5d2f8ed955e6b29c0e9f92b81e7e9",
+    "reports/by-election-backfill-queue.json": "94b2d2b1f2048f150593148447ea9723fc0408a9",
+    "reports/village-by-election-queue.json": "98d93b6a8e694a4e39e5073cf2c7a690568f5e7d",
+    "reports/pr-backlog/review-cache-v1.json": "27f0c50d8675d4687b1d8fb844a7d4e6dffb8102",
+    "history-coverage.js": "0fbd1450be65b7bee2a3e24bd29fc4f5fbb49b70"
+  }
+}
