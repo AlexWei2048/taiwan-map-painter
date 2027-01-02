@@ -21,7 +21,18 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  }
  for(const [b,units,cells,matches,whole,left,archiveLinked] of [['plains',222,222,218,4,9,193],['mountain',209,418,199,10,14,194]]){
   const y=added.find(x=>x.countyCode==='10002'&&x.ballot===b);
-  assert.deepEqual([y.file,y.units,y.cells,y.matched,y.combinedReferences,y.exactBoundaries,y.status.statistics,y.reportingArchiveOnlyRows,y.reportingArchiveRowsIncludedInFormal,y.reportingArchiveStatisticsAlreadyPublished],['assets/village-elections/2026-council-'+b+'/10002.json',units,cells,matches,whole,0,'partial_verified',left,archiveLinked,4*archiveLinked]);
+  let du=0,dc=0,dw=0,da=0;
+  if(b==='mountain'){
+   const C=require('../history-village-core.js'),live=read(y.file),shape=read('assets/village-history/2026-11-26-council-canonical/10002.json'),proof=require('../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,live,read('assets/history-2026.json'));
+   const prior=proof.base,oldMaps=C.shardReferenceMatches(prior,shape),newMaps=C.shardReferenceMatches(live,shape),oldWhole=C.shardCombinedReferences(prior,shape),newWhole=C.shardCombinedReferences(live,shape);
+   assert.deepEqual([prior.units.length,prior.units.reduce((n,u)=>n+u.votes.length,0),oldMaps.size,oldWhole.size],[units,cells,matches,whole]);
+   assert.deepEqual(newMaps,oldMaps);for(const [id,g] of oldWhole)assert.deepEqual(newWhole.get(id),g);
+   du=proof.rows.length;dc=proof.rows.reduce((n,u)=>n+u.votes.length,0);dw=newWhole.size-oldWhole.size;da=proof.archiveRows;
+   assert.deepEqual([du,dc,dw,da,proof.checks],[3,6,3,4,78]);
+   assert.deepEqual([y.archivedAdditionalWholeGroupsPromoted,y.archivedAdditionalWholeGroupsUnderlyingArchiveRows,y.archivedAdditionalWholeGroupSource],[du,da,'reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json']);
+   assert.equal(y.reportingUnitRows,left+archiveLinked);
+  }
+  assert.deepEqual([y.file,y.units,y.cells,y.matched,y.combinedReferences,y.exactBoundaries,y.status.statistics,y.reportingArchiveOnlyRows,y.reportingArchiveRowsIncludedInFormal,y.reportingArchiveStatisticsAlreadyPublished],['assets/village-elections/2026-council-'+b+'/10002.json',units+du,cells+dc,matches,whole+dw,0,'partial_verified',left-da,archiveLinked+da,4*archiveLinked+4*du]);
  }
 
  for(const ballot of ['plains','mountain']){
