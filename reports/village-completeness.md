@@ -62,7 +62,7 @@
 | 2008-legislative-party | 7810 | 7771 | 33 | 6 | 93720 | 7702 | 0 |
 | 2008-legislative-plains | 7810 | 7771 | 33 | 6 | 39050 | 7596 | 0 |
 | 2008-legislative-mountain | 7810 | 7771 | 33 | 6 | 54670 | 7596 | 0 |
-| 2004-legislative-regional | 7630 | 7599 | 23 | 8 | 117608 | 6316 | 0 |
+| 2004-legislative-regional | 7630 | 7599 | 23 | 8 | 117608 | 6453 | 0 |
 | 2005-mayor-regional | 6901 | 6871 | 0 | 30 | 25125 | 6154 | 0 |
 | 1996-president-regional | 7509 | 7492 | 7 | 10 | 30036 | 3705 | 0 |
 | 2000-president-regional | 7696 | 7639 | 51 | 6 | 38480 | 3950 | 0 |

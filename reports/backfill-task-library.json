@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "c748836fc901ab44f2d726b326b0fec69db6411c",
+  "revision": "638ab0655e2051e69b3dfa23e9fbb2b1fcf82f08",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 4666,
+  "taskCount": 4664,
   "byPriority": {
     "P0": 485,
     "P1": 313,
     "P2": 192,
-    "P3": 3335,
+    "P3": 3333,
     "P4": 341
   },
   "byYear": {
@@ -35,7 +35,7 @@
     "2012": 70,
     "2014": 158,
     "2016": 70,
-    "2018": 152,
+    "2018": 150,
     "2020": 68,
     "2022": 132,
     "2024": 67,
@@ -44,7 +44,7 @@
   "byOffice": {
     "legislative": 1040,
     "provincial-council": 252,
-    "council": 1283,
+    "council": 1281,
     "township": 789,
     "national-assembly": 457,
     "mayor": 582,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 47,
     "missing": 629,
-    "unverified": 3751,
+    "unverified": 3749,
     "partial": 239
   },
   "conflictBreakdown": {
@@ -98199,30 +98199,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a9caee0621cb33e83003b735",
-      "year": 2018,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ab01858599d1ab563054f81e",
       "year": 2018,
       "office": "council",
@@ -98473,30 +98449,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c1a458e7788d48284d2ec881",
-      "year": 2018,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
