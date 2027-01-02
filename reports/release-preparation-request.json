@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-changhua16-taitung114-three-2014-council-sources-after-1486-reviewed-exact-composite-v1",
+  "reviewRevision": "20270102-changhua16-taitung114-three-2014-council-sources-after-1486-reviewed-exact-composite-v2-frozen-test-compat",
   "release": "release/20270102-changhua16-taitung114-three-2014-council-sources-after-1486",
   "base": "9257644766f644943bf99fda76622aa6a3c473ae",
   "acceptedCandidates": [
@@ -18,7 +18,8 @@
     "彰化2026平地/山地议员16原始统计单元，74原候选得票格、64四统计字段、8已核官方村里码、8单村及8整组历史参考地图；不拆分合报、不推定选举日法界。旧票/地图和原印档保持完整，七旧档与九新原档分别归因。",
     "台东2005市区84首次历史参考地图及关山30既有定位提升，五票种独立原始范围与非当届法界证据；原地图、原票和未核住址/区划保持。114个历史参考字段以实际生成净减少为准。",
     "2014嘉义县/彰化县/南投县议员三严格原档来源；三独立核验键，原候选、得票、当选、地图无变化，原四已核来源保持。",
-    "审计与生成前后的真实四库、历史回执兼容、所有正式原生及浏览器测试、部署冷访与看板必须完整通过；独立原材料及旧严格逆证、受控物化前像/产物、固定证据均不得凭归档或计划计上线。"
+    "审计与生成前后的真实四库、历史回执兼容、所有正式原生及浏览器测试、部署冷访与看板必须完整通过；独立原材料及旧严格逆证、受控物化前像/产物、固定证据均不得凭归档或计划计上线。",
+    "标准生成首次5项旧测试失败；追加090a1aa3仅三测试文件：彰化整组只填已证参考几何、官码与法界父缺口保留；旧2-space原文件字节精确回放，旧全量断言保持。原证据及data全部不变。"
   ],
   "apply2014ThreeCountySourceNext16And114Composite": true,
   "reviewed2014ThreeCountySourceEvidence": "47c3db6afd0da85c7766a0d7ad123ad788c5d96a",
