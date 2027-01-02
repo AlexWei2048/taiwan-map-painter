@@ -306,6 +306,7 @@
  versions['history-coverage.js']='20270101-gov94check-'+versions['history-coverage.js'];
  versions['history-coverage.js']+='-nantou-county2020-four-ballots-source-v1-yunlin-county2020-four-ballots-source-v1-pingtung-county2020-four-ballots-source-v1-changhua-county2020-four-ballots-source-v1-chiayi-county2020-four-ballots-source-v1-hsinchu-county2020-four-ballots-source-v1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]+='-20270102-mc2005-mayor61-v1-mc2004-legislative61-v2-tc2026-indigenous-ris-code-v1';
+ versions['history-villages.js']+='-20270102-mc122-original-vote-links-v1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
