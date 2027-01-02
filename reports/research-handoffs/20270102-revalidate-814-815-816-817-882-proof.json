@@ -1,0 +1,3427 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
+  "fixedMainTree": "1e36be6bab44e929bb652b53e74242dca1f530d0",
+  "reviewedAtUTC": "2027-01-02T08:18:26.436878+00:00",
+  "zeroIncrement": {
+    "rawUnits": 0,
+    "votes": 0,
+    "statistics": 0,
+    "maps": 0,
+    "codes": 0,
+    "coreGapReduction": 0,
+    "villageGapReduction": 0,
+    "closedPRs": 0
+  },
+  "fixedMainFiles": [
+    {
+      "path": "assets/map-villages-current-5.json",
+      "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "bytes": 1754593,
+      "sha256": "9d59e5376529562816e882dbb4b84304039d12d74ac371f06effcf9655209801"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+      "bytes": 344703,
+      "sha256": "f34c62a408b906fdd5b9eb2f5b77788703911611cee861faca61c73168648220"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/absorbed-event-audit.json",
+      "blob": "75f58c6d94a23c004bce1461d1941dd50982ba5a",
+      "bytes": 6288,
+      "sha256": "63b6b9c171bacb4221cc600308a8d90888529be0796180cc747e13afed879721"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify.py",
+      "blob": "fe7ce3d97804cee4443724276125a0a0aad44e15",
+      "bytes": 5080,
+      "sha256": "0fde69643c5d87c746053b94e398c5ce36d7cf5814eaa16d0e5a0a7a20b0283c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-absorbed-event.py",
+      "blob": "a0414fcae066a3715474744b977e8e777329f7e4",
+      "bytes": 2845,
+      "sha256": "79f79b7592bc973f8f909d3b2d25d67d90162e27cbce2a011dd2ef7512a47c9f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/HANDOFF.md",
+      "blob": "71dbef9ec2d5aaa6d4cef362f531b3497c98151b",
+      "bytes": 2663,
+      "sha256": "370c1485b6432f2f401dfef296a6697f91e99357561e15963412a0cdd68ff630"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/CHECKSUMS.sha256",
+      "blob": "93baeb19dc83eadafdc61553b9ced460f570f767",
+      "bytes": 407,
+      "sha256": "5b91c536ffe6b65d2fe05da47e7e02fe74ce96377c3893427db66c954b7ba2f9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/post-split-reference.geojson",
+      "blob": "f33fbf63fb629fc87048bdba270684194c75268b",
+      "bytes": 4906,
+      "sha256": "94d4b1567e92745d240e7c02003665cb28796725d12ac1ff2d87c9bdd9358566"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/pre-split-vector-receipt.json",
+      "blob": "4ca7ef0671ad990d4247614d824c2bd44a3ca027",
+      "bytes": 1275,
+      "sha256": "4a342e401640dfd21d2719873798a97ab631a219d1a17c763e764dd63825f198"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-pre-split-reference.py",
+      "blob": "313e299273e08b3b56150141641bdf01dc4dc0d8",
+      "bytes": 3471,
+      "sha256": "5af6913e8812fc9ebbe095b2f1f195f0947ae516773d262b5baf8159a898776f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/sources.json",
+      "blob": "afc6fb7bdf6a950bfe7635cc1ccc0ac4c69295ed",
+      "bytes": 3847,
+      "sha256": "796c5c78bdd2b2d89a1d0ec45d00053bf6a003cc0e3d485346bd41a070d7df05"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/evidence.json",
+      "blob": "94f7c4e4971b8dea2d3c91804545f0e5229d237c",
+      "bytes": 3089,
+      "sha256": "356ec160f8fde021526f21808db90a05137d3dcd81abe11b86612f998e564afa"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+      "blob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+      "bytes": 4709,
+      "sha256": "3231c5d771b4a724f505bafdb70b3e9e613e0c97e8c5200b7520a76485d3d3ba"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+      "blob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+      "bytes": 92879,
+      "sha256": "b90c967d018771352c7ef54b24dc60cb132b0c4783b1a8426fb40f51600d6350"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+      "blob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+      "bytes": 1567,
+      "sha256": "dc648f2a2397b0519488e03a930d9d47463d0cd1cc60fb712e1e1d7ac7166ef0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+      "blob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+      "bytes": 9030,
+      "sha256": "1b76af8f03fc4432259ebff8a934d5eeb5761d7e79023eaa6f1f63e072ad29fc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+      "blob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+      "bytes": 18622,
+      "sha256": "6d8b3b28321d1b0eaadfc410609bf8db9572289d28b541e28fdb88121283e2e4"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+      "blob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+      "bytes": 2425,
+      "sha256": "63b4b56a736360ff8b067f0c1a8c3b54a9f014c72c9b9b7bcb8b6cc616f6027d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+      "blob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+      "bytes": 42096,
+      "sha256": "9558deea1fa98ffd1fa7946779093468325eb40ec1921822fbe2895676105e73"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+      "blob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+      "bytes": 7729,
+      "sha256": "b37e29ff56ce2d9cfaea0d44f57308e2238e10a0a8a1ed67c19f67f004c95f5e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+      "blob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+      "bytes": 12246,
+      "sha256": "a0c8a458f38159d8b8e91b9dd71957e47e059dd17712db11cfe41676820815d9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+      "blob": "79622e68236a4bff64921eb867c813c37353f3bc",
+      "bytes": 100861,
+      "sha256": "bc3b7e163cfaea6c35d0dd530ada9edcf62f411eb9f042e39ab0130a4fe5efb2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+      "blob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+      "bytes": 8748,
+      "sha256": "9ede06521e2b8a3a7e3eb944b2e05df197c6ac39fde8034f373d0e131c6c0d27"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+      "blob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+      "bytes": 31762,
+      "sha256": "85b3744b5d9c3212e685e8f91e23737833f1071356a2b30a9da7683db7aa5ee9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+      "blob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+      "bytes": 33059,
+      "sha256": "baed6ab658c1703179c5dc4f6c25aaacad70486d3a38a6b294ff21a3e73d0e5d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+      "blob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+      "bytes": 3598,
+      "sha256": "bcf3a8bf1ec20ad012c9cf88bedf555d1c3e3d359acac707a39f9b4e7eaaab36"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+      "blob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+      "bytes": 28121,
+      "sha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+      "blob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+      "bytes": 25491,
+      "sha256": "774c57d1beee9855cf30cc94abdef02617f8f3acbd94512d3c7eea003cb367b8"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+      "blob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+      "bytes": 3383,
+      "sha256": "5e52ad2708376ac27b5acaa137d33e164205b509fe3d87216b2ee5778ba5638f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+      "blob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+      "bytes": 33268,
+      "sha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+      "blob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+      "bytes": 1641,
+      "sha256": "7cd804b2b7651d95384e9cbcd86a227cb5e70b7e6adb0b73eb2ab381ad1ff125"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+      "blob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+      "bytes": 15295,
+      "sha256": "b4bddc2eb0ccddfdd31615c77d14852fee648b6a70374ab7b8c95021b12301af"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+      "blob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+      "bytes": 3885,
+      "sha256": "20efe81b33f3485457b2cbdea034b1eaad2d7a2182bad0c2fb020c3baff791ec"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+      "blob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+      "bytes": 32728,
+      "sha256": "c9ca5ac50e41013ae9d74d51fab3d619b2a06246ea81ac8907c4d492169aab6a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+      "blob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+      "bytes": 48240,
+      "sha256": "12e18768309f0d63b16f15e7215d42ac33e3288f16f6e30d59f016f32f58aee6"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+      "blob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+      "bytes": 1778,
+      "sha256": "56885d1b2786df60c98710a9d08f72a4c3a6f3e92bd56eb8e0ef8ab58ebe0d26"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+      "blob": "8162f286af702b7ced3d67815633074a85009d9d",
+      "bytes": 12077,
+      "sha256": "63bbd40260588c68826e7fd427c2654d444a14e4d7feca2da7b81646577aae18"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+      "blob": "8991e1d601682fa9af92c942707586dc4a997b53",
+      "bytes": 3248,
+      "sha256": "e131c12a7e7caa46ed271bda797da2b2a176e5bfd30257140f17559b2536eaba"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+      "blob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+      "bytes": 8796,
+      "sha256": "07c4cc3bc7535125a93104daaefcb4af19215665beaa9ae48a1830aed1fe6a1f"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+      "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+      "bytes": 7248,
+      "sha256": "381e03053a9619d17c0fdfce134642dea906b1673228374bd3c2547144cc645c"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+      "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+      "bytes": 4558152,
+      "sha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-party/10015.json",
+      "blob": "a749ef589e1b87705f45dbce0e38e83a775386e7",
+      "bytes": 152709,
+      "sha256": "e9f8b7c91de57cd22e4150c667fd5cc6c9686f0977a45b89bd00a2184d83bb65"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/10015.json",
+      "blob": "976f442708bedd7fdb64198233f49750481d5d9e",
+      "bytes": 244706,
+      "sha256": "817ae51403747cf7e69d644c9bdd8c13128267f394c9058a0a8bccdd0c9bdd9a"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+      "blob": "0ae2ac400af9385437a50a035cf787e2a7d76f63",
+      "bytes": 130936,
+      "sha256": "f958f6504db0b8c1a6024058b33e02b222bd7980b70245eb2243754070d56bd7"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-regional/10015.json",
+      "blob": "10919fd8db680784d8ea8ba3dbf1bb9391cfe2e3",
+      "bytes": 111092,
+      "sha256": "524d21fd5723d764603095ec98f719c65143b4dab67b243c78116ba164c0a982"
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10015.json",
+      "blob": "94ea16b6350ea224009df81f2fcf83c5c25679c0",
+      "bytes": 212673,
+      "sha256": "17ab49384d04ec9ed05d0148b9a797bbe5fee724351295c3ccfd916638820459"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10015.json",
+      "blob": "6cc79078fe02b0578681162ba5a5da1f09c671dc",
+      "bytes": 199421,
+      "sha256": "6e9f55ac7fe5ab45531ec54c5a479f07e351aa2524ee7963b53f097c309ad71d"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/63000.json",
+      "blob": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+      "bytes": 1698949,
+      "sha256": "6cb450820f561690820c71d6ed1a458f83e16dfdc211b3f6d927d69199bb3339"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/66000.json",
+      "blob": "37089ace6d30aa139f452dfda64612510a34cc1b",
+      "bytes": 1952517,
+      "sha256": "5b10841f6dc2693b05cb0e2fff4d18a5121b2b18b4f806d0df53e9c4ada9e58b"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/67000.json",
+      "blob": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+      "bytes": 1891220,
+      "sha256": "1d0ac96bb6b2784e1c088daa92dd9ea1f0ca5835620d07919e0910f82a2bea36"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "blob": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+      "bytes": 1730527,
+      "sha256": "1df5e976e95693b306774ce8e38f3cc8d3fafade83f240234cbff1537cdcef1f"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/68000.json",
+      "blob": "3d83056911b762210b982625beb850004ea12086",
+      "bytes": 1002064,
+      "sha256": "1daf552a98efc6aef8fa2629f646b01390e12e34db680b009b96fd9001d778a2"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10015.json",
+      "blob": "98d3532dc78b8a554e0d94adb26b38fc904a1f6e",
+      "bytes": 127692,
+      "sha256": "20db1b2a5cabf62a8b92007bdbe599abe65f66c51cccc0338831fc57060344fa"
+    },
+    {
+      "path": "assets/village-elections/2024-president-regional/10015.json",
+      "blob": "638d0a3bac382dc27a67bdf7a643333fb08a4440",
+      "bytes": 107809,
+      "sha256": "c337cf493cfb72dda8deda4d768c73bc0aa3bae97b175309df320f6eeaf0e777"
+    },
+    {
+      "path": "assets/village-history/2023-09-28/10015.json",
+      "blob": "2ff401e5e14111e468677cee0d4139fa6a04ece8",
+      "bytes": 306211,
+      "sha256": "22f2175af9c5d07e5472512d1590f05ac693b7621a3f027c5e622969adf5addc"
+    },
+    {
+      "path": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
+      "blob": "32a82dac9484fca0c0f4a2009f434f255c44e993",
+      "bytes": 4583,
+      "sha256": "0f82f8522420ee63017cd13dd0db84b8ec3684c8a5dc8756926cc6dd097ce837"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+      "blob": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+      "bytes": 36303,
+      "sha256": "75f5062237e1c61e83ea989154168f11597c75bb6968a7c86719f77f489e88af"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+      "blob": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+      "bytes": 13251,
+      "sha256": "03501437b6f00857918456e54763387bbb70485251f1c77dcfdf774a3f00bb88"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1394-final-namasia-map-receipt-compatibility.json",
+      "blob": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+      "bytes": 21250,
+      "sha256": "095c2969a03ea2a2085932b122a1e31398467adf4cc0c82133471093261369a8"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+      "blob": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+      "bytes": 234206,
+      "sha256": "430be967bddecc8ca15ed2e0b32f08c3d1420cd2a3251c970675e53890b4bd69"
+    },
+    {
+      "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+      "blob": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+      "bytes": 4647,
+      "sha256": "a657084e3b3943e3166de2762dcc8b05c57f43d7001fc37fec3295d6e52e10e0"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1393-pre-generation-actual-1392-scope-retention.json",
+      "blob": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+      "bytes": 4545,
+      "sha256": "97d1ab03b419526ac1b2a931b63639eb49ac6134a8f3ac6fb3f38c50147ec9f2"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-2020-north20-and-modern-four-receipt-compatibility.json",
+      "blob": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+      "bytes": 14703,
+      "sha256": "ea014ebbcd4ee1f3ff33b949df016ed60617e695f21f67463f44f840a42d2f1f"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1397-generated-queue-scope-retention.json",
+      "blob": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+      "bytes": 32517,
+      "sha256": "18807015dd23b9f1f655466fb84d7633fbadb9498e984940fa23f38b4ffe94e5"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+      "blob": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+      "bytes": 19228,
+      "sha256": "964987a2b27f163b5637dd38454140bb12ec9c41e27bca611095a895c13d7b4a"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
+      "blob": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+      "bytes": 34798,
+      "sha256": "8026d5a5a19559a4bbb155f06712a55926a1e1a06262f13e9166f5acb2689cf9"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+      "blob": "dd41df2f550f7041230ee707e84e231992558563",
+      "bytes": 56647,
+      "sha256": "b1a8c515000d57dea28f46ab733d544513c2e041e61a7997a1763ee19a51cbfc"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1393-existing-31-historical-and-modern-receipt-compatibility.json",
+      "blob": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+      "bytes": 92503,
+      "sha256": "d8fc1a3fb17d3d9e44e76ec80b063bd9615ffb49826306814c9c48b09c4ab51c"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
+      "blob": "ed5e4210b47c7818bc75856a49970be5685849b4",
+      "bytes": 44587,
+      "sha256": "10e3cc8bb2298615503f9e4d7af8ae12eccdeb92f074c1a9dac5bcca01813789"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+      "blob": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+      "bytes": 63701,
+      "sha256": "cfbc7ad7047f2f255b4f438ebd417ac2f2e8d9c63f6863683fc666b4125f84b1"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
+      "blob": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+      "bytes": 63622,
+      "sha256": "71a009c43da6d5c12951fd40814f763ace0dbdc2bcd83c670814c5cc8c145736"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-priority-47-part1-five-mayor-three-neighborhood-reuse.json",
+      "blob": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+      "bytes": 173545,
+      "sha256": "51e1a702956e24a51be5287cadbc422a47877b4dba21515281bafc6f404f939c"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1393-generated-queue-scope-retention.json",
+      "blob": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+      "bytes": 160861,
+      "sha256": "67421824a9244beb5f466e391a231cad484bac70e118560a146a6f4607292663"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+      "blob": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+      "bytes": 2459,
+      "sha256": "1198d8e38513f3c0e2adc6fe374e4f92cefadd67e95eaece5f34af8b2be06b77"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
+      "blob": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+      "bytes": 3884,
+      "sha256": "8984b0396ffc3b74fe40beb14df7fb0031cbd52a48b1160bcc8bd8f313dfcf2b"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1395-pingtung-town-replay-61-and-scope-compatibility-extension.json",
+      "blob": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+      "bytes": 6014,
+      "sha256": "99359bcf933b27b02d876081d863d4b1524052a91b03bcbbdd1444a12e12423c"
+    },
+    {
+      "path": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+      "blob": "bd76d8856d3e9cd4d003df37677f739a6521f956",
+      "bytes": 8422,
+      "sha256": "726bba72e7d96b280c05f308c3f96b9e3da4b3d377668d3759d3e40c98e1598d"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+      "blob": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+      "bytes": 14713,
+      "sha256": "a3ea6a7a41d2012ed7ff3384d0ba9208987ad863b8fc120552173c625e9a4219"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+      "blob": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+      "bytes": 24706,
+      "sha256": "57beb6efcfe2e3c2ba2d054b2c400f7003b741e408f33381d8b82d99708d4ad7"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1396-generated-queue-scope-retention.json",
+      "blob": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+      "bytes": 21768,
+      "sha256": "b7deb107189d117344fb924558d1367b6954e24172b680341f6bbeeb09acd0b2"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1394-generated-queue-scope-retention.json",
+      "blob": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+      "bytes": 17832,
+      "sha256": "99cf65967b5d1b1b36e8ec78978d641ee491dd413c755360e32c5ac426cbf20f"
+    },
+    {
+      "path": "reports/research-handoffs/20261219-817-five-mayor-live-independent-replay.json",
+      "blob": "50d1979e46fd74ddb7e841242aa49f38a778e95f",
+      "bytes": 5302,
+      "sha256": "19ed620424ab5452ea46f27a529282702cc2edc6b231b6c88669a97d05812115"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1392-generated-queue-scope-retention.json",
+      "blob": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+      "bytes": 177755,
+      "sha256": "f9c0edc2b9b73484f562fcfaca542b7914ed48d4e36db54a0762e5b925123ae9"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
+      "blob": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+      "bytes": 40666,
+      "sha256": "138c78b92560fda2acddd1223a9ff2d7bdd882e471c30feb2e5ba4bf6cfe5436"
+    },
+    {
+      "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+      "blob": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+      "bytes": 17835,
+      "sha256": "764ff0956a9838f72f44bd41bdc8401116a249788d14863bcfa2baffe5628997"
+    },
+    {
+      "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+      "blob": "497a71c46185d34f4a9e233c8f25c49d48690943",
+      "bytes": 103325,
+      "sha256": "735e82fa1d4ada618bba9fb4b70917302d1162016843f5c10aeb831af2efbd09"
+    }
+  ],
+  "publicFiles": [
+    {
+      "path": "assets/map-villages-current-5.json",
+      "blob": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+      "bytes": 1754593,
+      "sha256": "9d59e5376529562816e882dbb4b84304039d12d74ac371f06effcf9655209801"
+    },
+    {
+      "path": "assets/village-geography.json",
+      "blob": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+      "bytes": 344703,
+      "sha256": "f34c62a408b906fdd5b9eb2f5b77788703911611cee861faca61c73168648220"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+      "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+      "bytes": 7248,
+      "sha256": "381e03053a9619d17c0fdfce134642dea906b1673228374bd3c2547144cc645c"
+    },
+    {
+      "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+      "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+      "bytes": 4558152,
+      "sha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-party/10015.json",
+      "blob": "a749ef589e1b87705f45dbce0e38e83a775386e7",
+      "bytes": 152709,
+      "sha256": "e9f8b7c91de57cd22e4150c667fd5cc6c9686f0977a45b89bd00a2184d83bb65"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/10015.json",
+      "blob": "976f442708bedd7fdb64198233f49750481d5d9e",
+      "bytes": 244706,
+      "sha256": "817ae51403747cf7e69d644c9bdd8c13128267f394c9058a0a8bccdd0c9bdd9a"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+      "blob": "0ae2ac400af9385437a50a035cf787e2a7d76f63",
+      "bytes": 130936,
+      "sha256": "f958f6504db0b8c1a6024058b33e02b222bd7980b70245eb2243754070d56bd7"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-regional/10015.json",
+      "blob": "10919fd8db680784d8ea8ba3dbf1bb9391cfe2e3",
+      "bytes": 111092,
+      "sha256": "524d21fd5723d764603095ec98f719c65143b4dab67b243c78116ba164c0a982"
+    },
+    {
+      "path": "assets/village-elections/2026-township-regional/10015.json",
+      "blob": "94ea16b6350ea224009df81f2fcf83c5c25679c0",
+      "bytes": 212673,
+      "sha256": "17ab49384d04ec9ed05d0148b9a797bbe5fee724351295c3ccfd916638820459"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10015.json",
+      "blob": "6cc79078fe02b0578681162ba5a5da1f09c671dc",
+      "bytes": 199421,
+      "sha256": "6e9f55ac7fe5ab45531ec54c5a479f07e351aa2524ee7963b53f097c309ad71d"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/63000.json",
+      "blob": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+      "bytes": 1698949,
+      "sha256": "6cb450820f561690820c71d6ed1a458f83e16dfdc211b3f6d927d69199bb3339"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/66000.json",
+      "blob": "37089ace6d30aa139f452dfda64612510a34cc1b",
+      "bytes": 1952517,
+      "sha256": "5b10841f6dc2693b05cb0e2fff4d18a5121b2b18b4f806d0df53e9c4ada9e58b"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/67000.json",
+      "blob": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+      "bytes": 1891220,
+      "sha256": "1d0ac96bb6b2784e1c088daa92dd9ea1f0ca5835620d07919e0910f82a2bea36"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "blob": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+      "bytes": 1730527,
+      "sha256": "1df5e976e95693b306774ce8e38f3cc8d3fafade83f240234cbff1537cdcef1f"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/68000.json",
+      "blob": "3d83056911b762210b982625beb850004ea12086",
+      "bytes": 1002064,
+      "sha256": "1daf552a98efc6aef8fa2629f646b01390e12e34db680b009b96fd9001d778a2"
+    },
+    {
+      "path": "assets/village-elections/2024-legislative-plains/10015.json",
+      "blob": "98d3532dc78b8a554e0d94adb26b38fc904a1f6e",
+      "bytes": 127692,
+      "sha256": "20db1b2a5cabf62a8b92007bdbe599abe65f66c51cccc0338831fc57060344fa"
+    },
+    {
+      "path": "assets/village-elections/2024-president-regional/10015.json",
+      "blob": "638d0a3bac382dc27a67bdf7a643333fb08a4440",
+      "bytes": 107809,
+      "sha256": "c337cf493cfb72dda8deda4d768c73bc0aa3bae97b175309df320f6eeaf0e777"
+    },
+    {
+      "path": "assets/village-history/2023-09-28/10015.json",
+      "blob": "2ff401e5e14111e468677cee0d4139fa6a04ece8",
+      "bytes": 306211,
+      "sha256": "22f2175af9c5d07e5472512d1590f05ac693b7621a3f027c5e622969adf5addc"
+    }
+  ],
+  "publicBytes": 16533222,
+  "archive": {
+    "path": "sources/history-expansion/research/20270102-revalidate-814-815-816-817-882/official-raw.zip",
+    "blob": "a8f715da91e030eb7c055c8ae2da072c57af8ba9",
+    "bytes": 1417137,
+    "sha256": "05f520f6cf40af04c95ff76f3b1a9e770f7d2ee5b96d7131dc2d2d11ac785963"
+  },
+  "sourceOriginalAllZip": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "bytes": 10201964,
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "retained": "5 exact XLS original members, not entire all.zip"
+  },
+  "replayScripts": [
+    {
+      "path": "sources/history-expansion/research/20270102-revalidate-814-815-816-817-882/replay-aggregate.py",
+      "blob": "093b7e7d32360fedc3aa10cc0b2d64c35c07600a",
+      "bytes": 2605,
+      "sha256": "0b649d77df89ad3b372296d889c485deb1370a7863d21d5a15c4ddb80fa915ac"
+    },
+    {
+      "path": "sources/history-expansion/research/20270102-revalidate-814-815-816-817-882/replay882.py",
+      "blob": "ad671493dc9aa93c9edcc352875b46c42d067e60",
+      "bytes": 2876,
+      "sha256": "6e92f6f27791ec8be361d121bd15de2f2ffa10a9aac57a2e9b3e16be9d073761"
+    }
+  ],
+  "mayorAggregate": {
+    "63000": {
+      "villages": 456,
+      "stationRows": 1790,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/63000臺北市/縣表3-1-63000(臺北市)-115年臺北市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7",
+        "sheet": "臺北市"
+      },
+      "memberCRC32": "8d1f7b21",
+      "memberBytes": 505344
+    },
+    "64000": {
+      "villages": 893,
+      "stationRows": 2089,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+        "sheet": "高雄市"
+      },
+      "memberCRC32": "f6be2f86",
+      "memberBytes": 571392
+    },
+    "66000": {
+      "villages": 625,
+      "stationRows": 1980,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/66000臺中市/縣表3-1-66000(臺中市)-115年臺中市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc",
+        "sheet": "臺中市"
+      },
+      "memberCRC32": "2462d678",
+      "memberBytes": 481280
+    },
+    "67000": {
+      "villages": 650,
+      "stationRows": 1563,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/67000臺南市/縣表3-1-67000(臺南市)-115年臺南市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76",
+        "sheet": "臺南市"
+      },
+      "memberCRC32": "87eb8f84",
+      "memberBytes": 410112
+    },
+    "68000": {
+      "villages": 529,
+      "stationRows": 1479,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/68000桃園市/縣表3-1-68000(桃園市)-115年桃園市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363",
+        "sheet": "桃園市"
+      },
+      "memberCRC32": "02e899e2",
+      "memberBytes": 340480
+    }
+  },
+  "scopeCsvReplay": {
+    "taoyuan": {
+      "stations": 1479,
+      "voteCells": 2958,
+      "statisticsFields": 5916,
+      "townOfficial": [
+        "中壢區",
+        "八德區",
+        "大園區",
+        "大溪區",
+        "平鎮區",
+        "復興區",
+        "新屋區",
+        "桃園區",
+        "楊梅區",
+        "蘆竹區",
+        "觀音區",
+        "龍潭區",
+        "龜山區"
+      ]
+    },
+    "taipei": {
+      "stations": 1632,
+      "voteCells": 9792,
+      "statisticsFields": 6528,
+      "townOfficial": [
+        "中正區",
+        "信義區",
+        "內湖區",
+        "北投區",
+        "南港區",
+        "士林區",
+        "大同區",
+        "大安區",
+        "文山區",
+        "松山區",
+        "萬華區"
+      ]
+    },
+    "67000": {
+      "stations": 1563,
+      "voteCells": 6252,
+      "statisticsFields": 6252,
+      "townOfficial": [
+        "七股區",
+        "下營區",
+        "中西區",
+        "仁德區",
+        "佳里區",
+        "六甲區",
+        "北區",
+        "北門區",
+        "南化區",
+        "南區",
+        "善化區",
+        "大內區",
+        "學甲區",
+        "安南區",
+        "安定區",
+        "安平區",
+        "官田區",
+        "將軍區",
+        "山上區",
+        "左鎮區",
+        "後壁區",
+        "新化區",
+        "新市區",
+        "新營區",
+        "東區",
+        "東山區",
+        "柳營區",
+        "楠西區",
+        "歸仁區",
+        "永康區",
+        "玉井區",
+        "白河區",
+        "西港區",
+        "關廟區",
+        "鹽水區",
+        "麻豆區",
+        "龍崎區"
+      ]
+    },
+    "64000": {
+      "stations": 1407,
+      "voteCells": 7035,
+      "statisticsFields": 5628,
+      "townOfficial": [
+        "仁武區",
+        "內門區",
+        "六龜區",
+        "前鎮區",
+        "大寮區",
+        "大樹區",
+        "大社區",
+        "小港區",
+        "岡山區",
+        "彌陀區",
+        "旗山區",
+        "旗津區",
+        "杉林區",
+        "林園區",
+        "桃源區",
+        "梓官區",
+        "橋頭區",
+        "永安區",
+        "湖內區",
+        "燕巢區",
+        "田寮區",
+        "甲仙區",
+        "美濃區",
+        "苓雅區",
+        "茂林區",
+        "茄萣區",
+        "路竹區",
+        "那瑪夏區",
+        "阿蓮區",
+        "鳥松區",
+        "鳳山區"
+      ]
+    },
+    "66000": {
+      "stations": 1980,
+      "voteCells": 5940,
+      "statisticsFields": 7920,
+      "townOfficial": [
+        "中區",
+        "北區",
+        "北屯區",
+        "南區",
+        "南屯區",
+        "后里區",
+        "和平區",
+        "外埔區",
+        "大安區",
+        "大甲區",
+        "大肚區",
+        "大里區",
+        "大雅區",
+        "太平區",
+        "新社區",
+        "東勢區",
+        "東區",
+        "梧棲區",
+        "沙鹿區",
+        "清水區",
+        "潭子區",
+        "烏日區",
+        "石岡區",
+        "神岡區",
+        "西區",
+        "西屯區",
+        "豐原區",
+        "霧峰區",
+        "龍井區"
+      ]
+    },
+    "seven-district": {
+      "stations": 682,
+      "voteCells": 3410,
+      "statisticsFields": 2728,
+      "townOfficial": [
+        "三民區",
+        "前金區",
+        "左營區",
+        "新興區",
+        "楠梓區",
+        "鹽埕區",
+        "鼓山區"
+      ]
+    }
+  },
+  "sourceWorkbookReplay": {
+    "summary": {
+      "63000": {
+        "stations": 1790,
+        "candidateCells": 10740,
+        "statisticsFields": 7160,
+        "sourceWorkbookSha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7"
+      },
+      "64000": {
+        "stations": 2089,
+        "candidateCells": 10445,
+        "statisticsFields": 8356,
+        "sourceWorkbookSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7"
+      },
+      "66000": {
+        "stations": 1980,
+        "candidateCells": 5940,
+        "statisticsFields": 7920,
+        "sourceWorkbookSha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc"
+      },
+      "67000": {
+        "stations": 1563,
+        "candidateCells": 6252,
+        "statisticsFields": 6252,
+        "sourceWorkbookSha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76"
+      },
+      "68000": {
+        "stations": 1479,
+        "candidateCells": 2958,
+        "statisticsFields": 5916,
+        "sourceWorkbookSha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363"
+      }
+    },
+    "legacy817": {
+      "64000": {
+        "candidateCells": 7035,
+        "stations": 1407,
+        "statisticsFields": 5628
+      },
+      "66000": {
+        "candidateCells": 5940,
+        "stations": 1980,
+        "statisticsFields": 7920
+      },
+      "67000": {
+        "candidateCells": 6252,
+        "stations": 1563,
+        "statisticsFields": 6252
+      }
+    },
+    "stationAssetSha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263",
+    "candidateControlsSha256": "381e03053a9619d17c0fdfce134642dea906b1673228374bd3c2547144cc645c",
+    "officialArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "exceptionPageSha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee"
+  },
+  "officialSplitReplay": {
+    "event": {
+      "id": "hualien-jian-2025-07-01-split",
+      "type": "split",
+      "county": "花莲县",
+      "townCode": "10015050",
+      "effectiveFrom": "2025-07-01",
+      "announcementDate": "2025-05-05",
+      "reviewer": "主 Chat",
+      "reviewedAt": "2026-12-13",
+      "verification": "official_notice_text_and_survey_release_crosschecked",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "changes": [
+        [
+          "吉安乡",
+          [
+            "北昌村"
+          ],
+          [
+            "北昌村",
+            "吉昌村"
+          ]
+        ]
+      ],
+      "evidence": {
+        "url": "https://www.ji-an.gov.tw/news/GHopUXk1Kyvk",
+        "notice": "吉鄉民字第1140011312B號",
+        "documentMirror": "https://xc.hlc.edu.tw/~scps_www/uploads/tadnews/tmp/7636/11.pdf",
+        "surveyRelease": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=329231",
+        "researchPR": 882,
+        "sourceCommit": "56563be60884bdeb46addf93899947e1c6ecc016",
+        "acceptanceReport": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+        "access": "record",
+        "note": "2026-12-24独立复验政府学校镜像用印公告和调整前后图：两份原始SHA256均与研究原件一致，目视核查公告1页、附图2页；详见reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json。法律边界与跨年可比性仍未认证。"
+      },
+      "note": "2025-07-01北昌村分为北昌村及吉昌村。2024及更早旧北昌村票不可分配给2026两村；同名北昌村不是已验证跨年同一地理单元。现行参考图不能代替投票日边界。"
+    },
+    "records": [
+      {
+        "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+        "year": 2024,
+        "units": [
+          {
+            "id": "10:015:01:050:0001",
+            "name": "北昌村",
+            "votes": [
+              [
+                "00:000:01:1",
+                3
+              ],
+              [
+                "00:000:01:2",
+                1
+              ],
+              [
+                "00:000:01:3",
+                8
+              ],
+              [
+                "00:000:01:4",
+                0
+              ],
+              [
+                "00:000:01:5",
+                6
+              ],
+              [
+                "00:000:01:6",
+                8
+              ],
+              [
+                "00:000:01:7",
+                0
+              ],
+              [
+                "00:000:01:8",
+                27
+              ],
+              [
+                "00:000:01:9",
+                15
+              ],
+              [
+                "00:000:01:10",
+                8
+              ]
+            ],
+            "stats": {
+              "valid_votes": 76,
+              "invalid_votes": 3,
+              "ballots_cast": 79,
+              "registered_voters": 112
+            },
+            "stationIds": []
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-party/10015.json",
+        "year": 2024,
+        "units": [
+          {
+            "id": "10:015:01:050:0001",
+            "name": "北昌村",
+            "votes": [
+              [
+                "00:000:01:1",
+                30
+              ],
+              [
+                "00:000:01:2",
+                34
+              ],
+              [
+                "00:000:01:3",
+                8
+              ],
+              [
+                "00:000:01:4",
+                22
+              ],
+              [
+                "00:000:01:5",
+                4
+              ],
+              [
+                "00:000:01:6",
+                1198
+              ],
+              [
+                "00:000:01:7",
+                1
+              ],
+              [
+                "00:000:01:8",
+                101
+              ],
+              [
+                "00:000:01:9",
+                2289
+              ],
+              [
+                "00:000:01:10",
+                17
+              ],
+              [
+                "00:000:01:11",
+                9
+              ],
+              [
+                "00:000:01:12",
+                1023
+              ],
+              [
+                "00:000:01:13",
+                2
+              ],
+              [
+                "00:000:01:14",
+                31
+              ],
+              [
+                "00:000:01:15",
+                6
+              ],
+              [
+                "00:000:01:16",
+                13
+              ]
+            ],
+            "stats": {
+              "valid_votes": 4788,
+              "invalid_votes": 88,
+              "ballots_cast": 4876,
+              "registered_voters": 6926
+            },
+            "stationIds": []
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-plains/10015.json",
+        "year": 2024,
+        "units": [
+          {
+            "id": "10:015:01:050:0001",
+            "name": "北昌村",
+            "votes": [
+              [
+                "00:000:01:1",
+                7
+              ],
+              [
+                "00:000:01:2",
+                46
+              ],
+              [
+                "00:000:01:3",
+                1
+              ],
+              [
+                "00:000:01:4",
+                15
+              ],
+              [
+                "00:000:01:5",
+                0
+              ],
+              [
+                "00:000:01:6",
+                1
+              ],
+              [
+                "00:000:01:7",
+                21
+              ],
+              [
+                "00:000:01:8",
+                2
+              ],
+              [
+                "00:000:01:9",
+                121
+              ]
+            ],
+            "stats": {
+              "valid_votes": 214,
+              "invalid_votes": 11,
+              "ballots_cast": 225,
+              "registered_voters": 369
+            },
+            "stationIds": []
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2024-legislative-regional/10015.json",
+        "year": 2024,
+        "units": [
+          {
+            "id": "10:015:01:050:0001",
+            "name": "北昌村",
+            "votes": [
+              [
+                "10:015:01:1",
+                245
+              ],
+              [
+                "10:015:01:2",
+                1910
+              ],
+              [
+                "10:015:01:3",
+                2268
+              ],
+              [
+                "10:015:01:4",
+                29
+              ]
+            ],
+            "stats": {
+              "valid_votes": 4452,
+              "invalid_votes": 111,
+              "ballots_cast": 4563,
+              "registered_voters": 6420
+            },
+            "stationIds": []
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2024-president-regional/10015.json",
+        "year": 2024,
+        "units": [
+          {
+            "id": "10:015:01:050:0001",
+            "name": "北昌村",
+            "votes": [
+              [
+                "00:000:01:1",
+                1234
+              ],
+              [
+                "00:000:01:2",
+                1363
+              ],
+              [
+                "00:000:01:3",
+                2234
+              ]
+            ],
+            "stats": {
+              "valid_votes": 4831,
+              "invalid_votes": 45,
+              "ballots_cast": 4876,
+              "registered_voters": 6919
+            },
+            "stationIds": []
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-council-regional/10015.json",
+        "year": 2026,
+        "units": [
+          {
+            "id": "2026-11-28:council:10015:03:吉安鄉:北昌村",
+            "name": "北昌村",
+            "votes": [
+              [
+                "council:10015:03:004",
+                696
+              ],
+              [
+                "council:10015:03:010",
+                219
+              ],
+              [
+                "council:10015:03:014",
+                27
+              ],
+              [
+                "council:10015:03:009",
+                58
+              ],
+              [
+                "council:10015:03:011",
+                174
+              ],
+              [
+                "council:10015:03:007",
+                341
+              ],
+              [
+                "council:10015:03:001",
+                212
+              ],
+              [
+                "council:10015:03:008",
+                219
+              ],
+              [
+                "council:10015:03:012",
+                120
+              ],
+              [
+                "council:10015:03:002",
+                419
+              ],
+              [
+                "council:10015:03:006",
+                359
+              ],
+              [
+                "council:10015:03:003",
+                53
+              ],
+              [
+                "council:10015:03:005",
+                110
+              ],
+              [
+                "council:10015:03:013",
+                111
+              ]
+            ],
+            "stats": {
+              "valid_votes": 3118,
+              "invalid_votes": 99,
+              "ballots_cast": 3217,
+              "registered_voters": 5034
+            },
+            "stationIds": [
+              "0145",
+              "0146",
+              "0147",
+              "0148",
+              "0149",
+              "0150"
+            ]
+          },
+          {
+            "id": "2026-11-28:council:10015:03:吉安鄉:吉昌村",
+            "name": "吉昌村",
+            "votes": [
+              [
+                "council:10015:03:004",
+                188
+              ],
+              [
+                "council:10015:03:010",
+                45
+              ],
+              [
+                "council:10015:03:014",
+                7
+              ],
+              [
+                "council:10015:03:009",
+                18
+              ],
+              [
+                "council:10015:03:011",
+                34
+              ],
+              [
+                "council:10015:03:007",
+                74
+              ],
+              [
+                "council:10015:03:001",
+                56
+              ],
+              [
+                "council:10015:03:008",
+                66
+              ],
+              [
+                "council:10015:03:012",
+                49
+              ],
+              [
+                "council:10015:03:002",
+                80
+              ],
+              [
+                "council:10015:03:006",
+                80
+              ],
+              [
+                "council:10015:03:003",
+                14
+              ],
+              [
+                "council:10015:03:005",
+                35
+              ],
+              [
+                "council:10015:03:013",
+                18
+              ]
+            ],
+            "stats": {
+              "valid_votes": 764,
+              "invalid_votes": 32,
+              "ballots_cast": 796,
+              "registered_voters": 1272
+            },
+            "stationIds": [
+              "0151",
+              "0152"
+            ]
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-mayor-regional/10015.json",
+        "year": 2026,
+        "units": [
+          {
+            "id": "2026-11-28:mayor:10015:吉安鄉:北昌村",
+            "name": "北昌村",
+            "votes": [
+              [
+                "mayor:10015:004",
+                996
+              ],
+              [
+                "mayor:10015:003",
+                1259
+              ],
+              [
+                "mayor:10015:001",
+                1158
+              ],
+              [
+                "mayor:10015:002",
+                8
+              ]
+            ],
+            "stats": {
+              "valid_votes": 3421,
+              "invalid_votes": 42,
+              "ballots_cast": 3463,
+              "registered_voters": 5482
+            },
+            "stationIds": [
+              "0145",
+              "0146",
+              "0147",
+              "0148",
+              "0149",
+              "0150"
+            ]
+          },
+          {
+            "id": "2026-11-28:mayor:10015:吉安鄉:吉昌村",
+            "name": "吉昌村",
+            "votes": [
+              [
+                "mayor:10015:004",
+                228
+              ],
+              [
+                "mayor:10015:003",
+                316
+              ],
+              [
+                "mayor:10015:001",
+                285
+              ],
+              [
+                "mayor:10015:002",
+                3
+              ]
+            ],
+            "stats": {
+              "valid_votes": 832,
+              "invalid_votes": 11,
+              "ballots_cast": 843,
+              "registered_voters": 1350
+            },
+            "stationIds": [
+              "0151",
+              "0152"
+            ]
+          }
+        ]
+      },
+      {
+        "path": "assets/village-elections/2026-township-regional/10015.json",
+        "year": 2026,
+        "units": [
+          {
+            "id": "2026-11-28:township:10015:10015050:吉安鄉:北昌村",
+            "name": "北昌村",
+            "votes": [
+              [
+                "township:10015:10015050:004",
+                560
+              ],
+              [
+                "township:10015:10015050:001",
+                1135
+              ],
+              [
+                "township:10015:10015050:003",
+                668
+              ],
+              [
+                "township:10015:10015050:005",
+                778
+              ],
+              [
+                "township:10015:10015050:002",
+                196
+              ]
+            ],
+            "stats": {
+              "valid_votes": 3337,
+              "invalid_votes": 112,
+              "ballots_cast": 3449,
+              "registered_voters": 5458
+            },
+            "stationIds": [
+              "0145",
+              "0146",
+              "0147",
+              "0148",
+              "0149",
+              "0150"
+            ]
+          },
+          {
+            "id": "2026-11-28:township:10015:10015050:吉安鄉:吉昌村",
+            "name": "吉昌村",
+            "votes": [
+              [
+                "township:10015:10015050:004",
+                133
+              ],
+              [
+                "township:10015:10015050:001",
+                266
+              ],
+              [
+                "township:10015:10015050:003",
+                171
+              ],
+              [
+                "township:10015:10015050:005",
+                190
+              ],
+              [
+                "township:10015:10015050:002",
+                48
+              ]
+            ],
+            "stats": {
+              "valid_votes": 808,
+              "invalid_votes": 32,
+              "ballots_cast": 840,
+              "registered_voters": 1341
+            },
+            "stationIds": [
+              "0151",
+              "0152"
+            ]
+          }
+        ]
+      }
+    ],
+    "freshOfficialOriginals": 4,
+    "nlscRevisionRaw": "503 not newly reopened; prior exact dated reference archive preserved; no legal geometry claim"
+  },
+  "browser": {
+    "observedFooter": "2027年1月2日 14:40（北京时间， GMT + 8）",
+    "fiveMayorMaps": {
+      "台北市": 456,
+      "桃园市": 529,
+      "台中市": 625,
+      "台南市": 650,
+      "高雄市": 893
+    },
+    "hualien2024President": 177,
+    "hualien2026Mayor": 178,
+    "jianDialogs": [
+      {
+        "year": 2024,
+        "name": "北昌村",
+        "candidates": 3,
+        "reference": "2023-09-28",
+        "warning": "2025-07-01 区划调整，跨年范围不可直接比较"
+      },
+      {
+        "year": 2026,
+        "name": "北昌村",
+        "candidates": 4,
+        "officialCode": "10015050001"
+      },
+      {
+        "year": 2026,
+        "name": "吉昌村",
+        "candidates": 4,
+        "officialCode": "10015050019"
+      }
+    ],
+    "2026BothWarning": "2025-07-01 区划调整，跨年范围不可直接比较",
+    "2026BothReference": "2026-11-26",
+    "2024NoNewJichang": true,
+    "applicationErrorsObserved": 0,
+    "extensionMetadataMessagesExcluded": true
+  },
+  "scopes": [
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "state": "closed_unmerged",
+      "closedAt": "2026-12-19T13:58:36Z",
+      "replaces": "20261219-814-published-mayor-precinct-scope",
+      "oldTaskKeys": [
+        "mayor:2026:precinct:pr814:already-published-original-returns"
+      ],
+      "oldRemaining": [],
+      "oldExclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "oldReview": {
+        "netNew": 0,
+        "stations": 1632,
+        "voteValues": 9792,
+        "statisticsValues": 6528,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      },
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "old": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "current": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "old": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "current": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "old": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "current": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "old": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "current": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "old": "5c25a32088775c46af8451c880e0115337442b66",
+          "current": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "old": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "current": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "old": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "current": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+          "old": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "current": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+          "old": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "current": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+          "old": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "current": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+          "old": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "current": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+          "old": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "current": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "old": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "current": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "old": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "current": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "old": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "current": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "d297c681171992dc8cfea3a8295d82a0974fb78e",
+          "current": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority-47-part1-five-mayor-three-neighborhood-reuse.json",
+          "old": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "current": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "e798b6d59eb877ccbac4de279fe988eb084852a3",
+          "current": "249178c1cd4804e4295713e9a1cbad605e7a624f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "228b1fd7025a51ac0df15d189df1339d9838f908",
+          "current": "dc7ad27adbdd422760af6cc92823f8d20695763b",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "old": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "current": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "old": "62752ab9e9422121ede337a69136b93d58145505",
+          "current": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "old": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "current": "37089ace6d30aa139f452dfda64612510a34cc1b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "old": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "current": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "old": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "current": "3d83056911b762210b982625beb850004ea12086",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
+          "old": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "current": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "old": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "current": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "old": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "current": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "old": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "current": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "old": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "current": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "old": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "current": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "old": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "current": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "old": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "current": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-generated-queue-scope-retention.json",
+          "old": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "current": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-existing-31-historical-and-modern-receipt-compatibility.json",
+          "old": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "current": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-pre-generation-actual-1392-scope-retention.json",
+          "old": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "current": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-generated-queue-scope-retention.json",
+          "old": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "current": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+          "old": "dd41df2f550f7041230ee707e84e231992558563",
+          "current": "dd41df2f550f7041230ee707e84e231992558563",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-final-namasia-map-receipt-compatibility.json",
+          "old": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "current": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
+          "old": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "current": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-generated-queue-scope-retention.json",
+          "old": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "current": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+          "old": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "current": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-pingtung-town-replay-61-and-scope-compatibility-extension.json",
+          "old": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "current": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1396-generated-queue-scope-retention.json",
+          "old": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "current": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-2020-north20-and-modern-four-receipt-compatibility.json",
+          "old": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "current": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1397-generated-queue-scope-retention.json",
+          "old": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "current": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
+          "old": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "current": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
+          "old": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "current": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "old": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "current": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
+          "old": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "current": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "old": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "current": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "kind": "audit"
+        }
+      ],
+      "otherExistingCountyParentTasksRetained": [
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+        "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區"
+      ],
+      "otherExistingCountyCoreTasksRetained": [
+        "5f90580bd203ac5566a929b4",
+        "cfa835d9892af5869bcf04e3"
+      ],
+      "note": "County parent task list is a non-additive protection set; do not treat unrelated tasks or overlap between #816 and #817 as new gains."
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "state": "closed_unmerged",
+      "closedAt": "2026-12-19T13:58:46Z",
+      "replaces": "20261219-815-published-mayor-precinct-scope",
+      "oldTaskKeys": [
+        "mayor:2026:precinct:pr815:already-published-original-returns"
+      ],
+      "oldRemaining": [],
+      "oldExclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "oldReview": {
+        "netNew": 0,
+        "stations": 1479,
+        "voteValues": 2958,
+        "statisticsValues": 5916,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      },
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "old": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "current": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "old": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "current": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "old": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "current": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "old": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "current": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "old": "5c25a32088775c46af8451c880e0115337442b66",
+          "current": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "old": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "current": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "old": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "current": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+          "old": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "current": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+          "old": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "current": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+          "old": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "current": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+          "old": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "current": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+          "old": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "current": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "old": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "current": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "old": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "current": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "old": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "current": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "d297c681171992dc8cfea3a8295d82a0974fb78e",
+          "current": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority-47-part1-five-mayor-three-neighborhood-reuse.json",
+          "old": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "current": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "e798b6d59eb877ccbac4de279fe988eb084852a3",
+          "current": "249178c1cd4804e4295713e9a1cbad605e7a624f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "228b1fd7025a51ac0df15d189df1339d9838f908",
+          "current": "dc7ad27adbdd422760af6cc92823f8d20695763b",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "old": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "current": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "old": "62752ab9e9422121ede337a69136b93d58145505",
+          "current": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "old": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "current": "37089ace6d30aa139f452dfda64612510a34cc1b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "old": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "current": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "old": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "current": "3d83056911b762210b982625beb850004ea12086",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
+          "old": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "current": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "old": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "current": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "old": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "current": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "old": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "current": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "old": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "current": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "old": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "current": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "old": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "current": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "old": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "current": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-generated-queue-scope-retention.json",
+          "old": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "current": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-existing-31-historical-and-modern-receipt-compatibility.json",
+          "old": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "current": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-pre-generation-actual-1392-scope-retention.json",
+          "old": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "current": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-generated-queue-scope-retention.json",
+          "old": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "current": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+          "old": "dd41df2f550f7041230ee707e84e231992558563",
+          "current": "dd41df2f550f7041230ee707e84e231992558563",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-final-namasia-map-receipt-compatibility.json",
+          "old": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "current": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
+          "old": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "current": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-generated-queue-scope-retention.json",
+          "old": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "current": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+          "old": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "current": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-pingtung-town-replay-61-and-scope-compatibility-extension.json",
+          "old": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "current": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1396-generated-queue-scope-retention.json",
+          "old": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "current": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-2020-north20-and-modern-four-receipt-compatibility.json",
+          "old": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "current": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1397-generated-queue-scope-retention.json",
+          "old": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "current": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
+          "old": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "current": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
+          "old": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "current": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "old": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "current": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
+          "old": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "current": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "old": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "current": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "kind": "audit"
+        }
+      ],
+      "otherExistingCountyParentTasksRetained": [
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區"
+      ],
+      "otherExistingCountyCoreTasksRetained": [],
+      "note": "County parent task list is a non-additive protection set; do not treat unrelated tasks or overlap between #816 and #817 as new gains."
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "state": "closed_unmerged",
+      "closedAt": "2026-12-19T13:58:57Z",
+      "replaces": "20261219-816-published-mayor-precinct-scope",
+      "oldTaskKeys": [
+        "mayor:2026:precinct:pr816:already-published-original-returns"
+      ],
+      "oldRemaining": [],
+      "oldExclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "oldReview": {
+        "netNew": 0,
+        "stations": 682,
+        "voteValues": 3410,
+        "statisticsValues": 2728,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      },
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "old": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "current": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "old": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "current": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "old": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "current": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "old": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "current": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "old": "5c25a32088775c46af8451c880e0115337442b66",
+          "current": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "old": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "current": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "old": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "current": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+          "old": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "current": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+          "old": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "current": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+          "old": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "current": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+          "old": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "current": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+          "old": "8162f286af702b7ced3d67815633074a85009d9d",
+          "current": "8162f286af702b7ced3d67815633074a85009d9d",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "old": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "current": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "old": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "current": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "old": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "current": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "d297c681171992dc8cfea3a8295d82a0974fb78e",
+          "current": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority-47-part1-five-mayor-three-neighborhood-reuse.json",
+          "old": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "current": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "e798b6d59eb877ccbac4de279fe988eb084852a3",
+          "current": "249178c1cd4804e4295713e9a1cbad605e7a624f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "228b1fd7025a51ac0df15d189df1339d9838f908",
+          "current": "dc7ad27adbdd422760af6cc92823f8d20695763b",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "old": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "current": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "old": "62752ab9e9422121ede337a69136b93d58145505",
+          "current": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "old": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "current": "37089ace6d30aa139f452dfda64612510a34cc1b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "old": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "current": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "old": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "current": "3d83056911b762210b982625beb850004ea12086",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
+          "old": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "current": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "old": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "current": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "old": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "current": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "old": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "current": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "old": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "current": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "old": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "current": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "old": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "current": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "old": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "current": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-generated-queue-scope-retention.json",
+          "old": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "current": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-existing-31-historical-and-modern-receipt-compatibility.json",
+          "old": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "current": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-pre-generation-actual-1392-scope-retention.json",
+          "old": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "current": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-generated-queue-scope-retention.json",
+          "old": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "current": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+          "old": "dd41df2f550f7041230ee707e84e231992558563",
+          "current": "dd41df2f550f7041230ee707e84e231992558563",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-final-namasia-map-receipt-compatibility.json",
+          "old": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "current": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
+          "old": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "current": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-generated-queue-scope-retention.json",
+          "old": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "current": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+          "old": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "current": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-pingtung-town-replay-61-and-scope-compatibility-extension.json",
+          "old": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "current": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1396-generated-queue-scope-retention.json",
+          "old": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "current": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-2020-north20-and-modern-four-receipt-compatibility.json",
+          "old": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "current": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1397-generated-queue-scope-retention.json",
+          "old": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "current": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
+          "old": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "current": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
+          "old": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "current": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "old": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "current": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
+          "old": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "current": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "old": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "current": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "kind": "audit"
+        }
+      ],
+      "otherExistingCountyParentTasksRetained": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "otherExistingCountyCoreTasksRetained": [
+        "0104c1485d6290efc59a5b4b",
+        "cf7535204915e6931a2ca4b7"
+      ],
+      "note": "County parent task list is a non-additive protection set; do not treat unrelated tasks or overlap between #816 and #817 as new gains."
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "state": "closed_unmerged",
+      "closedAt": "2026-12-19T13:59:08Z",
+      "replaces": "20261219-817-published-mayor-precinct-scope",
+      "oldTaskKeys": [
+        "mayor:2026:precinct:pr817:already-published-original-returns"
+      ],
+      "oldRemaining": [],
+      "oldExclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "oldReview": {
+        "netNew": 0,
+        "stations": 4950,
+        "voteValues": 19227,
+        "statisticsValues": 19800,
+        "scopeProof": "reports/research-handoffs/20261219-817-five-mayor-live-independent-replay.json",
+        "selectedArchiveFiles": 12,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      },
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "old": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "current": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "old": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "current": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "old": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "current": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "old": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "current": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "old": "5c25a32088775c46af8451c880e0115337442b66",
+          "current": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "old": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "current": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "old": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "current": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+          "old": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "current": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+          "old": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "current": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+          "old": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "current": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+          "old": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "current": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+          "old": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "current": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+          "old": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "current": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+          "old": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "current": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+          "old": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "current": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+          "old": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "current": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+          "old": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "current": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+          "old": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "current": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+          "old": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "current": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "old": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "current": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "old": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "current": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-817-five-mayor-live-independent-replay.json",
+          "old": "50d1979e46fd74ddb7e841242aa49f38a778e95f",
+          "current": "50d1979e46fd74ddb7e841242aa49f38a778e95f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "d297c681171992dc8cfea3a8295d82a0974fb78e",
+          "current": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-priority-47-part1-five-mayor-three-neighborhood-reuse.json",
+          "old": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "current": "b5a0ac41e3501d34ae1f1db9dce522884bfbb81d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/village-backfill-queue.json",
+          "old": "e798b6d59eb877ccbac4de279fe988eb084852a3",
+          "current": "249178c1cd4804e4295713e9a1cbad605e7a624f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "228b1fd7025a51ac0df15d189df1339d9838f908",
+          "current": "dc7ad27adbdd422760af6cc92823f8d20695763b",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/63000.json",
+          "old": "db7fb5884664eca9767fc2313ac05f6f28a320f6",
+          "current": "50cd07e4745227649ffb5b6bcac8b20847e80a4d",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/64000.json",
+          "old": "62752ab9e9422121ede337a69136b93d58145505",
+          "current": "5f897545df27b2877a3cb13ce056d9fea5eb545a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/66000.json",
+          "old": "b4d573e8a42a030f4a5a1542cd492f61be8e6ee4",
+          "current": "37089ace6d30aa139f452dfda64612510a34cc1b",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/67000.json",
+          "old": "5d93adbdf1437e97e2fcacff0fc2ddf05007166a",
+          "current": "01c63dff428f05470bc97c6c1a90c1eb1f8ce75a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/68000.json",
+          "old": "1e9e912a3eb14eb4f69a3cc0aed25cac4a24fd9e",
+          "current": "3d83056911b762210b982625beb850004ea12086",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-pr-reuse-16-shared-runtime-compatibility-f08f1022.json",
+          "old": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "current": "ed5e4210b47c7818bc75856a49970be5685849b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-16-generated-queue-retention-proof.json",
+          "old": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "current": "d7fa5df503cefb149445a87e9541939bb690a7b4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1390-generated-queue-retention-proof.json",
+          "old": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "current": "1372c50e6e58338d0f07c5d602b6fae02d6ef6ca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-closed-reuse-7-shared-compatibility-83930d93.json",
+          "old": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "current": "29f0a22d9f50afed5641fc46d6592a5abadf2af6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-shared-runtime-scope-compatibility-79f8d08a.json",
+          "old": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "current": "cbd54fad87fe5d9df09809d2dbdec2ab5565cac6",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1391-generated-queue-scope-retention.json",
+          "old": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "current": "6706c7a10e965d1d4c837272ac3ac7119c61b58a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-seven-shared-runtime-compatibility-b66fc9a6.json",
+          "old": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "current": "a831a67bc81c5e5e76c0e48763365d80d1eff787",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-kaohsiung2018-shared-runtime-compatibility-d06991ad.json",
+          "old": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "current": "ca37fd41f03f2e5ae7a3ab00bde1f3194297b513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1392-generated-queue-scope-retention.json",
+          "old": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "current": "cbc2490bc206473422a7572245d7e8a5384ab9a0",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-existing-31-historical-and-modern-receipt-compatibility.json",
+          "old": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "current": "5dfd1c6f16a5891f8168262f2b527f3f12037e20",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-pre-generation-actual-1392-scope-retention.json",
+          "old": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "current": "c0e8d903e26f9e5228a58a81e4a996605d8d6ae4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1393-generated-queue-scope-retention.json",
+          "old": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "current": "64e3c7016cf9e7eb0561d8f7d7979ad492b1c295",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-historical-modern-receipt-scope-compatibility.json",
+          "old": "dd41df2f550f7041230ee707e84e231992558563",
+          "current": "dd41df2f550f7041230ee707e84e231992558563",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-final-namasia-map-receipt-compatibility.json",
+          "old": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "current": "5a7126354502c54ee2ee726f1838d1dc76ba0876",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-legacy-receipt-dependency-kind-corrections.json",
+          "old": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "current": "4d1011d6b9497489d85077bc50dea3e4bf3c1513",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1394-generated-queue-scope-retention.json",
+          "old": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "current": "a325e209fb7c96ed51dbfd0e15da057f96b4174d",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-90-existing-and-new-receipt-scope-compatibility-ba6b3352.json",
+          "old": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "current": "dbc2e9bc6a78eb5ca7f83684a3db27803f1f9b14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1395-pingtung-town-replay-61-and-scope-compatibility-extension.json",
+          "old": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "current": "b8e2b30e4b19a5b57195e515ed7aad5ab05fef9a",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1396-generated-queue-scope-retention.json",
+          "old": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "current": "18abbf3472dc74fba99e127a3a48a5f6ff3ced14",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-2020-north20-and-modern-four-receipt-compatibility.json",
+          "old": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "current": "e90fbd244827a9eb9c727826ed2fb5b0bb06dbca",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261226-1397-generated-queue-scope-retention.json",
+          "old": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "current": "da99d54770d03d58d7cfdbff0f4e2d074370f7d7",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1402-generated-queue-scope-retention.json",
+          "old": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "current": "8ab83c62dc3fa68bba7767cea5d75fe1905a50d9",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-modern-814-817-2012-presidential-cache-scope-compatibility.json",
+          "old": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "current": "b18989c8eaab0fa9649b1dec3e4ab5fe8a642ec4",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next85-map-runtime-review-cache-compatibility.json",
+          "old": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "current": "497a71c46185d34f4a9e233c8f25c49d48690943",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-1403-generated-queue-scope-retention.json",
+          "old": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "current": "6051bab8a38033a43e94cc18ad041f78d08f8a3b",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261227-next43-2009-map-runtime-review-cache-compatibility.json",
+          "old": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "current": "2091eb8ece33f878cbb82489a49041ba9bf81de0",
+          "kind": "audit"
+        }
+      ],
+      "otherExistingCountyParentTasksRetained": [
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:鹽水區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:白河區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:柳營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:後壁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東山區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:麻豆區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:下營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:六甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:官田區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:大內區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:佳里區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:學甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:西港區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:七股區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:將軍區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北門區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:善化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新市區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安定區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:山上區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:玉井區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:楠西區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:左鎮區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:仁德區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:歸仁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:關廟區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:龍崎區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:永康區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:中西區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "otherExistingCountyCoreTasksRetained": [
+        "0104c1485d6290efc59a5b4b",
+        "093ec373177b2253ef2990b1",
+        "204b60d6e70e0eecbf4e39fe",
+        "5f815539ce85d6fcf8d97fe4",
+        "cf7535204915e6931a2ca4b7",
+        "d268b8f752d7030e6129c38e"
+      ],
+      "note": "County parent task list is a non-additive protection set; do not treat unrelated tasks or overlap between #816 and #817 as new gains."
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "state": "closed_unmerged",
+      "closedAt": "2026-12-23T23:34:40Z",
+      "replaces": "20261224-pr882-legal-split-originals-and-live-verified",
+      "oldTaskKeys": [
+        "historical_divisions:10015050:2025-07-01#official_notice_and_evidence",
+        "cross_year_comparability:10015050:2024-2026#original_scope_bridge_not_certified",
+        "election_date_boundary:10015050:2024-2026#official_reference_only"
+      ],
+      "oldRemaining": [],
+      "oldExclusions": [
+        "完整投票日精确几何与可比性仍未核实，保留独立任务。研究交付的公告与前后略图、对应票表与参考图已实现；绝不拆分旧北昌村票。"
+      ],
+      "oldReview": {
+        "scopeProof": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
+        "matchedOfficialOriginals": 3,
+        "matchedFormalRows": 11,
+        "livePublicFiles": 11,
+        "actualInteractions": 3,
+        "netNew": 0
+      },
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "old": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "current": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "old": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "current": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "old": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "current": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "old": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "current": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "old": "5c25a32088775c46af8451c880e0115337442b66",
+          "current": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "old": "9cf626cb2c2094c0c24116e96e07bac89a955473",
+          "current": "791f5c2e9635a2fab1040aa30b262e3a46a614ab",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "old": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "current": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/CHECKSUMS.sha256",
+          "old": "93baeb19dc83eadafdc61553b9ced460f570f767",
+          "current": "93baeb19dc83eadafdc61553b9ced460f570f767",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/HANDOFF.md",
+          "old": "71dbef9ec2d5aaa6d4cef362f531b3497c98151b",
+          "current": "71dbef9ec2d5aaa6d4cef362f531b3497c98151b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/absorbed-event-audit.json",
+          "old": "75f58c6d94a23c004bce1461d1941dd50982ba5a",
+          "current": "75f58c6d94a23c004bce1461d1941dd50982ba5a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/evidence.json",
+          "old": "94f7c4e4971b8dea2d3c91804545f0e5229d237c",
+          "current": "94f7c4e4971b8dea2d3c91804545f0e5229d237c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/post-split-reference.geojson",
+          "old": "f33fbf63fb629fc87048bdba270684194c75268b",
+          "current": "f33fbf63fb629fc87048bdba270684194c75268b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/pre-split-vector-receipt.json",
+          "old": "4ca7ef0671ad990d4247614d824c2bd44a3ca027",
+          "current": "4ca7ef0671ad990d4247614d824c2bd44a3ca027",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/sources.json",
+          "old": "afc6fb7bdf6a950bfe7635cc1ccc0ac4c69295ed",
+          "current": "afc6fb7bdf6a950bfe7635cc1ccc0ac4c69295ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-absorbed-event.py",
+          "old": "a0414fcae066a3715474744b977e8e777329f7e4",
+          "current": "a0414fcae066a3715474744b977e8e777329f7e4",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify-pre-split-reference.py",
+          "old": "313e299273e08b3b56150141641bdf01dc4dc0d8",
+          "current": "313e299273e08b3b56150141641bdf01dc4dc0d8",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-jian-beichang-jichang-crosswalk/verify.py",
+          "old": "fe7ce3d97804cee4443724276125a0a0aad44e15",
+          "current": "fe7ce3d97804cee4443724276125a0a0aad44e15",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "old": "a54f8f2316e479dacfab092aab5783260392011f",
+          "current": "2a85a0c4ad5f971dbfd13ce5b821b62ffe970f1a",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-history/2023-09-28/10015.json",
+          "old": "2ff401e5e14111e468677cee0d4139fa6a04ece8",
+          "current": "2ff401e5e14111e468677cee0d4139fa6a04ece8",
+          "kind": "production"
+        },
+        {
+          "path": "assets/map-villages-current-5.json",
+          "old": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "current": "fc8f1706a9f60f86e8e7d4c5cc0a6dd282536f9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2024-legislative-mountain/10015.json",
+          "old": "46185d9e255a0197d0d1973895b603279f97ada2",
+          "current": "0ae2ac400af9385437a50a035cf787e2a7d76f63",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2024-legislative-party/10015.json",
+          "old": "82f6181afa15f9e115e5789166ad15a9656b286c",
+          "current": "a749ef589e1b87705f45dbce0e38e83a775386e7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2024-legislative-plains/10015.json",
+          "old": "814051330ba16f949783516c75585ee8fb5bdcc6",
+          "current": "98d3532dc78b8a554e0d94adb26b38fc904a1f6e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2024-legislative-regional/10015.json",
+          "old": "fcbfdf95372da2ecd48a8448362773bd243b90a3",
+          "current": "10919fd8db680784d8ea8ba3dbf1bb9391cfe2e3",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2024-president-regional/10015.json",
+          "old": "dc3dfccf201d3955d3f1bc15c6b2f875f103cd12",
+          "current": "638d0a3bac382dc27a67bdf7a643333fb08a4440",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10015.json",
+          "old": "8c0053ed02ac1dcb1fb828e819802b7d29c1ec03",
+          "current": "976f442708bedd7fdb64198233f49750481d5d9e",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10015.json",
+          "old": "c993258051afee78215ae042ef1008477ea8b7a6",
+          "current": "6cc79078fe02b0578681162ba5a5da1f09c671dc",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/10015.json",
+          "old": "e04f62bffa904071c757c42fe7f5ba8dd9d473ac",
+          "current": "94ea16b6350ea224009df81f2fcf83c5c25679c0",
+          "kind": "production"
+        },
+        {
+          "path": "history-village-core.js",
+          "old": "9b415a114c61f364b4a20c3660c5fd511c08ce46",
+          "current": "dc7ad27adbdd422760af6cc92823f8d20695763b",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-villages.js",
+          "old": "449de3f810e0f4608db4551fdc5d476c3f084e35",
+          "current": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6",
+          "kind": "runtime"
+        },
+        {
+          "path": "history-loader.js",
+          "old": "3f618d4c61339e688f70bceaafa360d57ce19313",
+          "current": "76fd1deb0ecf6f83ba8b82f29dca57f15cbd4c15",
+          "kind": "runtime"
+        },
+        {
+          "path": "scripts/village-reconciliation.cjs",
+          "old": "3c9304ac8c69b36ef8772d63c4bf14b3fb486606",
+          "current": "72b2bff282af7aac05ac297591fabf722149323b",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+          "old": "bd76d8856d3e9cd4d003df37677f739a6521f956",
+          "current": "bd76d8856d3e9cd4d003df37677f739a6521f956",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/pr-backlog/20261224-pr882-original-notice-map-revalidation.json",
+          "old": "32a82dac9484fca0c0f4a2009f434f255c44e993",
+          "current": "32a82dac9484fca0c0f4a2009f434f255c44e993",
+          "kind": "audit"
+        }
+      ],
+      "otherExistingCountyParentTasksRetained": [
+        "village:2026-council-mountain:10015:10015050",
+        "village:2026-council-plains:10015:10015050",
+        "village:2026-council-regional:10015:10015050",
+        "village:2026-mayor-regional:10015:10015050",
+        "village:2026-township-regional:10015:10015050",
+        "village:2024-legislative-mountain:10015:10015050",
+        "village:2024-legislative-party:10015:10015050",
+        "village:2024-legislative-plains:10015:10015050",
+        "village:2024-legislative-regional:10015:10015050",
+        "village:2024-president-regional:10015:10015050"
+      ],
+      "otherExistingCountyCoreTasksRetained": [
+        "df8ea96801aa350aa6900661",
+        "e6dca81ebe47b670555f081c",
+        "c8cf47f8a404e269d98e1fea",
+        "dc0c30fe04536f377d058c94",
+        "dfb1158ba131fdf790698458",
+        "0a98f0410e566b691bfad9fd",
+        "1d34ebcd4d516abd2d0d5a47",
+        "24c59c9a2d5d408788f22f42",
+        "d6f9bb884f3337629a267078"
+      ],
+      "note": "County parent task list is a non-additive protection set; do not treat unrelated tasks or overlap between #816 and #817 as new gains."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "stageOnly": true,
+  "baseMain": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
+  "baseTree": "1e36be6bab44e929bb652b53e74242dca1f530d0",
+  "proofPath": "reports/research-handoffs/20270102-revalidate-814-815-816-817-882-proof.json",
+  "proofBlob": "8415ac5025cd10216ff704f7b34afebdbfd866b4",
+  "replacementOnly": true,
+  "noRefWrites": true,
+  "scopeReplacements": [
+    {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "replaces": "20261219-814-published-mayor-precinct-scope",
+      "oldRemainingUnchanged": [],
+      "oldExclusionsUnchanged": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "replaces": "20261219-815-published-mayor-precinct-scope",
+      "oldRemainingUnchanged": [],
+      "oldExclusionsUnchanged": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "replaces": "20261219-816-published-mayor-precinct-scope",
+      "oldRemainingUnchanged": [],
+      "oldExclusionsUnchanged": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "replaces": "20261219-817-published-mayor-precinct-scope",
+      "oldRemainingUnchanged": [],
+      "oldExclusionsUnchanged": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    },
+    {
+      "number": 882,
+      "head": "ee14ecd1c80ac662ec480aa1677472e9d6961d74",
+      "replaces": "20261224-pr882-legal-split-originals-and-live-verified",
+      "oldRemainingUnchanged": [],
+      "oldExclusionsUnchanged": [
+        "完整投票日精确几何与可比性仍未核实，保留独立任务。研究交付的公告与前后略图、对应票表与参考图已实现；绝不拆分旧北昌村票。"
+      ],
+      "closureApproved": false,
+      "freezeApproved": false
+    }
+  ],
+  "gate": "After actual approved generation and cold public verification, compare exact old receipt/head/ID, fresh formal scope and source evidence to final tree. Replace 5 unique old stale only; never append or count new votes/maps/fields. Revalidate changed scope and retained tasks; preserve original historical archive and unresolved legal boundaries."
+}

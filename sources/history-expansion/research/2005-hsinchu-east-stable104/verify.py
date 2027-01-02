@@ -8,7 +8,14 @@ with tarfile.open(fileobj=io.BytesIO(raw),mode='r:gz') as z:
 for b,p in pin['ballots'].items():
  raw=(root/p['sourceFile']).read_bytes();u=json.loads(raw);u.pop('hsinchuEast2005StableReference');raw=(json.dumps(u,ensure_ascii=False,separators=(',',':'))+'\n').encode();assert hashlib.sha256(raw).hexdigest()==p['oldShardSHA256'];Path(b+'.json').write_bytes(raw)
 for name,k in [('geo.json',pin['geometry']),('leg2004.json',pin['ref2004']),('leg2008.json',pin['ref2008']),('ref2008.json',pin['pres2008'])]:
- raw=(root/k['file']).read_bytes();assert hashlib.sha256(raw).hexdigest()==k['sha256'];Path(name).write_bytes(raw)
+ raw=(root/k['file']).read_bytes()
+ # Only this exact subsequent 2004 reference marker may be projected out.
+ if name=='leg2004.json' and k['file']=='assets/village-elections/2004-legislative-regional/10018.json' and k['sha256']=='398ad7404ddcb6548fcc7a661456bf753a93d9c784734d2d6170315d5d4ec422' and hashlib.sha256(raw).hexdigest()=='01ff784b5d8e9c40eadf3bd63f53403fca8fce527a60a54e7a8870c4e74045c4':
+  added=(root/'reports/research-handoffs/20270102-2004-hsinchu-east44/proof.json').read_bytes();assert hashlib.sha256(added).hexdigest()=='bdf87ffe1a7ed44efe048dfa38c6d0b78def13caa5bd749cd02d7c89e1a86636'
+  q=json.loads(added);d=json.loads(raw);m=d.pop('hsinchuEast2004Stable44Reference')
+  assert m['proofFile']=='reports/research-handoffs/20270102-2004-hsinchu-east44/proof.json' and m['proofSHA256']=='bdf87ffe1a7ed44efe048dfa38c6d0b78def13caa5bd749cd02d7c89e1a86636' and m['unitCodes']==q['unitCodes'] and m['oldShardSHA256']==k['sha256'] and m['exactElectionDayBoundary'] is False
+  at=raw.rfind(b',"hsinchuEast2004Stable44Reference":');assert at>=0;raw=raw[:at]+b'}\n';assert json.loads(raw)==d
+ assert hashlib.sha256(raw).hexdigest()==k['sha256'];Path(name).write_bytes(raw)
 raw=(root/pin['laterArchive']).read_bytes();assert hashlib.sha256(raw).hexdigest()==pin['laterSHA256'];Path('later.tar.gz').write_bytes(raw);Path('rawmanifest.json').write_text(json.dumps(pin['raw']))
 r=lambda p:json.loads(Path(p).read_bytes())
 h=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
