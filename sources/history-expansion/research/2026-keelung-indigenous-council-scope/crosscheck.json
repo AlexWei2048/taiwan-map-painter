@@ -1,0 +1,1555 @@
+{
+  "metrics": {
+    "stationBallotRecords": 576,
+    "statusCounts": {
+      "zero_electorate": 104,
+      "one_village": 312,
+      "unresolved": 148,
+      "combined_villages": 12
+    },
+    "unitStatusCounts": {
+      "partial_town_has_unmapped_precincts": 128,
+      "combined_never_split": 12,
+      "complete_for_observed_eligible_precincts_in_town": 38,
+      "partial_village_also_in_combined_unit": 3
+    },
+    "scopeTransferRecords": 25,
+    "unresolvedValidVotes": 717,
+    "combinedValidVotes": 43
+  },
+  "districts": [
+    {
+      "contestId": "council:10017:08",
+      "townChecks": [
+        {
+          "town": "中正區",
+          "stationCount": 42,
+          "missingPositiveStationCount": 1,
+          "unmappedStations": [
+            "0005"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 87,
+              "ballots_cast": 41,
+              "valid_votes": 41,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 32,
+              "council:10017:08:001": 9
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 2708,
+              "ballots_cast": 1583,
+              "valid_votes": 1569,
+              "invalid_votes": 14
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 880,
+              "council:10017:08:001": 689
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 2795,
+              "ballots_cast": 1624,
+              "valid_votes": 1610,
+              "invalid_votes": 14
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 912,
+              "council:10017:08:001": 698
+            }
+          }
+        },
+        {
+          "town": "七堵區",
+          "stationCount": 44,
+          "missingPositiveStationCount": 0,
+          "unmappedStations": [],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:08:001": 0,
+              "council:10017:08:002": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 1285,
+              "ballots_cast": 742,
+              "valid_votes": 734,
+              "invalid_votes": 8
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 385,
+              "council:10017:08:001": 349
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 1285,
+              "ballots_cast": 742,
+              "valid_votes": 734,
+              "invalid_votes": 8
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 385,
+              "council:10017:08:001": 349
+            }
+          }
+        },
+        {
+          "town": "暖暖區",
+          "stationCount": 30,
+          "missingPositiveStationCount": 0,
+          "unmappedStations": [],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:08:001": 0,
+              "council:10017:08:002": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 486,
+              "ballots_cast": 282,
+              "valid_votes": 276,
+              "invalid_votes": 6
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 184,
+              "council:10017:08:001": 92
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 486,
+              "ballots_cast": 282,
+              "valid_votes": 276,
+              "invalid_votes": 6
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 184,
+              "council:10017:08:001": 92
+            }
+          }
+        },
+        {
+          "town": "仁愛區",
+          "stationCount": 39,
+          "missingPositiveStationCount": 19,
+          "unmappedStations": [
+            "0083",
+            "0084",
+            "0087",
+            "0088",
+            "0089",
+            "0090",
+            "0091",
+            "0093",
+            "0094",
+            "0096",
+            "0101",
+            "0107",
+            "0113",
+            "0114",
+            "0115",
+            "0116",
+            "0117",
+            "0118",
+            "0120"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 98,
+              "ballots_cast": 48,
+              "valid_votes": 46,
+              "invalid_votes": 2
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 32,
+              "council:10017:08:001": 14
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 47,
+              "ballots_cast": 23,
+              "valid_votes": 21,
+              "invalid_votes": 2
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 13,
+              "council:10017:08:001": 8
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 145,
+              "ballots_cast": 71,
+              "valid_votes": 67,
+              "invalid_votes": 4
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 45,
+              "council:10017:08:001": 22
+            }
+          }
+        },
+        {
+          "town": "中山區",
+          "stationCount": 39,
+          "missingPositiveStationCount": 2,
+          "unmappedStations": [
+            "0146",
+            "0147"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 19,
+              "ballots_cast": 12,
+              "valid_votes": 12,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 3,
+              "council:10017:08:001": 9
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 291,
+              "ballots_cast": 149,
+              "valid_votes": 145,
+              "invalid_votes": 4
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 79,
+              "council:10017:08:001": 66
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 310,
+              "ballots_cast": 161,
+              "valid_votes": 157,
+              "invalid_votes": 4
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 82,
+              "council:10017:08:001": 75
+            }
+          }
+        },
+        {
+          "town": "安樂區",
+          "stationCount": 54,
+          "missingPositiveStationCount": 49,
+          "unmappedStations": [
+            "0161",
+            "0162",
+            "0163",
+            "0164",
+            "0165",
+            "0166",
+            "0167",
+            "0168",
+            "0170",
+            "0173",
+            "0174",
+            "0175",
+            "0176",
+            "0177",
+            "0178",
+            "0180",
+            "0181",
+            "0182",
+            "0183",
+            "0184",
+            "0185",
+            "0186",
+            "0187",
+            "0188",
+            "0189",
+            "0191",
+            "0192",
+            "0193",
+            "0194",
+            "0195",
+            "0196",
+            "0197",
+            "0198",
+            "0199",
+            "0200",
+            "0201",
+            "0202",
+            "0203",
+            "0204",
+            "0205",
+            "0206",
+            "0207",
+            "0208",
+            "0209",
+            "0210",
+            "0211",
+            "0212",
+            "0213",
+            "0214"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 734,
+              "ballots_cast": 401,
+              "valid_votes": 392,
+              "invalid_votes": 9
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 201,
+              "council:10017:08:001": 191
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 10,
+              "ballots_cast": 8,
+              "valid_votes": 7,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 3,
+              "council:10017:08:001": 4
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 744,
+              "ballots_cast": 409,
+              "valid_votes": 399,
+              "invalid_votes": 10
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 204,
+              "council:10017:08:001": 195
+            }
+          }
+        },
+        {
+          "town": "信義區",
+          "stationCount": 40,
+          "missingPositiveStationCount": 2,
+          "unmappedStations": [
+            "0044",
+            "0045"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 4,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 1,
+              "council:10017:08:001": 1
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 627,
+              "ballots_cast": 338,
+              "valid_votes": 330,
+              "invalid_votes": 8
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 186,
+              "council:10017:08:001": 144
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 631,
+              "ballots_cast": 340,
+              "valid_votes": 332,
+              "invalid_votes": 8
+            },
+            "candidateVotes": {
+              "council:10017:08:002": 187,
+              "council:10017:08:001": 145
+            }
+          }
+        }
+      ],
+      "countyTotals": {
+        "statistics": {
+          "registered_voters": 6396,
+          "ballots_cast": 3629,
+          "valid_votes": 3575,
+          "invalid_votes": 54
+        },
+        "candidateVotes": {
+          "council:10017:08:002": 1999,
+          "council:10017:08:001": 1576
+        }
+      }
+    },
+    {
+      "contestId": "council:10017:09",
+      "townChecks": [
+        {
+          "town": "中正區",
+          "stationCount": 42,
+          "missingPositiveStationCount": 1,
+          "unmappedStations": [
+            "0005"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 17,
+              "ballots_cast": 12,
+              "valid_votes": 12,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 6,
+              "council:10017:09:002": 3,
+              "council:10017:09:001": 2,
+              "council:10017:09:004": 1
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 263,
+              "ballots_cast": 148,
+              "valid_votes": 142,
+              "invalid_votes": 6
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 50,
+              "council:10017:09:002": 67,
+              "council:10017:09:001": 21,
+              "council:10017:09:004": 4
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 280,
+              "ballots_cast": 160,
+              "valid_votes": 154,
+              "invalid_votes": 6
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 56,
+              "council:10017:09:002": 70,
+              "council:10017:09:001": 23,
+              "council:10017:09:004": 5
+            }
+          }
+        },
+        {
+          "town": "七堵區",
+          "stationCount": 44,
+          "missingPositiveStationCount": 3,
+          "unmappedStations": [
+            "0262",
+            "0273",
+            "0278"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 18,
+              "ballots_cast": 11,
+              "valid_votes": 11,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 5,
+              "council:10017:09:002": 5,
+              "council:10017:09:001": 1,
+              "council:10017:09:004": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 192,
+              "ballots_cast": 92,
+              "valid_votes": 91,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 28,
+              "council:10017:09:002": 43,
+              "council:10017:09:001": 10,
+              "council:10017:09:004": 10
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 210,
+              "ballots_cast": 103,
+              "valid_votes": 102,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 33,
+              "council:10017:09:002": 48,
+              "council:10017:09:001": 11,
+              "council:10017:09:004": 10
+            }
+          }
+        },
+        {
+          "town": "暖暖區",
+          "stationCount": 30,
+          "missingPositiveStationCount": 0,
+          "unmappedStations": [],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:001": 0,
+              "council:10017:09:002": 0,
+              "council:10017:09:003": 0,
+              "council:10017:09:004": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 124,
+              "ballots_cast": 62,
+              "valid_votes": 61,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 28,
+              "council:10017:09:002": 21,
+              "council:10017:09:001": 7,
+              "council:10017:09:004": 5
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 124,
+              "ballots_cast": 62,
+              "valid_votes": 61,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 28,
+              "council:10017:09:002": 21,
+              "council:10017:09:001": 7,
+              "council:10017:09:004": 5
+            }
+          }
+        },
+        {
+          "town": "仁愛區",
+          "stationCount": 39,
+          "missingPositiveStationCount": 23,
+          "unmappedStations": [
+            "0083",
+            "0085",
+            "0086",
+            "0087",
+            "0088",
+            "0089",
+            "0091",
+            "0092",
+            "0093",
+            "0094",
+            "0096",
+            "0098",
+            "0099",
+            "0100",
+            "0101",
+            "0105",
+            "0107",
+            "0108",
+            "0109",
+            "0111",
+            "0115",
+            "0116",
+            "0117"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 93,
+              "ballots_cast": 51,
+              "valid_votes": 50,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 15,
+              "council:10017:09:002": 31,
+              "council:10017:09:001": 3,
+              "council:10017:09:004": 1
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 9,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 0,
+              "council:10017:09:002": 4,
+              "council:10017:09:001": 0,
+              "council:10017:09:004": 0
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 102,
+              "ballots_cast": 55,
+              "valid_votes": 54,
+              "invalid_votes": 1
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 15,
+              "council:10017:09:002": 35,
+              "council:10017:09:001": 3,
+              "council:10017:09:004": 1
+            }
+          }
+        },
+        {
+          "town": "中山區",
+          "stationCount": 39,
+          "missingPositiveStationCount": 4,
+          "unmappedStations": [
+            "0141",
+            "0142",
+            "0143",
+            "0147"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 37,
+              "ballots_cast": 18,
+              "valid_votes": 18,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 5,
+              "council:10017:09:002": 13,
+              "council:10017:09:001": 0,
+              "council:10017:09:004": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 131,
+              "ballots_cast": 89,
+              "valid_votes": 89,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 15,
+              "council:10017:09:002": 68,
+              "council:10017:09:001": 1,
+              "council:10017:09:004": 5
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 168,
+              "ballots_cast": 107,
+              "valid_votes": 107,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 20,
+              "council:10017:09:002": 81,
+              "council:10017:09:001": 1,
+              "council:10017:09:004": 5
+            }
+          }
+        },
+        {
+          "town": "安樂區",
+          "stationCount": 54,
+          "missingPositiveStationCount": 40,
+          "unmappedStations": [
+            "0161",
+            "0162",
+            "0163",
+            "0166",
+            "0167",
+            "0172",
+            "0173",
+            "0174",
+            "0175",
+            "0176",
+            "0177",
+            "0179",
+            "0180",
+            "0181",
+            "0183",
+            "0184",
+            "0185",
+            "0188",
+            "0189",
+            "0190",
+            "0191",
+            "0192",
+            "0193",
+            "0195",
+            "0196",
+            "0197",
+            "0198",
+            "0200",
+            "0201",
+            "0202",
+            "0203",
+            "0204",
+            "0205",
+            "0206",
+            "0207",
+            "0208",
+            "0209",
+            "0210",
+            "0212",
+            "0213"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 219,
+              "ballots_cast": 122,
+              "valid_votes": 119,
+              "invalid_votes": 3
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 37,
+              "council:10017:09:002": 62,
+              "council:10017:09:001": 17,
+              "council:10017:09:004": 3
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 7,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 1,
+              "council:10017:09:002": 1,
+              "council:10017:09:001": 0,
+              "council:10017:09:004": 0
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 226,
+              "ballots_cast": 124,
+              "valid_votes": 121,
+              "invalid_votes": 3
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 38,
+              "council:10017:09:002": 63,
+              "council:10017:09:001": 17,
+              "council:10017:09:004": 3
+            }
+          }
+        },
+        {
+          "town": "信義區",
+          "stationCount": 40,
+          "missingPositiveStationCount": 4,
+          "unmappedStations": [
+            "0044",
+            "0046",
+            "0047",
+            "0066"
+          ],
+          "unmappedTotals": {
+            "statistics": {
+              "registered_voters": 17,
+              "ballots_cast": 14,
+              "valid_votes": 14,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 3,
+              "council:10017:09:002": 6,
+              "council:10017:09:001": 5,
+              "council:10017:09:004": 0
+            }
+          },
+          "villageScopedTotals": {
+            "statistics": {
+              "registered_voters": 179,
+              "ballots_cast": 111,
+              "valid_votes": 111,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 39,
+              "council:10017:09:002": 51,
+              "council:10017:09:001": 4,
+              "council:10017:09:004": 17
+            }
+          },
+          "officialTotalsMatchedProject": {
+            "statistics": {
+              "registered_voters": 196,
+              "ballots_cast": 125,
+              "valid_votes": 125,
+              "invalid_votes": 0
+            },
+            "candidateVotes": {
+              "council:10017:09:003": 42,
+              "council:10017:09:002": 57,
+              "council:10017:09:001": 9,
+              "council:10017:09:004": 17
+            }
+          }
+        }
+      ],
+      "countyTotals": {
+        "statistics": {
+          "registered_voters": 1306,
+          "ballots_cast": 736,
+          "valid_votes": 724,
+          "invalid_votes": 12
+        },
+        "candidateVotes": {
+          "council:10017:09:003": 232,
+          "council:10017:09:002": 375,
+          "council:10017:09:001": 71,
+          "council:10017:09:004": 46
+        }
+      }
+    }
+  ],
+  "transferRecords": [
+    {
+      "electorate": "plains",
+      "village": "港通里",
+      "townCecId": "010",
+      "villageCecId": "005",
+      "oldStation": "0038",
+      "newStation": "0039",
+      "oldRecord": {
+        "station": "0038",
+        "townCecId": "010",
+        "villageCecId": "005",
+        "village": "港通里",
+        "role": "excluded_original_location",
+        "rawScope": "港通里（不含平地原住民議員）",
+        "rawNeighbor": "港通里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0039",
+        "townCecId": "010",
+        "villageCecId": "005",
+        "village": "港通里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">港通里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">港通里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "長潭里",
+      "townCecId": "010",
+      "villageCecId": "021",
+      "oldStation": "0001",
+      "newStation": "0008",
+      "oldRecord": {
+        "station": "0001",
+        "townCecId": "010",
+        "villageCecId": "021",
+        "village": "長潭里",
+        "role": "excluded_original_location",
+        "rawScope": "長潭里（不含平地原住民議員）",
+        "rawNeighbor": "長潭里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0008",
+        "townCecId": "010",
+        "villageCecId": "021",
+        "village": "長潭里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">長潭里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">長潭里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "瑪東里",
+      "townCecId": "020",
+      "villageCecId": "013",
+      "oldStation": "0284",
+      "newStation": "0283",
+      "oldRecord": {
+        "station": "0284",
+        "townCecId": "020",
+        "villageCecId": "013",
+        "village": "瑪東里",
+        "role": "excluded_original_location",
+        "rawScope": "瑪東里（不含平地原住民議員）",
+        "rawNeighbor": "瑪東里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0283",
+        "townCecId": "020",
+        "villageCecId": "013",
+        "village": "瑪東里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">瑪東里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">瑪東里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "友二里",
+      "townCecId": "020",
+      "villageCecId": "016",
+      "oldStation": "0288",
+      "newStation": "0287",
+      "oldRecord": {
+        "station": "0288",
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "友二里",
+        "role": "excluded_original_location",
+        "rawScope": "友二里1-18鄰（不含平地原住民議員）",
+        "rawNeighbor": "友二里1-18鄰（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0287",
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "友二里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">友二里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">友二里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "花崗里",
+      "townCecId": "040",
+      "villageCecId": "002",
+      "oldStation": "0085",
+      "newStation": "0086",
+      "oldRecord": {
+        "station": "0085",
+        "townCecId": "040",
+        "villageCecId": "002",
+        "village": "花崗里",
+        "role": "excluded_original_location",
+        "rawScope": "花崗里（不含平地原住民議員）",
+        "rawNeighbor": "花崗里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0086",
+        "townCecId": "040",
+        "villageCecId": "002",
+        "village": "花崗里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">花崗里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">花崗里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "誠仁里",
+      "townCecId": "040",
+      "villageCecId": "012",
+      "oldStation": "0099",
+      "newStation": "0108",
+      "oldRecord": {
+        "station": "0099",
+        "townCecId": "040",
+        "villageCecId": "012",
+        "village": "誠仁里",
+        "role": "excluded_original_location",
+        "rawScope": "誠仁里（不含平地原住民議員）",
+        "rawNeighbor": "誠仁里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0108",
+        "townCecId": "040",
+        "villageCecId": "012",
+        "village": "誠仁里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">誠仁里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">誠仁里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "英仁里",
+      "townCecId": "040",
+      "villageCecId": "015",
+      "oldStation": "0103",
+      "newStation": "0102",
+      "oldRecord": {
+        "station": "0103",
+        "townCecId": "040",
+        "villageCecId": "015",
+        "village": "英仁里",
+        "role": "excluded_original_location",
+        "rawScope": "英仁里（不含平地原住民議員）",
+        "rawNeighbor": "英仁里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0102",
+        "townCecId": "040",
+        "villageCecId": "015",
+        "village": "英仁里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">英仁里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">英仁里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "崇文里",
+      "townCecId": "040",
+      "villageCecId": "019",
+      "oldStation": "0109",
+      "newStation": "0106",
+      "oldRecord": {
+        "station": "0109",
+        "townCecId": "040",
+        "villageCecId": "019",
+        "village": "崇文里",
+        "role": "excluded_original_location",
+        "rawScope": "崇文里（不含平地原住民議員）",
+        "rawNeighbor": "崇文里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0106",
+        "townCecId": "040",
+        "villageCecId": "019",
+        "village": "崇文里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">崇文里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">崇文里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "兆連里",
+      "townCecId": "040",
+      "villageCecId": "021",
+      "oldStation": "0111",
+      "newStation": "0112",
+      "oldRecord": {
+        "station": "0111",
+        "townCecId": "040",
+        "villageCecId": "021",
+        "village": "兆連里",
+        "role": "excluded_original_location",
+        "rawScope": "兆連里（不含平地原住民議員）",
+        "rawNeighbor": "兆連里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0112",
+        "townCecId": "040",
+        "villageCecId": "021",
+        "village": "兆連里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">兆連里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">兆連里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "同風里",
+      "townCecId": "040",
+      "villageCecId": "026",
+      "oldStation": "0119",
+      "newStation": "0121",
+      "oldRecord": {
+        "station": "0119",
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "同風里",
+        "role": "excluded_original_location",
+        "rawScope": "同風里（不含平地原住民議員）",
+        "rawNeighbor": "同風里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0121",
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "同風里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">同風里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">同風里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "安平里",
+      "townCecId": "050",
+      "villageCecId": "003",
+      "oldStation": "0124",
+      "newStation": "0123",
+      "oldRecord": {
+        "station": "0124",
+        "townCecId": "050",
+        "villageCecId": "003",
+        "village": "安平里",
+        "role": "excluded_original_location",
+        "rawScope": "安平里（不含平地原住民議員）",
+        "rawNeighbor": "安平里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0123",
+        "townCecId": "050",
+        "villageCecId": "003",
+        "village": "安平里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">安平里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">安平里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "plains",
+      "village": "樂一里",
+      "townCecId": "060",
+      "villageCecId": "010",
+      "oldStation": "0171",
+      "newStation": "0172",
+      "oldRecord": {
+        "station": "0171",
+        "townCecId": "060",
+        "villageCecId": "010",
+        "village": "樂一里",
+        "role": "excluded_original_location",
+        "rawScope": "樂一里（不含平地原住民議員）",
+        "rawNeighbor": "樂一里（不含平地原住民議員）",
+        "scopeFile": "0310017.json"
+      },
+      "newRecord": {
+        "station": "0172",
+        "townCecId": "060",
+        "villageCecId": "010",
+        "village": "樂一里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">樂一里平地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">樂一里平地原住民議員異動至本所</span>",
+        "scopeFile": "0310017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "正船里",
+      "townCecId": "010",
+      "villageCecId": "007",
+      "oldStation": "0036",
+      "newStation": "0037",
+      "oldRecord": {
+        "station": "0036",
+        "townCecId": "010",
+        "villageCecId": "007",
+        "village": "正船里",
+        "role": "excluded_original_location",
+        "rawScope": "正船里（不含山地原住民議員）",
+        "rawNeighbor": "正船里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0037",
+        "townCecId": "010",
+        "villageCecId": "007",
+        "village": "正船里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">正船里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">正船里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "瑪南里",
+      "townCecId": "020",
+      "villageCecId": "012",
+      "oldStation": "0283",
+      "newStation": "0255",
+      "oldRecord": {
+        "station": "0283",
+        "townCecId": "020",
+        "villageCecId": "012",
+        "village": "瑪南里",
+        "role": "excluded_original_location",
+        "rawScope": "瑪南里1-10鄰（不含山地原住民議員）",
+        "rawNeighbor": "瑪南里1-10鄰（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0255",
+        "townCecId": "020",
+        "villageCecId": "012",
+        "village": "瑪南里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">瑪南里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">瑪南里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "友二里",
+      "townCecId": "020",
+      "villageCecId": "016",
+      "oldStation": "0288",
+      "newStation": "0287",
+      "oldRecord": {
+        "station": "0288",
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "友二里",
+        "role": "excluded_original_location",
+        "rawScope": "友二里1-18鄰（不含山地原住民議員）",
+        "rawNeighbor": "友二里1-18鄰（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0287",
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "友二里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">友二里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">友二里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "八中里",
+      "townCecId": "030",
+      "villageCecId": "011",
+      "oldStation": "0216",
+      "newStation": "0217",
+      "oldRecord": {
+        "station": "0216",
+        "townCecId": "030",
+        "villageCecId": "011",
+        "village": "八中里",
+        "role": "excluded_original_location",
+        "rawScope": "八中里（不含山地原住民議員）",
+        "rawNeighbor": "八中里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0217",
+        "townCecId": "030",
+        "villageCecId": "011",
+        "village": "八中里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">八中里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">八中里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "碇祥里",
+      "townCecId": "030",
+      "villageCecId": "013",
+      "oldStation": "0238",
+      "newStation": "0234",
+      "oldRecord": {
+        "station": "0238",
+        "townCecId": "030",
+        "villageCecId": "013",
+        "village": "碇祥里",
+        "role": "excluded_original_location",
+        "rawScope": "碇祥里1,35-38鄰（不含山地原住民議員）",
+        "rawNeighbor": "碇祥里1,35-38鄰（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0234",
+        "townCecId": "030",
+        "villageCecId": "013",
+        "village": "碇祥里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">碇祥里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">碇祥里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "育仁里",
+      "townCecId": "040",
+      "villageCecId": "014",
+      "oldStation": "0102",
+      "newStation": "0103",
+      "oldRecord": {
+        "station": "0102",
+        "townCecId": "040",
+        "villageCecId": "014",
+        "village": "育仁里",
+        "role": "excluded_original_location",
+        "rawScope": "育仁里（不含山地原住民議員）",
+        "rawNeighbor": "育仁里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0103",
+        "townCecId": "040",
+        "villageCecId": "014",
+        "village": "育仁里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">育仁里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">育仁里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "同風里",
+      "townCecId": "040",
+      "villageCecId": "026",
+      "oldStation": "0119",
+      "newStation": "0095",
+      "oldRecord": {
+        "station": "0119",
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "同風里",
+        "role": "excluded_original_location",
+        "rawScope": "同風里（不含山地原住民議員）",
+        "rawNeighbor": "同風里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0095",
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "同風里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">同風里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">同風里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "新建里",
+      "townCecId": "050",
+      "villageCecId": "001",
+      "oldStation": "0122",
+      "newStation": "0126",
+      "oldRecord": {
+        "station": "0122",
+        "townCecId": "050",
+        "villageCecId": "001",
+        "village": "新建里",
+        "role": "excluded_original_location",
+        "rawScope": "新建里（不含山地原住民議員）",
+        "rawNeighbor": "新建里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0126",
+        "townCecId": "050",
+        "villageCecId": "001",
+        "village": "新建里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "安民里",
+      "townCecId": "050",
+      "villageCecId": "002",
+      "oldStation": "0123",
+      "newStation": "0126",
+      "oldRecord": {
+        "station": "0123",
+        "townCecId": "050",
+        "villageCecId": "002",
+        "village": "安民里",
+        "role": "excluded_original_location",
+        "rawScope": "安民里（不含山地原住民議員）",
+        "rawNeighbor": "安民里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0126",
+        "townCecId": "050",
+        "villageCecId": "002",
+        "village": "安民里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "通化里",
+      "townCecId": "050",
+      "villageCecId": "009",
+      "oldStation": "0130",
+      "newStation": "0126",
+      "oldRecord": {
+        "station": "0130",
+        "townCecId": "050",
+        "villageCecId": "009",
+        "village": "通化里",
+        "role": "excluded_original_location",
+        "rawScope": "通化里（不含山地原住民議員）",
+        "rawNeighbor": "通化里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0126",
+        "townCecId": "050",
+        "villageCecId": "009",
+        "village": "通化里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">新建里、安民里、通化里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "定邦里",
+      "townCecId": "060",
+      "villageCecId": "004",
+      "oldStation": "0164",
+      "newStation": "0169",
+      "oldRecord": {
+        "station": "0164",
+        "townCecId": "060",
+        "villageCecId": "004",
+        "village": "定邦里",
+        "role": "excluded_original_location",
+        "rawScope": "定邦里（不含山地原住民議員）",
+        "rawNeighbor": "定邦里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0169",
+        "townCecId": "060",
+        "villageCecId": "004",
+        "village": "定邦里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">定邦里、慈仁里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">定邦里、慈仁里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "慈仁里",
+      "townCecId": "060",
+      "villageCecId": "005",
+      "oldStation": "0165",
+      "newStation": "0169",
+      "oldRecord": {
+        "station": "0165",
+        "townCecId": "060",
+        "villageCecId": "005",
+        "village": "慈仁里",
+        "role": "excluded_original_location",
+        "rawScope": "慈仁里（不含山地原住民議員）",
+        "rawNeighbor": "慈仁里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0169",
+        "townCecId": "060",
+        "villageCecId": "005",
+        "village": "慈仁里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">定邦里、慈仁里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">定邦里、慈仁里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    },
+    {
+      "electorate": "mountain",
+      "village": "禮東里",
+      "townCecId": "070",
+      "villageCecId": "010",
+      "oldStation": "0053",
+      "newStation": "0052",
+      "oldRecord": {
+        "station": "0053",
+        "townCecId": "070",
+        "villageCecId": "010",
+        "village": "禮東里",
+        "role": "excluded_original_location",
+        "rawScope": "禮東里（不含山地原住民議員）",
+        "rawNeighbor": "禮東里（不含山地原住民議員）",
+        "scopeFile": "0210017.json"
+      },
+      "newRecord": {
+        "station": "0052",
+        "townCecId": "070",
+        "villageCecId": "010",
+        "village": "禮東里",
+        "role": "included_transferred",
+        "rawScope": "<span style=\"color:#E8710A\">禮東里山地原住民議員異動至本所</span>",
+        "rawNeighbor": "<span style=\"color:#E8710A\">禮東里山地原住民議員異動至本所</span>",
+        "scopeFile": "0210017.json"
+      }
+    }
+  ],
+  "sourceReview": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "caveat": "Positive unscoped precincts are never assigned to villages. Towns with any positive unscoped precincts have partial village results; combined units never split."
+}
