@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "number": 715,
+  "head": "0743908e17304be301ade968d3ecde4128cb9804",
+  "reviewId": "20270101-closed715-yilan-2026-mayor-station-votes-existing-adoption",
+  "reviewedAtMain": "dc016bbde246496f785e63508eb94a542365019d",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20270101-closed715-yilan-2026-mayor-station-votes-existing-adoption-proof.json",
+  "taskKeys": [
+    "2026-11-28:10002:mayor:original-station-candidate-vote-adoption"
+  ],
+  "remaining": [
+    "57a99a7c64dd00352be2acfc",
+    "b05d9efba4d6b523c8c19416",
+    "village:2026-mayor-regional:10002:10002010",
+    "village:2026-mayor-regional:10002:10002020",
+    "village:2026-mayor-regional:10002:10002030",
+    "village:2026-mayor-regional:10002:10002040",
+    "village:2026-mayor-regional:10002:10002050",
+    "village:2026-mayor-regional:10002:10002060",
+    "village:2026-mayor-regional:10002:10002070",
+    "village:2026-mayor-regional:10002:10002080",
+    "village:2026-mayor-regional:10002:10002090",
+    "village:2026-mayor-regional:10002:10002100",
+    "village:2026-mayor-regional:10002:10002110",
+    "village:2026-mayor-regional:10002:10002120"
+  ],
+  "retainedTaskKeys": [
+    "57a99a7c64dd00352be2acfc",
+    "b05d9efba4d6b523c8c19416",
+    "village:2026-mayor-regional:10002:10002010",
+    "village:2026-mayor-regional:10002:10002020",
+    "village:2026-mayor-regional:10002:10002030",
+    "village:2026-mayor-regional:10002:10002040",
+    "village:2026-mayor-regional:10002:10002050",
+    "village:2026-mayor-regional:10002:10002060",
+    "village:2026-mayor-regional:10002:10002070",
+    "village:2026-mayor-regional:10002:10002080",
+    "village:2026-mayor-regional:10002:10002090",
+    "village:2026-mayor-regional:10002:10002100",
+    "village:2026-mayor-regional:10002:10002110",
+    "village:2026-mayor-regional:10002:10002120"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "dc016bbde246496f785e63508eb94a542365019d",
+    "netNew": 0,
+    "taskDelta": 0,
+    "newFormalAdoption": 0,
+    "existingFormalUnits": 237,
+    "existingFormalVoteCells": 1185,
+    "existingFormalStationPointers": 436,
+    "actualOriginalVoteCells": 2180,
+    "actualPublishedRuntimeExecutionVerified": true,
+    "newBrowserVisualVerification": false,
+    "releasePending": true
+  },
+  "exclusions": [
+    "Only #715 original candidate vote cells and exact station-to-existing-formal aggregate. #713 turnout statistics and #749 two legal division events independent, not counted. Official 237 village codes separately adopted and not claimed here. No new formal data, map or gap reduction, all remaining tasks retained."
+  ]
+}

@@ -37,6 +37,8 @@ function auditPrior(read,s,h){
  return {checks:5,issues:[],scope:'31 whole original villages only; no complete district claim'};
 }
 function audit(read,s,h){
+ const priorCodes=require('../history-village-core.js').chiayi2026OfficialCodesPrior(s);if(priorCodes)s=priorCodes;
+ if(s.chiayi64Extension||s.units.some(u=>u.sourceId==='20270101-chiayi-772-64-exact')){const n=require('./council-reporting-chiayi-772-64-exact.cjs').source(read,s,h),o=audit(read,n.old,h);return {...o,checks:o.checks+n.checks,scope:'106 verified whole original villages; 64 additional original single scopes; no complete district claim'};}
  if(!s.acceptance?.directExtensionUnits)return auditPrior(read,s,h);
  const old=s.units.filter(u=>u.sourceId!=='823-direct-20261223'),direct=s.units.filter(u=>u.sourceId==='823-direct-20261223');
  const prior=auditPrior(read,{...s,units:old,coverageScope:'cy772_31_disjoint_full_original_villages',acceptance:{researchPR:s.acceptance.researchPR,sourceCommit:s.acceptance.sourceCommit,sourceEvidence:s.acceptance.sourceEvidence}},h);

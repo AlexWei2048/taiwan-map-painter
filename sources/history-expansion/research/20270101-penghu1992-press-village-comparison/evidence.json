@@ -1,0 +1,3434 @@
+{
+  "schema": "penghu1992-press-village-comparison/v1",
+  "checkedAt": "2027-01-01T12:11:45.349419+00:00",
+  "main": "dc016bbde246496f785e63508eb94a542365019d",
+  "comparedUnpublishedCandidate": "90d2435257d80fa610f1a418bbeba1899219cc49",
+  "researchPRs": [
+    {
+      "number": 615,
+      "head": "afd4f785bf7d16efbabc799cf74009af00fd77db",
+      "priorReceipt": "research_archive",
+      "validDependencyPins": 10
+    },
+    {
+      "number": 619,
+      "head": "cd65810ffd10dacaa4f178e2fa6824fe84d30646",
+      "priorReceipt": "research_archive",
+      "validDependencyPins": 13
+    }
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "formalNewVotes": 0,
+  "formalNewFields": 0,
+  "formalNewMaps": 0,
+  "removedTaskKeys": 0,
+  "sourceImagesFreshHttp200": [
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199212/pb19921220_03.jpg",
+      "bytes": 7594086,
+      "sha256": "4f5d15e3acdad033cc55908f2696494cccd5dd4e61687d0f4ac3aad878ee82f6"
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19930115_126/rb19930115_19.jpg",
+      "bytes": 587580,
+      "sha256": "2022740107f33e703eea55882b9b41cc0e554ca7a32dc6fe144beadc7b7fb3a8"
+    }
+  ],
+  "actualPublishedAsset": {
+    "path": "assets/village-elections/1992-legislative-regional/10016.json",
+    "httpStatus": 200,
+    "bytes": 121999,
+    "gitBlob": "8145a1ab63c55c08dc9aae46eda078714da93265"
+  },
+  "actualPublishedProofFiles": 13,
+  "actualPublishedProofFilesGitExact": 13,
+  "limits": [
+    "Only exact printed town/name comparisons, not polling-place catchment or legal identity certification. Two period press tables may share original sources. Fresh image bytes are fingerprint-verified, not newly transcribed cell by cell. Both original structured verifier scripts ran successfully against the archived evidence and formal aggregate.",
+    "西文里: newspaper station22 258 vs magazine285, station23 208. Newspaper group466 matches formal466, magazine493 remains press variant +27; station value not imported. 南寮村: both press station48 candidate2 196 vs formal village195, +1 unresolved, not decremented. All prior 22 Huxi candidate2 station holds remain.",
+    "嵵裡里 versus 時裡里; 菓葉村 versus 果葉村 remain held at precinct-to-village scope. Current administrative/map alias evidence does not establish 1992 precinct membership. Exact raw name matches are not complete legal geography. Independently formal 97 village results retained; 97 official code gaps, 3 geometry gaps, core source/geography/boundary and six regional parent plus two indigenous tasks remain. No new original station values, map geometry or task removals.",
+    "PR193/194/195 not superseded by 1992 legislative results; original 1991 NA remaining 18 candidate-town cells, 6 core scope tasks plus 4 other core tasks and absent village-level original remain. Existing 29/29 pins each only partial-adoption evidence; not closed."
+  ],
+  "replay": {
+    "groups": [
+      {
+        "stationIds": [
+          104
+        ],
+        "newspaper": [
+          73,
+          129,
+          4
+        ],
+        "magazine": [
+          73,
+          129,
+          4
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "中和村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:315c9d6365f4a553747b",
+        "formalVillageVotes": [
+          73,
+          129,
+          4
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          107
+        ],
+        "newspaper": [
+          220,
+          237,
+          17
+        ],
+        "magazine": [
+          220,
+          237,
+          17
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "南港村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a92a9f5c798c77534d8c",
+        "formalVillageVotes": [
+          220,
+          237,
+          17
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          105
+        ],
+        "newspaper": [
+          59,
+          61,
+          8
+        ],
+        "magazine": [
+          59,
+          61,
+          8
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "平和村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:fc4101ef688ee446e54d",
+        "formalVillageVotes": [
+          59,
+          61,
+          8
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          102
+        ],
+        "newspaper": [
+          74,
+          63,
+          2
+        ],
+        "magazine": [
+          74,
+          63,
+          2
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "東湖村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:9e646093c06637153fd6",
+        "formalVillageVotes": [
+          74,
+          63,
+          2
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          106
+        ],
+        "newspaper": [
+          63,
+          84,
+          5
+        ],
+        "magazine": [
+          63,
+          84,
+          5
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "海豐村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:15d1354e82a37f529879",
+        "formalVillageVotes": [
+          63,
+          84,
+          5
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          103
+        ],
+        "newspaper": [
+          134,
+          89,
+          7
+        ],
+        "magazine": [
+          134,
+          89,
+          7
+        ],
+        "townOriginal": "七美鄉",
+        "printedVillageLabel": "西湖村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:9752e83ef17d46666c2c",
+        "formalVillageVotes": [
+          134,
+          89,
+          7
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          95
+        ],
+        "newspaper": [
+          23,
+          42,
+          16
+        ],
+        "magazine": [
+          23,
+          42,
+          16
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "中社村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f3c6aeb49aaf69c04db9",
+        "formalVillageVotes": [
+          23,
+          42,
+          16
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          97
+        ],
+        "newspaper": [
+          276,
+          292,
+          65
+        ],
+        "magazine": [
+          276,
+          292,
+          65
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "將軍村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:9f1119fa5a23caf632c7",
+        "formalVillageVotes": [
+          276,
+          292,
+          65
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          98
+        ],
+        "newspaper": [
+          4,
+          19,
+          0
+        ],
+        "magazine": [
+          4,
+          19,
+          0
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "東吉村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:437c31c90323c34ffed2",
+        "formalVillageVotes": [
+          4,
+          19,
+          0
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          99
+        ],
+        "newspaper": [
+          61,
+          66,
+          10
+        ],
+        "magazine": [
+          61,
+          66,
+          10
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "東坪村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:76cce6920b209f6d15bc",
+        "formalVillageVotes": [
+          61,
+          66,
+          10
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          93
+        ],
+        "newspaper": [
+          53,
+          129,
+          23
+        ],
+        "magazine": [
+          53,
+          129,
+          23
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "東安村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:ce7e29e65537bd0a38d9",
+        "formalVillageVotes": [
+          53,
+          129,
+          23
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          96
+        ],
+        "newspaper": [
+          46,
+          72,
+          4
+        ],
+        "magazine": [
+          46,
+          72,
+          4
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "水垵村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b72381f42a68aebb24c8",
+        "formalVillageVotes": [
+          46,
+          72,
+          4
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          101
+        ],
+        "newspaper": [
+          114,
+          27,
+          1
+        ],
+        "magazine": [
+          114,
+          27,
+          1
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "花嶼村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a9d49d2e2aa3e3c06ff1",
+        "formalVillageVotes": [
+          114,
+          27,
+          1
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          100
+        ],
+        "newspaper": [
+          21,
+          18,
+          6
+        ],
+        "magazine": [
+          21,
+          18,
+          6
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "西坪村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:c05b356dee0e6a3d202e",
+        "formalVillageVotes": [
+          21,
+          18,
+          6
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          94
+        ],
+        "newspaper": [
+          29,
+          153,
+          13
+        ],
+        "magazine": [
+          29,
+          153,
+          13
+        ],
+        "townOriginal": "望安鄉",
+        "printedVillageLabel": "西安村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b9644bc60a2ab0262cd3",
+        "formalVillageVotes": [
+          29,
+          153,
+          13
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          55
+        ],
+        "newspaper": [
+          51,
+          64,
+          6
+        ],
+        "magazine": [
+          51,
+          64,
+          6
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "中西村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:d7ab1767b9a6f1cbe810",
+        "formalVillageVotes": [
+          51,
+          64,
+          6
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          49
+        ],
+        "newspaper": [
+          62,
+          127,
+          15
+        ],
+        "magazine": [
+          62,
+          127,
+          15
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "北寮村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:176ce41e888ed635213f",
+        "formalVillageVotes": [
+          62,
+          127,
+          15
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          48
+        ],
+        "newspaper": [
+          156,
+          196,
+          51
+        ],
+        "magazine": [
+          156,
+          196,
+          51
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "南寮村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:08e65510307c45e05762",
+        "formalVillageVotes": [
+          156,
+          195,
+          51
+        ],
+        "newspaperMinusFormal": [
+          0,
+          1,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          59
+        ],
+        "newspaper": [
+          55,
+          73,
+          13
+        ],
+        "magazine": [
+          55,
+          73,
+          13
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "城北村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a823e252b076d0588491",
+        "formalVillageVotes": [
+          55,
+          73,
+          13
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          60
+        ],
+        "newspaper": [
+          21,
+          32,
+          4
+        ],
+        "magazine": [
+          21,
+          32,
+          4
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "太武村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:5799da18964859dd2854",
+        "formalVillageVotes": [
+          21,
+          32,
+          4
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          63
+        ],
+        "newspaper": [
+          123,
+          119,
+          64
+        ],
+        "magazine": [
+          123,
+          119,
+          64
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "尖山村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:95e5545b6acb33fea94e",
+        "formalVillageVotes": [
+          123,
+          119,
+          64
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          52
+        ],
+        "newspaper": [
+          120,
+          140,
+          26
+        ],
+        "magazine": [
+          120,
+          140,
+          26
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "成功村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:47d7b695abc387146b60",
+        "formalVillageVotes": [
+          120,
+          140,
+          26
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          53
+        ],
+        "newspaper": [
+          34,
+          32,
+          4
+        ],
+        "magazine": [
+          34,
+          32,
+          4
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "東石村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:0091268861ad277b673c",
+        "formalVillageVotes": [
+          34,
+          32,
+          4
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          62
+        ],
+        "newspaper": [
+          156,
+          387,
+          40
+        ],
+        "magazine": [
+          156,
+          387,
+          40
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "林投村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:eb6ab7e27b469403f6bc",
+        "formalVillageVotes": [
+          156,
+          387,
+          40
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          54
+        ],
+        "newspaper": [
+          217,
+          235,
+          53
+        ],
+        "magazine": [
+          217,
+          235,
+          53
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "沙港村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f8f6140588e5c7cd226f",
+        "formalVillageVotes": [
+          217,
+          235,
+          53
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          45
+        ],
+        "newspaper": [
+          71,
+          103,
+          14
+        ],
+        "magazine": [
+          71,
+          103,
+          14
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "湖東村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:631c011591e0a236ffef",
+        "formalVillageVotes": [
+          71,
+          103,
+          14
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          44
+        ],
+        "newspaper": [
+          208,
+          300,
+          72
+        ],
+        "magazine": [
+          208,
+          300,
+          72
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "湖西村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:3cdf0e3f5111c76da27d",
+        "formalVillageVotes": [
+          208,
+          300,
+          72
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          57
+        ],
+        "newspaper": [
+          40,
+          109,
+          29
+        ],
+        "magazine": [
+          40,
+          109,
+          29
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "潭邊村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:0a4bf4435989d5bf8c50",
+        "formalVillageVotes": [
+          40,
+          109,
+          29
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          47
+        ],
+        "newspaper": [
+          61,
+          97,
+          9
+        ],
+        "magazine": [
+          61,
+          97,
+          9
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "白坑村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:c18bf40fa1d9c9beda2e",
+        "formalVillageVotes": [
+          61,
+          97,
+          9
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          50
+        ],
+        "newspaper": [
+          151,
+          163,
+          45
+        ],
+        "magazine": [
+          151,
+          163,
+          45
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "紅羅村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:695fa112e27cba620bdb",
+        "formalVillageVotes": [
+          151,
+          163,
+          45
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          65
+        ],
+        "newspaper": [
+          109,
+          227,
+          62
+        ],
+        "magazine": [
+          109,
+          227,
+          62
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "菓葉村",
+        "exactPrintedNameMatch": false
+      },
+      {
+        "stationIds": [
+          51
+        ],
+        "newspaper": [
+          18,
+          275,
+          4
+        ],
+        "magazine": [
+          18,
+          275,
+          4
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "西溪村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a36a176b887d77df1533",
+        "formalVillageVotes": [
+          18,
+          275,
+          4
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          58
+        ],
+        "newspaper": [
+          55,
+          64,
+          13
+        ],
+        "magazine": [
+          55,
+          64,
+          13
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "許家村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b7668b51d53158af014e",
+        "formalVillageVotes": [
+          55,
+          64,
+          13
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          61
+        ],
+        "newspaper": [
+          139,
+          265,
+          24
+        ],
+        "magazine": [
+          139,
+          265,
+          24
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "隘門村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a8e02e8eeb79043a0a69",
+        "formalVillageVotes": [
+          139,
+          265,
+          24
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          46
+        ],
+        "newspaper": [
+          63,
+          86,
+          3
+        ],
+        "magazine": [
+          63,
+          86,
+          3
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "青螺村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:83f4c555fb9f7e12c285",
+        "formalVillageVotes": [
+          63,
+          86,
+          3
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          56
+        ],
+        "newspaper": [
+          89,
+          91,
+          9
+        ],
+        "magazine": [
+          89,
+          91,
+          9
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "鼎灣村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:970bc6810bcf68a30290",
+        "formalVillageVotes": [
+          89,
+          91,
+          9
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          64
+        ],
+        "newspaper": [
+          190,
+          722,
+          112
+        ],
+        "magazine": [
+          190,
+          722,
+          112
+        ],
+        "townOriginal": "湖西鄉",
+        "printedVillageLabel": "龍門村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:42d28f4f5ee0484cda26",
+        "formalVillageVotes": [
+          190,
+          722,
+          112
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          66
+        ],
+        "newspaper": [
+          167,
+          120,
+          21
+        ],
+        "magazine": [
+          167,
+          120,
+          21
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "中屯村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:086b423c1ea3f863b316",
+        "formalVillageVotes": [
+          167,
+          120,
+          21
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          77
+        ],
+        "newspaper": [
+          362,
+          239,
+          6
+        ],
+        "magazine": [
+          362,
+          239,
+          6
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "吉貝村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:4aafd0fb49321fde2971",
+        "formalVillageVotes": [
+          362,
+          239,
+          6
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          79
+        ],
+        "newspaper": [
+          46,
+          62,
+          2
+        ],
+        "magazine": [
+          46,
+          62,
+          2
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "員貝村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:9ef0d8131597697baec7",
+        "formalVillageVotes": [
+          46,
+          62,
+          2
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          68
+        ],
+        "newspaper": [
+          39,
+          23,
+          1
+        ],
+        "magazine": [
+          39,
+          23,
+          1
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "城前村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:e10ca6d8a5b553110939",
+        "formalVillageVotes": [
+          39,
+          23,
+          1
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          80
+        ],
+        "newspaper": [
+          55,
+          29,
+          2
+        ],
+        "magazine": [
+          55,
+          29,
+          2
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "大倉村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:5c92e83284b74b5482d1",
+        "formalVillageVotes": [
+          55,
+          29,
+          2
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          72
+        ],
+        "newspaper": [
+          52,
+          60,
+          5
+        ],
+        "magazine": [
+          52,
+          60,
+          5
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "小赤村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:76db72fe2e18113a87b8",
+        "formalVillageVotes": [
+          52,
+          60,
+          5
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          71
+        ],
+        "newspaper": [
+          63,
+          72,
+          8
+        ],
+        "magazine": [
+          63,
+          72,
+          8
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "岐頭村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:64525e0297d25bbe9854",
+        "formalVillageVotes": [
+          63,
+          72,
+          8
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          75
+        ],
+        "newspaper": [
+          179,
+          229,
+          31
+        ],
+        "magazine": [
+          179,
+          229,
+          31
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "後寮村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:abda91990daf728fb01b",
+        "formalVillageVotes": [
+          179,
+          229,
+          31
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          70
+        ],
+        "newspaper": [
+          102,
+          87,
+          8
+        ],
+        "magazine": [
+          102,
+          87,
+          8
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "港子村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:cd893a7733788dac8051",
+        "formalVillageVotes": [
+          102,
+          87,
+          8
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          74
+        ],
+        "newspaper": [
+          82,
+          106,
+          9
+        ],
+        "magazine": [
+          82,
+          106,
+          9
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "瓦硐村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:c7d55b76c40a2507d277",
+        "formalVillageVotes": [
+          82,
+          106,
+          9
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          67
+        ],
+        "newspaper": [
+          273,
+          115,
+          16
+        ],
+        "magazine": [
+          273,
+          115,
+          16
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "講美村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:8363c975cbe97cc9343b",
+        "formalVillageVotes": [
+          273,
+          115,
+          16
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          73
+        ],
+        "newspaper": [
+          402,
+          484,
+          88
+        ],
+        "magazine": [
+          402,
+          484,
+          88
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "赤崁村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:3dcfda7c2b43bb388ef7",
+        "formalVillageVotes": [
+          402,
+          484,
+          88
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          76
+        ],
+        "newspaper": [
+          194,
+          245,
+          55
+        ],
+        "magazine": [
+          194,
+          245,
+          55
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "通梁村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:3c3bdff432df4a143389",
+        "formalVillageVotes": [
+          194,
+          245,
+          55
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          69
+        ],
+        "newspaper": [
+          56,
+          25,
+          2
+        ],
+        "magazine": [
+          56,
+          25,
+          2
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "鎮海村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a492b479133c6ca9788b",
+        "formalVillageVotes": [
+          56,
+          25,
+          2
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          78
+        ],
+        "newspaper": [
+          195,
+          259,
+          10
+        ],
+        "magazine": [
+          195,
+          259,
+          10
+        ],
+        "townOriginal": "白沙鄉",
+        "printedVillageLabel": "鳥嶼村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:24dc70f4d976743f5ea6",
+        "formalVillageVotes": [
+          195,
+          259,
+          10
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          86
+        ],
+        "newspaper": [
+          30,
+          23,
+          6
+        ],
+        "magazine": [
+          30,
+          23,
+          6
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "二崁村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f452885ae321e5509dd9",
+        "formalVillageVotes": [
+          30,
+          23,
+          6
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          90
+        ],
+        "newspaper": [
+          387,
+          303,
+          74
+        ],
+        "magazine": [
+          387,
+          303,
+          74
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "內垵村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:d246d5b6fb46ebfecfbb",
+        "formalVillageVotes": [
+          387,
+          303,
+          74
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          82
+        ],
+        "newspaper": [
+          162,
+          73,
+          27
+        ],
+        "magazine": [
+          162,
+          73,
+          27
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "合界村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:47227b5c920729030500",
+        "formalVillageVotes": [
+          162,
+          73,
+          27
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          91,
+          92
+        ],
+        "newspaper": [
+          473,
+          575,
+          42
+        ],
+        "magazine": [
+          473,
+          575,
+          42
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "外垵村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:a49674f575dcc9bd19e5",
+        "formalVillageVotes": [
+          473,
+          575,
+          42
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          85
+        ],
+        "newspaper": [
+          180,
+          134,
+          63
+        ],
+        "magazine": [
+          180,
+          134,
+          63
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "大池村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:8787ff67f8de753b67eb",
+        "formalVillageVotes": [
+          180,
+          134,
+          63
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          84
+        ],
+        "newspaper": [
+          68,
+          111,
+          3
+        ],
+        "magazine": [
+          68,
+          111,
+          3
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "小門村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:504ab00df483cda815e4",
+        "formalVillageVotes": [
+          68,
+          111,
+          3
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          81
+        ],
+        "newspaper": [
+          94,
+          47,
+          12
+        ],
+        "magazine": [
+          94,
+          47,
+          12
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "橫礁村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:27c36122c1d2f7aed3f8",
+        "formalVillageVotes": [
+          94,
+          47,
+          12
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          87
+        ],
+        "newspaper": [
+          123,
+          169,
+          46
+        ],
+        "magazine": [
+          123,
+          169,
+          46
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "池東村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b0156a4fdcbc6f32116c",
+        "formalVillageVotes": [
+          123,
+          169,
+          46
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          88
+        ],
+        "newspaper": [
+          63,
+          60,
+          17
+        ],
+        "magazine": [
+          63,
+          60,
+          17
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "池西村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:2cd8c6a74aadebd48521",
+        "formalVillageVotes": [
+          63,
+          60,
+          17
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          83
+        ],
+        "newspaper": [
+          172,
+          234,
+          79
+        ],
+        "magazine": [
+          172,
+          234,
+          79
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "竹灣村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:98c8637c76f4e2ac22aa",
+        "formalVillageVotes": [
+          172,
+          234,
+          79
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          89
+        ],
+        "newspaper": [
+          168,
+          138,
+          48
+        ],
+        "magazine": [
+          168,
+          138,
+          48
+        ],
+        "townOriginal": "西嶼鄉",
+        "printedVillageLabel": "赤馬村",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:0689a1c4c06550c65b0f",
+        "formalVillageVotes": [
+          168,
+          138,
+          48
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          4
+        ],
+        "newspaper": [
+          199,
+          167,
+          66
+        ],
+        "magazine": [
+          199,
+          167,
+          66
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "中央里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:6cf5ff141748da252588",
+        "formalVillageVotes": [
+          199,
+          167,
+          66
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          7
+        ],
+        "newspaper": [
+          254,
+          275,
+          45
+        ],
+        "magazine": [
+          254,
+          275,
+          45
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "中興里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b45311b5a6465f428bd9",
+        "formalVillageVotes": [
+          254,
+          275,
+          45
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          38
+        ],
+        "newspaper": [
+          82,
+          30,
+          3
+        ],
+        "magazine": [
+          82,
+          30,
+          3
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "五德里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:15f4e50a7ce6c32b3c1b",
+        "formalVillageVotes": [
+          82,
+          30,
+          3
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          39
+        ],
+        "newspaper": [
+          112,
+          108,
+          29
+        ],
+        "magazine": [
+          112,
+          108,
+          29
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "井垵里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:08ab667ab66d175a4591",
+        "formalVillageVotes": [
+          112,
+          108,
+          29
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          8,
+          9
+        ],
+        "newspaper": [
+          568,
+          632,
+          185
+        ],
+        "magazine": [
+          568,
+          632,
+          185
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "光復里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:7f6e95d3f2a43d4be263",
+        "formalVillageVotes": [
+          568,
+          632,
+          185
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          10,
+          11
+        ],
+        "newspaper": [
+          373,
+          664,
+          94
+        ],
+        "magazine": [
+          373,
+          664,
+          94
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "光明里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:8d5adb85d53ed9ce8fc4",
+        "formalVillageVotes": [
+          373,
+          664,
+          94
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          12,
+          13
+        ],
+        "newspaper": [
+          523,
+          854,
+          136
+        ],
+        "magazine": [
+          523,
+          854,
+          136
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "光榮里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:0d56e0bbadfa60c67912",
+        "formalVillageVotes": [
+          523,
+          854,
+          136
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          26
+        ],
+        "newspaper": [
+          100,
+          273,
+          7
+        ],
+        "magazine": [
+          100,
+          273,
+          7
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "光華里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:7d37cbb38c772e22b89f",
+        "formalVillageVotes": [
+          100,
+          273,
+          7
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          27
+        ],
+        "newspaper": [
+          195,
+          136,
+          64
+        ],
+        "magazine": [
+          195,
+          136,
+          64
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "前寮里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:5c3cbcb296f712f85636",
+        "formalVillageVotes": [
+          195,
+          136,
+          64
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          5
+        ],
+        "newspaper": [
+          341,
+          249,
+          129
+        ],
+        "magazine": [
+          341,
+          249,
+          129
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "啟明里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:bd2cc44389920fccf0a7",
+        "formalVillageVotes": [
+          341,
+          249,
+          129
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          31
+        ],
+        "newspaper": [
+          152,
+          155,
+          44
+        ],
+        "magazine": [
+          152,
+          155,
+          44
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "安宅里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:6e53fff303fe6a26d795",
+        "formalVillageVotes": [
+          152,
+          155,
+          44
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          37
+        ],
+        "newspaper": [
+          395,
+          316,
+          156
+        ],
+        "magazine": [
+          395,
+          316,
+          156
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "山水里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:2ae73a61ebfaa058eb5f",
+        "formalVillageVotes": [
+          395,
+          316,
+          156
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          40
+        ],
+        "newspaper": [
+          824,
+          6,
+          1
+        ],
+        "magazine": [
+          824,
+          6,
+          1
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "嵵裡里",
+        "exactPrintedNameMatch": false
+      },
+      {
+        "stationIds": [
+          2
+        ],
+        "newspaper": [
+          132,
+          141,
+          42
+        ],
+        "magazine": [
+          132,
+          141,
+          42
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "復興里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:38a1605731f122f233bb",
+        "formalVillageVotes": [
+          132,
+          141,
+          42
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          1
+        ],
+        "newspaper": [
+          51,
+          235,
+          10
+        ],
+        "magazine": [
+          51,
+          235,
+          10
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "新復里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:6fe32409bb7100e1f743",
+        "formalVillageVotes": [
+          51,
+          235,
+          10
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          14,
+          15,
+          16
+        ],
+        "newspaper": [
+          1092,
+          1253,
+          337
+        ],
+        "magazine": [
+          1092,
+          1253,
+          337
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "朝陽里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:3d4fecc6e599ccc9df47",
+        "formalVillageVotes": [
+          1092,
+          1253,
+          337
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          24
+        ],
+        "newspaper": [
+          439,
+          429,
+          124
+        ],
+        "magazine": [
+          439,
+          429,
+          124
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "東文里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:9c98715bca4a71c6e4cb",
+        "formalVillageVotes": [
+          439,
+          429,
+          124
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          30
+        ],
+        "newspaper": [
+          373,
+          364,
+          79
+        ],
+        "magazine": [
+          373,
+          364,
+          79
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "東衛里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:d4ddfcf9f1f9e5f89847",
+        "formalVillageVotes": [
+          373,
+          364,
+          79
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          25
+        ],
+        "newspaper": [
+          442,
+          270,
+          84
+        ],
+        "magazine": [
+          442,
+          270,
+          84
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "案山里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:890f48ea20542e52e52f",
+        "formalVillageVotes": [
+          442,
+          270,
+          84
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          43
+        ],
+        "newspaper": [
+          44,
+          25,
+          7
+        ],
+        "magazine": [
+          44,
+          25,
+          7
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "桶盤里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:febd366c13835644e812",
+        "formalVillageVotes": [
+          44,
+          25,
+          7
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          33
+        ],
+        "newspaper": [
+          370,
+          152,
+          57
+        ],
+        "magazine": [
+          370,
+          152,
+          57
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "烏崁里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:005f624ae84aa51aee04",
+        "formalVillageVotes": [
+          370,
+          152,
+          57
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          28
+        ],
+        "newspaper": [
+          278,
+          309,
+          93
+        ],
+        "magazine": [
+          278,
+          309,
+          93
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "石泉里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:cbec03fbfa318661d32b",
+        "formalVillageVotes": [
+          278,
+          309,
+          93
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          32
+        ],
+        "newspaper": [
+          106,
+          231,
+          57
+        ],
+        "magazine": [
+          106,
+          231,
+          57
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "興仁里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f7c3c1320355b64fe0e4",
+        "formalVillageVotes": [
+          106,
+          231,
+          57
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          29
+        ],
+        "newspaper": [
+          159,
+          84,
+          16
+        ],
+        "magazine": [
+          159,
+          84,
+          16
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "菜園里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:3aec1e1d8645bcd2883d",
+        "formalVillageVotes": [
+          159,
+          84,
+          16
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          42
+        ],
+        "newspaper": [
+          80,
+          185,
+          10
+        ],
+        "magazine": [
+          80,
+          185,
+          10
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "虎井里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:759b192aa78edb29566b",
+        "formalVillageVotes": [
+          80,
+          185,
+          10
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          22,
+          23
+        ],
+        "newspaper": [
+          466,
+          637,
+          127
+        ],
+        "magazine": [
+          493,
+          637,
+          127
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "西文里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f0622b838c985d519148",
+        "formalVillageVotes": [
+          466,
+          637,
+          127
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          27,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          20,
+          21
+        ],
+        "newspaper": [
+          677,
+          706,
+          198
+        ],
+        "magazine": [
+          677,
+          706,
+          198
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "西衛里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:70364300cb899550d46d",
+        "formalVillageVotes": [
+          677,
+          706,
+          198
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          19
+        ],
+        "newspaper": [
+          203,
+          295,
+          91
+        ],
+        "magazine": [
+          203,
+          295,
+          91
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "重光里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:4ef6c521c618fe69e34d",
+        "formalVillageVotes": [
+          203,
+          295,
+          91
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          6
+        ],
+        "newspaper": [
+          463,
+          328,
+          122
+        ],
+        "magazine": [
+          463,
+          328,
+          122
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "重慶里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:eaf7ada13d53f90cf457",
+        "formalVillageVotes": [
+          463,
+          328,
+          122
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          35,
+          36
+        ],
+        "newspaper": [
+          621,
+          419,
+          161
+        ],
+        "magazine": [
+          621,
+          419,
+          161
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "鎖港里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f9c351b05963d425fff7",
+        "formalVillageVotes": [
+          621,
+          419,
+          161
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          34
+        ],
+        "newspaper": [
+          125,
+          103,
+          33
+        ],
+        "magazine": [
+          125,
+          103,
+          33
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "鐵線里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:b943feef8f70353a40ec",
+        "formalVillageVotes": [
+          125,
+          103,
+          33
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          3
+        ],
+        "newspaper": [
+          239,
+          199,
+          88
+        ],
+        "magazine": [
+          239,
+          199,
+          88
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "長安里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:6bed4a79ca98dd3175f2",
+        "formalVillageVotes": [
+          239,
+          199,
+          88
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          17,
+          18
+        ],
+        "newspaper": [
+          695,
+          794,
+          159
+        ],
+        "magazine": [
+          695,
+          794,
+          159
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "陽明里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:e75330ecba6ab29c2eed",
+        "formalVillageVotes": [
+          695,
+          794,
+          159
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stationIds": [
+          41
+        ],
+        "newspaper": [
+          309,
+          208,
+          256
+        ],
+        "magazine": [
+          309,
+          208,
+          256
+        ],
+        "townOriginal": "馬公市",
+        "printedVillageLabel": "風櫃里",
+        "exactPrintedNameMatch": true,
+        "formalUnitId": "source:1992:f2efc959a9e652719a95",
+        "formalVillageVotes": [
+          309,
+          208,
+          256
+        ],
+        "newspaperMinusFormal": [
+          0,
+          0,
+          0
+        ],
+        "magazineMinusFormal": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "differences": [
+      [
+        "湖西鄉",
+        "南寮村",
+        2,
+        "newspaper",
+        1
+      ],
+      [
+        "湖西鄉",
+        "南寮村",
+        2,
+        "magazine",
+        1
+      ],
+      [
+        "馬公市",
+        "西文里",
+        1,
+        "magazine",
+        27
+      ]
+    ],
+    "candidateIds": [
+      "legislative:1992:regional:澎湖县:澎湖县:01:林炳坤",
+      "legislative:1992:regional:澎湖县:澎湖县:02:陈癸淼",
+      "legislative:1992:regional:澎湖县:澎湖县:03:颜明圣"
+    ],
+    "counts": {
+      "stations": 107,
+      "originalCandidateCellsEach": 321,
+      "formalUnits": 97,
+      "formalVoteCells": 291,
+      "formalStatisticCells": 388,
+      "exactPrintedNameGroups": 95,
+      "heldNames": 2,
+      "comparisonCellsPerPressSource": 285,
+      "newspaperExactCells": 284,
+      "magazineExactCells": 283
+    },
+    "countyFormalVotes": [
+      19108,
+      20641,
+      4644
+    ],
+    "countyFormalStats": [
+      64492,
+      44916,
+      44393,
+      523
+    ],
+    "coreTaskIds": [
+      "88a359c4d2ec3854881108bd",
+      "91ee6145be534902cdd9df9e",
+      "b957bf9e8ab5a78bda843dcc"
+    ],
+    "villageTaskIds": [
+      "village:1992-legislative-mountain:10016",
+      "village:1992-legislative-plains:10016",
+      "village:1992-legislative-regional:10016:10016010",
+      "village:1992-legislative-regional:10016:10016020",
+      "village:1992-legislative-regional:10016:10016030",
+      "village:1992-legislative-regional:10016:10016040",
+      "village:1992-legislative-regional:10016:10016050",
+      "village:1992-legislative-regional:10016:10016060"
+    ],
+    "regionalUnitGaps": {
+      "official_village_code": 97,
+      "reference_geometry_match": 3
+    },
+    "geometryGapUnits": [
+      [
+        "source:1992:6fe32409bb7100e1f743",
+        "新复里",
+        [
+          "reference_geometry_match"
+        ]
+      ],
+      [
+        "source:1992:38a1605731f122f233bb",
+        "复兴里",
+        [
+          "reference_geometry_match"
+        ]
+      ],
+      [
+        "source:1992:6bed4a79ca98dd3175f2",
+        "长安里",
+        [
+          "reference_geometry_match"
+        ]
+      ]
+    ],
+    "scopeTaskObjectSha256": "2347035e8972f7e19d93c048eebcac3403be89dff96c0b27fce62171c88c713a",
+    "sourceSha256": {
+      "sources/history-expansion/research/1992-penghu-legislative-stations-first/evidence.json": "1327432a4d78b6dc3168bc261b378e9a17f31bcf2a7b004b887c221715e153a4",
+      "sources/history-expansion/research/1992-penghu-legislative-stations-second/evidence.json": "67f266a099d70c911ecd0b37bc242ba5f78b0c84f783fb1da79cd7e450f132a9",
+      "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/evidence.json": "c8424cf4feac6afd8e59a6c8971555e5bc4a1f27f41f001e4f40847a3362011e",
+      "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/station-comparison.csv": "313424b3747c61ecde78a56f0a38b014aba394ab73620910b91e0cffb43c4b4f",
+      "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/press-scope-review.json.gz": "384151922f34890b64d3c17ed80dfaf2975f488a2d7d8c71fae4bad7c830dd79",
+      "assets/village-elections/1992-legislative-regional/10016.json": "18660b3ab30a7df1d2e9e5658b2e8dc88b4149ee90209f93197aa67780029771"
+    }
+  }
+}

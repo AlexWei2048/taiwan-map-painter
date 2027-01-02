@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "number": 722,
+  "head": "b35373cfc4186709828292b59ad291899849bfe8",
+  "reviewId": "20270101-closed722-hualien-2026-regional-council-station-statistics-existing-adoption",
+  "reviewedAtMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+  "scope": "data",
+  "disposition": "verified",
+  "githubStateAtReview": "closed",
+  "proof": "reports/research-handoffs/20270101-closed722-hualien-2026-regional-council-station-statistics-existing-adoption-proof.json",
+  "taskKeys": [
+    "2026-11-28:10015:regional-council:original-station-four-statistics-adoption"
+  ],
+  "remaining": [
+    "dc0c30fe04536f377d058c94",
+    "dfb1158ba131fdf790698458",
+    "village:2026-council-regional:10015:10015010",
+    "village:2026-council-regional:10015:10015020",
+    "village:2026-council-regional:10015:10015030",
+    "village:2026-council-regional:10015:10015040",
+    "village:2026-council-regional:10015:10015050",
+    "village:2026-council-regional:10015:10015060",
+    "village:2026-council-regional:10015:10015070",
+    "village:2026-council-regional:10015:10015080",
+    "village:2026-council-regional:10015:10015090",
+    "village:2026-council-regional:10015:10015100",
+    "village:2026-council-regional:10015:10015110",
+    "village:2026-council-regional:10015:10015120",
+    "village:2026-council-regional:10015:10015130"
+  ],
+  "retainedTaskKeys": [
+    "dc0c30fe04536f377d058c94",
+    "dfb1158ba131fdf790698458",
+    "village:2026-council-regional:10015:10015010",
+    "village:2026-council-regional:10015:10015020",
+    "village:2026-council-regional:10015:10015030",
+    "village:2026-council-regional:10015:10015040",
+    "village:2026-council-regional:10015:10015050",
+    "village:2026-council-regional:10015:10015060",
+    "village:2026-council-regional:10015:10015070",
+    "village:2026-council-regional:10015:10015080",
+    "village:2026-council-regional:10015:10015090",
+    "village:2026-council-regional:10015:10015100",
+    "village:2026-council-regional:10015:10015110",
+    "village:2026-council-regional:10015:10015120",
+    "village:2026-council-regional:10015:10015130"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "review": {
+    "actualPublishedScopeVerified": true,
+    "formalAdoptionPreviouslyPublished": true,
+    "actualPublishedMain": "c23c601f31d64407c16c3aecae37c89aebe0a9c1",
+    "netNew": 0,
+    "taskDelta": 0,
+    "newFormalAdoption": 0,
+    "existingFormalUnits": 178,
+    "existingFormalStatisticsCells": 712,
+    "actualOriginalStationStatisticsCells": 1376,
+    "existingFormalStationPointers": 344,
+    "actualPublishedRuntimeExecutionVerified": true,
+    "newBrowserVisualVerification": false,
+    "releasePending": true
+  },
+  "exclusions": [
+    "Only regional ordinary council four-statistics adoption. Other ballots preserved but not attributed: Hualien mayor opening versus recount and all Indigenous whole/reporting scopes; no candidate votes, maps, source codes or station assignments counted again. No new formal fields, task reduction, closure or freeze.",
+    "#726 candidate vote and #693 assignment provenance distinct; #724 township candidate and #723 mayor candidate evidence not counted."
+  ]
+}

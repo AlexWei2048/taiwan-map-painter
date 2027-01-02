@@ -1,8 +1,9 @@
 'use strict';
 const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../history-village-core.js');
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
-const P=read('reports/research-handoffs/20261225-yilan-seventyfive-map-reference/proof.json'),O=read(P.sourceProof),g=read('assets/village-history/2026-11-26-council-canonical/10002.json'),reg=read('assets/village-geography.json'),s=read('assets/village-elections/2026-council-mountain/10002.json'),regional=read('assets/village-elections/2026-council-regional/10002.json');
+const P=read('reports/research-handoffs/20261225-yilan-seventyfive-map-reference/proof.json'),O=read(P.sourceProof),g=read('assets/village-history/2026-11-26-council-canonical/10002.json'),reg=read('assets/village-geography.json'),live=read('assets/village-elections/2026-council-mountain/10002.json'),verified=require('../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,live,read('assets/history-2026.json')),s=verified.base,regional=read('assets/village-elections/2026-council-regional/10002.json');
 test('Yilan original 75 D12/D13 villages, exact same-version original maps, prior 124+10 preserved',()=>{
+ A.equal(verified.rows.length,3);A.deepEqual(C.validate(live),[]);A.deepEqual([live.units.length,C.shardReferenceMatches(live,g).size,C.shardCombinedReferences(live,g).size],[212,199,13]);
  const plan=C.shardGeometrySelection(reg,s),m=C.shardReferenceMatches(s,g),groups=C.shardCombinedReferences(s,g),rmap=C.shardReferenceMatches(regional,g);
  A.deepEqual(C.validate(s),[]);A.equal(sha(fs.readFileSync(P.sourceProof)),P.sourceProofSHA256);A.equal(sha(JSON.stringify(s.units)),P.sourceUnitsSHA256);A.equal(sha(fs.readFileSync(plan.files[0])),P.geometry.sources.canonical);
  A.deepEqual([plan.date,plan.exactElectionDayBoundary,m.size,groups.size,s.units.length],['2026-11-26',false,199,10,209]);A.equal(P.accepted.length,75);A.equal(O.rows.length,75);

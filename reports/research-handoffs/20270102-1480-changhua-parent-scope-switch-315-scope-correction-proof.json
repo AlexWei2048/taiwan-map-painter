@@ -1,0 +1,3727 @@
+{
+  "schemaVersion": 1,
+  "priorCandidate": "40433efcd976cc5263c4403af346bfe3620ad7d8",
+  "priorCandidateTree": "189f1c0a4a6e12461a37c79d1d7ef55dc3c6830f",
+  "correctedCandidate": "2913cdf8ed9af2b9e121dcb6ec41203c2e071938",
+  "correctedCandidateTree": "6f6062f5862184d65c1fffa059f738262f3963d5",
+  "priorGeneratedScopeProofs": [
+    {
+      "path": "reports/research-handoffs/20270102-1314-reference3610-code82-raw-four-source-generated-310-scope-five-receipts-proof.json",
+      "blob": "ddec331f665864aecec433158802c1a3092afd55"
+    },
+    {
+      "path": "reports/research-handoffs/20270102-1480-eighteen-whole-source-link-cache-315-scope-correction-proof.json",
+      "blob": "f629115d52aa2e2cd858c75101b7f632f7d2ec36"
+    }
+  ],
+  "priorLedger": {
+    "path": "reports/pr-backlog/review-cache-v1.json",
+    "blob": "2c5490aceaa5c146db49cab926759ffdc1f3e999",
+    "entries": 482,
+    "valid": 315,
+    "stale": 167
+  },
+  "allCandidateChangedPaths": {
+    "history-loader.js": {
+      "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+      "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+    },
+    "history-villages.js": {
+      "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+      "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+    },
+    "index.html": {
+      "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+      "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+    },
+    "map-v60.html": {
+      "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+      "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+    },
+    "tests/2026-council-workbook-rows.test.cjs": {
+      "before": "2972e6ab4d528e2f2c7ae7a47639b921a2da94a9",
+      "after": "e382b67dbc23e0bc3cc6e3e07155d51da35b3dee"
+    },
+    "tests/closed-pr291-jianshi1998-shared-cache.test.cjs": {
+      "before": "d42bd9e9e35998c5508e5440c3c40439078d5e98",
+      "after": "e8786c254681f22a92b2cb95949f384d806df698"
+    },
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": {
+      "before": "6ee13533a40bc80edbfd3bc8dbf7e6bec4181c11",
+      "after": "f426518772f1f45d6372d8fb8c23bb2521af4e5b"
+    },
+    "tests/history-1990-nantou-township-yearbook-gender-summary.test.cjs": {
+      "before": "2b021ca6d8ed5c18019c571919bb9340c744db95",
+      "after": "94a2243c77966be6c0f925f8f6c9ed4181d0edc1"
+    },
+    "tests/history-1994-taoyuan-dated-attendance.test.cjs": {
+      "before": "36aff42b04ddce02a0307b61f1f858e6c4d582f8",
+      "after": "ed288a553964647a769d30f7ecca25413e7c27fc"
+    },
+    "tests/history-1998-kinmen-township-source.test.cjs": {
+      "before": "8d07c144a9568f93ca1df7f8ab829140031e814a",
+      "after": "1dbaefe2f7630aa73eaa1a2cb6991fd961c3e565"
+    },
+    "tests/history-2008-metro-stable-roster-reference.test.cjs": {
+      "before": "7fe12367d2ff355fcccdf4b84b5926c01cc85c9d",
+      "after": "4cc88385e2f9a55d9e04e5f9095540a786dc9daf"
+    },
+    "tests/history-2009-miaoli-penghu-cache.test.cjs": {
+      "before": "cb019490c10e9df362ee25d89ef8b64a4496dac8",
+      "after": "a635d670aca662fc2fd68890ce38b2dec5eff9f0"
+    },
+    "tests/history-2010-metro-glyph18.test.cjs": {
+      "before": "c168db818fc91cdcb8252bd022b72f3f9de53a90",
+      "after": "4a19f1b02c3813acd068682581c0aeb18cedc934"
+    },
+    "tests/history-2020-taipei-newtaipei-stable-unlisted-villages.test.cjs": {
+      "before": "56b67f14d6e242d112aef3edc991001abb118c72",
+      "after": "1c3e6429203913ebcfe0a6858e8e8f62d440e6ae"
+    },
+    "tests/history-2022-council-penghu-cec-source.test.cjs": {
+      "before": "a8ae672d7d58746c5e051a2217179fbf76261832",
+      "after": "b8e871537ed1f98dbb33857badc6bbcd5e690daf"
+    },
+    "tests/history-2022-council-three-cec-source.test.cjs": {
+      "before": "a76b884d0784be23b15e7dae2ebd2170a865ec8f",
+      "after": "dabe86619bcdf63619cf0ae348fc9cc8f7bf53d4"
+    },
+    "tests/history-2024-2012-scoped-cache-revisions.test.cjs": {
+      "before": "93e1da2e6da9ca2f0355e898a87217d78c8c272d",
+      "after": "140307cb1d1ec699fdadb38414bf46973e14e930"
+    },
+    "tests/history-2024-central-counties-legislative-source.test.cjs": {
+      "before": "d91efeef355a90a83be0fb43abbfd300399f916f",
+      "after": "ff4aa99259e5a16f4a984a4150703f1eceeef79a"
+    },
+    "tests/history-2024-east-counties-legislative-source.test.cjs": {
+      "before": "0ecb0a5f5fd0bfe61de24ad462c0ec042bfecc35",
+      "after": "add1463baf3218fa1aefa84f603ce646c2fa5b79"
+    },
+    "tests/history-2024-kaohsiung-legislative-source.test.cjs": {
+      "before": "ea38a9e48aee79bf1a4dc65570d2c0a682c756ba",
+      "after": "59f52dab4b4c1be2b98f63a92ccae146369d1bc2"
+    },
+    "tests/history-2024-keelung-president-source-verification.test.cjs": {
+      "before": "042ab3ca76d1c7ef1fd13bee2446c046e32f0bba",
+      "after": "081134cd0c67120e8ffe712fa276eb33b0c3ca42"
+    },
+    "tests/history-2024-newtaipei-legislative-source.test.cjs": {
+      "before": "a7aae18952790bb6eb818efadb5f16a65ff6959d",
+      "after": "562e8717a2bf9a05c79a7e6b279fa12f1ae10a17"
+    },
+    "tests/history-2024-northern-split-counties-legislative-source.test.cjs": {
+      "before": "98f31d1bca4c5c0e4217d962072a6d9952cbde43",
+      "after": "987f051d355838695a9c1c1a635a788974f58fc0"
+    },
+    "tests/history-2024-taichung-legislative-source.test.cjs": {
+      "before": "bde0545b9e4bb742e066d3376e23e86a307bfa2b",
+      "after": "c6a3b548677e448b5a5ade612f37eb04d9845bbe"
+    },
+    "tests/history-2024-tainan-legislative-source.test.cjs": {
+      "before": "bc56e7abfce4047a283308fc44c06d2b95e91b1f",
+      "after": "21d7d917c87fc22b60abb519ea5b9a08c6e0522d"
+    },
+    "tests/history-2024-taoyuan-legislative-source.test.cjs": {
+      "before": "9797af67a22cb0ff4f89ba005e60d55596431a80",
+      "after": "549ea718cabb7451e7a9267754e465b1f097aa7b"
+    },
+    "tests/history-2024-western-counties-legislative-source.test.cjs": {
+      "before": "b9abac6d419d3cf22f30826ffb981c65cc5e0a3e",
+      "after": "21d10d9c7a21c803250148318c0de148992d60fd"
+    },
+    "tests/history-assembly-1996-changhua-current-occupation.test.cjs": {
+      "before": "0d3820d48ff6d1e4f7512cdecda9d3a8dbc00a22",
+      "after": "ce952b42567a63bd3b34f6209f50015de6c14bde"
+    },
+    "tests/history-assembly-1996-yunlin-cache.test.cjs": {
+      "before": "b75ddb729b55d61ce831f8da0c6f8f7a13bf9d5e",
+      "after": "1887b0fc6979ac5b6d859789553e298481b689b3"
+    },
+    "tests/history-by-election-legislative-original-notices.test.cjs": {
+      "before": "fa3e27ba6992dc67959b3fecd8b41d3f0ba43022",
+      "after": "329b90aec8f6344f5ed3c9bb612f4feb8085f7f7"
+    },
+    "tests/history-city-council-1989-incumbency.test.cjs": {
+      "before": "e94a1e20be1ea575676eaf8b0bc1a350a4452834",
+      "after": "c0a22d441dfffea31005babacc456cce4f8a2d0c"
+    },
+    "tests/history-council-town-coverage-count.test.cjs": {
+      "before": "8f98dc2673fc1a1523bb5821014c79221d04d615",
+      "after": "e5efa420d8d0ff295488fe9d9ccdefcaf8f751f5"
+    },
+    "tests/history-hsinchu-county2026-complete-original-source.test.cjs": {
+      "before": "46a0966d78ddec959c6cbf95136d989d4f7ba010",
+      "after": "36ee6b3e659848c562105976a54c20c1575dd3dc"
+    },
+    "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": {
+      "before": "9782b7000e44cea6dc576dea9bd6ed26333d5082",
+      "after": "ad699a0619f9a01c5d0889ab4e58e316e25884a9"
+    },
+    "tests/history-kinmen2026-township-original-source.test.cjs": {
+      "before": "55b3d9f84cde18dff376afc9ea8a1cf5749654a3",
+      "after": "9ba35a9e7d29a80cd3c869415603fca1935c790a"
+    },
+    "tests/history-lienchiang1998-council-township-source.test.cjs": {
+      "before": "765214f77ea1439ae37dd85e7eccca931402b76c",
+      "after": "ee96da93f6cddcff27e9e56f856b0bc99074ec61"
+    },
+    "tests/history-nantou1994-shueili-single-candidate-gender.test.cjs": {
+      "before": "f22401ee81ad7887b8bed2c766ade759051bc67c",
+      "after": "92d5ed57b34346d62eb587a9122713f2cb784955"
+    },
+    "tests/history-penghu2026-township-original-source.test.cjs": {
+      "before": "c86908f0657a3ffe3ec873d4435e263a2de290cb",
+      "after": "bc0137c48a40982d70d504067dfde13f2a1ff1d8"
+    },
+    "tests/history-pingtung2026-complete-original-source.test.cjs": {
+      "before": "5b42f0b36ac616eaa2cb384cf6110a7cc1def66b",
+      "after": "3ed4bbc9dc69503364df3130e539c775f33c8e26"
+    },
+    "tests/history-taitung-lugu-retrospective-winners.test.cjs": {
+      "before": "ccc7de7e918376501fc2cb77e1e5c4217d837805",
+      "after": "967603806eab3b8828bd04e12ed5f1d973605fe2"
+    },
+    "tests/history-taitung2026-complete-original-source.test.cjs": {
+      "before": "3ff9ebb89a861ef0722ca2e6c84cf4fd1386d36b",
+      "after": "dc15d7f63701e047147e53da3ea910a166da0cbe"
+    },
+    "tests/history-taitung2026-township-original-source.test.cjs": {
+      "before": "886726e11a6f0822c3a695d39d4eb28a4a7c3f70",
+      "after": "258a03e493629a7e30536f76e6a1d7ebe06d9a05"
+    },
+    "tests/history-taoyuan2012-stable-roster-reference.test.cjs": {
+      "before": "483134c815f50a6014a39f758873f2208745bced",
+      "after": "813a62993449fbe50d80127db1742d00e9f5a980"
+    },
+    "tests/history-yilan1998-incumbency-note.test.cjs": {
+      "before": "5e7c606ba0b66896fc6a1c3aeecdd839f795471e",
+      "after": "33f38e0bafa7e647e5ee17aa6bc8c6e9bd5d5bdc"
+    },
+    "tests/history-yilan2026-township-original-source.test.cjs": {
+      "before": "3a9ea9d5a8392740b23add433bfe0a8ac58c1590",
+      "after": "a705bcc741c7570380158a81d1ad4a78826f3e87"
+    },
+    "tests/history-yunlin2026-complete-original-source.test.cjs": {
+      "before": "a71a36e34e9e98746719e68ac72ff4000feaae66",
+      "after": "ca64fec888bbc2faf0b7fde5178f3b9ca33192c8"
+    },
+    "tests/kaohsiung-2026-mountain161-assets-version.test.cjs": {
+      "before": "94f6584d4a0225e2d8edaf19a88afc315838f2e2",
+      "after": "2c2abad37485e2faddb43031d0bd5c8d27b59a71"
+    },
+    "tests/kaohsiung-2026-plains112-assets-version.test.cjs": {
+      "before": "94db4a9fc188ea685727deeabd3549e610333600",
+      "after": "702082ad77e8f9275009c8b23e83c6af38a0a59f"
+    },
+    "tests/tainan-2026-eight-assets-version.test.cjs": {
+      "before": "f89f4034fc92d2e4d52cb7f4c045244df5967bb6",
+      "after": "e9b270d94a9d569ba88f3ade3259d683abb2bd37"
+    },
+    "tests/taoyuan-2014-name-display.test.cjs": {
+      "before": "46767b25d936f41a5658762c29fdc3a074a86f01",
+      "after": "ab838c235dc3d28216d3a1d6e4c08275f88036ea"
+    },
+    "tests/taoyuan-2026-bade-assets-version.test.cjs": {
+      "before": "638ccfbc4b87f2ca5006a14bb9a7c9033172ae17",
+      "after": "50c3aad1dd8e2c903eacd5e59b115cf7bbcdc77a"
+    },
+    "tests/taoyuan-2026-mountain137-assets-version.test.cjs": {
+      "before": "ed6c7705745d3081e2f7e6066fe4118af3bfdf3c",
+      "after": "cb79973362aeaf1ead14e8f49e104cfe3a92af6f"
+    },
+    "tests/village-browser.mjs": {
+      "before": "90bd72b4d936688f53480e7ac9aa1294ddb32298",
+      "after": "2700bfff1abd5703ca8b58f7a30b31ddcfab12e1"
+    },
+    "tests/yunlin-village-assets-version.test.cjs": {
+      "before": "40d3d01f5d5f1000697de736309e17053ac72994",
+      "after": "80d07b57f0d5ed305e6da11cde19a63ac5711a12"
+    }
+  },
+  "priorValidScopeKeys": [
+    "87|data",
+    "199|data",
+    "323|data",
+    "347|data",
+    "371|data",
+    "564|research_archive",
+    "572|research_archive",
+    "615|research_archive",
+    "619|research_archive",
+    "620|data",
+    "624|data",
+    "627|data",
+    "887|data",
+    "346|data",
+    "350|data",
+    "168|data",
+    "518|data",
+    "522|data",
+    "530|data",
+    "563|research_archive",
+    "600|research_archive",
+    "73|data",
+    "74|data",
+    "75|data",
+    "77|data",
+    "79|data",
+    "81|data",
+    "82|data",
+    "181|data",
+    "285|data",
+    "287|data",
+    "288|data",
+    "290|data",
+    "106|data",
+    "185|data",
+    "279|data",
+    "217|data",
+    "218|data",
+    "219|data",
+    "220|data",
+    "222|data",
+    "223|data",
+    "224|data",
+    "226|data",
+    "227|data",
+    "228|data",
+    "229|data",
+    "230|data",
+    "233|data",
+    "234|data",
+    "235|data",
+    "51|data",
+    "53|data",
+    "54|data",
+    "84|data",
+    "104|data",
+    "107|data",
+    "110|data",
+    "148|research_archive",
+    "203|research_archive",
+    "274|data",
+    "275|data",
+    "277|data",
+    "278|research_archive",
+    "280|data",
+    "281|data",
+    "282|data",
+    "283|data",
+    "284|data",
+    "291|data",
+    "292|data",
+    "134|data",
+    "136|data",
+    "138|data",
+    "140|data",
+    "141|data",
+    "143|data",
+    "145|data",
+    "146|data",
+    "150|data",
+    "151|data",
+    "152|data",
+    "240|data",
+    "241|data",
+    "244|data",
+    "245|data",
+    "246|data",
+    "268|data",
+    "270|data",
+    "271|data",
+    "272|data",
+    "273|data",
+    "197|data",
+    "253|data",
+    "255|data",
+    "257|data",
+    "236|data",
+    "238|data",
+    "249|data",
+    "336|data",
+    "357|data",
+    "313|data",
+    "319|data",
+    "320|data",
+    "340|data",
+    "341|data",
+    "342|data",
+    "415|data",
+    "416|data",
+    "412|data",
+    "445|data",
+    "441|data",
+    "358|data",
+    "361|data",
+    "363|data",
+    "89|data",
+    "90|data",
+    "91|data",
+    "155|data",
+    "156|data",
+    "158|data",
+    "92|data",
+    "93|data",
+    "94|data",
+    "95|data",
+    "49|data",
+    "56|data",
+    "61|data",
+    "62|data",
+    "97|data",
+    "100|data",
+    "101|data",
+    "102|data",
+    "58|data",
+    "64|data",
+    "66|data",
+    "68|data",
+    "69|data",
+    "109|data",
+    "116|data",
+    "129|data",
+    "149|data",
+    "772|data",
+    "823|data",
+    "807|data",
+    "160|data",
+    "212|data",
+    "213|data",
+    "214|data",
+    "215|data",
+    "205|data",
+    "207|data",
+    "208|data",
+    "209|data",
+    "210|data",
+    "162|data",
+    "261|data",
+    "262|data",
+    "265|data",
+    "266|data",
+    "200|data",
+    "650|data",
+    "295|data",
+    "163|data",
+    "202|data",
+    "198|data",
+    "259|data",
+    "260|data",
+    "186|data",
+    "232|data",
+    "325|data",
+    "326|data",
+    "327|data",
+    "329|data",
+    "540|data",
+    "180|data",
+    "191|data",
+    "299|data",
+    "300|data",
+    "302|data",
+    "119|data",
+    "537|data",
+    "549|data",
+    "584|data",
+    "440|data",
+    "495|data",
+    "862|data",
+    "187|data",
+    "193|data",
+    "194|data",
+    "195|data",
+    "607|data",
+    "608|data",
+    "609|data",
+    "610|data",
+    "611|data",
+    "96|data",
+    "99|data",
+    "114|data",
+    "670|data",
+    "671|data",
+    "672|data",
+    "698|data",
+    "699|data",
+    "700|data",
+    "703|data",
+    "705|data",
+    "706|data",
+    "707|data",
+    "708|data",
+    "762|data",
+    "776|data",
+    "783|data",
+    "895|data",
+    "897|data",
+    "898|data",
+    "821|data",
+    "719|data",
+    "720|data",
+    "735|data",
+    "738|data",
+    "424|data",
+    "425|data",
+    "492|data",
+    "612|data",
+    "465|data",
+    "472|data",
+    "487|data",
+    "533|data",
+    "573|data",
+    "535|data",
+    "434|data",
+    "435|data",
+    "438|data",
+    "546|data",
+    "431|data",
+    "660|data",
+    "433|data",
+    "467|data",
+    "478|data",
+    "501|data",
+    "539|data",
+    "588|data",
+    "591|data",
+    "634|data",
+    "590|data",
+    "589|data",
+    "593|data",
+    "592|data",
+    "596|data",
+    "594|data",
+    "595|data",
+    "598|data",
+    "597|data",
+    "585|data",
+    "586|data",
+    "565|data",
+    "544|data",
+    "558|data",
+    "506|data",
+    "758|data",
+    "759|data",
+    "763|data",
+    "765|data",
+    "769|data",
+    "773|data",
+    "779|data",
+    "795|data",
+    "805|data",
+    "791|data",
+    "760|data",
+    "764|data",
+    "766|data",
+    "802|data",
+    "808|data",
+    "767|data",
+    "770|data",
+    "775|data",
+    "774|data",
+    "729|data",
+    "730|data",
+    "731|data",
+    "732|data",
+    "734|data",
+    "771|data",
+    "768|data",
+    "780|data",
+    "781|data",
+    "787|data",
+    "784|data",
+    "785|data",
+    "792|data",
+    "793|data",
+    "797|data",
+    "801|data",
+    "788|data",
+    "796|data",
+    "827|data",
+    "804|data",
+    "799|data",
+    "752|data",
+    "712|data",
+    "723|data",
+    "751|data",
+    "749|map",
+    "812|data",
+    "757|data",
+    "724|data",
+    "726|data",
+    "717|data",
+    "701|data",
+    "713|data",
+    "715|data",
+    "722|data",
+    "740|data"
+  ],
+  "retainedStaleScopeKeys": [
+    "86|data",
+    "88|data",
+    "108|data",
+    "112|data",
+    "121|data",
+    "124|data",
+    "125|data",
+    "127|data",
+    "131|data",
+    "147|data",
+    "154|data",
+    "159|data",
+    "161|data",
+    "164|data",
+    "165|data",
+    "166|data",
+    "167|data",
+    "169|data",
+    "170|data",
+    "171|data",
+    "172|data",
+    "173|data",
+    "174|data",
+    "175|data",
+    "176|data",
+    "177|data",
+    "182|data",
+    "184|data",
+    "189|data",
+    "190|data",
+    "192|data",
+    "286|data",
+    "293|data",
+    "294|data",
+    "297|data",
+    "298|data",
+    "301|data",
+    "310|data",
+    "314|data",
+    "335|data",
+    "337|data",
+    "338|data",
+    "339|data",
+    "343|data",
+    "344|data",
+    "345|data",
+    "362|data",
+    "365|data",
+    "377|data",
+    "379|data",
+    "383|data",
+    "389|data",
+    "390|data",
+    "391|data",
+    "396|data",
+    "400|data",
+    "403|data",
+    "406|data",
+    "409|data",
+    "410|data",
+    "411|data",
+    "413|data",
+    "414|data",
+    "418|data",
+    "419|data",
+    "436|data",
+    "453|data",
+    "454|data",
+    "456|data",
+    "459|data",
+    "461|data",
+    "463|data",
+    "474|data",
+    "476|data",
+    "483|data",
+    "484|data",
+    "490|data",
+    "497|data",
+    "515|data",
+    "551|data",
+    "552|data",
+    "553|data",
+    "557|data",
+    "560|data",
+    "569|data",
+    "570|data",
+    "571|data",
+    "576|data",
+    "604|data",
+    "605|data",
+    "606|data",
+    "614|data",
+    "622|data",
+    "632|data",
+    "637|data",
+    "638|data",
+    "639|data",
+    "641|data",
+    "642|data",
+    "655|data",
+    "761|data",
+    "777|data",
+    "786|data",
+    "790|data",
+    "798|data",
+    "803|data",
+    "806|data",
+    "811|data",
+    "814|data",
+    "815|data",
+    "816|data",
+    "817|data",
+    "820|data",
+    "822|data",
+    "824|data",
+    "825|data",
+    "826|data",
+    "828|data",
+    "829|data",
+    "830|data",
+    "831|data",
+    "832|data",
+    "833|data",
+    "834|data",
+    "835|data",
+    "836|data",
+    "837|data",
+    "838|data",
+    "841|data",
+    "842|data",
+    "843|research_archive",
+    "844|research_archive",
+    "845|research_archive",
+    "847|data",
+    "848|data",
+    "850|data",
+    "851|data",
+    "852|data",
+    "853|data",
+    "854|data",
+    "855|data",
+    "856|data",
+    "857|data",
+    "858|data",
+    "859|data",
+    "860|data",
+    "861|data",
+    "864|data",
+    "865|data",
+    "868|data",
+    "869|research_archive",
+    "871|data",
+    "873|data",
+    "882|data",
+    "883|data",
+    "889|data",
+    "899|data",
+    "303|data",
+    "306|data",
+    "352|data",
+    "568|data",
+    "582|data",
+    "153|data",
+    "308|data",
+    "420|data",
+    "71|data",
+    "122|data"
+  ],
+  "oldPinTransitions": [
+    {
+      "scopeKey": "87|data",
+      "reviewId": "20261229-87-actual-published-nantou-wu-same-scope",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "772|data",
+      "reviewId": "20261228-open-772-bounded-original-runtime-replay",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "823|data",
+      "reviewId": "20261228-open-823-bounded-original-runtime-replay",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "807|data",
+      "reviewId": "20261228-open-807-bounded-original-runtime-replay",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "186|data",
+      "reviewId": "20261228-open186-actual-map-download-printed-cell-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "kind": "runtime",
+          "before": "6ee13533a40bc80edbfd3bc8dbf7e6bec4181c11",
+          "after": "f426518772f1f45d6372d8fb8c23bb2521af4e5b"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "180|data",
+      "reviewId": "20261228-closed180-actual-scoped-original-source-link-adoption-candidate",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "191|data",
+      "reviewId": "20261228-closed191-actual-scoped-original-source-link-adoption-candidate",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "299|data",
+      "reviewId": "20261228-closed299-actual-scoped-original-source-link-adoption-candidate",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "300|data",
+      "reviewId": "20261228-closed300-actual-scoped-original-source-link-adoption-candidate",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "302|data",
+      "reviewId": "20261228-closed302-actual-scoped-original-source-link-adoption-candidate",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "537|data",
+      "reviewId": "20261228-closed537-original-by-election-minutes-source-use-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "549|data",
+      "reviewId": "20261228-closed549-original-by-election-minutes-source-use-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "584|data",
+      "reviewId": "20261228-closed584-original-by-election-minutes-source-use-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "440|data",
+      "reviewId": "20261228-open440-taitung2000-council-archive-two-links-bounded-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "495|data",
+      "reviewId": "20261228-closed495-actual-township-candidate-gender-aggregate-display",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "862|data",
+      "reviewId": "20261228-open862-tongde-mountain-bounded-adoption",
+      "pins": [
+        {
+          "path": "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs",
+          "kind": "runtime",
+          "before": "9782b7000e44cea6dc576dea9bd6ed26333d5082",
+          "after": "ad699a0619f9a01c5d0889ab4e58e316e25884a9"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "187|data",
+      "reviewId": "20261228-23-open-187-penghu-published-narrow-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "tests/history-1989-penghu-map-replay-cache.test.cjs",
+          "kind": "runtime",
+          "before": "6ee13533a40bc80edbfd3bc8dbf7e6bec4181c11",
+          "after": "f426518772f1f45d6372d8fb8c23bb2521af4e5b"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "193|data",
+      "reviewId": "20261228-23-open-193-penghu-published-narrow-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "194|data",
+      "reviewId": "20261228-23-open-194-penghu-published-narrow-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "195|data",
+      "reviewId": "20261228-23-open-195-penghu-published-narrow-replay",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "607|data",
+      "reviewId": "20261229-closed-607-penghu-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "608|data",
+      "reviewId": "20261229-closed-608-penghu-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "609|data",
+      "reviewId": "20261229-closed-609-penghu-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "610|data",
+      "reviewId": "20261229-closed-610-penghu-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "611|data",
+      "reviewId": "20261229-closed-611-penghu-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "96|data",
+      "reviewId": "20261229-open-96-narrow-published-scope",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "99|data",
+      "reviewId": "20261229-open-99-narrow-published-scope",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "114|data",
+      "reviewId": "20261229-open-114-narrow-published-scope",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "670|data",
+      "reviewId": "20261229-closed-670-kinmen-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "671|data",
+      "reviewId": "20261229-closed-671-kinmen-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "672|data",
+      "reviewId": "20261229-closed-672-kinmen-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "698|data",
+      "reviewId": "20261229-closed-698-yunlin-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "699|data",
+      "reviewId": "20261229-closed-699-yunlin-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "700|data",
+      "reviewId": "20261229-closed-700-yunlin-actual-published-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "703|data",
+      "reviewId": "20261229-closed-703-taitung-station-actual-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "705|data",
+      "reviewId": "20261229-closed-705-taitung-station-actual-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "706|data",
+      "reviewId": "20261229-closed-706-taitung-station-actual-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "707|data",
+      "reviewId": "20261229-closed-707-taitung-station-actual-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "708|data",
+      "reviewId": "20261229-closed-708-taitung-station-actual-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "762|data",
+      "reviewId": "20261229-open-762-narrow-published-modern-scope",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "776|data",
+      "reviewId": "20261229-open-776-narrow-published-modern-scope",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "783|data",
+      "reviewId": "20261229-open-783-narrow-published-modern-scope",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "895|data",
+      "reviewId": "20261229-closed-895-precinct-and-regional-village-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "897|data",
+      "reviewId": "20261229-closed-897-precinct-and-regional-village-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "898|data",
+      "reviewId": "20261229-closed-898-precinct-and-regional-village-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "821|data",
+      "reviewId": "20261229-closed-821-precinct-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "719|data",
+      "reviewId": "20261229-closed-719-precinct-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "720|data",
+      "reviewId": "20261229-closed-720-precinct-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "735|data",
+      "reviewId": "20261229-closed-735-precinct-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "738|data",
+      "reviewId": "20261229-closed-738-precinct-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "424|data",
+      "reviewId": "20261229-closed-424-penghu1994-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "425|data",
+      "reviewId": "20261229-closed-425-penghu1994-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "492|data",
+      "reviewId": "20261229-closed-492-penghu1994-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "612|data",
+      "reviewId": "20261229-closed-612-penghu1994-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "465|data",
+      "reviewId": "20261229-closed-465-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "472|data",
+      "reviewId": "20261229-closed-472-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "487|data",
+      "reviewId": "20261229-closed-487-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "533|data",
+      "reviewId": "20261229-closed-533-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "573|data",
+      "reviewId": "20261229-closed-573-exact-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "535|data",
+      "reviewId": "20261229-closed-535-lienchiang1998-source",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "tests/history-lienchiang1998-council-township-source.test.cjs",
+          "kind": "evidence",
+          "before": "765214f77ea1439ae37dd85e7eccca931402b76c",
+          "after": "ee96da93f6cddcff27e9e56f856b0bc99074ec61"
+        }
+      ]
+    },
+    {
+      "scopeKey": "434|data",
+      "reviewId": "20261229-closed-434-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "435|data",
+      "reviewId": "20261229-closed-435-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "438|data",
+      "reviewId": "20261229-closed-438-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "546|data",
+      "reviewId": "20261229-closed-546-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "431|data",
+      "reviewId": "20261229-closed-431-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "660|data",
+      "reviewId": "20261229-closed-660-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "433|data",
+      "reviewId": "20261229-closed-433-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "467|data",
+      "reviewId": "20261229-closed-467-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "478|data",
+      "reviewId": "20261229-closed-478-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "501|data",
+      "reviewId": "20261229-closed-501-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "539|data",
+      "reviewId": "20261230-closed-539-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "588|data",
+      "reviewId": "20261230-closed-588-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "591|data",
+      "reviewId": "20261230-closed-591-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "634|data",
+      "reviewId": "20261230-closed-634-byelection-narrow-adoption",
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "590|data",
+      "reviewId": "20261230-closed-590-by-election-winner-notice-narrow-adoption",
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "589|data",
+      "reviewId": "20261230-closed-589-by-election-winner-notice-narrow-adoption",
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "593|data",
+      "reviewId": "20261230-closed-593-by-election-winner-notice-narrow-adoption",
+      "pins": [
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "592|data",
+      "reviewId": "20261230-closed-592-changzhi-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "596|data",
+      "reviewId": "20261230-closed-596-heping-winner-notice-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "594|data",
+      "reviewId": "20261230-closed-594-four-winner-notices-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "595|data",
+      "reviewId": "20261230-closed-595-pingtung-two-winner-notices-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "598|data",
+      "reviewId": "20261230-closed-598-nantou-two-winner-notices-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "597|data",
+      "reviewId": "20261230-closed-597-kanding-winner-notice-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "585|data",
+      "reviewId": "20261230-closed-585-pingtung-d14-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "586|data",
+      "reviewId": "20261230-closed-586-lienchiang1994-two-roster-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "565|data",
+      "reviewId": "20261230-closed-565-yilan-1996-partial-turnout-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "544|data",
+      "reviewId": "20261230-closed-544-taitung-1995-d13-partial-winner-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "558|data",
+      "reviewId": "20261230-closed-558-lienchiang-1990-three-town-electorate-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "506|data",
+      "reviewId": "20261230-closed-506-lienchiang-1990-five-gender-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "758|data",
+      "reviewId": "20261230-closed-758-keelung2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "759|data",
+      "reviewId": "20261231-closed-759-hsinchu-city2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "763|data",
+      "reviewId": "20261231-closed-763-chiayi-city2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "765|data",
+      "reviewId": "20261231-closed-765-nantou2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "769|data",
+      "reviewId": "20261231-closed-769-chiayi-county2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "773|data",
+      "reviewId": "20261231-closed-773-hsinchu-county2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "779|data",
+      "reviewId": "20261231-closed-779-changhua-county2026-mayor-village-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "795|data",
+      "reviewId": "20261231-closed-795-taichung-heping2026-mountain-chief-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "805|data",
+      "reviewId": "20261231-closed-805-kaohsiung-indigenous2026-mountain-chief-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "791|data",
+      "reviewId": "20261231-closed-791-taoyuan-fuxing2026-mountain-chief-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "760|data",
+      "reviewId": "20261231-closed-760-hsinchu-city-2026-regional-council-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "764|data",
+      "reviewId": "20261231-closed-764-chiayi-city-2026-regional-council-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "766|data",
+      "reviewId": "20261231-closed-766-nantou-2026-regional-township-chief-narrow-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "802|data",
+      "reviewId": "20261231-closed802-tainan-gender-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "808|data",
+      "reviewId": "20261231-closed808-hualien-indigenous-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "767|data",
+      "reviewId": "20261231-closed767-nantou-regional-council-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "770|data",
+      "reviewId": "20261231-closed770-chiayi-county-township-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "775|data",
+      "reviewId": "20261231-closed775-hsinchu-county-regional-council-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "774|data",
+      "reviewId": "20261231-closed774-hsinchu-county-township-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "729|data",
+      "reviewId": "20261231-closed729-hualien-2014-mayor-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "730|data",
+      "reviewId": "20261231-closed730-hualien-2014-council-village-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "731|data",
+      "reviewId": "20261231-closed731-miaoli-2026-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "732|data",
+      "reviewId": "20261231-closed732-miaoli-2026-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "734|data",
+      "reviewId": "20261231-closed734-miaoli-2026-township-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "771|data",
+      "reviewId": "20261231-closed771-chiayi-county-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "768|data",
+      "reviewId": "20261231-closed768-nantou-2026-indigenous-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "780|data",
+      "reviewId": "20261231-closed780-changhua-2026-township-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "781|data",
+      "reviewId": "20261231-closed781-changhua-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "787|data",
+      "reviewId": "20261231-closed787-taoyuan-2026-mayor-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "784|data",
+      "reviewId": "20261231-closed784-taipei-2026-mayor-kangle-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "785|data",
+      "reviewId": "20270101-closed785-taipei-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "792|data",
+      "reviewId": "20270101-closed792-taichung-2026-mayor-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "793|data",
+      "reviewId": "20270101-closed793-taichung-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "797|data",
+      "reviewId": "20270101-closed797-tainan-2026-mayor-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "801|data",
+      "reviewId": "20270101-closed801-kaohsiung-2026-mayor-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "788|data",
+      "reviewId": "20270101-closed788-taoyuan-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "796|data",
+      "reviewId": "20270101-closed796-taichung-2026-indigenous-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "827|data",
+      "reviewId": "20270101-closed827-taichung-2026-indigenous-original-zero-statistics-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "804|data",
+      "reviewId": "20270101-closed804-kaohsiung-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "799|data",
+      "reviewId": "20270101-closed799-tainan-2026-regional-council-vote-stat-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "752|data",
+      "reviewId": "20270101-closed752-miaoli-indigenous-signed-station-assignment-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "712|data",
+      "reviewId": "20270101-closed712-lienchiang-2026-three-ballot-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "723|data",
+      "reviewId": "20270101-closed723-hualien-2026-mayor-station-votes-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "751|data",
+      "reviewId": "20270101-closed751-lienchiang-2024-bridge-village-five-ballot-scope-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "749|map",
+      "reviewId": "20270101-closed749-yilan-two-legal-division-warnings-existing-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        }
+      ]
+    },
+    {
+      "scopeKey": "812|data",
+      "reviewId": "20270101-closed812-maolin-2026-chief-exact-name-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "757|data",
+      "reviewId": "20270101-closed757-keelung-2026-regional-council-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "724|data",
+      "reviewId": "20270101-closed724-hualien-2026-township-chief-station-votes-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "726|data",
+      "reviewId": "20270101-closed726-hualien-2026-regional-council-station-votes-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "717|data",
+      "reviewId": "20270101-closed717-yilan-2026-township-chief-eleven-contests-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        }
+      ]
+    },
+    {
+      "scopeKey": "701|data",
+      "reviewId": "20270101-closed701-yunlin-2026-three-ballot-official-precinct-village-assignment-existing-adoption",
+      "pins": [
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "713|data",
+      "reviewId": "20270101-closed713-yilan-2026-regional-council-station-statistics-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "715|data",
+      "reviewId": "20270101-closed715-yilan-2026-mayor-station-votes-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "722|data",
+      "reviewId": "20270101-closed722-hualien-2026-regional-council-station-statistics-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    },
+    {
+      "scopeKey": "740|data",
+      "reviewId": "20270101-closed740-miaoli-2026-mayor-official-precinct-village-assignment-existing-adoption",
+      "pins": [
+        {
+          "path": "history-loader.js",
+          "kind": "runtime",
+          "before": "30252cb6ead76a1857d49cd37180c6265b9f5106",
+          "after": "78059624b1c6f82e2c617e0a186ddc19e5211921"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "before": "762e816ec677d21106dfc65ef451649e74d7b126",
+          "after": "a9d8734bb4795f4bc5a77df3aaa41555b16cd1a6"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "before": "0150b2d16c54ef335f7d367992b355206207edb4",
+          "after": "b734bb40978dad8b7a84fb0fb9b8d6b6e67d5ca3"
+        }
+      ]
+    }
+  ],
+  "changedOldValidScopeCount": 144,
+  "changedOldPinCount": 352,
+  "proofOfRuntimeAndTestCompatibility": {
+    "history-villages.js": "Scoped 2026-11-28 regular Changhua council only; actual source proof agreement selects 12 same-day parent keys without changing source village codes, station evidence, unit identity, votes or statistics. Independently executed actual new native functions against exact three formal raw shards; regional308/plains241/mountain240=789 presentation-only clones changed only townCode, all12 verified parent keys and both old mayor/council synthetic route labels24/24 map to correct verified key. Existing 18 whole source rows object literals byte-identical. New guarded projection applied before choosing a retained town during ballot switch; no changes to source/raw official village codes, old references, legal geography or task queues. Root exact native8/8; actual Lügang scope31/26/25 and raw labels checked; full protected browser rerun still pending.",
+    "history-loader.js": "One exact suffix -20270102-changhua-parent-scope-v1, inverted byte-exact.",
+    "index.html": "Only actual loader SHA replacement + exact suffix, inverse byte-exact.",
+    "map-v60.html": "Identical canonical index entry, exact inverse.",
+    "tests/history-1989-penghu-map-replay-cache.test.cjs": "Exact suffix only; previous raw/cache assertions preserved (#186/#187).",
+    "tests/history-kaohsiung-2026-mountain-862-tongde.test.cjs": "Exact suffix only; previous i===1 runtime cache tail remains scoped, old raw assertions preserved (#862).",
+    "tests/history-lienchiang1998-council-township-source.test.cjs": "Exact suffix only; older raw source assertions unchanged (#535).",
+    "rawAndQueueCompatibility": "All original village shards and four task-library blobs unchanged. The three replayed Changhua formal shard Git hashes were independently checked against local bytes: regional01030375a61c30d7f3dd32e9d2eaec380ded575e, plains ce03fbed2582b0bf92d4fdd60d2814f0468a2ff2, mountain f80d5f7025246bbe96c0ce959a29521614586529. No new receipt/data/map/task increment from this runtime correction."
+  },
+  "finalExpected": {
+    "entries": 482,
+    "valid": 315,
+    "stale": 167
+  },
+  "notes": [
+    "No original stale scope object rewritten. All previous valid receipt fields other than exact existing dependency blob changes remain unchanged. No new closure or freeze flags.",
+    "Previous original generation and source-link supplemental proofs are preserved exact; this correction only concerns fixed candidate compatibility, NOT a formal deploy or actual independent online acceptance claim."
+  ]
+}

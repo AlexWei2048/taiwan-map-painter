@@ -3,7 +3,7 @@ const A=require('node:assert/strict'),{test}=require('node:test'),fs=require('no
 const C=require('../history-village-core.js'),r=f=>JSON.parse(fs.readFileSync(f)),registry=r('assets/village-geography.json');
 test('Hsinchu and Chiayi mountain maps display only admitted single-village and verified whole-group references and never legal boundaries',()=>{
  for(const [code,count,whole] of [['10004',176,5],['10010',42,0]]){
-  const live=r('assets/village-elections/2026-council-mountain/'+code+'.json'),s=code==='10004'?require('../scripts/council-reporting-hsinchu-777-five-scope.cjs').prior777(live):live,g=C.shardGeometrySelection(registry,s);
+  const live=r('assets/village-elections/2026-council-mountain/'+code+'.json'),codePrior=C.chiayi2026OfficialCodesPrior(live)??live,s=code==='10004'?require('../scripts/council-reporting-hsinchu-777-five-scope.cjs').prior777(live):(C.chiayi2026SixtyFourPrior(codePrior)??codePrior),g=C.shardGeometrySelection(registry,s);
   A.deepEqual([g.status,g.date,g.exactElectionDayBoundary],['current_reference','2026-11-26',false]);
   const features=g.files.flatMap(r).filter(x=>x.county===s.county);
   const d=C.shardReferenceMatches(s,features);A.equal(d.size,count);A.equal(C.shardCombinedReferences(s,features).size,whole);

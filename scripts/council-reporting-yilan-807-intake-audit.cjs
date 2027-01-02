@@ -77,5 +77,5 @@ function localTown(read,town){
 }
 const whole=require('./council-reporting-hcyl-whole-groups.cjs');
 const extra={plains:require('./council-reporting-yilan-66-exact.cjs'),mountain:require('./council-reporting-yilan-75-exact.cjs')};
-function audit(read,s,main){const fresh=extra[s.ballot].check(read,s,main),{base,groups}=whole.check(read,fresh.base,main);const old=auditExisting(read,base,main);return {checks:old.checks+groups.reduce((n,u)=>n+u.votes.length+4,0)+(fresh.checks||0),issues:old.issues};}
+function audit(read,s,main){const adopted=require('./council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,s,main),fresh=extra[s.ballot].check(read,adopted.base,main),{base,groups}=whole.check(read,fresh.base,main);const old=auditExisting(read,base,main);return {checks:old.checks+groups.reduce((n,u)=>n+u.votes.length+4,0)+(fresh.checks||0)+adopted.checks,issues:old.issues};}
 module.exports={audit,dataFile,oldFile};

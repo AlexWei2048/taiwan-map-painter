@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "number": 715,
+  "head": "0743908e17304be301ade968d3ecde4128cb9804",
+  "reviewId": "20270101-closed715-yilan-2026-mayor-station-votes-existing-adoption",
+  "reviewedAtMain": "dc016bbde246496f785e63508eb94a542365019d",
+  "scope": "data",
+  "originalPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/715",
+  "originalGitHubState": {
+    "state": "closed"
+  },
+  "originalAllChangedFileInventory": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-mayor-precinct-votes.md",
+      "blob": "e20d207a080d0190fd763869ee6ebdc8ad8c05f0",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-1.tar.gz",
+      "blob": "bc3b89f56b1a25e4fa6a0af0d7dc0a2ce2f4671a",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-2.tar.gz",
+      "blob": "d1ab0f63201679eb4dd9225178f4895c57fab51e",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-3.tar.gz",
+      "blob": "32e6c5d1d01bd73a1d9cbfcbcc40e64f729d95c7",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-4.tar.gz",
+      "blob": "e3058ce4d7627a2ff1ce86f9054144aa1178bbf9",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/crosscheck.json",
+      "blob": "113d9982a6ffc2f627acd5027802f7a884ab0abe",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/ledger-entry.json",
+      "blob": "26ee9b02656e0a14d04f0e582b8bc62e65408a09",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/source-manifest.json",
+      "blob": "9679d79efdbdfcf308c5062d57b2fcc096ac1a74",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "3dab7973292b90e932ba87fc963ebf7c930e04f7",
+      "status": "added"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/verify.py",
+      "blob": "d394f95c3249bbc17318ab9780f4f7de2fe5cb96",
+      "status": "added"
+    }
+  ],
+  "originalFilePins": [
+    {
+      "path": "reports/research-handoffs/20261212-yilan-2026-mayor-precinct-votes.md",
+      "blob": "e20d207a080d0190fd763869ee6ebdc8ad8c05f0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-1.tar.gz",
+      "blob": "bc3b89f56b1a25e4fa6a0af0d7dc0a2ce2f4671a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-2.tar.gz",
+      "blob": "d1ab0f63201679eb4dd9225178f4895c57fab51e"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-3.tar.gz",
+      "blob": "32e6c5d1d01bd73a1d9cbfcbcc40e64f729d95c7"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/cec-source-4.tar.gz",
+      "blob": "e3058ce4d7627a2ff1ce86f9054144aa1178bbf9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/crosscheck.json",
+      "blob": "113d9982a6ffc2f627acd5027802f7a884ab0abe"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/ledger-entry.json",
+      "blob": "26ee9b02656e0a14d04f0e582b8bc62e65408a09"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/source-manifest.json",
+      "blob": "9679d79efdbdfcf308c5062d57b2fcc096ac1a74"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/station-candidate-votes.csv.gz",
+      "blob": "3dab7973292b90e932ba87fc963ebf7c930e04f7"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes/verify.py",
+      "blob": "d394f95c3249bbc17318ab9780f4f7de2fe5cb96"
+    }
+  ],
+  "formalAndRuntimePins": [
+    {
+      "path": "assets/village-elections/2026-mayor-regional/10002.json",
+      "blob": "22a9a9b0bd04832106fe4dd2c31b242b16ae8eb3"
+    },
+    {
+      "path": "assets/history-2026.json",
+      "blob": "f8b3cba62b278d6635a8542ad157139de8058a7c"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "blob": "48cf19584515f46aa9bf505f11c00927fd25c36d"
+    },
+    {
+      "path": "history-loader.js",
+      "blob": "e569b9f874304621c169be10923498b06a431d37"
+    },
+    {
+      "path": "history-village-core.js",
+      "blob": "7a69782f52d917a9ceb474438da01a5750716779"
+    },
+    {
+      "path": "history-villages.js",
+      "blob": "c4699cda67047a3cd4585284710dbe20ede0a89f"
+    },
+    {
+      "path": "index.html",
+      "blob": "f09050120e083c98f3f36a43f69f79ae8b623ccb"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "blob": "a6a5ab1a4c9fe4ef0424319f86c07100d601a2e9"
+    },
+    {
+      "path": "reports/village-backfill-queue.json",
+      "blob": "af4a43516117e17664bf9d3e33f59edbb49441dd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/station-voting-statistics.csv.gz",
+      "blob": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc"
+    }
+  ],
+  "originalReplay": {
+    "frozenVerifier": "PASS exact original verifier against current actual history-2026 and #713 archived station stats",
+    "sourceFiles": 460,
+    "stations": 436,
+    "rawCandidateCells": 2180,
+    "explicitZeros": 128,
+    "townComparisons": 60,
+    "countyComparisons": 5,
+    "validVotes": 245288,
+    "rawCountyByCandidate": [
+      131828,
+      1570,
+      108735,
+      877,
+      2278
+    ],
+    "turnoutArchiveSHA256": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b"
+  },
+  "actualFormal": {
+    "units": 237,
+    "existingCandidateVoteCells": 1185,
+    "stationPointers": 436,
+    "distinctStations": 436,
+    "sourceId": "715",
+    "allExactOrigStationCandidateSums": true,
+    "candidateVoteSum": 245288,
+    "countyTotalFourStatistics": [
+      380310,
+      249762,
+      245288,
+      4474
+    ],
+    "sample": {
+      "name": "民族里",
+      "candidateVotes": [
+        [
+          "吴宗宪",
+          604
+        ],
+        [
+          "林国漳",
+          543
+        ],
+        [
+          "陈宏毅",
+          12
+        ],
+        [
+          "刘灿辉",
+          4
+        ],
+        [
+          "杨鉯婷",
+          2
+        ]
+      ]
+    },
+    "netNew": 0
+  },
+  "actualLive": {
+    "comparisonCompletedByUTC": "2027-01-01T12:04:39Z",
+    "publicShardSHA256": "e3852dd32bbef009f4a53e1f3e29a5ca84ddb8d2c214eb8aab2548065ac77c8c",
+    "publicShardByteExactPinnedGit": true,
+    "publicRuntimeByteExact": [
+      "history-villages.js",
+      "history-village-core.js",
+      "history-loader.js",
+      "index.html"
+    ],
+    "exactConsumerExecuted": "HistoryVillageCore.validate/result/summary on all existing units; sample candidate and county totals match. Live showDetail and drawStats/CSV consume these formal villages. No newly observed browser screenshot.",
+    "browserUIFreshlyObserved": false,
+    "liveURL": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-elections/2026-mayor-regional/10002.json"
+  },
+  "remaining": {
+    "taskKeys": [
+      "57a99a7c64dd00352be2acfc",
+      "b05d9efba4d6b523c8c19416",
+      "village:2026-mayor-regional:10002:10002010",
+      "village:2026-mayor-regional:10002:10002020",
+      "village:2026-mayor-regional:10002:10002030",
+      "village:2026-mayor-regional:10002:10002040",
+      "village:2026-mayor-regional:10002:10002050",
+      "village:2026-mayor-regional:10002:10002060",
+      "village:2026-mayor-regional:10002:10002070",
+      "village:2026-mayor-regional:10002:10002080",
+      "village:2026-mayor-regional:10002:10002090",
+      "village:2026-mayor-regional:10002:10002100",
+      "village:2026-mayor-regional:10002:10002110",
+      "village:2026-mayor-regional:10002:10002120"
+    ],
+    "parents": 12,
+    "fieldsPerParent": [
+      "independent_source_review",
+      "election_date_boundary",
+      "cross_year_comparability",
+      "election_date_roster",
+      "historical_divisions",
+      "station_mapping_review"
+    ],
+    "unitFieldGaps": 0,
+    "coreFields": [
+      "boundary_verification",
+      "geography_verification"
+    ]
+  },
+  "exclusions": [
+    "Only #715 original candidate vote cells and exact station-to-existing-formal aggregate. #713 turnout statistics and #749 two legal division events independent, not counted. Official 237 village codes separately adopted and not claimed here. No new formal data, map or gap reduction, all remaining tasks retained."
+  ]
+}

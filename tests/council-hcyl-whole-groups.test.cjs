@@ -1,8 +1,9 @@
 'use strict';
 const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
-const C=require('../history-village-core.js'),{check}=require('../scripts/council-reporting-hcyl-whole-groups.cjs');
+const C=require('../history-village-core.js'),{check:checkPrevious}=require('../scripts/council-reporting-hcyl-whole-groups.cjs');
+function check(read,s,h){if(s.countyCode!=='10002')return checkPrevious(read,s,h);const added=require('../scripts/council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,s,h),old=checkPrevious(read,added.base,h);return {...old,groups:[...old.groups,...added.rows]};}
 const read=file=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',file)));
-for(const [co,b,singles,groups] of [['10004','plains',168,6],['10004','mountain',176,5],['10002','plains',218,4],['10002','mountain',199,10]])test('original whole groups '+co+' '+b,()=>{
+for(const [co,b,singles,groups] of [['10004','plains',168,6],['10004','mountain',176,5],['10002','plains',218,4],['10002','mountain',199,13]])test('original whole groups '+co+' '+b,()=>{
  const live=read('assets/village-elections/2026-council-'+b+'/'+co+'.json'),h=read('assets/history-2026.json'),s=require('../scripts/council-reporting-hsinchu-776-three-whole-groups.cjs').prior776(require('../scripts/council-reporting-hsinchu-777-five-scope.cjs').prior777(live));if(co==='10004'&&b==='plains')A.deepEqual(check(read,live,h).new776.map(u=>u.id),live.units.slice(-3).map(u=>u.id));if(co==='10004'&&b==='mountain')A.deepEqual(check(read,live,h).new777.map(u=>u.id),live.units.slice(-5).map(u=>u.id));
  const g=read('assets/village-geography.json'),m=read('assets/village-history/2026-11-26-council-canonical/'+co+'.json');
  A.deepEqual(C.validate(s),[]);const audited=check(read,s,h);A.equal(audited.groups.length,groups);

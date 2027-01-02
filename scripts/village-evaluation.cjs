@@ -96,10 +96,16 @@ function evaluate(s,total,tasks,errors,review){
   for(const t of tasks)if(!t.fields.includes('remaining_village_scope'))t.fields.push('remaining_village_scope');
  }
  if(validation||conflict)errors.push({file:s.file,issues:parent.issues,reason:'data conflict'});
+ // The newly admitted Changhua whole groups can share the printed town name
+ // with an older source-coded parent. A gap belongs to its original unit's
+ // exact townCode, never every parent with that display name.
+ const exactChanghuaParents=s.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.nature==='regular'&&s.countyCode==='10007'&&['plains','mountain'].includes(s.ballot)&&s.acceptance?.fifteenWholeGroupEvidence==='reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json';
+ const townByUnit=exactChanghuaParents?new Map(s.units.map(u=>[u.id,u.townCode])):null;
+ if(townByUnit){const taskCodes=new Set(tasks.map(t=>t.townCode));if(townByUnit.size!==s.units.length||issues.some(i=>!townByUnit.has(i.unitId)||!taskCodes.has(townByUnit.get(i.unitId))))throw Error('Changhua exact village-gap parent identity mismatch');}
  for(const t of tasks){
   if(!t.fields.includes('election_date_roster'))t.fields.push('election_date_roster','historical_divisions','station_mapping_review');
   if(t.townCode.startsWith('source:'))t.fields.push('official_town_code');
-  const local=issues.filter(i=>i.town===t.town);
+  const local=issues.filter(i=>townByUnit?townByUnit.get(i.unitId)===t.townCode:i.town===t.town);
   if(local.length)t.unitGaps=local.map(i=>[i.unitId,i.name,i.fields]);
   const missing=[...new Set(s.units.filter(u=>u.townCode===t.townCode&&u.statisticsCoverage==='partial_original').flatMap(u=>u.missingStatisticsFields))];
   for(const k of missing)t.fields.push('village_statistics:'+k);
@@ -559,7 +565,7 @@ function publish(read,save,report,tasks,recorded,summary){
    else if(r.countyCode==='10002'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-yilan-807-intake-audit.cjs');
     if(r.file!==spec.dataFile(r.ballot))throw Error('宜兰正式村里分片不符');
-    const formal=read(r.file),archive=read(g.file);
+    const allFormal=read(r.file),archive=read(g.file),adopted=require('./council-reporting-changhua-yilan-20270101-whole-groups.cjs').check(read,allFormal),formal=adopted.base;
     const keys=new Set(archive.units.map(u=>u.reportingKey));
     const linked=formal.units.filter(u=>keys.has(u.sourceReportingKey)).length;
     // Direct source extension is independently reconciled to the original workbook, not adopted from reporting archive.
@@ -570,9 +576,10 @@ function publish(read,save,report,tasks,recorded,summary){
        direct.length!==formal.acceptance.directExtensionUnits||direct.some(u=>u.sourceReportingKey||!directIds.has(u.id))||
        linked+direct.length!==formal.units.length||keys.size!==g.rows||formal.acceptance.partialCoverage!==true)
       throw Error('宜兰原印统计链与直接原表扩展不符 '+r.id);
-    r.reportingArchiveRowsIncludedInFormal=linked;
-    r.reportingArchiveOnlyRows=g.rows-linked;
-    r.reportingArchiveStatisticsAlreadyPublished=linked*4;
+    r.reportingArchiveRowsIncludedInFormal=linked+adopted.archiveRows;
+    r.reportingArchiveOnlyRows=g.rows-linked-adopted.archiveRows;
+    r.reportingArchiveStatisticsAlreadyPublished=linked*4+adopted.rows.length*4;
+    if(adopted.rows.length){r.archivedAdditionalWholeGroupsPromoted=adopted.rows.length;r.archivedAdditionalWholeGroupsUnderlyingArchiveRows=adopted.archiveRows;r.archivedAdditionalWholeGroupSource='reports/research-handoffs/20270101-yilan-807-three-whole-groups/proof.json';}
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
       fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});
@@ -658,6 +665,7 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveRowsIncludedInFormal=ids.size;
     r.reportingArchiveOnlyRows=g.rows-ids.size;
     r.reportingArchiveStatisticsAlreadyPublished=ids.size*4;
+    if(shard.chiayi64Extension){const n=require('./council-reporting-chiayi-772-64-exact.cjs').source(read,shard,read('assets/history-2026.json'));r.archivedStandaloneRowsPromoted=n.archiveOverlap;r.archivedStandaloneRowsRemaining=n.archiveOnly;r.archivedStandaloneReportingUnitsFile='assets/village-precincts/2026-council-reporting-10010-mountain-762-772-original.json';r.archivedStandaloneStatisticsAlreadyPublished=n.archiveOverlap*4;}
    }
    else if(r.countyCode==='10007'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-changhua-783-intake-audit.cjs');
