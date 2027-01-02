@@ -68,3 +68,31 @@ test('New Yilan #807 and Changhua #783 original whole groups retain exact workbo
   }
  }
 });
+
+test('Changhua twelve exact parent aliases preserve both legacy routes across all three council ballots',()=>{
+ const block=ui.slice(ui.indexOf('const changhua2026TownScopePins'),ui.indexOf('let comparisonCache'));
+ const {displayUnit,changhua2026TownRoute}=new Function('presentationUnit',block+';return {displayUnit,changhua2026TownRoute}')(nullSafePresentation);
+ function nullSafePresentation(s,u){return u}
+ const proof=read('reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json'),computed=[];
+ for(const [b,n,clones,lu] of [['regional',591,308,31],['plains',439,241,26],['mountain',460,240,25]]){
+  const raw=read('assets/village-elections/2026-council-'+b+'/10007.json'),before=JSON.stringify(raw),units=raw.units.map(u=>displayUnit(raw,u)),q=proof.rows[b]||[],by=new Map(q.map(x=>[x.unit.id,x.unit])),fn=source(raw);
+  A.equal(units.length,n);A.equal(units.filter((u,i)=>u!==raw.units[i]).length,clones);A.equal(units.filter(u=>u.townCode==='10007020').length,lu);
+  for(const n of new Set(units.map(u=>u.townOfficial)))A.equal(new Set(units.filter(u=>u.townOfficial===n).map(u=>u.townCode)).size,1,n);
+  for(const key of ['source:2026-mayor:10007:鹿港鎮','source:2026-council:10007:鹿港鎮','10007020'])A.equal(changhua2026TownRoute(key,[raw]),'10007020');
+  for(let i=0;i<raw.units.length;i++){
+   const u=raw.units[i],v=units[i],p=by.get(u.id);
+   if(p){A.deepEqual(u,p);A.equal(v,u);A.equal(u.sourceCode,null);A.equal(u.unitType,'combined');}
+   if(v===u)continue;
+   A.match(v.townCode,/^10007[0-9]{3}$/);A.deepEqual(v,{...u,townCode:v.townCode});A.deepEqual(fn(v),fn(u));
+   for(const key of ['source:2026-mayor:10007:'+u.townOfficial,'source:2026-council:10007:'+u.townOfficial,v.townCode])A.equal(changhua2026TownRoute(key,[raw]),v.townCode);
+  }
+  const u=raw.units.find((u,i)=>u!==units[i]),code=displayUnit(raw,u).townCode;
+  for(const change of [x=>x.id='wrong',x=>x.townOfficial='wrong',x=>x.townCode='wrong',x=>x.sourceCode='10007999001',x=>x.countyCode='10002']){const bad=structuredClone(u);change(bad);A.equal(displayUnit(raw,bad),bad);}
+  if(b==='regional'){const bad={...u,cecTownId:'999'};A.equal(displayUnit(raw,bad),bad)}
+  else {const bad={...raw,scopedReference:{...raw.scopedReference,unitCodes:{}},wholeGroupReference2026:{...raw.wholeGroupReference2026,unitCodes:{}}};A.equal(displayUnit(bad,u),u);}
+  for(const other of [{...raw,year:2022},{...raw,countyCode:'10002'},{...raw,office:'mayor'}]){A.equal(displayUnit(other,u),u);A.equal(changhua2026TownRoute(u.townCode,[other]),u.townCode);}
+  A.equal(changhua2026TownRoute(u.townCode,[{...raw,units:[]}]),u.townCode);A.equal(JSON.stringify(raw),before);
+  computed.push(raw);
+ }
+ for(const key of ['source:2026-mayor:10007:鹿港鎮','source:2026-council:10007:鹿港鎮','10007020'])A.equal(changhua2026TownRoute(key,computed),'10007020');
+});

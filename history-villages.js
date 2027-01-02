@@ -81,7 +81,7 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  let units=entry?C.reportingUnits(await shard(entry)).filter(u=>u.town===town):[];
  if(!units.length&&office==='township'&&ballot==='regional'){const alt=m.datasets.find(x=>x.office===office&&x.year===Number(year)&&x.ballot==='mountain')?.counties.find(c=>c.name===county);if(alt){units=(await shard(alt)).units.filter(u=>u.town===town);if(units.length)ballot='mountain';}}
  if(!units.length)return null;
- if(office==='council'&&Number(year)===2026&&county==='彰化县'&&['plains','mountain'].includes(ballot)&&entry){const raw=await shard(entry);units=units.map(u=>changhua2026DisplayTown(raw,u));}
+ if(office==='council'&&Number(year)===2026&&county==='彰化县'&&['regional','plains','mountain'].includes(ballot)&&entry){const raw=await shard(entry);units=units.map(u=>changhua2026DisplayTown(raw,u));}
  const codes=[...new Set(units.map(u=>u.townCode))];
  if(codes.length!==1)return null;
  let districtCode='';
@@ -134,27 +134,34 @@ function presentationUnit(s,u){
  return {...u,name:'槺榔里',villageDisplayNote:taoyuan2014KanglangDisplayNote};
 }
 function spectrumUnits(s){return C.reportingUnits(s).map(u=>displayUnit(s,u))}
-// Presentation-only aliases for the 15 admitted #783 whole groups. Each official parent is
-// corroborated by exact same-ballot old single-village RIS code prefixes and matching printed town.
-// Keep the old synthetic route key for compatibility, never rewrite the stored official directory code.
-const changhua2026TownScopePins=Object.freeze({"10007010":["彰化市",["2026-11-28:council:10007:10:彰化市:茄苳里、茄南里"]],"10007020":["鹿港鎮",["2026-11-28:council:10007:10:鹿港鎮:順興里、埔崙里"]],"10007030":["和美鎮",["2026-11-28:council:10007:10:和美鎮:竹園里、中圍里","2026-11-28:council:10007:10:和美鎮:竹營里、大霞里"]],"10007040":["線西鄉",["2026-11-28:council:10007:10:線西鄉:寓埔村、溝內村"]],"10007060":["福興鄉",["2026-11-28:council:10007:10:福興鄉:外埔村、大崙村"]],"10007070":["秀水鄉",["2026-11-28:council:10007:09:秀水鄉:安溪村、莊雅村"]],"10007080":["花壇鄉",["2026-11-28:council:10007:10:花壇鄉:永春村、長春村"]],"10007110":["溪湖鎮",["2026-11-28:council:10007:10:溪湖鎮:光平里、太平里"]],"10007120":["田中鎮",["2026-11-28:council:10007:10:田中鎮:復興里、平和里"]],"10007130":["大村鄉",["2026-11-28:council:10007:09:大村鄉:大村村、南勢村、茄苳村"]],"10007150":["埔心鄉",["2026-11-28:council:10007:10:埔心鄉:東門村、太平村"]],"10007200":["二林鎮",["2026-11-28:council:10007:09:二林鎮:北平里、中西里","2026-11-28:council:10007:09:二林鎮:東興里、後厝里","2026-11-28:council:10007:09:二林鎮:趙甲里、萬興里"]]});
+// Twelve same-day Changhua parent identities, corroborated by signed #783
+// whole-group source and independently verified same-election CEC/RIS parent codes.
+// Normalize a presentation key only; source village codes and original raw shards stay unchanged.
+const changhua2026TownScopePins=Object.freeze({"10007010":"彰化市","10007020":"鹿港鎮","10007030":"和美鎮","10007040":"線西鄉","10007060":"福興鄉","10007070":"秀水鄉","10007080":"花壇鄉","10007110":"溪湖鎮","10007120":"田中鎮","10007130":"大村鄉","10007150":"埔心鄉","10007200":"二林鎮"});
 function changhua2026Scope(s){
- return s?.year===2026&&s.electionDate==='2026-11-28'&&s.nature==='regular'&&s.office==='council'&&s.countyCode==='10007'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='ch783_'+s.ballot+'_verified_whole_villages_from_archive';
-}
-function changhua2026SameTown(s,code){
- const pin=changhua2026TownScopePins[code];if(!pin||!changhua2026Scope(s))return '';
- const key='source:2026-council:10007:'+pin[0];
- return s.units.some(v=>v.countyCode==='10007'&&v.townOfficial===pin[0]&&v.townCode===key&&v.townCodeStatus==='internal_source_key_not_official_code'&&v.sourceCodeStatus==='official_ris_election_period_corroborated'&&/^10007[0-9]{6}$/.test(v.sourceCode)&&v.sourceCode.slice(0,8)===code&&v.sourceCodeEvidence?.proofFile==='sources/history-expansion/research/2026-changhua-indigenous-ris-cec-code/evidence.json')?key:'';
-}
-function changhua2026TownRoute(town,shards){
- if(!Object.hasOwn(changhua2026TownScopePins,town))return town;
- return (shards||[]).map(s=>changhua2026SameTown(s,town)).find(Boolean)||town;
+ return s?.year===2026&&s.electionDate==='2026-11-28'&&s.nature==='regular'&&s.office==='council'&&s.countyCode==='10007'&&
+  (s.ballot==='regional'||(['plains','mountain'].includes(s.ballot)&&s.coverageScope==='ch783_'+s.ballot+'_verified_whole_villages_from_archive'));
 }
 function changhua2026DisplayTown(s,u){
- const p=changhua2026TownScopePins[u.townCode];
- if(!p||!changhua2026Scope(s)||u.countyCode!=='10007'||u.sourceId!=='20270101-changhua-783-fifteen-whole-groups'||u.townOfficial!==p[0]||!p[1].includes(u.id)||u.cecTownId!==u.townCode.slice(5)||u.townCodeStatus!=='same_election_cec_directory'||u.unitType!=='combined'||u.sourceCode!==null||u.sourceCodeStatus!=='combined_original_reporting_unit_no_member_allocation'||!u.stationEvidence?.length||!u.stationEvidence.every(e=>e.sourcePR===783&&e.sourceFile==='reports/research-handoffs/20270101-changhua-783-fifteen-whole-groups/proof.json'&&e.originalWorkbookSha256==='3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10'))return u;
- const key=changhua2026SameTown(s,u.townCode);
- return key?{...u,townCode:key}:u;
+ if(!changhua2026Scope(s)||u.countyCode!=='10007'||u.townCodeStatus!=='internal_source_key_not_official_code')return u;
+ const code=Object.keys(changhua2026TownScopePins).find(k=>changhua2026TownScopePins[k]===u.townOfficial);if(!code)return u;
+ const legacy='source:2026-'+(s.ballot==='regional'?'mayor':'council')+':10007:'+u.townOfficial;
+ if(u.townCode!==legacy||!u.id.startsWith('2026-11-28:council:10007:'+u.districtCode+':'+u.townOfficial+':'))return u;
+ const sourceCodeMatches=u.sourceCodeStatus==='official_ris_election_period_corroborated'&&/^10007[0-9]{6}$/.test(u.sourceCode)&&u.sourceCode.slice(0,8)===code;
+ if(s.ballot==='regional'){
+  if(u.sourceId!=='781'||u.cecTownId!==code.slice(5)||!sourceCodeMatches||u.sourceCodeEvidence?.proofFile!=='sources/history-expansion/research/2026-changhua-ris-cec-official-village-code-1773/evidence.json')return u;
+ }else{
+  if(u.sourceCode!==null&&(!sourceCodeMatches||u.sourceCodeEvidence?.proofFile!=='sources/history-expansion/research/2026-changhua-indigenous-ris-cec-code/evidence.json'))return u;
+  const single=s.scopedReference?.unitCodes?.[u.id],group=s.wholeGroupReference2026?.unitCodes?.[u.id];
+  const memberCodes=Array.isArray(single)?[single[0]]:Array.isArray(group)?group.map(row=>row[0]):[];
+  if(!memberCodes.length||!memberCodes.every(v=>/^10007[0-9]{6}$/.test(v)&&v.slice(0,8)===code))return u;
+ }
+ return {...u,townCode:code};
+}
+function changhua2026TownRoute(town,shards){
+ const m=typeof town==='string'&&town.match(/^source:2026-(?:mayor|council):10007:(.+)$/);if(!m)return town;
+ const code=Object.keys(changhua2026TownScopePins).find(k=>changhua2026TownScopePins[k]===m[1]);if(!code)return town;
+ return (shards||[]).some(s=>changhua2026Scope(s)&&s.units.some(u=>u.townOfficial===m[1]&&changhua2026DisplayTown(s,u).townCode===code))?code:town;
 }
 function displayUnit(s,u){
  const ch=changhua2026DisplayTown(s,u);if(ch!==u)return ch;
@@ -403,8 +410,7 @@ function sourceInfo(u){
  const whole=wholePins[u.id];
  if(whole&&member&&shard.year===2026&&shard.electionDate==='2026-11-28'&&shard.office==='council'&&shard.nature==='regular'&&shard.ballot===whole[0]&&shard.coverageScope===whole[1]&&shard.countyCode===whole[2].countyCode){
   const expected=JSON.stringify(whole[2]);
-  const presentationAlias=whole[2].sourceId==='20270101-changhua-783-fifteen-whole-groups'?JSON.stringify({...whole[2],townCode:'source:2026-council:10007:'+whole[2].townOfficial}):expected;
-  if(JSON.stringify(original)===expected&&[expected,presentationAlias].includes(JSON.stringify(u))&&whole[2].stationEvidence.every(e=>e.originalWorkbookSha256===member[1])){
+  if(JSON.stringify(original)===expected&&JSON.stringify(u)===expected&&whole[2].stationEvidence.every(e=>e.originalWorkbookSha256===member[1])){
    const locator=original.county+' · 县表3-2 · 第'+Number(original.districtCode)+'选举区 · 第'+original.sourceRows.join('、')+'行';
    return {url:'https://vote.cec.gov.tw/home/assets/all.zip',file:member[0],sha256:member[1],delivery:'verified_council_workbook',locator};
   }

@@ -1079,20 +1079,52 @@ test('Hualien mountain two original reporting groups color without allocating th
  }
 });
 
-test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
- const p=await page(t,route('council',2026,'彰化县','plains'));
+test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'彰化县','plains')),town='10007020';
+ const assertLugang=async (ballot,expectedCount)=>{
+   // The user-selected town survives the ballot change. Its actual raw scope
+   // must include every original unit, even the newly proven official-code group.
+   const expected=await p.evaluate(()=>HistoryVillages.getData().shards[0].units.filter(u=>u.townOfficial==='鹿港鎮').map(u=>u.id).sort());
+   assert.equal(expected.length,expectedCount);
+   await p.waitForFunction(({ballot,town,expected})=>HistoryVillages.getData()?.d?.ballot===ballot&&document.querySelector('#villageTownFilter')?.value===town&&JSON.stringify([...document.querySelectorAll('#villageMap path[data-unit]')].map(x=>x.dataset.unit).sort())===JSON.stringify(expected),{ballot,town,expected});
+   const actual=await p.evaluate(()=>{const d=HistoryVillages.getData();return {ids:[...document.querySelectorAll('#villageMap path[data-unit]')].map(x=>x.dataset.unit).sort(),optionLabels:[...document.querySelector('#villageTownFilter').options].filter(o=>o.value).map(o=>o.textContent),expectedLabels:[...new Set(d.shards[0].units.map(u=>u.town))].sort()}});
+   assert.deepEqual(actual.ids,expected);
+   assert.deepEqual(actual.optionLabels.slice().sort(),actual.expectedLabels,'one selector option for every actual original town');
+ };
  for(const [ballot,count,valid,singles,whole,old] of [['plains',439,1088,408,31,[434,408,26,1055]],['mountain',460,1382,425,35,[450,425,25,1290]]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor({state:'attached'});
    assert.match(await note.textContent(),new RegExp((ballot==='plains'?'平地408个单村里及31组合报':'山地425个单村里及35组合报')+'.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界.*合报整组显示，不拆票'));
+   if(ballot==='mountain'){
+    await assertLugang('mountain',25);
+    const group=p.locator('#villageMap path[data-unit*="順興里、埔崙里"][data-combined-members="2"]');
+    await group.waitFor();await group.focus();await p.keyboard.press('Enter');
+    if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
+    const source=p.locator('#villageDetail a[href="https://vote.cec.gov.tw/home/assets/all.zip"]');
+    await source.waitFor();assert.match(await source.textContent(),/第10选举区 · 第274、275、276、277行/);
+    // Explicitly leave the township before asserting every county map path.
+    await p.selectOption('#villageTownFilter','');
+   }
    await assertOriginalPartialAndNewReferences(p,'10007',ballot,old,[count,singles,whole,valid]);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,singles,whole,valid]);
-   const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
    await p.selectOption('#villageTownFilter',town);
+   await assertLugang(ballot,ballot==='plains'?26:25);
    const first=p.locator('#villageMap path[data-unit][tabindex="0"]').first();await first.waitFor();await first.focus();await p.keyboard.press('Enter');
    if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
    await p.locator('#villageDetail table').first().waitFor();
+ }
+ const assertAllLugang=async(pg=p)=>{
+   await pg.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
+   const expected=await pg.evaluate(()=>Object.fromEntries(HistoryVillages.getData().panels.map(({ballot,data})=>[ballot,data.shards[0].units.filter(u=>u.townOfficial==='鹿港鎮').map(u=>u.id).sort()])));
+   assert.deepEqual(Object.fromEntries(Object.entries(expected).map(([b,ids])=>[b,ids.length])),{regional:31,plains:26,mountain:25});
+   await pg.waitForFunction(({town,expected})=>document.querySelector('#villageTownFilter')?.value===town&&Object.entries(expected).every(([ballot,ids])=>JSON.stringify([...document.querySelectorAll('[data-village-ballot-map="'+ballot+'"] path[data-unit]')].map(x=>x.dataset.unit).sort())===JSON.stringify(ids)),{town,expected});
+   assert.deepEqual(await pg.evaluate(()=>Object.fromEntries([...document.querySelectorAll('[data-village-ballot-map]')].map(g=>[g.dataset.villageBallotMap,[...g.querySelectorAll('path[data-unit]')].map(x=>x.dataset.unit).sort()]))),expected);
+ };
+ await p.selectOption('#villageBallot','all');await assertAllLugang();
+ // Both historical route keys are valid aliases to the same official town scope.
+ for(const alias of ['source:2026-council:10007:鹿港鎮','source:2026-mayor:10007:鹿港鎮']){
+  const q=await page(t,route('council',2026,'彰化县','all')+'&villageTown='+encodeURIComponent(alias));await assertAllLugang(q);
  }
 });
 
