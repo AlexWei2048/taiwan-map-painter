@@ -1,19 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-thirteen-2012-legislative-original-sources-after-1480",
-  "release": "release/20270102-thirteen-2012-legislative-original-sources-after-1480",
-  "base": "497f38e5b8ecd52de008d9543171af5899ce39a4",
+  "reviewRevision": "20270102-miaoli-changhua122-reference-taichung1110-codes-after-1481",
+  "release": "release/20270102-miaoli-changhua122-reference-taichung1110-codes-after-1481",
+  "base": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
   "acceptedCandidates": [
-    "a1bd51fd69fd4310198eb3d21b6fe65b02088fb7",
-    "08755dcc379da709c93f77118d281bcd1f415a71",
-    "dc99114aa8950cbb708a33eb88c706a765baeddb"
+    "0514ccde4cb099f87401ea772e711c13b7f21c5e",
+    "55a73cc48b702a26356a827c48dd3dce3d76c4d1"
   ],
-  "apply2012ThirteenLegislativeComposite": true,
-  "reviewed2012ThirteenCompositeEvidence": "f9335eac9eed8d2d470486c5aac60401ff5d5200",
-  "reviewed2012ThirteenCompositeStage": "08755dcc379da709c93f77118d281bcd1f415a71",
   "remaining": [
-    "2012年13县市四票种原始来源独立严格重放：离岛3、七县市7、中部3；既有正式得票与地图不变，仅核验真实原始来源任务13，其他缺口与历史账本保留。准确任务净变化以生成后四库逐键逐字段对账为准。",
-    "受控显式materialization要求request.base与真实origin/main一致、主线tree c94b55fdb541ce2e47ace47f1031d24a9f94cd9e、reviewed stage祖先及104固定路径和23严格兼容测试全部精确；4输入/输出、core/UI两个未修改pin必须一致。覆盖输出3b1502d21f305aebf6b3dd2ec004a903efe65fc5；loader76fd1deb0ecf6f83ba8b82f29dca57f15cbd4c15；双入口f1c761bc7a018a836c4e0a7ff099ecab1e656099；UI18与彰化乡镇scope修复保持，旧语义链完整可逆，仅coverage URL变化。拒绝错误请求、篡改、混合及重复运行；普通生成不变。",
-    "完整标准生成、迁移预检、唯一保护正式发布、Pages部署和独立线上冷验、看板同步均须实际完成，历史台账按实际依赖证据严格重锚，不提前计进度。"
+    "2004区域民代苗栗竹南21、彰化员林40；2005县长同范围61，实际122新增历史参考着色，非投票日法定界线，6个仍待核范围保留。2026台中原住民平地543、山地567合计1110官方同期村里代码，非原票印码且不推跨年同一性，平地51、山地39未证保持。原始候选得票、四项统计、既有地图、整组原始报表和独立名册法界真实任务严格保留。准确任务净变化以正式生成后完整四库逐键逐字段对账为准。",
+    "预检发现2004两处真实证据文字路径错误已严格更正（新旧proof哈希、原票、原映射保持）并验证错误path/hash/地图负例；2004三月总统broad RIS 10005仅exact完整前像逆向12月新marker，旧原始与统计证据通过，其他county不放宽。旧地图/缓存冻结测试严格逆向新122和1110前像、6新增scope缓存地址精准, 13旧来源覆盖不变。以正式生成和全保护实际结果为准，若有失败不合并。"
   ]
 }
