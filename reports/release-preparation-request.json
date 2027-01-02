@@ -1,16 +1,21 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20270102-miaoli-changhua122-reference-taichung1110-codes-after-1481",
-  "release": "release/20270102-miaoli-changhua122-reference-taichung1110-codes-after-1481",
-  "base": "f6ddf676a31cbe395b16f037ebcc5a4f2f1f9052",
+  "reviewRevision": "20270102-2012-eight-sources-2004-map116-after-1482",
+  "release": "release/20270102-2012-eight-sources-2004-map116-after-1482",
+  "base": "bea12d6e35ca9891b4d7fb398ebaa9e4e5374e8b",
   "acceptedCandidates": [
-    "0514ccde4cb099f87401ea772e711c13b7f21c5e",
-    "55a73cc48b702a26356a827c48dd3dce3d76c4d1",
-    "b38cf4914f41eacdb90fce6eab6662a58e9af4a7"
+    "5b2fdbdfe80ba043505d0e9bb268a2ca7446f239",
+    "5d72f1a83480088f355a01998e48ddffa49461b3",
+    "2af978a5cff3b6054dff7b85fd8dd8eb1b45246e",
+    "982f6eb18c48ddaac3ea22ae2fad22acd8f873e4"
   ],
   "remaining": [
-    "2004区域民代苗栗竹南21、彰化员林40；2005县长同范围61，实际122新增历史参考着色，非投票日法定界线，6个仍待核范围保留。2026台中原住民平地543、山地567合计1110官方同期村里代码，非原票印码且不推跨年同一性，平地51、山地39未证保持。原始候选得票、四项统计、既有地图、整组原始报表和独立名册法界真实任务严格保留。准确任务净变化以正式生成后完整四库逐键逐字段对账为准。",
-    "预检发现2004两处真实证据文字路径错误已严格更正（新旧proof哈希、原票、原映射保持）并验证错误path/hash/地图负例；2004三月总统broad RIS 10005仅exact完整前像逆向12月新marker，旧原始与统计证据通过，其他county不放宽。旧地图/缓存冻结测试严格逆向新122和1110前像、6新增scope缓存地址精准, 13旧来源覆盖不变。以正式生成和全保护实际结果为准，若有失败不合并。",
-    "实际首次生成53262876765因2005 plains苗栗10005原同日跨票种县长原文件SHA引用失配，已严格仅此旧固定文件恢复完整map-only marker前像（新/旧raw hash/Git blob、正确原证路径/哈希、原几何关联、实际运行时21范围和旧50定位），维持旧乡镇10005130、苗栗市原四统计unknown。原负例13项及实际旧R/map复放1/1；未改变原票、catalog、其他范围。第二次标准生成重新全量审核。"
-  ]
+    "2012区域民代/不分区政党票/平地及山地四票种，仅新增八县市核心source核验：彰化、嘉义县、屏东、台南、台中、高雄、台北、新北。原13+新8县市全部独立正负桩，原候选人、票数、名册、四项统计、原始范围与法定边界均不改变；桃园与全国独立source未纳。预期核心4684→4676，仅删除精确8个source任务，正式生成后按实际全四库逐键复核。",
+    "2004区域民代新竹市东区44、台东市46、原台南县新营市26，真实116严格历史参考关联：70既有定位升级，46首次实际参考着色。原票、源编码、整组、原法界及所有冻结旧proof保持，法定当届边界仍未证。预期村里历史参考字段仅116净减，其他字段不得变化。116原票链接按实际同场原CEC来源、原SHA、匹配证据核验；旧122链接保持，旧两sourceInfo原测试保留。",
+    "严格隔离reviewed map stage、全72 map/118 source pins及两原sourceInfo tests，受控物化仅coverage/loader/双HTML四输出，原运行C/UI/地图和所有现行历史台账/队列必保留。专项17+3及历史map 13原生已实测；仍必须按正式生成、保护CI、真实地图交互/上线与看板完整验收。"
+  ],
+  "apply2012EightLaterLegislativeComposite": true,
+  "reviewed2012EightLaterCompositeEvidence": "dc39d0a09f13887873035ea4764ea919fcee4615",
+  "reviewed2012EightLaterCompositeStage": "982f6eb18c48ddaac3ea22ae2fad22acd8f873e4",
+  "reviewedHistorical116MapStage": "2af978a5cff3b6054dff7b85fd8dd8eb1b45246e"
 }
