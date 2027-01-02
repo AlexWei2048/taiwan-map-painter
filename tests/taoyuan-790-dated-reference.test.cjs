@@ -2,6 +2,21 @@
 const test=require('node:test'), A=require('node:assert/strict'),fs=require('node:fs');
 const C=require('../history-village-core.js'),reg=require('../assets/village-geography.json');
 const read=f=>JSON.parse(fs.readFileSync(f));
+const crypto=require('node:crypto'),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),git=b=>crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+const codeProofPath='sources/history-expansion/research/2026-taoyuan-indigenous-ris-cec-official-code-1042/evidence.json';
+function originalPrintedShard(ballot){
+ const proofBytes=fs.readFileSync(codeProofPath);A.equal(git(proofBytes),'41706ace73dd5320476dfef723863408eb9f7a7c');
+ const p=JSON.parse(proofBytes).shards.find(x=>x.ballot===ballot),rawPath='assets/village-elections/2026-council-'+ballot+'/68000.json',bytes=fs.readFileSync(rawPath),s=JSON.parse(bytes);
+ A.equal(p.new.path,rawPath);A.equal(p.prior.path,rawPath);A.equal(bytes.length,p.new.bytes);A.equal(sha(bytes),p.new.sha256);A.equal(git(bytes),p.new.gitBlob);
+ const prior=C.taoyuan2026IndigenousOfficialCodesPrior(s);A.ok(prior,'authenticate complete official-code-only inverse before any original #790 subset');
+ const priorBytes=Buffer.from(JSON.stringify(prior)+'\n');A.equal(priorBytes.length,p.prior.bytes);A.equal(sha(priorBytes),p.prior.sha256);A.equal(git(priorBytes),p.prior.gitBlob);
+ const n=ballot==='plains'?527:515,byId=new Map(p.acceptedRows.map(r=>[r.id,r]));A.equal(byId.size,n);A.equal(p.acceptedRows.length,n);A.equal(p.held.length,ballot==='plains'?0:1);
+ A.equal(s.units.length,prior.units.length);
+ for(let i=0;i<s.units.length;i++){const u=s.units[i],old=prior.units[i],q=byId.get(u.id);A.equal(old.id,u.id);if(q){A.equal(u.sourceCode,q.code);A.equal(u.townOfficial,q.town);A.equal(u.nameOfficial,q.name);A.equal(u.sourceCodeStatus,'official_ris_election_period_corroborated');A.deepEqual(u.sourceCodeEvidence,{kind:'official_ris_cec_election_period',proofFile:codeProofPath,risMonths:['11509','11510','11511'],electionDate:'2026-11-28'});A.equal(old.sourceCode,null);}else{A.ok(p.held.some(h=>h.id===u.id));A.equal(u.unitType,'combined');A.equal(u.sourceCode,null);A.deepEqual(u,old);}}
+ for(const mutate of [x=>x.units[0].votes[0][1]++,x=>x.units[0].sourceCode='68000000000',x=>x.units[0].sourceCodeEvidence.risMonths=['11511']]){const bad=structuredClone(s);mutate(bad);A.equal(C.taoyuan2026IndigenousOfficialCodesPrior(bad),null);}
+ const plan=C.shardGeometrySelection(reg,s),oldPlan=C.shardGeometrySelection(reg,prior),features=plan.files.flatMap(read);A.deepEqual(plan,oldPlan);A.deepEqual(C.shardReferenceMatches(s,features),C.shardReferenceMatches(prior,features));A.deepEqual(C.shardCombinedReferences(s,features),C.shardCombinedReferences(prior,features));
+ return prior;
+}
 test('Only exact matched 2026 Taoyuan Indigenous single villages display dated reference geometry',()=>{
  for(const [ballot,units,shown] of [['plains',527,527],['mountain',516,515]]){
   const s=read('assets/village-elections/2026-council-'+ballot+'/68000.json');
@@ -20,7 +35,7 @@ test('Only exact matched 2026 Taoyuan Indigenous single villages display dated r
 
 
 test('Bade 47 exact source, zero stations, geometry and old 437 maps remain isolated',()=>{
- const s=read('assets/village-elections/2026-council-plains/68000.json');s.units=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-pingzhen-plains-exact');delete s.pingzhen2026PlainsReference;const features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-bade-plains-exact/proof.json'),m=C.shardReferenceMatches(s,features);
+ const s=originalPrintedShard('plains');s.units=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-pingzhen-plains-exact');delete s.pingzhen2026PlainsReference;const features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-bade-plains-exact/proof.json'),m=C.shardReferenceMatches(s,features);
  const old=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-bade-plains-exact'),next=s.units.filter(u=>u.sourceId==='20261225-taoyuan-bade-plains-exact');
  A.equal(old.length,437);A.equal(next.length,47);A.equal(m.size,484);
  const base={...s,units:old};delete base.bade2026PlainsReference;const oldmap=C.shardReferenceMatches(base,features);
@@ -32,7 +47,7 @@ test('Bade 47 exact source, zero stations, geometry and old 437 maps remain isol
  A.ok(!s.units.some(u=>u.townOfficial==='八德區'&&u.nameOfficial==='大信里'));
 });
 test('Pingzhen 43 original full scopes preserve 484 old exact map associations and both disputed villages',()=>{
- const s=read('assets/village-elections/2026-council-plains/68000.json'),features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-pingzhen-plains-exact/proof.json'),m=C.shardReferenceMatches(s,features);
+ const s=originalPrintedShard('plains'),features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-pingzhen-plains-exact/proof.json'),m=C.shardReferenceMatches(s,features);
  const old=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-pingzhen-plains-exact'),next=s.units.filter(u=>u.sourceId==='20261225-taoyuan-pingzhen-plains-exact');
  A.equal(old.length,484);A.equal(next.length,43);A.equal(m.size,527);
  const base={...s,units:old};delete base.pingzhen2026PlainsReference;const oldmap=C.shardReferenceMatches(base,features);
@@ -45,7 +60,7 @@ test('Pingzhen 43 original full scopes preserve 484 old exact map associations a
  A.ok(!s.units.some(u=>u.townOfficial==='八德區'&&u.nameOfficial==='大信里'));
 });
 test('Mountain 137 exact original villages retain all 378 old individual matches and whole original Dayuan group',()=>{
- const s=read('assets/village-elections/2026-council-mountain/68000.json'),features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-mountain-137-exact/proof.json'),m=C.shardReferenceMatches(s,features),combined=C.shardCombinedReferences(s,features);
+ const s=originalPrintedShard('mountain'),features=C.shardGeometrySelection(reg,s).files.flatMap(read),p=read('reports/research-handoffs/20261225-taoyuan-mountain-137-exact/proof.json'),m=C.shardReferenceMatches(s,features),combined=C.shardCombinedReferences(s,features);
  const old=s.units.filter(u=>u.sourceId!=='20261225-taoyuan-mountain-137-exact'),next=s.units.filter(u=>u.sourceId==='20261225-taoyuan-mountain-137-exact');
  A.equal(old.length,379);A.equal(next.length,137);A.equal(m.size,515);A.equal(combined.size,1);
  const base={...s,units:old};delete base.mountain137Reference;const oldmap=C.shardReferenceMatches(base,features),oldgroup=C.shardCombinedReferences(base,features);
