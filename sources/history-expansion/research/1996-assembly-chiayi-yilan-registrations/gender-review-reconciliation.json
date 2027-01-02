@@ -1,0 +1,25 @@
+{
+  "district": "03|002|01",
+  "checks": [
+    {
+      "id": "district-candidates",
+      "kind": "sum",
+      "parts": [
+        4768,
+        33157,
+        40037,
+        31168
+      ],
+      "total": 109130
+    },
+    {
+      "id": "district-turnout",
+      "kind": "turnout",
+      "electorate": 150080,
+      "cast": 111560,
+      "valid": 109130,
+      "invalid": 2430
+    }
+  ],
+  "method": "三种候选键对齐；四项及候选票复算只确认口径，不裁定性别"
+}
